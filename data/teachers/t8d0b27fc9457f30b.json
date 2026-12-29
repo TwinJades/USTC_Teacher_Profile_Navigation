@@ -1,0 +1,130 @@
+{
+  "id": "t8d0b27fc9457f30b",
+  "name": "赵春宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "赵春宇",
+          "Zhao Chunyu"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:21576"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaochunyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s45c6f206acbdf715",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "db6d19af084c75604154c71ebe7582fd344dbed8fef997e01b3d73414672c788",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaochunyu1/zh_CN",
+        "faculty:21576"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵春宇",
+          "Zhao Chunyu"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:21576"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaochunyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf0d36cb80fdf9205",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "8e380fb6c30ae83da1e185058a2fbcdb08adad67b9bc46ac096dcaf1fdfeca67",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaochunyu1/zh_CN",
+        "faculty:21576"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaochunyu1/zh_CN/index.htm",
+      "id": "s838297f31c19564a",
+      "fetched_at": "2026-12-29T16:29:00.045Z",
+      "content_hash": "00eefd4903212ae1dcd7fb25bed4f4cb578ef82de6eda6245357339e22da6c86",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵春宇"
+        ],
+        "disciplines": [
+          "力学"
+        ],
+        "directions": [
+          "应变率敏感材料本构模型研究",
+          "智能算法驱动磁流变材料设计",
+          "柔性材料3D/4D打印结构设计"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2017.9 -- 2022.6 中国科学技术大学 力学 研究生 博士",
+          "2013.9 -- 2017.6 大连理工大学 力学 本科 学士"
+        ],
+        "experience": [
+          "2025.6 -- 至今 中国科学技术大学 工程科学学院近代力学系 特任副研究员 在职",
+          "2022.6 -- 2025.5 中国科学技术大学 工程科学学院近代力学系 博士后 已出站"
+        ],
+        "honors": [
+          "入选中国博士后创新人才支持计划、国家公派访问学者-创新性人才国际合作培养项目",
+          "获中国科学院特别研究助理资助及中国科学技术大学“墨子杰出青年特资津贴”"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochunyu1/zh_CN/zdylm/921050/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8d0b27fc9457f30b"
+      ]
+    }
+  ]
+}

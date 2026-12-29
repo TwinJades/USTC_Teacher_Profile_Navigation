@@ -1,0 +1,52 @@
+{
+  "id": "t2c8573b656cddc7c",
+  "name": "姜明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "姜明"
+        ],
+        "ids": [
+          "faculty:2749"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s01c5a2bb70f689dc",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "bc1b049452e5b1f55f24f8daac44faa9aeecf89277420dad9ce732d7211f5b72",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangming/zh_CN",
+        "faculty:2749"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangming/zh_CN/index.htm",
+      "id": "s6acfc2030286ffa0",
+      "fetched_at": "2026-12-29T16:39:54.229Z",
+      "content_hash": "aaa3341d0f21ae24b911cda250309a15eba6a5017fca46a399f9b19e8c55af73",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜明"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2c8573b656cddc7c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "t4062224a2654bc20",
+  "name": "曾华凌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "曾华凌"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6931"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cenghualing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdacef453bdc14779",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "fc03964303b0312465bc10b84b4e1da6d3c4b5a979a84366adcad5ce934a2a1d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cenghualing/zh_CN",
+        "faculty:6931"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "曾华凌"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070205 凝聚态物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070205 凝聚态物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070205 凝聚态物理"
+        ],
+        "ids": [
+          "dslx:4783"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（曾华凌）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=4783"
+        }
+      ],
+      "id": "sc69c343f76ddd0ec",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "23e9213a7d2b1a03c535a47997d5167736b196b02e8118d74f36cd59ff838ed9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4783"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "曾华凌"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、低维材料中的电子态结构研究及量子态调控",
+          "2、二维铁性探索"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:4783"
+        ]
+      },
+      "id": "s8aadf5b26c1ba24e",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "6e99dc0ff723b3aeda87a4d80f9024bbfaa1f60fa91665eca1330dd3897d4ad4",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4783"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cenghualing/zh_CN/index.htm",
+      "id": "s97f110ca3684866e",
+      "fetched_at": "2026-12-29T16:37:51.617Z",
+      "content_hash": "f5c5685936899e31121cef158db1d69e4451a6af50fc701461c1ef1e5f465f24",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾华凌"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4062224a2654bc20"
+      ]
+    }
+  ]
+}

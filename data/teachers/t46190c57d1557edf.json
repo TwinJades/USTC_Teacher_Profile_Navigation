@@ -1,0 +1,57 @@
+{
+  "id": "t46190c57d1557edf",
+  "name": "魏开举",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "魏开举"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:8815"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weikaiju/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3aa7724e2ae82e79",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "1c43d88c43aedba5f594882400057bba399a47f21e8a95a25869fd18cb8f938f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weikaiju/zh_CN",
+        "faculty:8815"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weikaiju/zh_CN/index.htm",
+      "id": "s9835dc1261f21dc7",
+      "fetched_at": "2026-12-29T16:41:39.820Z",
+      "content_hash": "550aec41351080f313d0f27064fd6ee32d3e27d598c25e777be8443390df4491",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "魏开举"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t46190c57d1557edf"
+      ]
+    }
+  ]
+}

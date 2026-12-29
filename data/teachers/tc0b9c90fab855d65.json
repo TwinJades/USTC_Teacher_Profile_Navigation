@@ -1,0 +1,106 @@
+{
+  "id": "tc0b9c90fab855d65",
+  "name": "张燕咏",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张燕咏"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "智能物联网",
+          "智能感知",
+          "智能无人系统的感知",
+          "5G时代的新智能系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "yanyongz@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张燕咏 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0706/c23235a460090/page.htm"
+        }
+      ],
+      "id": "s63dd6e13a60ba838",
+      "fetched_at": "2026-12-29T16:45:55.132Z",
+      "content_hash": "092616300e6d35ce70931e3e16d2ea8c48ad279a06bc77e79cac8fca6bcb7cc5",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0706/c23235a460090/page.htm",
+        "email:yanyongz@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0706/c23235a460090/page.htm",
+      "title": "张燕咏 · 学院主页",
+      "id": "s84f92822489ba10b",
+      "fetched_at": "2026-12-29T17:13:44.877Z",
+      "content_hash": "678a98d615c32b8d55fe1a532b9f8b62f71d5ac6b4af56d7d67e8a389f0b19f3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张燕咏"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "面向智能无人系统的智能感知",
+          "端边云协同的信息物理融合系统（CPS）",
+          "无人系统实时中间件和操作系统",
+          "车路云原生系统设计。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "yanyongz@ustc.edu.cn"
+        ],
+        "education": [
+          "1997年获得中国科学技术大学计算机科学与技术本科",
+          "2002年获得美国宾州州立大学（Penn State University）计算机科学与工程博士"
+        ],
+        "experience": [
+          "从2002年起在美国罗格斯-新泽西州立大学电子与计算机工程系任教，2008年获得终身制，晋升为副教授，2015年晋升为正教授。",
+          "从2018年7月全职回到中科大计算机科学与技术学院任教。"
+        ],
+        "honors": [
+          "IEEE Fellow (2018年)"
+        ],
+        "ids": [
+          "email:yanyongz@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~yanyongz"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc0b9c90fab855d65",
+        "email:yanyongz@ustc.edu.cn"
+      ]
+    }
+  ]
+}

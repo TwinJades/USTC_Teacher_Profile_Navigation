@@ -1,0 +1,101 @@
+{
+  "id": "t469d418454a87f33",
+  "name": "刘卫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "刘卫"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7565"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuwei1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6bb4b1a2713aba77",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "e430c2abf8c9b4dadbe52c86a7e9291e5846e8270d7dfdb446b54ae0eafd8382",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuwei1234/zh_CN",
+        "faculty:7565"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘卫"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "无机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "hpf@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601585"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘卫 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1029/c2473a17174/page.htm"
+        }
+      ],
+      "id": "s79d4e498f557b46a",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "e19a2caa2029b9f5ba0c6b9387fb54a2cc1a65b633b7aed1c1a16c49ed2dad1a",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1029/c2473a17174/page.htm",
+        "email:hpf@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuwei1234/zh_CN/index.htm",
+      "id": "s89924f10ee477465",
+      "fetched_at": "2026-12-29T16:37:27.324Z",
+      "content_hash": "2187ddf1bff71db51b6b7ddeba3ab2254f10ab4e1acc0726838257dc6a0f93ce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘卫"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t469d418454a87f33"
+      ]
+    }
+  ]
+}

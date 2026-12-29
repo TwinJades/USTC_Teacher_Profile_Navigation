@@ -1,0 +1,75 @@
+{
+  "id": "t1f577957018e97fe",
+  "name": "吴仲城",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "吴仲城"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20949"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzhongcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sac1ee6fc3e6153a4",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "500b3d852c2e0a91b704e44e93133805dd849217417dea06595ad44f3d53a47f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzhongcheng/zh_CN",
+        "faculty:20949"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzhongcheng/zh_CN/index.htm",
+      "id": "s77842d845891a280",
+      "fetched_at": "2026-12-29T16:29:03.207Z",
+      "content_hash": "cc3fc0ff811968a333b3a4597929cc10acd6c704615713bbe9e662c38901870d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴仲城"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 吴仲城 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhongcheng/zh_CN/zdylm/807218/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhongcheng/zh_CN/zdylm/807219/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhongcheng/zh_CN/zdylm/807220/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1f577957018e97fe"
+      ]
+    }
+  ]
+}

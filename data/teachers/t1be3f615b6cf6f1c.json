@@ -1,0 +1,125 @@
+{
+  "id": "t1be3f615b6cf6f1c",
+  "name": "陈俊仕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "陈俊仕"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2877"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa483fb8bc38f4f6e",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "fee7a1a7681b8a669ec5b43440dd3d8a87085c901bd61b00dbf968cca33f96ef",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjunshi/zh_CN",
+        "faculty:2877"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈俊仕"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "高性能计算",
+          "并行程序设计",
+          "并行编程模型和运行时系统"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "cjuns@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈俊仕 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/1203/c23240a462625/page.htm"
+        }
+      ],
+      "id": "s794fbbd49a68229a",
+      "fetched_at": "2026-12-29T16:45:55.715Z",
+      "content_hash": "2def8940582d61e5b1eb961ab2b5b0957731faf4933215b22c69139a569f80aa",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/1203/c23240a462625/page.htm",
+        "email:cjuns@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/index.htm",
+      "id": "sce58563f7e35d1a6",
+      "fetched_at": "2026-12-29T16:41:14.747Z",
+      "content_hash": "ab96a2cfb6c1c6012bee242e929757413011e9471733a5a69287b32966507ddf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈俊仕"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 陈俊仕 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/chenjunshi/zh_CN/index.htm 特任副研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/skxx/995303/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/zdylm/995295/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/zdylm/995296/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunshi/zh_CN/zdylm/995297/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1be3f615b6cf6f1c"
+      ]
+    }
+  ]
+}

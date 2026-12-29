@@ -1,0 +1,38 @@
+{
+  "id": "t88f1ece7409a5b4d",
+  "name": "武帅",
+  "sources": [
+    {
+      "url": "https://eap.ustc.edu.cn/15069/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资概览",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "武帅"
+        ],
+        "units": [
+          "物理学院",
+          "工程与应用物理系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "武帅 个人页面",
+          "url": "https://eap.ustc.edu.cn/2022/0330/c15089a550615/page.htm"
+        }
+      ],
+      "id": "sdb2ff6e40c14ae06",
+      "fetched_at": "2026-12-29T16:45:53.218Z",
+      "content_hash": "ea090ae2faa84b87615f124fc0f2d3f52f7aae4ad4d7f5d84236e5d254be2394",
+      "collector": "colleges",
+      "anchors": [
+        "eap.ustc.edu.cn/2022/0330/c15089a550615/page.htm"
+      ]
+    }
+  ]
+}

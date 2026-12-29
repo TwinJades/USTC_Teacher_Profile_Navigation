@@ -1,0 +1,75 @@
+{
+  "id": "t2c66712135d74b18",
+  "name": "徐倩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "徐倩"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:1291"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuqian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s63a3fa295f0d98cb",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "f94aa95e42be8441ce3490000723a593310a5439c6495ab73e5599ab895bf6d1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuqian/zh_CN",
+        "faculty:1291"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuqian/zh_CN/index.htm",
+      "id": "sa7da381fded68287",
+      "fetched_at": "2026-12-29T16:29:00.703Z",
+      "content_hash": "849f2257bbf99b25e060f86a81a243bdd96d79013a3453536e81c2d136992a54",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐倩"
+        ],
+        "directions": [
+          "同步辐射谱学及应用 催化材料及反应机制研究 表界面物理化学"
+        ],
+        "education": [
+          "2019.9 -- 2023.8 清华大学 化学 研究生(博士)毕业 博士",
+          "2008.9 -- 2011.6 中国科学技术大学 核科学与技术 研究生(硕士)毕业 硕士",
+          "2004.9 -- 2008.7 安徽大学 化学工程与技术 本科 学士"
+        ],
+        "experience": [
+          "2011.6 -- 至今 中国科学技术大学 国家同步辐射实验室"
+        ],
+        "honors": [
+          "被认定为合肥市D类高层次人才"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2c66712135d74b18"
+      ]
+    }
+  ]
+}

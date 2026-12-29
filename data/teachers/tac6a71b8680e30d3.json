@@ -1,0 +1,122 @@
+{
+  "id": "tac6a71b8680e30d3",
+  "name": "丁箐",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "丁箐"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7184"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb9c9391a2d04c9e",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "89dcbd00f2cd2111838976840585312ccf46b9fab1fbc5349ca3a43428d4294b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingqing/zh_CN",
+        "faculty:7184"
+      ]
+    },
+    {
+      "url": "https://sse.ustc.edu.cn/ynjs/list.htm",
+      "kind": "college",
+      "title": "软件学院 · 院内教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "丁箐"
+        ],
+        "units": [
+          "软件学院",
+          "信息与智能学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "丁箐 个人页面",
+          "url": "https://sse.ustc.edu.cn/2019/1122/c14655a405726/page.htm"
+        }
+      ],
+      "id": "sfe8bc759a4519a09",
+      "fetched_at": "2026-12-29T16:45:55.925Z",
+      "content_hash": "12dff103bea7a0bc01978d831b25953c68a2a00ece39391fab2f010a11a85ef5",
+      "collector": "colleges",
+      "anchors": [
+        "sse.ustc.edu.cn/2019/1122/c14655a405726/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/index.htm",
+      "id": "s40cdfcc01c55aeb3",
+      "fetched_at": "2026-12-29T16:29:01.419Z",
+      "content_hash": "7557a620abe8c898e228bfe751d5a42d09c46e0c2ae0c26c4eda9e793202bbbc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁箐"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/zhym/198864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/jxzy/198865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/skxx/198866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/jxcg/198867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/hjxx/198868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dingqing/zh_CN/zsxx/198869/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tac6a71b8680e30d3"
+      ]
+    }
+  ]
+}

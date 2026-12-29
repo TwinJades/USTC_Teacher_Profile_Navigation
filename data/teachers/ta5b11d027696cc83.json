@@ -1,0 +1,104 @@
+{
+  "id": "ta5b11d027696cc83",
+  "name": "张凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "张凯",
+          "Jack Zhang"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:28980"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangkai1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb705927fc6c483f1",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "634a9125b45314263212b50cf743be53321447c6aaa1b4ebfa86d85c9b8938d3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangkai1234/zh_CN",
+        "faculty:28980"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangkai1234/zh_CN/index.htm",
+      "id": "sb565478f9d01aa91",
+      "fetched_at": "2026-12-29T16:29:01.499Z",
+      "content_hash": "7cb2d66a1da26487b9e20f64e55fd947ff2ae3e1b04e4314bc97dde6038cbb6e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张凯",
+          "Jack Zhang"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "jack.zhang@ustc.edu.cn"
+        ],
+        "offices": [
+          "生命科学与医学部附楼K604",
+          "安徽省合肥市蜀山区443好，中国科学技术大学西校区生命科学与医学部，附楼K604"
+        ],
+        "recruitment": [
+          "登录 张凯 教授 博士生导师 硕士生导师 教师英文名称：Jack Zhang 电子邮箱： 办公地点：生命科学与医学部附楼K604 联系方式：jack.zhang@ustc.edu.cn 学位：博士 毕业院校：中国科学院生物物理研究所"
+        ],
+        "groups": [
+          "随后与2014年赴英国剑桥MRC分子生物学实验室",
+          "张凯实验室",
+          "已成功培养多名博士后研究人员成长为独立课题组"
+        ],
+        "ids": [
+          "email:jack.zhang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangkai1234/zh_CN/zdylm/1029250/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangkai1234/zh_CN/zdylm/1029251/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangkai1234/zh_CN/zdylm/1029252/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta5b11d027696cc83",
+        "email:jack.zhang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

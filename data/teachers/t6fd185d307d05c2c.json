@@ -1,0 +1,123 @@
+{
+  "id": "t6fd185d307d05c2c",
+  "name": "王宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "王宇"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3626"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb812a8893e9e5420",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "7d1108d90ec181051708c528d4556566d50b9699b122f6483c5d3e5bb1499a99",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyu12/zh_CN",
+        "faculty:3626"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王宇"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "副教授、副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王宇 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c14999a259683/page.htm"
+        }
+      ],
+      "id": "s54a99ba36a14f041",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "a1125717f3094832c7524b421d8995f5286f62aff18b9de43b30e753f048ecd4",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0113/c14999a259683/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/index.htm",
+      "id": "sd74851602e630f98",
+      "fetched_at": "2026-12-29T16:39:12.962Z",
+      "content_hash": "5d6569421fc319e88812cdc54e849a53063274250e3736eb0a288bf71eec7683",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/zhym/85008/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/jxzy/85009/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/skxx/85010/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/jxcg/85011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/hjxx/85012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangyu12/zh_CN/zsxx/85013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6fd185d307d05c2c"
+      ]
+    }
+  ]
+}

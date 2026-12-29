@@ -1,0 +1,98 @@
+{
+  "id": "t904539542f1cf1e2",
+  "name": "梅一德",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "梅一德"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2648"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7d67d41e9d5da929",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "31eabe7002ed89f17bd90d149891f65d013c365d5ed219ab51784442b3adc93d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/meiyide/zh_CN",
+        "faculty:2648"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/index.htm",
+      "id": "s690a7a148264f639",
+      "fetched_at": "2026-12-29T16:29:02.670Z",
+      "content_hash": "8db5d46d5b4e6448dd87f11054f37d9ea5b27e4837a8e7ec2aab78d10fa4e7de",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "梅一德"
+        ],
+        "directions": [
+          "原癌基因和抑癌基因相互作用，以及其在肿瘤形成中的功能",
+          "非编码RNA参与肿瘤发生和发展的分子机制",
+          "微环境与肿瘤发生发展。"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/zhym/53712/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/jxzy/53713/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/skxx/53714/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/jxcg/53715/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/hjxx/53716/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/meiyide/zh_CN/zsxx/53717/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t904539542f1cf1e2"
+      ]
+    }
+  ]
+}

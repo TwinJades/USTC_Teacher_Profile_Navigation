@@ -1,0 +1,167 @@
+{
+  "id": "td63ad1cfb10c45b4",
+  "name": "赵晓龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "赵晓龙",
+          "Xiaolong Zhao"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8398"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoxiaolong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s87943199041746c5",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "fcadb070f8997b61c14531d67e883adfff1b484e8929cd6dc618dafb32b060c8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoxiaolong/zh_CN",
+        "faculty:8398"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4966&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：材料科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵晓龙",
+          "Xiaolong Zhao"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8398"
+        ],
+        "disciplines": [
+          "材料科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoxiaolong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s830fe9099543d302",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "56ed973fd117649e955eb7cdca35bd82f3ebcf62f7b58bfb8575620abf07a6b5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoxiaolong/zh_CN",
+        "faculty:8398"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4991&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：电子科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵晓龙",
+          "Xiaolong Zhao"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8398"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoxiaolong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s136cd3369fece0a3",
+      "fetched_at": "2026-12-29T16:16:51.919Z",
+      "content_hash": "765a5479cf343f7283eb6af302d6c06e0292d713fabe2cc92848d340b3b69dd3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoxiaolong/zh_CN",
+        "faculty:8398"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoxiaolong/zh_CN/index.htm",
+      "id": "s3f8b0e1c9258a305",
+      "fetched_at": "2026-12-29T16:29:01.820Z",
+      "content_hash": "40ae4b4bdd2303cb59f6cb3475be69b32550e848e1707ba5f1c8ff929052a767",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵晓龙",
+          "Xiaolong Zhao"
+        ],
+        "directions": [
+          "宽禁带半导体材料与器件、智能光电感知器件"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "2019.6 - 至今 中国科学技术大学 微电子学院、集成电路学院"
+        ],
+        "honors": [
+          "入选国家级青年人人才支持计划"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td63ad1cfb10c45b4"
+      ]
+    }
+  ]
+}

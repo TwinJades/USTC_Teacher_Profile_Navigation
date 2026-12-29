@@ -1,0 +1,194 @@
+{
+  "id": "tc59dc32f6d1bc488",
+  "name": "丁虎",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "丁虎"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "081202 计算机软件与理论",
+          "081203 计算机应用技术",
+          "140500 智能科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081202 计算机软件与理论",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081203 计算机应用技术",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜1405智能科学与技术｜140500 智能科学与技术"
+        ],
+        "ids": [
+          "dslx:6493"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（丁虎）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6493"
+        }
+      ],
+      "id": "s5301a553bb7a2599",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "2bdeb931e8d889949f75daa823a0b449844c70835c575e882f2e8b5edc67a79c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6493"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "丁虎"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "081200 计算机科学与技术",
+          "140500 智能科学与技术"
+        ],
+        "directions": [
+          "1、理论算法、人工智能、AI for Science",
+          "2、大数据"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜081200 计算机科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜140500 智能科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6493"
+        ]
+      },
+      "id": "s101aecc090b15039",
+      "fetched_at": "2026-12-29T16:10:56.949Z",
+      "content_hash": "1b6c227aa0e20ae421ffe18439d882fb4fbdbb2030f6d205111c759392a38e4b",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6493"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "丁虎"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "计算几何",
+          "大数据算法与理论",
+          "机器学习与优化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "huding@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "丁虎 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460076/page.htm"
+        }
+      ],
+      "id": "s345d663dcf7fc48c",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "40b1ca618fd190773307eaec26631fa3f4f00bbbc868b8ad1541fe7d95cf5dd0",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460076/page.htm",
+        "email:huding@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460076/page.htm",
+      "title": "丁虎 · 学院主页",
+      "id": "s2901081c8ec04660",
+      "fetched_at": "2026-12-29T17:13:46.657Z",
+      "content_hash": "9b6924d155b90ed79a1c0eb076c980b7b81179a31afc1731717bcadd2f1551b3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁虎"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "计算几何、优化算法",
+          "以及在人工智能、芯片设计、AI for Science等领域的应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "huding@ustc.edu.cn"
+        ],
+        "education": [
+          "2009年本科毕业于中山大学数学系",
+          "2015年博士毕业于美国纽约州立大学布法罗分校计算机科学与工程系",
+          "并获全系最佳博士论文"
+        ],
+        "experience": [
+          "曾任美国密歇根州立大学计算机科学与工程系（tenure-track）助理教授，博士生导师。",
+          "2018年6月到中科大计算机学院工作，任教授，博士生导师。"
+        ],
+        "honors": [
+          "2017年获美国科学基金CRII Award（被视为Pre-CAREER Award用于资助全美处于职业生涯前两年的杰出tenure-track助理教授，近几年全美每年在计算机算法理论 Algorithmic Foundations (AF)方向的获得者只有4位）。 2015-2016年获加州伯克利大学和清华大学联合颁发的西蒙斯奖学金（Simons-Berkeley Research Fellowship），用于资助世界范围的杰出青年计算机学者（每学期全球的入选者一般不超过16位）。 2015年获纽约州立大学布法罗分校计算机科学与工程系最佳博士毕业论文。",
+          "包括人工智能三大顶会ICML/ICLR/NeurIPS 20篇（4篇入选spotlight）",
+          "曾获美国自然科学基金CRII award",
+          "伯克利Simons Fellowship等",
+          "2021年获年中国人工智能学会-华为Mindspore奖励基金会资助",
+          "2022年获中国科大海外校友基金会“青年教师事业奖”",
+          "2026年获中国科大“学术领军人才培养计划”支持"
+        ],
+        "ids": [
+          "github:hu-ding",
+          "email:huding@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://hu-ding.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc59dc32f6d1bc488",
+        "email:huding@ustc.edu.cn"
+      ]
+    }
+  ]
+}

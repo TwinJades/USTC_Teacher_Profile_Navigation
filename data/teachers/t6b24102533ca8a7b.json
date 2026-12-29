@@ -1,0 +1,115 @@
+{
+  "id": "t6b24102533ca8a7b",
+  "name": "朱雨建",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "朱雨建"
+        ],
+        "units": [
+          "工程科学实验教学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:7696"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyujian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sabe1364a9b15e1cd",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "0c253d7e43beb4c1cba1ee36041b26d012eeec3e39a65c952cabd365c8b1a891",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyujian/zh_CN",
+        "faculty:7696"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "朱雨建"
+        ],
+        "units": [
+          "工程科学实验教学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:7696"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyujian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a46f691deb76b12",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "655a15d0774ab9317f981d9a280d80441472f262a3e5d0b26877225a444bd76b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyujian/zh_CN",
+        "faculty:7696"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuyujian/zh_CN/index.htm",
+      "id": "s7ff1c1666dcfeca1",
+      "fetched_at": "2026-12-29T16:29:01.921Z",
+      "content_hash": "567103eeea917c1b10472911e90fe8e3f82d2955958e54da4825438376cdcf9c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱雨建"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "力学"
+        ],
+        "directions": [
+          "高温非平衡激波干扰特征与机理",
+          "脉冲型气动试验设备强非定常流动分析"
+        ],
+        "education": [
+          "2002——2008 中国科学技术大学 > 流体力学 > 博士 > 研究生",
+          "1998——2002 中国科学技术大学 > 理论与应用力学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2011-至今 中国科学技术大学 > 工程科学学院",
+          "2008-2011 日本东北大学 > 学际科学国际研究中心 > 博士后研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6b24102533ca8a7b"
+      ]
+    }
+  ]
+}

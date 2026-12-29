@@ -1,0 +1,95 @@
+{
+  "id": "ta3a9de6b7b149479",
+  "name": "韩潇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "韩潇"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:4157"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "saa04387da16770bf",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "75eea50295c000b38f9d4287c9a3a9721023fb92574f574cea4e7538d3c28cf7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hanxiao/zh_CN",
+        "faculty:4157"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/index.htm",
+      "id": "sb99f0beec2f18928",
+      "fetched_at": "2026-12-29T16:39:05.781Z",
+      "content_hash": "ca9bf0c1181f76061be12115d8427a1f5090f38d2abaf9321bf3570f4b052b07",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韩潇"
+        ],
+        "directions": [
+          "大维随机矩阵",
+          "高维统计推断"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/zhym/102000/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/jxzy/102001/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/skxx/102002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/jxcg/102003/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/hjxx/102004/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hanxiao/zh_CN/zsxx/102005/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta3a9de6b7b149479"
+      ]
+    }
+  ]
+}

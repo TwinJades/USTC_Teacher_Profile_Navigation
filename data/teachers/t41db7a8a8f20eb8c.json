@@ -1,0 +1,58 @@
+{
+  "id": "t41db7a8a8f20eb8c",
+  "name": "段皓晨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "段皓晨"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22022"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanhaochen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc0129d65847e2bc2",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "f3112eea53d4c9562d24273de0892d278b424667f75c7c10929fa01210ed06a2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanhaochen/zh_CN",
+        "faculty:22022"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duanhaochen/zh_CN/index.htm",
+      "id": "s550f42b4ac45a17e",
+      "fetched_at": "2026-12-29T16:34:38.223Z",
+      "content_hash": "701196f4ec53bb57b2b6ca0af1f7c3ac4739b98e680f74479178b6a287e80f6d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "段皓晨"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t41db7a8a8f20eb8c"
+      ]
+    }
+  ]
+}

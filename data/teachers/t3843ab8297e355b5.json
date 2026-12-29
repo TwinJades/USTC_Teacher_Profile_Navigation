@@ -1,0 +1,62 @@
+{
+  "id": "t3843ab8297e355b5",
+  "name": "崔璋璋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "崔璋璋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:8505"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuizhangzhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "scf3d0c83c385f6e3",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "83e82b5ce4720628f0c1abb43ade0ecf0eca010a69698bbaa01183d1ff2e2272",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuizhangzhang/zh_CN",
+        "faculty:8505"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuizhangzhang/zh_CN/index.htm",
+      "id": "sfb2cffb146e04eb1",
+      "fetched_at": "2026-12-29T16:34:55.271Z",
+      "content_hash": "de90d716c0f6369005895a137900a18f6419fcf566096ec48ee61f79437df724",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔璋璋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "directions": [
+          "材料物理与化学",
+          "凝聚态物理"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3843ab8297e355b5"
+      ]
+    }
+  ]
+}

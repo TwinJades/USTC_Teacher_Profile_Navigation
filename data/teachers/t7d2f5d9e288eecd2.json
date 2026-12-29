@@ -1,0 +1,30 @@
+{
+  "id": "t7d2f5d9e288eecd2",
+  "name": "廖源",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "廖源"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "id": "s4713e8a322420afa",
+      "fetched_at": "2026-12-29T16:45:57.840Z",
+      "content_hash": "02a5a4fac2c3f4d52da2caa1e717cea6ff72e0b2990a3374aacd43d5c7908065",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:廖源"
+      ]
+    }
+  ]
+}

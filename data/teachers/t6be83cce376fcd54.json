@@ -1,0 +1,173 @@
+{
+  "id": "t6be83cce376fcd54",
+  "name": "崔华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "崔华",
+          "Hua Cui"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5314"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb37cff914cf1af46",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "fbb48ef70bf2a7af2256913232b8dc5203b91639017c05c8192f982ca838ae23",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuihua/zh_CN",
+        "faculty:5314"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "崔华"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "分析化学",
+          "化学生物学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "hcui@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600730"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "崔华 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1009/c2474a16969/page.htm"
+        }
+      ],
+      "id": "sce4c12a36173810a",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "58bdc59cadfcaecb552693b1a992fdb45d7c15a30185a688eac0c2ba1b66d781",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1009/c2474a16969/page.htm",
+        "email:hcui@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/index.htm",
+      "id": "s5b754b17c377853a",
+      "fetched_at": "2026-12-29T16:29:00.911Z",
+      "content_hash": "6fb69fd9ddb71bf2e5df32a316924c5e89f9af6afdd26ae102ff6cccb85ab093",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔华",
+          "Hua Cui"
+        ],
+        "directions": [
+          "主要从事纳米化学发光与电致化学发光及其在免疫分析和DNA分析中的应用研究"
+        ],
+        "titles": [
+          "讲师",
+          "副教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "环境资源楼-339"
+        ],
+        "education": [
+          "1990年10月获中国科技大学理学博士"
+        ],
+        "experience": [
+          "现任中国科技大学教授、博士生导师，分析化学教研室主任"
+        ],
+        "honors": [
+          "2006年获得国家自然科学基金委“国家杰出青年基金”",
+          "2012年获中国化学会“分析化学基础研究梁树权奖”（国内分析化学的最高奖项）",
+          "2015年获得中国化学会分析化学专业委员会“中国女分析化学家奖”"
+        ],
+        "groups": [
+          "长春电分析化学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/zhym/139024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/jxzy/139025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/jxcg/139027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/hjxx/139028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/zsxx/139029/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://cl.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6be83cce376fcd54"
+      ]
+    }
+  ]
+}

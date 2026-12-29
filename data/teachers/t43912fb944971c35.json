@@ -1,0 +1,56 @@
+{
+  "id": "t43912fb944971c35",
+  "name": "秦敢",
+  "sources": [
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦敢"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "sfaf18dcf46f9181f",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "d70e880533d8051ffbdb4484213688b7a145210c589db272ec0393baf36c2e49",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:秦敢"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/lzxxwlx_17993/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 自旋物理学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦敢"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s29f8367e660a206c",
+      "fetched_at": "2026-12-29T16:45:53.375Z",
+      "content_hash": "46bd4bbe0903dfc0238e450595927b892047731cde55a1dd1a7f00b004a43924",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:秦敢"
+      ]
+    }
+  ]
+}

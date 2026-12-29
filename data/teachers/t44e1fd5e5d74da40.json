@@ -1,0 +1,111 @@
+{
+  "id": "t44e1fd5e5d74da40",
+  "name": "王硕桂",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王硕桂"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6296"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshuogui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s96df29e567c09fcd",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "c8181b3bed0260ba6b856c74baca0b85de3d5e737e654178afbe66cb848285ea",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangshuogui/zh_CN",
+        "faculty:6296"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王硕桂"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "等离子弧金属材料表面淬火处理的热力学分析",
+          "等离子弧发生器的放电物理过程及动力学分析",
+          "研发不同需求的高效率等离子弧发生器"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王硕桂 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414147/page.htm"
+        }
+      ],
+      "id": "sbec78bc6cdc36414",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "d08ce099c505f3a1d3c1f95a5448d1bfa41331a420e16e77a7cb202a1dd20b01",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414147/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangshuogui/zh_CN/index.htm",
+      "id": "s8c895c45e4638418",
+      "fetched_at": "2026-12-29T16:38:31.870Z",
+      "content_hash": "de23507bf5e686b655e754a70501fbda8c11504ed7983839cf5c938b3d6d8785",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王硕桂"
+        ],
+        "directions": [
+          "等离子弧金属材料表面淬火处理的热力学分析",
+          "等离子弧发生器的放电物理过程及动力学分析",
+          "通过分析金属材料高能束表面淬火的热力学过程及相关热等离子体的动力学过程，研发不同需求的高效率等离子弧发生器"
+        ],
+        "education": [
+          "于1997年获中国科技大学精密机械与仪器系硕士学位",
+          "一边入中国科技大学近代力学系攻读博士学位",
+          "于2005年获固体力学工学博士学位"
+        ],
+        "experience": [
+          "王硕桂老师1989年至1994在一家变压器公司工作，主管机加工工艺及工装模具设计，1994年9月进入中国科技大学精密机械与仪器系学习，于1997年获中国科技大学精密机械与仪器系硕士学位，且留校在精密机械与仪器系任教。",
+          "2000年后，一边完成正常教学工作，一边入中国科技大学近代力学系攻读博士学位，于2005年获固体力学工学博士学位。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t44e1fd5e5d74da40"
+      ]
+    }
+  ]
+}

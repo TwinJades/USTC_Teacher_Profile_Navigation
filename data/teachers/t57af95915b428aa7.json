@@ -1,0 +1,94 @@
+{
+  "id": "t57af95915b428aa7",
+  "name": "林俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "林俊"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:7052"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbd068edb730d00e6",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "65f75ba7e156c8dceab81fc7c59530a96f0c2a5cffe2cda1f916ef2e386e51f8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/linjun/zh_CN",
+        "faculty:7052"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/index.htm",
+      "id": "sef4bfaff9f486d63",
+      "fetched_at": "2026-12-29T16:37:32.412Z",
+      "content_hash": "aa41c175b4de1cc6f27809220d2f39cb410aae142f0d693b233e1f59644c26e0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "林俊"
+        ],
+        "directions": [
+          "肿瘤微环境单细胞组学研究",
+          "纳米材料的特殊生物学效应及应用研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/zhym/194640/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/jxzy/194641/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/skxx/194642/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/jxcg/194643/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/hjxx/194644/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/linjun/zh_CN/zsxx/194645/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t57af95915b428aa7"
+      ]
+    }
+  ]
+}

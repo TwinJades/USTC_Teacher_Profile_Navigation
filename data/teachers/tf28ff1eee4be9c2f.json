@@ -1,0 +1,123 @@
+{
+  "id": "tf28ff1eee4be9c2f",
+  "name": "董军锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "董军锋"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "ids": [
+          "faculty:6801"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s25e81660dce8d8c2",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "391166383a76807e226ddbe3f030495886bcba6b50b16d580adf36ee0ed925f6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dongjunfeng/zh_CN",
+        "faculty:6801"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "董军锋"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ],
+        "roles": [
+          "主任"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "董军锋 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511036/page.htm"
+        }
+      ],
+      "id": "s8faf076830c42ae0",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "591539b58929a08284b9705141fa793796167c24eddeb4bfb13ff8ceefcd55fa",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511036/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/index.htm",
+      "id": "s5ce248de486eeb9e",
+      "fetched_at": "2026-12-29T16:29:02.478Z",
+      "content_hash": "240fcd6ff8f4f52fb08677dac79dd9cee13cf93e31b362bf79958c7bed36e3bf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "董军锋"
+        ],
+        "education": [
+          "本科毕业于中国科技大学信息管理与决策科学系",
+          "硕士毕业于中国科技大学科技传播与科技政策系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/zhym/186608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/jxzy/186609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/skxx/186610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/jxcg/186611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/hjxx/186612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dongjunfeng/zh_CN/zsxx/186613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf28ff1eee4be9c2f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "t790fbd0ddf778c47",
+  "name": "曾筑天",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "曾筑天"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5135"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2ee1046127db2a3b",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b84089d562d84c6f35df67a788d5dd0c2536308dc29c9daa71c9828494a16f09",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cengzhutian/zh_CN",
+        "faculty:5135"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/index.htm",
+      "id": "s1bd0fac25dac629c",
+      "fetched_at": "2026-12-29T16:29:03.043Z",
+      "content_hash": "5e253a0ca4668839a3dbb78d210f87673786124c8e5bb1720f7737f97bf13a02",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾筑天"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "组织驻留性免疫细胞的动态特性及功能研究",
+          "组织炎症损伤修复及再生的免疫学研究",
+          "肿瘤免疫监视及免疫浸润的可视化研究"
+        ],
+        "phones": [
+          "0551-63607105"
+        ],
+        "education": [
+          "2004/9——2008/6 中国科学技术大学 > 生物学 > 学士 > 本科",
+          "2008/9——2014/6 中国科学技术大学 > 生物学 > 博士 > 研究生",
+          "2014/8——2019/2 加拿大卡尔加里大学 > 生物学 > 研究生(博士后)"
+        ],
+        "experience": [
+          "2019/5——至今 中国科学技术大学 > 生命科学与医学部 >"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/zhym/24027/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/jxzy/24037/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/skxx/24038/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/jxcg/24041/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/hjxx/24029/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/zdylm/24032/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cengzhutian/zh_CN/zsxx/24031/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t790fbd0ddf778c47"
+      ]
+    }
+  ]
+}

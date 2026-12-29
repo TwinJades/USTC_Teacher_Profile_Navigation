@@ -1,0 +1,109 @@
+{
+  "id": "t3dea1d4a385796e2",
+  "name": "朱书",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "朱书"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4907"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6252d83b72156398",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "4431dabd995356d8081500fb17fde608a048424658741272042d04c018c6f7c7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhushu/zh_CN",
+        "faculty:4907"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/index.htm",
+      "id": "s73fe362c74143206",
+      "fetched_at": "2026-12-29T16:38:40.709Z",
+      "content_hash": "0025896839e1838543e8a19b2511ae9524d32ee980bcb99566d5184884b32a18",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱书"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 2012-2017年，美国耶鲁大学医学院免疫学系，博士后",
+          "2021.9 -- 2021.9 2006-2012年，上海生命科学研究院健康科学研究所，获细胞生物学博士学位",
+          "2021.9 -- 2021.9 2002-2006年，中国科学技术大学生命科学学院，获学士学位"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2017年 至今，中国科学技术大学生命科学学院，教授博导"
+        ],
+        "recruitment": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/zhym/126000/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/jxzy/126001/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/skxx/126002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/jxcg/126003/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/hjxx/126004/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/zsxx/126005/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/zhushu/zh_CN/zdylm/277267/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3dea1d4a385796e2"
+      ]
+    }
+  ]
+}

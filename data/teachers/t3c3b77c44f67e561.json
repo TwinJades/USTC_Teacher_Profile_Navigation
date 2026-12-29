@@ -1,0 +1,82 @@
+{
+  "id": "t3c3b77c44f67e561",
+  "name": "宗若雯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "宗若雯"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7659"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zongruowen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9e20074f9f973357",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "b69fdb49d6f35aae11249bd4dbd13a65410c0cb030f3af2d888d7cbc8f286fc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zongruowen/zh_CN",
+        "faculty:7659"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zongruowen/zh_CN/index.htm",
+      "id": "sb4fed2f63d1ea2c7",
+      "fetched_at": "2026-12-29T16:36:31.847Z",
+      "content_hash": "206092569c2f9af349c9082037bcedf7e7582b62ecca4a9202e9a8059bde709f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宗若雯"
+        ],
+        "recruitment": [
+          "登录 宗若雯 高级工程师 电子邮箱： 联系方式：(+86)551 63606439 学位：博士"
+        ],
+        "groups": [
+          "苏州城市公共安全重点实验室",
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zongruowen/zh_CN/zdylm/1015419/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zongruowen/zh_CN/zdylm/1015420/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zongruowen/zh_CN/zdylm/1015421/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3c3b77c44f67e561"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "t212a160b19392d1e",
+  "name": "蔡有城",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "蔡有城"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "caiyoucheng@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼607"
+        ]
+      },
+      "id": "sbf565b308082dae3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "d75a3aacb7e95e072e1b24fbcfa62a1a6a85911af87a0ffa0a2e1dd1ab862f88",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:蔡有城:caiyoucheng@ustc.edu.cn",
+        "email:caiyoucheng@ustc.edu.cn"
+      ]
+    }
+  ]
+}

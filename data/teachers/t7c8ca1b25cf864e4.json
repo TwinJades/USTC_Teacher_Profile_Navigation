@@ -1,0 +1,82 @@
+{
+  "id": "t7c8ca1b25cf864e4",
+  "name": "郑瑜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "郑瑜",
+          "Yu Zheng"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9416"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "saee3ae30ab76d55b",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "620a49f3844f25ae5251aa0dbc968ca1ab7d5090de1d3674cc1b1fd6a7a9a0dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengyu/zh_CN",
+        "faculty:9416"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengyu/zh_CN/index.htm",
+      "id": "s98339397f7f6eca4",
+      "fetched_at": "2026-12-29T16:29:00.907Z",
+      "content_hash": "ab43be7928e16b6772f22e99dc639e00b2940da01330d5b257f0a89959250b96",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑瑜",
+          "Yu Zheng"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "真空光悬浮"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2010——2014 中国科学技术大学 > 光信息科学与技术 > 学士 > 本科",
+          "2014——2019 中国科学技术大学 > 物理学 > 博士 > 博士研究生毕业"
+        ],
+        "experience": [
+          "2022-至今 中国科学技术大学 > 物理学院 > 特任副研究员 > 在职",
+          "2020-2022 中国科学技术大学 > 物理学院 > 博士后研究员 > 转职"
+        ],
+        "groups": [
+          "2022年在中国科学技术大学中科院量子信息重点实验室"
+        ],
+        "birth_year": 1993
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7c8ca1b25cf864e4"
+      ]
+    }
+  ]
+}

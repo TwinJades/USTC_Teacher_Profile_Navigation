@@ -1,0 +1,95 @@
+{
+  "id": "t53dad6d9fee922c7",
+  "name": "周逸峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "周逸峰"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2278"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5cf58eb0e2dbe207",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "248c2a1ae2544a0b0d4c199958f0fffefd06653b61d0541c0cc4de4024caa967",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouyifeng/zh_CN",
+        "faculty:2278"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/index.htm",
+      "id": "sd60efa5cdcac76e3",
+      "fetched_at": "2026-12-29T16:40:05.509Z",
+      "content_hash": "ce9f9b3991b78610463f0b55b22987e9fcf629c92cb01b6318a2e7a895db39fc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周逸峰"
+        ],
+        "directions": [
+          "灵长类视觉系统衰老的神经机制及可能的延缓途径。",
+          "弱视认知损害机制及成人弱视可能的治疗途径",
+          "视觉信息加工的神经机制研究，视觉神经发育"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/zhym/41872/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/jxzy/41873/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/skxx/41874/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/jxcg/41875/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/hjxx/41876/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyifeng/zh_CN/zsxx/41877/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t53dad6d9fee922c7"
+      ]
+    }
+  ]
+}

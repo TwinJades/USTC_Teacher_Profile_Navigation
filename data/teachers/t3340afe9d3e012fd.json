@@ -1,0 +1,65 @@
+{
+  "id": "t3340afe9d3e012fd",
+  "name": "程光磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "程光磊"
+        ],
+        "units": [
+          "国际合作与交流部（含港澳台办公室）、国际学院（合署办公）"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8117"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengguanglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf0b1d14593c55242",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "5a39788b0db3c1ff0f94c7ecfae7e5fd921a2c36e92da291b40ec9539e777c7f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengguanglei/zh_CN",
+        "faculty:8117"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengguanglei/zh_CN/index.htm",
+      "id": "s81d596228bd5f198",
+      "fetched_at": "2026-12-29T16:29:01.485Z",
+      "content_hash": "155ee7835621b794b2f3b7e52d0f66c6d15a7a2f5fd688b231523a6ff2ce59bd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程光磊"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "groups": [
+          "程光磊"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3340afe9d3e012fd"
+      ]
+    }
+  ]
+}

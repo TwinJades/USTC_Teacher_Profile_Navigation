@@ -1,0 +1,117 @@
+{
+  "id": "t4cefff6f53e1057e",
+  "name": "万寿红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "万寿红"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2736"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanshouhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se094779fc5bcd85e",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "fe299a586b4c674a03d1f22a52bcb3a65cddbdff82bcbfb898e7f7943d59050d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanshouhong/zh_CN",
+        "faculty:2736"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "万寿红"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "计算机图像处理与理解",
+          "遥感图像处理",
+          "人工智能与模式识别"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "wansh@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "万寿红 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460133/page.htm"
+        }
+      ],
+      "id": "scae0694b2b3ee7c7",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "99659809cfda402b586f23b78513598f8b37645d35142cb003c6973e8d4845be",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460133/page.htm",
+        "email:wansh@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanshouhong/zh_CN/index.htm",
+      "id": "scdaf49f6f11e7e1f",
+      "fetched_at": "2026-12-29T16:43:23.733Z",
+      "content_hash": "764d9c5135eb4d36f3dde02d9e87c4d244c12edd9d8a626153bd0f0ae98d789d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "万寿红"
+        ],
+        "directions": [
+          "计算机图像处理与理解",
+          "遥感图像处理",
+          "医学图像处理",
+          "模式识别与人工智能"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "研究生导师"
+        ],
+        "honors": [
+          "获得了2项科技奖励"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4cefff6f53e1057e"
+      ]
+    }
+  ]
+}

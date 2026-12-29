@@ -1,0 +1,99 @@
+{
+  "id": "t431a8c1154bc3994",
+  "name": "陈亮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "陈亮"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2845"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sef8402b606035a41",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "3d036c0e54f266e57c6989297dbd089bad07776e84704d2bc83d4124b9e1e392",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenliang/zh_CN",
+        "faculty:2845"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenliang/zh_CN/index.htm",
+      "id": "sdb4303759594cb8a",
+      "fetched_at": "2026-12-29T16:29:00.142Z",
+      "content_hash": "bef02fcc1ce238e693826cf2caa6b14f55b0564187f57a6c945b26a4b8806ab6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈亮"
+        ],
+        "directions": [
+          "​功能性非编码RNA在肿瘤（耐药）及心血管疾病（冠脉钙化）等人类重大疾病中调控稳态的机制",
+          "​非编码RNA与RNA结合蛋白的互作的功能与机制",
+          "非编码RNA生成、转运等基本RNA生物学进程的生理病理关联"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "emails": [
+          "anqingcl@ustc.edu.cn"
+        ],
+        "experience": [
+          "现任中国医师协会心血管内科医师分会心血管疾病精准检测学组委员、安徽省抗癌学会家族遗传性肿瘤分会常务委员、安徽省病理生理学会心血管分会常务委员；"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 陈亮 研究员 电子邮箱： 学历：研究生(博士)毕业 联系方式：anqingcl@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "中国科大生物化学与分子生物学博士，历任中国科大生医部博士后、特任副研究员。",
+          "学历：研究生(博士)毕业"
+        ],
+        "ids": [
+          "email:anqingcl@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenliang/zh_CN/zdylm/1027030/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenliang/zh_CN/zdylm/1027031/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenliang/zh_CN/zdylm/1027032/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t431a8c1154bc3994",
+        "email:anqingcl@ustc.edu.cn"
+      ]
+    }
+  ]
+}

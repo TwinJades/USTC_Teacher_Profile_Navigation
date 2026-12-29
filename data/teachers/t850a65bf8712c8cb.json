@@ -1,0 +1,115 @@
+{
+  "id": "t850a65bf8712c8cb",
+  "name": "王鑫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "王鑫"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:5804"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7176ac5a4ce30800",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "6a426e78279eb168ce5ebdfa575439dda9f0ad8f8a8790c2a01a61721c21624f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxin1/zh_CN",
+        "faculty:5804"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/index.htm",
+      "id": "s211058f6574311b0",
+      "fetched_at": "2026-12-29T16:29:00.238Z",
+      "content_hash": "5a7fc349bc816ea3041d74571c989eeec67b8614a18f9770461f21238093b742",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王鑫"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "directions": [
+          "无卤阻燃热固性材料的设计与性能",
+          "新型无卤生物与基阻燃剂及其聚合物复合材料",
+          "高性能阻燃聚合物纳米复合材料",
+          "木材和纺织品用多功能涂层技术",
+          "有机-无机杂化防灭火凝胶技术"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2021/9——2021/9 中国科学技术大学安全科学与工程博士(2013)"
+        ],
+        "experience": [
+          "2021/9——2021/9 中国科学技术大学助理研究员(2012-2013) >",
+          "2021/9——2021/9 西班牙马德里高等研究院材料研究所博士后(2013-2014) >",
+          "2021/9——2021/9 中国科学技术大学特任副研究员（2014-2018） >",
+          "2021/9——2021/9 中国科学技术大学副研究员（2018至今） >"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/zhym/154704/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/jxzy/154705/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/skxx/154706/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/jxcg/154707/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/hjxx/154708/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxin1/zh_CN/zsxx/154709/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t850a65bf8712c8cb"
+      ]
+    }
+  ]
+}

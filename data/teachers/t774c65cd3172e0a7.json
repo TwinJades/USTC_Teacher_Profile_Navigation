@@ -1,0 +1,98 @@
+{
+  "id": "t774c65cd3172e0a7",
+  "name": "倪芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "倪芳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:3983"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf991b327bceea0d3",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2e3fb266e677df5b473b4edd7ec32ea41719ed132724837f892ff0acdd11a344",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/NiFang/zh_CN",
+        "faculty:3983"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/index.htm",
+      "id": "sc2f8017d3c0ef390",
+      "fetched_at": "2026-12-29T16:39:08.414Z",
+      "content_hash": "1bd7f514db099f476e5103921d9ef37b63ae5e3075b004ebee8791db65eca012",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "倪芳"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/zhym/96432/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/jxzy/96433/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/skxx/96434/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/jxcg/96435/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/hjxx/96436/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/zdylm/277306/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/NiFang/zh_CN/zsxx/96437/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t774c65cd3172e0a7"
+      ]
+    }
+  ]
+}

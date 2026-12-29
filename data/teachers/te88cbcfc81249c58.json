@@ -1,0 +1,121 @@
+{
+  "id": "te88cbcfc81249c58",
+  "name": "李卫海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "李卫海"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8437"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s958635262a6f4f9e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "decc01aea31c12a4277e3f3d11b1d19b3aee06a3dfedbdd9df3a969cee80152d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liweihai/zh_CN",
+        "faculty:8437"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李卫海"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李卫海 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0312/c25039a476262/page.htm"
+        }
+      ],
+      "id": "sb94234960a234ab7",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "e801062a16164738d50deb7bdc87f5b5d8285e9c454a5c28799335226bbb39c4",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0312/c25039a476262/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/index.htm",
+      "id": "s1b63f71239bc0c96",
+      "fetched_at": "2026-12-29T16:37:12.053Z",
+      "content_hash": "91f95ed0267754d897eab74896d8a84c2d2f30ea6b0a9dc5d01d5c442d15f0de",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李卫海"
+        ],
+        "education": [
+          "1998.9 -- 2003.6 中国科学技术大学 电磁场与微波技术 研究生(博士)毕业 博士",
+          "1994.9 -- 1998.6 中国科学技术大学 信息与通信工程 本科 学士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/zhym/238960/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/jxzy/238961/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/skxx/238962/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/jxcg/238963/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/zsxx/238965/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te88cbcfc81249c58"
+      ]
+    }
+  ]
+}

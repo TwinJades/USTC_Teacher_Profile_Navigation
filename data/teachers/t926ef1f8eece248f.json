@@ -1,0 +1,79 @@
+{
+  "id": "t926ef1f8eece248f",
+  "name": "殷炜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "殷炜"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24292"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3cbdf7b91f63fb16",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "27e0b17c6d8c1d757c4a40fefff70bbb50f274fc43994e7493eb231ddaff689f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinwei/zh_CN",
+        "faculty:24292"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinwei/zh_CN/index.htm",
+      "id": "sdef3495b1c690c72",
+      "fetched_at": "2026-12-29T16:29:03.058Z",
+      "content_hash": "03b83be81f7f26096508c5e0fd44e12f9b9587ba96df1d4efcaf5b655af8c09c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "殷炜"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 殷炜 博士后研究员 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "博士后研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yinwei/zh_CN/zdylm/921019/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yinwei/zh_CN/zdylm/921020/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yinwei/zh_CN/zdylm/921021/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t926ef1f8eece248f"
+      ]
+    }
+  ]
+}

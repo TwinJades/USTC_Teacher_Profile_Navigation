@@ -1,0 +1,164 @@
+{
+  "id": "tb800e7cc22de82a3",
+  "name": "刘立",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "刘立"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:20456"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3e373e8a744065df",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "d01b0c92d2028707affd7441eb58d3489ed9766c589d0e6e1092080a8934ab38",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuli12345/zh_CN",
+        "faculty:20456"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4792&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：马克思主义理论教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘立"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:20456"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/index.htm"
+        }
+      ],
+      "id": "s24c43e29deb00d62",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "d36bb5e0801510d9dd3781ed325fdabac6893ff55c0ebded9a74be5c71366e83",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuli12345/zh_CN",
+        "faculty:20456"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘立"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化（自然辩证法原理）"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘立 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597061/page.htm"
+        }
+      ],
+      "id": "s24d0b0b271ac277b",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "ff2a8d2068fdf7562eb88e20eb2eae7126231652b5d52a54a7556f7d2e469aa2",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597061/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/index.htm",
+      "id": "sb7dd0c8aaabfef50",
+      "fetched_at": "2026-12-29T16:42:36.811Z",
+      "content_hash": "24e91b956e83b235e0a3456c0ccf92e457c21cc77e7ec9eca895f18bbdcd8010",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘立"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/zhym/618417/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/jxzy/618418/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/skxx/618419/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/jxcg/618420/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/hjxx/618421/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuli12345/zh_CN/zsxx/618422/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb800e7cc22de82a3"
+      ]
+    }
+  ]
+}

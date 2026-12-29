@@ -1,0 +1,79 @@
+{
+  "id": "t63becfdf5f077ed9",
+  "name": "李若曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "李若曦"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22347"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liruoxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s040c3330ba8762d3",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "eb9bb214203da3b10248ab20326bd6cb4089efd31c5c54b532691a2521a0201f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liruoxi/zh_CN",
+        "faculty:22347"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liruoxi/zh_CN/index.htm",
+      "id": "s31bcfb351a436a0c",
+      "fetched_at": "2026-12-29T16:29:02.220Z",
+      "content_hash": "bb6e2a55d195c5559165c03192890bd9f390f2f77db8446fe9b943667a9ec99e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李若曦"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 李若曦 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/liruoxi/zh_CN/index.htm 特任副研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liruoxi/zh_CN/zdylm/936439/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liruoxi/zh_CN/zdylm/936440/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liruoxi/zh_CN/zdylm/936441/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t63becfdf5f077ed9"
+      ]
+    }
+  ]
+}

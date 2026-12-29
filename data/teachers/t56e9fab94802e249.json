@@ -1,0 +1,127 @@
+{
+  "id": "t56e9fab94802e249",
+  "name": "石景",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "石景"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2581"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf4b0541b5c711d24",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "d2ee366361e1a3ae9ee0fba4fcdfbc22c8722b70b801e59bc5217e12c4517f74",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shijing/zh_CN",
+        "faculty:2581"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石景"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "可再生清洁能源",
+          "有机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "shijing@ustc.edu.cn"
+        ],
+        "phones": [
+          "63607476"
+        ]
+      },
+      "id": "sb27106e897148460",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "3b947d0b714e9844b234c4a521b673a1b52dd7bc37b27b64445c579e5b5088c0",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:石景:shijing@ustc.edu.cn",
+        "email:shijing@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/index.htm",
+      "id": "sf84adb5eabbdc4d1",
+      "fetched_at": "2026-12-29T16:43:02.720Z",
+      "content_hash": "1b392ff13dedb632e9d91e8e4330182481f6b08c068aa57f6dd0a5d2827b4c88",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石景"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/zhym/51568/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/jxzy/51569/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/skxx/51570/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/jxcg/51571/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/hjxx/51572/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shijing/zh_CN/zsxx/51573/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t56e9fab94802e249"
+      ]
+    }
+  ]
+}

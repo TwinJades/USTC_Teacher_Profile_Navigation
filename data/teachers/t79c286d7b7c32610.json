@@ -1,0 +1,35 @@
+{
+  "id": "t79c286d7b7c32610",
+  "name": "贾玲玉",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "贾玲玉"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "lingyujia@ustc.edu.cn"
+        ]
+      },
+      "id": "s46938b0e08a648f0",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "2aae151198864b8d07e7e5562a79f7cecd8618ed7ea37fd5517456dc5473fed8",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:贾玲玉:lingyujia@ustc.edu.cn",
+        "email:lingyujia@ustc.edu.cn"
+      ]
+    }
+  ]
+}

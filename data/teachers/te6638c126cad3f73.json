@@ -1,0 +1,69 @@
+{
+  "id": "te6638c126cad3f73",
+  "name": "程临钊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "程临钊"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4070"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenglinzhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0278a569f6441408",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "0d1e46d63c28f2e6669f72ba8e9851e3960acbbcf227e38dbcc6a0ae305aee0d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenglinzhao/zh_CN",
+        "faculty:4070"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenglinzhao/zh_CN/index.htm",
+      "id": "sfe750276224c4a6d",
+      "fetched_at": "2026-12-29T16:39:11.145Z",
+      "content_hash": "e8b6bdd7d4611d02964e2ed0ba816b71ec0f7b167531f74d54e2747386d38a12",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程临钊"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "中国科学技术大学讲席教授 生命科学与医学部部长 美国霍普金斯大学医学院终身教授 1985年毕业于中国科学技术大学并获理学学士学位",
+          "1991年毕业于霍普金斯大学医学院",
+          "获分子生物与遗传学博士学位"
+        ],
+        "experience": [
+          "曾任美国霍普金斯大学医学院教授，血液科副主任..."
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te6638c126cad3f73"
+      ]
+    }
+  ]
+}

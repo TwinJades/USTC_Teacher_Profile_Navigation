@@ -1,0 +1,130 @@
+{
+  "id": "t586a883b081f82e5",
+  "name": "郑启龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "郑启龙"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4548"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s631115faa1fc4c34",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "067c3fb80d0c1098d5ed1805cb4dea6b9a4f24ab1590c6c93239ad4b5d85a668",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengqilong/zh_CN",
+        "faculty:4548"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郑启龙"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "魂芯DSP C编译器研制",
+          "深度学习平台与应用研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "qlzheng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郑启龙 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460153/page.htm"
+        }
+      ],
+      "id": "s7ec46ac6d143d1bd",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "fcbc41ec1c3f82c4b048901a02c53bb04fc18e911c0a4ffed9fa3e51c3dd32b2",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460153/page.htm",
+        "email:qlzheng@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/index.htm",
+      "id": "s471c1be96785abd1",
+      "fetched_at": "2026-12-29T16:38:46.248Z",
+      "content_hash": "ccf56f5dafffd68f420779b03f84ad5bb0856a3ac6d878cfec6ddfdcc5363f0b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑启龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/zhym/114512/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/jxzy/114513/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/skxx/114514/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/jxcg/114515/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/hjxx/114516/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengqilong/zh_CN/zsxx/114517/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t586a883b081f82e5"
+      ]
+    }
+  ]
+}

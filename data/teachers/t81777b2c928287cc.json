@@ -1,0 +1,58 @@
+{
+  "id": "t81777b2c928287cc",
+  "name": "陈健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "陈健"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:2803"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjian1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9113d5492562f705",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "37806e3082fccf48885faa10b4b6ef891b5b420e433da4312ee944e3292f2050",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjian1/zh_CN",
+        "faculty:2803"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjian1/zh_CN/index.htm",
+      "id": "s4fea50fadc40e8ac",
+      "fetched_at": "2026-12-29T16:42:09.919Z",
+      "content_hash": "a3861a82f15a7ef4ce37043a0b316ae6ccd1cee6f8fd273a3006b6d897dde57f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈健"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t81777b2c928287cc"
+      ]
+    }
+  ]
+}

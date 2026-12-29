@@ -1,0 +1,80 @@
+{
+  "id": "t4456af31dd66b38e",
+  "name": "鲁俊楠",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "鲁俊楠"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5222"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lujunnan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1c8123eaa73ce7af",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "84028c119da20c2fabed7a1ab8e33b9a742fbb53622f102dfffdc11a6952dcb6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lujunnan/zh_CN",
+        "faculty:5222"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lujunnan/zh_CN/index.htm",
+      "id": "s5c8269bfc2e6ac67",
+      "fetched_at": "2026-12-29T16:29:02.878Z",
+      "content_hash": "0352bc5efff564da5a624ef31d0ae82f601cd9cf6185cb4d95ec6bb55463b726",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "鲁俊楠"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 鲁俊楠 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/lujunnan/zh_CN/index.htm 特任副研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lujunnan/zh_CN/zdylm/999641/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lujunnan/zh_CN/zdylm/999642/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lujunnan/zh_CN/zdylm/999643/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4456af31dd66b38e"
+      ]
+    }
+  ]
+}

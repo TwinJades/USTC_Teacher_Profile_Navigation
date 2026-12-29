@@ -1,0 +1,135 @@
+{
+  "id": "taa80c92fe77a49a2",
+  "name": "黄章进",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "黄章进"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2157"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa396ac3d8949c5c3",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2b2f8dbb467e9ea2a6123508c8a26bb6e102e2b1768430396a5176035781810d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangzhangjin/zh_CN",
+        "faculty:2157"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄章进"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "计算机图形学",
+          "计算机辅助(几何)设计",
+          "GPU计算",
+          "计算机视觉"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "zhuang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄章进 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460118/page.htm"
+        }
+      ],
+      "id": "s8a176220c0d83c67",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "7fa4c0c56ee73420954457b253709ff1d0ac925b17d456ec8f4e64b4acec4bbe",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460118/page.htm",
+        "email:zhuang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/index.htm",
+      "id": "sbc1eb44fe538aeed",
+      "fetched_at": "2026-12-29T16:39:43.623Z",
+      "content_hash": "a9f287683f6d6fa01a97e9bb175c2e22725b04c829672a64a3cabce94d6d11fb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄章进"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/zhym/38000/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/jxzy/38001/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/skxx/38002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/jxcg/38003/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/hjxx/38004/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangzhangjin/zh_CN/zsxx/38005/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "taa80c92fe77a49a2"
+      ]
+    }
+  ]
+}

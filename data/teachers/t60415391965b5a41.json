@@ -1,0 +1,100 @@
+{
+  "id": "t60415391965b5a41",
+  "name": "潘必才",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "潘必才"
+        ],
+        "units": [
+          "物理系， 合肥微尺度",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4706"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3542abbb65530da0",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "d360898a9333e628fa0c039b4fc00a0a5522e997d5368c28e91174abe3f01c5a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panbicai/zh_CN",
+        "faculty:4706"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/index.htm",
+      "id": "s23d982d143558457",
+      "fetched_at": "2026-12-29T16:29:01.157Z",
+      "content_hash": "dc756c8a92e299fc4dde1db98254c37fc6d7426ad9afa6ab27b97678a0b0ed5b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘必才"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/zhym/119568/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/jxzy/119569/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/skxx/119570/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/jxcg/119571/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/zdylm/277371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/hjxx/119572/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/panbicai/zh_CN/zsxx/119573/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t60415391965b5a41"
+      ]
+    }
+  ]
+}

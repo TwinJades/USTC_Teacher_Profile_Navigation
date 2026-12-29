@@ -1,0 +1,84 @@
+{
+  "id": "tca54ef186f03f523",
+  "name": "李定",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "李定"
+        ],
+        "ids": [
+          "faculty:7562"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5ffcaf6bc080b09a",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "b409b5cce9d98df403655b1b622f264c716cc082b446b00c60c1ac34e90dbc56",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liding/zh_CN",
+        "faculty:7562"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liding/zh_CN/index.htm",
+      "id": "s1a119cc9395df48f",
+      "fetched_at": "2026-12-29T16:29:01.852Z",
+      "content_hash": "c11f68dd742c82ab25dd0fbec7bde3b4c243ea215b4a1b1d4ecda09d0e8c49ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李定"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/zhym/210960/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/jxzy/210961/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/skxx/210962/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/jxcg/210963/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/hjxx/210964/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liding/zh_CN/zsxx/210965/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tca54ef186f03f523"
+      ]
+    }
+  ]
+}

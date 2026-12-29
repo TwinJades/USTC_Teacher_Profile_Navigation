@@ -1,0 +1,81 @@
+{
+  "id": "tc73211859ce96927",
+  "name": "庄玮玮",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "庄玮玮"
+        ],
+        "units": [
+          "管理学院"
+        ],
+        "disciplines": [
+          "071400 统计学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜管理学院｜0714统计学｜071400 统计学"
+        ],
+        "ids": [
+          "dslx:2701"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（庄玮玮）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=2701"
+        }
+      ],
+      "id": "s5b0368e2688696c4",
+      "fetched_at": "2026-12-29T16:10:56.912Z",
+      "content_hash": "b65f2ea48fcf101ae10e8646cb7c286df69020deeac1a4e437bb6a3a5cbee2d1",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2701"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "庄玮玮"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "disciplines": [
+          "071400 统计学"
+        ],
+        "directions": [
+          "1、统计检验，半参数模型，Boostrap",
+          "2、随机比较，风险度量，Copula"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜204 科技商学院、管理学院｜071400 统计学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:2701"
+        ]
+      },
+      "id": "sa32ab62b02690386",
+      "fetched_at": "2026-12-29T16:10:56.994Z",
+      "content_hash": "62780a934764234f7e3f1d8ce2ffaf6a54ef4c2ef291975893228b0362ab238e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2701"
+      ]
+    }
+  ]
+}

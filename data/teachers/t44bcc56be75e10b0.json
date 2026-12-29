@@ -1,0 +1,96 @@
+{
+  "id": "t44bcc56be75e10b0",
+  "name": "徐奇智",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "徐奇智",
+          "Fred Xu"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4583"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s388478a77a4dd373",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "fe3d29e0a530052c09448e1c65f1824644614ffbe46a038cbb5b061344463424",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuqizhi/zh_CN",
+        "faculty:4583"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/index.htm",
+      "id": "sd753b78869a4973a",
+      "fetched_at": "2026-12-29T16:43:18.477Z",
+      "content_hash": "ad342dbf9c89c9a9bd9d72437f46dcfaacb720356d14ab5652e61dcac38680be",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐奇智",
+          "Fred Xu"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/zhym/115632/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/jxzy/115633/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/skxx/115634/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/jxcg/115635/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/hjxx/115636/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuqizhi/zh_CN/zsxx/115637/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t44bcc56be75e10b0"
+      ]
+    }
+  ]
+}

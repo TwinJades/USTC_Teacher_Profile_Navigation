@@ -1,0 +1,87 @@
+{
+  "id": "t26d3eb15e256a0a7",
+  "name": "韦琳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "韦琳"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3715"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weilin/zh_CN/index.htm"
+        }
+      ],
+      "id": "se6ba16c99a2f4761",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "73902197d0f7977a3835d62de710246d6408bde5776832eec53068ba68ff0042",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weilin/zh_CN",
+        "faculty:3715"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weilin/zh_CN/index.htm",
+      "id": "s4549041fd0156c1f",
+      "fetched_at": "2026-12-29T16:29:01.426Z",
+      "content_hash": "6c171278970079c04e36f61d849498e78c1e3627b4a865755aebeb88f11ebd75",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韦琳"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "directions": [
+          "广告学",
+          "公共关系学",
+          "传媒管理"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/weilin/zh_CN/zdylm/997050/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weilin/zh_CN/zdylm/997051/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weilin/zh_CN/zdylm/997052/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t26d3eb15e256a0a7"
+      ]
+    }
+  ]
+}

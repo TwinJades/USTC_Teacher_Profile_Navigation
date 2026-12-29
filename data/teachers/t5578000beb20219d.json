@@ -1,0 +1,102 @@
+{
+  "id": "t5578000beb20219d",
+  "name": "郭潇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "郭潇"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6882"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc7b77c6ad2a88f5a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "1e7adbc134073ea75e5e5ce4d67ab57c880fdcb260afe6d5aa133aee602c1f51",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoxiao/zh_CN",
+        "faculty:6882"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/index.htm",
+      "id": "s795f81a404cf68ad",
+      "fetched_at": "2026-12-29T16:37:41.581Z",
+      "content_hash": "2fc4acda8b9e76b77e61e864d00f8fbdd9b2aecf0ca6d4b65b5701103c418224",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭潇"
+        ],
+        "directions": [
+          "高维协方差矩阵估计",
+          "稳健估计与推断",
+          "高维统计推断"
+        ],
+        "offices": [
+          "Roorm 1014, School of Management"
+        ],
+        "education": [
+          "2015年6月获得统计博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/zhym/189200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/jxzy/189201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/skxx/189202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/jxcg/189203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/hjxx/189204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guoxiao/zh_CN/zsxx/189205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5578000beb20219d"
+      ]
+    }
+  ]
+}

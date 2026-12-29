@@ -1,0 +1,91 @@
+{
+  "id": "tb33a05d2fd0a2461",
+  "name": "周远远",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "周远远"
+        ],
+        "units": [
+          "信息科学实验中心",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5134"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s65e4d63f0a321dd1",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2c5565fb5dd6189f5959a18a6dbc7dcfb12f4853085394ac7fef845be162c4ca",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouyuanyuan/zh_CN",
+        "faculty:5134"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/index.htm",
+      "id": "s3374cc1275f1b73f",
+      "fetched_at": "2026-12-29T16:38:56.071Z",
+      "content_hash": "0a2795c111cd2984773e17147397c29adeab562fd4fb2cbf6e48f0e2370c9846",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周远远"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/zhym/133264/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/jxzy/133265/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/skxx/133266/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/jxcg/133267/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/hjxx/133268/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyuanyuan/zh_CN/zsxx/133269/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb33a05d2fd0a2461"
+      ]
+    }
+  ]
+}

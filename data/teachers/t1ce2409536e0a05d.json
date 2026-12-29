@@ -1,0 +1,40 @@
+{
+  "id": "t1ce2409536e0a05d",
+  "name": "任崇阳",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "任崇阳"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "rcy.math@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼609"
+        ]
+      },
+      "id": "s6f294f4ba1c2fb2f",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ce77c1cd1a2bf1bd339b8fd33887a83c6f16c96f80adeacfd27db89630b1f714",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:任崇阳:rcy.math@ustc.edu.cn",
+        "email:rcy.math@ustc.edu.cn"
+      ]
+    }
+  ]
+}

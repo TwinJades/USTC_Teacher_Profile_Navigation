@@ -1,0 +1,97 @@
+{
+  "id": "tdc859127aabd37ff",
+  "name": "何鸿宾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "何鸿宾"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:1973"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hehongbin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd1087ffb34ab423e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "219f2a965ee4bdac32035c83ed85063356c00c3a1ff5b0dd098ffbbf6cc5f553",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hehongbin/zh_CN",
+        "faculty:1973"
+      ]
+    },
+    {
+      "url": "https://jcyx.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "基础医学院 · 基础医学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "何鸿宾"
+        ],
+        "units": [
+          "基础医学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "何鸿宾 个人页面",
+          "url": "https://jcyx.ustc.edu.cn/2021/0826/c24424a520799/page.htm"
+        }
+      ],
+      "id": "sd11592845ed4474f",
+      "fetched_at": "2026-12-29T16:45:57.895Z",
+      "content_hash": "501d2c44f3451d827ae4abc1b7c289af774cb26e39947cee88637d04c9a03cb1",
+      "collector": "colleges",
+      "anchors": [
+        "jcyx.ustc.edu.cn/2021/0826/c24424a520799/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hehongbin/zh_CN/index.htm",
+      "id": "sdccd0d5b176f7067",
+      "fetched_at": "2026-12-29T16:35:35.309Z",
+      "content_hash": "b6709239aea2f21178532909c3a3a52f8fd716fef9dad09cf6417b2a6e9c90a6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何鸿宾"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdc859127aabd37ff"
+      ]
+    }
+  ]
+}

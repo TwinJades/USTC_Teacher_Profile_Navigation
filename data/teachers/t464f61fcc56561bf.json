@@ -1,0 +1,98 @@
+{
+  "id": "t464f61fcc56561bf",
+  "name": "吴超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "吴超"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1810"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5b886208832be55e",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "f203d4e49248b68450cae4028edaf09e038c30308e7df0941822cf2b33f9624d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuchao/zh_CN",
+        "faculty:1810"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuchao/zh_CN/index.htm",
+      "id": "s1f917e3a1839bcf1",
+      "fetched_at": "2026-12-29T16:28:59.864Z",
+      "content_hash": "fd87f30901a80e0cb93b36c4656a7fd66f1fcc0ce3c5844bd7717d8bd24edf00",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴超"
+        ],
+        "directions": [
+          "并行计算",
+          "超算应用优化"
+        ],
+        "emails": [
+          "wuchao15@ustc.edu.cn"
+        ],
+        "education": [
+          "2006.9-2011.6 中国科学技术大学 | 计算机软件与理论 | 博士 | 研究生(博士)毕业",
+          "2001.9-2006.6 中国科学技术大学 | 应用数学 | 学士 | 本科"
+        ],
+        "experience": [
+          "2017.7-至今 中国科学技术大学 | 网络信息中心 | 高级工程师",
+          "2016.5-2017.6 北京的卢深视科技有限公司",
+          "2011.7-2016.4 中国电子科技集团公司第38研究所 | 数字技术部 | 工程师/高级工程师"
+        ],
+        "recruitment": [
+          "课题组常年招收硕士研究生（学硕/专硕），欢迎咨询联系（邮件：wuchao15@ustc.edu.cn）"
+        ],
+        "groups": [
+          "处理器芯片全国重点实验室",
+          "图形计算与感知交互安徽省重点实验室",
+          "中科院稳定支持基础研究领域青年团队"
+        ],
+        "ids": [
+          "email:wuchao15@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuchao/zh_CN/hjxx/23129/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuchao/zh_CN/zsxx/23130/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t464f61fcc56561bf",
+        "email:wuchao15@ustc.edu.cn"
+      ]
+    }
+  ]
+}

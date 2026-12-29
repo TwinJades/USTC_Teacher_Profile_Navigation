@@ -1,0 +1,94 @@
+{
+  "id": "t6f28a68c1b12697c",
+  "name": "彭小宝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "彭小宝"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3586"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pengxiaobao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0e9dfbc17cef40b3",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "48d774b14f6266d320197ae877eefe8d77304d29b8eaad590148bc5bb5475f78",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pengxiaobao/zh_CN",
+        "faculty:3586"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "彭小宝"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "彭小宝 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0408/c29507a538245/page.htm"
+        }
+      ],
+      "id": "s0c6315e39e36bbd5",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "96539666a3c28f9e1688d504324031f3463504ab5912633d2391890c3e0fa479",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0408/c29507a538245/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pengxiaobao/zh_CN/index.htm",
+      "id": "sa3d289c47493bf90",
+      "fetched_at": "2026-12-29T16:39:11.355Z",
+      "content_hash": "1f837cc76c7d1891c3364634d0d3b7d9e50576b80e8aa8d3c8a144b111c6b7cc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "彭小宝"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6f28a68c1b12697c"
+      ]
+    }
+  ]
+}

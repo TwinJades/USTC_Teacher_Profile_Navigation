@@ -1,0 +1,86 @@
+{
+  "id": "t68fe8f32c871893e",
+  "name": "张洁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张洁"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22440"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/index.htm"
+        }
+      ],
+      "id": "s140ab0d1c5066639",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "330d078cbe6894a54c697f4eff90b4c539aac678c6635027de8d3feb74e2bce0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjie12345678/zh_CN",
+        "faculty:22440"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/index.htm",
+      "id": "sdbd50e7df5727a6b",
+      "fetched_at": "2026-12-29T16:40:59.660Z",
+      "content_hash": "e22fd4decb81d84c673a901c40685fe273285986a244ab7c2387c3ba71ad7cb2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张洁"
+        ],
+        "emails": [
+          "jiez111@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张洁 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/index.htm 特任副研究员 电子邮箱： 联系方式：jiez111@ustc.edu.cn 学位：博士",
+          "欢迎您的访问"
+        ],
+        "ids": [
+          "email:jiez111@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/zdylm/924269/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/zdylm/924270/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie12345678/zh_CN/zdylm/924271/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t68fe8f32c871893e",
+        "email:jiez111@ustc.edu.cn"
+      ]
+    }
+  ]
+}

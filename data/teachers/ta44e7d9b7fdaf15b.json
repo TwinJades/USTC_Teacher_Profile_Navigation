@@ -1,0 +1,154 @@
+{
+  "id": "ta44e7d9b7fdaf15b",
+  "name": "龚冰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "龚冰"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授级高级工程师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6469"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1476eb2b6776c171",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "62adbe48fd8caa0f3684ab78726376b42c5907742026537337fcbd936c643e28",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongbing/zh_CN",
+        "faculty:6469"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4916&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：地质学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "龚冰"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授级高级工程师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6469"
+        ],
+        "disciplines": [
+          "地质学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "seca029a112bb2734",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "1ba3e827291973646bf0de88a70946287bfead251e7e21f11e41ea4630e1e4c9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongbing/zh_CN",
+        "faculty:6469"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/index.htm",
+      "id": "sfdbf2558647c4915",
+      "fetched_at": "2026-12-29T16:29:01.961Z",
+      "content_hash": "9a9f88cb87fd9562db86726335368b77266903d79056ae2c53a66db1ce33daf1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "龚冰"
+        ],
+        "disciplines": [
+          "地质学"
+        ],
+        "directions": [
+          "同位素分析新方法和装备",
+          "稳定同位素地球化学"
+        ],
+        "offices": [
+          "地球和空间科学前沿研究中心801"
+        ],
+        "honors": [
+          "2014年获得中国科学院“关键技术人才”奖(全国20人入选)",
+          "2015年获得教育部“高等学校科研优秀成果奖(自然科学奖)一等奖” (第二获奖人)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/zhym/175984/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/jxzy/175985/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/skxx/175986/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/jxcg/175987/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/hjxx/175988/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gongbing/zh_CN/zsxx/175989/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "https://www.researchgate.net/profile/Bing-Gong-2",
+          "url": "https://www.researchgate.net/profile/Bing-Gong-2"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta44e7d9b7fdaf15b"
+      ]
+    }
+  ]
+}

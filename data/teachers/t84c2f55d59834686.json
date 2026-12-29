@@ -1,0 +1,139 @@
+{
+  "id": "t84c2f55d59834686",
+  "name": "渠承明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "渠承明"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:7421"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f0d51a12e9700a7",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "7b27caeb89d6ebdd0af901ae2733c947036ea12b2ef83fedae9e28e3802cd412",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/quchengming/zh_CN",
+        "faculty:7421"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "渠承明"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:7421"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc403295f98193802",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "d4d910974f90bb06524aca8d11668d4066be985c1abf3128fca9a9e28dbba961",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/quchengming/zh_CN",
+        "faculty:7421"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/index.htm",
+      "id": "s92bc3c0ba784879e",
+      "fetched_at": "2026-12-29T16:35:14.518Z",
+      "content_hash": "7601ef9b03bca2579ce0286c39d19ef11d5dd3db9e3e07faedd93e92b49d46fc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "渠承明"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "offices": [
+          "东区教学行政楼306"
+        ],
+        "education": [
+          "中国科学技术大学 > 等离子体物理 > 博士学位 > 博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/zhym/206448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/jxzy/206449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/skxx/206450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/jxcg/206451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/hjxx/206452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/quchengming/zh_CN/zsxx/206453/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t84c2f55d59834686"
+      ]
+    }
+  ]
+}

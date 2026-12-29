@@ -1,0 +1,81 @@
+{
+  "id": "tca3855481b4090a5",
+  "name": "苏杨",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "苏杨"
+        ],
+        "units": [
+          "紫金山天文台"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜紫金山天文台｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:5593"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（苏杨）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=5593"
+        }
+      ],
+      "id": "sc077aa358882cc4e",
+      "fetched_at": "2026-12-29T16:10:56.928Z",
+      "content_hash": "97a4179c044aac058268c84610d0bb929adf8ba5b5256b6c9190980eec029b81",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5593"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "苏杨"
+        ],
+        "units": [
+          "天文与空间科学学院（紫台）"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "directions": [
+          "1、太阳物理/太阳活动现象/太阳爆发",
+          "2、太阳高能物理/X射线探测、成像和研究/伽马射线成像和能谱探测"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜170 天文与空间科学学院（紫台）｜070401 天体物理｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:5593"
+        ]
+      },
+      "id": "sce00cc3a614728d3",
+      "fetched_at": "2026-12-29T16:10:56.969Z",
+      "content_hash": "acd1ffb761afe769d692ee18a0c2ec524cb82454f4a869c6e496991bcb7286a4",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5593"
+      ]
+    }
+  ]
+}

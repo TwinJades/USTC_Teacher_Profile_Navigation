@@ -1,0 +1,69 @@
+{
+  "id": "ta4c1dd608f9ff24b",
+  "name": "张曙光",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "张曙光"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5319"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangshuguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd4e66ec42ec13e86",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "a8e6b40c7fcea4c617c6d6d7490624334cfa4bdfed3d297afaee8be7fc8088f6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangshuguang/zh_CN",
+        "faculty:5319"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangshuguang/zh_CN/index.htm",
+      "id": "s1777dd211a5a6519",
+      "fetched_at": "2026-12-29T16:38:33.752Z",
+      "content_hash": "cae7e611b689163724432b86eb81f6c70d8a696c40ed8c626a76a44861c28d59",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张曙光"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "[期刊任职] High Frequency, 编委, 2019-2022"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta4c1dd608f9ff24b"
+      ]
+    }
+  ]
+}

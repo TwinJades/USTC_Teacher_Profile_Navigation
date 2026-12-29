@@ -1,0 +1,63 @@
+{
+  "id": "t20e3a42745da5215",
+  "name": "刘小巴",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "刘小巴"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9355"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuxiaoba/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0b361cf3c446dada",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "800dbc4ab244942142ce5547f31a54a005e720c299b31a0cdd7e61deb7e8366c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuxiaoba/zh_CN",
+        "faculty:9355"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuxiaoba/zh_CN/index.htm",
+      "id": "sdfb331c1ef05cc51",
+      "fetched_at": "2026-12-29T16:42:48.618Z",
+      "content_hash": "f12fa0d2835a049e225d067f8e0e7af4d7934f0c5439744cbba4f40b09543052",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘小巴"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t20e3a42745da5215"
+      ]
+    }
+  ]
+}

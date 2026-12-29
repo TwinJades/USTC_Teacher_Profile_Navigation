@@ -1,0 +1,106 @@
+{
+  "id": "tab8a374ff9a5e914",
+  "name": "郑建秋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "郑建秋"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6737"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf141cb6854dda458",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "73120b873ea8252bacddb6a23bf0ec5a3c17908e2a1ac63e3021539733fbe867",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengjianqiu/zh_CN",
+        "faculty:6737"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/index.htm",
+      "id": "sa7a97a250f286e96",
+      "fetched_at": "2026-12-29T16:29:03.029Z",
+      "content_hash": "04b37f80779a14a14df871f494dcb0d80466303d87007f39e23552fbc0631ea3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑建秋"
+        ],
+        "directions": [
+          "海气相互作用",
+          "北极放大效应及其影响"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2010年获中国科学技术大学博士学位"
+        ],
+        "experience": [
+          "现主要从事大气科学专业教学科研工作，曾获安徽省教坛新秀（2020）和王宽诚育才奖（2022）等奖项。"
+        ],
+        "honors": [
+          "曾获安徽省教坛新秀（2020）和王宽诚育才奖（2022）等奖项"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/zhym/184560/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/jxzy/184561/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/skxx/184562/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/jxcg/184563/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/hjxx/184564/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/zsxx/184565/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tab8a374ff9a5e914"
+      ]
+    }
+  ]
+}

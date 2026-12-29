@@ -1,0 +1,146 @@
+{
+  "id": "t37d04c00bf6bb37a",
+  "name": "林子敬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "林子敬"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8641"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/linzijing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s140e7c51e98bae0a",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "6efa8747883c7335ba14b5b5b688bab47ed991b759650621bee56e591f4ae9bd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/linzijing/zh_CN",
+        "faculty:8641"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "林子敬"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 电子结构理论与计算02 燃料电池理论与模拟"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "zjlin@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63606345"
+        ]
+      },
+      "id": "sa52493e927440789",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "77b5e5a3c2bd8c616cdd5e734c8e32839b72245c095ab0fda0d13b7df26d4350",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:林子敬:zjlin@ustc.edu.cn",
+        "email:zjlin@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "林子敬"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "zjlin@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606345"
+        ]
+      },
+      "id": "s0f791cc97a5ee102",
+      "fetched_at": "2026-12-29T16:45:52.985Z",
+      "content_hash": "674168ebbe35244427db1ecc0cdf07906e7e19619d22d544659c14e2fe2b599a",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:林子敬:zjlin@ustc.edu.cn",
+        "email:zjlin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/linzijing/zh_CN/index.htm",
+      "id": "s8eeb320e941ef18c",
+      "fetched_at": "2026-12-29T16:29:00.039Z",
+      "content_hash": "d0cb19fdb269bd2c59d658c04ea7e8bc03af2054095c0117faf0afda946d1e2c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "林子敬"
+        ],
+        "recruitment": [
+          "登录 林子敬 教授 电子邮箱： 联系方式：63606345 学位：博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/linzijing/zh_CN/zdylm/1045409/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/linzijing/zh_CN/zdylm/1045410/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/linzijing/zh_CN/zdylm/1045411/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t37d04c00bf6bb37a"
+      ]
+    }
+  ]
+}

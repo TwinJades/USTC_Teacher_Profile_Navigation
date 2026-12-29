@@ -1,0 +1,66 @@
+{
+  "id": "tc005b1f78ced9892",
+  "name": "李亚光",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "李亚光"
+        ],
+        "units": [
+          "科技商学院",
+          "先进技术研究院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2878"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyaguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s828a8f37c1c3ed82",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2b993bb5f1c0de1097b83a9c53fc98b5ad75254f181db6760f60d4413e940182",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyaguang/zh_CN",
+        "faculty:2878"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyaguang/zh_CN/index.htm",
+      "id": "scb4ec1b7472bac7d",
+      "fetched_at": "2026-12-29T16:29:02.208Z",
+      "content_hash": "6b04124ff36a90acd046f0cf32093a3f3a3d8f81eebad5a5c85c8051c6d94f1e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李亚光"
+        ],
+        "units": [
+          "先进技术研究院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc005b1f78ced9892"
+      ]
+    }
+  ]
+}

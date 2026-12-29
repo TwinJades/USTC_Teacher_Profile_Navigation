@@ -1,0 +1,118 @@
+{
+  "id": "t555dca35282d45a8",
+  "name": "叶邦角",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "叶邦角"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7345"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7b6a7f1f5cf3df88",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "48834e6becbe82a5bbaca578f22bb98d47fd78f4f55093d03a3cbfaa0e647051",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yebangjiao/zh_CN",
+        "faculty:7345"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/index.htm",
+      "id": "s42398d178b6b71d6",
+      "fetched_at": "2026-12-29T16:29:02.584Z",
+      "content_hash": "57b9d2c8a73ff7fda99b5ff03b6b35e38d2f40f2f834d2b4505a051d8fcb7770",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "叶邦角"
+        ],
+        "directions": [
+          "核与粒子探测技术",
+          "正电子物理及其应用",
+          "Muon子物理及其应用",
+          "新型核探测技术及其应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 1993年获中国科学技术大学理学博士学位",
+          "1993年获中国科学技术大学理学博士学位"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 1999年-2000年担任东京大学客座教授",
+          "2021.9 -- 2021.9 1996年-1997年在日本原子力研究所做访问学者",
+          "2021.9 -- 2021.9 1993年获中国科学技术大学理学博士学位，并获郭沫若奖学金。此后， 留校任教。现为中国科学技术大学物理学院教授，博士生导师，兼物理学院党委书记，副院长",
+          "1993至今为中国科学技术大学物理学院教授"
+        ],
+        "honors": [
+          "并获郭沫若奖学金",
+          "2015年获宝钢优秀教师特等奖提名奖"
+        ],
+        "birth_year": 1962
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/zhym/204016/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/jxzy/204017/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/skxx/204018/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/jxcg/204019/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/hjxx/204020/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yebangjiao/zh_CN/zsxx/204021/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t555dca35282d45a8"
+      ]
+    }
+  ]
+}

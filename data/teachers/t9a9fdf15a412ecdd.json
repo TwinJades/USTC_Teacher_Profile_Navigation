@@ -1,0 +1,100 @@
+{
+  "id": "t9a9fdf15a412ecdd",
+  "name": "郭振",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "郭振"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8542"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guozhen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc1285ec7d42fbb14",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "08b5dfcfebd31c86c203a44048e4bb72456ad1937a81bb0702d550c478495f46",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guozhen/zh_CN",
+        "faculty:8542"
+      ]
+    },
+    {
+      "url": "https://biomed.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "生命科学与医学部 · 生命科学与医学部",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郭振"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郭振 个人页面",
+          "url": "http://biomed.ustc.edu.cn/2010/0630/c41923a735568/page.htm"
+        }
+      ],
+      "id": "s1888f7c169c7c897",
+      "fetched_at": "2026-12-29T16:45:56.909Z",
+      "content_hash": "d05056fdc698eac9fb16b8dc6ab5f1805a331d6d645c236a3405567410787228",
+      "collector": "colleges",
+      "anchors": [
+        "biomed.ustc.edu.cn/2010/0630/c41923a735568/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guozhen/zh_CN/index.htm",
+      "id": "s6abe0e724e0eb86c",
+      "fetched_at": "2026-12-29T16:41:47.218Z",
+      "content_hash": "79c27fe7bc8bf45819b767c45c4f514f7810d645e1c3a768703fd9fb2e035910",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭振"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "细胞极性和可塑性",
+          "细胞迁移",
+          "胞吞和胞吐"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9a9fdf15a412ecdd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "tcdd9e36b79b6fcf8",
+  "name": "张燕翔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张燕翔"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7914"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyanxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2d9d928cbdc9117d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e5688b7ebcbef158912c70c9e4b5f05cbe353f7be0c7b2a1a2b2efa02710de2b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyanxiang/zh_CN",
+        "faculty:7914"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张燕翔"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张燕翔 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511039/page.htm"
+        }
+      ],
+      "id": "s8272beaa11ae5ff1",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "e3cb5e08b684e724992d3b5e6b9696603b11ddf596d82a33d68ba902a522f671",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511039/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyanxiang/zh_CN/index.htm",
+      "id": "sb459ae46fc7846d0",
+      "fetched_at": "2026-12-29T16:34:32.812Z",
+      "content_hash": "20d03822ee9ebeaaa2ded7a634441616f6c866412bef747b55ddaa07d194c1cd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张燕翔"
+        ],
+        "directions": [
+          "AR/VR/HCI技术的创新设计，及相关技术与教育、传播、出版、文化、艺术等领域的交叉融合"
+        ],
+        "education": [
+          "2015中国科学技术大学哲学博士",
+          "2005中国科学技术大学传播学硕士",
+          "1998年 毕业于中国科大应用化学系"
+        ],
+        "experience": [
+          "2014-2015佐治亚理工学院增强现实实验室访学",
+          "1998年 毕业于中国科大应用化学系，留校工作于中国科大现代教育技术中心",
+          "2007年 进入中国科大科技传播与科技政策系工作"
+        ],
+        "honors": [
+          "著作《当代科技艺术》获国家级奖励1项",
+          "省部级奖励6项",
+          "并且其出版及获奖比“科技艺术”成为国家本科专业早15年",
+          "科技艺术创作获由李政道与吴冠中联合发起的“清华大学吴冠中艺术与科学创新奖”等重要奖励",
+          "获科技部、国家老龄委、中国科协主办的国家级奖励5项",
+          "获安徽省社科奖二等奖、安徽省艺术奖、安徽省科技进步奖等省政府奖项3项",
+          "厅级奖励十多项",
+          "获安徽省教学成果一等奖3项、中科院教学成果二等奖1项",
+          "艺术作品多次国内外获奖",
+          "指导学生学科竞赛获全国一等奖7项二等奖8项三等奖9项",
+          "省级特等奖2项一等奖22项"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "2014-2015佐治亚理工学院增强现实实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanxiang/zh_CN/zdylm/1016339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanxiang/zh_CN/zdylm/1016340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanxiang/zh_CN/zdylm/1016341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcdd9e36b79b6fcf8"
+      ]
+    }
+  ]
+}

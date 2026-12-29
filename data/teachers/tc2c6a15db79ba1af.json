@@ -1,0 +1,108 @@
+{
+  "id": "tc2c6a15db79ba1af",
+  "name": "窦盛凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "窦盛凯"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "助教"
+        ],
+        "ids": [
+          "faculty:24147"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/doushengkai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5d80ab50d96a91a9",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "3444d3e5eaafdf05789f49f8f289be8b4de1452607ac29ac8f7919a5bfe246f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/doushengkai/zh_CN",
+        "faculty:24147"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list2.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "窦盛凯"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "窦盛凯 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2023/0904/c1451a611127/page.htm"
+        }
+      ],
+      "id": "sce23c36ca69bbb96",
+      "fetched_at": "2026-12-29T16:45:58.122Z",
+      "content_hash": "4ea93f034013196775548d05924f55259dcadbb1e171378f731e3470188f20c1",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2023/0904/c1451a611127/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/doushengkai/zh_CN/index.htm",
+      "id": "s6c9cb42876e01000",
+      "fetched_at": "2026-12-29T16:36:26.777Z",
+      "content_hash": "ae52766e4dead834bf1ffb1206bb6a1fdb6f906362efecd59eaa05b7e961c63c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "窦盛凯"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 窦盛凯 ( 助教 ) 的个人主页 http://faculty.ustc.edu.cn/doushengkai/zh_CN/index.htm 助教 电子邮箱： 学位：硕士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/doushengkai/zh_CN/zdylm/940809/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/doushengkai/zh_CN/zdylm/940810/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/doushengkai/zh_CN/zdylm/940811/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc2c6a15db79ba1af"
+      ]
+    }
+  ]
+}

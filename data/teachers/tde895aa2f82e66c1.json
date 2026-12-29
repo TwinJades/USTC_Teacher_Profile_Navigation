@@ -1,0 +1,120 @@
+{
+  "id": "tde895aa2f82e66c1",
+  "name": "邱家豪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "邱家豪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:24179"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiujiahao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s531a2436bae086e6",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "af6cad368925ccd738af5dfe4e8d1fa3e3d2d9c835a4495383f478a8d5cd1844",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiujiahao/zh_CN",
+        "faculty:24179"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邱家豪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "动力系统"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "qiujh@ustc.edu.cn"
+        ],
+        "offices": [
+          "1412"
+        ]
+      },
+      "id": "s2e31f0981cbbf74c",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ffec137bd62b28851825075ec42dfd653cd0dd4817d0e1b649785736c5b58efd",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:邱家豪:qiujh@ustc.edu.cn",
+        "email:qiujh@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiujiahao/zh_CN/index.htm",
+      "id": "s73e520b3782a2521",
+      "fetched_at": "2026-12-29T16:40:56.310Z",
+      "content_hash": "f4354ea7a13da5704749c586aac43e26bf2cba1e4b6e5dcd13c03cd0217bf846",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邱家豪"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 邱家豪 特任副研究员 博士生导师 硕士生导师 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/qiujiahao/zh_CN/zdylm/923819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qiujiahao/zh_CN/zdylm/923820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qiujiahao/zh_CN/zdylm/923821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tde895aa2f82e66c1"
+      ]
+    }
+  ]
+}

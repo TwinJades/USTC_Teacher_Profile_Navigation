@@ -1,0 +1,92 @@
+{
+  "id": "t78360c7f787cee4c",
+  "name": "樊亦鸣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "樊亦鸣"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "ids": [
+          "faculty:8473"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7e455cb7c3a86f33",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "01f07c2b4974c5d3f645f1948f5c470b3590f916d5e3f93978f3f22c0d4807c0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanyiming/zh_CN",
+        "faculty:8473"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/index.htm",
+      "id": "s2ba219a030160785",
+      "fetched_at": "2026-12-29T16:37:00.813Z",
+      "content_hash": "4b2e5198235a0a46e84ce2aaceb130ca5b6adc602fc8c779c476df262b5e720b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "樊亦鸣"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/zhym/240112/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/jxzy/240113/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/skxx/240114/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/jxcg/240115/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/hjxx/240116/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fanyiming/zh_CN/zsxx/240117/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t78360c7f787cee4c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "t83bffaafc4dcb359",
+  "name": "周双勇/Shuang-Yong Zhou",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "周双勇/Shuang-Yong Zhou",
+          "Shuang-Yong Zhou"
+        ],
+        "units": [
+          "近代物理系",
+          "彭桓武高",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6085"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhousy/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c6e9417015a172e",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "1837e8dfd807cf8bc6c8b191831c191a6716d1f3cfedb78b95d0eee43403c347",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhousy/zh_CN",
+        "faculty:6085"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "周双勇/Shuang-Yong Zhou",
+          "Shuang-Yong Zhou"
+        ],
+        "units": [
+          "近代物理系",
+          "彭桓武高",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6085"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhousy/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1d5b02f37df773b0",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "4c9da60320607edde678e251b037573ccf1e3c4e043f66b5124cb806e8d61920",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhousy/zh_CN",
+        "faculty:6085"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhousy/zh_CN/index.htm",
+      "id": "s5aad34287166ba18",
+      "fetched_at": "2026-12-29T16:29:00.094Z",
+      "content_hash": "7a99385efde3626408b6e134975891df8c3a565318401d01176444b5aeea3dd0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周双勇/Shuang-Yong Zhou"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "东校区物质楼C座1101室 （彭桓武高能基础理论研究中心）"
+        ],
+        "honors": [
+          "2017 年入选国家创新人才青年项目",
+          "入选斯坦福大学和爱思唯尔发布的全球前 2% 顶尖科学家榜单",
+          "Postdoctoral Research Fellow"
+        ],
+        "groups": [
+          "桓武高能基础理论研究中心了解中科大高能理论物理研究组"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t83bffaafc4dcb359"
+      ]
+    }
+  ]
+}

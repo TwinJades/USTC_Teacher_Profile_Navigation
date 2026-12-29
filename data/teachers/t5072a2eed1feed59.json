@@ -1,0 +1,111 @@
+{
+  "id": "t5072a2eed1feed59",
+  "name": "孙霞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "孙霞"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8383"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunxia/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a7ee4aebeaff712",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "9b63d13a59a7812b3cb202572851af6cd21d627581a58ac21d8eee241d035cb9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunxia/zh_CN",
+        "faculty:8383"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙霞"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "sunx@ustc.edu.cn"
+        ],
+        "phones": [
+          "63602490"
+        ]
+      },
+      "id": "s15e766314a66eda2",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "d87fdc0e5e90ab36b5316cdbffde4623787d21e6618083891d0d9647771ab235",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:孙霞:sunx@ustc.edu.cn",
+        "email:sunx@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunxia/zh_CN/index.htm",
+      "id": "s72e4501fd0e079f0",
+      "fetched_at": "2026-12-29T16:37:10.529Z",
+      "content_hash": "f3d63e36693efc3330996d3837f62c2cbf5367baa40311eb33f005f05c7a2d64",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙霞"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 孙霞 副教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sunxia/zh_CN/zdylm/993321/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunxia/zh_CN/zdylm/993322/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunxia/zh_CN/zdylm/993323/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5072a2eed1feed59"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "tb5fa29036f3c1403",
+  "name": "宫宁强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "宫宁强"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:25555"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3b6a179595ee37c1",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "86ad6a4a0ecb64f2be624fe866af09501eb5c1a30dcfbcc97d4b0b75be5ec9f6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongningqiang/zh_CN",
+        "faculty:25555"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "宫宁强"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:25555"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s72e2e19c4910c5f7",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "ec479b63876a148b860805930ba6702faa0f2f2b7f78c0f417a1d0f5a2be268c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongningqiang/zh_CN",
+        "faculty:25555"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/index.htm",
+      "id": "s0d29f6047ced9d7d",
+      "fetched_at": "2026-12-29T16:29:00.603Z",
+      "content_hash": "75a0fbdde8ebc1430fba4e98d6cc37cc0452334b52ba230bef19fa231857e24e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宫宁强"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "Biomaterials for cancer immunotherapy",
+          "Delivery platforms for gene therapy",
+          "Overcoming biological barriers for improved tumor delivery"
+        ],
+        "emails": [
+          "gongn@ustc.edu"
+        ],
+        "education": [
+          "2010.9 -- 2014.7 首都医科大学 本科 学士",
+          "2014.9 -- 2019.7 清华大学 博士研究生毕业 博士学位"
+        ],
+        "experience": [
+          "2019.9 -- 2022.11 University of Pennsylvania Department of Bioengineering Postdoc"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/zhym/772194/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/jxzy/772195/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/skxx/772196/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/jxcg/772197/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/hjxx/772198/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gongningqiang/zh_CN/zsxx/772199/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb5fa29036f3c1403"
+      ]
+    }
+  ]
+}

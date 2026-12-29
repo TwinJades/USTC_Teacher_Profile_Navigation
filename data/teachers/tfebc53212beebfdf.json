@@ -1,0 +1,76 @@
+{
+  "id": "tfebc53212beebfdf",
+  "name": "徐伟宏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "徐伟宏"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:19274"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuweihong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a143c1af34e1b02",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "01df56df87eb0314d2c749066daedbb5ff6425722d6d575d8e436e9a0a61010e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuweihong/zh_CN",
+        "faculty:19274"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuweihong/zh_CN/index.htm",
+      "id": "sa96e8150e3a44c62",
+      "fetched_at": "2026-12-29T16:34:28.816Z",
+      "content_hash": "5ecc649c2222b45e1bd53f1ac7ac4b81a1b0d36e2e6347d599aa573caa073dc1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐伟宏"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 徐伟宏 的个人主页 http://faculty.ustc.edu.cn/xuweihong/zh_CN/index.htm 电子邮箱：",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuweihong/zh_CN/zdylm/932459/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuweihong/zh_CN/zdylm/932460/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuweihong/zh_CN/zdylm/932461/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfebc53212beebfdf"
+      ]
+    }
+  ]
+}

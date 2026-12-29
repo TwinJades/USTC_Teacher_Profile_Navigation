@@ -1,0 +1,123 @@
+{
+  "id": "t89b2511c0686fec5",
+  "name": "阮可青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "阮可青"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6170"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdbef7ce5e98a9652",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "a228d34d757e99fa77d45aa8cfb16e6456ab612120cfe0adfc1fb46d6b11bea5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ruankeqing/zh_CN",
+        "faculty:6170"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "阮可青"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "kqruan@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600652"
+        ]
+      },
+      "id": "s6efe2a2cea582bb5",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "058e6a011f4b0847b9525660eb29e55947368389e4f956c3aac6857412ab0617",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:阮可青:kqruan@ustc.edu.cn",
+        "email:kqruan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/index.htm",
+      "id": "sdaef0ba6e00006fc",
+      "fetched_at": "2026-12-29T16:38:33.308Z",
+      "content_hash": "029bd5d0f4210d947d62d3a748da0b5885383b384c27c7842d4fcef1a557a4c7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "阮可青"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/zhym/166416/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/jxzy/166417/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/skxx/166418/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/jxcg/166419/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/hjxx/166420/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ruankeqing/zh_CN/zsxx/166421/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t89b2511c0686fec5"
+      ]
+    }
+  ]
+}

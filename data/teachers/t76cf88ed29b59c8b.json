@@ -1,0 +1,93 @@
+{
+  "id": "t76cf88ed29b59c8b",
+  "name": "陶安泰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "陶安泰"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4024"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/taoantai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf4a22e95a4e86fde",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "52bbe3321dd01df70fc0b9655f5b1b37377093c13178033f34a330ceab62e096",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/taoantai/zh_CN",
+        "faculty:4024"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陶安泰"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "taoantai@ustc.edu.cn"
+        ]
+      },
+      "id": "s8abdcfdcf693d9a0",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "2fd2b80403261ef8b589947b7e1aa5b27a445c38f388b05d7cdbd99270266336",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:陶安泰:taoantai@ustc.edu.cn",
+        "email:taoantai@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/taoantai/zh_CN/index.htm",
+      "id": "s4de8399799368b3a",
+      "fetched_at": "2026-12-29T16:35:31.666Z",
+      "content_hash": "fe6b0e8d5769f10a9a1abfce86b19277c7373be9a9520d617f6758b3a99751f1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陶安泰"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t76cf88ed29b59c8b"
+      ]
+    }
+  ]
+}

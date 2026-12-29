@@ -1,0 +1,90 @@
+{
+  "id": "te5d6db4da4ed3461",
+  "name": "孙凝晖",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/ys_23622/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 院士",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙凝晖"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "并行处理体系结构",
+          "分布式操作系统",
+          "性能评价及文件系统"
+        ],
+        "titles": [
+          "院士"
+        ],
+        "emails": [
+          "snh@ict.ac.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "孙凝晖 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0115/c23622a468090/page.htm"
+        }
+      ],
+      "id": "sb61b5109cb4644da",
+      "fetched_at": "2026-12-29T16:45:54.921Z",
+      "content_hash": "6d0c9194cdadf1878b3c8a055c4be36d8d86873ac7ffe02cafce347bec1277f0",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0115/c23622a468090/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2021/0115/c23622a468090/page.htm",
+      "title": "孙凝晖 · 学院主页",
+      "id": "sc7d4a4fc2d01bae1",
+      "fetched_at": "2026-12-29T17:13:49.419Z",
+      "content_hash": "870f98ae95fe8aba711fca8ef9c1a564efc58ed3679167942dc94f696598a392",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙凝晖"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "并行处理体系结构",
+          "分布式操作系统",
+          "性能评价及文件系统"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "emails": [
+          "snh@ict.ac.cn",
+          "snh@ncic.ac.cn"
+        ],
+        "experience": [
+          "任中国科学院计算技术研究所学术所长、计算机体系结构国家重点实验室主任，曾任国家智能计算机研究开发中心主任、中国计算机学会副理事长。"
+        ],
+        "honors": [
+          "先后获国家科技进步一等奖1项、二等奖4项",
+          "中科院杰出科技成就奖",
+          "获“中国青年科技奖”和“中国十大杰出青年”荣誉称号"
+        ],
+        "groups": [
+          "计算机体系结构国家重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te5d6db4da4ed3461"
+      ]
+    }
+  ]
+}

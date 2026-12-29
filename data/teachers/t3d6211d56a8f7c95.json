@@ -1,0 +1,63 @@
+{
+  "id": "t3d6211d56a8f7c95",
+  "name": "高峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "高峰"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4009"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7de45c2bab18ab03",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "eac400e6d2f165e4190b03cce8f23f8090eeab5874e812fd17c71984121b00ab",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaofeng1/zh_CN",
+        "faculty:4009"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/index.htm",
+      "id": "sb754107a937666ef",
+      "fetched_at": "2026-12-29T16:35:31.321Z",
+      "content_hash": "2cbd31e912db807a526072c0104c6c8764e1dc76838abd795a9edb5845f1dff9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高峰"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3d6211d56a8f7c95"
+      ]
+    }
+  ]
+}

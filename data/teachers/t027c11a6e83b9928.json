@@ -1,0 +1,210 @@
+{
+  "id": "t027c11a6e83b9928",
+  "name": "许小卫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "许小卫"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7955"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf0fd00d2b7e396a2",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "0fbe6a186116485d3ca5c31a7ff2f61c19f59f5a320d49ab805d5a776d426861",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaowei/zh_CN",
+        "faculty:7955"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "许小卫"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:100774"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（许小卫）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=100774"
+        }
+      ],
+      "id": "sbe877c725cbc7f8b",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "ecacde0da247437fb2be67ebb6b8f1646707b2219c1d1d50c9a0555b57c65c63",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100774"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "许小卫"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、微分几何",
+          "2、几何分析"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:100774"
+        ]
+      },
+      "id": "sa77c7926bd69b6d0",
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "content_hash": "56de3c5a57f756b3da524ebe7edbea25cf20c4b8549a6ac482d5f9c7dbca344f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100774"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许小卫"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xwxu09@ustc.edu.cn"
+        ],
+        "offices": [
+          "1325"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "许小卫 教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sacd5a8d91cb92b2e",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "82d2de44e2599133dbe3d3546b544ae82a760511d9b5f19e79700272e6d3673b",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaowei/zh_CN",
+        "email:xwxu09@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/index.htm",
+      "id": "sab811ac024fc685c",
+      "fetched_at": "2026-12-29T16:35:54.619Z",
+      "content_hash": "4748771d508dd22f961ee2a2ef6eacf331be3394cb3b0f492b58fe71633f3ba6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许小卫"
+        ],
+        "directions": [
+          "数学物理"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/zhym/223536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/jxzy/223537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/skxx/223538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/jxcg/223539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/hjxx/223540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/zsxx/223541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t027c11a6e83b9928"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "tf5a479995aa99795",
+  "name": "孙哲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:21864"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/index.htm"
+        }
+      ],
+      "id": "scbd972dc25b7b810",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "63be02cfc5fa21ebb758550826030395baf6b2b6ed01e472d59992d7033edc33",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunzhe1/zh_CN",
+        "faculty:21864"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:21864"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3c9bdebaffddd718",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "aa86f8609228a0ab0c2842010d7c092e2771b34226da14d1d4e6e084e0b638f1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunzhe1/zh_CN",
+        "faculty:21864"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:6569479"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（孙哲）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6569479"
+        }
+      ],
+      "id": "s5a8a4a3d490f114a",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "ea2fca40c7aa2f3f1f6801e01ac69aec1862cce6e1b35775a984b715c24cd53a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569479"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、高阶Teichmuller理论",
+          "2、量子拓扑"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6569479"
+        ]
+      },
+      "id": "s17eb83f43a02d166",
+      "fetched_at": "2026-12-29T16:10:56.970Z",
+      "content_hash": "c531380f1f6dc99deb886b8084623efb7a718b2c5f346dfdc244ae6c9e361c6e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569479"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "几何拓扑"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "sunz@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼513"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "孙哲 教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6ecab3ed359aa1c4",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "d55959f6178c78659edc96080555a149af715b5524f0c6251954137b5b954cb0",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunzhe1/zh_CN",
+        "email:sunz@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/index.htm",
+      "id": "sae2b84e16e9cd40f",
+      "fetched_at": "2026-12-29T16:29:00.708Z",
+      "content_hash": "e0d40f61ba33178d8048aa2097abb66cbc5ebfcb083d9d324e8e8957eda7f90f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙哲"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [
+          "Teichmüller理论及相关"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2010/10——2014/9 巴黎第十一大学 > 基础数学 > 理学博士学位 > 博士研究生毕业",
+          "2008/9——2010/6 巴黎第十一大学 > 基础数学 > 理学硕士学位 > 硕士研究生毕业",
+          "2004/9——2008/6 武汉大学 > 基础数学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2022/8——至今 中国科学技术大学 > 数学科学学院 >> 特任教授 > 在职",
+          "2020/9——2022/8 IHES > > 博士后研究员",
+          "2018/9——2020/8 卢森堡大学 > 数学系 >> 博士后研究员",
+          "2015/9——2018/8 清华大学 > 丘成桐数学科学中心 >> 博士后研究员",
+          "2014/10——2015/8 马克斯普朗克伯恩数学研究所 > > 博士后研究员"
+        ],
+        "honors": [
+          "入选国家海外高层次人才青年项目（2021年）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/zhym/661150/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/jxzy/661151/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/skxx/661152/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/jxcg/661153/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://sites.google.com/site/zhesunmath"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf5a479995aa99795"
+      ]
+    }
+  ]
+}

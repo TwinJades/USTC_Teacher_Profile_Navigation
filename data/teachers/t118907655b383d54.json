@@ -1,0 +1,41 @@
+{
+  "id": "t118907655b383d54",
+  "name": "任杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "任杰",
+          "Jie Ren"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:20603"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jieren/en/index.htm"
+        }
+      ],
+      "id": "s232f5f2c1c9c1529",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "358a177393f8186ef94ee591260d7237fecb577f39b9754bf74b2b4600045116",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jieren/zh_CN",
+        "faculty:20603"
+      ]
+    }
+  ]
+}

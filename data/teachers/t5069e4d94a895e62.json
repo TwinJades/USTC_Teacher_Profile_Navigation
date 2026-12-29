@@ -1,0 +1,140 @@
+{
+  "id": "t5069e4d94a895e62",
+  "name": "姚雪彪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "姚雪彪"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7744"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3c204841b49e19b2",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "d2abce5430b1fe5695346edc153c5d9b6acaba290d01448eee512f64c7022c9a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yaoxuebiao/zh_CN",
+        "faculty:7744"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "姚雪彪"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7744"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s86c5e992a298dd43",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "3695536159c3b36a43b5f80d2afe50833ae973bd06a3eb420c43ad351c4c948a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yaoxuebiao/zh_CN",
+        "faculty:7744"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/index.htm",
+      "id": "s0ee5c26e8e5ee1b9",
+      "fetched_at": "2026-12-29T16:29:00.905Z",
+      "content_hash": "082019b4359d4f6aa348fd5b48f8903a4a0abc709ae105dd84c16a6a64eed2f1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姚雪彪"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学西区生物楼545"
+        ],
+        "recruitment": [
+          "登录 姚雪彪 教授 博士生导师 硕士生导师 电子邮箱： 学历：研究生(博士后) 办公地点：中国科学技术大学西区生物楼545 联系方式：0551-63607141 学位：博士 主要任职：无膜细胞器与细胞动力学教育部重点实验室主任 其他任职：合肥微尺度物质科学国家研究中心分子与细胞生物物理研究部主任 毕业院校：UC Berkeley 学科：生物学",
+          "学历：研究生(博士后)"
+        ],
+        "groups": [
+          "无膜细胞器与细胞动力学教育部重点实验室",
+          "2000年创建细胞动力学实验室",
+          "2019年发展成教育部重点实验室",
+          "成为独立实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/zdylm/1042521/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/zdylm/1042522/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yaoxuebiao/zh_CN/zdylm/1042523/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5069e4d94a895e62"
+      ]
+    }
+  ]
+}

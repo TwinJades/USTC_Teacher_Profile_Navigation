@@ -1,0 +1,104 @@
+{
+  "id": "tbc879c3ffba36119",
+  "name": "苟清龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "苟清龙"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3711"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7c80f1731a04874c",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "12726f7ef51b753910084a1573416dd9493502077adcdb91d3ad6701fe952351",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gouqinglong/zh_CN",
+        "faculty:3711"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/index.htm",
+      "id": "s1b17ed140dca736b",
+      "fetched_at": "2026-12-29T16:39:32.980Z",
+      "content_hash": "cc0020b6fa3e4ea665c6ec9f798520a9083790b8723041b5a3107a43fe7e00c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苟清龙"
+        ],
+        "directions": [
+          "运营管理与市场营销、信息系统等领域的交叉研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "分别于2000年，2007年获中国科学技术大学经济学学士和管理学博士",
+          "于2013年9至2014年8月期间访问The University of Texas at Dallas"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/zhym/87728/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/jxzy/87729/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/skxx/87730/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/jxcg/87731/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/hjxx/87732/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gouqinglong/zh_CN/zsxx/87733/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbc879c3ffba36119"
+      ]
+    }
+  ]
+}

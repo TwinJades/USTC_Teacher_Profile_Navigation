@@ -1,0 +1,63 @@
+{
+  "id": "t477363c7e3459236",
+  "name": "余鹏程",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "余鹏程"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9366"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yupengcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb1f8ab22fecba8cf",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "360c6ec553e3f49a264d661996268cf8a7d870ac54dd0208c5c7d4ea05dd98c8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yupengcheng/zh_CN",
+        "faculty:9366"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yupengcheng/zh_CN/index.htm",
+      "id": "s7b659fae600d5a96",
+      "fetched_at": "2026-12-29T16:35:37.554Z",
+      "content_hash": "6ef5a256dd908012d43607360ad9637ff9a0343504c69aafeac3b420cae2980a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "余鹏程"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t477363c7e3459236"
+      ]
+    }
+  ]
+}

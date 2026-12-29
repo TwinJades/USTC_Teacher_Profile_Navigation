@@ -1,0 +1,97 @@
+{
+  "id": "t2b584373c7ed83b6",
+  "name": "张飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "张飞"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:7396"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7970ff6bc26f00ec",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "0f59aa55c22ec978ab523578113a6e78d2fa617db55584478fcd9c2d1a760675",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangfei12/zh_CN",
+        "faculty:7396"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/index.htm",
+      "id": "s74b00bb548255122",
+      "fetched_at": "2026-12-29T16:29:02.381Z",
+      "content_hash": "7520088e66c47b10c3aa58d47496e459f911aee3880dafcb0354335c19a4faea",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张飞"
+        ],
+        "education": [
+          "2015.9 -- 2019.6 中国科学技术大学 控制科学与工程 研究生(博士)毕业 博士 绳索牵引的并联机器人",
+          "2012.9 -- 2015.6 中国科学技术大学 机械工程 研究生 自动驾驶机器人"
+        ],
+        "experience": [
+          "2019.11 -- 至今 中国科学技术大学 信息科学与技术学院 信息系统建设"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/zhym/205648/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/jxzy/205649/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/skxx/205650/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/jxcg/205651/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/hjxx/205652/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/zsxx/205653/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2b584373c7ed83b6"
+      ]
+    }
+  ]
+}

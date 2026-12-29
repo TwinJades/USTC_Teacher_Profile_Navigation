@@ -1,0 +1,241 @@
+{
+  "id": "te85eab455f6a7860",
+  "name": "李诚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8151"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/licheng1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4dc2b78530895935",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "fff42a4f1992f6b1909155011708b84aec4d9afa689f73b10c015475cf34c5a6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/licheng1/zh_CN",
+        "faculty:8151"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081201 计算机系统结构",
+          "085410 人工智能"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081201 计算机系统结构",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0854电子信息(专业学位)｜085410 人工智能",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜先进技术研究院｜0854电子信息(专业学位)｜085410 人工智能"
+        ],
+        "ids": [
+          "dslx:5930"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（李诚）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=5930"
+        }
+      ],
+      "id": "s93d662c02ca143a2",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "d7c66e8127673cd306b89fe351f80ce62527fb7b887984916b1523a82922b6a7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5930"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081200 计算机科学与技术",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、人工智能并行计算系统",
+          "2、存储系统for AI"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜081200 计算机科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜218 先进技术研究院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:5930"
+        ]
+      },
+      "id": "s8a200628f48c4417",
+      "fetched_at": "2026-12-29T16:10:56.957Z",
+      "content_hash": "2b0dfe1a04aaa7dbf44cc3ecb837df18f0cfaa2908deb6c218c72af4e9780656",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5930"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "高性能大模型并行计算",
+          "存储系统"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "emails": [
+          "chengli7@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李诚 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23236a615416/page.htm"
+        }
+      ],
+      "id": "s544286a50def7de8",
+      "fetched_at": "2026-12-29T16:45:55.210Z",
+      "content_hash": "573e4b3ad06fa2cd7b9cc3330d9b27accb035d03f2df400925883f8e90bfdf56",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23236a615416/page.htm",
+        "email:chengli7@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/licheng1/zh_CN/index.htm",
+      "id": "s6f071072b65568fb",
+      "fetched_at": "2026-12-29T16:29:00.439Z",
+      "content_hash": "323f2726eb416772b17fe472827834452e51cde2ed0fb6b9da5a03678cea8692",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te85eab455f6a7860"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23236a615416/page.htm",
+      "title": "李诚 · 学院主页",
+      "id": "sa51cf75127ed55db",
+      "fetched_at": "2026-12-29T17:13:49.874Z",
+      "content_hash": "69a72a43c4d3614f376f73b515694d93d9540273604dec8f6e3677faf74b4ea7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李诚"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "高性能大模型并行计算与存储系统"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "研究生导师"
+        ],
+        "emails": [
+          "chengli7@ustc.edu.cn"
+        ],
+        "honors": [
+          "国家高层次青年人才、安徽省青年教学名师、教坛新秀、优秀青年研究生导师",
+          "个人荣获高校计算机专业优秀教师奖励计划、CCF高专委青年学者激励计划、ACM中国新星提名等",
+          "指导学生多次获得CCF数据库专委优博激励计划、ACM中国SIGHPC优博、ACM中国SIGCSE优博、中国科学院院长特别奖、中国科协青年人才托举工程等奖励",
+          "并入选字节TopSeed、小红书RedStar、华为天才少年、中国电信优才计划等企业人才项目"
+        ],
+        "ids": [
+          "github:mr-cheng-li",
+          "email:chengli7@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://mr-cheng-li.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te85eab455f6a7860",
+        "email:chengli7@ustc.edu.cn"
+      ]
+    }
+  ]
+}

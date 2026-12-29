@@ -1,0 +1,78 @@
+{
+  "id": "t4f1965ffd5a6874e",
+  "name": "李浩东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "李浩东"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27471"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lihaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s31354363a445fbce",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "1918d4a4d64808354d56f5bd18b1d7f9ad985705f319f0d93f59d1b03bb654eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lihaodong/zh_CN",
+        "faculty:27471"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lihaodong/zh_CN/index.htm",
+      "id": "s91eda5df7d576469",
+      "fetched_at": "2026-12-29T16:29:00.783Z",
+      "content_hash": "342e9f3496bd6dd062ffacff90e52593c52d4ccf4909fae3cf90b794d34caa09",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李浩东"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "directions": [
+          "科学可视化",
+          "分子结构可视化",
+          "计算机图形艺术。"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2010——2017 复旦大学 > 高分子化学与物理 > 博士 > 研究生(博士)毕业",
+          "2006——2010 复旦大学 > 高分子材料与工程 > 学士 > 本科"
+        ],
+        "experience": [
+          "2019-2024 杭州思斐迩科技有限公司 > 3D设计师&设计监事"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4f1965ffd5a6874e"
+      ]
+    }
+  ]
+}

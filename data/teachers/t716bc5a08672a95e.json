@@ -1,0 +1,97 @@
+{
+  "id": "t716bc5a08672a95e",
+  "name": "徐索文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "徐索文"
+        ],
+        "units": [
+          "附属第一医院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:11820"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xusuowen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7b5a48e87c8c2109",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "55f196daa1d0d73171f2cb46d6f2bff48161e6e60684f29536fde7bc4ca096c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xusuowen/zh_CN",
+        "faculty:11820"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xusuowen/zh_CN/index.htm",
+      "id": "s1b9bb1d472554f30",
+      "fetched_at": "2026-12-29T16:28:59.613Z",
+      "content_hash": "2d995529c3137f00ae4b7f260937a5c082cc05ed35756ccde0a1bf9c43f2d636",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐索文"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "sxu1984@ustc.edu.cn"
+        ],
+        "offices": [
+          "中科大西区生命学院"
+        ],
+        "recruitment": [
+          "登录 徐索文 研究员 博士生导师 硕士生导师 电子邮箱： 学历：研究生 办公地点：中科大西区生命学院 联系方式：sxu1984@ustc.edu.cn 学位：博士 毕业院校：中山大学"
+        ],
+        "ids": [
+          "email:sxu1984@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xusuowen/zh_CN/zdylm/994498/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xusuowen/zh_CN/zdylm/994499/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xusuowen/zh_CN/zdylm/994500/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t716bc5a08672a95e",
+        "email:sxu1984@ustc.edu.cn"
+      ]
+    }
+  ]
+}

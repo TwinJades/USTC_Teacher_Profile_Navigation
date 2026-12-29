@@ -1,0 +1,40 @@
+{
+  "id": "t47cce6fb47d688da",
+  "name": "汪云峰",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "汪云峰"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yfwang89@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼509"
+        ]
+      },
+      "id": "s15a281cfb535f87d",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ef8c1d3974a2d89ef3740e7348f51e68a722ce132b14687d25267dbb4ed82bc8",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:汪云峰:yfwang89@mail.ustc.edu.cn",
+        "email:yfwang89@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

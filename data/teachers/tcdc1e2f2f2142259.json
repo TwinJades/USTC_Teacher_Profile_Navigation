@@ -1,0 +1,114 @@
+{
+  "id": "tcdc1e2f2f2142259",
+  "name": "宋佳云",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "宋佳云"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4851"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songjiayun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfa2f7da4ea94cec4",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "bea70d3f9352f2778a94ba4c702bea1483616f5c87bc15fe3a43ee5de61c7b13",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songjiayun/zh_CN",
+        "faculty:4851"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "宋佳云"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "宋佳云 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2024/0229/c29507a630919/page.htm"
+        }
+      ],
+      "id": "sdb6eede45b0f5b1b",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "e4ce3e9a56cedfbbdc01b995148971a6b4c7c2d53d96a70fd3babdaf377a5f19",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2024/0229/c29507a630919/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songjiayun/zh_CN/index.htm",
+      "id": "s10ba7457cfea8749",
+      "fetched_at": "2026-12-29T16:41:09.379Z",
+      "content_hash": "3143d5d295f428aacadf3ca8ee4dca3ed8ff430b0830eca1c711e19e11fbc078",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋佳云"
+        ],
+        "offices": [
+          "管理科研楼"
+        ],
+        "recruitment": [
+          "登录 宋佳云 特任副研究员 电子邮箱： 学历：研究生(博士后) 办公地点：管理科研楼 学位：博士 毕业院校：中国科学技术大学",
+          "学历：研究生(博士后)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/songjiayun/zh_CN/zdylm/997081/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songjiayun/zh_CN/zdylm/997082/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songjiayun/zh_CN/zdylm/997083/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcdc1e2f2f2142259"
+      ]
+    }
+  ]
+}

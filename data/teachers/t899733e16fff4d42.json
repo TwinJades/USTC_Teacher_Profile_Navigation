@@ -1,0 +1,217 @@
+{
+  "id": "t899733e16fff4d42",
+  "name": "李永坤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "李永坤"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9158"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://ustcykli.github.io/"
+        }
+      ],
+      "id": "sc5f2d3cacc4db547",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "65d477438a79d04dcfc649685f01470e09a4161974bc3d4bf1db49c4da61a4a6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:9158"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "李永坤"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081201 计算机系统结构",
+          "081202 计算机软件与理论",
+          "085404 计算机技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081201 计算机系统结构",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081202 计算机软件与理论",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0854电子信息(专业学位)｜085404 计算机技术"
+        ],
+        "ids": [
+          "dslx:4090"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（李永坤）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=4090"
+        }
+      ],
+      "id": "sedac56019b9ae4e1",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "991f33d2f2daa7384c97e1adf4302c2c3908b93219582b62694759402386e783",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4090"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "李永坤"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081200 计算机科学与技术",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、存储系统、内存系统、云计算与Serverless系统",
+          "2、大模型推理系统、智能计算系统"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜081200 计算机科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:4090"
+        ]
+      },
+      "id": "s634dadf30b5d07af",
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "content_hash": "8e436a813b4c582ef461a19d7c22ce79983bb22a204befd9d542471234ba3662",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4090"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李永坤"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "存储系统",
+          "内存系统",
+          "云计算",
+          "Serverless",
+          "智能计算与分布式系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "ykli@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李永坤 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23235a627367/page.htm"
+        }
+      ],
+      "id": "sd2ce91754d087d96",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "fc24d42124736371d520dcbba5c7a1450c9a65df86b0f3bad88ba2164ee70259",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23235a627367/page.htm",
+        "email:ykli@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23235a627367/page.htm",
+      "title": "李永坤 · 学院主页",
+      "id": "s111b100e31bcd0b0",
+      "fetched_at": "2026-12-29T17:13:39.898Z",
+      "content_hash": "be96431d4c6239c8f9f4a9e33854126c8aaa75c1bb027b8112487030c190f4a0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李永坤"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "存储系统（key-value系统、文件系统、大规模内存系统）",
+          "并行与分布式系统",
+          "云计算",
+          "Serverless",
+          "智能计算系统的存储与I/O支持等。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "ykli@ustc.edu.cn"
+        ],
+        "honors": [
+          "2023 中科院青促会优秀会员 2023 国家级青年人才 2022 翟光龙学者 2020 ACM中国合肥分会学术新星奖 2019 仲英青年学者 2019 中科院青促会会员 2016 王宽诚育才奖 2015 CCF-腾讯犀牛鸟基金优秀奖",
+          "入选中科院青促会并获评优秀会员",
+          "获评唐仲英基金会仲英青年学者、翟光龙学者等"
+        ],
+        "ids": [
+          "email:ykli@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~ykli"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t899733e16fff4d42",
+        "email:ykli@ustc.edu.cn"
+      ]
+    }
+  ]
+}

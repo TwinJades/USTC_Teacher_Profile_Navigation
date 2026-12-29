@@ -1,0 +1,90 @@
+{
+  "id": "tca68ead19e5e61a4",
+  "name": "周宏敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "周宏敏"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:2051"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s00e22708f75da71e",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "cbe2f9d2a577802f4f2aad1c07952aa105c8da4292747709eaafdc6bbf4e3ad1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouhongmin/zh_CN",
+        "faculty:2051"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/index.htm",
+      "id": "sa9601fc1a136bedb",
+      "fetched_at": "2026-12-29T16:43:10.319Z",
+      "content_hash": "fafdf8d734117795bb9c8013d5a1a503e23b4d5f3d9cb621c93f8d61c08a0b51",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周宏敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/zhym/34608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/jxzy/34609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/skxx/34610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/jxcg/34611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/hjxx/34612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhongmin/zh_CN/zsxx/34613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tca68ead19e5e61a4"
+      ]
+    }
+  ]
+}

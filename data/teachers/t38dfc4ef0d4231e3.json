@@ -1,0 +1,93 @@
+{
+  "id": "t38dfc4ef0d4231e3",
+  "name": "郑晓东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "郑晓东"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4215"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc36dcac1f5e6f5fd",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8d91105e1ba965f519a73699989c732543e1dbe73ca2c8443e43b42865f02f08",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengxiaodong/zh_CN",
+        "faculty:4215"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/index.htm",
+      "id": "s9894b02d350ddcea",
+      "fetched_at": "2026-12-29T16:38:39.954Z",
+      "content_hash": "eccb0c5ba73658a56221c758fe354a8ceeec2c5ad1f926748087d559966564da",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑晓东"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/zhym/103856/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/jxzy/103857/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/skxx/103858/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/jxcg/103859/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/hjxx/103860/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaodong/zh_CN/zsxx/103861/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t38dfc4ef0d4231e3"
+      ]
+    }
+  ]
+}

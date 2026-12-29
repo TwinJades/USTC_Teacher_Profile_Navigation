@@ -1,0 +1,113 @@
+{
+  "id": "t8b91aae30162bd00",
+  "name": "蔡文静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "蔡文静"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:9413"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caiwenjing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s593c29521877840e",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "7d0df601a858237c3b2e264084e2a5e2d87ca2d6593bd2287cb69025bfe9f31d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caiwenjing/zh_CN",
+        "faculty:9413"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "蔡文静"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "蔡文静 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0318/c29507a516121/page.htm"
+        }
+      ],
+      "id": "s986607aa1725bf8d",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "639089c36143563c9520157aff3baf2d15b5b8cd8b1f0f1375e222703b125fc1",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0318/c29507a516121/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caiwenjing/zh_CN/index.htm",
+      "id": "sc63907d662757015",
+      "fetched_at": "2026-12-29T16:41:22.124Z",
+      "content_hash": "5264982a69809cac82681b84821147e00e6f1551c2098a72bf62b671c908f521",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蔡文静"
+        ],
+        "directions": [
+          "组织行为学和职业生涯管理"
+        ],
+        "titles": [
+          "副教授",
+          "助理教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2010年9月~2013年8月， 中国科学技术大学 ，硕士",
+          "2013年9月~2018年3月， 荷兰阿姆斯特丹自由大学 ，博士"
+        ],
+        "experience": [
+          "2019年1月~至今， 中国科学技术大学 ，副教授",
+          "2017年9月~至今， 荷兰阿姆斯特丹自由大学 ，研究助理"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8b91aae30162bd00"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "tb91d67e68ff5d420",
+  "name": "程加明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "程加明"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "ids": [
+          "faculty:2763"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2124626953023bde",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bd96d45a872b799dcdd17bee7f0aa52985dd96f5ab4183ba0301cb681e085e4f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengjiaming/zh_CN",
+        "faculty:2763"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/index.htm",
+      "id": "s6c3049b48d12681e",
+      "fetched_at": "2026-12-29T16:29:03.033Z",
+      "content_hash": "7d2657dfa3ba37528804b4d640d55452d377cdeebc50d82da32bd186fbd4acc3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程加明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/zhym/57392/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/jxzy/57393/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/skxx/57394/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/jxcg/57395/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/hjxx/57396/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chengjiaming/zh_CN/zsxx/57397/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb91d67e68ff5d420"
+      ]
+    }
+  ]
+}

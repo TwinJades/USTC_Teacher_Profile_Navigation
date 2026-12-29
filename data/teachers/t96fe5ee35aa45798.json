@@ -1,0 +1,143 @@
+{
+  "id": "t96fe5ee35aa45798",
+  "name": "王城",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "王城"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6941"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc2c1f68f2c421610",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "ee7f813a445a59ad877aa9361c911f5cf5f5aeff1677d73ef2ee11697f09bf09",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangcheng/zh_CN",
+        "faculty:6941"
+      ]
+    },
+    {
+      "url": "https://tsee.ustc.edu.cn/3266/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授/副研究员/特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王城"
+        ],
+        "units": [
+          "工程科学学院",
+          "热科学和能源工程系"
+        ],
+        "roles": [
+          "副教授/副研究员/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王城 个人页面",
+          "url": "https://tsee.ustc.edu.cn/2015/0730/c3266a187539/page.htm"
+        }
+      ],
+      "id": "s32b10baa4ab51f93",
+      "fetched_at": "2026-12-29T16:45:54.263Z",
+      "content_hash": "d0e778519c8297416d8437c0231cb35245d83ae55bfdbfbd5143153e1913115f",
+      "collector": "colleges",
+      "anchors": [
+        "tsee.ustc.edu.cn/2015/0730/c3266a187539/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/index.htm",
+      "id": "s33369bf8a0f9a2e0",
+      "fetched_at": "2026-12-29T16:42:10.345Z",
+      "content_hash": "8d9705001d93e504ca8a4567dccc9d1a08f4cb94672861a3bce69d83127d63ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王城"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "directions": [
+          "．热/非热电弧等离子体发生器设计及等离子体流动控制",
+          "．基于电弧等离子体的纳米材料宏观制备",
+          "．面向能源化工的工业电弧等离子体反应器应用研究。"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2006/9——2010/6 中国科学技术大学 > 热科学与能源工程系 > 学士 > 本科",
+          "2010/9——2015/6 中国科学技术大学 > 热科学与能源工程系 > 博士 > 研究生(博士)毕业"
+        ],
+        "experience": [
+          "2023/4——至今 中国科学技术大学 > 工程科学学院 >> 副教授",
+          "2017/7——2023/3 中国科学技术大学 > 工程科学学院 >> 特任副研究员",
+          "2015/7——2017/6 中国科学技术大学 > 工程科学学院 >> 博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/zhym/191088/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/jxzy/191089/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/skxx/191090/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/jxcg/191091/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/hjxx/191092/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangcheng/zh_CN/zsxx/191093/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t96fe5ee35aa45798"
+      ]
+    }
+  ]
+}

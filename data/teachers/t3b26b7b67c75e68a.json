@@ -1,0 +1,123 @@
+{
+  "id": "t3b26b7b67c75e68a",
+  "name": "郑小虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "郑小虎"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4856"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaohu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ecdcad37d42beb9",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "3de8690483d72aa53c6fb4ebd0619b57d371d6093cb972dbeb5c947789fced5b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengxiaohu/zh_CN",
+        "faculty:4856"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郑小虎"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4856"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengxiaohu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf61fa4130c6a7e0d",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "3cd418a652d61a394a5328e543d80655dc1b5d16c742d8a6fc129320c0764bfc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengxiaohu/zh_CN",
+        "faculty:4856"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengxiaohu/zh_CN/index.htm",
+      "id": "sd51731a2602d20b1",
+      "fetched_at": "2026-12-29T16:29:01.882Z",
+      "content_hash": "b861cc7ce8c7604165b7f495a212e30cfa7148cb6cd7eccde7897e9d75bade29",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑小虎"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学西校区医算楼1604"
+        ],
+        "groups": [
+          "肿瘤免疫微环境NK细胞的失能",
+          "发掘肿瘤/自身炎症免疫干预新靶点",
+          "免疫新分子的合成"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3b26b7b67c75e68a"
+      ]
+    }
+  ]
+}

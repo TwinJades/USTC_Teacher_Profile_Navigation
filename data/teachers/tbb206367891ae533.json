@@ -1,0 +1,106 @@
+{
+  "id": "tbb206367891ae533",
+  "name": "刘明辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "刘明辉"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5950"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1edeef9b6597d92d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "33ea1ef0b01f982ec5c0d03057a2050ca2006e9dc96a91f14c5d0f2d23105f2a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuminghui/zh_CN",
+        "faculty:5950"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/index.htm",
+      "id": "sf92761b04e1bf48a",
+      "fetched_at": "2026-12-29T16:38:05.817Z",
+      "content_hash": "af2ff5dadb53245e89320df2cd6476ada19a066c1071cbc773f61ef073208607",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘明辉"
+        ],
+        "directions": [
+          "高能物理实验"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2008年于山东大学物理学院 粒子物理与原子核物理专业 获得博士学位",
+          "2008年-2013年入职中国科学技术大学近代物理系粒子物理专业博士后流动站"
+        ],
+        "experience": [
+          "2008年于山东大学物理学院 粒子物理与原子核物理专业 获得博士学位， 2008年-2013年入职中国科学技术大学近代物理系粒子物理专业博士后流动站，2013年转为特任副研究员，主要研究工作为ATLAS相关的物理分析及Muon触发探测器相关的研究工作。",
+          "2017年至今任中国科学技术大学近代物理系副教授，主要研究方向为基于ATLAS实验物理开展的标准模型电弱精确测量工作，如弱混合角的测量。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/zhym/159376/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/jxzy/159377/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/skxx/159378/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/jxcg/159379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/hjxx/159380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuminghui/zh_CN/zsxx/159381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbb206367891ae533"
+      ]
+    }
+  ]
+}

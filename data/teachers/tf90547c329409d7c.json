@@ -1,0 +1,105 @@
+{
+  "id": "tf90547c329409d7c",
+  "name": "刘丹",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘丹",
+          "Liu Dan"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9203"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liudan/zh_CN/index.htm"
+        }
+      ],
+      "id": "scf428f5de6b47c4d",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "03d4e368d7e18191f0315b8c6c69f5f0cb1a6a80a899d8993daba1983cfab3c2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liudan/zh_CN",
+        "faculty:9203"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liudan/zh_CN/index.htm",
+      "id": "sa1e9c3cdb9642378",
+      "fetched_at": "2026-12-29T16:36:23.962Z",
+      "content_hash": "d7fc486b9cc5256dd762a4d573ff81396dacd70de1105411f87590cd3cdde7bb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘丹",
+          "Liu Dan"
+        ],
+        "directions": [
+          "开发靶向相变过程的原创性分子工具与治疗策略",
+          "生物大分子凝聚体在肿瘤/神经退行性疾病中的调控网络",
+          "无膜细胞器的多尺度组装机制与生物学功能解码"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2001.9 -- 2007.6 中国科学技术大学 细胞生物学 研究生(博士)毕业 博士学位",
+          "1997.9 -- 2001.6 中国科学技术大学 细胞生物学 本科(学士) 学士学位"
+        ],
+        "experience": [
+          "2013.3 -- 至今 中国科学技术大学 生命科学与医学部 教授",
+          "2007.10 -- 2012.12 宾夕法尼亚大学 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 刘丹 教授 博士生导师 硕士生导师 教师英文名称：Liu Dan 电子邮箱： 职务：无 学历：研究生(博士)毕业 联系方式：0551-63601619 学位：博士 主要任职：无 其他任职：无 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liudan/zh_CN/zdylm/1015769/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liudan/zh_CN/zdylm/1015770/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liudan/zh_CN/zdylm/1015771/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf90547c329409d7c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "t58885273b734e913",
+  "name": "单晓斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "单晓斌"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:5352"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s82f5c0adf2b9b1a5",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "1da29d3bda4bf42c7f520ed7c4656dda7ab61d30932152c87bb5e6684fd5fd76",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/danxiaobin/zh_CN",
+        "faculty:5352"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/index.htm",
+      "id": "s6ee4c1a5669b4b56",
+      "fetched_at": "2026-12-29T16:29:02.483Z",
+      "content_hash": "13876ed9198219cc5d8077bc73a46d41902dd355cbc96081e45d56bffb329bb8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "单晓斌"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/zhym/140240/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/jxzy/140241/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/skxx/140242/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/jxcg/140243/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/hjxx/140244/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/danxiaobin/zh_CN/zsxx/140245/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t58885273b734e913"
+      ]
+    }
+  ]
+}

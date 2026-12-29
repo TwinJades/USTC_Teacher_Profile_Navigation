@@ -1,0 +1,163 @@
+{
+  "id": "t50632a461d9413f6",
+  "name": "乐珏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "乐珏"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3192"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0efa812e890118e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "fd7bd59370f0f81e1fa0aad7cb4b45c9e4304b67367a80f9219d1243e34d95f0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lejue/zh_CN",
+        "faculty:3192"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "乐珏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "juele@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63606235"
+        ],
+        "offices": [
+          "1321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "乐珏 教师主页",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd0494210ba94cda1",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "dd9f128cd36839ba814f19c7369cdfd4074faeb3e1ec7cfb7b7fbd4b23f50a01",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/lejue/zh_CN",
+        "email:juele@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/index.htm",
+      "id": "s11bfb9084749ff91",
+      "fetched_at": "2026-12-29T16:36:01.483Z",
+      "content_hash": "e4a2655aa5218ddc55c5d694cd53ee87426b69943e1f7a4b64e5b1b7cc5e176a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "乐珏"
+        ],
+        "directions": [
+          "Auslander-Reiten Theory",
+          "Triangulated category",
+          "Hochschild cohomology",
+          "代数"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "offices": [
+          "Room 1321, GuanLiKeYan Building (East Campus)"
+        ],
+        "education": [
+          "2003年获得硕士学位",
+          "2006年获得博士学位",
+          "2006.9-2008.9在上海交通大学做博士后研究",
+          "2008.9-2010.4以及2010.4-2010.9分别在德国Paderborn大学和Bielefeld大学做博士后研究"
+        ],
+        "experience": [
+          "2006.9-2008.9在上海交通大学做博士后研究，合作导师为章璞教授。",
+          "2008.9-2010.4以及2010.4-2010.9分别在德国Paderborn大学和Bielefeld大学做博士后研究，合作导师为Henning Krause教授。",
+          "2010.9到科大工作，任副教授。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/zhym/71120/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/jxzy/71121/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/skxx/71122/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/jxcg/71123/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/hjxx/71124/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lejue/zh_CN/zsxx/71125/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~juele/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t50632a461d9413f6"
+      ]
+    }
+  ]
+}

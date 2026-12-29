@@ -1,0 +1,75 @@
+{
+  "id": "t9cf64c8540d5da10",
+  "name": "许留伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "许留伟"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20644"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuliuwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6a932a1b83c867e9",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "3efd94e4c5d9d8c9c11a277f8f13964b50e48e36119b30c0c00abfee82589979",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuliuwei/zh_CN",
+        "faculty:20644"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuliuwei/zh_CN/index.htm",
+      "id": "s2aad8a260767474c",
+      "fetched_at": "2026-12-29T16:34:59.230Z",
+      "content_hash": "0b6cef804fb6badd4e0d6a1984b447179af8a5f30d54c74492fc2630a42ee930",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许留伟"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 许留伟 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuliuwei/zh_CN/zdylm/807238/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuliuwei/zh_CN/zdylm/807239/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuliuwei/zh_CN/zdylm/807240/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9cf64c8540d5da10"
+      ]
+    }
+  ]
+}

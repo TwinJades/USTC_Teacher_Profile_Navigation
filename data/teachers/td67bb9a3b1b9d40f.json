@@ -1,0 +1,98 @@
+{
+  "id": "td67bb9a3b1b9d40f",
+  "name": "赵凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "赵凯"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8438"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaokai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbaefdd88f0fce965",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5a8c6b321034b9cf93975b90d135e4ce13fcf3d077ef591268d886d5c84ebf75",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaokai/zh_CN",
+        "faculty:8438"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵凯"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "赵凯 个人页面",
+          "url": "https://mech.ustc.edu.cn/2019/1023/c4588a402738/page.htm"
+        }
+      ],
+      "id": "s7397cc3b87fe8429",
+      "fetched_at": "2026-12-29T16:45:55.267Z",
+      "content_hash": "96a0dcab64ab7ab092945a860b9bdef8a18030c43609337834cad1c737d12115",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2019/1023/c4588a402738/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaokai/zh_CN/index.htm",
+      "id": "sd4d41521448e323f",
+      "fetched_at": "2026-12-29T16:29:02.329Z",
+      "content_hash": "af5f998b88cdf73880df9b6072e20ccf6b2418f3a1de6cd9031d12de3878b6fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵凯"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2021.9 - 2021.9 2002年中科大近代力学系硕博连读，专业工程力学 2007年12月获得工学博士学位，后留校任教至今",
+          "2021.9 - 2021.9 1998年 中国科学技术大学近代力学系本科"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td67bb9a3b1b9d40f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "t24332349d2d156e1",
+  "name": "朱贝尔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "朱贝尔"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:29142"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhubeier/zh_CN/index.htm"
+        }
+      ],
+      "id": "s573d9bb3fcb4ba8d",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "8380e2ba1aad21ef88cef19c65a3bb5900799e82888856e5280a7598355af075",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhubeier/zh_CN",
+        "faculty:29142"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "朱贝尔"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081002 信号与信息处理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0810信息与通信工程｜081002 信号与信息处理"
+        ],
+        "ids": [
+          "dslx:6573257"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（朱贝尔）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573257"
+        }
+      ],
+      "id": "s6525f406fd1c757b",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "d8df1f7f9878869c43a2bedf2c71f8352b39979941e9853d2828f677ec98c916",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573257"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "朱贝尔"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081000 信息与通信工程"
+        ],
+        "directions": [
+          "1、（1）主要研究多模态大模型微调、强化学习驱动的多模态思维链推理、可信生成以及长时程音视频建模等问题，关注复杂开放场景下多模态系统的理解、推理与交互能力。相关研究强调从感知表征、跨模态对齐到推理决策的统一建模，致力于提升模型的可解释性、稳定性与泛化能力。",
+          "2、（2）主要研究长尾学习、小样本学习、组鲁棒优化及泛化机理分析等问题，关注类别不均衡、分布偏移和低资源条件下模型的可靠学习。相关研究强调理论分析与方法设计结合，致力于提升模型的稳定性、公平性与鲁棒性，并为多模态大模型优化提供理论与方法支持。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081000 信息与通信工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573257"
+        ]
+      },
+      "id": "s0afadd6ae4f70c8e",
+      "fetched_at": "2026-12-29T16:10:56.994Z",
+      "content_hash": "e5a54035bdc18c9e9b781340ed44d3467ab13babd703fdb4755c339d81e61ab1",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573257"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhubeier/zh_CN/index.htm",
+      "id": "s1100ecb30a476b4d",
+      "fetched_at": "2026-12-29T16:29:01.691Z",
+      "content_hash": "ebf08c76eec99da02b1f499df75dc04ea99b4717a15e8801a7ea8aec8abbcabf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱贝尔"
+        ],
+        "directions": [
+          "多模态大模型推理、图像与视频可控生成、鲁棒机器学习等",
+          "并围绕情感计算、心理健康等交叉应用开展研究"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2021.1 - 2025.1 新加坡南洋理工大学 计算机科学与技术 哲学博士学位 博士研究生毕业",
+          "2016.9 - 2019.7 清华大学 电气工程 硕士 研究生",
+          "2012.8 - 2016.7 清华大学 电气工程及其自动化 学士 本科"
+        ],
+        "experience": [
+          "2019.7 - 2020.12 商汤科技开发有限公司",
+          "2025.3 - 2026.2 新加坡南洋理工大学 博士后"
+        ],
+        "honors": [
+          "中国科学技术大学信息科学技术学院特任教授、国家级青年人才、博士生导师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t24332349d2d156e1"
+      ]
+    }
+  ]
+}

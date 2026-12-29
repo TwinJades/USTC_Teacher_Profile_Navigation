@@ -1,0 +1,99 @@
+{
+  "id": "t9a11b5916b817ea7",
+  "name": "李芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李芳"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:23044"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/index.htm"
+        }
+      ],
+      "id": "s05847f22af647c93",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "694a25ffea779cb19a0ece374705e62214510e6664b6c6d3b8ece10a33d23dc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifang1234567/zh_CN",
+        "faculty:23044"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/index.htm",
+      "id": "s550ba7fa740ef13b",
+      "fetched_at": "2026-12-29T16:41:05.013Z",
+      "content_hash": "7e88ead49c8526fb51768d0c39c6e5f8f63eb75bc7f74b6672f098c8c8662d78",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李芳"
+        ],
+        "directions": [
+          "粒子加速器控制技术",
+          "粒子加速器的联锁保护技术",
+          "粒子加速器数据分析与应用"
+        ],
+        "recruitment": [
+          "热忱欢迎具有计算机科学与技术、自动化控制等相关或者相似背景的同学报考硕士研究生。 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "热忱欢迎具有计算机科学与技术、自动化控制等相关或者相似背景的同学报考硕士研究生。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/zhym/695883/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/jxzy/695884/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/skxx/695885/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/jxcg/695886/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/hjxx/695887/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1234567/zh_CN/zsxx/695888/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9a11b5916b817ea7"
+      ]
+    }
+  ]
+}

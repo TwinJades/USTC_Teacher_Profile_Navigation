@@ -1,0 +1,65 @@
+{
+  "id": "t502fd36bf5344411",
+  "name": "李国强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李国强"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:3962"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liguoqiang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa24a52cd238a3d23",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "be537b0efd69545ed2fe9565b0a94852963242c2d532f3c7cc3a494baa364df7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liguoqiang1/zh_CN",
+        "faculty:3962"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liguoqiang1/zh_CN/index.htm",
+      "id": "sc7800a8443655bf4",
+      "fetched_at": "2026-12-29T16:41:12.729Z",
+      "content_hash": "065763feedecccd4f02b7a9882fd25a6b9db18d0b92ce75508de58e49734888d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李国强"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "titles": [
+          "博士后研究员",
+          "研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t502fd36bf5344411"
+      ]
+    }
+  ]
+}

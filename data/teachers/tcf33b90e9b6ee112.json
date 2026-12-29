@@ -1,0 +1,59 @@
+{
+  "id": "tcf33b90e9b6ee112",
+  "name": "朱俊株",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "朱俊株"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7712"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhujunzhu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4d755a40d04d1c20",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2b1c3dd70a1ffaf4ed617e196024594e7e2ec513009333d9cefa85ca7b257532",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhujunzhu/zh_CN",
+        "faculty:7712"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhujunzhu/zh_CN/index.htm",
+      "id": "s6270e5ed268263e3",
+      "fetched_at": "2026-12-29T16:29:02.501Z",
+      "content_hash": "8a08f1f7711db3def38e408135bafb111bdcc0b3b1c6ac8f87c566d190f77af4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱俊株"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcf33b90e9b6ee112"
+      ]
+    }
+  ]
+}

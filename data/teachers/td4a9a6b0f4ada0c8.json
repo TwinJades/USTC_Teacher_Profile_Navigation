@@ -1,0 +1,95 @@
+{
+  "id": "td4a9a6b0f4ada0c8",
+  "name": "辜萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "辜萍"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9502"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guping/zh_CN/index.htm"
+        }
+      ],
+      "id": "seb088363efdbc0b9",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "31181e4d6e98f3e72845ac0ce5c548e09f17bdd48cdb4766399b71db58f318ef",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guping/zh_CN",
+        "faculty:9502"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "辜萍"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "辜萍 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/0828/c4588a42255/page.htm"
+        }
+      ],
+      "id": "sfd758ab04fa98bf4",
+      "fetched_at": "2026-12-29T16:45:55.267Z",
+      "content_hash": "dddbc95377efa1a159c5e61f7ddd5388895dcb9c3b415ee2a7131d3ed74d1c38",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/0828/c4588a42255/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guping/zh_CN/index.htm",
+      "id": "sf3047f09538b4c91",
+      "fetched_at": "2026-12-29T16:36:36.917Z",
+      "content_hash": "5521017fa19592745e7f6b36d2b9ea00a4c1047a7805951f635e9a867e6f1b00",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "辜萍"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td4a9a6b0f4ada0c8"
+      ]
+    }
+  ]
+}

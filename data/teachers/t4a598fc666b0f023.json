@@ -1,0 +1,80 @@
+{
+  "id": "t4a598fc666b0f023",
+  "name": "张乔枫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "张乔枫"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:8373"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3e16df907aac7ebd",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "838b0a98426e9f18ecc49c72d1ae8fa87631a4badddb136aa6c8cda74cc482d1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqiaofeng/zh_CN",
+        "faculty:8373"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/index.htm",
+      "id": "sf9d4a80cbbc010d9",
+      "fetched_at": "2026-12-29T16:29:02.977Z",
+      "content_hash": "2e64213f7bbdfbc217424fba61b18f9f8aa5bb81aa6c81935dbd2a4d0411409b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张乔枫"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张乔枫 ( 实验师 ) 的个人主页 http://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/index.htm 实验师 电子邮箱： 学历：博士研究生毕业 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/zdylm/936759/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/zdylm/936760/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiaofeng/zh_CN/zdylm/936761/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4a598fc666b0f023"
+      ]
+    }
+  ]
+}

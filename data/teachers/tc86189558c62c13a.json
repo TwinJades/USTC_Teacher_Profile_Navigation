@@ -1,0 +1,131 @@
+{
+  "id": "tc86189558c62c13a",
+  "name": "王剑",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "王剑"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:1675"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa95231e2545d4e39",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "644e33cce003d7a3ec6a05e97196b8efeda16e873bf8f05d5fb2a26c95abc3e1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjian/zh_CN",
+        "faculty:1675"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王剑"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:1675"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sceeb1f62db0a26a4",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "2f48459be4fc36be2dea6a9ce75f1fb6baa45d5a45a9ce728e852e6e0857f156",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjian/zh_CN",
+        "faculty:1675"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjian/zh_CN/index.htm",
+      "id": "s6f2e89694536935b",
+      "fetched_at": "2026-12-29T16:29:01.594Z",
+      "content_hash": "ea58d63f4bb8245bdd91931f0376751034a42c6c4a91a9785bde1e510c3765ae",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王剑"
+        ],
+        "directions": [
+          "疾病相关T细胞表型和功能的鉴定",
+          "疾病相关T细胞抗原表位的筛选，阐释T细胞介导的疾病的发病机制",
+          "基于抗原表位和T细胞受体（TCR）的疾病治疗，如多肽疫苗、mRNA疫苗和TCR-T等"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "ustcwj@ustc.edu.cn"
+        ],
+        "education": [
+          "2008.9 - 2012.7 中国科学技术大学 博士 博士研究生毕业",
+          "2005.9 - 2008.7 中国科学院成都生物研究所 硕士 研究生",
+          "2001.9 - 2005.7 中南大学 学士 本科"
+        ],
+        "experience": [
+          "2012.7 - 2015.6 中国科学技术大学 博士后",
+          "2015.7 - 2016.2 瑞士贝林佐纳肿瘤研究所IOR 博士后",
+          "2017.1 - 2021.8 瑞士苏黎世大学医院 博士后"
+        ],
+        "honors": [
+          "国家级青年人才计划（2021）获得者"
+        ],
+        "groups": [
+          "自身免疫性疾病研究",
+          "肿瘤和感染免疫研究"
+        ],
+        "ids": [
+          "email:ustcwj@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc86189558c62c13a",
+        "email:ustcwj@ustc.edu.cn"
+      ]
+    }
+  ]
+}

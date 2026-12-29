@@ -1,0 +1,116 @@
+{
+  "id": "tc64619c1fab47605",
+  "name": "闵媛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "闵媛"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:21672"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/minyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc853353c98e76532",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b077c75c51baed7a18168f7d74a53b2e9b0128d296360149d5f4289d874e00a2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/minyuan/zh_CN",
+        "faculty:21672"
+      ]
+    },
+    {
+      "url": "https://soe.ustc.edu.cn/fjs/list2.htm",
+      "kind": "college",
+      "title": "环境学院 · 副高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "闵媛"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "directions": [
+          "水污染控制过程的机制解析与性能优化",
+          "环境功能材料与生物大分子的智能筛选与应用",
+          "了解详情 >"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "闵媛 个人页面",
+          "url": "https://soe.ustc.edu.cn/2022/0923/c26809a593446/page.htm"
+        }
+      ],
+      "id": "sef71da8d630479bd",
+      "fetched_at": "2026-12-29T16:45:58.262Z",
+      "content_hash": "592cb45a3c43a4e57ae425e610036db3c8bfcd8d1a3474a86c6240ca46d1a5f6",
+      "collector": "colleges",
+      "anchors": [
+        "soe.ustc.edu.cn/2022/0923/c26809a593446/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/minyuan/zh_CN/index.htm",
+      "id": "s20c6b63553af47c4",
+      "fetched_at": "2026-12-29T16:29:01.489Z",
+      "content_hash": "656383bef6287c82e7138cc24f4a9f1f11a950152f1c4d798db40b4c2a4b1da0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "闵媛"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 闵媛 ( 副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/minyuan/zh_CN/index.htm 副研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/minyuan/zh_CN/zdylm/923329/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/minyuan/zh_CN/zdylm/923330/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/minyuan/zh_CN/zdylm/923331/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc64619c1fab47605"
+      ]
+    }
+  ]
+}

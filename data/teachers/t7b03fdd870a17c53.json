@@ -1,0 +1,115 @@
+{
+  "id": "t7b03fdd870a17c53",
+  "name": "高安康",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "高安康"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:20567"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8520f59c0fdc1647",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "0aacf351eb7547c97f34184d83c4c9ad2a81dd6f4dfad0edfdebcbd6a66748e2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaoankang/zh_CN",
+        "faculty:20567"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/index.htm",
+      "id": "s92be85b5b28c0d47",
+      "fetched_at": "2026-12-29T16:29:00.810Z",
+      "content_hash": "9db6d5b7bdb78b7799cbed35de642911af4ffdbff46e198575335dcebfcc93df",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高安康"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2013.9 -- 2020.1 北京大学 流体力学 博士研究生毕业 博士",
+          "2009.9 -- 2013.7 中国科学技术大学 力学与机械工程 本科 学士",
+          "2006.9 -- 2009.7 河南省辉县市第一高级中学"
+        ],
+        "experience": [
+          "2026.4 -- 至今 中国科学技术大学 工程科学学院 副研究员",
+          "2022.4 -- 2026.3 中国科学技术大学 近代力学系 特任副研究员",
+          "2020.1 -- 2022.3 英国帝国理工学院 航空系 博士后(Research Associate)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/zhym/1027872/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/jxzy/1027880/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/skxx/1027882/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/jxcg/1027885/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/hjxx/1027874/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gaoankang/zh_CN/zsxx/1027875/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "ResearchGate",
+          "url": "https://www.researchgate.net/profile/Ankang-Gao"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7b03fdd870a17c53"
+      ]
+    }
+  ]
+}

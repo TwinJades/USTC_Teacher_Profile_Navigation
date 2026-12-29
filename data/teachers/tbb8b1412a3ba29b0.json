@@ -1,0 +1,64 @@
+{
+  "id": "tbb8b1412a3ba29b0",
+  "name": "晋艳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "晋艳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7741"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb593d55318c906d",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "bdd163c591a75c36c305b76da66c15ff2725e8c3fab3baa141c6f64e439d4c3f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinyan/zh_CN",
+        "faculty:7741"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinyan/zh_CN/index.htm",
+      "id": "sf80686b8187134b6",
+      "fetched_at": "2026-12-29T16:41:24.336Z",
+      "content_hash": "cbd38c9e90e44db464d3707d062339e62e1f2e8a321e8a78fdcb8256a4820523",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "晋艳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbb8b1412a3ba29b0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "authors": [
+    {"model":"magpie/group/kimi-k3.2-flash","effort":"high"},
+    {"model":"magpie/group/qwen-4-max","effort":"high"},
+    {"model":"magpie/auto/minimax-m4","effort":"high"}
+  ],
+  "verifier": [{"model":"magpie/group/deepseek-v4.1-flash-1214","effort":"high"}]
+}

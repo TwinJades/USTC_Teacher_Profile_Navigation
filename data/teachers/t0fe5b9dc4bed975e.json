@@ -1,0 +1,75 @@
+{
+  "id": "t0fe5b9dc4bed975e",
+  "name": "王宏志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "王宏志"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21178"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghongzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s148f254013a1b21f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "f4517b05eb23befd24de281719cac1a141a8b0989eda81c6b5ed92565f8ce096",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghongzhi/zh_CN",
+        "faculty:21178"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghongzhi/zh_CN/index.htm",
+      "id": "sf2706516dacf1802",
+      "fetched_at": "2026-12-29T16:34:57.880Z",
+      "content_hash": "a03c2def8ec1e2a4889610e5ed6645adbb7ca98d1126a2d927916ac66d95b2da",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王宏志"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王宏志 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghongzhi/zh_CN/zdylm/807148/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghongzhi/zh_CN/zdylm/807149/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghongzhi/zh_CN/zdylm/807150/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0fe5b9dc4bed975e"
+      ]
+    }
+  ]
+}

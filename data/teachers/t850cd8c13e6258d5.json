@@ -1,0 +1,187 @@
+{
+  "id": "t850cd8c13e6258d5",
+  "name": "王臻",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "王臻"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:20636"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangzhen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s409b9c1d6a6d2f91",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "74a435a789b092e1a8e17ee31c1850f2f6bce1a9b2f50aff441e7fc725e62acd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangzhen/zh_CN",
+        "faculty:20636"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王臻"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070205 凝聚态物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070205 凝聚态物理"
+        ],
+        "ids": [
+          "dslx:6569662"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王臻）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6569662"
+        }
+      ],
+      "id": "sd7c479123400a947",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "b5a30de6ad12f2f2ea280205deaefdb68b699c7bb0a8a43140494b8690bcf7cd",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569662"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王臻"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、1. 利用扫描透射电子显微镜S/TEM研究功能材料的构效关系",
+          "2、2. 原位低温原子分辨STEM-EELS技术及其在功能材料中的应用"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6569662"
+        ]
+      },
+      "id": "sb48e0565d4537c44",
+      "fetched_at": "2026-12-29T16:10:56.975Z",
+      "content_hash": "4fb594ecd160e806c28e6947850abb57813872a1c68371b1ae7f2c4685d5fd1a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569662"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王臻"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "wangzhen03@ustc.edu.cn"
+        ]
+      },
+      "id": "s2a7ffc37e194f91e",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "d4e0e07d3461eed80d3a4397606cfe242052f160a514e18f0ee4979d618e4ce3",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王臻:wangzhen03@ustc.edu.cn",
+        "email:wangzhen03@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangzhen/zh_CN/index.htm",
+      "id": "s1966830a8a2df68b",
+      "fetched_at": "2026-12-29T16:40:14.849Z",
+      "content_hash": "14b699b0febeac0158dd67e054fd5defd5858a8e3df0d67a7ae43d1272cde1f0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王臻"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "利用透射电子显微镜研究功能材料微结构和物性的关系"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2014年于中国科学院物理研究所取得理学博士学位",
+          "随后在路易斯安娜州立大学（LSU）和布鲁克海文国家实验室（BNL）从事博士后研究"
+        ],
+        "experience": [
+          "2014年于中国科学院物理研究所取得理学博士学位，随后在路易斯安娜州立大学（LSU）和布鲁克海文国家实验室（BNL）从事博士后研究。",
+          "2022年5月加入中国科学技术大学物理学院。"
+        ],
+        "groups": [
+          "布鲁克海文国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t850cd8c13e6258d5"
+      ]
+    }
+  ]
+}

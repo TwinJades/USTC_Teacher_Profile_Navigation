@@ -1,0 +1,126 @@
+{
+  "id": "td3fd0e2428c9de2c",
+  "name": "杜少甫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "杜少甫"
+        ],
+        "units": [
+          "公共管理学院、管理学",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4300"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://bs.ustc.edu.cn/sdu"
+        }
+      ],
+      "id": "sc711cdee4df4d3dc",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "0cf6be57596b9011cb079b5b15f92489e2cc60d05bccb1ff6e401366a0decd13",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4300"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5300&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：管理科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杜少甫"
+        ],
+        "units": [
+          "公共管理学院、管理学",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4300"
+        ],
+        "disciplines": [
+          "管理科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://bs.ustc.edu.cn/sdu"
+        }
+      ],
+      "id": "s0e46b3f49de3863f",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "651ae4efc2530db9e50802ddf3fcd014e233bcfcc23645e48c9c1dabb23d8eb9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4300"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5312&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：公共管理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杜少甫"
+        ],
+        "units": [
+          "公共管理学院、管理学",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4300"
+        ],
+        "disciplines": [
+          "公共管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://bs.ustc.edu.cn/sdu"
+        }
+      ],
+      "id": "s16f7c2619bd8dc33",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "1a3b3348845e2d0ff8a83e64c27f16f8b8cf906fe6fd904922598479b6bfc660",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4300"
+      ]
+    }
+  ]
+}

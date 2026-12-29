@@ -1,0 +1,59 @@
+{
+  "id": "tcbaa8b8b6016244d",
+  "name": "何丽娟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "何丽娟"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4044"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/helijuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7816de6ffa6758d1",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "34cbeee6350b988fe95abf263d400b65afd56c2d230f748eed46a827be838057",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/helijuan/zh_CN",
+        "faculty:4044"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/helijuan/zh_CN/index.htm",
+      "id": "sc59f5831988e8d0d",
+      "fetched_at": "2026-12-29T16:41:19.633Z",
+      "content_hash": "55cc000dccacfaa094a1b56be09797a0da3ab71969a4d96e0729ce56c29cf775",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何丽娟"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcbaa8b8b6016244d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "t965258fd671f1f2e",
+  "name": "刘志迎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "刘志迎"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7863"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0db448261db25189",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d9a226bfcc74835df5fda24735ad40d41a4a2048226206ab5be918111b6de920",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuzhiying/zh_CN",
+        "faculty:7863"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/index.htm",
+      "id": "sce8ff36431fbd76b",
+      "fetched_at": "2026-12-29T16:29:02.158Z",
+      "content_hash": "2a879f20309583e7a006c3a5fd446ed0c924e6b67647d187de9df03459267dd3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘志迎"
+        ],
+        "directions": [
+          "产业经济",
+          "创新管理",
+          "创新与互联网金融"
+        ],
+        "titles": [
+          "教授（博士生导师）"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "liuzhiy@ustc.edu.cn"
+        ],
+        "experience": [
+          "教授，博士生导师",
+          "安徽省级重点研究基地——工商管理创新研究中心主任",
+          "中国科大案例中心主任"
+        ],
+        "honors": [
+          "曾获得国家研究咨询一等奖",
+          "获得全国优秀百篇案例奖5项",
+          "省部级科技进步奖、省级社会科学著作奖、省委宣传部五个一工程“优秀一堂课”奖"
+        ],
+        "ids": [
+          "email:liuzhiy@ustc.edu.cn"
+        ],
+        "birth_year": 1964
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/zhym/220592/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/jxzy/220593/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/skxx/220594/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/jxcg/220595/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/hjxx/220596/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhiying/zh_CN/zsxx/220597/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t965258fd671f1f2e",
+        "email:liuzhiy@ustc.edu.cn"
+      ]
+    }
+  ]
+}

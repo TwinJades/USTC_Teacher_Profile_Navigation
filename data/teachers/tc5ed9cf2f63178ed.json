@@ -1,0 +1,125 @@
+{
+  "id": "tc5ed9cf2f63178ed",
+  "name": "张艳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "张艳"
+        ],
+        "units": [
+          "中国科学技术大学生命",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:13078"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyan1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s01f215f8a13e8959",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "96249921ab0773e70ac40df6aca81f83a4d63193927a7e75679458a6aa80dca4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyan1234/zh_CN",
+        "faculty:13078"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张艳"
+        ],
+        "units": [
+          "中国科学技术大学生命",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:13078"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyan1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44b1f077c58645a5",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "5348c715ca61d2bccf6463a842fd83cecb07d48164f0f69e95ce194ca93fe144",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyan1234/zh_CN",
+        "faculty:13078"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyan1234/zh_CN/index.htm",
+      "id": "s80ed0ca7c92c5257",
+      "fetched_at": "2026-12-29T16:29:00.610Z",
+      "content_hash": "820e12edc91f615928b111e7938ebd18ab6602429ce35a27ed6125d255030243",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张艳"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "疼痛的神经机制"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2012年于复旦大学获得神经生物学博士学位",
+          "Havard university）从事博士后研究"
+        ],
+        "experience": [
+          "2015-2018年在哈佛大学（Department of Neurobiology/Dana-farber Cancer Institute, Havard university）从事博士后研究，主要围绕疼痛的脊髓闸门控制机制研究。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc5ed9cf2f63178ed"
+      ]
+    }
+  ]
+}

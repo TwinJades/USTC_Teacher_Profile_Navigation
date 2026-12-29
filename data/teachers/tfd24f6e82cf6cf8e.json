@@ -1,0 +1,97 @@
+{
+  "id": "tfd24f6e82cf6cf8e",
+  "name": "吕敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "吕敏"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5666"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lvmin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s234f6c7288aa7426",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "a0bad3626c454373aa0cecd782815efd0799c4b232a979b5926abfc12da3e9af",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lvmin/zh_CN",
+        "faculty:5666"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吕敏"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "容错存储系统和图计算"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "lvmin05@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "吕敏 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460125/page.htm"
+        }
+      ],
+      "id": "s115c60e0411f5c2e",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "d4ade6e65e89b4b0a7bfb18a586b4242300818d1c5ea8eb2c88ecd6b6bfc0e06",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460125/page.htm",
+        "email:lvmin05@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lvmin/zh_CN/index.htm",
+      "id": "s2cde89a7a1a191b3",
+      "fetched_at": "2026-12-29T16:29:00.432Z",
+      "content_hash": "468e32d155c20bb2e193edcc4f26ca4de12b95f724005fed642b3cf8d7d0bb91",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吕敏"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfd24f6e82cf6cf8e"
+      ]
+    }
+  ]
+}

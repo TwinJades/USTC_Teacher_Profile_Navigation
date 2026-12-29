@@ -1,0 +1,75 @@
+{
+  "id": "t33c640aea185733e",
+  "name": "张运海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张运海"
+        ],
+        "units": [
+          "南京分院"
+        ],
+        "ids": [
+          "faculty:21321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyunhai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4eb881d5eeedd7ce",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "dc67e8938cdf9aac5edfd0c707508a0a69c0f289c6bdbbffe6e8a7c05904afb2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyunhai/zh_CN",
+        "faculty:21321"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyunhai/zh_CN/index.htm",
+      "id": "s8671f3490f1aeab9",
+      "fetched_at": "2026-12-29T16:34:45.401Z",
+      "content_hash": "3e2684a5adc174eb2779bddbf4f99d80ea343f40ca9616863acae8214bf1bad8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张运海"
+        ],
+        "recruitment": [
+          "登录 张运海"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyunhai/zh_CN/zdylm/805258/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyunhai/zh_CN/zdylm/805259/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyunhai/zh_CN/zdylm/805260/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t33c640aea185733e"
+      ]
+    }
+  ]
+}

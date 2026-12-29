@@ -1,0 +1,98 @@
+{
+  "id": "t530e4bc2142a428c",
+  "name": "潘东方",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "潘东方",
+          "Dongfang Pan"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7397"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s35fb017590783d5e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "992fac662ff3275689c408fd0b81cf079edb869b9a2f4f48091fb323e206991c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pandongfang/zh_CN",
+        "faculty:7397"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/index.htm",
+      "id": "s36daf6899ce21f3b",
+      "fetched_at": "2026-12-29T16:29:00.637Z",
+      "content_hash": "f16c179d15109b8300934d3cf70c3c6d58fc78615a3752b470d6b2da335040dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘东方"
+        ],
+        "directions": [
+          "功率/射频集成电路设计"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "experience": [
+          "现任中国科学技术大学国家示范性微电子学院特任教授、博士生导师。"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997615/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997616/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997617/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t530e4bc2142a428c"
+      ]
+    }
+  ]
+}

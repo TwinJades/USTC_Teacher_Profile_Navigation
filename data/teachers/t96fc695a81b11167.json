@@ -1,0 +1,70 @@
+{
+  "id": "t96fc695a81b11167",
+  "name": "黄守军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "黄守军"
+        ],
+        "units": [
+          "公共事务学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3975"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangshoujun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7b24893399ddf3d0",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "a3908bbf6838489cd3d1bfea84839e7a629ad6e801b9e369e2274f0efc03216c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangshoujun/zh_CN",
+        "faculty:3975"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangshoujun/zh_CN/index.htm",
+      "id": "sff1833e037c3bd11",
+      "fetched_at": "2026-12-29T16:35:13.268Z",
+      "content_hash": "8c5fce5db1f93014e30c8cefeda478455472c7e8050429adfb53ce7f88c39815",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄守军"
+        ],
+        "directions": [],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "管理科研楼"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t96fc695a81b11167"
+      ]
+    }
+  ]
+}

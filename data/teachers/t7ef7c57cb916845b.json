@@ -1,0 +1,102 @@
+{
+  "id": "t7ef7c57cb916845b",
+  "name": "牛谦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "牛谦"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:18235"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/niuqian/en/index.htm"
+        }
+      ],
+      "id": "s95c131b8519e2edc",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "db23039d144ac82d0b582ab17646681aa509c25d690f53ce43c9393af329c1ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/niuqian/zh_CN",
+        "faculty:18235"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "牛谦"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 凝聚态理论：拓扑与几何在输运磁性超导声学光学等凝聚态物理各个方面的应用"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "niuqian@ustc.edu.cn"
+        ]
+      },
+      "id": "scbfdf9c0f149fd16",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "5ff36165a8ed90b0a9feffffd9629eab65aedba5c239e48fa26b0c439909c2a2",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:牛谦:niuqian@ustc.edu.cn",
+        "email:niuqian@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "牛谦"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "niuqian@ustc.edu.cn"
+        ]
+      },
+      "id": "see8d9e0b557b5160",
+      "fetched_at": "2026-12-29T16:45:52.985Z",
+      "content_hash": "906659349f632c79b74372bfccdb6dcf1b20bdef6cd16e27f491bcc39eb86c8c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:牛谦:niuqian@ustc.edu.cn",
+        "email:niuqian@ustc.edu.cn"
+      ]
+    }
+  ]
+}

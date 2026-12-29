@@ -1,0 +1,109 @@
+{
+  "id": "t9fe97f57f8ddf5c7",
+  "name": "金松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "金松"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8382"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0f49055542f786df",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "9d37c359a4afa1d912283b3e8e3113e66a295ba192b76753fc0c6756da1a0646",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinsong/zh_CN",
+        "faculty:8382"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金松"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "能源化学",
+          "材料物理与化学"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "js199155@ustc.edu.cn"
+        ]
+      },
+      "id": "s2b12a6406497b050",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "ccaaa04c731e31a17b566f5f497a4854374325bf66203caad5c423b5b477d02c",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:金松:js199155@ustc.edu.cn",
+        "email:js199155@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinsong/zh_CN/index.htm",
+      "id": "sb5a9bd0c0c71efde",
+      "fetched_at": "2026-12-29T16:29:01.533Z",
+      "content_hash": "8b82a7cab46889e107a4ef9ac2ed4325112b2280134a67acf3d49e906b741d3a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金松"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2018年在中国科学技术大学取得博士学位（导师季恒星教授）",
+          "2018年7月至2020年8月在南开大学从事博士后研究（导师陈军院士）"
+        ],
+        "experience": [
+          "2018年7月至2020年8月在南开大学从事博士后研究（导师陈军院士）。",
+          "2020年9月加入中国科学技术大学，并从事电化学储能相关的研究工作。"
+        ],
+        "honors": [
+          "安徽省自然科学杰出青年基金获得者",
+          "2022年安徽省自然科学一等奖（第三完成人）",
+          "曾获中国科学院院长优秀奖"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9fe97f57f8ddf5c7"
+      ]
+    }
+  ]
+}

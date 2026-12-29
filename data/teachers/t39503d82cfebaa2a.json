@@ -1,0 +1,90 @@
+{
+  "id": "t39503d82cfebaa2a",
+  "name": "葛敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "葛敏"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:2264"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd9a858c8548c70d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0aec0cc8b279cf2dd098839e84b4213fb4925eb4735190e81588d2ccb01b4cf0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gemin/zh_CN",
+        "faculty:2264"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/index.htm",
+      "id": "sbf5b7e940a480522",
+      "fetched_at": "2026-12-29T16:29:02.756Z",
+      "content_hash": "e91edcd37015926a4bd0c5947ce868644b3c3b709d8cd218627690f6d14d1362",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "葛敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/zhym/41424/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/jxzy/41425/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/skxx/41426/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/jxcg/41427/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/hjxx/41428/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gemin/zh_CN/zsxx/41429/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t39503d82cfebaa2a"
+      ]
+    }
+  ]
+}

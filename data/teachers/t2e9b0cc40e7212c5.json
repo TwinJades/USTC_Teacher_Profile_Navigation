@@ -1,0 +1,40 @@
+{
+  "id": "t2e9b0cc40e7212c5",
+  "name": "花巧巧",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "花巧巧"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "qqhua@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼609"
+        ]
+      },
+      "id": "s7a2ea3c1c2c64c07",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "2afe1d6e295fdff0cc31eb70708ef451f881dd77ffaa6122131e1458e0b56e31",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:花巧巧:qqhua@ustc.edu.cn",
+        "email:qqhua@ustc.edu.cn"
+      ]
+    }
+  ]
+}

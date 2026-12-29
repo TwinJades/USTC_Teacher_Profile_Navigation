@@ -1,0 +1,103 @@
+{
+  "id": "t2405f7212c052c27",
+  "name": "武建昌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "武建昌"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:28535"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wujianchang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s532a153d7d810324",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "90d8ff173621f354b3d01aab4b44c891606a15c534970cb06696d083d61efb00",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wujianchang/zh_CN",
+        "faculty:28535"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wujianchang/zh_CN/index.htm",
+      "id": "s2095135ca4884292",
+      "fetched_at": "2026-12-29T16:29:01.933Z",
+      "content_hash": "d18dddad9873030576b9b54f48829eaaca1c1e1630f351e9f4249f97ff4c2994",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "武建昌"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2020年获北京大学博士学位"
+        ],
+        "experience": [
+          "2020年获北京大学博士学位，2020年10月至2025年9月在德国埃尔朗根-纽伦堡大学和亥姆霍兹研究所从事人工智能驱动的有机光电材料研究，重点聚焦钙钛矿太阳能电池中的空穴与电子传输材料。"
+        ],
+        "honors": [
+          "国家高层次青年人才"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 武建昌 特任教授 博士生导师 硕士生导师 电子邮箱： 联系方式：15256234682 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "groups": [
+          "精准智能化学全国重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wujianchang/zh_CN/zdylm/1023786/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wujianchang/zh_CN/zdylm/1023787/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wujianchang/zh_CN/zdylm/1023788/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2405f7212c052c27"
+      ]
+    }
+  ]
+}

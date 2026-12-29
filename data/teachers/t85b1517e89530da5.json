@@ -1,0 +1,61 @@
+{
+  "id": "t85b1517e89530da5",
+  "name": "皮雳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "皮雳"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:2796"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pili/zh_CN/index.htm"
+        }
+      ],
+      "id": "s698d7ee207e78282",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "c4ad50ae1e5927aec951878a4ba57aef713ff0a489446d33c1690cf52ae8920c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pili/zh_CN",
+        "faculty:2796"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pili/zh_CN/index.htm",
+      "id": "s899698f755de08d0",
+      "fetched_at": "2026-12-29T16:39:46.788Z",
+      "content_hash": "32be729564bb3db96e0a44f6d18dd535738f6d0a63bf2bc5f51716c636cc3cd3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "皮雳"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t85b1517e89530da5"
+      ]
+    }
+  ]
+}

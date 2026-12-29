@@ -1,0 +1,140 @@
+{
+  "id": "tee7484f30b275970",
+  "name": "陈春华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "陈春华"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5983"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3bc3b86c17df3573",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "5c48a212dbcf2c44a59d59b3e11da8eb55525730aa818ccbdfdf33b2c031a203",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenchunhua/zh_CN",
+        "faculty:5983"
+      ]
+    },
+    {
+      "url": "https://mse.ustc.edu.cn/3333/list2.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈春华"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "材料科学与工程系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "id": "sca4bd76a01e69bba",
+      "fetched_at": "2026-12-29T16:45:53.605Z",
+      "content_hash": "affdc424ad871a7beacf230daa43843c2af7a29867fda82bb4cff7bdb01f7421",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:陈春华"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/index.htm",
+      "id": "s07302933a363f584",
+      "fetched_at": "2026-12-29T16:38:31.767Z",
+      "content_hash": "fcde9496f9ab90db77c8896d41f1c544f5f885b0a012d227c261a53a63e8def2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈春华"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1981-1986 学士 中国科学技术大学应用化学系",
+          "1986-1989 硕士 中国科学技术大学材料科学系",
+          "1994-1998 博士 荷兰台夫特理工大学化学工程系"
+        ],
+        "experience": [
+          "1989-1992 讲师 中国科学技术大学材料科学系",
+          "1992-1994 合作研究员 荷兰屯特大学化学工程系",
+          "1998-2001 博士后 美国阿贡国家实验室",
+          "2001-2002 美国阿贡国家实验室",
+          "2002至今 教授 中国科学技术大学材料科学系"
+        ],
+        "honors": [
+          "2002年4月辞去在阿贡国家实验室的职位入选中国科学院人才引进计划",
+          "入选2014年Elsevier中国化学高被引榜单和2015年及2016年汤森路透全球高被引科学家榜单"
+        ],
+        "groups": [
+          "锂离子电池研究室",
+          "2002年4月辞去在阿贡国家实验室",
+          "美国阿贡国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/zhym/160432/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/jxzy/160433/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/skxx/160434/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/jxcg/160435/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/hjxx/160436/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenchunhua/zh_CN/zsxx/160437/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tee7484f30b275970"
+      ]
+    }
+  ]
+}

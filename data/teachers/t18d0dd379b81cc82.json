@@ -1,0 +1,89 @@
+{
+  "id": "t18d0dd379b81cc82",
+  "name": "张四海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张四海",
+          "Sihai Zhang"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2381"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shzhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5895eebb3a51be9b",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "8c0be19430397759a2eb395d1bdc50923832e874f7194181c2df219498eec0b6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shzhang/zh_CN",
+        "faculty:2381"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shzhang/zh_CN/index.htm",
+      "id": "s868dedb582f10d40",
+      "fetched_at": "2026-12-29T16:28:59.609Z",
+      "content_hash": "0617ecf7d0cd7d178d9806fc1de3a2a26c4e8bdad022687009b1e459bbb8c4bf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张四海",
+          "Sihai Zhang"
+        ],
+        "directions": [
+          "无线智能（无线通信和无线网络）、机器学习、集成电路工艺优化",
+          "获得省部级科技进步三等奖一项",
+          "年获得中国科协优秀论文奖一项",
+          "年获得WCSP2020年度会议最佳论文奖一项"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2002.9 - 2006.7 中国科学技术大学 计算机应用技术 博士 研究生",
+          "1999.9 - 2002.7 中国科学技术大学 计算机应用技术 硕士 硕士研究生",
+          "1992.9 - 1996.7 中国海洋大学 计算机应用技术 学士 本科"
+        ],
+        "experience": [
+          "2020.12 - 至今 中国科学技术大学 微电子学院 副教授",
+          "2009.4 - 2020.12 中国科学技术大学 电子工程与信息工程系 讲师-副教授",
+          "2002.7 - 2009.3 中国科学技术大学 计算机科学系 讲师"
+        ],
+        "honors": [
+          "获得省部级科技进步三等奖一项"
+        ],
+        "groups": [
+          "融合人工智能实验室（Hybrid Artificial Intelligence Lab，HAI LAB）",
+          "融合人工智能实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t18d0dd379b81cc82"
+      ]
+    }
+  ]
+}

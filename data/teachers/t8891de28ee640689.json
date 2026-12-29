@@ -1,0 +1,43 @@
+{
+  "id": "t8891de28ee640689",
+  "name": "程林",
+  "sources": [
+    {
+      "url": "https://sme.ustc.edu.cn/zdjswxnw_30996/list.htm",
+      "kind": "college",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程林"
+        ],
+        "units": [
+          "集成电路学院、国家示范性微电子学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "电源管理及模拟集成电路设计，包括算力芯片供电架构与电路",
+          "全集成电压调节器（IVR）",
+          "隔离电源芯片和模拟前端芯片等"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "程林 个人页面",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c30996a556909/page.htm"
+        }
+      ],
+      "id": "sda67d43455e8db86",
+      "fetched_at": "2026-12-29T16:45:55.770Z",
+      "content_hash": "526e6a782387df4aa537503079a846b2659ea2b1bc74998cbd3e8cfb05d1b07e",
+      "collector": "colleges",
+      "anchors": [
+        "sme.ustc.edu.cn/2022/0601/c30996a556909/page.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "t87c5308e2f36291b",
+  "name": "李林子",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "李林子"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:1196"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s707f2463214f5c04",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "ba7e069c8d0cd19f6ae05dfe9fc7689e854f5df50b787e34e2f66c858121dacc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lilinzi/zh_CN",
+        "faculty:1196"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/index.htm",
+      "id": "saa7f9407c593716a",
+      "fetched_at": "2026-12-29T16:29:02.772Z",
+      "content_hash": "9be39cff12da4ac58583ddc9b0968a0d5fb3e0cd757c525cf216000bea7c63e2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李林子"
+        ],
+        "directions": [
+          "微观经济学教学研究",
+          "应用经济学研究",
+          "经济思想史"
+        ],
+        "education": [
+          "本科毕业于安徽大学经济学院，获经济学学士学位",
+          "硕士毕业于中国科学技术大学管理学院，获管理学硕士学位"
+        ],
+        "experience": [
+          "毕业后留校任教"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/zhym/7248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/jxzy/7249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/skxx/7250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/jxcg/7251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/hjxx/7252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/zsxx/7253/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "微观经济学教学研究",
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/yjfx/7241/content/2945.htm#yjfx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t87c5308e2f36291b"
+      ]
+    }
+  ]
+}

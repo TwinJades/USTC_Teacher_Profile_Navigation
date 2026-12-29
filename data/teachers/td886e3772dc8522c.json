@@ -1,0 +1,90 @@
+{
+  "id": "td886e3772dc8522c",
+  "name": "张家海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "张家海"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:2178"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb7e449e74a27976",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "d785f79389b88f87bd0e355af061d8dc0e8d1c48d089f8d49b328cc29f7649f9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjiahai/zh_CN",
+        "faculty:2178"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/index.htm",
+      "id": "sa7f0f1e978ec0900",
+      "fetched_at": "2026-12-29T16:40:05.472Z",
+      "content_hash": "c1ad78b27b89efb559e1e49cc40844f4e3b0e9df7a8619addf6dfce107a303f9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张家海"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/zhym/38672/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/jxzy/38673/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/skxx/38674/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/jxcg/38675/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/hjxx/38676/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiahai/zh_CN/zsxx/38677/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td886e3772dc8522c"
+      ]
+    }
+  ]
+}

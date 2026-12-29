@@ -1,0 +1,85 @@
+{
+  "id": "td0ba68a4e2b97f48",
+  "name": "岳挺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "岳挺",
+          "Ting yue"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:3279"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yueting/zh_CN/index.htm"
+        }
+      ],
+      "id": "sff3a20e04988ea4f",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "4cb405e8db33bfd7a2b86dbadc09c4ecd8d7b05e1fdb4fc31a3e056ebe3da118",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yueting/zh_CN",
+        "faculty:3279"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yueting/zh_CN/index.htm",
+      "id": "s956f3558ac408724",
+      "fetched_at": "2026-12-29T16:29:01.060Z",
+      "content_hash": "42a7ca3296739f3ef59c3138df4e0b5c7c5703cf2b597126616fa24dee9c70f7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "岳挺",
+          "Ting yue"
+        ],
+        "recruitment": [
+          "登录 岳挺 高级工程师 教师英文名称：Ting yue 电子邮箱： 学位：博士 毕业院校：中国科学技术大学"
+        ],
+        "groups": [
+          "分子遗传操作团队",
+          "显微注射和胚胎操作团队",
+          "平台成果有力支撑了本校科研团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yueting/zh_CN/zdylm/1029738/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yueting/zh_CN/zdylm/1029739/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yueting/zh_CN/zdylm/1029740/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td0ba68a4e2b97f48"
+      ]
+    }
+  ]
+}

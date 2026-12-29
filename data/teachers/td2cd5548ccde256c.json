@@ -1,0 +1,35 @@
+{
+  "id": "td2cd5548ccde256c",
+  "name": "束娜",
+  "sources": [
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "束娜"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "emails": [
+          "shuna@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601109"
+        ]
+      },
+      "id": "s0b6031f17a12f1f3",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "5e034e81c537f68ae4c5406ec58b9c4135072bf435be43ba4661debf57d9c47a",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:束娜:shuna@ustc.edu.cn",
+        "email:shuna@ustc.edu.cn"
+      ]
+    }
+  ]
+}

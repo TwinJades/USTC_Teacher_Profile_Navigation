@@ -1,0 +1,35 @@
+{
+  "id": "taf55aff085566809",
+  "name": "丁家富",
+  "sources": [
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "丁家富"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "emails": [
+          "jfding@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603284"
+        ]
+      },
+      "id": "se36ff3880beeef8a",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "2ea9ff6e67c46e92b4575ae7509e7b4f95a96ba89fd2d7064b825887a11089c3",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:丁家富:jfding@ustc.edu.cn",
+        "email:jfding@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="中国科学技术大学教师公开信息导航：仅按中英文姓名检索，可按年龄、学院、职称、学科、导师、本科与进组筛选，查看联系方式、招生、课程、AI 概览与可追溯来源。"
+    />
+    <meta name="repo" content="" />
+    <title>教师目录 · 中科大教师导航</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Ctext x='32' y='45' font-family='PingFang SC,Microsoft YaHei,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%E5%B8%88%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      try {
+        var t = localStorage.getItem('ustc-teacher-nav.theme');
+        document.documentElement.dataset.theme = t === 'dark' || t === 'system' ? t : 'light';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <script type="module" src="assets/app.mjs"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./" aria-label="中科大教师导航 首页">
+          <span class="brand-mark" aria-hidden="true">师</span>
+          <span class="brand-name">中科大教师导航</span>
+          <span class="brand-sub">USTC Faculty</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="./" aria-current="page">教师目录</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            data-theme-state="light"
+            aria-label="切换外观主题"
+            title="切换外观主题"
+          >
+            <svg class="theme-icon icon-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="3.5"></circle>
+              <path d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1.05 1.05M14.25 14.25l1.05 1.05M15.3 4.7l-1.05 1.05M5.75 14.25l-1.05 1.05"></path>
+            </svg>
+            <svg class="theme-icon icon-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16.2 12.6A6.8 6.8 0 0 1 7.4 3.8a7 7 0 1 0 8.8 8.8Z"></path>
+            </svg>
+            <svg class="theme-icon icon-system" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.75" y="3.5" width="14.5" height="9.75" rx="1.6"></rect>
+              <path d="M7.5 16.5h5M10 13.25v3.25"></path>
+            </svg>
+            <span data-theme-label>浅色</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap" tabindex="-1">
+      <section class="page-hero">
+        <div class="hero-main">
+          <p class="eyebrow">中国科学技术大学 · 公开信息导航</p>
+          <h1>教师导航</h1>
+          <p class="hero-tagline">
+            按姓名查找教师档案，查看联系方式、招生与进组、课程、AI 概览及可追溯的原始来源。
+          </p>
+        </div>
+      </section>
+
+      <search>
+        <form id="filters" class="filters" method="get" action="./" aria-labelledby="search-heading">
+          <h2 id="search-heading" class="visually-hidden">搜索与筛选</h2>
+          <div class="search-row">
+            <div class="search-field">
+              <label for="q" class="visually-hidden">搜索教师姓名（中文或英文）</label>
+              <div class="search-input-wrap">
+                <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="8.5" cy="8.5" r="5.75"></circle>
+                  <path d="M13 13l4 4" stroke-linecap="round"></path>
+                </svg>
+                <input
+                  id="q"
+                  name="q"
+                  type="search"
+                  placeholder="输入教师的中文或英文姓名"
+                  autocomplete="off"
+                  autocapitalize="none"
+                  autocorrect="off"
+                  spellcheck="false"
+                  enterkeyhint="search"
+                />
+                <button
+                  type="button"
+                  id="clear-search"
+                  class="search-clear"
+                  aria-label="清除姓名搜索"
+                  title="清除姓名搜索"
+                  hidden
+                >
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4.5 4.5l11 11M15.5 4.5l-11 11"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <button
+              type="button"
+              id="filter-toggle"
+              class="btn secondary filter-toggle"
+              aria-expanded="false"
+              aria-controls="filter-panel"
+            >
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M3 5.5h9M15 5.5h2M3 10h3M9 10h8M3 14.5h6M12 14.5h5"></path>
+                <circle cx="13.5" cy="5.5" r="1.5"></circle>
+                <circle cx="7.5" cy="10" r="1.5"></circle>
+                <circle cx="10.5" cy="14.5" r="1.5"></circle>
+              </svg>
+              <span>高级筛选</span>
+              <span id="filter-count" class="count-badge" hidden></span>
+              <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6l4 4 4-4"></path>
+              </svg>
+            </button>
+            <button type="button" id="clear-filters" class="btn ghost" hidden>清除筛选</button>
+          </div>
+
+
+          <div id="active-filters" class="active-filters" aria-label="已选筛选" hidden></div>
+
+          <div id="filter-panel" class="filter-panel" hidden>
+            <p class="search-hint">同类条件任选其一，不同类别需同时满足。</p>
+            <div id="facet-groups" class="facet-groups"></div>
+            <div class="filter-panel-foot">
+              <p class="field-note">筛选即时生效并写入地址栏，可直接复制链接分享当前结果。</p>
+              <button type="button" id="panel-done" class="btn secondary small">收起筛选</button>
+            </div>
+          </div>
+        </form>
+      </search>
+
+      <section class="results" aria-labelledby="results-heading">
+        <div class="results-head">
+          <h2 id="results-heading" class="visually-hidden">教师列表</h2>
+          <p id="result-status" class="result-status" role="status" aria-live="polite">正在加载教师目录…</p>
+        </div>
+
+        <div id="load-error" class="card state-card load-error" role="alert" hidden>
+          <p id="load-error-text">教师目录加载失败。</p>
+          <button type="button" id="retry-load" class="btn secondary">重试</button>
+        </div>
+
+        <noscript>
+          <p class="card state-card">请启用 JavaScript 以使用搜索与教师目录。</p>
+        </noscript>
+
+        <ul id="teacher-list" class="teacher-grid" role="list"></ul>
+        <button id="more-results" type="button" class="btn" hidden>显示更多教师</button>
+
+        <div id="empty-state" class="card state-card empty-state" hidden>
+          <p id="empty-text">没有找到匹配的教师。</p>
+          <button type="button" id="empty-clear" class="btn secondary">清空搜索与筛选</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-notes">
+          <p>
+            档案来自公开资料，未确认归属的同名记录可能分列。年龄段按公开出生年份估算。<a href="data/coverage.json">收录情况</a>
+          </p>
+          <p>
+            招生资格与名额请以院系及导师最新通知为准；AI 概览仅供参考，请以来源为准。
+            <a data-repo-link href="#" target="_blank" rel="noopener noreferrer" hidden>项目仓库</a>
+          </p>
+        </div>
+        <p class="footer-meta">中科大教师导航</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "id": "t3b2ae65b848e702d",
+  "name": "高永翔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "高永翔"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7580"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8546663b6617bd13",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "8d31a771d3dcd7c8be5356aac36668f78aa8774b3df97ca532ba03b4f5c7a999",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaoyongxiang/zh_CN",
+        "faculty:7580"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/index.htm",
+      "id": "s664877f1bf3f87c7",
+      "fetched_at": "2026-12-29T16:43:16.112Z",
+      "content_hash": "ec9e804dc5c26c5ab4e558708264cd77ef6c33b5bf00b816d9f0a68ad560892f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高永翔"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/zhym/211536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/jxzy/211537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/skxx/211538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/jxcg/211539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/hjxx/211540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gaoyongxiang/zh_CN/zsxx/211541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3b2ae65b848e702d"
+      ]
+    }
+  ]
+}

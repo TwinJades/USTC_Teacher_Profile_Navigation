@@ -1,0 +1,59 @@
+{
+  "id": "t1c8febd6dfac4b87",
+  "name": "陈家富",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "陈家富"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:5312"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjiafu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd37172e80333b70",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "44ec7b54170bc4f8a170e8740029ddece8304e84ca6bc5da64462c26485a5c7f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjiafu/zh_CN",
+        "faculty:5312"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjiafu/zh_CN/index.htm",
+      "id": "sc1f691d81668acb9",
+      "fetched_at": "2026-12-29T16:38:25.973Z",
+      "content_hash": "c09ea7d1b06c08b7927dcd987a3374cfa6dd28c5b3656bbeb67e01e439322738",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈家富"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1c8febd6dfac4b87"
+      ]
+    }
+  ]
+}

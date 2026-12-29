@@ -1,0 +1,94 @@
+{
+  "id": "t2075f9e7e4c6fd5f",
+  "name": "刘海燕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "刘海燕"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6751"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa50fe8ce3904a102",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "e5b61e2d531a0c69ad74591277756feaeafa265a3b5aa6946cf3c9738596d90b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhaiyan/zh_CN",
+        "faculty:6751"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/index.htm",
+      "id": "s8a218f29bf19ff47",
+      "fetched_at": "2026-12-29T16:37:57.357Z",
+      "content_hash": "2819c31f137f514af86930800ad0bfaca1b0ff12bcbb012a1939bd17f7961cdd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘海燕"
+        ],
+        "directions": [
+          "蛋白质空间结构和动力学的计算机模拟方法与应用；",
+          "蛋白质设计理论与实验方法及其在合成生物学中的应用。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/zhym/185008/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/jxzy/185009/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/skxx/185010/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/jxcg/185011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/hjxx/185012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuhaiyan/zh_CN/zsxx/185013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2075f9e7e4c6fd5f"
+      ]
+    }
+  ]
+}

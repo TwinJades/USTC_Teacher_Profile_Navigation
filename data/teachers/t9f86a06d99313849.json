@@ -1,0 +1,70 @@
+{
+  "id": "t9f86a06d99313849",
+  "name": "徐以会",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "徐以会",
+          "Yihui Xu"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:27537"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuyihui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f33300f65236240",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "b1942014779214ffece5d26d2553ee79a8eb01b2d4c1e4ccabef58ef4ea5cb42",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuyihui/zh_CN",
+        "faculty:27537"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuyihui/zh_CN/index.htm",
+      "id": "sb1b0ef87dae28f2c",
+      "fetched_at": "2026-12-29T16:29:00.935Z",
+      "content_hash": "d95bfc923398e1be51ffae6daa4846349ca97111258501c7655dd74c2d726c53",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐以会",
+          "Yihui Xu"
+        ],
+        "directions": [],
+        "titles": [
+          "副研究员"
+        ],
+        "offices": [
+          "国家同步辐射实验室5号楼"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9f86a06d99313849"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "tfb76456fdd10f0e4",
+  "name": "韦正德",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "韦正德"
+        ],
+        "units": [
+          "心理学系(筹)",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5148"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weizhengde/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa3ae1ce76f4e0fd1",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "48588be4b77c904dbd0785ff0fce0158fcac738a89da6c6cf552513c0ba2dfaf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weizhengde/zh_CN",
+        "faculty:5148"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "韦正德"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "心理学系（筹）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "韦正德 个人页面",
+          "url": "https://psy.ustc.edu.cn/2022/1121/c27895a581684/page.htm"
+        }
+      ],
+      "id": "s3be775ce78a30d10",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "8469b079c855ac2d2b518d30e06aba534ce1edd47403814ef262c3adbcfd9c5e",
+      "collector": "colleges",
+      "anchors": [
+        "psy.ustc.edu.cn/2022/1121/c27895a581684/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weizhengde/zh_CN/index.htm",
+      "id": "s48cc32df394c1855",
+      "fetched_at": "2026-12-29T16:29:01.451Z",
+      "content_hash": "05c199411c4ebd7afc3029c60520bcd36fc5517a02b7390983087962eba3a74f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韦正德"
+        ],
+        "directions": [
+          "包含两方面：",
+          "采用神经影像技术研究成瘾等精神疾病相关的认知损伤和神经机制",
+          "以及发展新型干预技术对成瘾等精神疾病进行干预研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "offices": [
+          "人文与社会科学学院B329"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 韦正德 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/weizhengde/zh_CN/index.htm 副教授 电子邮箱： 学历：研究生(博士)毕业 办公地点：人文与社会科学学院B329 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/weizhengde/zh_CN/zdylm/936509/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weizhengde/zh_CN/zdylm/936510/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weizhengde/zh_CN/zdylm/936511/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfb76456fdd10f0e4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "t9323a3ffc1c4a1b7",
+  "name": "田杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "田杰"
+        ],
+        "units": [
+          "工程科学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1294"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd3230d9eb476daee",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "dc16382056bd6267f0eb6fb85ece6b4aed64bab23508329ad0d5a89c2bc25a7e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianjie/zh_CN",
+        "faculty:1294"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianjie/zh_CN/index.htm",
+      "id": "sedeeb318384acbca",
+      "fetched_at": "2026-12-29T16:41:44.080Z",
+      "content_hash": "387e6d0abed0297c0379b82635e3933a6b253488d5088036253c360d5d39ad76",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田杰"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 田杰 的个人主页 http://faculty.ustc.edu.cn/tianjie/zh_CN/index.htm 电子邮箱： 联系方式：0551-63606424 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/tianjie/zh_CN/zdylm/999404/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tianjie/zh_CN/zdylm/999405/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tianjie/zh_CN/zdylm/999406/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9323a3ffc1c4a1b7"
+      ]
+    }
+  ]
+}

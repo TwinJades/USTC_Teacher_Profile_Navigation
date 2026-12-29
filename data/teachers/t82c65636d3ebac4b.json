@@ -1,0 +1,90 @@
+{
+  "id": "t82c65636d3ebac4b",
+  "name": "刘恒劼",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "刘恒劼"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7445"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0a95a6c204d6bd06",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0eda40c1f475a9f1ef5450268760d0705eaa0b27b54e008994385381f833dcef",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhengjie/zh_CN",
+        "faculty:7445"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/index.htm",
+      "id": "s207c5ed275208448",
+      "fetched_at": "2026-12-29T16:29:02.580Z",
+      "content_hash": "485262b7d7a937242d66d5b9df83ced448a2a2aa7554cdc25e44ea5148d21fae",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘恒劼"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/zhym/992211/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/jxzy/992219/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/skxx/7881/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/jxcg/7884/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/hjxx/992213/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuhengjie/zh_CN/zsxx/992215/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t82c65636d3ebac4b"
+      ]
+    }
+  ]
+}

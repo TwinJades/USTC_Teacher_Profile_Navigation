@@ -1,0 +1,55 @@
+{
+  "id": "tfbc8ce7bafcb5fba",
+  "name": "汪枭睿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "汪枭睿"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:9205"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s71956b2659fcae13",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "bfa5fbaea69fc9fb64101ed6377c201e6df23c6c26f2ced641ed33b03f2f7335",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiaorui/zh_CN",
+        "faculty:9205"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiaorui/zh_CN/index.htm",
+      "id": "sbc774e96714ee483",
+      "fetched_at": "2026-12-29T16:41:24.603Z",
+      "content_hash": "ac262d6cffb7fa2abac8cd007b1183c4c74ca26777c2c470b7e8fcef44339bdd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪枭睿"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfbc8ce7bafcb5fba"
+      ]
+    }
+  ]
+}

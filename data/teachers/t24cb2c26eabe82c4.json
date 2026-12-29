@@ -1,0 +1,150 @@
+{
+  "id": "t24cb2c26eabe82c4",
+  "name": "俞能海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "俞能海"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1251"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf1e20214452b0a63",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "f315fc6ae70db3069792c1c929ce9fab93cb45acac11134cc34ff8f1e7c6d23e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yunenghai/zh_CN",
+        "faculty:1251"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/zg/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 正高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "俞能海"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "俞能海 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0312/c25038a476133/page.htm"
+        }
+      ],
+      "id": "s12d22ed24c8c7cd7",
+      "fetched_at": "2026-12-29T16:45:55.653Z",
+      "content_hash": "0f47be81f1906d7ae56a33da5d559dac70f92f790182667506da2997945670d0",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0312/c25038a476133/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm",
+      "id": "s70b6494ff8c07650",
+      "fetched_at": "2026-12-29T16:29:02.866Z",
+      "content_hash": "9127541e5253113c27a7c42ccbad30e71abbee9907d30e5b7e7c7bed058b5120",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "俞能海"
+        ],
+        "directions": [
+          "人工智能安全"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1983年9月－1987年7月在南京邮电大学通信工程系攻读并获得工学学士学位",
+          "1989年8月－1992年3月在清华大学电子工程系攻读并获得工学硕士学位",
+          "自1998年9月－2004年12月，在职攻读并获得中国科学技术大学信息与通信工程专业博士学位"
+        ],
+        "experience": [
+          "1992年4月至今，在中国科学技术大学电子工程与信息科学系从事教学、科研工作",
+          "2005年9月,至今,兼任信息科学技术学院信息安全专业主任",
+          "1999年，前往日本东京大学工学部做短期学术访问研究",
+          "2005年1月，前往香港中文大学与香港理工大学做短期学术访问"
+        ],
+        "honors": [
+          "国家网络安全优秀教师奖",
+          "宝钢优秀教师奖",
+          "安徽省教学成果奖特等奖",
+          "荣获军队科学技术进步奖一等奖",
+          "安徽省自然科学奖一等奖等"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zhym/9008/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/jxzy/9009/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/skxx/9010/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/jxcg/9011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/hjxx/9012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t24cb2c26eabe82c4"
+      ]
+    }
+  ]
+}

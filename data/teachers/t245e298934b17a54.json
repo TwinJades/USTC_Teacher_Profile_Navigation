@@ -1,0 +1,123 @@
+{
+  "id": "t245e298934b17a54",
+  "name": "谭树堂",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "谭树堂"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6346"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tanshutang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa3c668ea508a1d03",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "cd61ff5035f618001261e6f2e719ff48f55716889b136122e07e31bae2da7f30",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tanshutang/zh_CN",
+        "faculty:6346"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "谭树堂"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6346"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tanshutang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sac8bf85af2f94afb",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "01b4a2a55a9a300cc6a929f4126d7e4a8cd2accfb3370e6d00d3833e00b9fcc3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tanshutang/zh_CN",
+        "faculty:6346"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tanshutang/zh_CN/index.htm",
+      "id": "s31a8acabf05f10ba",
+      "fetched_at": "2026-12-29T16:29:01.316Z",
+      "content_hash": "c6b73485ed251435a3d6c1cbcf8121213f001dbeeeb17bd4b6c2b4de1e1b9ef4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谭树堂"
+        ],
+        "directions": [
+          "植物激素生长素极性运输调控因子的鉴定和分子机理研究",
+          "生长素及其相关途径影响植物株型和根系形态的分子机制。",
+          "植物激素水杨酸与生长素互作调控植物生长发育的研究",
+          "植物天然产物的细胞生物学活性和分子机理。"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "School of Life Sciences, Division of Life Sciences and Medicine, University of Science and Technology of China"
+        ],
+        "education": [
+          "2005.9 - 2009.7 山东大学 生物学 学士 本科",
+          "2009.9 - 2015.7 中国科学院 遗传学 博士 博士研究生毕业"
+        ],
+        "experience": [
+          "2020.11 - 至今 中国科学技术大学 特任教授",
+          "2015.6 - 2020.10 奥地利科学与技术研究所 博士后"
+        ],
+        "groups": [
+          "植物细胞与发育（谭树堂课题组）",
+          "谭树堂课题组"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t245e298934b17a54"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "t56f50934337777ac",
+  "name": "孙灿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "孙灿"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:6178"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s546afbaf47afc998",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "5ca58f7e00eb2ff8b67cea8f85e8e8b5d4e002372ee0c6515de9fd1fc6a22fe2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suncan/zh_CN",
+        "faculty:6178"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5300&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：管理科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "孙灿"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:6178"
+        ],
+        "disciplines": [
+          "管理科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf5697f9b63705b56",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "e5c5b6c6f8bd7499418001cda26cc4a0cbb2fb7754858eb6c7b9b89f67701c26",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suncan/zh_CN",
+        "faculty:6178"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/index.htm",
+      "id": "s5cae2991e8f934f1",
+      "fetched_at": "2026-12-29T16:29:03.172Z",
+      "content_hash": "e9d0daaa8c7d2e04cf93823e6b6f795798b331b82f80259daa3035b87ec1cac2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙灿"
+        ],
+        "disciplines": [
+          "管理科学与工程"
+        ],
+        "directions": [
+          "信息系统经济学、数据经济、供应链"
+        ],
+        "education": [
+          "2009年在山东大学获得管理学学士和理学学士",
+          "2012年在上海交通大学获得管理学硕士",
+          "2018年在加拿大University of Alberta商学院获得博士"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 孙灿 特任研究员 电子邮箱： 学位：博士 学科：管理科学与工程 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/zdylm/1022856/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/zdylm/1022857/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/suncan/zh_CN/zdylm/1022858/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t56f50934337777ac"
+      ]
+    }
+  ]
+}

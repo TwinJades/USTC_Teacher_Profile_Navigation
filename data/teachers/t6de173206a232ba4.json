@@ -1,0 +1,103 @@
+{
+  "id": "t6de173206a232ba4",
+  "name": "姜晓枫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "姜晓枫"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:21610"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb037075ed7dfc60",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "3032baa25682149004beab3ac230779f6d7fc4a5c0c32a42bad88413c7dcdcb9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN",
+        "faculty:21610"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/index.htm",
+      "id": "s6bf644310010dfd8",
+      "fetched_at": "2026-12-29T16:28:59.682Z",
+      "content_hash": "4f1308b5127bf1aa502b657078ae18f28efa7d141b30fd5a75f86bc2a3dacaa9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜晓枫"
+        ],
+        "directions": [
+          "量子通信网络",
+          "量子智能计算",
+          "无人机集群大模型",
+          "多智能体强化学习"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2008.9 -- 2013.6 中国科学技术大学 控制科学与工程 研究生 博士",
+          "2004.9 -- 2008.6 中国科学技术大学 信息与通信工程 本科 学士"
+        ],
+        "experience": [
+          "2022.3 -- 至今 中国科学技术大学 信息科学技术学院自动化系 副教授",
+          "2017.7 -- 2022.3 中国科学技术大学 信息科学技术学院自动化系 副研究员",
+          "2016.1 -- 2017.1 Columbia University 电气工程系 访问学者",
+          "2013.7 -- 2017.6 中国科学技术大学 信息科学技术学院自动化系 博士后"
+        ],
+        "honors": [
+          "获评世界互联网领先科技成果、未来网络领先创新科技成果和装发优秀验收成果等科研奖励",
+          "入选中国科学院青年创新促进会会员"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 姜晓枫 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/index.htm 副教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950184/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950185/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jiangxiaofeng12/zh_CN/zdylm/950186/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6de173206a232ba4"
+      ]
+    }
+  ]
+}

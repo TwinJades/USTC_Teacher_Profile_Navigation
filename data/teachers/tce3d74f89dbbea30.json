@@ -1,0 +1,75 @@
+{
+  "id": "tce3d74f89dbbea30",
+  "name": "黄宏华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "黄宏华"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21070"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huanghonghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5106c0c1a4519631",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a1645b04c4bb14ba2815b5fd2975624ad2240715eff4d57774251a6d953274dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huanghonghua/zh_CN",
+        "faculty:21070"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huanghonghua/zh_CN/index.htm",
+      "id": "s8290c4c61362a209",
+      "fetched_at": "2026-12-29T16:29:03.182Z",
+      "content_hash": "69416c417cc263b85c6833be3db9bbc16860b8ec26f3a14e6955c38a560b0953",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄宏华"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huanghonghua/zh_CN/zdylm/807118/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huanghonghua/zh_CN/zdylm/807119/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huanghonghua/zh_CN/zdylm/807120/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tce3d74f89dbbea30"
+      ]
+    }
+  ]
+}

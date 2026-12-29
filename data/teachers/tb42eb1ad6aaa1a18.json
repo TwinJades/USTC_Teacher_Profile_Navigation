@@ -1,0 +1,93 @@
+{
+  "id": "tb42eb1ad6aaa1a18",
+  "name": "王冬青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "王冬青"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:2258"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa11ab6f609cce62e",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "37bbc8fb11d8f4f642b1386d12e46af5c4b78e3ec50351fc1189e1ffb10cda44",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangdongqing/zh_CN",
+        "faculty:2258"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/index.htm",
+      "id": "s8ac463aee546a390",
+      "fetched_at": "2026-12-29T16:29:01.635Z",
+      "content_hash": "7daa1fcea6119e053fad195fefa4b8a6ce3b79b9ea657621972be0d717943c50",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王冬青"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/zhym/41232/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/jxzy/41233/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/skxx/41234/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/jxcg/41235/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/hjxx/41236/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongqing/zh_CN/zsxx/41237/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb42eb1ad6aaa1a18"
+      ]
+    }
+  ]
+}

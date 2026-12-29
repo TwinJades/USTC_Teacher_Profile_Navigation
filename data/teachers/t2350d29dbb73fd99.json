@@ -1,0 +1,83 @@
+{
+  "id": "t2350d29dbb73fd99",
+  "name": "李星",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "李星"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29200"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://bs.ustc.edu.cn/chinese/profile-2754.html"
+        }
+      ],
+      "id": "sfe6106c55c66c52c",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "7c98bd4bdb02c1c40ee3ec3996c4ce4d11e9ad1869796a23cb1565edb2f15881",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:29200"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5302&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：工商管理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李星"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29200"
+        ],
+        "disciplines": [
+          "工商管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://bs.ustc.edu.cn/chinese/profile-2754.html"
+        }
+      ],
+      "id": "scf88ed6e8301e3e7",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "a698d6788fee6774e72da94528d309fa0d56145cfb0381db66cef51cdb29c6f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:29200"
+      ]
+    }
+  ]
+}

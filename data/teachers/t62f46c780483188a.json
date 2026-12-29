@@ -1,0 +1,81 @@
+{
+  "id": "t62f46c780483188a",
+  "name": "蒋建成",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "蒋建成"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070103 概率论与数理统计"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜数学科学学院｜0701数学｜070103 概率论与数理统计"
+        ],
+        "ids": [
+          "dslx:6573609"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（蒋建成）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573609"
+        }
+      ],
+      "id": "s8f144229bcf9b7fb",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "0d54de5e23d1f5d797460c676f6fb65f030558d864348115083e3e53cf4b24d7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573609"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "蒋建成"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、一、非参数建模：申请人系统开发了广义似然比（GLR）与经验似然比（ELR）等检验框架，成为领 域基准方法。Fan and Jiang (2005, JASA) 被引212次，被Wu and Stefanski (2015) 等多篇权威 论文引用并作为理论基础。在Annals of Statistics (2011) 提出广义GLR统计量，首次解决连续 随机过程马尔可夫性检验难题；Statistica Sinica (2003) 首创时变系数随机扩散模型并运用于B lack-Scholes模型检验。2024年于Biometrika和Bernoulli发表论文，分别为高维错误设定广义线 性模型构建推断框架，以及提出非嵌套模型选择的ELR新标准，获美国银行等机构关注。 二、大数据分析：提出“特征增强+分类”框架（Fan et al., 2016, JASA，被引50次），应用于 垃圾邮件识别与肺癌筛查；证明高维Cox模型正则化估计量的oracle性质（Bradic, Fan & Jiang, 2011, Ann. Stat., 被引184次），精准识别非霍奇金淋巴瘤关键基因，被评价为“高维生物标志 物选择的奠基性工作”。提出的WCQR估计方法（Jiang et al., 2012, Stat. Sin., 被引110次） 被公认为“提升分位数回归效率的标杆方法”。",
+          "2、三、生存分析：在Biometrika、JASA、JRSSB等期刊发表多项方法论研究，其中Cai et al. (2008, JRSSB) 提出多元时变系数Cox模型的轮廓偏似然估计方法，被Cheng et al. (2009, JASA) 评价 为“实现模型灵活性与解释力的最佳平衡”。Wei et al. (2018) 多次引用其算法并沿袭研究路径<b"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573609"
+        ]
+      },
+      "id": "s597ff537a776da6a",
+      "fetched_at": "2026-12-29T16:10:56.956Z",
+      "content_hash": "daf63c3fe71add02e987b98e2c27d5ee16975ddf4b8d6e8d57752a2bc16e1db4",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573609"
+      ]
+    }
+  ]
+}

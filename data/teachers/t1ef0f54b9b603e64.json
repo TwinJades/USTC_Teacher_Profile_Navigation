@@ -1,0 +1,218 @@
+{
+  "id": "t1ef0f54b9b603e64",
+  "name": "李涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "李涛"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6880"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tlitao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6790b3592cb37e2d",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "5b1609d4dc17c1834c81fba5e4c5408ef83286b369984d23f6649f5082d4143f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tlitao/zh_CN",
+        "faculty:6880"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "李涛"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "070302 分析化学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜化学与材料科学学院｜0703化学｜070302 分析化学"
+        ],
+        "ids": [
+          "dslx:4761"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（李涛）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=4761"
+        }
+      ],
+      "id": "s8f2f08681321404d",
+      "fetched_at": "2026-12-29T16:10:56.913Z",
+      "content_hash": "4d07a61888f4ba0cddc4867d72e1569dd97b91391cd6cac259b672fe4f84002a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4761"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "李涛"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "070300 化学"
+        ],
+        "directions": [
+          "1、DNA纳米器件",
+          "2、细胞分析"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜070300 化学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:4761"
+        ]
+      },
+      "id": "s2e771bb390e0e07e",
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "content_hash": "c21c2b2bad58db9dc38f286ab2a7dc7401ce88d89a056195d53194c892c57dc8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:4761"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李涛"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "分析化学",
+          "化学生物学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "tlitao@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601813"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李涛 个人页面",
+          "url": "http://chem.ustc.edu.cn/2015/0713/c2474a17106/page.htm"
+        }
+      ],
+      "id": "s784a8216d4dded6f",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "3d0259ca47da3d477f4a091b075faf238a7ccc1951ac2724977e5c6c0fda0213",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2015/0713/c2474a17106/page.htm",
+        "email:tlitao@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tlitao/zh_CN/index.htm",
+      "id": "s50eaf4b17ee5ae1e",
+      "fetched_at": "2026-12-29T16:29:01.678Z",
+      "content_hash": "9e3714ffb103d9e7359d77c26887541ba34a440dff11238b4686e0f0525014f5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李涛"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "DNA智能纳米器件及细胞分析与调控应用",
+          "DNA嵌合体及小核酸药物设计与靶向疗法研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1997.9－2001.6，山西大学，学士",
+          "2001.9－2004.6，武汉大学，硕士",
+          "2007.9－2011.1，中科院长春应用化学研究所，博士"
+        ],
+        "experience": [
+          "2004.7－2007.8，中科院长春应用化学研究所，助理研究员",
+          "2011.2－2014.4，德国波恩大学，洪堡学者/博士后",
+          "2014.5－2015.6，美国亚利桑那州立大学，博士后",
+          "2015.7月至今，中国科学技术大学化学系，教授"
+        ],
+        "honors": [
+          "2015年入选中组部海外高层次人才引进计划并回国独立开展工作"
+        ],
+        "groups": [
+          "士毕业于中科院长春应用化学研究所电分析国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~tlitao/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1ef0f54b9b603e64"
+      ]
+    }
+  ]
+}

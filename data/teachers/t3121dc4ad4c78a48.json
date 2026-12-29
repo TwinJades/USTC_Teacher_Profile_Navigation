@@ -1,0 +1,40 @@
+{
+  "id": "t3121dc4ad4c78a48",
+  "name": "郭玉东",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郭玉东"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "yudong@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼520"
+        ]
+      },
+      "id": "s3cae13c3b2fcddac",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b02c54376014479adb9e890a7b13394fbe3d11e63aa55a188cef41a552946ab0",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:郭玉东:yudong@ustc.edu.cn",
+        "email:yudong@ustc.edu.cn"
+      ]
+    }
+  ]
+}

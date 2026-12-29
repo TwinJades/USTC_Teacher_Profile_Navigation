@@ -1,0 +1,88 @@
+{
+  "id": "tb7c4a1e7ac6cb32d",
+  "name": "陈志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "陈志"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8289"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenzhi12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s90a1279f2f37c3d7",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "80a8aec4fb295e3b7122ffdbb8ef8384c80ec60f62dd1aefc9a653701097c58c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenzhi12/zh_CN",
+        "faculty:8289"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈志"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s4090ece48f9c8c33",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "9e2588ee08ed680f832fede4b4d33549076787ead6dd68842052684e63bd7d69",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:陈志"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenzhi12/zh_CN/index.htm",
+      "id": "se991b9c73fd9ec4f",
+      "fetched_at": "2026-12-29T16:43:05.835Z",
+      "content_hash": "5f65448f6e9bd992d94db61f394d6b8cee92bcc441b0ec2f2df2043babea33f4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈志"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb7c4a1e7ac6cb32d"
+      ]
+    }
+  ]
+}

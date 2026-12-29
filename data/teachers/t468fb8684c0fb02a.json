@@ -1,0 +1,118 @@
+{
+  "id": "t468fb8684c0fb02a",
+  "name": "宫磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "宫磊"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7393"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gonglei1/en/index.htm"
+        }
+      ],
+      "id": "s84773b56444265fb",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d16f3e02a7c31aa4853a6e7fd877fb23d043c62d97d289e74907ee5a6fa195b4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gonglei1/zh_CN",
+        "faculty:7393"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "宫磊"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7393"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gonglei1/en/index.htm"
+        }
+      ],
+      "id": "s86a98776959cf2d3",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "e4e364d50e8067a5d24db71e854cf1a763e48a6c2114e0ad1af78adce05c0250",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gonglei1/zh_CN",
+        "faculty:7393"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "宫磊"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "智能计算系统",
+          "智能处理器架构",
+          "FPGA硬件加速"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "leigong0203@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "宫磊 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/1203/c23239a462623/page.htm"
+        }
+      ],
+      "id": "s2c61596d2a1795af",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "0a0fbcc426de5f267502d820866aea66f43c0b57230c0ebb0e9b82fc1ca73f42",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/1203/c23239a462623/page.htm",
+        "email:leigong0203@ustc.edu.cn"
+      ]
+    }
+  ]
+}

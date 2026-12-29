@@ -1,0 +1,82 @@
+{
+  "id": "t079d018dd8c4db75",
+  "name": "曾佑成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "曾佑成"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:28301"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cengyoucheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s277047e60e6d2013",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "f66f71e862f02f936d93ec8de2fea7465d16647aea352db43a2a75854d52c8da",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cengyoucheng/zh_CN",
+        "faculty:28301"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cengyoucheng/zh_CN/index.htm",
+      "id": "s083ae030a4002913",
+      "fetched_at": "2026-12-29T16:29:01.934Z",
+      "content_hash": "9c2f8e2a7f40a90a551d69aaacc4c53d20e140078c5ab922612dd0084b8c9948",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾佑成"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 曾佑成 ( 博士后研究员 ) 的个人主页 http://faculty.ustc.edu.cn/cengyoucheng/zh_CN/index.htm 博士后研究员 电子邮箱： 学历：研究生(博士)毕业 学位：博士",
+          "欢迎您的访问",
+          "博士后研究员",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/cengyoucheng/zh_CN/zdylm/1021137/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cengyoucheng/zh_CN/zdylm/1021138/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cengyoucheng/zh_CN/zdylm/1021139/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t079d018dd8c4db75"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "te3180ff4c72b4ec9",
+  "name": "石攀",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "石攀"
+        ],
+        "units": [
+          "化学系",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1680"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s665c54f266ca6faa",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "a4ba5bc3044c1d1f2728eef403391493894c12941f0975c96eead1a92d8ae453",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shipan/zh_CN",
+        "faculty:1680"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石攀"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "化学生物学",
+          "无机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "shipan@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "石攀 教师主页",
+          "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4189774ca784cd44",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "d97d2991a743cfdcbd7c13848540ba5089833cabd2cd896e38e76dc3be03926b",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/shipan/zh_CN",
+        "email:shipan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/index.htm",
+      "id": "s7347ad44c85805c0",
+      "fetched_at": "2026-12-29T16:29:01.380Z",
+      "content_hash": "e1c8eaaa400aadb2d68f9a6ce635eb55c055532ec54fb43c37f169934121b2ff",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石攀"
+        ],
+        "directions": [
+          "基于化学生物学方法研究神经系统疾病、肿瘤等重大疾病相关膜蛋白的动态构象机制",
+          "发展19F核磁共振波谱学方法研究大分子量蛋白质动态特性",
+          "重要疾病相关蛋白的创新型药物设计和筛选"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "experience": [
+          "博士毕业于中国科学技术大学，现任中国科学技术大学副教授。"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 石攀 副教授 电子邮箱： 学历：研究生(博士)毕业 学位：博士 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/zdylm/1018742/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/zdylm/1018743/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shipan/zh_CN/zdylm/1018744/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te3180ff4c72b4ec9"
+      ]
+    }
+  ]
+}

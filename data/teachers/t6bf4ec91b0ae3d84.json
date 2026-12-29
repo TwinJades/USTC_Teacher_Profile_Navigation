@@ -1,0 +1,90 @@
+{
+  "id": "t6bf4ec91b0ae3d84",
+  "name": "毛杰利",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "毛杰利"
+        ],
+        "units": [
+          "图书馆"
+        ],
+        "titles": [
+          "馆员"
+        ],
+        "ids": [
+          "faculty:2730"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdde3ba878cda6dcd",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "40f72546ce4b2b91244d17c5d8ea7dfdd4873b1f743b8d81d72f97fb15480e69",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/maojieli/zh_CN",
+        "faculty:2730"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/index.htm",
+      "id": "sbdec05783882ec75",
+      "fetched_at": "2026-12-29T16:29:03.218Z",
+      "content_hash": "45c2431971af8f6369b0ff85b8d7e400991f68ddc528bbff32c8e59ce45772ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毛杰利"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/zhym/56336/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/jxzy/56337/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/skxx/56338/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/jxcg/56339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/hjxx/56340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/maojieli/zh_CN/zsxx/56341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6bf4ec91b0ae3d84"
+      ]
+    }
+  ]
+}

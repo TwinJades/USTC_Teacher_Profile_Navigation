@@ -1,0 +1,131 @@
+{
+  "id": "tdb7957909b2f235f",
+  "name": "黄宁东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "黄宁东"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:2542"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangningdong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s032562a09e762e15",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "f4a338dd68a02d23b09b316db1b7f31a1d4192402f183d7f220fdca99d2bcf6d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangningdong/zh_CN",
+        "faculty:2542"
+      ]
+    },
+    {
+      "url": "https://www.snst.ustc.edu.cn/41930/list.htm",
+      "kind": "college",
+      "title": "核科学技术学院 · 副高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄宁东"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "directions": [
+          "超分子自组装",
+          "溶液和液晶等复杂液体的微观结构",
+          "基于同步辐射光源的先进X射线散射技术及其应用"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "ndhuang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "黄宁东 个人主页",
+          "url": "https://www.x-mol.com/groups/huang_ningdong"
+        }
+      ],
+      "id": "sbccac0a95857774c",
+      "fetched_at": "2026-12-29T16:45:57.994Z",
+      "content_hash": "89a5b28a58ef413f5cee229dd1d0afc5f0b9dd323d5a39d2cfbc75a40307433a",
+      "collector": "colleges",
+      "anchors": [
+        "www.x-mol.com/groups/huang_ningdong",
+        "email:ndhuang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangningdong/zh_CN/index.htm",
+      "id": "s11cb0601f22cd077",
+      "fetched_at": "2026-12-29T16:29:01.929Z",
+      "content_hash": "efc418904ba37211047d35ef09f5b3cb8e2a7bfaf24d5d382b886f96f9ff9e5f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄宁东"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "登录 黄宁东 副研究员 电子邮箱： 职务：Associate Professor 联系方式：https://www.x-mol.com/groups/huang_ningdong 学位：博士"
+        ],
+        "groups": [
+          "2年-2019年在中国科学技术大学国家同步辐射实验室",
+          "更多信息请前往黄宁东课题组",
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huangningdong/zh_CN/zdylm/1019198/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangningdong/zh_CN/zdylm/1019199/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangningdong/zh_CN/zdylm/1019200/list/index.htm"
+        },
+        {
+          "kind": "lab",
+          "title": "黄宁东课题组",
+          "url": "https://m.x-mol.com/groups/huang_ningdong"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdb7957909b2f235f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "tc456e4414cdb605f",
+  "name": "叶回春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "叶回春"
+        ],
+        "units": [
+          "工程科学实验教学中心"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:3922"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0bdde368947af26f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "02111ac3238f2d7b9ac716fc81a08eb892c20361b0dcefccf089e544553038a8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yehuichun/zh_CN",
+        "faculty:3922"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/index.htm",
+      "id": "s5242959135432cba",
+      "fetched_at": "2026-12-29T16:29:03.157Z",
+      "content_hash": "79c4bc639ee9d5a063140ec91eaf149a6e3808f7baf6c0c80472cb2752a02270",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "叶回春"
+        ],
+        "directions": [
+          "精密|超精密设计与加工"
+        ],
+        "education": [
+          "2005.09-2009.07 中国科学技术大学，精密机械与精密仪器系，本科",
+          "2009.09-2014.06 中国科学技术大学，精密机械与精密仪器系，博士"
+        ],
+        "experience": [
+          "2014.07－2015.01 中国电子科技集团第三十八研究所，工程师 >",
+          "2016.10-至今中国科学技术大学，工程师 >"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/zhym/94480/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/jxzy/94481/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/skxx/94482/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/jxcg/94483/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/hjxx/94484/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/zsxx/94485/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc456e4414cdb605f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "t613fe71476b2505e",
+  "name": "刘海龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "刘海龙"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3018"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/index.htm"
+        }
+      ],
+      "id": "sedc544e6ed926245",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "09acf6c9b53df7d2e9a6b17dd3301cefc1b723c841b87150e148e748c92084c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/LIUHAILONG/zh_CN",
+        "faculty:3018"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘海龙"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "思想政治教育"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘海龙 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597048/page.htm"
+        }
+      ],
+      "id": "scec761c4bd94ce7e",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "314e0604a8141b041d9f6e7e057e79e5ff336f848197f1db8cc2b7d51997409d",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597048/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/index.htm",
+      "id": "s67982e6524b51e1e",
+      "fetched_at": "2026-12-29T16:29:02.719Z",
+      "content_hash": "25903876a451a9a6849b37c84210aeb12c9b3ab51946b8fb338484777f39869d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘海龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/zhym/65552/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/jxzy/65553/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/skxx/65554/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/jxcg/65555/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/hjxx/65556/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/LIUHAILONG/zh_CN/zsxx/65557/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t613fe71476b2505e"
+      ]
+    }
+  ]
+}

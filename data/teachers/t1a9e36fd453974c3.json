@@ -1,0 +1,65 @@
+{
+  "id": "t1a9e36fd453974c3",
+  "name": "唐怡环",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "唐怡环"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8192"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangyihuan1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8a34b9ea3519f76c",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "5f972d4a2cc8abc7ea1f3ec08661d9030bb7a384765f8847deec92079593a46d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangyihuan1/zh_CN",
+        "faculty:8192"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangyihuan1/zh_CN/index.htm",
+      "id": "s064d3fd8efd7a0b1",
+      "fetched_at": "2026-12-29T16:29:03.021Z",
+      "content_hash": "910291cd6fed31a083977bdfbe717cf594992d112650601dc728dcfd6bc41ff5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐怡环"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1a9e36fd453974c3"
+      ]
+    }
+  ]
+}

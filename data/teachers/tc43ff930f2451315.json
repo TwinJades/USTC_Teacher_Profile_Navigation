@@ -1,0 +1,40 @@
+{
+  "id": "tc43ff930f2451315",
+  "name": "邢伟",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邢伟"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "xing_wei@ustc.edu.cn"
+        ],
+        "offices": [
+          "1404"
+        ]
+      },
+      "id": "s6b0522dd2c1911d7",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ff1955dd0fa3db14eca0946fb727d520214a236b877695ca25894813dc844feb",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:邢伟:xing_wei@ustc.edu.cn",
+        "email:xing_wei@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "tc143efe61e8017ac",
+  "name": "侯熠文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "侯熠文"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9528"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houyiwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s138094653d0619e6",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "3ee4c45e4a3eb4329baf89ed87a3f2e2f5cf100993600c432ecd892f4d365306",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/houyiwen/zh_CN",
+        "faculty:9528"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/houyiwen/zh_CN/index.htm",
+      "id": "s2e8a3950578a9b71",
+      "fetched_at": "2026-12-29T16:29:00.663Z",
+      "content_hash": "e37173fb38899924c2e0bf74864adfadc666aba6c0d686cd72803aecc984bd49",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "侯熠文"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc143efe61e8017ac"
+      ]
+    }
+  ]
+}

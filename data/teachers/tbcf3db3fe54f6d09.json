@@ -1,0 +1,65 @@
+{
+  "id": "tbcf3db3fe54f6d09",
+  "name": "陈香",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "陈香"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8589"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sabbd8d62a180cbf2",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "84fad6b2ec310b36e59073bc459f4ef75588ebc4bc70b8c0ceb34e29b28c8e39",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxiang/zh_CN",
+        "faculty:8589"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxiang/zh_CN/index.htm",
+      "id": "s751a0cb35ef2bf8a",
+      "fetched_at": "2026-12-29T16:36:34.845Z",
+      "content_hash": "b083ef00983fabc41fa342a6374a6b1385c0bdbf06eb709f11991833f6fd14be",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈香"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbcf3db3fe54f6d09"
+      ]
+    }
+  ]
+}

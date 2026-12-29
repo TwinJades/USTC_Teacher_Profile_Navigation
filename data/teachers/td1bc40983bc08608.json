@@ -1,0 +1,80 @@
+{
+  "id": "td1bc40983bc08608",
+  "name": "文伟",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "文伟"
+        ],
+        "units": [
+          "合肥物质研究院"
+        ],
+        "disciplines": [
+          "085803 核能工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥物质研究院｜0858能源动力(专业学位)｜085803 核能工程"
+        ],
+        "ids": [
+          "dslx:6571820"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（文伟）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6571820"
+        }
+      ],
+      "id": "s3d57ce83cd795b8c",
+      "fetched_at": "2026-12-29T16:10:56.927Z",
+      "content_hash": "f574fa7bbe148bc0e5d3c9d62eb42672f1120e427c3ad23a2b4d6e45751f1985",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571820"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "文伟"
+        ],
+        "units": [
+          "研究生院科学岛分院（合肥物质院）"
+        ],
+        "disciplines": [
+          "085800 能源动力"
+        ],
+        "directions": [
+          "1、超导磁体设计及制造"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜168 研究生院科学岛分院（合肥物质院）｜085800 能源动力｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6571820"
+        ]
+      },
+      "id": "sbb5cdc25d74f6ff7",
+      "fetched_at": "2026-12-29T16:10:56.976Z",
+      "content_hash": "70d8b23af8641b5ecc3118d16ff0c395a3a10f439247deb8f4962dc6775c2f92",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571820"
+      ]
+    }
+  ]
+}

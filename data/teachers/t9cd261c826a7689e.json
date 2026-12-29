@@ -1,0 +1,213 @@
+{
+  "id": "t9cd261c826a7689e",
+  "name": "杨迪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "杨迪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3104"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s28a92cfef9dfb29d",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "ad38069c352cc28aa67cb5d332912fde6460716d9b29127bf18252935a08259f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangdi/zh_CN",
+        "faculty:3104"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "杨迪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学",
+          "070121 数学物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070121 数学物理"
+        ],
+        "ids": [
+          "dslx:6361"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（杨迪）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6361"
+        }
+      ],
+      "id": "s2d8672e9dad0af98",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "58ad5e00726d09e2478c1c18acddd33c2de25fab90a1491fd6468d7c4ccc78d5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6361"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "杨迪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、Frobenius流形与可积系统",
+          "2、计数几何"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6361"
+        ]
+      },
+      "id": "sf67d2c9dc3af7cf8",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "814fc6af4f10ec29c2ca5bb1a5556eca344ed47a8f7011ec272e51a8fe7bf6df",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6361"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨迪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "diyang@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63603909"
+        ],
+        "offices": [
+          "新楼302"
+        ]
+      },
+      "id": "s0549a5763fb7c716",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "c38dedaf229b786a9c862949fbae18e4827973c4410ff6f3602829044a16cabb",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:杨迪:diyang@ustc.edu.cn",
+        "email:diyang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/index.htm",
+      "id": "scde1c22cf7c7e199",
+      "fetched_at": "2026-12-29T16:42:44.356Z",
+      "content_hash": "5ec844d5aaf228fc36eee83b39b84a3fc3df37ebca952b46e89fb2b405c1f2c1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨迪"
+        ],
+        "directions": [
+          "几何与数学物理"
+        ],
+        "roles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/zhym/68304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/jxzy/68305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/skxx/68306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/jxcg/68307/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/hjxx/68308/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangdi/zh_CN/zsxx/68309/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9cd261c826a7689e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "tf3b08e60229f3679",
+  "name": "祝巍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "祝巍"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6700"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s927121710b2fd562",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "16fb8dfae542fdc849ad002107dc9ae6a4c7f396f5703eaa80b04ad70b835ef6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuwei1/zh_CN",
+        "faculty:6700"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "祝巍"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6700"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc9f53b9f18a10750",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "5c69d36cfa2617cc56d8095ee24f4cf63d784a95eefa06605a5ebbb69e6ea3ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuwei1/zh_CN",
+        "faculty:6700"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/index.htm",
+      "id": "s5c5c45fbe7a26fb4",
+      "fetched_at": "2026-12-29T16:34:29.077Z",
+      "content_hash": "c3401274a230fbefb957fd70542ff838fc2221d1cb85a7e65b5258a8e45ee749",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "祝巍"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "‌："
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "zhuw@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学东区"
+        ],
+        "education": [
+          "2010年博士毕业于中国科学技术大学"
+        ],
+        "experience": [
+          "2010年博士毕业于中国科学技术大学，专业为凝聚态物理专业，之后留校任教，2018年评为副教授。",
+          "期间在2014年去美国劳伦斯伯克利国家实验室（LBNL）作访问学者。"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 祝巍 副教授 硕士生导师 电子邮箱： 学历：研究生 办公地点：中国科学技术大学东区 联系方式：邮箱：zhuw@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学 学科：物理学 访问量： 开通时间：.. 最后更新时间：.. 同专业硕导"
+        ],
+        "groups": [
+          "期间在2014年去美国劳伦斯伯克利国家实验室"
+        ],
+        "ids": [
+          "email:zhuw@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/zdylm/1021190/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/zdylm/1021191/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuwei1/zh_CN/zdylm/1021192/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf3b08e60229f3679",
+        "email:zhuw@ustc.edu.cn"
+      ]
+    }
+  ]
+}

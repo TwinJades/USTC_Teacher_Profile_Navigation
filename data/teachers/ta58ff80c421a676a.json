@@ -1,0 +1,61 @@
+{
+  "id": "ta58ff80c421a676a",
+  "name": "李川",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李川"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1410"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lichuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s899eb747299823bd",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "49e5d11b2018d3444659d5fdc6167c59084f5dcae7747c4f5f207d868559ef69",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lichuan/zh_CN",
+        "faculty:1410"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lichuan/zh_CN/index.htm",
+      "id": "s5fa005de8e81422d",
+      "fetched_at": "2026-12-29T16:40:39.059Z",
+      "content_hash": "b1c0197fa3b52715f17fb9cd615f5446f82ba2ea40c2491272a79e65e87ea9be",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李川"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta58ff80c421a676a"
+      ]
+    }
+  ]
+}

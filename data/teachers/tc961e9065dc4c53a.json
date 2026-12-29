@@ -1,0 +1,138 @@
+{
+  "id": "tc961e9065dc4c53a",
+  "name": "潘永亮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "潘永亮"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6819"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "scb784924178d9b98",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "af5582de437625ed48ccfb9657dc8fba81ee7bb8c1c0225a32de7bf256b1e496",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panyongliang/zh_CN",
+        "faculty:6819"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "潘永亮"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "图论组合"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "ylpan@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607570"
+        ],
+        "offices": [
+          "1301"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "潘永亮 教师主页",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s62c81c0721550566",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "5c9a14fc69794eb3d2ed65b95e862888d66c5fe538f2c33384790ae6ea8b31e2",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/panyongliang/zh_CN",
+        "email:ylpan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/index.htm",
+      "id": "sae477f4257bea22e",
+      "fetched_at": "2026-12-29T16:35:56.921Z",
+      "content_hash": "ccc806c31c831c47ba980afd774cc9388cb1f060956e2ed79bb443dc422ae2f7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘永亮"
+        ],
+        "directions": [
+          "图论组合"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/zhym/187184/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/jxzy/187185/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/skxx/187186/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/jxcg/187187/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/hjxx/187188/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/panyongliang/zh_CN/zsxx/187189/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc961e9065dc4c53a"
+      ]
+    }
+  ]
+}

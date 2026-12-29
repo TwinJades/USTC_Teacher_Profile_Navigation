@@ -1,0 +1,91 @@
+{
+  "id": "t2157cfca72a88c66",
+  "name": "张海峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "张海峰"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4285"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3bc8b41fd427fadd",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d930e01a562c16efa0b5b91be95d2e2717c2ca66c6515e85ea4e8f35d245bfd5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghaifeng/zh_CN",
+        "faculty:4285"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/index.htm",
+      "id": "sa07facd83f34d9c2",
+      "fetched_at": "2026-12-29T16:29:02.513Z",
+      "content_hash": "c6062ee65f8676a9b95dfaf5e69404a0c2efa7094cd9a30a6651dc6ade7e40d8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张海峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/zhym/106096/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/jxzy/106097/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/skxx/106098/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/jxcg/106099/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/hjxx/106100/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghaifeng/zh_CN/zsxx/106101/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2157cfca72a88c66"
+      ]
+    }
+  ]
+}

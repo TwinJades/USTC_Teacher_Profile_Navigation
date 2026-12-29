@@ -1,0 +1,57 @@
+{
+  "id": "t575d364be9e5f0ae",
+  "name": "井方铭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "井方铭",
+          "Fangming Jing"
+        ],
+        "units": [
+          "University of Scienc",
+          "苏州高等研究院"
+        ],
+        "ids": [
+          "faculty:26310"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3cbda57588040f12",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "26c23cb2083deb829907ee456e1d9357163ce52235b9b9bd234fceb4aa951c07",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jingfangming/zh_CN",
+        "faculty:26310"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/index.htm",
+      "id": "s9dbdfefc1151495a",
+      "fetched_at": "2026-12-29T16:34:33.494Z",
+      "content_hash": "f3c881a4a3f057db867870cfb4fd39bc00ab594ae369fc21061e6545b05b3715",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "井方铭"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t575d364be9e5f0ae"
+      ]
+    }
+  ]
+}

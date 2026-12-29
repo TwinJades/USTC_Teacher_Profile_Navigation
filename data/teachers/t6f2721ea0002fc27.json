@@ -1,0 +1,143 @@
+{
+  "id": "t6f2721ea0002fc27",
+  "name": "李静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "李静"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6761"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0112e7ebeb6dde3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "b8b1407165dbe13f075c86be03d96394677543237c4767621676135ceddaa8f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lijing12345/zh_CN",
+        "faculty:6761"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李静"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "光机电仪器研发",
+          "全息光镊技术"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李静 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414139/page.htm"
+        }
+      ],
+      "id": "s7600e8dd8aa5cc7b",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "f4cac514f299704b4a97548b2c87b571e79fd7e2ece9349987abd58e2f7f595e",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414139/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/index.htm",
+      "id": "s4c19565b53050d62",
+      "fetched_at": "2026-12-29T16:37:53.154Z",
+      "content_hash": "70858786de5836e176fcd7874f6f44ef853aff17a12774dfca50d5d3b44840d6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李静"
+        ],
+        "directions": [
+          "光机电仪器研发",
+          "全息光镊技术"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1991年本科毕业于同济大学机械系",
+          "1998年获中国科学技术大学精密机械与精密仪器系硕士学位",
+          "2005年获中国科学技术大学力学系博士学位"
+        ],
+        "experience": [
+          "1998年开始在中国科学技术大学精密机械与精密仪器系工作至今，2005年任副教授。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/zhym/185328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/jxzy/185329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/skxx/185330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/jxcg/185331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/hjxx/185332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lijing12345/zh_CN/zsxx/185333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6f2721ea0002fc27"
+      ]
+    }
+  ]
+}

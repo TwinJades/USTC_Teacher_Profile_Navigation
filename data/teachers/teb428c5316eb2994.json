@@ -1,0 +1,99 @@
+{
+  "id": "teb428c5316eb2994",
+  "name": "熊焰",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "熊焰"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "计算机网络与信息安全",
+          "移动计算与移动网络",
+          "分布式处理"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "yxiong@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "熊焰 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460082/page.htm"
+        }
+      ],
+      "id": "s17bced4dd4f1863f",
+      "fetched_at": "2026-12-29T16:45:55.132Z",
+      "content_hash": "0605874cba73089efc09595b07dfed79c13993bdbd862d3a15399e3d14c25c50",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460082/page.htm",
+        "email:yxiong@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460082/page.htm",
+      "title": "熊焰 · 学院主页",
+      "id": "s95584b85b8e5ff7f",
+      "fetched_at": "2026-12-29T17:13:50.327Z",
+      "content_hash": "2ab94e331aa21d7e6a1dddb8656de7fe252a79258ce5d4a54e92872e6c974382",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "熊焰"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "计算机网络与信息安全",
+          "移动计算与移动网络",
+          "分布式处理等。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "yxiong@ustc.edu.cn"
+        ],
+        "education": [
+          "1983年、1986年分别获得科大学士、硕士学位",
+          "1990年成为是科大计算机系博士",
+          "1995-1997年赴美UMKC大学计算机科学与通信学院做博士后研究"
+        ],
+        "experience": [
+          "1983年、1986年分别获得科大学士、硕士学位，1990年成为是科大计算机系博士，1992-1994年任科大计算机系副主任，1995-1997年赴美UMKC大学计算机科学与通信学院做博士后研究，现任计算机网络与信息安全研究室主任。"
+        ],
+        "honors": [
+          "省部级科技进步奖二等奖2项、三等奖1项； 安徽省青年科技奖1项。",
+          "曾获得省部级科技进步奖二等奖2项、三等奖1项",
+          "安徽省青年科技奖1项"
+        ],
+        "ids": [
+          "email:yxiong@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "teb428c5316eb2994",
+        "email:yxiong@ustc.edu.cn"
+      ]
+    }
+  ]
+}

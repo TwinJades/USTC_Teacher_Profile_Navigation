@@ -1,0 +1,222 @@
+{
+  "id": "t3a4c3e776eee7369",
+  "name": "银振强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "银振强"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5837"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7c2d809dba5ca27b",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "6ea5ef38b5b349f9741108a37062578de1fe3f11576ed66f99c8956e8e4e85ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinzhenqiang/zh_CN",
+        "faculty:5837"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "银振强"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070207 光学",
+          "990100 量子科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070207 光学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜9901量子科学与技术｜990100 量子科学与技术"
+        ],
+        "ids": [
+          "dslx:100352"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（银振强）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=100352"
+        }
+      ],
+      "id": "s3d3c05a8a65f83e7",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "5d3f14bab7c1281d01e3a8644f833eb7272dbe49629175ae5b8b986d7ff293ab",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100352"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "银振强"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "079901 量子科学与技术"
+        ],
+        "directions": [
+          "1、量子密钥分发",
+          "2、量子通信"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜079901 量子科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:100352"
+        ]
+      },
+      "id": "sb442801737fd44d4",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "4a27df1f18ae0684e25c3a80170629de4ea7b1efa6f3ddfb4c38274d2c9d274f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100352"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "银振强"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "光学",
+          "量子科学与技术"
+        ],
+        "directions": [
+          "量子通信，量子密钥分发"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "yinzq@ustc.edu.cn"
+        ],
+        "offices": [
+          "科大东区量子信息实验室208"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "id": "s2c7eae1041a036fd",
+      "fetched_at": "2026-12-29T16:45:52.767Z",
+      "content_hash": "b6e8868f6123e898f6b238b1f4ddae012d150b10651f4cd1c62a88159884524d",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:银振强:yinzq@ustc.edu.cn",
+        "email:yinzq@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/index.htm",
+      "id": "s405b2f44c1dfdd33",
+      "fetched_at": "2026-12-29T16:38:23.336Z",
+      "content_hash": "d6564cd10db5cc360753ac44a895807363a84c6a700ded88ce9f4385f60127d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "银振强"
+        ],
+        "directions": [
+          "实际安全性分析和方案验证",
+          "安全性证明",
+          "量子密钥分发协议的设计"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "experience": [
+          "2021.9-2021.9 中国科学技术大学副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/zhym/155760/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/jxzy/155761/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/skxx/155762/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/jxcg/155763/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/hjxx/155764/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yinzhenqiang/zh_CN/zsxx/155765/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3a4c3e776eee7369"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "t41157d24ea980cc9",
+  "name": "于全夫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "于全夫"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:5741"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7bd02d038b352178",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "dfc240b231ffda21716cac5b3998f1bab032f6877fb41eda07c0174005c1f18f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuquanfu/zh_CN",
+        "faculty:5741"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list2.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "于全夫"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ],
+        "directions": [
+          "李林子 李林子，本科毕业于安徽大学经济学院，获经济学学士学位，毕业后留校任教",
+          "硕士毕业于中国科学技术大学管理学院，获管理学硕士学位，毕业后留校任教。个人研究方向与兴趣：微观经济学教学研究",
+          "应用经济学研究",
+          "经济..."
+        ],
+        "roles": [
+          "书记"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "于全夫 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511032/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "于全夫 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511035/page.htm"
+        }
+      ],
+      "id": "s2eddd6ce76c98794",
+      "fetched_at": "2026-12-29T16:45:57.407Z",
+      "content_hash": "0530933be8fb47df4711ec332b3dbb92c00819ac7a18eeea7c981588a27a4f58",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511032/page.htm",
+        "stc.ustc.edu.cn/2021/0601/c4503a511035/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/index.htm",
+      "id": "sd4d352f51bb194e1",
+      "fetched_at": "2026-12-29T16:29:02.457Z",
+      "content_hash": "78b00c5edbb01c106a3657141a36e7c7794a02330631407d317a06be763b9698",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "于全夫"
+        ],
+        "directions": [
+          "传播学理论编辑出版学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/zhym/152688/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/jxzy/152689/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/skxx/152690/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/jxcg/152691/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/hjxx/152692/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuquanfu/zh_CN/zsxx/152693/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t41157d24ea980cc9"
+      ]
+    }
+  ]
+}

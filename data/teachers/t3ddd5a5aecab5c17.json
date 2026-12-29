@@ -1,0 +1,96 @@
+{
+  "id": "t3ddd5a5aecab5c17",
+  "name": "杨青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杨青"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6236"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0522d915d3cd6565",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "ee0645095b8e5e98f406095080c77d27f380593bdfd14932f63e018d7811b663",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangqing/zh_CN",
+        "faculty:6236"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/index.htm",
+      "id": "sb0cffc33f50104fa",
+      "fetched_at": "2026-12-29T16:29:01.142Z",
+      "content_hash": "952ed6bf9c7b432e149619379287362e435e91d6da53c898742d69c25af88e7c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨青"
+        ],
+        "directions": [
+          "高维统计推断",
+          "大维随机矩阵",
+          "深度学习"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/zhym/168528/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/jxzy/168529/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/skxx/168530/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/jxcg/168531/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/hjxx/168532/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangqing/zh_CN/zsxx/168533/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3ddd5a5aecab5c17"
+      ]
+    }
+  ]
+}

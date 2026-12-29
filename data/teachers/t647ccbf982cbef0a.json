@@ -1,0 +1,131 @@
+{
+  "id": "t647ccbf982cbef0a",
+  "name": "李为民",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "李为民"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2159"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liwm/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb530f997037a72e7",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "da660d41b33a9ee891c54dfd4785e665203be5749398094bbf98b7e59213c391",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liwm/zh_CN",
+        "faculty:2159"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李为民"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "机器视觉测量：三维坐标测量",
+          "机器人视觉：无人自主小车的视觉导航",
+          "机械手视觉定位",
+          "图像处理： 图像特征检测",
+          "识别和图像融合"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李为民 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414143/page.htm"
+        }
+      ],
+      "id": "s3def52519503de11",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "809b7a298bd977fee4f416d8d7a5e1ef636b94065f7a39d7ea67cd6e884bdc9a",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414143/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liwm/zh_CN/index.htm",
+      "id": "s116d0056d20c40f2",
+      "fetched_at": "2026-12-29T16:43:30.543Z",
+      "content_hash": "b63fb3bd95db93d776d34eb59c25c43d25e31fb27557a3b0e1a8220cecee849b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李为民"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "directions": [
+          "机器视觉测量：三维坐标测量",
+          "机器人视觉：无人自主小车的视觉导航、机械手视觉定位",
+          "图像处理： 图像特征检测、识别和图像融合"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "李为民副教授1993年毕业于合肥工业大学机械工程系获学士学位",
+          "1996年毕业于中国科技大学精密机械与精密仪器系获硕士学位",
+          "2006年毕业于中国科技大学精密机械与精密仪器系获工学博士学位"
+        ],
+        "experience": [
+          "李为民副教授1993年毕业于合肥工业大学机械工程系获学士学位，1996年毕业于中国科技大学精密机械与精密仪器系获硕士学位，1996年7月至今在中国科技大学精密机械与精密仪器系任教，2004年起任副教授。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~liwm/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t647ccbf982cbef0a"
+      ]
+    }
+  ]
+}

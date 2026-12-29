@@ -1,0 +1,137 @@
+{
+  "id": "t222759e8bc0c57ca",
+  "name": "袁丽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "袁丽"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4971"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s257627ed4af88e07",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "91452e02071329340730541dd55208abb4e7221642624f65fdf906d75afd6039",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuanli/zh_CN",
+        "faculty:4971"
+      ]
+    },
+    {
+      "url": "https://soe.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "环境学院 · 副高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "袁丽"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "directions": [
+          "废水生物处理",
+          "微生物耐药性传播和控制",
+          "难降解有机污染物强化去除",
+          "了解详情 >"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "袁丽 个人页面",
+          "url": "https://soe.ustc.edu.cn/2021/0624/c26809a514314/page.htm"
+        }
+      ],
+      "id": "s1419d7fc4a6ae5ab",
+      "fetched_at": "2026-12-29T16:45:58.251Z",
+      "content_hash": "d645c0e83c759b8c63bded2b56df93d768c502987333ddce9fd63abaafd88f63",
+      "collector": "colleges",
+      "anchors": [
+        "soe.ustc.edu.cn/2021/0624/c26809a514314/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/index.htm",
+      "id": "s5df853cf4811d312",
+      "fetched_at": "2026-12-29T16:42:51.159Z",
+      "content_hash": "2a43943d57189fa076b65d4401d8c871709aa3c58db6451529bdef994a3fa910",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "袁丽"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "应用化学楼303"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/zhym/128048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/jxzy/128049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/skxx/128050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/jxcg/128051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/hjxx/128052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuanli/zh_CN/zsxx/128053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t222759e8bc0c57ca"
+      ]
+    }
+  ]
+}

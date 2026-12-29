@@ -1,0 +1,141 @@
+{
+  "id": "td2f6f394c6e319b2",
+  "name": "朱浩浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "朱浩浩"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1886"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1624fadf79210bf5",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "c897ee37820f9111b3e4356bda5f6d588d2e44daaff9484f43d47649e7f25167",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuhaohao/zh_CN",
+        "faculty:1886"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱浩浩"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "副教授/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "朱浩浩 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2021/0126/c2771a469717/page.htm"
+        }
+      ],
+      "id": "sc114b5b98a82e108",
+      "fetched_at": "2026-12-29T16:45:57.080Z",
+      "content_hash": "34b84b4eba2e6602688a0e1163ed4fbeb341d45ca2a0fca59f55fb32b905367a",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2021/0126/c2771a469717/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/index.htm",
+      "id": "se82434c70b16f4f8",
+      "fetched_at": "2026-12-29T16:29:02.701Z",
+      "content_hash": "d40353f5df3c23025b902af8646e7b56e8f660490787c3f0074c93ab903877ae",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱浩浩"
+        ],
+        "directions": [
+          "天文学史",
+          "科学思想史"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2007.09-2010.07：中国科学技术大学 地球与空间科学学院地球化学专业 理学学士",
+          "2010.09-2012.07：中国科学技术大学 科技史与科技考古系 科学技术史硕士",
+          "2010.08-2015.07：中国科学技术大学 科技史与科技考古系 科学技术史博士"
+        ],
+        "experience": [
+          "2015.10-2018.1 武汉大学哲学学院博士后",
+          "2016.10-2017.9 德国埃尔朗根-纽伦堡大学（Friedrich-Alexander-University Erlangen-Nurnberg） 访问学者（visiting fellow）",
+          "2018.2至今 中国科学技术大学科技史与科技考古系特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/zhym/29328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/jxzy/29329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/skxx/29330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/jxcg/29331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/hjxx/29332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhaohao/zh_CN/zsxx/29333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td2f6f394c6e319b2"
+      ]
+    }
+  ]
+}

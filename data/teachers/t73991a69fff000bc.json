@@ -1,0 +1,157 @@
+{
+  "id": "t73991a69fff000bc",
+  "name": "朱永春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "朱永春"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyongchun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sefc2f66cf0d6d111",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "0bae96ccb07e3ab6688d1f7b64850203b3edd2d12228826e03fcfd564a476d7e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyongchun/zh_CN",
+        "faculty:4321"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "朱永春"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4321"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyongchun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s46298c8da51392cb",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "ba43937a8b2159446c33444f557716dac188311ffa8c96f93ba79d234ba5300c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyongchun/zh_CN",
+        "faculty:4321"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱永春"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "能源化学",
+          "无机化学"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "emails": [
+          "ychzhu@ustc.edu.cn"
+        ]
+      },
+      "id": "sfe5e4b88bc74bd05",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "5ce15a97ce93dc404ebcfc65da22a2d1a8a89d5e98217f39fa8bb15634211892",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:朱永春:ychzhu@ustc.edu.cn",
+        "email:ychzhu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuyongchun/zh_CN/index.htm",
+      "id": "s4950fa3063f48d07",
+      "fetched_at": "2026-12-29T16:41:42.732Z",
+      "content_hash": "b2a2c286e30d38cb9485ac1e00bc42408d0301e2b4a3e059ff2cf96e1227cb39",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱永春"
+        ],
+        "directions": [
+          "二次电池关键材料"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2001.9 - 2006.5 中国科学技术大学 化学 博士学位 研究生(博士)毕业",
+          "1996.9 - 2000.7 安徽师范大学 化学 学士 本科"
+        ],
+        "experience": [
+          "2018.10 - 至今 中国科学技术大学 化学与材料科学学院 副研究员 博导，双聘于合肥微尺度物质科学国家研究中心",
+          "2008.6 - 2018.10 中国科学技术大学 合肥微尺度物质科学国家研究中心 助理研究员、副研究员",
+          "2006.5 - 2008.6 中国科学技术大学 博士后"
+        ],
+        "birth_year": 1977
+      },
+      "collector": "detail",
+      "anchors": [
+        "t73991a69fff000bc"
+      ]
+    }
+  ]
+}

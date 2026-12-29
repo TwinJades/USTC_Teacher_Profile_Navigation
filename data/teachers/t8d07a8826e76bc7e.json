@@ -1,0 +1,170 @@
+{
+  "id": "t8d07a8826e76bc7e",
+  "name": "金汉锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "金汉锋"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8159"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s219b1c6e33121a91",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "7b2a2b2e6ede64966faa2b88dcb6f1410877f4631d4c6854705af4d8674c7c15",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinhanfeng/zh_CN",
+        "faculty:8159"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "金汉锋"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8159"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s34697302bc409233",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "45acff023915ec769f2cbf7a39f3a6e26fe27e3a9ceb598e4ce9b844661d809d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinhanfeng/zh_CN",
+        "faculty:8159"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/index.htm",
+      "id": "s042f2e295d31d676",
+      "fetched_at": "2026-12-29T16:29:01.038Z",
+      "content_hash": "09bd555aff39a82159312314ce5bdf681ed0ee64f9c41f73f3abd7322cd8c52e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金汉锋"
+        ],
+        "directions": [
+          "集总简化燃烧动力学模型",
+          "碳烟形成与辐射动力学机制",
+          "固体燃料火蔓延动力学原理"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "2009.9 -- 2015.7 中国科学技术大学 安全科学与工程 研究生 博士 导师：齐飞教授",
+          "2012.9 -- 2013.9 米兰理工大学 化工与材料系 导师：Prof. Tiziano Faravelli",
+          "2005.9 -- 2009.7 中国科学技术大学 热能与动力工程 本科 学士"
+        ],
+        "experience": [
+          "2023.4 -- 至今 中国科学技术大学 火灾科学国家重点实验室 特任教授",
+          "2017.5 -- 2023.3 阿卜杜拉国王科技大学 清洁燃烧研究中心 研究科学家",
+          "2016.5 -- 2017.4 比勒菲尔德大学 化学物理系 博士后/洪堡学者 导师：Prof. Katharina Kohse-Hoeinghaus，国际燃烧学会主席"
+        ],
+        "honors": [
+          "入选国家创新人才计划青年项目（海外优青）",
+          "导师为国际燃烧学学会会士Tiziano Faravelli教授",
+          "与国际燃烧学学会会士Aamir Farooq教授开展合作研究",
+          "入选国家创新人才计划青年项目后"
+        ],
+        "recruitment": [
+          "热烈欢迎安全科学与工程、物理化学、工程热物理、计算机专业的本科生、研究生、博士后和特任副研究员加入本课题组。"
+        ],
+        "groups": [
+          "任火灾安全全国重点实验室",
+          "回国入职中国科学技术大学火灾安全全国重点实验室",
+          "火灾科学国家重点实验室"
+        ],
+        "ids": [
+          "scholar:hmt2Zx8AAAAJ",
+          "orcid:0000-0003-3950-636X"
+        ],
+        "undergraduate": "热烈欢迎安全科学与工程、物理化学、工程热物理、计算机专业的本科生、研究生、博士后和特任副研究员加入本课题组。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/zhym/994815/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/jxzy/994823/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/skxx/994825/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/hjxx/994817/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招聘招生",
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/zdylm/994841/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=hmt2Zx8AAAAJ&hl=zh-CN"
+        },
+        {
+          "kind": "academic",
+          "title": "ORCID",
+          "url": "https://orcid.org/0000-0003-3950-636X"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8d07a8826e76bc7e"
+      ]
+    }
+  ]
+}

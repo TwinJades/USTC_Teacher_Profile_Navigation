@@ -1,0 +1,80 @@
+{
+  "id": "tc1d1fc190e76cf34",
+  "name": "光耀",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "光耀"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "080501 材料物理与化学"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜化学与材料科学学院｜0805材料科学与工程｜080501 材料物理与化学"
+        ],
+        "ids": [
+          "dslx:6573313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（光耀）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573313"
+        }
+      ],
+      "id": "s1012329e7a26c462",
+      "fetched_at": "2026-12-29T16:10:56.915Z",
+      "content_hash": "93cf899bbf64ee165da3842a8b4fb9ffdb54d31696c29a6102ebe761697058c9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573313"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "光耀"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "080500 材料科学与工程"
+        ],
+        "directions": [
+          "1、课题组主要致力于拓扑磁性材料、物理及自旋电子学器件领域的前沿研究，涵盖： 1.室温拓扑磁结构材料的物理机制探索与器件应用。 2.面向类脑计算的神经形态器件设计与开发。 3.自旋动力学的原位表征及多场耦合调控。 4.磁性异质结中的自旋轨道力矩效应研究。 5.二维磁性材料的自旋输运特性及微观机制分析。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜080500 材料科学与工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573313"
+        ]
+      },
+      "id": "s51aba533af072006",
+      "fetched_at": "2026-12-29T16:10:56.951Z",
+      "content_hash": "36317678c6a629127f6c37b9283867361e5c3cf38b6350a643a2c3ade756c76e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573313"
+      ]
+    }
+  ]
+}

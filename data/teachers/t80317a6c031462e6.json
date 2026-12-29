@@ -1,0 +1,162 @@
+{
+  "id": "t80317a6c031462e6",
+  "name": "谢杋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "谢杋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:27665"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiefan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8211006e989e71bb",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "3936d901e75aec0d2238b07df5225da174261e34cc1537f04907f91320056ae9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiefan/zh_CN",
+        "faculty:27665"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "谢杋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "未来技术学院"
+        ],
+        "disciplines": [
+          "070203 原子与分子物理",
+          "070304 物理化学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0703化学｜070304 物理化学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜未来技术学院｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜未来技术学院｜0703化学｜070304 物理化学"
+        ],
+        "ids": [
+          "dslx:6572445"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（谢杋）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572445"
+        }
+      ],
+      "id": "s7ad53d1c257ad364",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "c7fe74dbffc65107362570523d689bc4cc9150867b76d6a06424da69e4affd78",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572445"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "谢杋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "未来技术学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "070300 化学"
+        ],
+        "directions": [
+          "1、分子微波光谱学",
+          "2、分子转动态的量子操控"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070300 化学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜996 未来技术学院｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572445"
+        ]
+      },
+      "id": "sea086ec5e60efbab",
+      "fetched_at": "2026-12-29T16:10:56.987Z",
+      "content_hash": "8767d28ae24678f36bd50bde6aea2b9e1518d1f751afe8407555a820c4a384c0",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572445"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiefan/zh_CN/index.htm",
+      "id": "saaf0acbdb601057c",
+      "fetched_at": "2026-12-29T16:29:01.857Z",
+      "content_hash": "47e2f5420f95104a592e354ef7b513b561afcfd1c70cacc38005a64d8094be7c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谢杋"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2016.9 - 2021.6 University of Alberta Physical Chemistry 理学博士",
+          "2012.9 - 2016.6 华中科技大学 功能材料 学士"
+        ],
+        "experience": [
+          "2026.3 - 至今 中国科学技术大学 特任教授",
+          "2025.1 - 2026.3 中国科学技术大学 合肥微尺度物质科学国家研究中心 特任研究员",
+          "2021.11 - 2024.12 Deutsches Elektronen-Synchrotron DESY 德国电子加速中心 光学科学部 博士后"
+        ],
+        "honors": [
+          "洪堡学者、入选国家高层次青年人才计划（海外）"
+        ],
+        "birth_year": 1994
+      },
+      "collector": "detail",
+      "anchors": [
+        "t80317a6c031462e6"
+      ]
+    }
+  ]
+}

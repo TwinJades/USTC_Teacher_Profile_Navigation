@@ -1,0 +1,40 @@
+{
+  "id": "tfdef9da2b1373c57",
+  "name": "刘雨萌",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘雨萌"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "lym29@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼509"
+        ]
+      },
+      "id": "sae15f2135ca655f3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "295d6b4b6988fbd75fa185c31032523298dfdfa5ce501c2374fb7d30375aea14",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:刘雨萌:lym29@mail.ustc.edu.cn",
+        "email:lym29@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "tf076c6ce5d505d3c",
+  "name": "尹华锐",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "尹华锐"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3784"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinhuarui/zh_CN/index.htm"
+        }
+      ],
+      "id": "se8f4a64ba30d7cbc",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "8e6dbba1326614017862d0d611837d291dc224b6296ef67150f111917d906624",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinhuarui/zh_CN",
+        "faculty:3784"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "尹华锐"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "无线通信与信号处理技术"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "尹华锐 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2011/0316/c2615a19327/page.htm"
+        }
+      ],
+      "id": "sa58c66c4276c18d5",
+      "fetched_at": "2026-12-29T16:45:56.355Z",
+      "content_hash": "fb852758bb96b49308e470a9386353cd25c5cc3ad8b08d1cd4cd2ea5ed9d2190",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2011/0316/c2615a19327/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinhuarui/zh_CN/index.htm",
+      "id": "seb0c3c252848a977",
+      "fetched_at": "2026-12-29T16:43:24.688Z",
+      "content_hash": "246d217fdc672b7885db9afa2824d0242e7fd159b0da9d2eb3b71ffb63e942b6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尹华锐"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "yhr@ustc.edu.cn"
+        ],
+        "offices": [
+          "电三楼326"
+        ],
+        "ids": [
+          "email:yhr@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf076c6ce5d505d3c",
+        "email:yhr@ustc.edu.cn"
+      ]
+    }
+  ]
+}

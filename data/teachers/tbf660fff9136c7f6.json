@@ -1,0 +1,79 @@
+{
+  "id": "tbf660fff9136c7f6",
+  "name": "白雪飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "白雪飞"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7609"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/baixuefei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s612ea90e05c57e85",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "97f6879aba361ba576a1ec8db12bbec5137d05dc17858eab2d602f3d6a43bfdd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/baixuefei/zh_CN",
+        "faculty:7609"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/baixuefei/zh_CN/index.htm",
+      "id": "s3e75786d854ee196",
+      "fetched_at": "2026-12-29T16:29:02.363Z",
+      "content_hash": "8ce0a0c9d1749d680da2b678fdeeb7ce17ba9ad365445789364cb2f1508f7eca",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "白雪飞"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 白雪飞 讲师 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/baixuefei/zh_CN/zdylm/997530/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/baixuefei/zh_CN/zdylm/997531/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/baixuefei/zh_CN/zdylm/997532/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbf660fff9136c7f6"
+      ]
+    }
+  ]
+}

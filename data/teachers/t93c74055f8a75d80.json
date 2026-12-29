@@ -1,0 +1,75 @@
+{
+  "id": "t93c74055f8a75d80",
+  "name": "周登",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "周登"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21299"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoudeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9f3931f659bce3de",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "fd59799c3ea7d3b7529f59b55c19165ccc125c172d79e4e4e819cf0ca0c9318c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoudeng/zh_CN",
+        "faculty:21299"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoudeng/zh_CN/index.htm",
+      "id": "s0c3e8a5421ace16e",
+      "fetched_at": "2026-12-29T16:29:03.189Z",
+      "content_hash": "6a517819b65b70103b6dc9c77e1b1b2eed4e31b4d76663fee51e1f702173ad2f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周登"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 周登 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhoudeng/zh_CN/zdylm/806358/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoudeng/zh_CN/zdylm/806359/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoudeng/zh_CN/zdylm/806360/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t93c74055f8a75d80"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "t5a0bb619f6fe8926",
+  "name": "杜海峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "杜海峰"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21194"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duhaifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b443be5ca6dc618",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1e0c46b9cde878d9495453696d755afc724684db4ea8200b94c717e20d286942",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duhaifeng/zh_CN",
+        "faculty:21194"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duhaifeng/zh_CN/index.htm",
+      "id": "sbfbb3be7b23bcf58",
+      "fetched_at": "2026-12-29T16:34:34.581Z",
+      "content_hash": "cf837543d32844d833ac375db891efb2fb8fe94a857972c624d8d2d7343c2f02",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杜海峰"
+        ],
+        "recruitment": [
+          "登录 杜海峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/duhaifeng/zh_CN/zdylm/806538/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/duhaifeng/zh_CN/zdylm/806539/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/duhaifeng/zh_CN/zdylm/806540/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5a0bb619f6fe8926"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "tab56f5ba9e4def99",
+  "name": "许小东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "许小东"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4591"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf293e9ca2114f956",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "fc22482b83dd881b603a5c9a64d0bc83ace1f5621a7c1470cb4ac0f53f61a765",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaodong/zh_CN",
+        "faculty:4591"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "许小东"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4591"
+        ],
+        "disciplines": [
+          "信息与通信工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb029fa8124515676",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "d00da45f086ad63a936f67fbc5717d6f44645e4745bcb33e7ffa5a2303aae744",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaodong/zh_CN",
+        "faculty:4591"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许小东"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "通信信号处理",
+          "无线通信"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许小东 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2015/0722/c2615a19328/page.htm"
+        }
+      ],
+      "id": "s306f86763883aff6",
+      "fetched_at": "2026-12-29T16:45:56.355Z",
+      "content_hash": "e9a003437041030546c33b348a8cad36833feed9165067a02ed477a0f65f8369",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2015/0722/c2615a19328/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/index.htm",
+      "id": "s117a4af93f216db4",
+      "fetched_at": "2026-12-29T16:38:37.895Z",
+      "content_hash": "59037c936ed5fae5d4651a0437bdb2c33217c9ea284cfadd8d54260b1182f805",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许小东"
+        ],
+        "directions": [
+          "无线通信与智能感知"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "groups": [
+          "中国科学院无线光电通信重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/zhym/115888/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/jxzy/115889/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/skxx/115890/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/jxcg/115891/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/hjxx/115892/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaodong/zh_CN/zsxx/115893/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tab56f5ba9e4def99"
+      ]
+    }
+  ]
+}

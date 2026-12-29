@@ -1,0 +1,104 @@
+{
+  "id": "ta06f4609cddd31f6",
+  "name": "时亮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "时亮"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1206"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s840141b93c6acb43",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f76f66959184971fad76fad02d76c37387422c0e8e4ef374f13feed94839d2bc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiliang/zh_CN",
+        "faculty:1206"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "时亮"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "无机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "sliang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606647"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "时亮 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1029/c2473a17178/page.htm"
+        }
+      ],
+      "id": "s31b755760aad4d0b",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "ff043767c4d760e133a3b63884370764a32573a8e28a06b37b4745d19cc8ef98",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1029/c2473a17178/page.htm",
+        "email:sliang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shiliang/zh_CN/index.htm",
+      "id": "s0417255339146576",
+      "fetched_at": "2026-12-29T16:40:40.814Z",
+      "content_hash": "5c9aafc71b5d3f958a9fcda531f66f6e58fff7c75f14da2445b04716a94bbcad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "时亮"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta06f4609cddd31f6"
+      ]
+    }
+  ]
+}

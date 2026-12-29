@@ -1,0 +1,111 @@
+{
+  "id": "t56e508ae5db0477d",
+  "name": "丁锦文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=26&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 26 页）",
+      "facts": {
+        "names": [
+          "丁锦文"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1289"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingjinwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "se976edf0098c9d53",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "a805b176e2ce3836dbf74f033854606868762a109583099c433fdf8e951e0727",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingjinwen/zh_CN",
+        "faculty:1289"
+      ]
+    },
+    {
+      "url": "https://mse.ustc.edu.cn/3331/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "丁锦文"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "材料科学与工程系"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "丁锦文 个人页面",
+          "url": "https://mse.ustc.edu.cn/2015/0724/c3331a29064/page.htm"
+        }
+      ],
+      "id": "s24d6729219590930",
+      "fetched_at": "2026-12-29T16:45:53.628Z",
+      "content_hash": "59789e32392a54f4eb6eaddf237945361979a49ca675fed7c5aafda2cb37276a",
+      "collector": "colleges",
+      "anchors": [
+        "mse.ustc.edu.cn/2015/0724/c3331a29064/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingjinwen/zh_CN/index.htm",
+      "id": "s938aa4a95c05e4ca",
+      "fetched_at": "2026-12-29T16:43:34.891Z",
+      "content_hash": "87a5baa15db8a5781c02fffd310efa097edf5924dfbe0b7003b26ddbb8c25df4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁锦文"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/dingjinwen/zh_CN/zdylm/986964/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dingjinwen/zh_CN/zdylm/986965/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dingjinwen/zh_CN/zdylm/986966/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t56e508ae5db0477d"
+      ]
+    }
+  ]
+}

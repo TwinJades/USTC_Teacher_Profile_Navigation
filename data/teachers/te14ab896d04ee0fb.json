@@ -1,0 +1,78 @@
+{
+  "id": "te14ab896d04ee0fb",
+  "name": "陈澄",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "陈澄"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:26635"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chencheng1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "se722b1bace2970dd",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "3bd50bd1b1374d884df23543f264ddf684100cf99180a235b619df9a1640e71e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chencheng1234/zh_CN",
+        "faculty:26635"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chencheng1234/zh_CN/index.htm",
+      "id": "s9a78580982135b57",
+      "fetched_at": "2026-12-29T16:29:03.099Z",
+      "content_hash": "6a17e0f1f384f07b7f154a4f5e2979d6051d114b7853a3159833a344943400fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈澄"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng1234/zh_CN/zdylm/1003292/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng1234/zh_CN/zdylm/1003293/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng1234/zh_CN/zdylm/1003294/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te14ab896d04ee0fb"
+      ]
+    }
+  ]
+}

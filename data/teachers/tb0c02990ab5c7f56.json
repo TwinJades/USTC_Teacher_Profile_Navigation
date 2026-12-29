@@ -1,0 +1,91 @@
+{
+  "id": "tb0c02990ab5c7f56",
+  "name": "唐庆龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "唐庆龙"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "助教"
+        ],
+        "ids": [
+          "faculty:8591"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7e69aee65b70ba89",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "e1486d7d48db16288c106edc67e402c5a94e11a093f934fee463aa71ccad9c23",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangqinglong/zh_CN",
+        "faculty:8591"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/index.htm",
+      "id": "s2e93e9c231387cec",
+      "fetched_at": "2026-12-29T16:36:52.714Z",
+      "content_hash": "67d8ad237e09e6047d8035208e7f96ddf30179752ff3df659ccdddaae1e6f869",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐庆龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/zhym/243888/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/jxzy/243889/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/skxx/243890/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/jxcg/243891/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/hjxx/243892/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tangqinglong/zh_CN/zsxx/243893/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb0c02990ab5c7f56"
+      ]
+    }
+  ]
+}

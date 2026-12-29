@@ -1,0 +1,78 @@
+{
+  "id": "tb71fa8e7565a3bbb",
+  "name": "胡清源",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "胡清源"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:25087"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huqingyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s26ab338f23fc984a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "2ade72b457710e95892b0b5ece828beac937a3b297f746dd79e376a48a0ba916",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huqingyuan/zh_CN",
+        "faculty:25087"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huqingyuan/zh_CN/index.htm",
+      "id": "s1e56e5d0754a8788",
+      "fetched_at": "2026-12-29T16:34:58.732Z",
+      "content_hash": "6a17e0f1f384f07b7f154a4f5e2979d6051d114b7853a3159833a344943400fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡清源"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huqingyuan/zh_CN/zdylm/784488/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huqingyuan/zh_CN/zdylm/784489/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huqingyuan/zh_CN/zdylm/784490/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb71fa8e7565a3bbb"
+      ]
+    }
+  ]
+}

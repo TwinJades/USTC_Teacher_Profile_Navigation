@@ -1,0 +1,87 @@
+{
+  "id": "td494a63240656e14",
+  "name": "潘海俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "潘海俊"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7873"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panhaijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1ab4656b2a4ebce4",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "e42ab418923d958effd4b8c24c43d807268f54f427780bee826ff8f2704d0bd1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panhaijun/zh_CN",
+        "faculty:7873"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "潘海俊"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s752eb162e3cc5cd7",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "00e2b70ba12ebcc09772e0f62f26f91c26814dc91bb51b720ca487fb7628dd0d",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:潘海俊"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panhaijun/zh_CN/index.htm",
+      "id": "s438372d08093792a",
+      "fetched_at": "2026-12-29T16:37:02.039Z",
+      "content_hash": "aa971a5048674d807a72155c65b954d43635117aec6743d5223bca5edb0ca84c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘海俊"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td494a63240656e14"
+      ]
+    }
+  ]
+}

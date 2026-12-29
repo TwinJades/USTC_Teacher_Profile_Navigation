@@ -1,0 +1,63 @@
+{
+  "id": "t21b39333e7bea6a3",
+  "name": "赵霞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "赵霞"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5531"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoxia/zh_CN/index.htm"
+        }
+      ],
+      "id": "s41d60c76b8898926",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "5f032dc6901e4cead42eeae45adbbd2bb8f14acb86d0656de241fbec2d210888",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoxia/zh_CN",
+        "faculty:5531"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoxia/zh_CN/index.htm",
+      "id": "s0731f90d1c7ca6fa",
+      "fetched_at": "2026-12-29T16:38:11.517Z",
+      "content_hash": "6893494e12e1540ac2382a7ce27e829fc86f4259e69fa361469560f214f7c1e2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵霞"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t21b39333e7bea6a3"
+      ]
+    }
+  ]
+}

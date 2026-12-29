@@ -1,0 +1,79 @@
+{
+  "id": "teb3aa2223be4b0d8",
+  "name": "王孟祺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "王孟祺"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:5132"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangmengqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfe27d94342f5010f",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "9ca47917c49853daf8726c378e577e815fa51b3a56c2f73d8fe57fcbf33958c0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangmengqi/zh_CN",
+        "faculty:5132"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangmengqi/zh_CN/index.htm",
+      "id": "s27e06e4841d5aa62",
+      "fetched_at": "2026-12-29T16:29:00.216Z",
+      "content_hash": "ac7bf34ea4d8301d40c8f439219f5b4cc647057568fa26b18a59afcae82c6d45",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王孟祺"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "2019年于中国科学技术大学获博士学位"
+        ],
+        "experience": [
+          "王孟祺，1990年生于四川，现为中国科学技术大学特任教授。"
+        ],
+        "ids": [
+          "scholar:dr1B7FQAAAAJ"
+        ],
+        "birth_year": 1990
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "https://scholar.google.com/citations?user=dr1B7FQAAAAJ",
+          "url": "https://scholar.google.com/citations?user=dr1B7FQAAAAJ"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teb3aa2223be4b0d8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "td6a3cf4340b36a68",
+  "name": "孙晓明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "孙晓明"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:6330"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s176814e9ce3b5dae",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "704ed67fe3103baaa101b0c9eec5a5430dff6ec8261d75a956ec55a373260286",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunxiaoming/zh_CN",
+        "faculty:6330"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/index.htm",
+      "id": "s01bacb928acb8820",
+      "fetched_at": "2026-12-29T16:38:02.279Z",
+      "content_hash": "e3c5aadebb07aeb1f68432a17ee6990fc26f3eadd38c238341b7743f04ca2627",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙晓明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/zhym/171536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/jxzy/171537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/skxx/171538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/jxcg/171539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/hjxx/171540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiaoming/zh_CN/zsxx/171541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td6a3cf4340b36a68"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "t084767845fffd816",
+  "name": "张清伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "张清伟"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4913"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~zhangqw1"
+        }
+      ],
+      "id": "s8e057e54a11386a7",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0936d6abcfc6de4b1b8e096f1f06bd3d24025a6d74815ce3687f77749d93f86d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4913"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张清伟"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "qingweiz@ustc.edu.cn"
+        ],
+        "phones": [
+          "13021110"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张清伟 个人页面",
+          "url": "http://chem.ustc.edu.cn/2018/0403/c2474a219657/page.htm"
+        }
+      ],
+      "id": "s2804e6dd11108fc4",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "003e1e0363c2d2bb451dfa8ef584648e59b191a3148709f2f1ae814dac00aa43",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2018/0403/c2474a219657/page.htm",
+        "email:qingweiz@ustc.edu.cn"
+      ]
+    }
+  ]
+}

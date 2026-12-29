@@ -1,0 +1,89 @@
+{
+  "id": "tccc9d56b30310407",
+  "name": "时靖谊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "时靖谊",
+          "Jingyi Shi"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9507"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shijingyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3ba4595735f07bcf",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e2ba77538b1da3bc64be22560cbecad92933d5da64f1a313c5feedd774a79de8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shijingyi/zh_CN",
+        "faculty:9507"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shijingyi/zh_CN/index.htm",
+      "id": "s2688aca86e33754e",
+      "fetched_at": "2026-12-29T16:29:03.087Z",
+      "content_hash": "abb19a3f03e07ba7ad36d07867d362e41321cf6214ca004d838c9bbe1b1a3267",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "时靖谊"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2014.12 -- 2016.3 美国密歇根大学安娜堡分校 核科学与技术 研究生 博士",
+          "2011.9 -- 2017.6 中国科学技术大学 核科学与技术 研究生 博士",
+          "2007.9 -- 2011.6 安徽师范大学 物理学 本科 学士"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 时靖谊 电子邮箱： 学历：研究生(博士后) 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士后)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shijingyi/zh_CN/zdylm/992781/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shijingyi/zh_CN/zdylm/992782/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shijingyi/zh_CN/zdylm/992783/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tccc9d56b30310407"
+      ]
+    }
+  ]
+}

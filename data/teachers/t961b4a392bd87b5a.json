@@ -1,0 +1,69 @@
+{
+  "id": "t961b4a392bd87b5a",
+  "name": "巫姿萱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "巫姿萱"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2943"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzixuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s016c01d22b170639",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "af2db139058ad08c1ac57f7313c47c29be750cab59867f699cd000a86065735b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzixuan/zh_CN",
+        "faculty:2943"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzixuan/zh_CN/index.htm",
+      "id": "se4e4b472fc5643cc",
+      "fetched_at": "2026-12-29T16:42:47.364Z",
+      "content_hash": "13ed0a63e060df1c2f8bdfb0d8667a48b163dc36d9750763c8f5924f082d71c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "巫姿萱"
+        ],
+        "directions": [
+          "在新石器时代考古及陶器材料相关研究"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "experience": [
+          "2017.04-2018.02 台湾大学地质科学研究所, 博士后研究",
+          "2018.01-2018.12 中国科学技术大学, 台湾青年访问学者"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t961b4a392bd87b5a"
+      ]
+    }
+  ]
+}

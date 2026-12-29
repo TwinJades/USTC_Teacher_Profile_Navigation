@@ -1,0 +1,81 @@
+{
+  "id": "t6b4e824eb962ff37",
+  "name": "王小林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "王小林"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:7226"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiaolin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfe9a8ecdd419b5c4",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "42f0dedb78cdc15de5686841d0aee154ddaa66dc60836539c0c855dd027f3ee6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiaolin/zh_CN",
+        "faculty:7226"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiaolin/zh_CN/index.htm",
+      "id": "s9abd987dbf1db8b1",
+      "fetched_at": "2026-12-29T16:29:00.140Z",
+      "content_hash": "620bad7f65d112a37cb2ab660f533aaf048623f86b5ade0d5dffc15e6c739055",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王小林"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaolin/zh_CN/zdylm/936199/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaolin/zh_CN/zdylm/936200/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaolin/zh_CN/zdylm/936201/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6b4e824eb962ff37"
+      ]
+    }
+  ]
+}

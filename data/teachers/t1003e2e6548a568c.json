@@ -1,0 +1,35 @@
+{
+  "id": "t1003e2e6548a568c",
+  "name": "石竹",
+  "sources": [
+    {
+      "url": "https://sse.ustc.edu.cn/ynjs/list.htm",
+      "kind": "college",
+      "title": "软件学院 · 院内教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石竹"
+        ],
+        "units": [
+          "软件学院",
+          "信息与智能学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "石竹 个人页面",
+          "url": "https://sse.ustc.edu.cn/2019/1122/c14655a405727/page.htm"
+        }
+      ],
+      "id": "sf90dbdb286684826",
+      "fetched_at": "2026-12-29T16:45:55.925Z",
+      "content_hash": "0f446d3992b6d55765228585c1e021453e828ad0d7858bf6d1dc043e88c6b435",
+      "collector": "colleges",
+      "anchors": [
+        "sse.ustc.edu.cn/2019/1122/c14655a405727/page.htm"
+      ]
+    }
+  ]
+}

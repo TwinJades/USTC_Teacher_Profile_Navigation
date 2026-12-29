@@ -1,0 +1,91 @@
+{
+  "id": "tae624580c8b35cd6",
+  "name": "徐新标",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "徐新标"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:4162"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s02cc1ceb462ad778",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "48f684604b3b181303e4fedba84913636e4f842e83c159c5f2945707185a30a5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxinbiao/zh_CN",
+        "faculty:4162"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/index.htm",
+      "id": "sbb715f780ed39946",
+      "fetched_at": "2026-12-29T16:29:00.242Z",
+      "content_hash": "e4986d92668f1de8b9f6ae94176f5d81eedb7b40687a9a3c746816a641897a71",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐新标"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/zhym/102160/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/jxzy/102161/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/skxx/102162/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/jxcg/102163/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/hjxx/102164/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxinbiao/zh_CN/zsxx/102165/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tae624580c8b35cd6"
+      ]
+    }
+  ]
+}

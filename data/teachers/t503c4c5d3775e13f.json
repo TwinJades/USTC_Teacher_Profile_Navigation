@@ -1,0 +1,37 @@
+{
+  "id": "t503c4c5d3775e13f",
+  "name": "刘东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "刘东"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:8364"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liudong12/en/index.htm"
+        }
+      ],
+      "id": "s5f951ee6e4c6b606",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "4a6f33427692fed4748c555b15aec44b54b8ba1deff97791cfffedf7363f3ed2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liudong12/zh_CN",
+        "faculty:8364"
+      ]
+    }
+  ]
+}

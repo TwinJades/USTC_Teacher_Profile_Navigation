@@ -1,0 +1,104 @@
+{
+  "id": "ta665d19ac66e6d66",
+  "name": "王学钦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "王学钦",
+          "Xueqin Wang"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9426"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s287ac0f0ad101d62",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "b66bc263004d767a9032c29e6983069f0e33f7f4126a78bdc3ba11cf3d5e5336",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxueqin/zh_CN",
+        "faculty:9426"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/index.htm",
+      "id": "s506e3509e200d206",
+      "fetched_at": "2026-12-29T16:36:25.213Z",
+      "content_hash": "fbed3ef563474dd5bd2e89c26daddef2aa3ee97ed679b2f75a517268ddcc88d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王学钦"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zhym/270608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/jxzy/270609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/skxx/270610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/jxcg/270611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/hjxx/270612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zsxx/270613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta665d19ac66e6d66"
+      ]
+    }
+  ]
+}

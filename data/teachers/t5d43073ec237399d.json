@@ -1,0 +1,114 @@
+{
+  "id": "t5d43073ec237399d",
+  "name": "刘影",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "刘影",
+          "Ying Liu"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3947"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa3d9cf3f71b0771f",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "9cb97d839546a71fe6bab779eba9aae71aff3808c0294d044d98d736b8863d11",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuying123/zh_CN",
+        "faculty:3947"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/index.htm",
+      "id": "s39021fba880a4a7a",
+      "fetched_at": "2026-12-29T16:29:01.695Z",
+      "content_hash": "3bc85f012072e48a1c85963a97ee4c7ed8082db854dceaf99099b6dabe3acf7b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘影"
+        ],
+        "directions": [
+          "地震联合反演及4D地震成像方法研究",
+          "利用地震体波和面波走时研究岩石圈多尺度结构",
+          "利用多数据约束火山岩浆–热液系统及其动态演化"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2012.9-2018.6 中国科学技术大学 | 地球物理学 | 博士 | 研究生",
+          "2008.9-2012.6 中国科学技术大学 | 地球物理学 | 学士 | 本科"
+        ],
+        "experience": [
+          "2026.4-至今 中国科学技术大学 | 副教授",
+          "2021.7-2026.3 中国科学技术大学 | 特任副研究员",
+          "2018.7-2021.6 中国科学技术大学 | 博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/zhym/26994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/jxzy/27002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/skxx/27004/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/jxcg/27007/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/hjxx/26996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuying123/zh_CN/zsxx/26997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5d43073ec237399d"
+      ]
+    }
+  ]
+}

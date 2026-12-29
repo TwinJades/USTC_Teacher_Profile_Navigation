@@ -1,0 +1,167 @@
+{
+  "id": "tbd52bd3668fd99cf",
+  "name": "魏玖长",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "魏玖长"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8784"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa3026c039b013054",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5dfc8095480a3ae2a765668ecf43dc55f748270ddac73c09bd3bb63e93e5a09f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weijiuzhang/zh_CN",
+        "faculty:8784"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "魏玖长"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "魏玖长 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0408/c29507a516108/page.htm"
+        }
+      ],
+      "id": "s80ff04e1f4564d3c",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "01e5f16b8ddd43e8b404cc0671b10f61f5533adf060f4617a9bc03cb02e6ea08",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0408/c29507a516108/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/index.htm",
+      "id": "s484f8e54f9a5451d",
+      "fetched_at": "2026-12-29T16:29:02.365Z",
+      "content_hash": "4b4330d5d631210f0123eb8a1deaf13247a9e7ba6df17a7e9408b53815c35cef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "魏玖长"
+        ],
+        "directions": [
+          "风险分析与战略管理",
+          "金融风险管理",
+          "组织声誉管理"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "...weijc@ustc.edu.cn"
+        ],
+        "phones": [
+          "63492106",
+          "63606952"
+        ],
+        "education": [
+          "1997/09-2001/06，中国科学技术大学，商学院信息管理与决策科学系，本科",
+          "2001/09-2006/06，中国科学技术大学，管理学院管理科学与工程专业，博士"
+        ],
+        "experience": [
+          "2002/07-2007/11，中国科学技术大学，管理学院，讲师",
+          "2007/12-2015/12，中国科学技术大学，管理学院，副教授",
+          "2008/06-2009/05，澳大利亚科廷(Curtin)大学，Curtin University Sustainability Policy Institute (CUSP)，访问学者(合作教授: Prof. Dora Marinova)",
+          "2010/10-今，中国科学技术大学，中国科学技术大学可持续发展与技术创新研究中心.",
+          "2012/12-2013/11, 美国 Texas A&M 大学，Hazard Reduction & Recovery Center (HRRC), 访问学者 (合作教授: Prof. Michael K. Lindell)",
+          "2015/5-2013/7, 澳大利亚Curtin 大学，Curtin University Sustainability Policy Institute (CUSP), Visiting Fellow (合作教授: Prof. Dora Marinova).",
+          "2015/12-至今，中国科学技术大学，管理学院，教授"
+        ],
+        "honors": [
+          "2009年入选教育部“新世纪优秀人才支持计划”入选",
+          "2013年入选中国科学院青年创新促进会会员（中科院青年人才项目）",
+          "自主开发的案例“HEFEI XINGTAI HOLDING GROUP: RISK MANAGEMENT”入选加拿大IVEY商学院案例库",
+          "1篇案例入选加拿大IVEY商学院案例库",
+          "13篇案例入选:中国管理案例共享中心"
+        ],
+        "recruitment": [
+          "欢迎国内外博士后、研究生加入本团队！"
+        ],
+        "ids": [
+          "email:...weijc@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/zhym/250064/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/jxzy/250065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/skxx/250066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/jxcg/250067/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/hjxx/250068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weijiuzhang/zh_CN/zsxx/250069/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbd52bd3668fd99cf",
+        "email:...weijc@ustc.edu.cn"
+      ]
+    }
+  ]
+}

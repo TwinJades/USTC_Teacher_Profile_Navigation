@@ -1,0 +1,129 @@
+{
+  "id": "t3bbe492ced83556b",
+  "name": "徐旭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "徐旭"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2130"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8527ade7678c0268",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "c9af4232a1edcb02938c5e768f5f14f397d86ae0ad843a138fd60da0ba01bc51",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxu/zh_CN",
+        "faculty:2130"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list6.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐旭"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信号与信息处理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐旭 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190455/page.htm"
+        }
+      ],
+      "id": "s6547e100bf8d6c5b",
+      "fetched_at": "2026-12-29T16:45:56.387Z",
+      "content_hash": "a5451eac50b5d0a80579ca0d48a4d6259dd4ef7ff460a6a41ebef8d78194c479",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190455/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/index.htm",
+      "id": "s4e57aabd03634820",
+      "fetched_at": "2026-12-29T16:39:37.388Z",
+      "content_hash": "17ad8847cc0265184ba8ff795b968816e585b50bde8018c344b1ca0dbf163999",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐旭"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/zhym/37136/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/jxzy/37137/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/skxx/37138/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/jxcg/37139/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/hjxx/37140/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxu/zh_CN/zsxx/37141/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3bbe492ced83556b"
+      ]
+    }
+  ]
+}

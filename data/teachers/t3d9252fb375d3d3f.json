@@ -1,0 +1,109 @@
+{
+  "id": "t3d9252fb375d3d3f",
+  "name": "左培培",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "左培培"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:2935"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zuopeipei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7632734812f50269",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "5f20f2990d25a50f6ec450cf7819e157394d86e9e1d6185f30210eda4f63357b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zuopeipei/zh_CN",
+        "faculty:2935"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "左培培"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "应用化学"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "zpeipei@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "左培培 个人页面",
+          "url": "https://membrane.ustc.edu.cn/2023/0825/c30196a610534/page.htm"
+        }
+      ],
+      "id": "s20da43c8abfa05c8",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "ca28cac4ea1330edb1b2818d56947fe55e1db0c856205d063a8b0d266337df23",
+      "collector": "colleges",
+      "anchors": [
+        "membrane.ustc.edu.cn/2023/0825/c30196a610534/page.htm",
+        "email:zpeipei@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zuopeipei/zh_CN/index.htm",
+      "id": "s9368b8e50710eb34",
+      "fetched_at": "2026-12-29T16:29:00.096Z",
+      "content_hash": "46d4b0df1d5a90e7bd97e36532bc20331a9d7e9d014668bf82538b4a1b147584",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "左培培"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "offices": [
+          "高新区2#A413"
+        ],
+        "honors": [
+          "先后获 2023 年度 “小米青年学者”、2024 年度 “墨子杰出青年特资津贴” 一等资助"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3d9252fb375d3d3f"
+      ]
+    }
+  ]
+}

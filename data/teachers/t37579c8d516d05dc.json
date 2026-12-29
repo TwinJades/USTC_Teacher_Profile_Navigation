@@ -1,0 +1,78 @@
+{
+  "id": "t37579c8d516d05dc",
+  "name": "张焕杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "张焕杰"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:3186"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghuanjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s23dd28efdd6b5cc1",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f357d69e2d70d3fae8779deb8f6ca53e65bbca085c46dca55d7b7ef5d9f5538a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghuanjie/zh_CN",
+        "faculty:3186"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghuanjie/zh_CN/index.htm",
+      "id": "s7838df87f5cb6614",
+      "fetched_at": "2026-12-29T16:42:01.140Z",
+      "content_hash": "75d1f7b36ab71533002a7720e96777307711058196997aea8dd9be4771e1bc89",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张焕杰"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 张焕杰 电子邮箱： 联系方式：63601897 学位：硕士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuanjie/zh_CN/zdylm/999414/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuanjie/zh_CN/zdylm/999415/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuanjie/zh_CN/zdylm/999416/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t37579c8d516d05dc"
+      ]
+    }
+  ]
+}

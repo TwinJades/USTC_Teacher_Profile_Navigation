@@ -1,0 +1,152 @@
+{
+  "id": "tc04f025e878d2a2d",
+  "name": "王克逸",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "王克逸"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2662"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfcfe5c086dfe48bd",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "bbd5ffdfec749509e7f4dd305299c3a78b87d758f3d4f8ce8df906ce257e02b1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangkeyi/zh_CN",
+        "faculty:2662"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王克逸"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "激光直写",
+          "复眼光学",
+          "新型成像技术与器件"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王克逸 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414020/page.htm"
+        }
+      ],
+      "id": "s21d14ae8a13a0613",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "3c0804e5897893b089a3eb5c97c96b107c732eacb4fb9c7552dd053163985791",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0304/c19780a414020/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/index.htm",
+      "id": "s957434eaf9c0817c",
+      "fetched_at": "2026-12-29T16:40:06.120Z",
+      "content_hash": "42a66a87bfc9f374a03a61cf6f2abab85327a550f93f979045d73771d67b597a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王克逸"
+        ],
+        "directions": [
+          "激光直写",
+          "复眼光学",
+          "新型成像技术与器件",
+          "仪器技术",
+          "光学微球腔"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1991-1995在中国科学院等离子体物理所读博士"
+        ],
+        "experience": [
+          "1986.10-1991.2在中国科学院安徽光机所工作，助理研究员；",
+          "1995至今在中国科大精密机械与精密仪器系工作，教授。"
+        ],
+        "birth_year": 1962
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/zhym/54160/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/jxzy/54161/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/skxx/54162/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/jxcg/54163/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/hjxx/54164/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangkeyi/zh_CN/zsxx/54165/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~kywang"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc04f025e878d2a2d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "tab518d1cbef6e831",
+  "name": "李春生",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "李春生"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:3410"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lichunsheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7cacbb824ab3001a",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "a463a41f4104a33ee39a908db188670d29e9f71a5bc1932e4b582ea1250267a9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lichunsheng/zh_CN",
+        "faculty:3410"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lichunsheng/zh_CN/index.htm",
+      "id": "s2d103af95f57a0ef",
+      "fetched_at": "2026-12-29T16:39:24.711Z",
+      "content_hash": "4672d6489e885e5424808b04a035d9691638fea112df7cc8b51a5124f311fc6c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李春生"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tab518d1cbef6e831"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "te26d48effbbb402b",
+  "name": "周建斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "周建斌",
+          "Jianbin Zhou"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8198"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoujianbin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8e46a3c00abf9c20",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b2f0c26a544c87b0c19f902f8e22128f5c1a09c162b040b9cb10b6ab702c3997",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoujianbin/zh_CN",
+        "faculty:8198"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoujianbin/zh_CN/index.htm",
+      "id": "sdc2d9fb60a7b3c5e",
+      "fetched_at": "2026-12-29T16:29:02.997Z",
+      "content_hash": "cb0e7872c73fedb04786089943bd93b5b2cd53e5934d20179a386d4e04bc3175",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周建斌"
+        ],
+        "directions": [
+          "钠离子电池",
+          "锂硫电池",
+          "固态电池"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区3号楼"
+        ],
+        "education": [
+          "2013.9-2017.5 中国科学技术大学 | 化学 | 博士学位 | 研究生(博士)毕业",
+          "2009.9-2013.6 东北大学 | 化学 | 学士学位 | 本科"
+        ],
+        "experience": [
+          "2025.3-至今 中国科学技术大学 | 精准智能化学全国重点实验室/化学与材料科学学院 | 特任教授",
+          "2023.10-2025.2 美国初创能源公司 | 资深研究员",
+          "2021.1-2023.9 美国加州大学圣地亚哥分校 | 博士后研究员/助理研究员",
+          "2019.5-2021.1 美国西北太平洋国家实验室 | 博士后研究员",
+          "2017.6-2019.5 中国科学技术大学 | 微尺度物质科学国家研究中心 | 博士后研究员"
+        ],
+        "honors": [
+          "国家高层次青年人才"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录",
+          "2017年至2023年先后在中国科学技术大学、美国西北太平洋国家实验室、加州大学圣地亚哥分校进行博士后/助理研究员研究工作，随后在美国初创电池公司开展工业界研究工作。"
+        ],
+        "groups": [
+          "美国西北太平洋国家实验室",
+          "精准智能化学全国重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujianbin/zh_CN/zdylm/1015575/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujianbin/zh_CN/zdylm/1015576/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujianbin/zh_CN/zdylm/1015577/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te26d48effbbb402b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "tb41aeb8c2fdf2aeb",
+  "name": "杭雨霑",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "杭雨霑"
+        ],
+        "units": [
+          "心理学系(筹)",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:20617"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd6286c91cb7b1f74",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b4e049728c6b28fd8d2015d9058096d9e2d8c3f7e65ea70a297f2e3dd3754369",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hangyuzhan/zh_CN",
+        "faculty:20617"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杭雨霑"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "心理学系（筹）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杭雨霑 个人页面",
+          "url": "https://psy.ustc.edu.cn/2022/0523/c27895a555602/page.htm"
+        }
+      ],
+      "id": "s92d3a9fa1967e310",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "a45b449a1105a1d6f592f02833e8373a0b133dfd2bac7cd27a86492837e0b81c",
+      "collector": "colleges",
+      "anchors": [
+        "psy.ustc.edu.cn/2022/0523/c27895a555602/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/index.htm",
+      "id": "sf1a8c32f16fe27b6",
+      "fetched_at": "2026-12-29T16:35:23.885Z",
+      "content_hash": "4552c05f4157c8975140d52cff7bfa92a950ff73163182ffa213d7926f21a061",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杭雨霑"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/zhym/621979/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/jxzy/621980/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/skxx/621981/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/jxcg/621982/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/hjxx/621983/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hangyuzhan/zh_CN/zsxx/621984/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb41aeb8c2fdf2aeb"
+      ]
+    }
+  ]
+}

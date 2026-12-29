@@ -1,0 +1,79 @@
+{
+  "id": "t88e3745758a2df6f",
+  "name": "岳盈",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "岳盈"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:26311"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yueying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s698fddd5972858e1",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "5b0d705634b435e65b581caae4b97b8e5423038fd4e2a7d0dce78b0d7b32058f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yueying/zh_CN",
+        "faculty:26311"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yueying/zh_CN/index.htm",
+      "id": "seeb96eae344166d3",
+      "fetched_at": "2026-12-29T16:35:51.907Z",
+      "content_hash": "f68a581224284cd95f6e1315dd427490968a99a44be15dabf1c0ea5054cf763a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "岳盈"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yueying/zh_CN/zdylm/999598/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yueying/zh_CN/zdylm/999599/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yueying/zh_CN/zdylm/999600/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t88e3745758a2df6f"
+      ]
+    }
+  ]
+}

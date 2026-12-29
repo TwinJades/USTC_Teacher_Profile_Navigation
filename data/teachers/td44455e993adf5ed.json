@@ -1,0 +1,78 @@
+{
+  "id": "td44455e993adf5ed",
+  "name": "王力争",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "王力争"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2990"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanglizheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdf311ac40dc52569",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "b4f2c39d538bbccd1f9040e6fc1b01038bb462400a3754c55348621f624e83b6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanglizheng/zh_CN",
+        "faculty:2990"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanglizheng/zh_CN/index.htm",
+      "id": "sa58dd499fb0a4603",
+      "fetched_at": "2026-12-29T16:29:01.814Z",
+      "content_hash": "b8716ac44dccb2f049c2d93bbca462d5c78762b4c5abba5d187ed6772378b040",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王力争"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王力争 特任副研究员 电子邮箱： 联系方式：15551195363 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanglizheng/zh_CN/zdylm/1032448/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanglizheng/zh_CN/zdylm/1032449/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanglizheng/zh_CN/zdylm/1032450/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td44455e993adf5ed"
+      ]
+    }
+  ]
+}

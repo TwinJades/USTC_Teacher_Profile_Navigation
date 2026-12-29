@@ -1,0 +1,96 @@
+{
+  "id": "teb05522cb108ba2b",
+  "name": "顾春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "顾春"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:2517"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8a4390c5db26a2ed",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "fa088e21b8cb5aba511d1efa5ab3c93c2fafbf713d2d9613136edf612cac2e6b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guchun/zh_CN",
+        "faculty:2517"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/index.htm",
+      "id": "s4b4a801f1f69ddc2",
+      "fetched_at": "2026-12-29T16:41:44.316Z",
+      "content_hash": "8cc07be90d839599c74ce5143adaad370059317abcb05726f741987a8c78f7a0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "顾春"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "顾春 (博士后研究员)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/zhym/49520/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/jxzy/49521/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/skxx/49522/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/jxcg/49523/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/hjxx/49524/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guchun/zh_CN/zsxx/49525/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teb05522cb108ba2b"
+      ]
+    }
+  ]
+}

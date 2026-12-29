@@ -1,0 +1,96 @@
+{
+  "id": "t2264633d48413096",
+  "name": "张文华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张文华"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1271"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb47a77e810badff",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "e47bad29ff1f6e31e67cc17466511603d792a2d87587b12c98e804443777307d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangwenhua/zh_CN",
+        "faculty:1271"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/index.htm",
+      "id": "s268001351e4c52e7",
+      "fetched_at": "2026-12-29T16:40:23.437Z",
+      "content_hash": "5a66bbad25c99384d48b259423f2bbaa31e3a4dc054cc58d96bb49d77122e83b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张文华"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/zhym/9648/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/jxzy/9649/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/skxx/9650/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/jxcg/9651/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/hjxx/9652/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangwenhua/zh_CN/zsxx/9653/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2264633d48413096"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "tff1d05c65c0eb7d7",
+  "name": "何卫东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "何卫东"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7787"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/heweidong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se010f387c7f27c28",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "f5b8ac11ce3706ed81ea9b9615dcce6a1ffb7e9d63a7c0893725d9d98333e275",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/heweidong/zh_CN",
+        "faculty:7787"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/heweidong/zh_CN/index.htm",
+      "id": "s2ca9bfdb31dae49d",
+      "fetched_at": "2026-12-29T16:29:02.572Z",
+      "content_hash": "d4a5be600527a6c1952888e815503f5cf91b7279ae1ecd905251d8236fdb6efe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何卫东"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "高分子合成化学（乳液聚合，可控/活性聚合，冷冻聚合）",
+          "高分子材料可控合成（核壳粒子，单分散粒子，高分子杂合材料，长链超支化聚合物）",
+          "功能高分子（生物医用高分子，药物控释，响应性高分子，光热水蒸发）",
+          "凝胶和冻胶（形貌控制，应用开发）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1984.09—1989.07，中国科学技术大学材料科学与工程系高分子化学专业，学士学位",
+          "1989.09—1992.07，中国科学技术大学材料科学与工程系高分子化学专业，硕士学位",
+          "1992.09—1995.10，中国科学技术大学高分子科学与工程系高分子化学与物理专业，博士学位"
+        ],
+        "experience": [
+          "1995.10—1998.05，中国科学技术大学高分子科学与工程系，讲师",
+          "1998.05——至 今，中国科学技术大学高分子科学与工程系，副教授",
+          "2008.05—2020.12，中国科学技术大学高分子科学与工程系，系总支书记",
+          "1996.09—1996.11，东京工业大学资源与环境研究所，访问学者",
+          "1998.10—1999.10，香港浸会大学化学系任，研究助理",
+          "2003.06—2005.06，美国纽约州立大学石溪分校化学系，研究助理"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tff1d05c65c0eb7d7"
+      ]
+    }
+  ]
+}

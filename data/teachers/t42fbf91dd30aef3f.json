@@ -1,0 +1,56 @@
+{
+  "id": "t42fbf91dd30aef3f",
+  "name": "王飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "王飞"
+        ],
+        "units": [
+          "附属中学",
+          "基础教育集团"
+        ],
+        "ids": [
+          "faculty:8609"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangfei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0261c786117bacb",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "ad63aea7a00b147ba568e50f1819e2b1f44234564c6a09142597525314ddf372",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangfei1/zh_CN",
+        "faculty:8609"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangfei1/zh_CN/index.htm",
+      "id": "s3bf9de45be265607",
+      "fetched_at": "2026-12-29T16:43:29.063Z",
+      "content_hash": "cd9b3f86351361824a464a63092a4c2fe9ac4de97010cbfe6ffcc35838573bbf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王飞"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t42fbf91dd30aef3f"
+      ]
+    }
+  ]
+}

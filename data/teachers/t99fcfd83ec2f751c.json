@@ -1,0 +1,98 @@
+{
+  "id": "t99fcfd83ec2f751c",
+  "name": "朱宁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "朱宁"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:1569"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4028941d2352d7e5",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "33366b69d452dd215581a7119eedf2d99b66fa9f4eab134ed7e2ee8837f2c420",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuning/zh_CN",
+        "faculty:1569"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/index.htm",
+      "id": "s891f42bb712e3a12",
+      "fetched_at": "2026-12-29T16:29:02.815Z",
+      "content_hash": "f0723192c1e01cbb51a59b5e4e46bb52f6e617194bbb06b25a038d6256b411dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱宁"
+        ],
+        "directions": [
+          "人力资源管理"
+        ],
+        "education": [
+          "工学硕士",
+          "管理学博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/zhym/19184/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/jxzy/19185/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/skxx/19186/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/jxcg/19187/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/hjxx/19188/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuning/zh_CN/zsxx/19189/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t99fcfd83ec2f751c"
+      ]
+    }
+  ]
+}

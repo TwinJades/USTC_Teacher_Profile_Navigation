@@ -1,0 +1,74 @@
+{
+  "id": "t32c4820b043222f4",
+  "name": "汪碧波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "汪碧波"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6665"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangbibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s031c022be806d485",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "ff6744d079225a40362c37e27c56869c802b15bde72f4e92b78f11e8a91e06e7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangbibo/zh_CN",
+        "faculty:6665"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangbibo/zh_CN/index.htm",
+      "id": "s33e2dcf114e9e6da",
+      "fetched_at": "2026-12-29T16:37:29.122Z",
+      "content_hash": "da47be307511cb4b363b6786c7f75eb8b4f0113e303fe614938d31a2077028d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪碧波"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "合肥工业大学高分子材料与工程专业学士(2007.7)",
+          "中国科学技术大学高分子化学与物理专业硕士(2007.9-2009.9)",
+          "中国科学技术大学安全技术及工程专业博士(2009.9-2012.7)",
+          "中国科学技术大学博士后研究员(2012.7-2015.1)"
+        ],
+        "experience": [
+          "中国科学技术大学博士后研究员(2012.7-2015.1)"
+        ],
+        "recruitment": [
+          "中国科学技术大学博士后研究员(2012.7-2015.1)"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t32c4820b043222f4"
+      ]
+    }
+  ]
+}

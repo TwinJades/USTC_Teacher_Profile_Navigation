@@ -1,0 +1,77 @@
+{
+  "id": "t0dbb976756978bb7",
+  "name": "肖正国",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 新型半导体材料02 薄膜光电子器件03 钙钛矿太阳能电池及LED"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "zhengguo@ustc.edu.cn"
+        ],
+        "phones": [
+          "15353707"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "肖正国 个人主页",
+          "url": "http://scholar.google.com/citations?hl=en&oe=ASCII&user=Vivz1WIAAAAJ&view_op=list_works&sortby=pubdate"
+        }
+      ],
+      "id": "scb9d5e131b6c50dc",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "aa741e404dabf61438ee17833b983a357f56c14f0f69f9c17e48a488980c8d41",
+      "collector": "colleges",
+      "anchors": [
+        "scholar.google.com/citations?hl=en&oe=ASCII&user=Vivz1WIAAAAJ&view_op=list_works&sortby=pubdate",
+        "email:zhengguo@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "zhengguo@ustc.edu.cn"
+        ]
+      },
+      "id": "sd3cb86ed7541526e",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "8d14186ab2c9a827c317dc0d350b27191f7a55436feb2a782530ce9a6e7a0020",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:肖正国:zhengguo@ustc.edu.cn",
+        "email:zhengguo@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "t9e0c35a6b1ead8c5",
+  "name": "唐俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "唐俊"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7532"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sec9f39b8ef05a6b6",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "625f146deaeeb22e63b520cfa8c1eae6eac73582b6afe4c490f5283e456c2627",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangjun/zh_CN",
+        "faculty:7532"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangjun/zh_CN/index.htm",
+      "id": "sd5782b6c97a4e7d4",
+      "fetched_at": "2026-12-29T16:37:03.456Z",
+      "content_hash": "6ba6ff56b2dc6b652088a2aea9238ab48d65f37cfd787a2dbc8fdadc6f0a362c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐俊"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9e0c35a6b1ead8c5"
+      ]
+    }
+  ]
+}

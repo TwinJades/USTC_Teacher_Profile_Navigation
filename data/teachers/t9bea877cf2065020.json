@@ -1,0 +1,81 @@
+{
+  "id": "t9bea877cf2065020",
+  "name": "潘文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "潘文"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7411"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/WenPan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd7875546ad5065d9",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "05d04b417716f88d1b77277f52cad496e257474d8af4c8faa43b02f86aef3bff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/WenPan/zh_CN",
+        "faculty:7411"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/WenPan/zh_CN/index.htm",
+      "id": "sb9209d18109273df",
+      "fetched_at": "2026-12-29T16:29:01.531Z",
+      "content_hash": "280d83c616835d4068ae23f39c3b01dbe239ec61407018f4e35d36bcb6a32b9d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘文"
+        ],
+        "directions": [
+          "聚焦肠道炎症、肿瘤等重大疾病的关键分子靶点，开发新型蛋白修饰工具及智能抗体改造策略"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2018.12 -- 至今 中科大生命科学与医学部，教授，博士生导师",
+          "2013.1 -- 2018.6 美国耶鲁大学医学院遗传系，博后",
+          "2006.9 -- 2012.7 中科院上海生命科学研究院，博士",
+          "2002.9 -- 2006.7 南京大学生命科学院，学士"
+        ],
+        "honors": [
+          "曾获中科院院长奖（2012）、美国Leukemia & Lymphoma Society Fellow Award（2014）、入选海外高层次人才引进青年项目（2018）",
+          "并获省自然科学一等奖（2024"
+        ],
+        "groups": [
+          "免疫应答与免疫治疗全国重点实验室",
+          "中科院创新团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9bea877cf2065020"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "t93466719ce43f3eb",
+  "name": "曹灿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "曹灿"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:23083"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/index.htm"
+        }
+      ],
+      "id": "seca8e1e945999155",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "629cfc90d1c01e392704820b91fef5928c516cf8fd05f6da47598a283fd58dc4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caocan/zh_CN",
+        "faculty:23083"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/index.htm",
+      "id": "s1a8e127955fd0b84",
+      "fetched_at": "2026-12-29T16:29:01.760Z",
+      "content_hash": "18334446766dbcf1216f9eda40b3a505dc5473698003dc711963e8b008749d16",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曹灿"
+        ],
+        "directions": [
+          "免疫和精神类G蛋白偶联受体（GPCR）的结构药理学研究及药物发现"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "caocan23@ustc.edu.cn"
+        ],
+        "education": [
+          "2011年本科毕业于中国农业大学",
+          "2017年博士毕业于中国科学院大学生物物理研究所",
+          "2018年10月至2023年4月于北卡罗莱纳大学教堂山分校进行博士后研究"
+        ],
+        "experience": [
+          "2018年10月至2023年4月于北卡罗莱纳大学教堂山分校进行博士后研究。",
+          "2023年4月加入中国科学技术大学生命科学与医学部。"
+        ],
+        "ids": [
+          "email:caocan23@ustc.edu.cn"
+        ],
+        "undergraduate": "实验室长期欢迎本科生来做毕业设计以及有志于攻读博士学位的学生来进行学习。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/zhym/697076/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/jxzy/697077/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/skxx/697078/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/jxcg/697079/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/hjxx/697080/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caocan/zh_CN/zsxx/697081/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t93466719ce43f3eb",
+        "email:caocan23@ustc.edu.cn"
+      ]
+    }
+  ]
+}

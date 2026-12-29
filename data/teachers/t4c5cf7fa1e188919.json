@@ -1,0 +1,130 @@
+{
+  "id": "t4c5cf7fa1e188919",
+  "name": "王明会",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "王明会"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8799"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mhwang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s04d4c4391c25642b",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f89ba3c30c541dad18b78fc4470ea7d3c434bc4661bc56057819e658c05a2f9a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mhwang/zh_CN",
+        "faculty:8799"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list4.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王明会"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信号与信息处理",
+          "计算机视觉",
+          "人工智能"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王明会 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2022/0707/c2615a562057/page.htm"
+        }
+      ],
+      "id": "s2abdc2d43b11456d",
+      "fetched_at": "2026-12-29T16:45:56.328Z",
+      "content_hash": "facf3d86dcb61ee496d1a9d0e74894be074efbc5db326dd06c539e2b5545b9bd",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2022/0707/c2615a562057/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mhwang/zh_CN/index.htm",
+      "id": "s95c68781264e799e",
+      "fetched_at": "2026-12-29T16:41:46.212Z",
+      "content_hash": "46ceaeca95bd330f8265f512eded6ae1173522c8a75d9da69334d44cece9d1d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王明会"
+        ],
+        "directions": [
+          "信号与信息处理、图像分析与人工智能技术",
+          "已发表SCI/EI论文共 100余篇"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "mhwang@ustc.edu.cn"
+        ],
+        "education": [
+          "2001 年毕业于中国科学技术大学少年班",
+          "获电子信息工程专业学士学位并免试直接攻读博士学位",
+          "2008 年赴美国耶鲁大学从事博士后研究"
+        ],
+        "experience": [
+          "2008 年赴美国耶鲁大学从事博士后研究，在国际著名学者张和平教授的指导下致力于决策树和随机森林算法的研究及其在高通量数据分析等领域的应用。"
+        ],
+        "honors": [
+          "获王宽诚育才奖一等奖"
+        ],
+        "recruitment": [
+          "更多科研及招生等相关信息，请访问本人所在的智能感知与信息处理实验室主页（http://institution.ustc.edu.cn/IPlab/）。"
+        ],
+        "groups": [
+          "请访问本人所在的智能感知与信息处理实验室"
+        ],
+        "ids": [
+          "email:mhwang@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4c5cf7fa1e188919",
+        "email:mhwang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

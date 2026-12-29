@@ -1,0 +1,103 @@
+{
+  "id": "tbf178046ee8564ca",
+  "name": "杨思奇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杨思奇"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:5165"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6065ec9c342453e4",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "14dff5cb9052bd78075fb87167dec957a27d844033e768fb0a2094cdd44c1a36",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangsiqi/zh_CN",
+        "faculty:5165"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/index.htm",
+      "id": "scf0a9eb5d996a3d7",
+      "fetched_at": "2026-12-29T16:29:01.151Z",
+      "content_hash": "4e9aa818bc150be5d9c58ed03efe357c2da22fd0ab3213d7ff6253a4259cfc19",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨思奇"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "高能粒子物理实验与理论唯像"
+        ],
+        "offices": [
+          "中国科学技术大学东区物质科研楼A502"
+        ],
+        "education": [
+          "2010、2016年先后于中国科学技术大学本科、博士毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zhym/134256/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/jxzy/134257/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/jxcg/134259/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/hjxx/134260/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zsxx/134261/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbf178046ee8564ca"
+      ]
+    }
+  ]
+}

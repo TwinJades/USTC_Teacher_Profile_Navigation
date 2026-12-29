@@ -1,0 +1,90 @@
+{
+  "id": "tf995185e2778108f",
+  "name": "陈杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "陈杰"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4177"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sed973a447916d82f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8a58f460ebbb63cb42ba281797cfc6de4d7f6a1851cf04f03f8846bf687e8dc9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjie/zh_CN",
+        "faculty:4177"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/index.htm",
+      "id": "s0859983950c9f69f",
+      "fetched_at": "2026-12-29T16:29:02.721Z",
+      "content_hash": "18a69731ffb71a416098a8439b65c4f75aeec79e0ed5da3aa262ea9c47affeb2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈杰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/zhym/102640/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/jxzy/102641/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/skxx/102642/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/jxcg/102643/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/hjxx/102644/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenjie/zh_CN/zsxx/102645/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf995185e2778108f"
+      ]
+    }
+  ]
+}

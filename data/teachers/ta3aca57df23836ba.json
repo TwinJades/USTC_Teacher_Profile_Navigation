@@ -1,0 +1,144 @@
+{
+  "id": "ta3aca57df23836ba",
+  "name": "陈可江",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "陈可江"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8314"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenkejiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf2e02b7a0822fbce",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "16b80ec1be4a6f1aca1e8ef6c67978c66446c8768dd0d4bacfc8e5ae07ad1532",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenkejiang/zh_CN",
+        "faculty:8314"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈可江"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈可江 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2022/0616/c25039a559664/page.htm"
+        }
+      ],
+      "id": "sff2de7556c47bded",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "0c23a70b574bba172e09cfbb5e72a4624916abd1b67418f870bca9ceda324f19",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2022/0616/c25039a559664/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenkejiang/zh_CN/index.htm",
+      "id": "se487f575f7bb97e7",
+      "fetched_at": "2026-12-29T16:29:00.491Z",
+      "content_hash": "da5017dbfb48c9d3f340681cb67095474c7fa1be81573f4dfbdfb122e3f66db5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈可江"
+        ],
+        "directions": [
+          "人工智能安全、信息隐藏"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "中国科学技术大学 工学 研究生(博士)毕业 博士 网络空间安全",
+          "上海大学 信息与通信工程 本科 学士"
+        ],
+        "experience": [
+          "中国科学技术大学 博士后研究员"
+        ],
+        "honors": [
+          "获安徽省技术发明奖一等奖",
+          "指导学生获得全国大学生信息安全竞赛一等奖、中国网络安全大学生创新创业作品投资价值奖第一名"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 陈可江 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/chenkejiang/zh_CN/index.htm 副教授 硕士生导师 联系方式：chenkj AT ustc.edu.cn 学位：博士",
+          "团队长期招收优秀硕士和博士研究生，也欢迎本科生提前进实验室学习，有意者请邮件联系。",
+          "欢迎您的访问"
+        ],
+        "groups": [
+          "数字安全安徽省重点实验室"
+        ],
+        "undergraduate": "团队长期招收优秀硕士和博士研究生，也欢迎本科生提前进实验室学习，有意者请邮件联系。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenkejiang/zh_CN/zdylm/1027748/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenkejiang/zh_CN/zdylm/1027749/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenkejiang/zh_CN/zdylm/1027750/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://home.ustc.edu.cn/~chenkj"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta3aca57df23836ba"
+      ]
+    }
+  ]
+}

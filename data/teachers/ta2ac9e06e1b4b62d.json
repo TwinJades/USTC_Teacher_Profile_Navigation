@@ -1,0 +1,90 @@
+{
+  "id": "ta2ac9e06e1b4b62d",
+  "name": "杨欣颖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "杨欣颖"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5020"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbadcb4813a57bed4",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "e406f660f4192344b33f063d5f2f447b8cf2fe5d3b7a5113bb87778d015e1869",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangxinying/zh_CN",
+        "faculty:5020"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/index.htm",
+      "id": "s47371de4d52b47e9",
+      "fetched_at": "2026-12-29T16:42:51.932Z",
+      "content_hash": "24b0e04ce0fc81ec78587b9351a685063af5aa6e5b222d3031b91da0f85a5c41",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨欣颖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/zhym/129616/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/jxzy/129617/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/skxx/129618/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/jxcg/129619/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/hjxx/129620/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangxinying/zh_CN/zsxx/129621/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta2ac9e06e1b4b62d"
+      ]
+    }
+  ]
+}

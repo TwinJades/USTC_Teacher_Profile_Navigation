@@ -1,0 +1,79 @@
+{
+  "id": "t21787df7c5a7f8d2",
+  "name": "吴清清",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "吴清清"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:23482"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuqingqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30d03c244f2577b3",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c55f0b0ba30ca695bc360162392472ff62ec090551cb2df05f914a965ae0eaaf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuqingqing/zh_CN",
+        "faculty:23482"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuqingqing/zh_CN/index.htm",
+      "id": "sb10f1d29084e9f66",
+      "fetched_at": "2026-12-29T16:29:03.248Z",
+      "content_hash": "bb55b76df1a927afa5673cd62cfce122d484b10ae55a49054edf42143dfb5b17",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴清清"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 吴清清 特任研究员 电子邮箱： 学历：博士研究生毕业 学位：博士 毕业院校：北京协和医学院 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wuqingqing/zh_CN/zdylm/796298/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuqingqing/zh_CN/zdylm/796299/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuqingqing/zh_CN/zdylm/796300/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t21787df7c5a7f8d2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "t809feb1b35a88d06",
+  "name": "徐云",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐云"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "大数据挖掘算法及应用",
+          "并行编程模型及性能优化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xuyun@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐云 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460085/page.htm"
+        }
+      ],
+      "id": "s534e5422265d4aef",
+      "fetched_at": "2026-12-29T16:45:55.132Z",
+      "content_hash": "10730030fedfb7ca009e2668c87d672100611d82bc19713f24c1f7fa5e28f56a",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460085/page.htm",
+        "email:xuyun@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460085/page.htm",
+      "title": "徐云 · 学院主页",
+      "id": "sdfd57685ef48bf85",
+      "fetched_at": "2026-12-29T17:13:38.997Z",
+      "content_hash": "761340e3aa6b8218fc17816d7efe2da77f9969a18d0b94fa001728dc525efb2b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐云"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "大数据挖掘算法及应用",
+          "并行编程模型及性能优化等。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xuyun@ustc.edu.cn"
+        ],
+        "education": [
+          "2002年中国科学技术大学计算机系博士毕业",
+          "获计算机软件与理论专业博士学位"
+        ],
+        "experience": [
+          "1999年起在中国科学技术大学计算机学院、国家高性能计算中心（合肥）从事并行计算与应用相关的研究和教学工作。"
+        ],
+        "honors": [
+          "“并行计算”课程的创建及其辐射与示范作用，国家级教学成果二等奖，排名第2，2009.9； “并行计算”相关课程教学团队，国家级教学团队，排名第3，2009.9； 中国科大王宽诚育才奖一等奖，个人，2009.8。"
+        ],
+        "groups": [
+          "相关课程教学团队",
+          "国家级教学团队"
+        ],
+        "ids": [
+          "email:xuyun@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~xuyun/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t809feb1b35a88d06",
+        "email:xuyun@ustc.edu.cn"
+      ]
+    }
+  ]
+}

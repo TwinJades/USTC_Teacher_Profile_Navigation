@@ -1,0 +1,67 @@
+{
+  "id": "t26b380d175985677",
+  "name": "叶绿洲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "叶绿洲"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3109"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/LyuzhouYe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s60e5246bbd76457f",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "1b781ebe77f01844fe06ccbfc12a3312d183013c73e11ca1d4d204ccd396dc06",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/LyuzhouYe/zh_CN",
+        "faculty:3109"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/LyuzhouYe/zh_CN/index.htm",
+      "id": "sf1048722137867a9",
+      "fetched_at": "2026-12-29T16:40:45.062Z",
+      "content_hash": "7b6ca3f59b96ba99dd402205c615d2f0f793c1e8ef5fd72fc4aa872bc06fdb66",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "叶绿洲"
+        ],
+        "education": [
+          "2011年9月~2017年3月， 中国科学技术大学 ，化学 ，博士研究生毕业 ，博士学位",
+          "2007年9月~2011年6月， 武汉大学 ，化学 ，本科(学士) ，学士"
+        ],
+        "experience": [
+          "2022年5月~2025年4月， 中国科学技术大学 ，特任副研究员",
+          "2020年5月~2022年4月， 中国科学技术大学 ，博士后",
+          "2017年8月~2019年12月， University of California, Irvine ，Department of Chemistry ，博士后"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t26b380d175985677"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "t00a509e89214d44f",
+  "name": "孙东松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "孙东松"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6855"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4bb18a3ab5c7dcc2",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8cfc10a8146a7f88bec486b6d183afd0dcc0f2401d360e515053dfa3f3b254ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sundongsong/zh_CN",
+        "faculty:6855"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/index.htm",
+      "id": "s24d24be51d8bb398",
+      "fetched_at": "2026-12-29T16:37:55.511Z",
+      "content_hash": "463fc4696351f9d79e07f8b106574ff4bafc5a6b3bd28bbf90b337ffa8437ed4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙东松"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/zhym/188336/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/jxzy/188337/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/skxx/188338/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/jxcg/188339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/hjxx/188340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sundongsong/zh_CN/zsxx/188341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t00a509e89214d44f"
+      ]
+    }
+  ]
+}

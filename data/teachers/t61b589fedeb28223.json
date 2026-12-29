@@ -1,0 +1,96 @@
+{
+  "id": "t61b589fedeb28223",
+  "name": "陈彪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "陈彪"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3096"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30c131453a9fd0b4",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "9921caee9e657883d8502b7a39c8ceb4fa5aa9b7f274ef8032dc086a291a8598",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ChenBiao/zh_CN",
+        "faculty:3096"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/index.htm",
+      "id": "sa0af9be466b1b3cf",
+      "fetched_at": "2026-12-29T16:42:06.993Z",
+      "content_hash": "2cc0a1e596749cd81055e19ef7cf453a65a5b7e132ab39a1aaef0ac05c4053b8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈彪"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/zhym/68048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/jxzy/68049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/skxx/68050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/jxcg/68051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/hjxx/68052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ChenBiao/zh_CN/zsxx/68053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t61b589fedeb28223"
+      ]
+    }
+  ]
+}

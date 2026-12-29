@@ -1,0 +1,88 @@
+{
+  "id": "t595148556c27d6f5",
+  "name": "宋小燕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "宋小燕"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "ids": [
+          "faculty:2447"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd63d4f801467aee",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "6aa20cec46c4f5ba61caf48b80504b970c145e8d2ec253a469bfb91d38bc9fc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songxiaoyan/zh_CN",
+        "faculty:2447"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/index.htm",
+      "id": "sa9ecf155f23eefe8",
+      "fetched_at": "2026-12-29T16:39:57.636Z",
+      "content_hash": "53c450c8fd66763d8c021df68bd0aa82c88a4a1b660bac3839597f63d371775a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋小燕"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/zhym/47280/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/jxzy/47281/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/skxx/47282/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/jxcg/47283/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/hjxx/47284/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songxiaoyan/zh_CN/zsxx/47285/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t595148556c27d6f5"
+      ]
+    }
+  ]
+}

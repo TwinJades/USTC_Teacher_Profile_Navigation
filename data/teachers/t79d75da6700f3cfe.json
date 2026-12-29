@@ -1,0 +1,251 @@
+{
+  "id": "t79d75da6700f3cfe",
+  "name": "阚震",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "阚震",
+          "Zhen Kan"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6269"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa93d8ad77274032d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "364058f39125825be7ecae05c5d46f61699144676c70c33843e8ad9b498cc9f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kanzhen/zh_CN",
+        "faculty:6269"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "阚震"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081101 控制理论与控制工程",
+          "085406 控制工程",
+          "085410 人工智能"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0811控制科学与工程｜081101 控制理论与控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0854电子信息(专业学位)｜085406 控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜先进技术研究院｜0854电子信息(专业学位)｜085406 控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜先进技术研究院｜0854电子信息(专业学位)｜085410 人工智能"
+        ],
+        "ids": [
+          "dslx:101857"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（阚震）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=101857"
+        }
+      ],
+      "id": "scad1db721db9c64c",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "bf7a8dad87f86115aaff7657e897cb257ae5019587a70ba65e1b0c218ba2a06a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101857"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "阚震"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081100 控制科学与工程",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、机器人智能控制，人工智能",
+          "2、多机器人协同控制、非线性控制理论"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081100 控制科学与工程｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜218 先进技术研究院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:101857"
+        ]
+      },
+      "id": "sebcd098a9e8e0b66",
+      "fetched_at": "2026-12-29T16:10:56.994Z",
+      "content_hash": "9166215cf04a823615d4936428235653962caeb5061392d43d5bed5fc177fd13",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101857"
+      ]
+    },
+    {
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 师资力量",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "阚震"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "自动化系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "阚震 个人页面",
+          "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484873/page.htm"
+        }
+      ],
+      "id": "s8b53feccf7cebc55",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "6e436f81d4273bca5c499c4e316de836479a4addad883d5a9b6537770dcdd33a",
+      "collector": "colleges",
+      "anchors": [
+        "auto.ustc.edu.cn/2021/0510/c25976a484873/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/index.htm",
+      "id": "s305d3723c6c17309",
+      "fetched_at": "2026-12-29T16:29:02.873Z",
+      "content_hash": "d045e95c4b03e090d14f32847fd306b0882dcaf647ad753b7018c7281152ff4b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "阚震"
+        ],
+        "directions": [
+          "机器人智能控制与决策",
+          "多机器人协同控制",
+          "非线性控制理论"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2011年12月博士毕业于美国佛罗里达大学（University of Florida）",
+          "2012年至2016年在美国佛罗里达大学和美国空军研究实验室从事博士后研究"
+        ],
+        "experience": [
+          "2012 -2016，美国佛罗里达大学/美国空军研究实验室， 博士后",
+          "2016-2019， 美国爱荷华大学（Universityof Iowa），（轨道制）助理教授",
+          "2019 - 至今，中国科学技术大学自动化系，教授"
+        ],
+        "honors": [
+          "个人主页",
+          "国家级青年人才",
+          "省部级人才计划评审专家"
+        ],
+        "groups": [
+          "年至2016年在美国佛罗里达大学和美国空军研究实验室",
+          "浏览实验室",
+          "美国空军研究实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/zhym/169584/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/jxzy/169585/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/skxx/169586/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/jxcg/169587/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/hjxx/169588/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/zdylm/276254/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/kanzhen/zh_CN/zsxx/169589/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~zkan/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t79d75da6700f3cfe"
+      ]
+    }
+  ]
+}

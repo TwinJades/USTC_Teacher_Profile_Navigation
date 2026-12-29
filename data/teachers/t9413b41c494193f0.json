@@ -1,0 +1,77 @@
+{
+  "id": "t9413b41c494193f0",
+  "name": "赖德鑫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赖德鑫",
+          "Dexin Lai"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:26913"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/laidexin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5cd63fa4a3c76936",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "60ee07ab688ffe4418a46f6f520bad2f61196f711f892145bbecd2ee730100d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/laidexin/zh_CN",
+        "faculty:26913"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/laidexin/zh_CN/index.htm",
+      "id": "s16f09ba3fe269a92",
+      "fetched_at": "2026-12-29T16:28:59.777Z",
+      "content_hash": "e0d7661e7b2208c4df70ea5f0d423f60ef5a7391d05f67a8eaf04c1e50aebc4d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赖德鑫",
+          "Dexin Lai"
+        ],
+        "directions": [
+          "行星大气动力学"
+        ],
+        "titles": [
+          "博士后研究员",
+          "研究员"
+        ],
+        "education": [
+          "2019.9 - 2024.6 中国科学技术大学 地球物理学 理学博士",
+          "2015.9 - 2019.6 南京航空航天大学 空间科学与技术 工学学士"
+        ],
+        "experience": [
+          "2022.11 - 2023.10 索邦大学 动力气象学实验室（LMD） 访问博士研究生"
+        ],
+        "groups": [
+          "动力气象学实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9413b41c494193f0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "t408b2803cfb53b47",
+  "name": "李福东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "李福东"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:1639"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifudong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se0063cd0fc8a1ef1",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "0d7a0abb4e64ad80a0f7a5661bd6e3dd949cb395f2e09ff60e52c74f12bacea0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifudong/zh_CN",
+        "faculty:1639"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifudong/zh_CN/index.htm",
+      "id": "s92f0c5838196a03d",
+      "fetched_at": "2026-12-29T16:29:01.144Z",
+      "content_hash": "5d9913aaa18db37d83d38b35a55d00f623a2791d7c74a6ba59da22041ef560d6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李福东"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t408b2803cfb53b47"
+      ]
+    }
+  ]
+}

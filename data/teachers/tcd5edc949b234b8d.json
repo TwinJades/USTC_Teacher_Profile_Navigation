@@ -1,0 +1,90 @@
+{
+  "id": "tcd5edc949b234b8d",
+  "name": "翟超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "翟超"
+        ],
+        "units": [
+          "工程科学中心"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:7822"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sedca4a351e5474c9",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bc87c47137333183dbc6629697eec0038a61990e1e66bc1fdbb358d02d2cf63a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaichao/zh_CN",
+        "faculty:7822"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/index.htm",
+      "id": "s590405afdafcdcbb",
+      "fetched_at": "2026-12-29T16:29:03.138Z",
+      "content_hash": "89c8512c36c3d67a07a6f7778d4e906b088b5907478b19b6b49e5956171b0a1d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "翟超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/zhym/219280/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/jxzy/219281/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/skxx/219282/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/jxcg/219283/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/hjxx/219284/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaichao/zh_CN/zsxx/219285/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcd5edc949b234b8d"
+      ]
+    }
+  ]
+}

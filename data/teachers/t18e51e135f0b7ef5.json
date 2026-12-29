@@ -1,0 +1,104 @@
+{
+  "id": "t18e51e135f0b7ef5",
+  "name": "陈秀雄",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "陈秀雄"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1384"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiuxiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6d3668f346bbdecf",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "295109edf274e8b3a5254c9b8d1b582a0e5d4c56684f99bab5153bd0f2fd1b63",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxiuxiong/zh_CN",
+        "faculty:1384"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈秀雄"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xxchen@ustc.edu.cn"
+        ],
+        "offices": [
+          "1411"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "陈秀雄 教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiuxiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd526054efcbd9f8e",
+      "fetched_at": "2026-12-29T16:45:52.881Z",
+      "content_hash": "9fe31f0b94cc31e7fe1f663266c3b51140b40ac7f7f2c4789905109afb1d8376",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxiuxiong/zh_CN",
+        "email:xxchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxiuxiong/zh_CN/index.htm",
+      "id": "s50376c6815cb2adc",
+      "fetched_at": "2026-12-29T16:29:02.802Z",
+      "content_hash": "1a766303ef8f0725b512639dfb1b1d992624cc002d82e1c5f606aa991fa3348a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈秀雄"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t18e51e135f0b7ef5"
+      ]
+    }
+  ]
+}

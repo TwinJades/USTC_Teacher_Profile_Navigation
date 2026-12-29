@@ -1,0 +1,80 @@
+{
+  "id": "tec2a8d2f783d30b1",
+  "name": "石建涛",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "石建涛"
+        ],
+        "units": [
+          "合肥物质研究院"
+        ],
+        "disciplines": [
+          "071011 生物物理学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥物质研究院｜0710生物学｜071011 生物物理学"
+        ],
+        "ids": [
+          "dslx:6573413"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（石建涛）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573413"
+        }
+      ],
+      "id": "s1eefba15c41913da",
+      "fetched_at": "2026-12-29T16:10:56.926Z",
+      "content_hash": "7bc0732a5bf4ad3c1ad2c05da85ce975010053bc369161280a7021101e55b209",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573413"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "石建涛"
+        ],
+        "units": [
+          "研究生院科学岛分院（合肥物质院）"
+        ],
+        "disciplines": [
+          "071000 生物学"
+        ],
+        "directions": [
+          "1、本课题组长期致力于表观基因组学与计算生物学的交叉研究，形成了以下几个紧密关联的研究方向： 1. DNA甲基化分析方法与工具开发 课题组系统性地建立了DNA甲基化单倍型（methylation haplotype, mHap）的分析体系，涵盖数据格式mHap （Bioinformatics，2021）、综合分析工具包mHapTk （Bioinformatics，2022）、基于机器学习的转录活性预测方法TRAmHap （Briefings in Bioinformatics,2023），以及可视化数据库平台mHapBrowser （Nucleic Acids Research，2024）。上述工作为DNA甲基化的高分辨率解析与跨样本比较分析提供了系统性的方法学支撑。 2. 单细胞与空间多组学分析方法开发 在单细胞分辨率的多组学分析领域，课题组开发了基于单细胞和空间转录组数据的通路活性推断方法PaaSc（PLoS Computational Biology,2025），为解析细胞异质性与空间微环境中的信号通路动态提供了新的计算框架。 3. 发育与肿瘤表观遗传机制研究 课题组深入探索了表观遗传调控在发育和肿瘤中的生物学机制。相关工作揭示了人类组织及植入前胚胎中DNA甲基化单倍型块的景观特征，阐明了共甲基化模式定义的调控元件（Genome Research，2023）；同时，在肿瘤领域系统描绘了11种常见实体肿瘤的甲基化单倍型图谱（Cell Reports，2025），并在多发性骨髓瘤（Blood，2021）、急性早幼粒细胞白血病（Cancer Cell，2010）等血液肿瘤中开展了表观遗传与突变景观的深入研究。 4. 基于甲基化的肿瘤早期筛查与溯源方法 课题组将DNA甲基化图谱应用于肿瘤临床诊断研究，开发了利用福尔马林固定石蜡包埋组织（FFPE）进行转移癌原发灶溯源的甲基化分析方法，为转移癌的精准诊断提供了新的技术路径，推动了甲基化生物标志物在肿瘤早筛与分型中的转化应用（Nature Communications，2023）。目前正开发基于游离DNA甲基化的肿瘤早筛和组织溯源方法。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜168 研究生院科学岛分院（合肥物质院）｜071000 生物学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573413"
+        ]
+      },
+      "id": "s68f34692cb55726a",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "fc667e09d1aa849ed06dd4d5ff89c14f8c14f19d3c50db210b2ac065fec5cf85",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573413"
+      ]
+    }
+  ]
+}

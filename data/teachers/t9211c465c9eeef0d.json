@@ -1,0 +1,122 @@
+{
+  "id": "t9211c465c9eeef0d",
+  "name": "庞健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "庞健"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4075"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pangjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s22df6a1a5ff9b4c0",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "9ce65015eadef11ac40dbaa3779345c331bdf8f4d2a686c2f55af154bacbcb27",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pangjian/zh_CN",
+        "faculty:4075"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5096&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：核科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "庞健"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4075"
+        ],
+        "disciplines": [
+          "核科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pangjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9e6debfab3da9227",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "746c5276e3ac8ab68ab648cb31477e0a22c58671930445e66c809939e8f1c59a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pangjian/zh_CN",
+        "faculty:4075"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pangjian/zh_CN/index.htm",
+      "id": "s1bec5b840d336021",
+      "fetched_at": "2026-12-29T16:36:18.907Z",
+      "content_hash": "d92202bd571bdd2b5156f784b66ae283bb9adf11ad460ef9024010ad4a5d4c01",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "庞健"
+        ],
+        "directions": [
+          "新型电子束源",
+          "微波加速结构",
+          "直线加速器"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2004年毕业于中国科学技术大学电子科学与技术系",
+          "2009年毕业于国家同步辐射实验室"
+        ],
+        "experience": [
+          "2010年至2020年，在中物院流体物理研究所工作十年，其间：亲自见证了国内首套用于正电子药物制备的医用回旋加速器产业化的全过程；"
+        ],
+        "honors": [
+          "安徽省青年拔尖人才青年学者"
+        ],
+        "groups": [
+          "2009年毕业于国家同步辐射实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9211c465c9eeef0d"
+      ]
+    }
+  ]
+}

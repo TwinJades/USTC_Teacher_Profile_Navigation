@@ -1,0 +1,98 @@
+{
+  "id": "tb3d1356eb57d795a",
+  "name": "张德广",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "张德广"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8870"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangdeguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s540408617d2545a1",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "937453b31e37bd8bf1a81b5bd96771a50aadfdb9b42c7d392546217ed2756fe8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangdeguang/zh_CN",
+        "faculty:8870"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张德广"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义哲学"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张德广 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0329/c30298a596970/page.htm"
+        }
+      ],
+      "id": "scbd814ca603b3b10",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "e8c92899fb64d5d5f82c01b7cc7115a5cbb4e76ce73b29c1fd4eb2f203077070",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0329/c30298a596970/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangdeguang/zh_CN/index.htm",
+      "id": "s357f7b2d6eecfcdd",
+      "fetched_at": "2026-12-29T16:29:02.323Z",
+      "content_hash": "ce88930491e27a6514be44c43e176672346d25ce778e41a61f9e9c556b1ef549",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张德广"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb3d1356eb57d795a"
+      ]
+    }
+  ]
+}

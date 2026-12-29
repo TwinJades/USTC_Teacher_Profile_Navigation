@@ -1,0 +1,90 @@
+{
+  "id": "t634d48ec239126c2",
+  "name": "吴慧慧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "吴慧慧"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:6320"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0d880f7a153d0fb3",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "ab885379e66d7fbbbc8e3e6b0c73b6211c0de774be42917a2ea6fc157e6a3c57",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuhuihui/zh_CN",
+        "faculty:6320"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/index.htm",
+      "id": "s59ffdc5da2c3d5d3",
+      "fetched_at": "2026-12-29T16:36:08.860Z",
+      "content_hash": "4f9fb676a2175f18659ece716e5167a01caa9287052c037358c5d3c6ac89ebec",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴慧慧"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/zhym/171216/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/jxzy/171217/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/skxx/171218/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/jxcg/171219/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/hjxx/171220/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuhuihui/zh_CN/zsxx/171221/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t634d48ec239126c2"
+      ]
+    }
+  ]
+}

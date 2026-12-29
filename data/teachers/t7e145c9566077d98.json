@@ -1,0 +1,90 @@
+{
+  "id": "t7e145c9566077d98",
+  "name": "刘群",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "刘群"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:5887"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s55700c852013c274",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "00ed83e06c8aff7087ddeb0ca6b91f17d2819b02076fbee3a41e275d41eaca14",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuqun1/zh_CN",
+        "faculty:5887"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/index.htm",
+      "id": "s5b0d6b048cf0841e",
+      "fetched_at": "2026-12-29T16:29:02.852Z",
+      "content_hash": "d319435502b8b68e0d3cacbb530828da2ceca0c5c72b93190d15eeef1cb5488c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘群"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/zhym/157360/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/jxzy/157361/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/skxx/157362/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/jxcg/157363/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/hjxx/157364/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuqun1/zh_CN/zsxx/157365/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7e145c9566077d98"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "t7fe13078d2ef2a18",
+  "name": "辛晨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "辛晨"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4142"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xinchen/zh_CN/index.htm"
+        }
+      ],
+      "id": "se209e027e8a1c7e7",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "5abc3d7d7d824674c8553c8e5186735e7f230e29ac2a4acc01c5a291cb25c2c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xinchen/zh_CN",
+        "faculty:4142"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "辛晨"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080401 精密仪器及机械"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0804仪器科学与技术｜080401 精密仪器及机械"
+        ],
+        "ids": [
+          "dslx:6573345"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（辛晨）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573345"
+        }
+      ],
+      "id": "s43c157e7426591c3",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "bceea9dbf82129bb03048f0c4d71f5a4a82912dc695ed758ad5ec0d524e1111c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573345"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "辛晨"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080400 仪器科学与技术"
+        ],
+        "directions": [
+          "1、激光微纳加工、医疗机器人、智能医疗器件"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080400 仪器科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573345"
+        ]
+      },
+      "id": "s6a0192f211a46cc0",
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "content_hash": "eb790e502e34202efb02ac32ccb36db83662d7c26e6bbbf0f381e75bb08f1b4c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573345"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "辛晨"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "医疗微机器人",
+          "激光加工智能响应微器件",
+          "智能微机器人传感器"
+        ],
+        "titles": [
+          "特任教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "辛晨 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2026/0302/c19780a721931/page.htm"
+        }
+      ],
+      "id": "s56930dffee928fd5",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "078056cc7a01676dae31a5745c491eeab53d6cbba9e43752fb2be96596264796",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2026/0302/c19780a721931/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xinchen/zh_CN/index.htm",
+      "id": "s9f9c5b5c8346bdbc",
+      "fetched_at": "2026-12-29T16:28:59.843Z",
+      "content_hash": "b8713b330c0bf9e62f0a14ec969ad56f22f1ed7ee53a7c04b9eb41fc3e63bedb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "辛晨"
+        ],
+        "directions": [
+          "医疗微机器人：微机器人机械结构设计、运动控制和医疗应用探索",
+          "微机器人传感器：基于电学、光学、超声传感的医疗机器人微传感器",
+          "激光加工智能响应微器件：基于智能响应材料的先进激光制造",
+          "连续软体机器人：面向介入医学需求，开发介入式导丝与导管机器人，实现复杂生理环境下的精准导航、传感与微创干预"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "xinc@ustc.edu.cn"
+        ],
+        "honors": [
+          "国家海外高层次人才引进计划（青年项目）入选者",
+          "荣获中国光学工程学会微纳制造成果展优秀奖",
+          "BDM Top Viewed & Highly Cited Article Award等荣誉"
+        ],
+        "recruitment": [
+          "课题组位于中科大（高新）人形机器人研究院，诚邀机器人、机电工程、光学工程、生物医学工程等相关专业背景的博士后、博士研究生、硕士研究生及本科生加入团队。课题组致力于医工交叉前沿领域研究，提供良好的科研平台和系统化培养体系。 欢迎对医疗机器人和先进激光制造感兴趣的同学与我联系！课题组具有充足的科研经费和场地支持！ 有意向者请发简历至：xinc@ustc.edu.cn 实验室也欢迎机器人工程、机械、仪器等相关专业的本科生加入。你可以在这里参与科研项目，申请大创项目，完成毕业设计，发表科研论文，推荐出国深造等。 有意向者请联系：xinc@ustc.edu.cn",
+          "医疗微机器人：开发微机器人操纵系统，包括三维电磁线圈系统和机械臂磁控系统，实现微机器人的精准运动控制，并进一步开展群体操纵研究，最终推动其在精准医疗中的应用。",
+          "激光加工智能响应微器件：基于先进激光制造技术，在智能响应材料中实现对形状、力学等物理性能的精确调控，开发面向微机器人和微光学应用的智能响应微器件。",
+          "智能微机器人传感器：设计并开发具有电、光、声学传感功能的微机器人，赋予其病灶监测能力，促进诊疗一体化与闭环控制的实现。",
+          "课题组位于中科大（高新）人形机器人研究院，诚邀机器人、机电工程、光学工程、生物医学工程等相关专业背景的博士后、博士研究生、硕士研究生及本科生加入团队。",
+          "欢迎对医疗机器人和先进激光制造感兴趣的同学与我联系！",
+          "实验室也欢迎机器人工程、机械、仪器等相关专业的本科生加入。"
+        ],
+        "ids": [
+          "email:xinc@ustc.edu.cn"
+        ],
+        "undergraduate": "课题组位于中科大（高新）人形机器人研究院，诚邀机器人、机电工程、光学工程、生物医学工程等相关专业背景的博士后、博士研究生、硕士研究生及本科生加入团队。"
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7fe13078d2ef2a18",
+        "email:xinc@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "t485250ed9ffb81aa",
+  "name": "张凯铭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "张凯铭"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:5089"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7cddfd9d032f3657",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "88d5e76b791dde6bb98614c73750352e4c6d8bb7be439c93304a2887860ee56d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ZhangKaiming/zh_CN",
+        "faculty:5089"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/index.htm",
+      "id": "s33d71e5aaecfe035",
+      "fetched_at": "2026-12-29T16:29:02.598Z",
+      "content_hash": "e11c5ce33c0508b2aab8080ab107e6066bc4c51e58bc5ae8a19abad52d98971e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张凯铭"
+        ],
+        "directions": [
+          "与重大疾病相关的RNA和RNA-蛋白复合物的结构研究，以助力开发和设计药物分子",
+          "开发优化RNA三维结构建模软件",
+          "与蛋白/核酸质量控制相关的生物大分子机器的结构与机制研究"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "吉林大学 生物化学与分子生物学 本科 学士",
+          "北京大学 生物物理学 研究生 博士"
+        ],
+        "experience": [
+          "2017.7 -- 2021.5 Stanford University Bioengineering",
+          "2015.7 -- 2017.6 Baylor College of Medicine"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/zhym/131824/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/jxzy/131825/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/skxx/131826/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/jxcg/131827/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/hjxx/131828/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/zdylm/277350/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ZhangKaiming/zh_CN/zsxx/131829/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t485250ed9ffb81aa"
+      ]
+    }
+  ]
+}

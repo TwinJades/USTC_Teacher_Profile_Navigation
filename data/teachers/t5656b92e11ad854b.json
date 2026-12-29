@@ -1,0 +1,56 @@
+{
+  "id": "t5656b92e11ad854b",
+  "name": "何磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "何磊"
+        ],
+        "units": [
+          "饮食服务集团"
+        ],
+        "ids": [
+          "faculty:4207"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/helei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6667002b846bd48d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "54eb19efd7c1ed715852a4f29e5038482a883f15760f4c0999d61b828ea63f8d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/helei/zh_CN",
+        "faculty:4207"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/helei/zh_CN/index.htm",
+      "id": "s732eccc277d6ddff",
+      "fetched_at": "2026-12-29T16:29:02.686Z",
+      "content_hash": "a95a46a1f5c73ef29a2484d6f6a14fd54b464d5549072fde847d5c4e8ada199c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何磊"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5656b92e11ad854b"
+      ]
+    }
+  ]
+}

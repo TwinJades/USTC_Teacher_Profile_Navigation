@@ -1,0 +1,87 @@
+{
+  "id": "t4b54f6fb75cb29c5",
+  "name": "王明宝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "王明宝"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "ids": [
+          "faculty:7062"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s772b09e8bbd27933",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3439770773f023d595a05aece0156b0a1ef5cea5cb7ae4e317494acde7773259",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangmingbao/zh_CN",
+        "faculty:7062"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/index.htm",
+      "id": "s56e8a631855aeaf1",
+      "fetched_at": "2026-12-29T16:37:59.221Z",
+      "content_hash": "a7373f6ec8c8d2232789d9b11bb75a1dfae52f64de302c477ef5098145f7c119",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王明宝"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/zhym/194960/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/jxzy/194961/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/skxx/194962/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/jxcg/194963/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/hjxx/194964/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangmingbao/zh_CN/zsxx/194965/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4b54f6fb75cb29c5"
+      ]
+    }
+  ]
+}

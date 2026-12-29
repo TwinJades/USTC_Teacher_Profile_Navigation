@@ -1,0 +1,98 @@
+{
+  "id": "t698909dff7a0d7a5",
+  "name": "郭武",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "郭武"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6693"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guowu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb79917cb1d03a55d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "585410ed25059079c7a0a9c529f238dcb9009d58980ea4b803ee25c11d4d2288",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guowu/zh_CN",
+        "faculty:6693"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郭武"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "语音识别，说话人识别，语种识别，音频检索等"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郭武 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2011/0314/c2615a19383/page.htm"
+        }
+      ],
+      "id": "s4bf5d60736ac0d8c",
+      "fetched_at": "2026-12-29T16:45:56.245Z",
+      "content_hash": "788a8b998ce6f538edf061c422afe585c97491feb5b773de4818b7fbbba8b8a7",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2011/0314/c2615a19383/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guowu/zh_CN/index.htm",
+      "id": "s55f67f47ab43453d",
+      "fetched_at": "2026-12-29T16:37:52.576Z",
+      "content_hash": "df0e6311329dbf6ff55b27409f0bc4841d8c950f6bbde69c7a99dc75d4572f9e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭武"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t698909dff7a0d7a5"
+      ]
+    }
+  ]
+}

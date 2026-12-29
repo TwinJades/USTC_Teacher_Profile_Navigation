@@ -1,0 +1,91 @@
+{
+  "id": "t4ce48c2c7abe34f4",
+  "name": "翁建平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "翁建平"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1793"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wengjianping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c61a8816f7c64a6",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "37079c0275f2b5bb943351398381de18bb840e92d443c9c5310c97b23d0fe339",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wengjianping/zh_CN",
+        "faculty:1793"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wengjianping/zh_CN/index.htm",
+      "id": "s0901ceb99b85db83",
+      "fetched_at": "2026-12-29T16:36:29.084Z",
+      "content_hash": "10ea6ade42318c6ff7c2f40884348b26ac73abdb1bf53d68247bf85357a93ac8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "翁建平"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "临床医学硕士学位",
+          "临床医学博士学位"
+        ],
+        "experience": [
+          "1997.12~ 2000.03，瑞典隆德大学Malmo总医院，博士后",
+          "2007.02~ 2007.08，澳大利亚新南威尔士大学 St.Vincent’s 医院（教育部高级访问学者）"
+        ],
+        "honors": [
+          "国家“杰出青年基金”获得者",
+          "以第一完成人获国家科技进步二等奖、教育部科学技术进步奖一等奖等省部级奖项7项",
+          "连续五年入选\"中国高被引学者\""
+        ],
+        "recruitment": [
+          "招生专业：临床医学、生物学及数据科学"
+        ],
+        "groups": [
+          "广东省糖尿病防治重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生专业：临床医学、生物学及数据科学",
+          "url": "https://faculty.ustc.edu.cn/wengjianping/zh_CN/yjfx/1015478/content/4404.htm#yjfx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4ce48c2c7abe34f4"
+      ]
+    }
+  ]
+}

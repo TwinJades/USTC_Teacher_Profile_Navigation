@@ -1,0 +1,87 @@
+{
+  "id": "t6725785d8a61d2c7",
+  "name": "方昀达",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "方昀达"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "ids": [
+          "faculty:6307"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb9c4f164668035eb",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "08c097e23da31bdfd7e4c423d6a18d3a0be7a4e43ae21af25b7efae11ba76d79",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangyunda/zh_CN",
+        "faculty:6307"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/index.htm",
+      "id": "sb725115c9091d2e2",
+      "fetched_at": "2026-12-29T16:29:02.405Z",
+      "content_hash": "776bab08ac5f1aa461289cce534a23ddd527acf808024622e169a5a5924cebea",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方昀达"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/zhym/170800/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/jxzy/170801/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/skxx/170802/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/jxcg/170803/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/hjxx/170804/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fangyunda/zh_CN/zsxx/170805/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6725785d8a61d2c7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "t792c484ddb6e2172",
+  "name": "高亮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "高亮"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7346"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaoliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s41034f2b00a72644",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "2e06150fbce38abb3323cfdf72e9d3fc640e9c9af1037a6bae7a71d8d101e9ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaoliang/zh_CN",
+        "faculty:7346"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高亮"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "高亮 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0318/c29507a516142/page.htm"
+        }
+      ],
+      "id": "s7d23b56df8527f2a",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "d829a82bae158f65c4e25595ded045df670156d44f08740b6f6af8e117f3e870",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0318/c29507a516142/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaoliang/zh_CN/index.htm",
+      "id": "s6b8411607652bd4f",
+      "fetched_at": "2026-12-29T16:37:33.570Z",
+      "content_hash": "f92a06535ecb052384a07f578d42d1cdb8ea2b9359a1144084d489506554c18a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高亮"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t792c484ddb6e2172"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "t013c8ce81299daa1",
+  "name": "毕秀春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "毕秀春"
+        ],
+        "ids": [
+          "faculty:4850"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s775da63d06a545c6",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "ab77a2a0d544aada5f764fe70c0a906504701f66fee8d6d753aebe1548712048",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/bixiuchun1/zh_CN",
+        "faculty:4850"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/index.htm",
+      "id": "s900aac9924a7503a",
+      "fetched_at": "2026-12-29T16:42:54.444Z",
+      "content_hash": "badfac36f5b055d42575e6c1944a215c33032efd059c458428ccc5d1129c0fbb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毕秀春"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/zhym/124176/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/jxzy/124177/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/skxx/124178/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/jxcg/124179/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/hjxx/124180/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/bixiuchun1/zh_CN/zsxx/124181/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t013c8ce81299daa1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "t3486c00ab3a6c725",
+  "name": "李全新",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李全新"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1178"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liquanxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s560f657bb1a29f8e",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "684ac58b51b26b7d07e7895377e17f725c31987c4b1156689a55286d5140d923",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liquanxin/zh_CN",
+        "faculty:1178"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李全新"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "liqx@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606010"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李全新 个人页面",
+          "url": "http://dcp.ustc.edu.cn/2013/1209/c4468a39453/page.htm"
+        }
+      ],
+      "id": "sb0bcb8bb5abfecaf",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "a49dad035fd17ae3fedc8995d21e5069d364f7442a2b2fe5062c833fbf1de234",
+      "collector": "colleges",
+      "anchors": [
+        "dcp.ustc.edu.cn/2013/1209/c4468a39453/page.htm",
+        "email:liqx@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liquanxin/zh_CN/index.htm",
+      "id": "sbdd5c926292f9d9f",
+      "fetched_at": "2026-12-29T16:40:25.299Z",
+      "content_hash": "405991a9658f0df1be79fa0b4198fb31313ca714e94f8e8e81cfc5a4cb653409",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李全新"
+        ],
+        "directions": [
+          "Catalytic synthesis of automotive and aviation bio-fuels using biomass",
+          "Catalytic transformation of biomass into high value chemicals",
+          "Anion storage emission materials"
+        ],
+        "education": [
+          "1995.9-1996.9 Research Fellow, Tokyo Institute of Technology of Japan",
+          "1991.2-1993.7 Ph.D. University of Science and Technology of China"
+        ],
+        "experience": [
+          "2002.8- Professor, University of Science and Technology of China",
+          "1998.8-2002.7 Associate professor, Tokyo University of Japan",
+          "1996.10-1998.7 Associate professor, Univ. of Science and Technology of China"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://biomass.ustc.edu.cn/bencandy.php?fid=21&aid=91"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3486c00ab3a6c725"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "taa473ff1f3d372d3",
+  "name": "杨赛赛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "杨赛赛"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1778"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangsaisai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8d7a6265632c6c8f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c04ede5d1668cd829683be0f23e3de87fb3fd1e51e19de13dee6fa5508569552",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangsaisai/zh_CN",
+        "faculty:1778"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨赛赛"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yangss@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼612"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "杨赛赛 教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangsaisai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8621099a304c42c7",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b29e705d593c49b309807cc101625c6d0b47ee6bf7cbc039fb81bd4bec75338a",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangsaisai/zh_CN",
+        "email:yangss@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangsaisai/zh_CN/index.htm",
+      "id": "s5ac4af57c22e4acf",
+      "fetched_at": "2026-12-29T16:36:05.173Z",
+      "content_hash": "6bd83f182271a74ac6b6913e14a9ad610bdee1a18f5fa2b39b133e69c99aa8f9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨赛赛"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "taa473ff1f3d372d3"
+      ]
+    }
+  ]
+}

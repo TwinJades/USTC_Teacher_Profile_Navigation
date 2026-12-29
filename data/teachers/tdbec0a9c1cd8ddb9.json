@@ -1,0 +1,254 @@
+{
+  "id": "tdbec0a9c1cd8ddb9",
+  "name": "刘建忠",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26254"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujianzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd0f2c3c83a2f2c61",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "33556a63fe62c824c1d134b922e77eae165119e3dbc47365b30f90085851ec28",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujianzhong/zh_CN",
+        "faculty:26254"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26254"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujianzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd223fab6da932519",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "1647fccc60cde663926d623190a7313d7432226e288d247ad37d73b853f5d04f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujianzhong/zh_CN",
+        "faculty:26254"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "070303 有机化学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜化学与材料科学学院｜0703化学｜070303 有机化学"
+        ],
+        "ids": [
+          "dslx:6572488"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（刘建忠）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572488"
+        }
+      ],
+      "id": "sda4524110401d4bb",
+      "fetched_at": "2026-12-29T16:10:56.913Z",
+      "content_hash": "0a1528afd2c6ece292a10c2ebe7dbfad2bdb63bb81fe00e916ba5d1659990d41",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572488"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "070300 化学"
+        ],
+        "directions": [
+          "1、试剂开发：惰性键断裂重组的新型分子骨架重构反应 活化策略探索：宽光学带隙、动力学惰性分子活化",
+          "2、光物理过程研究：构建面向能源、材料及技术的理论基础"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜070300 化学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572488"
+        ]
+      },
+      "id": "s97b0621bb53ef9fa",
+      "fetched_at": "2026-12-29T16:10:56.961Z",
+      "content_hash": "8309a0ab8b4fb67587a7711cf18b8b9cc04b9f49a87e6e3eacba345bca84b6d3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572488"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "emails": [
+          "liujianzhong@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘建忠 个人页面",
+          "url": "http://chem.ustc.edu.cn/2025/0202/c2474a673524/page.htm"
+        }
+      ],
+      "id": "sff4ee6fc1d8bd4eb",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "e37fd217a8c1915012096d58b63647d8b1d427a3da37785a975d24c29efb3503",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2025/0202/c2474a673524/page.htm",
+        "email:liujianzhong@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liujianzhong/zh_CN/index.htm",
+      "id": "s61857670e73a80f3",
+      "fetched_at": "2026-12-29T16:29:00.545Z",
+      "content_hash": "d31111b225345f2bf059d4645066b2ef7117ff433d53a0c5fc7e88799d66fc13",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘建忠"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [
+          "合成化学新反应"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学化学与材料科学学院近代物理楼607"
+        ],
+        "education": [
+          "2012——2015 中国科学院大学 > 药物化学与有机合成 > 硕士 > 研究生(硕士)毕业",
+          "2015——2018 北京大学 > 药物化学与有机合成 > 博士学位 > 研究生(博士)毕业"
+        ],
+        "experience": [
+          "2024-至今 中国科学技术大学 > 化学与材料科学学院 > 特任教授",
+          "2020-2024 剑桥大学 > 化学系 > 博士后"
+        ],
+        "honors": [
+          "国家海外高层次青年人才项目负责人",
+          "国家自然科学二等奖（2026年"
+        ],
+        "recruitment": [
+          "欢迎本科生、硕博研究生、博士后加入。"
+        ],
+        "undergraduate": "欢迎本科生、硕博研究生、博士后加入。"
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdbec0a9c1cd8ddb9"
+      ]
+    }
+  ]
+}

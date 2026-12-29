@@ -1,0 +1,87 @@
+{
+  "id": "t0aafea867dae8cba",
+  "name": "程民",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "程民"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:3915"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9762afa4e099ddde",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "52382f79b4bd5bf746c98fd1fe0bd1241f8e9eacbd62ca65b31570ff3e5a0b81",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengmin/zh_CN",
+        "faculty:3915"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/index.htm",
+      "id": "sf3efe1dcc2462851",
+      "fetched_at": "2026-12-29T16:29:02.260Z",
+      "content_hash": "72e7db2b0a55d63c3221719ee8fdc3e375071f89c7c1ea7a541f28f7cec10cce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程民"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/zhym/94256/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/jxzy/94257/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/skxx/94258/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/jxcg/94259/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/hjxx/94260/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chengmin/zh_CN/zsxx/94261/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0aafea867dae8cba"
+      ]
+    }
+  ]
+}

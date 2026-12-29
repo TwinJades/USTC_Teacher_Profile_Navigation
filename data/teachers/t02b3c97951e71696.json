@@ -1,0 +1,98 @@
+{
+  "id": "t02b3c97951e71696",
+  "name": "Honghui Shang",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "Honghui Shang"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:23167"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shanghonghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6d81dd6d5de5d0d",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "aaed13143167de445f790a7e43166c03ca9e9506ee747f5e56eeebf50dd8166e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shanghonghui/zh_CN",
+        "faculty:23167"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shanghonghui/zh_CN/index.htm",
+      "id": "s6c44629b8babc613",
+      "fetched_at": "2026-12-29T16:42:18.638Z",
+      "content_hash": "86459741adfcdcd39d4490b2c06fc410c2286d7eaf2dfc547105b82c6406aed4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "Honghui Shang"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "shh@ustc.edu.cn",
+          "shanghui.ustc@gmail.com"
+        ],
+        "recruitment": [
+          "登录 Honghui Shang 博士生导师 电子邮箱： 职务：Professor 联系方式：shh@ustc.edu.cn shanghui.ustc@gmail.com"
+        ],
+        "ids": [
+          "email:shh@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shanghonghui/zh_CN/zdylm/989489/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shanghonghui/zh_CN/zdylm/989490/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shanghonghui/zh_CN/zdylm/989491/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://www.hfnl.ustc.edu.cn/detail?id=21014"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t02b3c97951e71696",
+        "email:shh@ustc.edu.cn"
+      ]
+    }
+  ]
+}

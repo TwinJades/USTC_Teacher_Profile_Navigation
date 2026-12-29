@@ -1,0 +1,90 @@
+{
+  "id": "td1066484e3d46097",
+  "name": "千坤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "千坤"
+        ],
+        "units": [
+          "团委"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2813"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa042abb391c955bf",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "13ba3a3f567bdd6574f8d5274643bdc6f896de77044d67df3f433bbaa8b4f828",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiankun/zh_CN",
+        "faculty:2813"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/index.htm",
+      "id": "s8aa89164df218df6",
+      "fetched_at": "2026-12-29T16:39:59.854Z",
+      "content_hash": "75e2db69572b4e6b5953a38a43e1d7ed8a20270a02339d7bcdfc8eb21f41257e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "千坤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/zhym/58992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/jxzy/58993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/skxx/58994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/jxcg/58995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/hjxx/58996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qiankun/zh_CN/zsxx/58997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td1066484e3d46097"
+      ]
+    }
+  ]
+}

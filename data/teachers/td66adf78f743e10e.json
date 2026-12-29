@@ -1,0 +1,90 @@
+{
+  "id": "td66adf78f743e10e",
+  "name": "梦忆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "梦忆"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:6334"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2202111b05c67620",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "0986fe5d995dbc558c1cc1e9c9fb279fd4af489d9d1ac2e7040f55847690677c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mengyi/zh_CN",
+        "faculty:6334"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/index.htm",
+      "id": "s435c89bb752be1b8",
+      "fetched_at": "2026-12-29T16:40:50.282Z",
+      "content_hash": "460991ec3dc1536388fc10d0a8de3b239be6794bcd533afc109973abd0070e68",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "梦忆"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/zhym/171664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/jxzy/171665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/skxx/171666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/jxcg/171667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/hjxx/171668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/mengyi/zh_CN/zsxx/171669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td66adf78f743e10e"
+      ]
+    }
+  ]
+}

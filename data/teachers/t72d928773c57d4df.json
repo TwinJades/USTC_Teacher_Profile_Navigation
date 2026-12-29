@@ -1,0 +1,76 @@
+{
+  "id": "t72d928773c57d4df",
+  "name": "龚先祖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "龚先祖"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21189"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongxianzu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s81520512e31f8e8e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9f63c0acfb3c2381783846dcc7624e45a3f61d81aad3163d29478c86c1bb2257",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongxianzu/zh_CN",
+        "faculty:21189"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongxianzu/zh_CN/index.htm",
+      "id": "s96fbefd3cb699d05",
+      "fetched_at": "2026-12-29T16:34:43.687Z",
+      "content_hash": "dfa04c619d1777de1fe9e2fe8163880778bf0c5f0176ca519baaf7ce8d5ca737",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "龚先祖"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 龚先祖 的个人主页 http://faculty.ustc.edu.cn/gongxianzu/zh_CN/index.htm",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/gongxianzu/zh_CN/zdylm/806878/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gongxianzu/zh_CN/zdylm/806879/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gongxianzu/zh_CN/zdylm/806880/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t72d928773c57d4df"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "td74f9b6755249ca2",
+  "name": "孙昊昱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "孙昊昱"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:4939"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5e87fed09fb90c9f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b13b35ac9fa337c1d4be28fdf08a8b54fb370c5c3bea888b194c49fd08fea45e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunhaoyu/zh_CN",
+        "faculty:4939"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/index.htm",
+      "id": "s344eab76b9d171d3",
+      "fetched_at": "2026-12-29T16:29:03.257Z",
+      "content_hash": "79ca544b8378d3cec332adb6d33ac00305af1d0e52c0710787cc96543008539f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙昊昱"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/zhym/127024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/jxzy/127025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/skxx/127026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/jxcg/127027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/hjxx/127028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunhaoyu/zh_CN/zsxx/127029/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td74f9b6755249ca2"
+      ]
+    }
+  ]
+}

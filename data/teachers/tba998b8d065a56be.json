@@ -1,0 +1,40 @@
+{
+  "id": "tba998b8d065a56be",
+  "name": "金祝成",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金祝成"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "jinzc@ustc.edu.cn"
+        ],
+        "offices": [
+          "1331"
+        ]
+      },
+      "id": "s60a4510eeefc2daa",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "487e878c88589cdb3c7ff248735b86688ff3fe110abfb376406870c822a14153",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:金祝成:jinzc@ustc.edu.cn",
+        "email:jinzc@ustc.edu.cn"
+      ]
+    }
+  ]
+}

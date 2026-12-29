@@ -1,0 +1,121 @@
+{
+  "id": "t9156f3399e8ac7b2",
+  "name": "金凯强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "金凯强"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1970"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinkaiqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7827c1bb92575096",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "bb257d222a42ba59e686e99b7e861805758e70e4b4245321d83c1e51a1aa9ae6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinkaiqiang/zh_CN",
+        "faculty:1970"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "金凯强"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1970"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinkaiqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5de5e2691a24d7e6",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "0b97a652a85c92224d29ef2f950f114b5060e71e3e903ba82d82cbe830101d2a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinkaiqiang/zh_CN",
+        "faculty:1970"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinkaiqiang/zh_CN/index.htm",
+      "id": "se1bc8fca8ce7d389",
+      "fetched_at": "2026-12-29T16:29:02.065Z",
+      "content_hash": "a1499843aca568f9b99df50b932a767be107d4363859f2df70724c085db9ae3b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金凯强"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ],
+        "directions": [],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学西校区火灾特种楼607A"
+        ],
+        "honors": [
+          "获安徽省科技进步奖一等奖、公共安全科学技术学会科技进步奖一等奖、安徽省教学成果特等奖等奖励"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室",
+          "火灾安全全国重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9156f3399e8ac7b2"
+      ]
+    }
+  ]
+}

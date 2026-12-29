@@ -1,0 +1,89 @@
+{
+  "id": "t014dc67bfecad5ae",
+  "name": "焦冬生",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "焦冬生"
+        ],
+        "units": [
+          "工程科学实验教学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7872"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5b1f01acfbb60a02",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5b27c9f826d236b13123159b45b186885029a4ebf2832500526701e3dc461875",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiaodongsheng/zh_CN",
+        "faculty:7872"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/index.htm",
+      "id": "sfad0adf4e3760f93",
+      "fetched_at": "2026-12-29T16:29:02.232Z",
+      "content_hash": "f6d05ae235cf454dfbac64e9ed6c9cbb617fb57f96d3ea7b67de0282dbd25aa0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "焦冬生"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/zhym/996295/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/skxx/996307/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/jxcg/996310/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/hjxx/996298/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/zsxx/996300/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t014dc67bfecad5ae"
+      ]
+    }
+  ]
+}

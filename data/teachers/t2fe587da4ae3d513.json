@@ -1,0 +1,69 @@
+{
+  "id": "t2fe587da4ae3d513",
+  "name": "符传孩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "符传孩"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4872"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fuchuanhai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30999c38e0c5dc95",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "73b73534d45ed30f0a3c2765d4b9fa4ca315a0aa5bf6881d5a309ff954c67a97",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fuchuanhai/zh_CN",
+        "faculty:4872"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fuchuanhai/zh_CN/index.htm",
+      "id": "se1b8e2f61e61eaaf",
+      "fetched_at": "2026-12-29T16:38:50.634Z",
+      "content_hash": "bcb682a2f390219c5b111a16fc647f0914452248570331cefcc62fca9da21d85",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "符传孩"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "微管细胞骨架动力学",
+          "线粒体动力学",
+          "有丝分裂"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2fe587da4ae3d513"
+      ]
+    }
+  ]
+}

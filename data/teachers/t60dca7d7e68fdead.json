@@ -1,0 +1,122 @@
+{
+  "id": "t60dca7d7e68fdead",
+  "name": "方浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "方浩"
+        ],
+        "units": [
+          "艺术教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2554"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6ab4314e635b53fc",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "23e758772f2676ffbba94d5b1fe31b5438feb6fa52e34b9e5736ac95006255d4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanghao/zh_CN",
+        "faculty:2554"
+      ]
+    },
+    {
+      "url": "https://arts.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "艺术教学中心 · 中国科学技术大学艺术教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "方浩"
+        ],
+        "units": [
+          "艺术教学中心"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "方浩 个人页面",
+          "url": "https://arts.ustc.edu.cn/2022/0617/c31166a559893/page.htm"
+        }
+      ],
+      "id": "s8cd128f8c4130313",
+      "fetched_at": "2026-12-29T16:45:58.010Z",
+      "content_hash": "5c47dba72b392a198898126ef5109f701f0cd8a0ced41d19127aae3f411d0d8b",
+      "collector": "colleges",
+      "anchors": [
+        "arts.ustc.edu.cn/2022/0617/c31166a559893/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/index.htm",
+      "id": "s4136e10ba355ad82",
+      "fetched_at": "2026-12-29T16:40:07.049Z",
+      "content_hash": "801964d181edaeb53d1be573bee41b1b6485762471936ebef22f5f874d69edad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方浩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/zhym/50704/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/jxzy/50705/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/skxx/50706/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/jxcg/50707/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/hjxx/50708/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/zsxx/50709/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t60dca7d7e68fdead"
+      ]
+    }
+  ]
+}

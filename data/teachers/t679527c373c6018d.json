@@ -1,0 +1,99 @@
+{
+  "id": "t679527c373c6018d",
+  "name": "王冬梅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "王冬梅"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8544"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0645cffd82935bab",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "accde07a93a3a0295f9f26da1c0689bd407d87e70160fc3f5d7097e18c940f58",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangdongmei/zh_CN",
+        "faculty:8544"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangdongmei/zh_CN/index.htm",
+      "id": "s04d7b5516a1da76d",
+      "fetched_at": "2026-12-29T16:43:07.993Z",
+      "content_hash": "06cdc8762dd4f0c43eac1140c8e5598140d04496b6cca5664c15ac42cb59540e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王冬梅"
+        ],
+        "directions": [
+          "生物质的微生物应用研究",
+          "耐热酵母的代谢工程研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "phones": [
+          "(0551）63607932"
+        ],
+        "education": [
+          "2002.4-2006.3 京都大学 | 感染防御 | 博士学位 | 博士研究生毕业",
+          "1994.9-1997.7 北京师范大学 | 生物化学 | 硕士学位 | 研究生",
+          "1988.9-1992.7 河北大学 | 生物学 | 学士学位 | 本科"
+        ],
+        "experience": [
+          "2006-2008分别在日本京都大学和美国弗吉尼亚理工大学从事博士后研究。"
+        ],
+        "honors": [
+          "2009年7月做为优秀人才引进进入中国科学技术大学"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei/zh_CN/zdylm/991011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei/zh_CN/zdylm/991012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei/zh_CN/zdylm/991013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t679527c373c6018d"
+      ]
+    }
+  ]
+}

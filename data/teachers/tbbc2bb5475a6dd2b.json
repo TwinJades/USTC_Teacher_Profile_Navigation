@@ -1,0 +1,94 @@
+{
+  "id": "tbbc2bb5475a6dd2b",
+  "name": "唐勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "唐勇"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "助理实验师"
+        ],
+        "ids": [
+          "faculty:3669"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb5ace93e2156c959",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "102f9508644b6e12d3d69820f7d571333ee25131c6a53e5a8f94cc450225b9bf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangyong/zh_CN",
+        "faculty:3669"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/index.htm",
+      "id": "see3d2df981e2cf2e",
+      "fetched_at": "2026-12-29T16:39:26.087Z",
+      "content_hash": "009de22e720074e568525d2792cce5e6291de1877f9a37d944c7f48b6ebc81ee",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐勇"
+        ],
+        "units": [
+          "环境学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/zhym/86384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/jxzy/86385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/skxx/86386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/jxcg/86387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/hjxx/86388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tangyong/zh_CN/zsxx/86389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbbc2bb5475a6dd2b"
+      ]
+    }
+  ]
+}

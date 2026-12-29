@@ -1,0 +1,112 @@
+{
+  "id": "t1af0e197b1cc2dc0",
+  "name": "王义博",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "王义博"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:26380"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9584cd02e85592d1",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "597bec5535f87c1e188c1382c6869247634106e4f2c00c99077534e8534b94bb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyibo/zh_CN",
+        "faculty:26380"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王义博"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王义博 个人页面",
+          "url": "https://astro.ustc.edu.cn/2025/0109/c15001a671138/page.htm"
+        }
+      ],
+      "id": "sa1f66052de7ee28b",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "5a5e07b365d34aa1f07005ce1a8b4e19fe9615193b1728fcd37ee70d9002516e",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2025/0109/c15001a671138/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyibo/zh_CN/index.htm",
+      "id": "sc7af3c982adfaa6e",
+      "fetched_at": "2026-12-29T16:29:02.140Z",
+      "content_hash": "2b771df0f85166d5d8dd33550d8f7f068b4d08f685ce3386e7bfc365199df895",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王义博"
+        ],
+        "recruitment": [
+          "登录 王义博 博士后研究员 电子邮箱： 学位：博士",
+          "博士后研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangyibo/zh_CN/zdylm/1000738/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangyibo/zh_CN/zdylm/1000739/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangyibo/zh_CN/zdylm/1000740/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1af0e197b1cc2dc0"
+      ]
+    }
+  ]
+}

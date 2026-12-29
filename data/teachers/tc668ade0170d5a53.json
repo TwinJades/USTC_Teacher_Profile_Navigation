@@ -1,0 +1,112 @@
+{
+  "id": "tc668ade0170d5a53",
+  "name": "李元洲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "李元洲"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:4594"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/index.htm"
+        }
+      ],
+      "id": "s60f80412b37fe399",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "f6bf6dd49504e552e8baed04f297f95e1397b37a79a1146dce83a1a204add050",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyuanzhou/zh_CN",
+        "faculty:4594"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/index.htm",
+      "id": "s4f87f83e5ac9e029",
+      "fetched_at": "2026-12-29T16:38:35.400Z",
+      "content_hash": "fc0b5302cf277a42a7c301c809efdf0af36918894a2c569bc099b611f169eb29",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李元洲"
+        ],
+        "directions": [
+          "大空间火灾烟气流动规律与控制方法",
+          "高层建筑火灾烟气控制方法",
+          "地下建筑火灾的烟气控制方法",
+          "高原环境下可燃物燃烧特性",
+          "性能化评估方法与应用"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 中国科学技术大学工程热物理专业博士(2001)",
+          "中国科学技术大学工程热物理专业博士(2001)"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 中国科学技术大学讲师(2001-2005)",
+          "2021.9 -- 2021.9 中国科学技术大学副研究员(2005至今)",
+          "2021.9 -- 2021.9 香港理工大学访问学者(2002、2004、2007、2009)",
+          "中国科学技术大学讲师(2001-2005)",
+          "中国科学技术大学副研究员(2005至今)",
+          "香港理工大学访问学者(2002、2004、2007、2009)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/zhym/115984/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/jxzy/115985/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/skxx/115986/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/jxcg/115987/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/hjxx/115988/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liyuanzhou/zh_CN/zsxx/115989/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc668ade0170d5a53"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "tc494822161b45318",
+  "name": "侯壮豪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "侯壮豪"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9648"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houzhuanghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s525026fd33379ed3",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "25a489a3cbea4f98fd54459b2e8db5d1b1f7434c1ff97fe0772fdcb25f4de2cb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/houzhuanghao/zh_CN",
+        "faculty:9648"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/houzhuanghao/zh_CN/index.htm",
+      "id": "se5acee3446776ae0",
+      "fetched_at": "2026-12-29T16:29:00.584Z",
+      "content_hash": "f8027f1a5ec61bc161b83c2da15ba9fc3c6fb5e9970c1c889452f084535e143d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "侯壮豪"
+        ],
+        "directions": [
+          "【研究简报】Nature Immunology 中国科大发现自然杀伤细胞失去抗肿瘤功能关键机制",
+          "【研究简报】JACS 细胞内质谱结合紫外光解离技术揭示细胞内蛋白异质性",
+          "【研究简报】Cell Reports 金属诱导纳米簇化启动蛋白质液 - 液相分离中的质谱研究",
+          "空间代谢组学方法开发及数据解析",
+          "微量蛋白/代谢的快速分析",
+          "单细胞代谢组学方法开发及应用",
+          "电喷雾中物质离子化机理研究"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2016.9-2021.6 中国科学技术大学 | 应用化学 | 博士 | 博士研究生毕业",
+          "2012.6-2016.9 中国地质大学武汉 | 应用化学 | 学士 | 本科(学士)"
+        ],
+        "experience": [
+          "2026.10-至今 中国科学技术大学 | 精准智能化学全国重点实验室 | 特任副研究员",
+          "2023.10-2026.9 中国科学技术大学 | 微尺度 | 特任副研究员",
+          "2021.9-2023.9 中国科学技术大学 | 微尺度 | 博士后"
+        ],
+        "honors": [
+          "研究成果入选2023年度中国科学技术大学“生命科学与医学部十大研究进展”",
+          "获2024年度“墨子杰出青年特资津贴”资助1项"
+        ],
+        "groups": [
+          "精准智能化学全国重点实验室"
+        ],
+        "ids": [
+          "orcid:0009-0004-5401-160X"
+        ]
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "zhuanghao hou (0009-0004-5401-160X) - ORCID",
+          "url": "https://orcid.org/0009-0004-5401-160X"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc494822161b45318"
+      ]
+    }
+  ]
+}

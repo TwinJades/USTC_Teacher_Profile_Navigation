@@ -1,0 +1,73 @@
+{
+  "id": "t5c450a8c16e591ae",
+  "name": "龚伟峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "龚伟峰"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:9196"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongweifeng/en/index.htm"
+        }
+      ],
+      "id": "s02e3e5d824c04ddf",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "1de50925370bb25f5a9739463c999530da8ed1e3f7804670d4a9266426fa4442",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongweifeng/zh_CN",
+        "faculty:9196"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "龚伟峰"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "wfbaker@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "龚伟峰 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602603/page.htm"
+        }
+      ],
+      "id": "sbffd2617816a07fc",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "6f024c73f65d41e8ba898f1091626c2d78f96fd370bf0985d0792dc51db62486",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602603/page.htm",
+        "email:wfbaker@ustc.edu.cn"
+      ]
+    }
+  ]
+}

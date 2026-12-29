@@ -1,0 +1,91 @@
+{
+  "id": "tcf022c33cc7bb2fd",
+  "name": "温灿红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "温灿红"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9354"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s79a755732afc6b85",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "235af5c3eb3a263fd541ef9c55c1acc34b624604b826b861093b06b460068232",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wencanhong/zh_CN",
+        "faculty:9354"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/index.htm",
+      "id": "s6b375dc017f9afc3",
+      "fetched_at": "2026-12-29T16:29:02.253Z",
+      "content_hash": "8e5d6fe913c2b12ee0a8e379b284e5222ca1fe0e0ebfa8386173f7c93f518578",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "温灿红"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/zhym/268304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/jxzy/268305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/skxx/268306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/jxcg/268307/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/hjxx/268308/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wencanhong/zh_CN/zsxx/268309/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcf022c33cc7bb2fd"
+      ]
+    }
+  ]
+}

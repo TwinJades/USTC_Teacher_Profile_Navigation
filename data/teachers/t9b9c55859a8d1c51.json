@@ -1,0 +1,137 @@
+{
+  "id": "t9b9c55859a8d1c51",
+  "name": "孙波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "孙波"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:8263"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s306ba8cd4e39206f",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "7534948343a63e2c91d356410741eef5494be8e0397913a7697b8f38ae023ca0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunbo/zh_CN",
+        "faculty:8263"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙波"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "sunb2018@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "孙波 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602582/page.htm"
+        }
+      ],
+      "id": "s1664bd36673ce4e1",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "af470a5ac1f733ea73ca8b5f0fe32f3926dbe0e4402555bc08dab5468e1954d1",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602582/page.htm",
+        "email:sunb2018@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/index.htm",
+      "id": "se2ca37e4b0842828",
+      "fetched_at": "2026-12-29T16:42:45.700Z",
+      "content_hash": "9df5e3bc563bdcf6723429212f5b9be1b3c1ec533a0a95d01ecc4338230da63b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙波"
+        ],
+        "directions": [
+          "在计算语言学、计量语言学、专门用途英语教学和教育技术领域",
+          "以第一/通讯作者在国内外学术期刊上发表10余篇学术论文",
+          "其中EI（JA）检索1篇"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "2002.09~2006.06，安徽大学外语学院，文学学士",
+          "2004.09~2006.06，安徽大学法学院，法学学士",
+          "2006.09~2009.06，安徽大学外语学院，文学硕士",
+          "2013.09~2016.06，广东外语外贸大学，文学博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/zhym/233392/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/jxzy/233393/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/skxx/233394/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/jxcg/233395/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/hjxx/233396/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunbo/zh_CN/zsxx/233397/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9b9c55859a8d1c51"
+      ]
+    }
+  ]
+}

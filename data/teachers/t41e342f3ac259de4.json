@@ -1,0 +1,93 @@
+{
+  "id": "t41e342f3ac259de4",
+  "name": "王琳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王琳"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:9275"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd9b735c45184378e",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "77e349c2560f340e0e56aa41b4e601c50bd5da93c10275960d9b6f6933454d20",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanglin1/zh_CN",
+        "faculty:9275"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/index.htm",
+      "id": "s2a0cf3370f4c0a44",
+      "fetched_at": "2026-12-29T16:29:02.293Z",
+      "content_hash": "2c611856096cb24fdc9b5240c420f3df71054a0741934facc939e16d4ebf3009",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王琳"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/zhym/265776/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/jxzy/265777/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/skxx/265778/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/jxcg/265779/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/hjxx/265780/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanglin1/zh_CN/zsxx/265781/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t41e342f3ac259de4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "t7d7ac8f61209fd7b",
+  "name": "卫涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "卫涛",
+          "Tao Wei"
+        ],
+        "units": [
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26520"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weitao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1db56737f8625a78",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "1fd1715c640653723346a8c47ef0bc8c05039464c14a27129cbc8a8284470af0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weitao/zh_CN",
+        "faculty:26520"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weitao/zh_CN/index.htm",
+      "id": "s7ad91c38b3198fdf",
+      "fetched_at": "2026-12-29T16:29:01.860Z",
+      "content_hash": "baff38ac8ef8b0213af1c085c24e2b7119cbc3a9923aa14e5d41d7f708a6f55e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卫涛",
+          "Tao Wei"
+        ],
+        "directions": [
+          "合成碳纳米材料精准化学改性及电子特性调控 2）碳基杂化材料制备及应用"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2010.9 -- 2015.7 中国科学技术大学 材料科学与工程 博士研究生毕业 博士"
+        ],
+        "experience": [
+          "2025.1 -- 至今 中国科学技术大学 精准智能化学重点实验室 特任教授",
+          "2021.10 -- 2024.12 埃尔朗根-纽伦堡大学 有机化学系 Habilitation/独立PI",
+          "2016.8 -- 2021.9 埃尔朗根-纽伦堡大学 有机化学系 洪堡学者/子课题组长"
+        ],
+        "honors": [
+          "国家高层次青年人才"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 卫涛 特任教授 博士生导师 教师英文名称：Tao Wei 电子邮箱： 学位：博士 2024-01-30曾获荣誉当选：国际先进材料青年科学家奖 2016-06-03曾获荣誉当选：洪堡学者 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "groups": [
+          "精准智能化学全国重点实验室",
+          "作为洪堡学者及子课题组",
+          "精准智能化学重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/weitao/zh_CN/zdylm/1002139/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weitao/zh_CN/zdylm/1002140/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weitao/zh_CN/zdylm/1002141/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7d7ac8f61209fd7b"
+      ]
+    }
+  ]
+}

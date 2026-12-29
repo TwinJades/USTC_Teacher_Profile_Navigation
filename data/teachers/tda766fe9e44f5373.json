@@ -1,0 +1,101 @@
+{
+  "id": "tda766fe9e44f5373",
+  "name": "陈卫东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "陈卫东",
+          "Weidong Chen"
+        ],
+        "units": [
+          "信息科学技术学院电子"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1229"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenweidong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdcf670da35063413",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "2c77c5dd9569513ba895972e33761e2ad7ca8dc387400ddb8ef4c458a080ed69",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenweidong/zh_CN",
+        "faculty:1229"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenweidong/zh_CN/index.htm",
+      "id": "s659a4a23de709efd",
+      "fetched_at": "2026-12-29T16:29:01.523Z",
+      "content_hash": "10d433c793857add2d5fdc75716f4e3cbd34a15ff73f4fad586276f19f148953",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈卫东"
+        ],
+        "directions": [
+          "雷达信号与信息处理",
+          "微波毫米波技术与系统"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区1号学科楼B500室"
+        ],
+        "honors": [
+          "曾获中国科学院科技进步一二等奖、中国科学院青年科学家奖、中国科学院装备预先研究先进个人等荣誉"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 陈卫东 教授 博士生导师 电子邮箱： 办公地点：中国科学技术大学高新校区1号学科楼B500室 学位：工学博士学位 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学位：工学博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong/zh_CN/zdylm/1034774/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong/zh_CN/zdylm/1034775/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong/zh_CN/zdylm/1034776/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tda766fe9e44f5373"
+      ]
+    }
+  ]
+}

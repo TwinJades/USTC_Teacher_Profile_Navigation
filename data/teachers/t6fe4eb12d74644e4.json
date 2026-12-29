@@ -1,0 +1,132 @@
+{
+  "id": "t6fe4eb12d74644e4",
+  "name": "闫宇博",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "闫宇博"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:7321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s70ff40e62488b7a7",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "13f07dfeff98d4b9a836d17b4eeaca7f70739f5de726d0e934d9328e8775d97d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yanyubo/zh_CN",
+        "faculty:7321"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "闫宇博"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "物联网",
+          "移动计算",
+          "无源网络",
+          "智能感知"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yuboyan@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "闫宇博 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a461675/page.htm"
+        }
+      ],
+      "id": "s965df2b9be3cbb81",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "a5d64a05a3c32395f651c50ef8bee17c140a7821a031b6d28e0c6e39906b75c1",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a461675/page.htm",
+        "email:yuboyan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/index.htm",
+      "id": "sdec4e9237e0af7c6",
+      "fetched_at": "2026-12-29T16:29:02.342Z",
+      "content_hash": "b9170bdff61c729c4d8c1d60cf0eebbfe0013d553302bc596cf13a6d3e65d714",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "闫宇博"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/zhym/203248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/jxzy/203249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/skxx/203250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/jxcg/203251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/hjxx/203252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yanyubo/zh_CN/zsxx/203253/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6fe4eb12d74644e4"
+      ]
+    }
+  ]
+}

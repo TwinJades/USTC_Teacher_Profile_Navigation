@@ -1,0 +1,94 @@
+{
+  "id": "t4d07bab2b9a1b0e1",
+  "name": "韦先涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "韦先涛"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:1551"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa490b18b6b1757c0",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "561ca3a469e448dd528cb24481910163f2ca5b6396626820063170ad4f146e1d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weixiantao/zh_CN",
+        "faculty:1551"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/index.htm",
+      "id": "sf3a3b9166420c927",
+      "fetched_at": "2026-12-29T16:40:40.151Z",
+      "content_hash": "c1ae5991edc16d4d6843de020091ecf9174c868ae2cb8a8ab9faca162fcaa93e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韦先涛"
+        ],
+        "units": [
+          "物理学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/zhym/18608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/jxzy/18609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/skxx/18610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/jxcg/18611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/hjxx/18612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weixiantao/zh_CN/zsxx/18613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4d07bab2b9a1b0e1"
+      ]
+    }
+  ]
+}

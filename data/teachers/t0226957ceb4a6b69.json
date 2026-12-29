@@ -1,0 +1,85 @@
+{
+  "id": "t0226957ceb4a6b69",
+  "name": "吴之怡",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "吴之怡"
+        ],
+        "units": [
+          "中国科学技术大学苏州",
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27419"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzhiyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s706461cf1f746205",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "1ce53316b096b00245135ab644d7e44799ab102fd5a3f306065c21c71a47cd65",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzhiyi/zh_CN",
+        "faculty:27419"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzhiyi/zh_CN/index.htm",
+      "id": "sdf12f2609105ca50",
+      "fetched_at": "2026-12-29T16:29:01.034Z",
+      "content_hash": "df7f56cab38b44a3cdc2037d19c8b408d6552bea6a6bb3dbb6a3feb94962294c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴之怡"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "亲民楼217"
+        ],
+        "education": [
+          "2016届功能材料专业本科毕业生",
+          "2021年加入苏州大学功能纳米与软物质研究院从事博士后工作"
+        ],
+        "experience": [
+          "2021年加入苏州大学功能纳米与软物质研究院从事博士后工作，合作导师为何乐教授。",
+          "2024年11月加入中国科学技术大学苏州高等研究院张宁教授/熊宇杰教授团队，现为中国科学技术大学苏州高等研究特任副研究员。"
+        ],
+        "honors": [
+          "获国家奖学金",
+          "校一等奖学金",
+          "“创青春”江苏省大学生创业大赛 -- 创业计划竞赛金奖",
+          "全国大学生英语竞赛二等奖等荣誉"
+        ],
+        "groups": [
+          "熊宇杰教授团队"
+        ],
+        "birth_year": 1994
+      },
+      "collector": "detail",
+      "anchors": [
+        "t0226957ceb4a6b69"
+      ]
+    }
+  ]
+}

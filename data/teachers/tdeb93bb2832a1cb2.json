@@ -1,0 +1,194 @@
+{
+  "id": "tdeb93bb2832a1cb2",
+  "name": "钱晨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "钱晨"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:2850"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s440e6769fc4fd66b",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "f49398dbdfaa2baa0bfec08ae9d1d9c914e952c5db9748a66ec10f98835cd2f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qianchen/zh_CN",
+        "faculty:2850"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "钱晨"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "disciplines": [
+          "083002 环境工程",
+          "085701 环境工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜环境学院｜0830环境｜083002 环境工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜环境学院｜0857资源与环境(专业学位)｜085701 环境工程"
+        ],
+        "ids": [
+          "dslx:6572288"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（钱晨）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572288"
+        }
+      ],
+      "id": "s2234d55602fcc94e",
+      "fetched_at": "2026-12-29T16:10:56.925Z",
+      "content_hash": "de9624c574c084aac0564bf6a05bfcd96189103e27c8024109f7de5149cf01a6",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572288"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "钱晨"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "disciplines": [
+          "083000 环境科学与工程",
+          "085700 资源与环境"
+        ],
+        "directions": [
+          "1、申请人在环境样品荧光及散射光谱解析方面开展了系统研究，基于电荷转移模型准确分析了DOM荧光光谱，拓展了荧光光谱的适用范围；利用干涉散射谱解析了环境颗粒物的本征信息，并据此消除光散射干扰；研制了小型化三维荧光监测污染溯源仪，为荧光光谱在实际水环境监测及污染溯源应用中提供了关键技术支持。",
+          "2、以第一/通讯作者在Nat. Commun., Angew. Chem. Int. Ed.，ES&T，Anal. Chem.，WR，Nano Lett.，ESTL等SCI刊物上发表论文22篇，授权发明专利9件，获国家优青项目支持。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜240 环境学院｜083000 环境科学与工程｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜240 环境学院｜085700 资源与环境｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572288"
+        ]
+      },
+      "id": "s1c150bfc155dd145",
+      "fetched_at": "2026-12-29T16:10:56.966Z",
+      "content_hash": "0b08d72602b6ad767b40e4e13981f918a62bb856f2a9fa952391bc13d9af812f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572288"
+      ]
+    },
+    {
+      "url": "https://soe.ustc.edu.cn/ys/list4.htm",
+      "kind": "college",
+      "title": "环境学院 · 正高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "钱晨"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "directions": [
+          "环境光谱分析算法开发",
+          "环境仪器设备研发",
+          "环境人工智能及大数据分析",
+          "了解详情 >"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "钱晨 个人页面",
+          "url": "https://soe.ustc.edu.cn/2021/0624/c26804a514311/page.htm"
+        }
+      ],
+      "id": "sf85b5dc07831f5f3",
+      "fetched_at": "2026-12-29T16:45:58.200Z",
+      "content_hash": "fec78357598209e6a3c594d4247991c3a41d517de460fb439b9b0d373c28e83b",
+      "collector": "colleges",
+      "anchors": [
+        "soe.ustc.edu.cn/2021/0624/c26804a514311/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/index.htm",
+      "id": "s1b7bafd90ecac05b",
+      "fetched_at": "2026-12-29T16:29:01.763Z",
+      "content_hash": "a5952c936f79b1c2d66ccaddf67c67370b70b74ec695c5dbbe87aa063c952906",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "钱晨"
+        ],
+        "directions": [
+          "环境光谱分析算法开发",
+          "环境仪器设备研发",
+          "环境大数据分析"
+        ],
+        "education": [
+          "2017年于中国科学技术大学获得博士学位"
+        ],
+        "experience": [
+          "2017年于中国科学技术大学获得博士学位，主要从事水环境数据分析及环境人工智能方向研究，重点围绕环境样品的荧光光谱及光散射数据解析方面开展了系统深入的研究，并研制了小型化三维荧光监测污染溯源仪，为荧光光谱在实际水环境监测及污染溯源应用中提供了关键技术支持。",
+          "现任IWA国际水协中国青年委员会委员，中国环境科学学会生态环境人工智能专业委员会委员，获国家青年基金（B）资助。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/zdylm/999674/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdeb93bb2832a1cb2"
+      ]
+    }
+  ]
+}

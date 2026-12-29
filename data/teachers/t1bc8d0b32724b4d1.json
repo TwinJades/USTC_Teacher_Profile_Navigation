@@ -1,0 +1,114 @@
+{
+  "id": "t1bc8d0b32724b4d1",
+  "name": "姜添曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "姜添曦"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24411"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4caa42b6f090e48b",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "bdc8f20ac21c5e1697b6d6052b1bfa38ddda717ef753c6cdbab87cf9e3c16fe7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangtianxi/zh_CN",
+        "faculty:24411"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "姜添曦"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "姜添曦 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753580/page.htm"
+        }
+      ],
+      "id": "s46678403985f6069",
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "content_hash": "d00366968655b7b895526db057e56811e4a6fe5ab9b990abe69579ddbdb38a69",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2026/0916/c25536a753580/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm",
+      "id": "s869ff3ebb3e0ab5e",
+      "fetched_at": "2026-12-29T16:29:01.172Z",
+      "content_hash": "ca1de7bb40806f97cedfbda0a741ea7255ececce3b5479bf558c71cd6993de3b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜添曦"
+        ],
+        "directions": [
+          "超材料动力学行为设计",
+          "波动信息感知与调控",
+          "计算感知与机器智能"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "于2015、2020年先后获中国科学技术大学精密机械与精密仪器系学士和博士学位",
+          "2020-2023年在上海交通大学机械系统与振动全国重点实验室从事博士后研究"
+        ],
+        "experience": [
+          "于2015、2020年先后获中国科学技术大学精密机械与精密仪器系学士和博士学位，2020-2023年在上海交通大学机械系统与振动全国重点实验室从事博士后研究。"
+        ],
+        "recruitment": [
+          "博士后/助理研究员"
+        ],
+        "groups": [
+          "2023年在上海交通大学机械系统与振动全国重点实验室",
+          "全国重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1bc8d0b32724b4d1"
+      ]
+    }
+  ]
+}

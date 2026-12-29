@@ -1,0 +1,279 @@
+{
+  "id": "tbc7d982bba5a8974",
+  "name": "华蓓",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5467"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s33696aadf8c38a6e",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "f03878d5b4f6bee9ec0c5f5e7c5187ac67de25370465b6798f63092cabf2e668",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/bhua/zh_CN",
+        "faculty:5467"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081203 计算机应用技术",
+          "085404 计算机技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081203 计算机应用技术",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0854电子信息(专业学位)｜085404 计算机技术"
+        ],
+        "ids": [
+          "dslx:1125"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（华蓓）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1125"
+        }
+      ],
+      "id": "scceb5c3ecbef3f1e",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "f793e4028c3bcf5136e84d5e64670dda9278421945352dfacdeffb78e8dcb5cc",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1125"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081200 计算机科学与技术",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、高性能计算系统",
+          "2、工业智能"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜081200 计算机科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1125"
+        ]
+      },
+      "id": "s8836ac3e72e3406e",
+      "fetched_at": "2026-12-29T16:10:56.954Z",
+      "content_hash": "8d7979f020e194e20478f3fc69a417827604dcc8e1c505f1f43d6dee6995e11d",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1125"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "高性能网络系统",
+          "算法与系统性能优化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "bhua@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "华蓓 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0426/c23235a460080/page.htm"
+        }
+      ],
+      "id": "sc7081032ff8f868b",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "16e7fecc071afa3d1aa90e3ded2e78e797c3fe21d427cee81721352b20d831cf",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0426/c23235a460080/page.htm",
+        "email:bhua@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/index.htm",
+      "id": "s6cd862158dbce105",
+      "fetched_at": "2026-12-29T16:29:00.003Z",
+      "content_hash": "0c917ac23b3d605f2dfa4946e61312f566fbf06e8557157542386ff945fbe953",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "分别于1990年、1993年、2005年获中国科学技术大学学士学位、北京大学硕士学位、中国科学技术大学博士学位"
+        ],
+        "honors": [
+          "2015年度荣获中国科学院优秀导师奖"
+        ],
+        "birth_year": 1966
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/zhym/143920/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/jxzy/143921/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/skxx/143922/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/jxcg/143923/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/hjxx/143924/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/bhua/zh_CN/zsxx/143925/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbc7d982bba5a8974"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0426/c23235a460080/page.htm",
+      "title": "华蓓 · 学院主页",
+      "id": "s079bc0a797f96a56",
+      "fetched_at": "2026-12-29T17:13:43.495Z",
+      "content_hash": "7370bb38b32fbd1c0da5e86e728fe4e7bbb9e15dd5e21c9832fecdfdcd22499c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "华蓓"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "高性能网络系统",
+          "算法与系统性能优化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "bhua@ustc.edu.cn"
+        ],
+        "education": [
+          "分别于1990年、1993年、2005年获中国科学技术大学学士学位、北京大学硕士学位、中国科学技术大学博士学位"
+        ],
+        "honors": [
+          "2015年度中国科学院优秀导师奖 2013年度杨亚教学奖 2009年度花旗集团奖教金 2008年度安徽省优秀硕士学位论文奖（导师） 2002年度中国科学技术大学张宗植青年教师奖"
+        ],
+        "ids": [
+          "email:bhua@ustc.edu.cn"
+        ],
+        "birth_year": 1966
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~bhua/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbc7d982bba5a8974",
+        "email:bhua@ustc.edu.cn"
+      ]
+    }
+  ]
+}

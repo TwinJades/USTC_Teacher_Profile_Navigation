@@ -1,0 +1,53 @@
+{
+  "id": "t2c284dd161877825",
+  "name": "林奇生",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "林奇生"
+        ],
+        "ids": [
+          "faculty:3335"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/linqisheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2db82773b082db67",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "a4222ecded06f93fddd78f5f0362c9722d65218b4ed00619f67fe43c18aa4455",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/linqisheng/zh_CN",
+        "faculty:3335"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/linqisheng/zh_CN/index.htm",
+      "id": "s0528f711da114e2e",
+      "fetched_at": "2026-12-29T16:39:13.502Z",
+      "content_hash": "60743774c4fcffe965b4f1b3f8f68e2c1c9f21a30d5009866c70348007e75e1d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "林奇生"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2c284dd161877825"
+      ]
+    }
+  ]
+}

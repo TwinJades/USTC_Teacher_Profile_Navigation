@@ -1,0 +1,113 @@
+{
+  "id": "td2748c3da6f3b860",
+  "name": "贺菲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "贺菲",
+          "Fei He"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2822"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hefei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4c43aeefa30f43c4",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "7cdf2a9c8a19135bf3fe32d2cf707f4cd177abc0b3795204a62feaf52ee2292e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hefei/zh_CN",
+        "faculty:2822"
+      ]
+    },
+    {
+      "url": "https://tsee.ustc.edu.cn/3266/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授/副研究员/特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "贺菲"
+        ],
+        "units": [
+          "工程科学学院",
+          "热科学和能源工程系"
+        ],
+        "roles": [
+          "副教授/副研究员/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "贺菲 个人页面",
+          "url": "https://tsee.ustc.edu.cn/2017/0621/c3266a187588/page.htm"
+        }
+      ],
+      "id": "sde5abe2f709a0298",
+      "fetched_at": "2026-12-29T16:45:54.263Z",
+      "content_hash": "3faa0f42fdee07fc546a820ae3bff30bee1f0462174fcc6c10060a92fb05ca63",
+      "collector": "colleges",
+      "anchors": [
+        "tsee.ustc.edu.cn/2017/0621/c3266a187588/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hefei/zh_CN/index.htm",
+      "id": "sbbc851b9969b31ea",
+      "fetched_at": "2026-12-29T16:34:47.542Z",
+      "content_hash": "6c7ed8f6da1e425545f82cb6594b5036b187f625d302ede1b18500c641eb0d8e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "贺菲",
+          "Fei He"
+        ],
+        "directions": [],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "西校区力学五楼904室"
+        ],
+        "honors": [
+          "获航天科技集团科学技术发明奖二等奖"
+        ],
+        "groups": [
+          "博士生",
+          "硕士生"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td2748c3da6f3b860"
+      ]
+    }
+  ]
+}

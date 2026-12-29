@@ -1,0 +1,100 @@
+{
+  "id": "t3bb4e2b82c366517",
+  "name": "张延磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "张延磊"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4257"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbcabaaa807e5d6df",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "88a8ac8b9ac5eb78f6d86f4ddc1f5a6b6fa174d12e9882a69c841f86ad12bc35",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyanlei/zh_CN",
+        "faculty:4257"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/index.htm",
+      "id": "s4ad282c7d494d09c",
+      "fetched_at": "2026-12-29T16:29:01.711Z",
+      "content_hash": "dc91416d288675167a5dcc4277ab1b13965f56b014c28ad3a9044e5f83384fe9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张延磊"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "zyl12@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:zyl12@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/zhym/105200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/jxzy/105201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/skxx/105202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/jxcg/105203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/hjxx/105204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanlei/zh_CN/zsxx/105205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3bb4e2b82c366517",
+        "email:zyl12@ustc.edu.cn"
+      ]
+    }
+  ]
+}

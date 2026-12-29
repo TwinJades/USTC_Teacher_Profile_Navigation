@@ -1,0 +1,102 @@
+{
+  "id": "t78574b48319b0fe4",
+  "name": "张教根",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张教根"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:3052"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjiaogen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s744c3599501dc153",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e82574e056a1297fc24a4614a903437d52beb081a8ac11f46efb7ac818be2e58",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjiaogen/zh_CN",
+        "faculty:3052"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张教根"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:3052"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjiaogen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce27e24c337bac30",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "9736f885755d151c16f7cba748d9449d83021fa2d0472c45ef96904a8493f986",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjiaogen/zh_CN",
+        "faculty:3052"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjiaogen/zh_CN/index.htm",
+      "id": "s0f68a80eb811f9ad",
+      "fetched_at": "2026-12-29T16:35:15.084Z",
+      "content_hash": "a7f115c9426f61d80139bc553bedf79d98cd7a74661a2f281c9ec73497cefb1e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张教根"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [],
+        "offices": [
+          "地空楼506"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t78574b48319b0fe4"
+      ]
+    }
+  ]
+}

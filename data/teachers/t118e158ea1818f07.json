@@ -1,0 +1,68 @@
+{
+  "id": "t118e158ea1818f07",
+  "name": "吕文君",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "吕文君"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5245"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wlv/zh_CN/index.htm"
+        }
+      ],
+      "id": "scb839e53a4a0de33",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "7fa8aad6a5a048e13771098debad1f6ba67cd4920391825373c06c4af313beb0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wlv/zh_CN",
+        "faculty:5245"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wlv/zh_CN/index.htm",
+      "id": "sd97220829a4fe5bc",
+      "fetched_at": "2026-12-29T16:29:01.126Z",
+      "content_hash": "398076711b95ababdf163b428ae8e76f2f62aa34d1f34de6a0b4cf80190d693a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吕文君"
+        ],
+        "directions": [
+          "与招生原则》："
+        ],
+        "recruitment": [
+          "27年保研信息9.6更新：",
+          "自动化系名额（控制科学与工程、电子信息控制工程方向后期可转人工智能方向）3个，已和科大本校、华中科大、石大华东同学达成口头约定，名额用完。",
+          "先研院名额（电子信息计算机技术方向）2个，已和电子科大、西南大学同学达成口头约定，名额用完。",
+          "如有兴趣，请阅读《研究方向与招生原则》："
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t118e158ea1818f07"
+      ]
+    }
+  ]
+}

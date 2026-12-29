@@ -1,0 +1,59 @@
+{
+  "id": "taad5246bbef439cd",
+  "name": "冯梅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "冯梅"
+        ],
+        "units": [
+          "图书馆"
+        ],
+        "titles": [
+          "馆员"
+        ],
+        "ids": [
+          "faculty:2293"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengmei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc03b11538126e22a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "827472c68e87dcea25890a78aacf2a8a99fd18ae8fbda6a9aa6063f2385d7332",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengmei/zh_CN",
+        "faculty:2293"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengmei/zh_CN/index.htm",
+      "id": "s5aa907538fecc9d4",
+      "fetched_at": "2026-12-29T16:29:03.220Z",
+      "content_hash": "1ed271cb5dccb4be798a661fb9bb8966521216054730b027324426e9ad1a34e2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯梅"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "taad5246bbef439cd"
+      ]
+    }
+  ]
+}

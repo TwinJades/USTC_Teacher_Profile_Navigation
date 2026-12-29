@@ -1,0 +1,97 @@
+{
+  "id": "t2f8849acc83de71d",
+  "name": "倪青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "倪青"
+        ],
+        "units": [
+          "工程科学实验教学中心"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:9407"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/niqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a763ecdd5ab7301",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2c36aab5df88b5e613401767d633b11eb8adf34f73a19d1670c42af20eddaefc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/niqing/zh_CN",
+        "faculty:9407"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/niqing/zh_CN/index.htm",
+      "id": "sb467a320aff268c6",
+      "fetched_at": "2026-12-29T16:29:02.289Z",
+      "content_hash": "8263640c864ece9338edd34b0aa0f4454cdbfb68b4c769f23af200bcc6f75bea",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "倪青"
+        ],
+        "directions": [
+          "主要从事能源转化系统中辐射调控以及超临界CO2的相关研究",
+          "包括热光伏和光热系统中光谱选择性吸收器/发射器/热光伏电池的设计与优化",
+          "超临界CO2相变膨胀理论及应用技术等"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2007.9-2011.6 苏州大学 热能与动力工程系 学士",
+          "2011.9-2017.6 中国科学技术大学 热科学和能源工程系 博士",
+          "2016.9-2017.5 美国亚利桑那州立大学 机械工程系 联合培养博士研究生"
+        ],
+        "experience": [
+          "2017.7-2020.12 美国亚利桑那州立大学 机械工程系 博士后研究员",
+          "2021.5 至今 中国科学技术大学 热科学和能源工程系 特任副研究员"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 倪青 的个人主页 http://faculty.ustc.edu.cn/niqing/zh_CN/index.htm 电子邮箱： 联系方式：0551-63607281",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/niqing/zh_CN/zdylm/998925/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/niqing/zh_CN/zdylm/998926/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/niqing/zh_CN/zdylm/998927/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2f8849acc83de71d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "t892da2d450dcd835",
+  "name": "杜宏伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "杜宏伟"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4296"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sade80b24b5191a80",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "7004401e8a98de9d4816a9b5f191c669028d726c80a4b36afdb6a05c094ec97c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duhongwei/zh_CN",
+        "faculty:4296"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/index.htm",
+      "id": "se83970ce1cc855e5",
+      "fetched_at": "2026-12-29T16:29:03.155Z",
+      "content_hash": "c1531346116a7cdbe663bae6fabc927935ceb2935d815089b2c316482f236adb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杜宏伟"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/zhym/106448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/jxzy/106449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/skxx/106450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/jxcg/106451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/hjxx/106452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/duhongwei/zh_CN/zsxx/106453/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t892da2d450dcd835"
+      ]
+    }
+  ]
+}

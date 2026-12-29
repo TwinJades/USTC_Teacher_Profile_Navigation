@@ -1,0 +1,96 @@
+{
+  "id": "t6cb51463bf2d4f9f",
+  "name": "岳夫永",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "岳夫永"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25814"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuefuyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s281ca4cc8584e284",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "ccbe46b6055658476b211cf035f514472a38431e5a1138129506a325c88aef8d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuefuyong/zh_CN",
+        "faculty:25814"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuefuyong/zh_CN/index.htm",
+      "id": "s856d5d2a151a9f08",
+      "fetched_at": "2026-12-29T16:29:01.597Z",
+      "content_hash": "7f0352d76f791d94498169d683e1e866969a131b186ad4acdc033b336bba9575",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "岳夫永"
+        ],
+        "directions": [
+          "新型光刻技术",
+          "集成光子芯片",
+          "光计算",
+          "硅光",
+          "薄膜铌酸锂片上集成与应用",
+          "片上量子光源产生与调控",
+          "非线性光学"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2017年获赫瑞瓦特大学工程与物理科学学院“优秀博士论文”奖",
+          "2019年获加拿大魁北克省FRQNT-B3X博士后研究奖学金"
+        ],
+        "experience": [
+          "2019年获加拿大魁北克省FRQNT-B3X博士后研究奖学金。"
+        ],
+        "honors": [
+          "入选国家创新人才青年项目",
+          "并提名校级“MacFarlane Prize”奖",
+          "2019年获加拿大魁北克省FRQNT-B3X博士后研究奖学金"
+        ],
+        "groups": [
+          "微纳集成光子芯片实验室",
+          "目前课题组",
+          "鹏城国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6cb51463bf2d4f9f"
+      ]
+    }
+  ]
+}

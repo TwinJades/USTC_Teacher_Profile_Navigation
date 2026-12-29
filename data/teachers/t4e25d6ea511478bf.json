@@ -1,0 +1,77 @@
+{
+  "id": "t4e25d6ea511478bf",
+  "name": "覃昉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "覃昉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "ids": [
+          "faculty:1854"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb26b8a95d73be99c",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "9e8e5897ffb7fb29cce93872d32414af40eb2ea0b138689bc76a07eb5708cda2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tanfang/zh_CN",
+        "faculty:1854"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/index.htm",
+      "id": "s5099e9f11774b27a",
+      "fetched_at": "2026-12-29T16:40:12.074Z",
+      "content_hash": "1beb344bb0d9f8158051f383570de145c39d102ea486b99239f77c59d3a3e75d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "覃昉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/zhym/28304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/jxzy/28305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/skxx/28306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tanfang/zh_CN/jxcg/28307/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4e25d6ea511478bf"
+      ]
+    }
+  ]
+}

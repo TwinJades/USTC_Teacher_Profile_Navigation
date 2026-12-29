@@ -1,0 +1,79 @@
+{
+  "id": "tcfe61d5f8f7e4d16",
+  "name": "肖建元",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "肖建元"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4855"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s13e28b9938def24b",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "bd8a83f0e480a675740213739aa61651c748d463f1ea078976b3fecb4a8a7be7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaojianyuan/zh_CN",
+        "faculty:4855"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/index.htm",
+      "id": "s532bed5160e328ef",
+      "fetched_at": "2026-12-29T16:41:16.837Z",
+      "content_hash": "1e1a3a57add8ec58291ff9bbea42bf3f3d26c5da163cc583e72f3ced639272fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖建元"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 肖建元 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/index.htm 副教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/zdylm/992821/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/zdylm/992822/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojianyuan/zh_CN/zdylm/992823/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcfe61d5f8f7e4d16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "t66409aea6b3177bd",
+  "name": "李婉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "李婉",
+          "Li Wan"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:8006"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liwan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s81d256467eb1a727",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "071bc9376222e27568c9a329499447d2752305081063430d2aa4f97d6b7913e6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liwan/zh_CN",
+        "faculty:8006"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liwan/zh_CN/index.htm",
+      "id": "sd11cf502b5681bc6",
+      "fetched_at": "2026-12-29T16:29:00.969Z",
+      "content_hash": "89e1d3a46686c183cbd9fc84c40e260edbaf6e37f1c3572a5fba40adf9d5568d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李婉",
+          "Li Wan"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "offices": [
+          "环资楼305#"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t66409aea6b3177bd"
+      ]
+    }
+  ]
+}

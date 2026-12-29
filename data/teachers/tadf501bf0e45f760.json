@@ -1,0 +1,95 @@
+{
+  "id": "tadf501bf0e45f760",
+  "name": "倪堃",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "倪堃"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7437"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad22322f04fbb7c9",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "dd24d88ece84d04322a6a85dbce73acc4f2a398ba2fe17e9ba81b1e4be32f349",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nikun/zh_CN",
+        "faculty:7437"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/index.htm",
+      "id": "s5cf724a473641bfb",
+      "fetched_at": "2026-12-29T16:29:00.073Z",
+      "content_hash": "5795a9bda68c0da3b2c878f6b0d93e32c89c4e73d14e2ee6fe14a7c4107b0281",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "倪堃"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/zhym/206960/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/jxzy/206961/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/skxx/206962/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/jxcg/206963/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/hjxx/206964/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/nikun/zh_CN/zsxx/206965/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tadf501bf0e45f760"
+      ]
+    }
+  ]
+}

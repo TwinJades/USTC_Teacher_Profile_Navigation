@@ -1,0 +1,40 @@
+{
+  "id": "ta60b29e607909ac3",
+  "name": "吴天",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴天"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "wt1997@ustc.edu.cn"
+        ],
+        "offices": [
+          "1404"
+        ]
+      },
+      "id": "s253b20738ff7a5da",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "480825a2a91b30a008954b82269c0051a62f682897ac549337091c14ebf2cc91",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:吴天:wt1997@ustc.edu.cn",
+        "email:wt1997@ustc.edu.cn"
+      ]
+    }
+  ]
+}

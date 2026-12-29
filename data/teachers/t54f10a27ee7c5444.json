@@ -1,0 +1,138 @@
+{
+  "id": "t54f10a27ee7c5444",
+  "name": "赵晨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "赵晨"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6417"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc8c114b9b9d5d355",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "de5be85b303d554e7744801c8c18c5991d5b0e3116571c2c48d7f7f72261034d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaochen/zh_CN",
+        "faculty:6417"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵晨"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "czhao@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼514"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "赵晨 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/index.htm"
+        }
+      ],
+      "id": "saa37fcedc5d6ca17",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "2407001bf03e296ebe5ed51b31063b012b166b2ded891e1364e6864d5d46d903",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaochen/zh_CN",
+        "email:czhao@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/index.htm",
+      "id": "s14bd308fd584e485",
+      "fetched_at": "2026-12-29T16:35:57.776Z",
+      "content_hash": "47f5402d947a7c4c3785e4b3c09367cd8e170b95de6792ba907ab8fb73f16101",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵晨"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/zhym/174320/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/jxzy/174321/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/skxx/174322/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/jxcg/174323/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/hjxx/174324/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochen/zh_CN/zsxx/174325/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t54f10a27ee7c5444"
+      ]
+    }
+  ]
+}

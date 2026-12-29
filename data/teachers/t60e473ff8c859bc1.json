@@ -1,0 +1,233 @@
+{
+  "id": "t60e473ff8c859bc1",
+  "name": "王江涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:26313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjiangtao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0434bdfbf27cc74e",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "149470c2890001a2b90ecc6240e2e2f7dfdabd828b17db5b9042215d7d050127",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjiangtao/zh_CN",
+        "faculty:26313"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜1405智能科学与技术｜140500 智能科学与技术"
+        ],
+        "ids": [
+          "dslx:6571395"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王江涛）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6571395"
+        }
+      ],
+      "id": "sf3e5bd791c440c47",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "93e81eddaab2de148b4053ae3a0a3d05c4eb55ff3fb08fd4ba6936c1f92fbc32",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571395"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "directions": [
+          "1、人工智能与数字健康",
+          "2、计算机视觉"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜140500 智能科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6571395"
+        ]
+      },
+      "id": "s29d4d36c5eb7c6a8",
+      "fetched_at": "2026-12-29T16:10:56.973Z",
+      "content_hash": "cf88376f4ef4cb5de0ed2c7afb188eec1bd889ac33ca5ac2f078f08637d77fd7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571395"
+      ]
+    },
+    {
+      "url": "https://saids.ustc.edu.cn/zjs/list.htm",
+      "kind": "college",
+      "title": "人工智能与数据科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "units": [
+          "人工智能与数据科学学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王江涛 个人页面",
+          "url": "https://saids.ustc.edu.cn/2024/0722/c36362a648226/page.htm"
+        }
+      ],
+      "id": "s62db9227fce6634f",
+      "fetched_at": "2026-12-29T16:45:55.028Z",
+      "content_hash": "5df6b53a4b54b6ad17f95d10a6a3cc35f7a84b8632b76e22cac268f0d3664412",
+      "collector": "colleges",
+      "anchors": [
+        "saids.ustc.edu.cn/2024/0722/c36362a648226/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjiangtao/zh_CN/index.htm",
+      "id": "s2258d744e26f7d4e",
+      "fetched_at": "2026-12-29T16:29:03.115Z",
+      "content_hash": "2cc6d11be5402b19abfe54856b7f495ddc4f6be81e471689f820a857902064b6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 王江涛 ( 特任教授 ) 的个人主页 http://faculty.ustc.edu.cn/wangjiangtao/zh_CN/index.htm 特任教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangjiangtao/zh_CN/zdylm/999910/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangjiangtao/zh_CN/zdylm/999911/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangjiangtao/zh_CN/zdylm/999912/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t60e473ff8c859bc1"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://saids.ustc.edu.cn/2024/0722/c36362a648226/page.htm",
+      "title": "王江涛 · 学院主页",
+      "id": "scf4c6828e456ce1b",
+      "fetched_at": "2026-12-29T17:13:35.806Z",
+      "content_hash": "5e1756685c17d4b12a262bf628f8b341b3340e400d16a20625659b4dee504e1c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王江涛"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "directions": [
+          "数字健康、人工智能、数据科学",
+          "现阶段的研究兴趣主要在人工智能和机器学习在数字健康、智慧城市等领域的应用。特别关注：利用健康领域的先验知识和观察",
+          "对通用领域的深度学习模型进行优化",
+          "从而解决健康大数据存在稀疏、含偏差、多样化等挑战。",
+          "年获得北京大学计算机专业博士学位",
+          "并获北京大学优秀毕业生。2015年至2019年在北京大学担任博士后、助理研究员",
+          "获自然科学基金面上项目、自然科学基金青年项目",
+          "以及博士后基金一等资助。2019年至2024年期间在英国多所大学分别担任助理教授、副教授职位",
+          "期间获英国工程和自然科学研究委员会优秀青年基金。2022年入选国家青年人才项目。在相关国际期刊及会议发表文章100余篇",
+          "包括多个CCF A类期刊及会议。",
+          "获奖及荣誉：",
+          "年 英国工程和自然科学研究委员会优秀青年基金",
+          "年 国家级青年人才项目",
+          "教授课程：建设中"
+        ],
+        "emails": [
+          "wangjiangtao@ustc.edu.cn"
+        ],
+        "offices": [
+          "中科大苏州高等研究院唯真楼407（中科大合肥高新校区学科一号楼A412）"
+        ],
+        "ids": [
+          "email:wangjiangtao@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t60e473ff8c859bc1",
+        "email:wangjiangtao@ustc.edu.cn"
+      ]
+    }
+  ]
+}

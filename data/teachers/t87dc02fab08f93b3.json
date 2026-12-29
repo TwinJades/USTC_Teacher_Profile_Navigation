@@ -1,0 +1,129 @@
+{
+  "id": "t87dc02fab08f93b3",
+  "name": "庄连生",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "庄连生",
+          "Liansheng Zhuang"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3696"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/VCIDLab/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad110e68362dd1a4",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "8437597b49931a29b9b8338e1e5e0b9db5c4d6342c8d41f164a44c3318e263ab",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/VCIDLab/zh_CN",
+        "faculty:3696"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "庄连生"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "庄连生 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0312/c25039a476255/page.htm"
+        }
+      ],
+      "id": "s330855698e0fc0d2",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "c4e0e19bf7d352f999a21ab2c557bb24a436cf809922feef917f729e053e36ac",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0312/c25039a476255/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/VCIDLab/zh_CN/index.htm",
+      "id": "sb9bef41aa566477d",
+      "fetched_at": "2026-12-29T16:41:42.178Z",
+      "content_hash": "07949e892c4e419f69d04f39c23651415a5924e0d1de782ce33dec4ce586dfbd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "庄连生"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "offices": [
+          "中国科大高新校区信智楼A603"
+        ],
+        "education": [
+          "2001.9-2006.7 中国科学技术大学 博士 | 研究生(博士)毕业 硕博连读",
+          "1997.9-2001.7 中国科学技术大学 学士 | 本科"
+        ],
+        "experience": [
+          "2016.3-2017.3 加州大学伯克利分校 | 电子工程和计算机科学 | 访问学者 | 已结束 国家留学基金委公派，与S.Shankar Sastry教授及Allen Yang博士合作，开展深度学习和目标识别方面研究。",
+          "2012.2-2013.2 加州大学伯克利分校 | 电子工程与计算机科学 | 访问学者 | 已结束 中国科学院公派，与S.Shankar Sastry教授及Allen Yang博士合作，开展稀疏表示及鲁棒物体识别方面研究。",
+          "2011.2-2011.11 微软亚洲研究院 | 形象计算组 | 访问研究员 | 已结束 入选2021年微软亚洲研究院“铸星计划”，与马毅教授合作，开展稀疏表示和人脸识别方面研究。"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/VCIDLab/zh_CN/zdylm/994998/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/VCIDLab/zh_CN/zdylm/994999/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/VCIDLab/zh_CN/zdylm/995000/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t87dc02fab08f93b3"
+      ]
+    }
+  ]
+}

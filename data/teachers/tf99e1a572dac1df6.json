@@ -1,0 +1,69 @@
+{
+  "id": "tf99e1a572dac1df6",
+  "name": "曹洋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "曹洋"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5544"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caoyang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s493b7f0d07c95526",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "268ac42018905acc551b73d2d3bc397aacaef3e83602e1dc65fc0a95953173ed",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caoyang1/zh_CN",
+        "faculty:5544"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caoyang1/zh_CN/index.htm",
+      "id": "s6b5a99da39b9439d",
+      "fetched_at": "2026-12-29T16:38:24.867Z",
+      "content_hash": "372699691a9e90efa35f806e5497c4ff97ca517a26d3270f4c5cf4bd339f9f84",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曹洋"
+        ],
+        "directions": [
+          "智能机器人",
+          "计算机视觉"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1995年8月-2004年3月，东北大学模式识别与智能系统专业，本硕博"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf99e1a572dac1df6"
+      ]
+    }
+  ]
+}

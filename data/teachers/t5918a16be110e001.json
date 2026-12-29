@@ -1,0 +1,62 @@
+{
+  "id": "t5918a16be110e001",
+  "name": "胡红钢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "胡红钢"
+        ],
+        "units": [
+          "信息安全专业"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9610"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huhonggang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s194eb0a211f43927",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "db3186e89936b3482e2044be8c3863f27d78caa263243b57b7721b38c5c658e8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huhonggang1/zh_CN",
+        "faculty:9610"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huhonggang1/zh_CN/index.htm",
+      "id": "scaccebd98be7891a",
+      "fetched_at": "2026-12-29T16:43:02.179Z",
+      "content_hash": "fc55f4f4c580ad3b21a33dbfe08b636ad70523f3a2b615b39be2b21b1b4444b3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡红钢"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5918a16be110e001"
+      ]
+    }
+  ]
+}

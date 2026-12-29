@@ -1,0 +1,30 @@
+{
+  "id": "t20803d356c49d22c",
+  "name": "张杨",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张杨"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "s54fb49379e46fcd6",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "3847ae5bfc2894a698f6274a0cb16be1c9d9f48546f3e8a92465605f5a9881f9",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:张杨"
+      ]
+    }
+  ]
+}

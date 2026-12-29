@@ -1,0 +1,101 @@
+{
+  "id": "td5ce07deb5044997",
+  "name": "李金龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "李金龙"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3713"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lijinlong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s58c0a75455017d64",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2c9fa9994a636506006ea3c91f2cd9ac83fb76982341da1b6eff4c53c86acf11",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lijinlong/zh_CN",
+        "faculty:3713"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李金龙"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "演化计算理论",
+          "网络，无线通信"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "jlli@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李金龙 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460122/page.htm"
+        }
+      ],
+      "id": "sb90f5076ad489ba2",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "de4cd35cd79b5e67b62b98bb0944e69a3de7a728107071e6c2dac5aa42f0ab18",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460122/page.htm",
+        "email:jlli@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lijinlong/zh_CN/index.htm",
+      "id": "s60ee64d39c7bb6be",
+      "fetched_at": "2026-12-29T16:39:06.274Z",
+      "content_hash": "14de04b2ab59c41f204268423ec1ccb5222e1c6ff8a826df70affec64d96a69f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李金龙"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td5ce07deb5044997"
+      ]
+    }
+  ]
+}

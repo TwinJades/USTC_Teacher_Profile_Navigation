@@ -1,0 +1,66 @@
+{
+  "id": "t835d7a0aa155562d",
+  "name": "陶文娟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "陶文娟"
+        ],
+        "units": [
+          "生命科学学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3678"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/taowenjuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa82882527881104f",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "af178b061a1145edcbc1994e5e784722b5260780ed3bef6a8d88cf05c094d5a5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/taowenjuan/zh_CN",
+        "faculty:3678"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/taowenjuan/zh_CN/index.htm",
+      "id": "s4364abefb40fed27",
+      "fetched_at": "2026-12-29T16:42:53.523Z",
+      "content_hash": "13fe8de0a2a1f9a72ff8afe535ef3a477e0e6e0e4372cfc77950c630ee8b0e43",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陶文娟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t835d7a0aa155562d"
+      ]
+    }
+  ]
+}

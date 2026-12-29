@@ -1,0 +1,61 @@
+{
+  "id": "t755fa67919382ae4",
+  "name": "徐兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "徐兵"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:5446"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xubing1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0b14eed3ad3b713",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3ad398cb7c545f5209a5edf98e717bbe3f5bfd3e5d8c5b787fb0c99254e4b3ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xubing1/zh_CN",
+        "faculty:5446"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xubing1/zh_CN/index.htm",
+      "id": "s8a143d43eb4a0ed3",
+      "fetched_at": "2026-12-29T16:38:32.939Z",
+      "content_hash": "60765aaf43870573819e960c652e43280329432a03dbe200052711900970c916",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐兵"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t755fa67919382ae4"
+      ]
+    }
+  ]
+}

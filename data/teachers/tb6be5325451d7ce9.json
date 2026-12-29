@@ -1,0 +1,94 @@
+{
+  "id": "tb6be5325451d7ce9",
+  "name": "黄的",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "黄的"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:1465"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/index.htm"
+        }
+      ],
+      "id": "s24e79f13ca65e803",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "689aa55b2a90612af629bae144a1856ba2307c80ff1ca8ec0599255a7189e2fe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangde/zh_CN",
+        "faculty:1465"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/index.htm",
+      "id": "s0de193025ea371a5",
+      "fetched_at": "2026-12-29T16:40:34.677Z",
+      "content_hash": "f31b578c3334ac11ee08851c0784d0bc32bab283298ce5df3d12f6a99e4672e0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄的"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/zhym/15856/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/jxzy/15857/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/skxx/15858/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/jxcg/15859/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/hjxx/15860/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangde/zh_CN/zsxx/15861/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb6be5325451d7ce9"
+      ]
+    }
+  ]
+}

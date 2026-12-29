@@ -1,0 +1,142 @@
+{
+  "id": "te43266ec92a69c95",
+  "name": "王官武",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "王官武",
+          "Guan-Wu Wang"
+        ],
+        "units": [
+          "Department of Chemis",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1257"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangguanwu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s135402cf94ce6869",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "6cd0afc00ae788b63d8a4c9777a13bf0058e62447439c4f6df43945e8bf8044f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangguanwu/zh_CN",
+        "faculty:1257"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王官武",
+          "Guan-Wu Wang"
+        ],
+        "units": [
+          "Department of Chemis",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1257"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangguanwu/zh_CN/index.htm"
+        }
+      ],
+      "id": "se1ad91986e01d301",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "89e98609dfc5e8f2a46c4cf47b6adf9222b0a26fe2d3d1a1f0aa65d4c5b81212",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangguanwu/zh_CN",
+        "faculty:1257"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangguanwu/zh_CN/index.htm",
+      "id": "s8d3cd6a1641a0d4e",
+      "fetched_at": "2026-12-29T16:43:22.112Z",
+      "content_hash": "68150ae788d84beb61af06d2fc21dd9114eee5560f17aebbc9daa78b6ca83717",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王官武"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [
+          "富勒烯化学",
+          "绿色有机合成"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "Chemistry Building"
+        ],
+        "education": [
+          "1983-1987，本科，兰州大学化学系",
+          "1987-1990，硕士，兰州大学化学系（导师：刘有成院士）",
+          "1990-1993，博士，兰州大学化学系（导师：刘有成院士）"
+        ],
+        "experience": [
+          "1993-1995，复旦大学化学系（吴世晖教授）",
+          "1995-1996，京都大学化学研究所（小松纮一教授）",
+          "1996-1997，肯塔基大学化学系（Mark S. Meier教授）",
+          "1997-1998，芝加哥大学化学系（Philip E. Eaton教授）",
+          "1999-2000，耶鲁大学化学系（Martin Saunders院士）",
+          "2000-今，中国科学技术大学化学系",
+          "2001.7-8, 京都大学化学研究所访问教授"
+        ],
+        "honors": [
+          "2000年5月通过中国科学院1999年度“引进海外杰出人才计划”引进回国工作",
+          "2001年度国家杰出青年科学基金获得者"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te43266ec92a69c95"
+      ]
+    }
+  ]
+}

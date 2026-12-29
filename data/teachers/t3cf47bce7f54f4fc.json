@@ -1,0 +1,40 @@
+{
+  "id": "t3cf47bce7f54f4fc",
+  "name": "周辉煌",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周辉煌"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "zhouhuihuang@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼426"
+        ]
+      },
+      "id": "sa9deca6935a3d818",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "374dc1e6d8dde837056f580ca6d5cf852eb2a1ccdef34ea86232c22ffd5d6910",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:周辉煌:zhouhuihuang@ustc.edu.cn",
+        "email:zhouhuihuang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

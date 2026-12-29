@@ -1,0 +1,58 @@
+{
+  "id": "t3789676ddbbdd66a",
+  "name": "韦世强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "韦世强"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8910"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weishiqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "se69415d1047de9bc",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "cf732b1f8589707c529cdae41868a42fddfa6eae0adfa848a9027500c5645e73",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weishiqiang/zh_CN",
+        "faculty:8910"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weishiqiang/zh_CN/index.htm",
+      "id": "s9729b2c568bde4fe",
+      "fetched_at": "2026-12-29T16:29:02.304Z",
+      "content_hash": "5c020221ba85ca41a7fb1e24113bac32f5a6aa88b7074ef2df93ea6beed5b0a0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韦世强"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3789676ddbbdd66a"
+      ]
+    }
+  ]
+}

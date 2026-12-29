@@ -1,0 +1,72 @@
+{
+  "id": "t59d2ac6725d9f2e7",
+  "name": "张文钟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "张文钟",
+          "Wenzhong Zhang"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:13299"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wzhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s85732d98448a1922",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b067549a37b2189aa389c3a29d1b7bfade3b8fcb62b53fdcaacde00ec67b0cc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wzhang/zh_CN",
+        "faculty:13299"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wzhang/zh_CN/index.htm",
+      "id": "s247e955999c55980",
+      "fetched_at": "2026-12-29T16:29:00.319Z",
+      "content_hash": "0c65d9e84b2a449cfb3e172db2bb30d5e3a8df5504a5d7d7510b99e0c11dc6ef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张文钟"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t59d2ac6725d9f2e7"
+      ]
+    }
+  ]
+}

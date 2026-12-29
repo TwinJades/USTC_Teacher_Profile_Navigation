@@ -1,0 +1,136 @@
+{
+  "id": "t39523e1a47abf0c4",
+  "name": "宋歌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "宋歌"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4701"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf4a7632cb7cd2a89",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "0ed41a9c8bb7263ee3d0f1f3201e194cdd8a8af58849bd783daf7179569aad31",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songge/zh_CN",
+        "faculty:4701"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "宋歌"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "宋歌 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2023/0602/c29507a604796/page.htm"
+        }
+      ],
+      "id": "sb96e61adeeb5c6a1",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "bf08515a8fd29703704e879f725a7ba15d1db56f37363e5fd98a7bacdd5d9a54",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2023/0602/c29507a604796/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songge/zh_CN/index.htm",
+      "id": "s5c5d7ba90e16e17c",
+      "fetched_at": "2026-12-29T16:29:02.465Z",
+      "content_hash": "d5cf3efd7223e6b42bb84ba91145a7d7e5198595bbb6c4286638c3cabd0ee6f1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋歌"
+        ],
+        "directions": [
+          "城市与区域经济",
+          "交通经济",
+          "产业经济",
+          "企业发展战略"
+        ],
+        "education": [
+          "北京大学 本科 城市与区域经济",
+          "英国伦敦大学学院 硕士 空间经济 M.Sc. Spatial Planning, University College London",
+          "美国佐治亚理工学院 博士 城市与区域经济 Ph.D. in City and Regional Planning, Georgia Institute of Technology"
+        ],
+        "recruitment": [
+          "招生要求：希望具有经济学、统计应用、城市规划的专业背景。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/zhym/119408/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/jxzy/119409/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/skxx/119410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/jxcg/119411/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/hjxx/119412/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songge/zh_CN/zsxx/119413/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t39523e1a47abf0c4"
+      ]
+    }
+  ]
+}

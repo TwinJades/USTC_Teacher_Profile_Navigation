@@ -1,0 +1,167 @@
+{
+  "id": "t4cb98663eca61d34",
+  "name": "陈恩红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "陈恩红"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6749"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenenhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s82e2879adc3c9f0b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "8c4f07e86c14f6b9c6cf731e448bc4799dd36451b4bc70a3fb1d924b53553c3f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenenhong/zh_CN",
+        "faculty:6749"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈恩红"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "机器学习",
+          "数据挖掘",
+          "社会网络",
+          "个性化推荐系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "cheneh@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈恩红 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0806/c23235a460077/page.htm"
+        }
+      ],
+      "id": "s043751a02903e11c",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "e6785b4284a015ffe8e635f983abb101c88440a8e0ada5ca1eaef73642d93390",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0806/c23235a460077/page.htm",
+        "email:cheneh@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenenhong/zh_CN/index.htm",
+      "id": "s4da75109f0d16171",
+      "fetched_at": "2026-12-29T16:29:02.448Z",
+      "content_hash": "c08a66d631c0a9f3a224a4507e4ed4b87a73afa96724166f98ef72a154efce75",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈恩红"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4cb98663eca61d34"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0806/c23235a460077/page.htm",
+      "title": "陈恩红 · 学院主页",
+      "id": "s0495969ff41fe4fb",
+      "fetched_at": "2026-12-29T17:13:31.567Z",
+      "content_hash": "8f50c9313ccaa1629d5880b39e7369dfda14feed244ea2ba86aca9b277b8053f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈恩红"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "机器学习",
+          "数据挖掘",
+          "社会网络",
+          "个性化推荐系统。"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "cheneh@ustc.edu.cn"
+        ],
+        "honors": [
+          "1995年获中国科学院院长优秀奖 2005年入选教育部新世纪优秀人才支持计划 2006年获王宽诚育才奖一等奖 2008年KDD最佳应用论文奖 2010年中国计算机学会(CCF)优秀博士论文导师奖 2011年ICDM最佳研究论文奖 2012年“情境数据挖掘方法及应用研究”获教育部自然科学二等奖（排名第1） 2012年中国科学院优秀导师奖 2013年国家杰出青年基金获得者 2013年中国科学院“朱李月华优秀教师奖” 2014年中国科学院优秀导师奖 2015年SDM最佳论文提名 2015年安徽省政府特殊津贴 2015年中国科学院“朱李月华优秀教师奖” 2016年中国科学院优秀导师奖 2016年中国科学院“朱李月华优秀教师奖” 2016年安徽省“特支计划”创新领军人才",
+          "国家杰出青年基金获得者、科技部重点领域创新团队“大数据分析及应用”负责人、科技部重点研发计划项目首席科学家",
+          "IEEE Fellow、中国计算机学会（CCF）、中国人工智能学会（CAAI）会士",
+          "以第一完成人获教育部自然科学一等奖、CCF自然科学一等奖、吴文俊人工智能科技进步一等奖"
+        ],
+        "groups": [
+          "认知智能全国重点实验室",
+          "大数据分析与应用安徽省重点实验室",
+          "科技部重点领域创新团队"
+        ],
+        "ids": [
+          "email:cheneh@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "lab",
+          "title": "课题组主页",
+          "url": "http://bigdata.ustc.edu.cn/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~cheneh"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4cb98663eca61d34",
+        "email:cheneh@ustc.edu.cn"
+      ]
+    }
+  ]
+}

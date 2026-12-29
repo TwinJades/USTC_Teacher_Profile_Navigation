@@ -1,0 +1,216 @@
+{
+  "id": "t2ab0fc6fb3d1dfd3",
+  "name": "朱宗卫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "朱宗卫"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "ids": [
+          "faculty:16632"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuzongwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s38a73e0d52930774",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "b8268c32b5077c982eea5e3ca72604c488b76322927883aa66c7189bb7448570",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuzongwei/zh_CN",
+        "faculty:16632"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "朱宗卫"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "disciplines": [
+          "085405 软件工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜软件学院｜0854电子信息(专业学位)｜085405 软件工程"
+        ],
+        "ids": [
+          "dslx:6630"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（朱宗卫）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6630"
+        }
+      ],
+      "id": "scd86cf6ca0bb9b06",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "b050736a63e77e64c276f36f13e51542ee2457c19c15734481e4ef2037fcb4e7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6630"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "朱宗卫"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "disciplines": [
+          "085405 软件工程"
+        ],
+        "directions": [
+          "1、近5年，申请人立足国家重大战略需求及国际科技前沿，聚焦边缘智能计算系统软硬件“卡脖子”技术，构建“训练优化-推理增效-系统落地-产业转化”完整技术链条，提出系列核心训练与推理方法，研制多款自主可控智能计算装备。以第一/通信作者发表CCF A类会议/期刊及IEEE/ACM Trans论文21篇（含FAST、DAC、TCAD、TOCS、TII、TECS、TVT等），中科院一区及CCF B类论文11篇（不重复计数）。第一发明人授权专利8项。个人主持竞争性项目合同金额近4000万元。具体如下： 1. 训练优化：面向边缘智能的分布式训练方法研究 边缘智能模型分布式训练普遍面临算力异构、数据异构、通信异构三大核心挑战：算力异构导致节点计算步调差异，引发空等与梯度偏差；数据异构造成数据分布失衡，产生客户端漂移与聚合偏斜；通信异构带来带宽与拓扑动态波动，显著增加分布式协作延迟。本人围绕上述问题开展了系统性研究：（1）针对算力异构，提出设备级负载均衡并行训练算法与模型级轻量化训练框架，通过节点资源建模、自适应步长调控与梯度正则化实现动态负载均衡；（2）针对数据异构，提出基于梯度特性挖掘的异构训练优化算法，通过联邦梯度归一化与联邦设备聚合策略缓解客户端漂移与聚合偏斜；（3）针对通信异构，提出基于通信资源建模的去中心化自适应通信拓扑生成机制，以及基于强化学习多臂老虎机的中心化训练拓扑自组织框架，优化通信拓扑与资源分配。相关研究获国自然青年基金、江苏省海洋科技创新基金、博士后面上基金等项目支持，成果发表于DAC、TCAD、TITS等国际会议与期刊。 2. 推理增效：面向边缘智能的高效推理方法研究 围绕推理环节模型“放得下”与“如何放”两大核心问题，形成分层解决方案：（1）针对资源受限单机上模型“放得下”的需求：提出学生网络能力感知知识蒸馏框架，降低模型容量差异与计算冗余造成的精度、效率损失；设计用户交互状态感知调度策略与自适应 DVFS 机制，提升设备能耗效率，成果已应用于OPPO 手机与寒武纪智能加速卡；（2）针对云-边-端协同推理场景下模型“如何放”的难题：提出神经网络相似度驱动的任务建模方法和面向Chiplet架构的黑盒设备建模方法，构建时延感知的任务协同调度框架，实现任务与硬件资源高效映射。研究获国自然面上基金、重点研发子课题、中科院先导C子课题、江苏省青年基金等支持，成果发表于FAST、DAC、TCAD、TOCS、TII等国际会议与期刊。 3. 系统落地：自主可控智能计算系统研制与应用 将核心技术转化为工程化产品，面向星载、弹载、舰载等军事智能化场景，研制全国产智能计算模组（基于国产芯片）、VPX加固整机及异构智能操作系统，突破嵌入式平台异构资源协同调度、全国产软硬件设计、星载单粒子防护加固等关键技术。成果服务了空天院、32所、805所、成光所等60余家国家单位，成功应用于4个型号卫星、某陆军无人车、某巡飞弹、某JK装置，在研卫星智能计算载荷超20个，技术处于国内第一梯队。申请人牵头并获批了“自主可控智能计算系统江苏省产业技术工程化中心（筹）”，主持中科院抢占科技制高点攻坚专项子课题、装备发展部“慧眼行动”、军委科技委前沿创新技术等项目，成果发表于TCAD、TVT、JSA、IoT等国际期刊上。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜225 软件学院｜085405 软件工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6630"
+        ]
+      },
+      "id": "sf42059b17ba1ec00",
+      "fetched_at": "2026-12-29T16:10:56.994Z",
+      "content_hash": "944569aea3bda99c331baf0226ee13694d40667ff3c0553f02389e3f51133d1a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6630"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuzongwei/zh_CN/index.htm",
+      "id": "sd0c19dc224869284",
+      "fetched_at": "2026-12-29T16:29:01.567Z",
+      "content_hash": "d4d080a41492e6aea7f8085bc4cc0a631bc6e62c8d1dcce566b0f2eb0fc39881",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱宗卫"
+        ],
+        "directions": [
+          "人工智能 论文成果更多",
+          " Jiawei Geng",
+          "Zongwei Zhu*",
+          "Weihong Liu",
+          "Accept. (CCF A 期刊).",
+          " Changlong Li",
+          "Yuyangjun Lu",
+          "Chao Wang",
+          "Xuehai Zhou",
+          " Zirui Lian",
+          "Qianyue Cao",
+          "Chao Liang",
+          "Jing Cao",
+          "Zongwei Zhu∗",
+          "Zhi Yang",
+          "Cheng Ji",
+          "Changlong Li",
+          " Boyu Li",
+          "Xi Li",
+          "and Xuehai Zhou",
+          "Yu Liang",
+          "Fangming Liu",
+          "Fei Xu",
+          "Edwin Sha",
+          "Accept. (CCF A 会议).",
+          " Weihong Liu",
+          "Boyu Li",
+          "Yi Xiong",
+          "Zirui Lian",
+          "Jiawei Geng",
+          "vol. 43",
+          "no. 11",
+          "Yang Zhao",
+          "no. 2",
+          "pp. 534-547",
+          " Weihong Liu#",
+          "Jiawei Geng#",
+          "Selected as Hot-interest Topic). 专利成果",
+          "朱宗卫",
+          "熊义昆",
+          "唐鑫",
+          "周学海",
+          "李曦",
+          "王超",
+          "一种基于多注意力特征记忆模型的预测方法和装置",
+          "-02-02",
+          "中国",
+          "ZL202110782631.3",
+          "刘伟鸿",
+          "基于神经网络相似度建模的实时DNN调度系统及方法",
+          "-7-28",
+          "ZL202110708893.5",
+          "基于异构算力感知的去中心化联邦学习框架及建模方法",
+          "-6-6",
+          "ZL202110258488.8",
+          "郑永春",
+          "基于Entity Embedding和TCN模型的移动应用使用行为预测方法",
+          "ZL202111207574.2",
+          "刘黄河",
+          "胡亚辉",
+          "一种平台无关的可扩展的分布式系统任务调度支撑框架",
+          "-7-25",
+          "ZL201910265745.3",
+          "章博",
+          "苑福利",
+          "席兴宇",
+          "王延龄",
+          "朱骁睿",
+          "凌康志",
+          "一种嵌入式系统分布式调度系统",
+          "-9-13",
+          "ZL202010965175.1",
+          "丁军滔"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2014年博士毕业于中国科学技术大学计算机学院"
+        ],
+        "experience": [
+          "2018年1月~至今， 中国科学技术大学苏州高等研究院"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2ab0fc6fb3d1dfd3"
+      ]
+    }
+  ]
+}

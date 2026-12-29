@@ -1,0 +1,77 @@
+{
+  "id": "t61b569c71a89af63",
+  "name": "宋卫国",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "宋卫国"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:3716"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songweiguo/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb325dec9482a025",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "e7d3a1e152b75f607016fbf963e694b8d918f7ea8a36b6100782a7bb4da7a5f1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songweiguo/zh_CN",
+        "faculty:3716"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songweiguo/zh_CN/index.htm",
+      "id": "s3f6722908a72f834",
+      "fetched_at": "2026-12-29T16:42:00.511Z",
+      "content_hash": "6d11602585362bf85f9b32c9de2cf446fdb5250427340aa140d5737001ce4ebd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋卫国"
+        ],
+        "directions": [],
+        "titles": [
+          "研究员"
+        ],
+        "education": [
+          "中国科技大学工程热物理专业博士(2001)",
+          "中国科技大学统计与金融系博士后(2001-03)",
+          "中国科技大学博士后联谊会理事长(2001-03)"
+        ],
+        "experience": [
+          "中国科技大学统计与金融系博士后(2001-03)",
+          "中国科技大学博士后联谊会理事长(2001-03)"
+        ],
+        "honors": [
+          "入选教育部新世纪优秀人才计划(2008)"
+        ],
+        "groups": [
+          "火灾实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t61b569c71a89af63"
+      ]
+    }
+  ]
+}

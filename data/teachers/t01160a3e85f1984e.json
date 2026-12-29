@@ -1,0 +1,139 @@
+{
+  "id": "t01160a3e85f1984e",
+  "name": "陈世炳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "陈世炳"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9559"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s29d7b8a57bc4d308",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "96305bf124448cc5e894c74f56cc03867722ffb8219dfd366441f40a78a2f8dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenshibing/zh_CN",
+        "faculty:9559"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈世炳"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "chenshib@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼430"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "陈世炳 教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshibing"
+        }
+      ],
+      "id": "s0fde3f5e46d792bf",
+      "fetched_at": "2026-12-29T16:45:52.881Z",
+      "content_hash": "f8f67807ddf6879007d952ba9996067e1b4110f2f02ae33e78aa85d95fec378d",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenshibing",
+        "email:chenshib@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/index.htm",
+      "id": "se88e986b3806b232",
+      "fetched_at": "2026-12-29T16:34:46.399Z",
+      "content_hash": "a63277dffa7d564373bd99d0585b0ed80ad1ca298bb0ace7dd929b8b3295abf8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈世炳"
+        ],
+        "emails": [
+          "chenshib@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:chenshib@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/zhym/274864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/jxzy/274865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/skxx/274866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/jxcg/274867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/hjxx/274868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenshibing/zh_CN/zsxx/274869/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t01160a3e85f1984e",
+        "email:chenshib@ustc.edu.cn"
+      ]
+    }
+  ]
+}

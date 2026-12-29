@@ -1,0 +1,62 @@
+{
+  "id": "te9a235f2d51cb4ff",
+  "name": "毕国强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "毕国强"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8644"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/biguoqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s70872b52372524c5",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "bda74a40b15dc68e56f5fd2ab2556e5bd74c9e8a74c4a19376d6cb9f3c6d9368",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/biguoqiang/zh_CN",
+        "faculty:8644"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/biguoqiang/zh_CN/index.htm",
+      "id": "s6586ab1120e24ddb",
+      "fetched_at": "2026-12-29T16:29:02.292Z",
+      "content_hash": "be5a223844c3513cdc6b462324aa7cedece89c3807d72f70f27b3005e97466a3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毕国强"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te9a235f2d51cb4ff"
+      ]
+    }
+  ]
+}

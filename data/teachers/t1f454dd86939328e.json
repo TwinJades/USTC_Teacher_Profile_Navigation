@@ -1,0 +1,90 @@
+{
+  "id": "t1f454dd86939328e",
+  "name": "袁岚峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "袁岚峰"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5699"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5961dc3478c53e17",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "197f53b07941bfd201e49d836eb067057fddc697bb9c5972591804119aead456",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuanlanfeng/zh_CN",
+        "faculty:5699"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/index.htm",
+      "id": "s7947fbc2bae9b3e7",
+      "fetched_at": "2026-12-29T16:38:21.170Z",
+      "content_hash": "d8e0db315c38f047d312c7e6e63c39dd6487c87de249eb2db22fb068570227cd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "袁岚峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/zhym/151344/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/jxzy/151345/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/skxx/151346/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/jxcg/151347/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/hjxx/151348/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuanlanfeng/zh_CN/zsxx/151349/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1f454dd86939328e"
+      ]
+    }
+  ]
+}

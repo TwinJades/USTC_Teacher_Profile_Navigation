@@ -1,0 +1,102 @@
+{
+  "id": "taf76ec4904d88f07",
+  "name": "樊彧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "樊彧"
+        ],
+        "units": [
+          "科技商学院",
+          "先进技术研究院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8384"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7ca097dfc9e20a9c",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "acfbe697a4a09af66b2b9790137a6a5bb28c826734e3660ca804fa8b1bac5fd8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanyu1/zh_CN",
+        "faculty:8384"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/index.htm",
+      "id": "s1f5e80155b9dfdb3",
+      "fetched_at": "2026-12-29T16:29:01.664Z",
+      "content_hash": "81f4edb20940b28409da6e650ea13398b3cb470aaf8bf26ffaa3828683bb589b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "樊彧"
+        ],
+        "titles": [
+          "教授",
+          "副教授"
+        ],
+        "honors": [
+          "曾获得2019年国家奖学金",
+          "同年受国家留学基金委的奖学金资助前往法国INSEAD(欧洲工商管理学院)进行学习交流"
+        ],
+        "recruitment": [
+          "樊彧于2012年进入中国科学技术大学少年班就读，2016年保研进入中国科学技术大学管理学院管理科学系就读，师从梁樑教授、王熹徽副教授。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/zhym/237264/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/jxzy/237265/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/skxx/237266/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/jxcg/237267/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/hjxx/237268/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu1/zh_CN/zsxx/237269/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "taf76ec4904d88f07"
+      ]
+    }
+  ]
+}

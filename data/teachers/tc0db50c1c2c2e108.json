@@ -1,0 +1,77 @@
+{
+  "id": "tc0db50c1c2c2e108",
+  "name": "金腾川",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "金腾川"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9072"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jintengchuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0977805e1bad0466",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "2dd643b570968eeebab30c676f1414858fb1a1f918e1b370ff0f7d5f7c9a7757",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jintengchuan/zh_CN",
+        "faculty:9072"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "金腾川"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9072"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jintengchuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s10583e2b180753c3",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "725a0bcc17de9a08529d7c0e7ef23b016f36208408031912b3f81be950b52396",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jintengchuan/zh_CN",
+        "faculty:9072"
+      ]
+    }
+  ]
+}

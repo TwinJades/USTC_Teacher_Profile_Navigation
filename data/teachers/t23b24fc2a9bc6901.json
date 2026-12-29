@@ -1,0 +1,89 @@
+{
+  "id": "t23b24fc2a9bc6901",
+  "name": "石军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "石军"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:26888"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shijun1/zh_CN/index.htm"
+        }
+      ],
+      "id": "se19d127781a5de00",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "0976677d8d08567ed1cb9cf16a0f2992b29a2effa3bc3216fca0445302e6c1ed",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shijun1/zh_CN",
+        "faculty:26888"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shijun1/zh_CN/index.htm",
+      "id": "se8b47fdf833d5d18",
+      "fetched_at": "2026-12-29T16:28:59.659Z",
+      "content_hash": "31c1ff32216ccda384d39bff282f90911ccbacc771efb5e94f22483241c593c5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石军"
+        ],
+        "directions": [
+          "AI for Medicine & Science 和 ML System"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "高新校区信智大楼A706室"
+        ],
+        "education": [
+          "于 2024 年获得中国科学技术大学计算机科学技术专业博士学位"
+        ],
+        "experience": [
+          "石军，博士，现任中国科学技术大学计算机科学与技术学院特任副研究员，于 2024 年获得中国科学技术大学计算机科学技术专业博士学位，师从安虹教授。"
+        ],
+        "honors": [
+          "带领团队获第四届世界声博会十大人工智能新锐团队称号、首届INTEL全球AI影响力嘉年华创造者赛道最高奖以及科大讯飞1024全球开发者大赛多项冠军",
+          "研究成果入选2025 中国气象局-人工智能天气预报模型示范计划"
+        ],
+        "groups": [
+          "先进计算机系统结构实验室",
+          "国家实验室",
+          "获第四届世界声博会十大人工智能新锐团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t23b24fc2a9bc6901"
+      ]
+    }
+  ]
+}

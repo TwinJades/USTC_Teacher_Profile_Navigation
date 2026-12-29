@@ -1,0 +1,105 @@
+{
+  "id": "t19b0f883f77492a4",
+  "name": "胡敬雅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "胡敬雅",
+          "Justin Hu"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29017"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hujingya/zh_CN/index.htm"
+        }
+      ],
+      "id": "s946184b34eb2f5f4",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "f89e5610503cfc298d3408b32396635ef9a7111e745d03421d2c9a63e7cea8db",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hujingya/zh_CN",
+        "faculty:29017"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hujingya/zh_CN/index.htm",
+      "id": "s93131291efe92819",
+      "fetched_at": "2026-12-29T16:29:01.311Z",
+      "content_hash": "30e124fcd344e03649eea3d5812fda23168250144aad38c053764c55c92d5599",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡敬雅"
+        ],
+        "directions": [
+          "聚焦于稀土元素自然分馏及同位素异常"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "offices": [
+          "理化大楼12002"
+        ],
+        "education": [
+          "2014.9 -- 2021.8 芝加哥大学 宇宙化学 研究生(博士)毕业 理学博士学位",
+          "2010.9 -- 2014.6 中国科学技术大学 地球化学 本科 学士"
+        ],
+        "experience": [
+          "2026.3 -- 至今 中国科学技术大学",
+          "2021.10 -- 2026.2 剑桥大学 Research associate"
+        ],
+        "honors": [
+          "入选国家海外高层次人才计划青年项目"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 胡敬雅 特任教授 电子邮箱： 学历：博士研究生毕业 办公地点：理化大楼12002 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hujingya/zh_CN/zdylm/1029935/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hujingya/zh_CN/zdylm/1029936/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hujingya/zh_CN/zdylm/1029937/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t19b0f883f77492a4"
+      ]
+    }
+  ]
+}

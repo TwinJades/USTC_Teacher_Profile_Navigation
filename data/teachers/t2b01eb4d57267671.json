@@ -1,0 +1,158 @@
+{
+  "id": "t2b01eb4d57267671",
+  "name": "石云里",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "石云里"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2525"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a8450585f41f735",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "bc49289d80b45eb004d2aa8e94b76c2bed86f6ba4c76ef6111e91c9b7d810b07",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyunli/zh_CN",
+        "faculty:2525"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4941&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：科学技术史教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "石云里"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2525"
+        ],
+        "disciplines": [
+          "科学技术史"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9acfa2616cfa7fa1",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "93dbb8e279d909a44d651eea73e5b6e700941a8d5ea3061127b36c8894d54a40",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyunli/zh_CN",
+        "faculty:2525"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石云里"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "教授/研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "石云里 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2010/1008/c2770a21927/page.htm"
+        }
+      ],
+      "id": "s61d31fdd43328e13",
+      "fetched_at": "2026-12-29T16:45:57.079Z",
+      "content_hash": "b5257b25d71d020c457dd206824715984f60bbfe14ed6cc579d42204a79ccc0a",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2010/1008/c2770a21927/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/index.htm",
+      "id": "s71a7815551d9eaad",
+      "fetched_at": "2026-12-29T16:29:01.772Z",
+      "content_hash": "233500e61e0252d2bf2ee829b8893b2f3e5d39d995c3c918ad3144d5ac0a752d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石云里"
+        ],
+        "disciplines": [
+          "科学技术史"
+        ],
+        "recruitment": [
+          "登录 石云里 教授 职务：人文与社会科学学院执行院长 办公地点：Room 106, School of Huamnities and Social Sciences, University of Science and Technology of China (Southern Campus),Huihou Avenue 1129, Hefei, Anhui 230051 联系方式：电子邮箱：ylshi(at)ustc.edu.cn 学位：博士 毕业院校：University of Science and Technology of China 学科：科学技术史"
+        ],
+        "groups": [
+          "中国古代天文学史“绝学”研究团队",
+          "研究团队",
+          "古天文仪器复原保护实验室",
+          "古天象数字模拟实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/zdylm/988438/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/zdylm/988439/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shiyunli/zh_CN/zdylm/988440/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2b01eb4d57267671"
+      ]
+    }
+  ]
+}

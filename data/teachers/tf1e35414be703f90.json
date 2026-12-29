@@ -1,0 +1,57 @@
+{
+  "id": "tf1e35414be703f90",
+  "name": "荣星",
+  "sources": [
+    {
+      "url": "https://mphy.ustc.edu.cn/wlxdzx/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理电子学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "荣星"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "id": "sc0c3880706ffa4bc",
+      "fetched_at": "2026-12-29T16:45:53.116Z",
+      "content_hash": "7b3b24a20f5512a1d6c2a4c637ed152ece7274899021197fbc05deb3b286e126",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:荣星"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/lzxxwlx_17993/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 自旋物理学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "荣星"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "sdcd183fd1d194491",
+      "fetched_at": "2026-12-29T16:45:53.375Z",
+      "content_hash": "a6f4b654b861d4a8bce10cf201a19d351273c35dc5ca55743b9b79a579c1e5ff",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:荣星"
+      ]
+    }
+  ]
+}

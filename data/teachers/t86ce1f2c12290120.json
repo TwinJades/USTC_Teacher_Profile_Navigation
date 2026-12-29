@@ -1,0 +1,64 @@
+{
+  "id": "t86ce1f2c12290120",
+  "name": "郭旭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "郭旭"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:6249"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoxu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa21f8a0484fe0ac0",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8c317369c3336354c67a78ac8ff1f716f3d6a5f6d10fed1a15c8b5626f096852",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoxu/zh_CN",
+        "faculty:6249"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoxu/zh_CN/index.htm",
+      "id": "sd5ff4729c6398378",
+      "fetched_at": "2026-12-29T16:29:03.200Z",
+      "content_hash": "5e2824d9168a8e8f0a49ea06f4104aa4c7c661d535f101f1e98b8b157096f35c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭旭"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t86ce1f2c12290120"
+      ]
+    }
+  ]
+}

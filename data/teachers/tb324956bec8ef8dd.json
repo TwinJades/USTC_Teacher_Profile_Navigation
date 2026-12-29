@@ -1,0 +1,90 @@
+{
+  "id": "tb324956bec8ef8dd",
+  "name": "刘淇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "刘淇"
+        ],
+        "units": [
+          "科研部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9051"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s57bee456232e60b9",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "336c50332a99c17219452252c9afb9ea0d2a5321f3a39fed98e449f3d55e1f54",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuqi1/zh_CN",
+        "faculty:9051"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/index.htm",
+      "id": "s2db21c08175ff3bc",
+      "fetched_at": "2026-12-29T16:29:02.827Z",
+      "content_hash": "32fdeae54b665cedc660554f75d0e0550676816da7943245dfea516ea14937b8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘淇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/zhym/258608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/jxzy/258609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/skxx/258610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/jxcg/258611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/hjxx/258612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuqi1/zh_CN/zsxx/258613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb324956bec8ef8dd"
+      ]
+    }
+  ]
+}

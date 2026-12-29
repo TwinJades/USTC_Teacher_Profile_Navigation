@@ -1,0 +1,138 @@
+{
+  "id": "t5db7ad742cf43063",
+  "name": "兰小红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "兰小红"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2544"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s83acfd5d204ecf4d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "87915bdcaa04b15148cd6732e9da47b0528a9b8d394a20e57f0ac3572424c1aa",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lanxiaohong/zh_CN",
+        "faculty:2544"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "兰小红"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xhlan@ustc.edu.cn"
+        ],
+        "offices": [
+          "1520"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "兰小红 教师主页",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51175ae2e7e2ac50",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "edaddac311cc9ef028a52e7fddeffee4d10d3d2d1db281454bbfe7e251a5f540",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/lanxiaohong/zh_CN",
+        "email:xhlan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/index.htm",
+      "id": "sf9fc25b323871572",
+      "fetched_at": "2026-12-29T16:29:02.659Z",
+      "content_hash": "9b0fbb0ccfb84b152c72b7550ea9de4b6c27249bc7bf556169e874eb672e581d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "兰小红"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/zhym/50384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/jxzy/50385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/skxx/50386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/jxcg/50387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/hjxx/50388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lanxiaohong/zh_CN/zsxx/50389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5db7ad742cf43063"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "tb762dc36b1c54d16",
+  "name": "殷剑巍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "殷剑巍",
+          "Yin Jianwei"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1676"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinjianwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s27867aee534751ca",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1836fb50cf91e35cf9210827bda2691c4ada67740619d8aad7a415ff74c07809",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinjianwei/zh_CN",
+        "faculty:1676"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "殷剑巍"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "殷剑巍 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6232/page.htm"
+        }
+      ],
+      "id": "se30de5978739265a",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "64f91692f44d81337f061b8af93f2762ebd1e2bae03a02810f84862e5cac0c68",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2010/0529/c1451a6232/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinjianwei/zh_CN/index.htm",
+      "id": "sbe9d23512cf93520",
+      "fetched_at": "2026-12-29T16:34:46.730Z",
+      "content_hash": "26b79cfe4ad4c126cac20dce5e694da51aad3e8839a58d5bcf71bcfed4a23527",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "殷剑巍",
+          "Yin Jianwei"
+        ],
+        "directions": [
+          "体育赛事竞赛组织",
+          "网球裁判发展",
+          "网球教学与训练"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb762dc36b1c54d16"
+      ]
+    }
+  ]
+}

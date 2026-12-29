@@ -1,0 +1,126 @@
+{
+  "id": "t3641f2613716e4e6",
+  "name": "李曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=26&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 26 页）",
+      "facts": {
+        "names": [
+          "李曦"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "ids": [
+          "faculty:6949"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9f6fb926b6ce340c",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "b5482c150f292e6c7884759b37d4ef08a1da852825fced750ca6f1a52625d905",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixi/zh_CN",
+        "faculty:6949"
+      ]
+    },
+    {
+      "url": "https://sse.ustc.edu.cn/ynjs/list.htm",
+      "kind": "college",
+      "title": "软件学院 · 院内教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李曦"
+        ],
+        "units": [
+          "软件学院",
+          "信息与智能学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李曦 个人页面",
+          "url": "https://sse.ustc.edu.cn/2018/0225/c14655a217594/page.htm"
+        }
+      ],
+      "id": "sc5d22eea364eb24e",
+      "fetched_at": "2026-12-29T16:45:55.925Z",
+      "content_hash": "c8bf789bb6a9c9a3605fd2e191e33ccf523e902a48872e9499cf16d4d0f4a61f",
+      "collector": "colleges",
+      "anchors": [
+        "sse.ustc.edu.cn/2018/0225/c14655a217594/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/index.htm",
+      "id": "s3dc1e19bde02b819",
+      "fetched_at": "2026-12-29T16:43:35.889Z",
+      "content_hash": "ec432ac876fb951b29514d790920ccf2a1549dc6a984c11342bd336b15836454",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李曦"
+        ],
+        "directions": [
+          "嵌入式实时系统、低功耗系统、智能计算机系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "birth_year": 1963
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/zhym/191344/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/jxzy/191345/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/skxx/191346/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/jxcg/191347/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/hjxx/191348/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lixi/zh_CN/zsxx/191349/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3641f2613716e4e6"
+      ]
+    }
+  ]
+}

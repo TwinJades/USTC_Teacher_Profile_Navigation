@@ -1,0 +1,40 @@
+{
+  "id": "t55e5f3be5d3f92a5",
+  "name": "方清",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "方清"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "fq1208@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼520"
+        ]
+      },
+      "id": "sc1fd87dcccec0e56",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "8f250f2c0bf5a80ad168d1e35827f8c7dfcd3da2329df88b5c454dbafff958af",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:方清:fq1208@mail.ustc.edu.cn",
+        "email:fq1208@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

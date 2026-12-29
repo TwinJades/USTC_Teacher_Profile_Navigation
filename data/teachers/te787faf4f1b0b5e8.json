@@ -1,0 +1,91 @@
+{
+  "id": "te787faf4f1b0b5e8",
+  "name": "吴强华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "吴强华"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3531"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s28eca0e827ff8eb1",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "6882d90efb70edc9ebadf3d0e01f5590215e76ad34c4198ea430da2925404beb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuqianghua/zh_CN",
+        "faculty:3531"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/index.htm",
+      "id": "s2280cc2acbb74e6e",
+      "fetched_at": "2026-12-29T16:29:02.632Z",
+      "content_hash": "3b79b7f0d10ddef4002b7a71acf79685e0eb67efc4bbee0235f040a3b0cad460",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴强华"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/zhym/81968/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/jxzy/81969/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/skxx/81970/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/jxcg/81971/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/hjxx/81972/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuqianghua/zh_CN/zsxx/81973/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te787faf4f1b0b5e8"
+      ]
+    }
+  ]
+}

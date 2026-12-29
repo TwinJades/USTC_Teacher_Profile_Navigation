@@ -1,0 +1,121 @@
+{
+  "id": "td59166e3fb1a0951",
+  "name": "熊鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "熊鹏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:7149"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb46b8036fde8e460",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "0392882f477966d176d2385993ac907f7c9bd0efbabd2232ce39672b7a89ca1d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiongpeng/zh_CN",
+        "faculty:7149"
+      ]
+    },
+    {
+      "url": "https://biomed.ustc.edu.cn/yjy/list.htm",
+      "kind": "college",
+      "title": "生命科学与医学部 · 生命科学与医学部",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "熊鹏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "熊鹏 个人页面",
+          "url": "http://biomed.ustc.edu.cn/2025/0605/c41925a735713/page.htm"
+        }
+      ],
+      "id": "sb65e90bb25c3552b",
+      "fetched_at": "2026-12-29T16:45:56.770Z",
+      "content_hash": "ff6063ebc68b2475d4996f4a4c0068534ecf028e6b91f13c46e71a7d82fa40cc",
+      "collector": "colleges",
+      "anchors": [
+        "biomed.ustc.edu.cn/2025/0605/c41925a735713/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/index.htm",
+      "id": "s5cbfbe5f4e0f3987",
+      "fetched_at": "2026-12-29T16:35:26.682Z",
+      "content_hash": "34168f1ded7fef415448650f58e12ee6655cf9cdf678fec2daf02945a9fa94e7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "熊鹏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/zhym/197744/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/jxzy/197745/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/skxx/197746/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/jxcg/197747/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/hjxx/197748/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiongpeng/zh_CN/zsxx/197749/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td59166e3fb1a0951"
+      ]
+    }
+  ]
+}

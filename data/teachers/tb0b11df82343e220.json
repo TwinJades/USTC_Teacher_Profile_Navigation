@@ -1,0 +1,87 @@
+{
+  "id": "tb0b11df82343e220",
+  "name": "闵石头",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "闵石头"
+        ],
+        "units": [
+          "科研部"
+        ],
+        "ids": [
+          "faculty:5071"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/index.htm"
+        }
+      ],
+      "id": "sae0038a4f7ad6616",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "36c7cb45fab9dbe824cb2b59b8aa31dc3169f0d95b4684ed50d891a6b5d4a048",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/minshitou/zh_CN",
+        "faculty:5071"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/index.htm",
+      "id": "sb8d5a202652da217",
+      "fetched_at": "2026-12-29T16:29:03.231Z",
+      "content_hash": "022c4a2ce397e2b80456dec3f5da48bed880a14a3aa0dc621f91e69b3bc7d5b8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "闵石头"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/zhym/131248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/jxzy/131249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/skxx/131250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/jxcg/131251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/hjxx/131252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/minshitou/zh_CN/zsxx/131253/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb0b11df82343e220"
+      ]
+    }
+  ]
+}

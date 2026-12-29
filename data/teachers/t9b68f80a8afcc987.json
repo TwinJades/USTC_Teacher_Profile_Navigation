@@ -1,0 +1,62 @@
+{
+  "id": "t9b68f80a8afcc987",
+  "name": "金颖滴",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "金颖滴"
+        ],
+        "units": [
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4710"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinyingdi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44af341b91aa832f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "f643619a319af08a669d4042e2f7c5b8ca07f9748e63af05d7792272fcc117ee",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinyingdi/zh_CN",
+        "faculty:4710"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinyingdi/zh_CN/index.htm",
+      "id": "s2b60ff1430f9755a",
+      "fetched_at": "2026-12-29T16:38:44.927Z",
+      "content_hash": "7dbe29a2b31186ab8daa567cb45117a161bd4f87032f135e2981e606417e2e89",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金颖滴"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9b68f80a8afcc987"
+      ]
+    }
+  ]
+}

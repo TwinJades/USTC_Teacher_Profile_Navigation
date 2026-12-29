@@ -1,0 +1,143 @@
+{
+  "id": "t0c5fb9a112e75e67",
+  "name": "汪文栋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "汪文栋"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8722"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1b6b895990819b05",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "fae7507882f09b43c3dc13a4e3b20116f85e5b1c22e67861002d01103f8e3d2d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangwendong/zh_CN",
+        "faculty:8722"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "汪文栋"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "wangwd@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603683"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "汪文栋 个人页面",
+          "url": "http://dcp.ustc.edu.cn/2013/1209/c4444a39492/page.htm"
+        }
+      ],
+      "id": "sb461c0ba77c6ee57",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "dd7a1fc68fddf22d60f60a42b0bf61d4549634238f27a969d717146b4ad49768",
+      "collector": "colleges",
+      "anchors": [
+        "dcp.ustc.edu.cn/2013/1209/c4444a39492/page.htm",
+        "email:wangwd@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/index.htm",
+      "id": "s73df83ee681002a8",
+      "fetched_at": "2026-12-29T16:36:42.909Z",
+      "content_hash": "86ad34ecde2bd271b29b580b0cdcad2ac66fe76eebfbf0e48012c25a57633ed7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪文栋"
+        ],
+        "directions": [
+          "Preferential oxidation (PROX) of CO inH2-rich stream"
+        ],
+        "education": [
+          "1996-2001 Ph.D., University of Science and Technology of China",
+          "1992-1996 B.S., University of Science and Technology of China"
+        ],
+        "experience": [
+          "2008- Assoc. Professor, University of Science and Technology of China",
+          "2006-2007 Lecturer, University of Science and Technology of China",
+          "2003-2005 Postdoctor, University of Porto, Portugal",
+          "2001-2003 Postdoctor, University of Science and Technology of China"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/zhym/248080/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/jxzy/248081/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/skxx/248082/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/jxcg/248083/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/hjxx/248084/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangwendong/zh_CN/zsxx/248085/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0c5fb9a112e75e67"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "ta63be1fefcd9b569",
+  "name": "盛国平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "盛国平"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6544"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s05c67695a8e975bd",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "2c28b06952fe24e070c468f59d2df94a385ba6ea7a7b1318820b06361854d87a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gpsheng/zh_CN",
+        "faculty:6544"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/index.htm",
+      "id": "s32841c76dfc362d9",
+      "fetched_at": "2026-12-29T16:37:30.605Z",
+      "content_hash": "5c705bd253e5086f6164a3ce92ebe84230c43959d5f9a32d97165a6a00ca6866",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "盛国平"
+        ],
+        "directions": [
+          "废水生物处理",
+          "污染控制材料",
+          "环境分析"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "experience": [
+          "2006年6月-2008年5月，中国科学技术大学博士后",
+          "2008年6月-2012年5月，中国科学技术大学副教授",
+          "2012年6月-至今，中国科学技术大学教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/zhym/178384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/jxzy/178385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/skxx/178386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/jxcg/178387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/hjxx/178388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gpsheng/zh_CN/zsxx/178389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta63be1fefcd9b569"
+      ]
+    }
+  ]
+}

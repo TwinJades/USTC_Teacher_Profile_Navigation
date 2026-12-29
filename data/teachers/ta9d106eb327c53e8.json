@@ -1,0 +1,104 @@
+{
+  "id": "ta9d106eb327c53e8",
+  "name": "周荣斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "周荣斌"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1328"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0431769748b8738a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "23ebf47f1132bae257ab0c012ebccfacc0a7a4ebcdc949bbb72ae5a3ff6bdaef",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhourongbin/zh_CN",
+        "faculty:1328"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/index.htm",
+      "id": "sd1157b9763bcc423",
+      "fetched_at": "2026-12-29T16:29:02.789Z",
+      "content_hash": "fc27dfffd2acb1b4fb6b7b6502a34fae70036e56ccce98bbcf5dc7f0a44bcbce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周荣斌"
+        ],
+        "directions": [
+          "固有免疫识别、活化和炎症发生的细胞和分子机制",
+          "神经-免疫互作机制;",
+          "代谢-免疫互作机制;",
+          "靶向固有免疫和炎症的疾病干预策略。"
+        ],
+        "recruitment": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/zhym/11472/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/jxzy/11473/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/skxx/11474/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/jxcg/11475/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/hjxx/11476/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/zsxx/11477/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/zhourongbin/zh_CN/zdylm/277222/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta9d106eb327c53e8"
+      ]
+    }
+  ]
+}

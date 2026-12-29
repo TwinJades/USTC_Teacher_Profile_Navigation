@@ -1,0 +1,123 @@
+{
+  "id": "t088c27c54f84a4b9",
+  "name": "徐戎荣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "徐戎荣"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:8758"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b83138d5fff2e84",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "0271a35df0f9e44e3f1fc2c50e01b1a1a7a5eee7eb5ac6987a87b328a6a56eae",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xurongrong/zh_CN",
+        "faculty:8758"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐戎荣"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "xurr@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐戎荣 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602576/page.htm"
+        }
+      ],
+      "id": "sceb106ceb461f20a",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "c445b75c238d30cab86d8e0ae3bec572d4f5128973364f384fa27739f7d75acf",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602576/page.htm",
+        "email:xurr@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/index.htm",
+      "id": "sc45798ebac5885eb",
+      "fetched_at": "2026-12-29T16:36:46.727Z",
+      "content_hash": "2a02ca2f2d01dee841e7fa71343b7352f4d52ddbb5a5ed540fac4c9e277aa4f0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐戎荣"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/zhym/249232/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/jxzy/249233/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/skxx/249234/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/jxcg/249235/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/hjxx/249236/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xurongrong/zh_CN/zsxx/249237/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t088c27c54f84a4b9"
+      ]
+    }
+  ]
+}

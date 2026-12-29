@@ -1,0 +1,107 @@
+{
+  "id": "td07168c6d6afe62e",
+  "name": "倪林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "倪林"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1255"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nilin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9c2c702328ff7d2d",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "da650bb2724b18b74154ee16dd31bdfd199186c453641d997e414a1f1e3f5752",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nilin/zh_CN",
+        "faculty:1255"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list3.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "倪林"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "生物特征识别",
+          "视觉信息处理等"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "倪林 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2010/0825/c2615a19454/page.htm"
+        }
+      ],
+      "id": "s671ceb0cef592319",
+      "fetched_at": "2026-12-29T16:45:56.303Z",
+      "content_hash": "48019716c06a0483f71a24ea04e3df38aeb624e891d2a9d01096a90d883456e5",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2010/0825/c2615a19454/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/nilin/zh_CN/index.htm",
+      "id": "s8429f97c6280798f",
+      "fetched_at": "2026-12-29T16:43:29.982Z",
+      "content_hash": "f7a532103c67f0965672d3caaab866f3ab3bb1f28822557940ba723bd9ba6595",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "倪林"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "groups": [
+          "模式识别与人工智能实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td07168c6d6afe62e"
+      ]
+    }
+  ]
+}

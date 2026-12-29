@@ -1,0 +1,55 @@
+{
+  "id": "tdaa5b3254adfbafe",
+  "name": "王进",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王进"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:7233"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/WANGJIN/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdfb427c212745428",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "04e264c434c557fe6e1595c38282cc3463782c010f2e7b067bf1344ebdf772ea",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/WANGJIN/zh_CN",
+        "faculty:7233"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/WANGJIN/zh_CN/index.htm",
+      "id": "seb5bf693789ddaaa",
+      "fetched_at": "2026-12-29T16:37:29.714Z",
+      "content_hash": "0d024e7614c74348d4eb87e4bfecac6d4522086ad5104d52d8ebf8c69b900b1a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王进"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdaa5b3254adfbafe"
+      ]
+    }
+  ]
+}

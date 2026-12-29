@@ -1,0 +1,108 @@
+{
+  "id": "tbec393f08d8063a3",
+  "name": "李达",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "李达"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "助教"
+        ],
+        "ids": [
+          "faculty:21961"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lida1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf9974e14652e4cb9",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "176fd98a3ff47a6786ff9f78cb2be04e32bab84046a97538338b891dc410195f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lida1/zh_CN",
+        "faculty:21961"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list2.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李达"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李达 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2022/0911/c1451a567664/page.htm"
+        }
+      ],
+      "id": "s6c84740ff609b73e",
+      "fetched_at": "2026-12-29T16:45:58.122Z",
+      "content_hash": "565234f5c7f3b234b8339d0792efe024d7a5481a0f42a5817ef2e3a10d8913a6",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2022/0911/c1451a567664/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lida1/zh_CN/index.htm",
+      "id": "s57a8230812b523b6",
+      "fetched_at": "2026-12-29T16:29:03.038Z",
+      "content_hash": "1eaf095b2599cfc27f3ade128f07f34825e739f70e0505764894ebf2b2cad603",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李达"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 李达 ( 助教 ) 的个人主页 http://faculty.ustc.edu.cn/lida1/zh_CN/index.htm 助教 电子邮箱： 联系方式：13051369430 学位：硕士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lida1/zh_CN/zdylm/1015709/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lida1/zh_CN/zdylm/1015710/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lida1/zh_CN/zdylm/1015711/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbec393f08d8063a3"
+      ]
+    }
+  ]
+}

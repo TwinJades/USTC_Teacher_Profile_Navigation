@@ -1,0 +1,87 @@
+{
+  "id": "t5bda1a39435ba40b",
+  "name": "杜凡凡",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "杜凡凡"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:2481"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s43ff8ed45a3754f4",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "82d3a208135aa4c54217df8eb21d1b78e82eef803ba54ebfd950b433b2274043",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dufanfan/zh_CN",
+        "faculty:2481"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/index.htm",
+      "id": "sf5769f026f50168c",
+      "fetched_at": "2026-12-29T16:29:02.932Z",
+      "content_hash": "30f68e2dd395f99cae4a162cb5efa4b15f50a5ca1eb2c904ed4632101fec5f8b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杜凡凡"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/zhym/48368/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/jxzy/48369/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/skxx/48370/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/jxcg/48371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/hjxx/48372/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dufanfan/zh_CN/zsxx/48373/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5bda1a39435ba40b"
+      ]
+    }
+  ]
+}

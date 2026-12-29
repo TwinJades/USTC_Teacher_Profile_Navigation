@@ -1,0 +1,38 @@
+{
+  "id": "t075fd512453e6021",
+  "name": "康明与",
+  "sources": [
+    {
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 其他",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "康明与"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "康明与 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2026/0401/c26776a725032/page.htm"
+        }
+      ],
+      "id": "sfb3493f6cd74cbe9",
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "content_hash": "1d0ba9b0db119c196045627f8a0f9f68a7cce437f31b9f934371d2a55dd56200",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2026/0401/c26776a725032/page.htm"
+      ]
+    }
+  ]
+}

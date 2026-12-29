@@ -1,0 +1,91 @@
+{
+  "id": "t6587f42eeac5539b",
+  "name": "郝有志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "郝有志"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4995"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc3ebe78ba8a9c96b",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "23b30680da1d77bb5dc0812abd9353bb3d3f49c6615acfcd86c16e965d99785c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/haoyouzhi/zh_CN",
+        "faculty:4995"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/index.htm",
+      "id": "s75b2fcb8b865dcd2",
+      "fetched_at": "2026-12-29T16:35:25.027Z",
+      "content_hash": "77a4939da125602f376b9753572077487c53efdede5275f3f981018336d60ca9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郝有志"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/zhym/128816/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/jxzy/128817/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/skxx/128818/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/jxcg/128819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/hjxx/128820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/haoyouzhi/zh_CN/zsxx/128821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6587f42eeac5539b"
+      ]
+    }
+  ]
+}

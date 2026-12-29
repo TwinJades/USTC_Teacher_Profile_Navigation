@@ -1,0 +1,108 @@
+{
+  "id": "t3b154cf77e76eecb",
+  "name": "李少松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "李少松"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7331"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lishaosong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda5bc8e2b18f3b10",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "1fb5ca40bebf26ff3ea2031751490916afd4143cf59223aa3603c5175ba3c1b3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lishaosong/zh_CN",
+        "faculty:7331"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李少松"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李少松 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2019/0904/c1451a390576/page.htm"
+        }
+      ],
+      "id": "s91ae1b310526d2c2",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "fe4340a680d999f0c548b6e8764178c67bc7195438966ab869bb5aaba9915c5d",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2019/0904/c1451a390576/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lishaosong/zh_CN/index.htm",
+      "id": "s0798ea9bde06a5ac",
+      "fetched_at": "2026-12-29T16:29:01.870Z",
+      "content_hash": "6a2c1633a931db682d1b831a15312b0448c6bf9dce2c7a6f5d15ff6f70578198",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李少松"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 李少松 ( 讲师 ) 的个人主页 http://faculty.ustc.edu.cn/lishaosong/zh_CN/index.htm 讲师 电子邮箱： 学历：研究生 学位：硕士 毕业院校：北京体育大学",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lishaosong/zh_CN/zdylm/946019/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lishaosong/zh_CN/zdylm/946020/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lishaosong/zh_CN/zdylm/946021/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3b154cf77e76eecb"
+      ]
+    }
+  ]
+}

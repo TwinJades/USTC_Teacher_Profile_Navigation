@@ -1,0 +1,120 @@
+{
+  "id": "t65d1240541643144",
+  "name": "田晓波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "田晓波"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:9229"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6869d073c1bc46b0",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "fa1e54295541e9ebbfadd55e300cd3ead2bb8c0f0ed86b93da114d34c6b2c5f2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianxiaobo/zh_CN",
+        "faculty:9229"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "田晓波"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "无机化学"
+        ],
+        "emails": [
+          "xbtian@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606649"
+        ]
+      },
+      "id": "s74cd38e01b65d030",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "cc5714a27fb72b1e2c64329af98c8cff7383abc8f28f3f1326b305dcea6a3e7f",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:田晓波:xbtian@ustc.edu.cn",
+        "email:xbtian@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/index.htm",
+      "id": "sa2b047589622d29f",
+      "fetched_at": "2026-12-29T16:36:52.329Z",
+      "content_hash": "00336f2e94a40081100a743dbc1a486aecab5b99b88c236ae157ce6b0fa1bd2b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田晓波"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/zhym/264304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/jxzy/264305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/skxx/264306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/jxcg/264307/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/hjxx/264308/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tianxiaobo/zh_CN/zsxx/264309/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t65d1240541643144"
+      ]
+    }
+  ]
+}

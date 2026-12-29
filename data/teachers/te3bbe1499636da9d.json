@@ -1,0 +1,135 @@
+{
+  "id": "te3bbe1499636da9d",
+  "name": "王建伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "王建伟"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3168"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s348d6e592ff4827c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "2695fa541a6be2a1ac6d5bcfd17d6e73ad9e68d279a9229ae738af9e477cd5b2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjianwei/zh_CN",
+        "faculty:3168"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王建伟"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "wangjw@ustc.edu.cn"
+        ],
+        "offices": [
+          "1322"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "王建伟 教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbe8abedb00d78455",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "e25acfa51b3440c112018e0cc9523db7989a33a6a9721d2ae87b516f219a040d",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjianwei/zh_CN",
+        "email:wangjw@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/index.htm",
+      "id": "s76106257c5ea1645",
+      "fetched_at": "2026-12-29T16:36:00.707Z",
+      "content_hash": "60d6274755ba7ee51b81d0ce52386911253c48e2c2daef85c144131540c6666c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王建伟"
+        ],
+        "directions": [
+          "代数"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zhym/70352/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/jxzy/70353/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/skxx/70354/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/jxcg/70355/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/hjxx/70356/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zsxx/70357/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te3bbe1499636da9d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ta2be052d4bd5912b",
+  "name": "赵鹏举",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "赵鹏举"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:6207"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaopengju/zh_CN/index.htm"
+        }
+      ],
+      "id": "s427234c36fd90003",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b03c0a766bf5c66f355917e6687afb111fc2db08d1d056432a815672fb4c52a1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaopengju/zh_CN",
+        "faculty:6207"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaopengju/zh_CN/index.htm",
+      "id": "s42b47524a90babca",
+      "fetched_at": "2026-12-29T16:29:00.469Z",
+      "content_hash": "5e191c38419f19f81b8f52f39a9ddab04fb9a493d4ee4c45f6ea7f7f3395497d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵鹏举"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "单分子顺磁共振"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2015/9——2021/5 中国科学技术大学 > 原子与分子物理 > 博士 > 博士研究生毕业",
+          "2011/9——2015/6 西安交通大学 > 应用物理学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2024/6——至今 中国科学技术大学 > 物理学院 >> 特任副研究员",
+          "2021/6——2024/5 中国科学技术大学 > 物理学院 >> 博士后"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhaopengju/zh_CN/zdylm/925209/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaopengju/zh_CN/zdylm/925210/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaopengju/zh_CN/zdylm/925211/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta2be052d4bd5912b"
+      ]
+    }
+  ]
+}

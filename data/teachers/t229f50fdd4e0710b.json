@@ -1,0 +1,108 @@
+{
+  "id": "t229f50fdd4e0710b",
+  "name": "胡海刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "胡海刚",
+          "Hu Haigang"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:21971"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huhaigang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd9abf9eca1be6bc",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "da1325d0dc4ca45eeb1b02159df9e4558e4849d65efccc30d1ce74d5293e145b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huhaigang/zh_CN",
+        "faculty:21971"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡海刚"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "huhaigang@ustc.edu.cn"
+        ],
+        "offices": [
+          "1306"
+        ]
+      },
+      "id": "s2789e2647406010e",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "3981e66d5a215f747ab9ada5105c68a99b47cbbe2815e3e48a07f705d1e88e6d",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:胡海刚:huhaigang@ustc.edu.cn",
+        "email:huhaigang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huhaigang/zh_CN/index.htm",
+      "id": "sa9e2fc24429af09f",
+      "fetched_at": "2026-12-29T16:29:01.902Z",
+      "content_hash": "852c46b7e9dbfb06850750efae651004d0f14d8a4fbc5b93bc1cb265c7cc0222",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡海刚"
+        ],
+        "directions": [
+          "非交换射影几何"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2019年10月~2022年9月， 静冈大学 ，基础数学 ，博士研究生毕业 ，博士"
+        ],
+        "experience": [
+          "2025年10月~至今， 中国科学技术大学 ，数学科学学院 ，特任副研究员",
+          "2022年10月~2025年9月， 中国科学技术大学 ，数学科学学院 ，博士后研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t229f50fdd4e0710b"
+      ]
+    }
+  ]
+}

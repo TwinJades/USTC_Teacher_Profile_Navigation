@@ -1,0 +1,44 @@
+{
+  "id": "tac047bdef0049884",
+  "name": "朱青峰",
+  "sources": [
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱青峰"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "副教授、副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "朱青峰 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c15011a259685/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "朱青峰 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c14999a259685/page.htm"
+        }
+      ],
+      "id": "s7f6134837da7a621",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "13d88cd4a72841d16526921a9b4b6743c11990abc214d5db617bc30a7f9eec2b",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0113/c15011a259685/page.htm",
+        "astro.ustc.edu.cn/2016/0113/c14999a259685/page.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "id": "t591793b5e72b7266",
+  "name": "乔振华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4904"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s82026186986ab92e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "814df4b471cd0a4724ee3f7010912a34ce2d3e00ef0e5810497891289aadad8f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiaozhenhua/zh_CN",
+        "faculty:4904"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070205 凝聚态物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070205 凝聚态物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070205 凝聚态物理"
+        ],
+        "ids": [
+          "dslx:3859"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（乔振华）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3859"
+        }
+      ],
+      "id": "s1b1e1e0320b600a0",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "cf4e0aebc0d6810c7e03a2a5511035c72b4cd32bd9dffe6520ca0ba6ffba3ac9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3859"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、低维介观电子输运理论",
+          "2、拓扑材料物性探究"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:3859"
+        ]
+      },
+      "id": "s07a9c22c2448089a",
+      "fetched_at": "2026-12-29T16:10:56.967Z",
+      "content_hash": "7bbc79ee36ae6e73c7d415b867126af8cccc229646696153776656d13810e293",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3859"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 低维介观电子输运02 拓扑材料物性探究"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "qiao@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607539"
+        ]
+      },
+      "id": "s6280a0442e03805d",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "d29b522f9cffb6a4fe400f2ab4f84f09af24622446cb9c3c6080a9c74f1a1fa6",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:乔振华:qiao@ustc.edu.cn",
+        "email:qiao@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "qiao@ustc.edu.cn"
+        ],
+        "phones": [
+          "63607539"
+        ]
+      },
+      "id": "sf09b9539d3afabae",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "9a12ad883d8f1dbd7dd147768d6cf5598162138c722b6e402a76338eea3b1a6c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:乔振华:qiao@ustc.edu.cn",
+        "email:qiao@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/index.htm",
+      "id": "s57c5962a62dffca7",
+      "fetched_at": "2026-12-29T16:38:48.529Z",
+      "content_hash": "1c8eb17f098312d55991bc0ece188e33296926009ae00813c1f7f23f7df83f3b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "乔振华"
+        ],
+        "directions": [
+          "低维介观电子输运",
+          "拓扑材料物性探究",
+          "第一性原理计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "qiao@ustc.edu.cn",
+          "hanyulei@ustc.edu.cn",
+          "dongxl@sxnu.edu.cn",
+          "qisf_sxnu@163.com",
+          "yanz_sxnu@163.com",
+          "rongjieli@hotmail.com",
+          "hou@mail.ustc.edu.cn",
+          "yh97@mail.ustc.edu.cn",
+          "zhuxdfly@mail.ustc.edu.cn",
+          "meaz@mail.ustc.edu.cn",
+          "zhengliu@mail.ustc.edu.cn",
+          "lizeyu@mail.ustc.edu.cn",
+          "alirana@mail.ustc.edu.cn",
+          "rxue@mail.ustc.edu.cn",
+          "yousy@mail.ustc.edu.cn",
+          "liangwh@mail.ustc.edu.cn",
+          "hb1014@mail.ustc.edu.cn",
+          "wucat@mail.ustc.edu.cn",
+          "lzhtphy@mail.ustc.edu.cn",
+          "zhangziqi@mail.ustc.edu.cn",
+          "iafn123@mail.ustc.edu.cn",
+          "almerwang001@mail.ustc.edu.cn",
+          "squidwardwu@mail.ustc.edu.cn",
+          "bxt@mail.ustc.edu.cn",
+          "dengxz@mail.ustc.edu.cn",
+          "wknn@mail.ustc.edu.cn",
+          "yfren@mail.ustc.edu.cn",
+          "wp1104@mail.ustc.edu.cn",
+          "majeed@mail.ustc.edu.cn",
+          "zhangkh1@ustc.edu.cn",
+          "cfno1@mail.ustc.edu.cn",
+          "zhx00@mail.ustc.edu.cn",
+          "vicky59@mail.ustc.edu.cn",
+          "xwkgch@gmail.com",
+          "xudanqi@mail.ustc.edu.cn",
+          "whatyaha@gmail.com",
+          "zc2480@mail.ustc.edu.cn",
+          "ustchrj@mail.ustc.edu.cn",
+          "zhongpc@mail.ustc.edu.cn",
+          "zyx0426@mail.ustc.edu.cn",
+          "vinan@mail.ustc.edu.cn",
+          "yuziyang@mail.ustc.edu.cn",
+          "quanyj@mail.ustc.edu.cn",
+          "stewall@mail.ustc.edu.cn",
+          "cxcustc@mail.ustc.edu.cn",
+          "france@mail.ustc.edu.cn",
+          "whnfff@mail.ustc.edu.cn",
+          "mcj99317@mail.ustc.edu.cn",
+          "fychenyn@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "Room B0913-2, Material Science and Research Building"
+        ],
+        "groups": [
+          "Low-Dimensional Electronic Transport Group"
+        ],
+        "ids": [
+          "email:qiao@ustc.edu.cn",
+          "email:hanyulei@ustc.edu.cn",
+          "email:hou@mail.ustc.edu.cn",
+          "email:yh97@mail.ustc.edu.cn",
+          "email:zhuxdfly@mail.ustc.edu.cn",
+          "email:meaz@mail.ustc.edu.cn",
+          "email:zhengliu@mail.ustc.edu.cn",
+          "email:lizeyu@mail.ustc.edu.cn",
+          "email:alirana@mail.ustc.edu.cn",
+          "email:rxue@mail.ustc.edu.cn",
+          "email:yousy@mail.ustc.edu.cn",
+          "email:liangwh@mail.ustc.edu.cn",
+          "email:hb1014@mail.ustc.edu.cn",
+          "email:wucat@mail.ustc.edu.cn",
+          "email:lzhtphy@mail.ustc.edu.cn",
+          "email:zhangziqi@mail.ustc.edu.cn",
+          "email:iafn123@mail.ustc.edu.cn",
+          "email:almerwang001@mail.ustc.edu.cn",
+          "email:squidwardwu@mail.ustc.edu.cn",
+          "email:bxt@mail.ustc.edu.cn",
+          "email:dengxz@mail.ustc.edu.cn",
+          "email:wknn@mail.ustc.edu.cn",
+          "email:yfren@mail.ustc.edu.cn",
+          "email:wp1104@mail.ustc.edu.cn",
+          "email:majeed@mail.ustc.edu.cn",
+          "email:zhangkh1@ustc.edu.cn",
+          "email:cfno1@mail.ustc.edu.cn",
+          "email:zhx00@mail.ustc.edu.cn",
+          "email:vicky59@mail.ustc.edu.cn",
+          "email:xudanqi@mail.ustc.edu.cn",
+          "email:zc2480@mail.ustc.edu.cn",
+          "email:ustchrj@mail.ustc.edu.cn",
+          "email:zhongpc@mail.ustc.edu.cn",
+          "email:zyx0426@mail.ustc.edu.cn",
+          "email:vinan@mail.ustc.edu.cn",
+          "email:yuziyang@mail.ustc.edu.cn",
+          "email:quanyj@mail.ustc.edu.cn",
+          "email:stewall@mail.ustc.edu.cn",
+          "email:cxcustc@mail.ustc.edu.cn",
+          "email:france@mail.ustc.edu.cn",
+          "email:whnfff@mail.ustc.edu.cn",
+          "email:mcj99317@mail.ustc.edu.cn",
+          "email:fychenyn@mail.ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/zhym/125904/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/jxzy/125905/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/skxx/125906/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/jxcg/125907/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/hjxx/125908/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qiaozhenhua/zh_CN/zsxx/125909/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://home.ustc.edu.cn/~hou/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t591793b5e72b7266",
+        "email:qiao@ustc.edu.cn",
+        "email:hanyulei@ustc.edu.cn",
+        "email:hou@mail.ustc.edu.cn",
+        "email:yh97@mail.ustc.edu.cn",
+        "email:zhuxdfly@mail.ustc.edu.cn",
+        "email:meaz@mail.ustc.edu.cn",
+        "email:zhengliu@mail.ustc.edu.cn",
+        "email:lizeyu@mail.ustc.edu.cn",
+        "email:alirana@mail.ustc.edu.cn",
+        "email:rxue@mail.ustc.edu.cn",
+        "email:yousy@mail.ustc.edu.cn",
+        "email:liangwh@mail.ustc.edu.cn",
+        "email:hb1014@mail.ustc.edu.cn",
+        "email:wucat@mail.ustc.edu.cn",
+        "email:lzhtphy@mail.ustc.edu.cn",
+        "email:zhangziqi@mail.ustc.edu.cn",
+        "email:iafn123@mail.ustc.edu.cn",
+        "email:almerwang001@mail.ustc.edu.cn",
+        "email:squidwardwu@mail.ustc.edu.cn",
+        "email:bxt@mail.ustc.edu.cn",
+        "email:dengxz@mail.ustc.edu.cn",
+        "email:wknn@mail.ustc.edu.cn",
+        "email:yfren@mail.ustc.edu.cn",
+        "email:wp1104@mail.ustc.edu.cn",
+        "email:majeed@mail.ustc.edu.cn",
+        "email:zhangkh1@ustc.edu.cn",
+        "email:cfno1@mail.ustc.edu.cn",
+        "email:zhx00@mail.ustc.edu.cn",
+        "email:vicky59@mail.ustc.edu.cn",
+        "email:xudanqi@mail.ustc.edu.cn",
+        "email:zc2480@mail.ustc.edu.cn",
+        "email:ustchrj@mail.ustc.edu.cn",
+        "email:zhongpc@mail.ustc.edu.cn",
+        "email:zyx0426@mail.ustc.edu.cn",
+        "email:vinan@mail.ustc.edu.cn",
+        "email:yuziyang@mail.ustc.edu.cn",
+        "email:quanyj@mail.ustc.edu.cn",
+        "email:stewall@mail.ustc.edu.cn",
+        "email:cxcustc@mail.ustc.edu.cn",
+        "email:france@mail.ustc.edu.cn",
+        "email:whnfff@mail.ustc.edu.cn",
+        "email:mcj99317@mail.ustc.edu.cn",
+        "email:fychenyn@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

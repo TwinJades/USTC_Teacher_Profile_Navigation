@@ -1,0 +1,46 @@
+{
+  "id": "t4012006eaf2e715b",
+  "name": "周熙人",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周熙人"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "机器学习",
+          "时间序列分析"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "zhou0612@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "周熙人 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/1115/c23239a532870/page.htm"
+        }
+      ],
+      "id": "s64b62e36a00451a1",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "704ddf35df3ea5aa95b69671a192a17d050bee732e8991bd7821f45cf4ea91f5",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/1115/c23239a532870/page.htm",
+        "email:zhou0612@ustc.edu.cn"
+      ]
+    }
+  ]
+}

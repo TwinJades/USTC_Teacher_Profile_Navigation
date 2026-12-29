@@ -1,0 +1,147 @@
+{
+  "id": "t3254b2496328038a",
+  "name": "李博峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "李博峰"
+        ],
+        "units": [
+          "中科大生医部",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:11627"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s486884a91526d2b8",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "86574348f130edbd89cfc41ae0a1ce9e0ec64fb3677e1b16cf790b9cab6d809d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/libofeng/zh_CN",
+        "faculty:11627"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李博峰"
+        ],
+        "units": [
+          "中科大生医部",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:11627"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda72a03baf88cb3c",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "10f68be382218912d444fa8d974a23598c6795ed14af49eb0284a291e442a060",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/libofeng/zh_CN",
+        "faculty:11627"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/index.htm",
+      "id": "sa2c358c99d6a5e1c",
+      "fetched_at": "2026-12-29T16:29:01.336Z",
+      "content_hash": "9ef1459bd47177d4f61ccb68553d09cb25a499a6252b435f3446c57eb6de4458",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李博峰"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "libf@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63606859"
+        ],
+        "offices": [
+          "科大中校区医学楼309"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 李博峰 研究员 博士生导师 硕士生导师 电子邮箱： 学历：博士研究生毕业 办公地点：科大中校区医学楼309 联系方式：电话：0551-63606859 Email:libf@ustc.edu.cn 学位：理学博士学位 毕业院校：中国科学技术大学 学科：生物学 访问量： 开通时间：.. 最后更新时间：.. 同专业博导 同专业硕导",
+          "学历：博士研究生毕业",
+          "学位：理学博士学位"
+        ],
+        "ids": [
+          "email:libf@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/zdylm/932859/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/zdylm/932860/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/libofeng/zh_CN/zdylm/932861/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3254b2496328038a",
+        "email:libf@ustc.edu.cn"
+      ]
+    }
+  ]
+}

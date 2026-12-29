@@ -1,0 +1,206 @@
+{
+  "id": "te64f979efeda2602",
+  "name": "丁卫平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "丁卫平",
+          "Weiping Ding"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5770"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf7e783a549a04479",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "d5e2fdcf44e5c9a7b3d5054b91cd22a4d6c3d4d8a17d35d52548a46e1df78eb8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingweiping/zh_CN",
+        "faculty:5770"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "丁卫平"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081002 信号与信息处理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0810信息与通信工程｜081002 信号与信息处理"
+        ],
+        "ids": [
+          "dslx:3656"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（丁卫平）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3656"
+        }
+      ],
+      "id": "s24df1aaa1314fa68",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "277c86933341444a33717fb015184ed9e4d917229f418a55f0d5b907f43aeb38",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3656"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "丁卫平"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081000 信息与通信工程"
+        ],
+        "directions": [
+          "1、医学人工智能",
+          "2、生物电子学"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081000 信息与通信工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:3656"
+        ]
+      },
+      "id": "s1c9b4d4442955ea3",
+      "fetched_at": "2026-12-29T16:10:56.949Z",
+      "content_hash": "6386426c2336606d4ed436b3fb1742de5e251e79ace00c4ee74be7aad02017df",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3656"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "丁卫平"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "类器官/器官芯片",
+          "生物传感器",
+          "纳米递药",
+          "智能医疗仪器"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "丁卫平 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2023/0911/c2615a611823/page.htm"
+        }
+      ],
+      "id": "sc942956bbeaab6e6",
+      "fetched_at": "2026-12-29T16:45:56.245Z",
+      "content_hash": "6b286ca9656eed84cb57883a3fea3e5e86224071c29ef5cc176d50ca728d9a09",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2023/0911/c2615a611823/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/index.htm",
+      "id": "sd98f7bf5146b3882",
+      "fetched_at": "2026-12-29T16:43:01.437Z",
+      "content_hash": "6bb57b8322fd248aa9889ebf74ab0cb15366535ec90b66dfc9f7b70b3ca63779",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁卫平",
+          "Weiping Ding"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/zhym/153616/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/jxzy/153617/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/skxx/153618/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/jxcg/153619/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/hjxx/153620/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dingweiping/zh_CN/zsxx/153621/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te64f979efeda2602"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "tca659ddc8f478693",
+  "name": "李琼",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "李琼"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1808"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f91f1ec9b615ead",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "317b7f21149df06f8bc90412679fb9e5d0eb9f3f7b7a6378007fe00b7a6f2ba8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liqiong/zh_CN",
+        "faculty:1808"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/index.htm",
+      "id": "sc62200fc37fd51c4",
+      "fetched_at": "2026-12-29T16:29:02.784Z",
+      "content_hash": "8c14c901e0960c28b7a53cc9a8fb8b5b15d7aaeca8aad0eda987565b4c5ea083",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李琼"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/zhym/26832/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/jxzy/26833/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/skxx/26834/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/jxcg/26835/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/hjxx/26836/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liqiong/zh_CN/zsxx/26837/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tca659ddc8f478693"
+      ]
+    }
+  ]
+}

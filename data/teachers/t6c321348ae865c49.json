@@ -1,0 +1,89 @@
+{
+  "id": "t6c321348ae865c49",
+  "name": "赵东锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "赵东锋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:7214"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaodongfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd906a649f1beb74d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "09cd2b4526c02cf3b0d55bff481e8a5fdb79b060d3bea80764821c75d5cb4ea8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaodongfeng/zh_CN",
+        "faculty:7214"
+      ]
+    },
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵东锋"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "赵东锋 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaodongfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2d727b41b1192c78",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "2d49a313f2b9cbe2062ae9419498a2584f2d3ee074c1e6899a8304b641b7fa10",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaodongfeng/zh_CN"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaodongfeng/zh_CN/index.htm",
+      "id": "s223936e91f55fca4",
+      "fetched_at": "2026-12-29T16:37:40.728Z",
+      "content_hash": "eceb998c8035ea6c5bb70cff15925994cdf798835a2fd5ab41f11c99d88440bd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵东锋"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6c321348ae865c49"
+      ]
+    }
+  ]
+}

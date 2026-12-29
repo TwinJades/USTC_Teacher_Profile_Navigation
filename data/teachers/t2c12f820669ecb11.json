@@ -1,0 +1,60 @@
+{
+  "id": "t2c12f820669ecb11",
+  "name": "张轩昂",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张轩昂"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "ids": [
+          "faculty:27309"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxuanang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s899caed8a997d293",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "52f7de4143c60d3f46f1da245cd711d60b0e98cbf0078b36255266e83e2f2b37",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxuanang/zh_CN",
+        "faculty:27309"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangxuanang/zh_CN/index.htm",
+      "id": "sd6c5666db6069888",
+      "fetched_at": "2026-12-29T16:34:48.064Z",
+      "content_hash": "fda6de835e6ced4bcf4deff96d16991e45fd3618b605a12cf575b719a14447a1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张轩昂"
+        ],
+        "education": [
+          "2015.9 - 2019.6 中国石油大学（华东） 过程装备与控制工程 学士 本科",
+          "2019.9 - 2025.1 天津大学 动力工程及工程热物理 博士 研究生(博士)毕业"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2c12f820669ecb11"
+      ]
+    }
+  ]
+}

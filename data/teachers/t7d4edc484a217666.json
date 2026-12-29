@@ -1,0 +1,95 @@
+{
+  "id": "t7d4edc484a217666",
+  "name": "戴黎明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "戴黎明"
+        ],
+        "units": [
+          "纳米技术与纳米仿生学院（科教融合学院）"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:30236"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/LimingDai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s431a4baaa41f6832",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "6ebdca5e598af44b6b8cacf8485fc6800f1350282c09bec21a45f4942262d3c4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/LimingDai/zh_CN",
+        "faculty:30236"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/LimingDai/zh_CN/index.htm",
+      "id": "sac5ce1a24b195bcb",
+      "fetched_at": "2026-12-29T16:29:00.378Z",
+      "content_hash": "69612c5c8392a959551d66c9ce3a44ae960099a26d74f1e17eee200982d0a192",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "戴黎明"
+        ],
+        "directions": [
+          "功能高分子，2. 碳纳米材料，3. 电催化与能源、环境催化，4. 纳米仿生与有机光电器件 曾获荣誉",
+          "美国俄亥俄州杰出科学家和工程师奖,2006-04-21",
+          "美国国际跨学科科学研究荣誉学会乔治诺兰科研奖,2006-04-20",
+          "美国凯斯西储大学杰出研究奖,2014-04-08",
+          "美国航空航天局亨利·J·E·里德奖,2018-05-18",
+          "澳大利亚国家研究委员会桂冠学者(ARC Laureate Fellow),2019-09-12",
+          "国际材料研究学会联合会IUMRS-Somiya奖等荣誉奖项,2019-05-29"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "education": [
+          "1986年12月~1990年6月， 澳大利亚国立大学 ，化学 ，博士",
+          "1979年9月~1983年7月， 浙江大学 ，化学工程与技术 ，本科 ，学士"
+        ],
+        "experience": [
+          "1990年6月~1992年6月， 英国剑桥大学 卡文迪什实验室 ，博士后",
+          "1992年6月~1992年10月， 美国伊利诺伊大学香槟分校 ，访问学者",
+          "1992年10月~2002年3月， 澳大利亚澳大利亚联邦科学与工业研究院 ，首席研究科学家",
+          "2002年3月~2004年8月， 美国阿克隆大学 ，副教授",
+          "2004年8月~2009年8月， 美国代顿大学 ，讲席教授",
+          "2009年8月~2019年11月， 美国凯斯西储大学 ，讲席教授",
+          "2019年11月~2026年4月， 澳大利亚新南威尔士大学 ，讲席教授"
+        ],
+        "honors": [
+          "连续10余年入选化学、材料双领域全球高被引科学家"
+        ],
+        "groups": [
+          "戴黎明院士团队",
+          "卡文迪什实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7d4edc484a217666"
+      ]
+    }
+  ]
+}

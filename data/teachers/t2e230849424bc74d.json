@@ -1,0 +1,79 @@
+{
+  "id": "t2e230849424bc74d",
+  "name": "李毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李毅"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1230"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s81576581c5b5ae44",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "cb1c942a750195bb2dd8e3c1c82cbe9b7b4820928494847d2345861eba05b2b3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyi/zh_CN",
+        "faculty:1230"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyi/zh_CN/index.htm",
+      "id": "s772e9efcd78b0453",
+      "fetched_at": "2026-12-29T16:40:38.665Z",
+      "content_hash": "1575b16d7432af2520a20ad1535f7baf64f4f1af46eaf95504448717eebc05fd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李毅"
+        ],
+        "directions": [
+          "太阳大气磁场重联中的动力学现象",
+          "等离子体的混合模拟和粒子模拟",
+          "太阳射电爆发的理论研究",
+          "Alfven波与粒子的相互作用",
+          "行星际空间等离子体物理，激波不连续面结构",
+          "等离子体中的新生离子pickup过程"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1986年获学士学位",
+          "1989年在中国科技大学获硕士学位",
+          "1992年在中国科学院等离子体物理研究所获博士学位",
+          "随后进入中国科技大学博士后流动站",
+          "1995年博士后出站"
+        ],
+        "experience": [
+          "1995年博士后出站，留校任教，评为副教授。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2e230849424bc74d"
+      ]
+    }
+  ]
+}

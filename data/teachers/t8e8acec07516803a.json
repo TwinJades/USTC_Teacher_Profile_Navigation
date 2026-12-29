@@ -1,0 +1,119 @@
+{
+  "id": "t8e8acec07516803a",
+  "name": "王熹徽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王熹徽"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6692"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1fa3d6f4c1f392ee",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "e236f569a6177b15bf37305b68688b846ef2572b1b3f985b6a89f3c612aab988",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxihui/zh_CN",
+        "faculty:6692"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/index.htm",
+      "id": "sf0b0bb155b94f3de",
+      "fetched_at": "2026-12-29T16:37:29.756Z",
+      "content_hash": "f562fa853d0e30844b6da03682a4cf572ae470e9f20af122840fefb665b6420e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王熹徽"
+        ],
+        "directions": [
+          "应急管理",
+          "供应链管理",
+          "运作管理"
+        ],
+        "titles": [
+          "中国科学技术大学管理学院教授",
+          "教授",
+          "博士生导师"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "2012.6-2014.5 中国科学技术大学管理学院 博士后研究员",
+          "2014.6-2018.6 中国科学技术大学管理学院 特任副研究员",
+          "2015.7-2016.7 欧洲工商管理学院（INSEAD） Research Scholar",
+          "2018.6-至今 中国科学技术大学管理学院 副教授"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "birth_year": 1982
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/zhym/183120/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/jxzy/183121/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/skxx/183122/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/jxcg/183123/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/hjxx/183124/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/zsxx/183125/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生要求",
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/zdylm/276385/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8e8acec07516803a"
+      ]
+    }
+  ]
+}

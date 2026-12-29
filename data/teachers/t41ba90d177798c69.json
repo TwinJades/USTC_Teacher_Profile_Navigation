@@ -1,0 +1,62 @@
+{
+  "id": "t41ba90d177798c69",
+  "name": "王诗谋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "王诗谋"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:21599"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshimou/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbda5dbaf7341e0a5",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "f56bbce441574a5fa89b6f9edc7d0a59c9cd2671465ee9ccba985dbebc08b715",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangshimou/zh_CN",
+        "faculty:21599"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangshimou/zh_CN/index.htm",
+      "id": "s944b63bc09f97506",
+      "fetched_at": "2026-12-29T16:29:03.074Z",
+      "content_hash": "6b7ed919c4d9a9fdccc8bd8a25e00d901dedeb0f17f2fbc73783f3d5416f1841",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王诗谋"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t41ba90d177798c69"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "t200efa2f0e1fbd1c",
+  "name": "司龙龙",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "司龙龙"
+        ],
+        "units": [
+          "生命科学学院"
+        ],
+        "disciplines": [
+          "086001 生物技术与工程"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜生命科学学院｜0860生物与医药(专业学位)｜086001 生物技术与工程"
+        ],
+        "ids": [
+          "dslx:6573516"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（司龙龙）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573516"
+        }
+      ],
+      "id": "s21e48060861effdb",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "7718bc30b2aeda7cc1c79b834803a298e9e2bb97389866509be0f76cf5164019",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573516"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "司龙龙"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "086000 生物与医药"
+        ],
+        "directions": [
+          "1、基于合成生物学的新型疫苗策略开发、人类器官（芯片）开发"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜910 生命科学与医学部｜086000 生物与医药｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573516"
+        ]
+      },
+      "id": "s43c23e09aed78d98",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "dfa84953abc6d4bd57dc112eb2fac31e8c3636e7dd7f6f53b46d04057d5a8cb6",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573516"
+      ]
+    }
+  ]
+}

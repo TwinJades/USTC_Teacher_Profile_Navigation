@@ -1,0 +1,136 @@
+{
+  "id": "tb8065f749b3d80fe",
+  "name": "徐晓飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "徐晓飞"
+        ],
+        "units": [
+          "心理学系(筹)",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5451"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbcafe406c92f3499",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "224269654bbca2e8bbf45b14ba8be58dd89f4137352b0ca58f7c739d80148eda",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaofei/zh_CN",
+        "faculty:5451"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐晓飞"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "心理学系（筹）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐晓飞 个人页面",
+          "url": "https://psy.ustc.edu.cn/2021/0909/c27895a522109/page.htm"
+        }
+      ],
+      "id": "s8db699c3e2816cd3",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "900c1c29972afe1bd0d6eae364b0432bc75df9913ad252c3e6f36900c0123360",
+      "collector": "colleges",
+      "anchors": [
+        "psy.ustc.edu.cn/2021/0909/c27895a522109/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/index.htm",
+      "id": "s2f80e2ecf4b10e52",
+      "fetched_at": "2026-12-29T16:38:07.153Z",
+      "content_hash": "434f88d51b1153996df8dd90927a19db10a16e9605a6198ae25a7c61eb956d10",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐晓飞"
+        ],
+        "directions": [
+          "身体自我：使用定量和定性研究方法来探索身体自我，如身体自我意识情绪、身体形象欣赏、身体自我概念等",
+          "健康心理：文化、社会环境、家庭教养方式等在健康心理中的交互作用机制",
+          "社会情绪能力：社会情绪学习能力内核、机制研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2005年西南师范大学（现西南大学）发展心理学专业毕业"
+        ],
+        "experience": [
+          "约克大学国家公派访问学者（2015.7-2016.7）",
+          "中国科学技术大学人文学院从事教学科研工作"
+        ],
+        "birth_year": 1980
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/zhym/143408/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/jxzy/143409/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/skxx/143410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/jxcg/143411/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/hjxx/143412/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaofei/zh_CN/zsxx/143413/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb8065f749b3d80fe"
+      ]
+    }
+  ]
+}

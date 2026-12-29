@@ -1,0 +1,35 @@
+{
+  "id": "te2a5bcf570ec98f5",
+  "name": "刘光哲",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘光哲"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "lgz406@ustc.edu.cn"
+        ]
+      },
+      "id": "s213ab246cc0bf8c3",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "a132f507f36ceafc72d6c26252dfc0ef3775f50fd859ca3a49a4715acdabf293",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:刘光哲:lgz406@ustc.edu.cn",
+        "email:lgz406@ustc.edu.cn"
+      ]
+    }
+  ]
+}

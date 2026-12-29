@@ -1,0 +1,160 @@
+{
+  "id": "te42db974062a11a0",
+  "name": "郑津津",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "郑津津",
+          "Zheng Jinjin"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7576"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s607e8022ff03c368",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "c6a8803f77f0466d0a687320236e87f9c96d89f1c99e7d7ef95defdb70927a7a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengjinjin/zh_CN",
+        "faculty:7576"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郑津津"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "计算机辅助微加工误差仿真",
+          "双光子加工辅助设计",
+          "基于图像的曲面重构"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郑津津 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0313/c19780a414485/page.htm"
+        }
+      ],
+      "id": "sca65fd8978374266",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "54d14d9f1dc65179a8151798f89247a82de04b89fe9357b4b99c82ad22e5f5dc",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0313/c19780a414485/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/index.htm",
+      "id": "sec602fa23246374c",
+      "fetched_at": "2026-12-29T16:43:13.976Z",
+      "content_hash": "895c3e9ed8e98ebab1df6cfdd8af0a1d0bcc5a696c15897ab13038d06fc736ac",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑津津",
+          "Zheng Jinjin"
+        ],
+        "directions": [
+          "深度学习、图像处理",
+          "计算机辅助微加工误差仿真",
+          "双光子加工辅助设计",
+          "细分曲面造型方法、理论",
+          "基于图像的曲面重构",
+          "基于散乱数据的曲面重构",
+          "太阳光帆仿真理论",
+          "基于多边形曲面的曲面造型与纹理映射"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "experience": [
+          "现任职于中国科大精密机械与仪器系。"
+        ],
+        "honors": [
+          "英国Bournemouth大学计算机动画中心做Research Fellow"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/zhym/211408/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/jxzy/211409/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/skxx/211410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/jxcg/211411/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/hjxx/211412/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengjinjin/zh_CN/zsxx/211413/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~jjzheng"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te42db974062a11a0"
+      ]
+    }
+  ]
+}

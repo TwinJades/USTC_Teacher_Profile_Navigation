@@ -1,0 +1,40 @@
+{
+  "id": "t856192b048557e0c",
+  "name": "沈超",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "沈超"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "sc26@ustc.edu.cn"
+        ],
+        "offices": [
+          "1302"
+        ]
+      },
+      "id": "s4ce6ef92e4be8048",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "3705e35d13b80839ab295e3bcc4e577aca7012cfd511fb9a93c605d501945d7e",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:沈超:sc26@ustc.edu.cn",
+        "email:sc26@ustc.edu.cn"
+      ]
+    }
+  ]
+}

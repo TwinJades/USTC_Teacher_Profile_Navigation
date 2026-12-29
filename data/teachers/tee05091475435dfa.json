@@ -1,0 +1,58 @@
+{
+  "id": "tee05091475435dfa",
+  "name": "李远杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "李远杰"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1120"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyuanjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc6cf49f3228175d5",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "bcc5abcab4878943a0cded704c7cacb1837f7b3a36d2579b92186b221d90f023",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyuanjie/zh_CN",
+        "faculty:1120"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyuanjie/zh_CN/index.htm",
+      "id": "s46c76a6382845612",
+      "fetched_at": "2026-12-29T16:29:01.809Z",
+      "content_hash": "ebd96956e5b31a8b619ab85e0a0fa7897df36862c60fc6095f3ab3323da24bcb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李远杰"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tee05091475435dfa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "t50af8dea120a0f04",
+  "name": "查勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "查勇"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3407"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfd99b99bd33ef500",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "e1de205f6ada10478bbafb24ac65aea5e60d35975c95f4350c603ca7b8329820",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chayong/zh_CN",
+        "faculty:3407"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5300&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：管理科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "查勇"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3407"
+        ],
+        "disciplines": [
+          "管理科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s86332d5dec541398",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "b0ef9b43923e3b688237768ec82454aae7c6918ed2f86b4c39122589911ee300",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chayong/zh_CN",
+        "faculty:3407"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/index.htm",
+      "id": "sdb4681410585ac92",
+      "fetched_at": "2026-12-29T16:43:25.822Z",
+      "content_hash": "7d68fdb3604754755feac7561b11899f556120b129677a6ff0bdd7f5d0c2c0f2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "查勇"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "1994.9-1999.7 中国科学技术大学15系本科，获理学、工学双学士",
+          "2000.9-2003.7 中国科学技术大学管理学院硕士，获管理学硕士学位",
+          "2005.9-2008.7 中国科学技术大学管理学院博士，获管理学博士学位"
+        ],
+        "experience": [
+          "1999.7 -- 2004.3 中国科学技术大学 招生办公室"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 同专业博导 同专业硕导 查勇 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/chayong/zh_CN/index.htm 教授 博士生导师 硕士生导师 主要任职：管理科学与工程学会工业工程与管理分会委员 电子邮箱： 职务：研究生部主任 学历：博士研究生毕业 联系方式：86-551-63606573 学位：博士 毕业院校：中国科学技术大学 学科： 管理科学与工程",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/zdylm/994110/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/zdylm/994111/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chayong/zh_CN/zdylm/994112/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t50af8dea120a0f04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "t4fccded56019a976",
+  "name": "张红欣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "张红欣"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8163"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b96f285f52cfaff",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "fc51831fc91a9311dbb3bcb10e49a9d375a0453dcf16effc76ff4e3163578287",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hzhang/zh_CN",
+        "faculty:8163"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张红欣"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:6337"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张红欣）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6337"
+        }
+      ],
+      "id": "sb532e5753d712889",
+      "fetched_at": "2026-12-29T16:10:56.912Z",
+      "content_hash": "2523c725b267619ba830b74ce75917c109fadbeeadc84e153792b07d2751cfd0",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6337"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张红欣"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070400 天文学"
+        ],
+        "directions": [
+          "1、星系形成和演化",
+          "2、星系中的恒星形成"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070400 天文学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6337"
+        ]
+      },
+      "id": "s28873a0d531ea3e1",
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "content_hash": "513f7ad0d7630c8efc14fa144d54cc7e8ad362fcfc78b5f50d81712f13e07c10",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6337"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张红欣"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张红欣 个人页面",
+          "url": "https://astro.ustc.edu.cn/2018/0425/c17947a259662/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "张红欣 个人页面",
+          "url": "https://astro.ustc.edu.cn/2018/0425/c14965a259662/page.htm"
+        }
+      ],
+      "id": "se85556bb32399dd1",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "b0390d2e92a219950fbc804249fe6bba74685ee938564304f8b0299525de0b2d",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2018/0425/c17947a259662/page.htm",
+        "astro.ustc.edu.cn/2018/0425/c14965a259662/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/index.htm",
+      "id": "s95e6f3b8f3b11968",
+      "fetched_at": "2026-12-29T16:42:47.317Z",
+      "content_hash": "7f2bdbec58ba21334d4424f1cd854fbec43bd9ad1211662a4930d0624f49fd15",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张红欣"
+        ],
+        "directions": [
+          "各种形态的近邻矮星系的形成与演化的多波段观测研究",
+          "尤其在低面亮度矮星系星系盘的演化以及极致密矮星系的起源等方面取得了具有一定显示度的成果"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "中国科学院紫金山天文台"
+        ],
+        "experience": [
+          "2009.8-2012.7 2009-2012年在美国罗威尔(Lowell)天文台获奖学金资助(Pre-doc Fellowship)跟随Deidre Hunter教授开展博士论文工作",
+          "2012.10-2018.2 在北京大学和智利天主教大学从事博士后研究工作",
+          "2018.3-至今 2018年3月入职中国科学技术大学天文学系"
+        ],
+        "honors": [
+          "国家优秀青年基金获得者"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/zhym/230192/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/jxzy/230193/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/skxx/230194/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/jxcg/230195/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/hjxx/230196/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hzhang/zh_CN/zsxx/230197/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~hzhang18/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4fccded56019a976"
+      ]
+    }
+  ]
+}

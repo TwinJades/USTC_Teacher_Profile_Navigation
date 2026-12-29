@@ -1,0 +1,76 @@
+{
+  "id": "t0f35169631a83914",
+  "name": "周敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "周敏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:11672"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoumin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f6c2f37d68893ba",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "ccd796b0206f443253e267dd4d4f1c9eec83a37b82a9231156a66c189aa734af",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoumin1/zh_CN",
+        "faculty:11672"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoumin1/zh_CN/index.htm",
+      "id": "s055963809b2f09e5",
+      "fetched_at": "2026-12-29T16:29:02.142Z",
+      "content_hash": "089c7e073ae1483fe61c97afa87ba84cb4d1a0d5b9cb13a071a901d746af15b3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周敏"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 周敏 的个人主页 http://faculty.ustc.edu.cn/zhoumin1/zh_CN/index.htm 电子邮箱：",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhoumin1/zh_CN/zdylm/853281/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoumin1/zh_CN/zdylm/853282/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoumin1/zh_CN/zdylm/853283/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0f35169631a83914"
+      ]
+    }
+  ]
+}

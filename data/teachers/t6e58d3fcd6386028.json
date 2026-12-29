@@ -1,0 +1,97 @@
+{
+  "id": "t6e58d3fcd6386028",
+  "name": "张伟平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "张伟平"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2495"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s567d1febf7bee8ee",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "72b170bc517153b977be64aafb2ccc2babd23c9ee3b81ac76a27f260bdc8dd12",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangweiping/zh_CN",
+        "faculty:2495"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/index.htm",
+      "id": "s735f63af504ed517",
+      "fetched_at": "2026-12-29T16:39:52.031Z",
+      "content_hash": "b45859a331164f23e274a96f6bfe7b21e43df7b28c18586b5aada6280f3169c0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张伟平"
+        ],
+        "directions": [
+          "纵向数据分析",
+          "贝叶斯统计",
+          "统计学习理论",
+          "风险度量中的统计方法"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/zhym/48816/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/jxzy/48817/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/skxx/48818/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/jxcg/48819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/hjxx/48820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangweiping/zh_CN/zsxx/48821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6e58d3fcd6386028"
+      ]
+    }
+  ]
+}

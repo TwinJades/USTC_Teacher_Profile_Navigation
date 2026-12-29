@@ -1,0 +1,58 @@
+{
+  "id": "t4d613ee057ff4695",
+  "name": "魏凌波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "魏凌波"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8178"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weilingbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s26ea06aee3059cc5",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "3b60cf9eb608e21852efb147d1518e5117ec8b2201f307fcf70182604d0e8537",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weilingbo/zh_CN",
+        "faculty:8178"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weilingbo/zh_CN/index.htm",
+      "id": "s412608204ae30071",
+      "fetched_at": "2026-12-29T16:42:53.445Z",
+      "content_hash": "897e8b978e1f7c258dda95a53648695ea46f6dbabaddad322aaa11b54aaf5424",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "魏凌波"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4d613ee057ff4695"
+      ]
+    }
+  ]
+}

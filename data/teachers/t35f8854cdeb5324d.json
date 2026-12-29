@@ -1,0 +1,104 @@
+{
+  "id": "t35f8854cdeb5324d",
+  "name": "白有辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "白有辉"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27998"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/baiyouhui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5d16503235e1dd56",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5a064b0e57e694ecb254a3ed5437c4a9a0c6113cc55d7f1aa357605f9b0bed3b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/baiyouhui/zh_CN",
+        "faculty:27998"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "白有辉"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "大模型分布式并行计算",
+          "算法系统co-design",
+          "AI systems"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "youhuibai@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "白有辉 个人页面",
+          "url": "https://cs.ustc.edu.cn/2025/1125/c23240a711382/page.htm"
+        }
+      ],
+      "id": "s8af7886ca399a5d9",
+      "fetched_at": "2026-12-29T16:45:55.715Z",
+      "content_hash": "47b240c65a3639d776bbcd3e25eb7fccce28c01e1a45b9dcc9425aba7b55c962",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2025/1125/c23240a711382/page.htm",
+        "email:youhuibai@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/baiyouhui/zh_CN/index.htm",
+      "id": "sc7659d70515d605b",
+      "fetched_at": "2026-12-29T16:29:02.243Z",
+      "content_hash": "4a7908d891951024b98ec028b84d9e465701f27e53c3c8a06a3a816342612ab6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "白有辉"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t35f8854cdeb5324d"
+      ]
+    }
+  ]
+}

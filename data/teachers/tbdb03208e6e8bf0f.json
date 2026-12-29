@@ -1,0 +1,43 @@
+{
+  "id": "tbdb03208e6e8bf0f",
+  "name": "何向南",
+  "sources": [
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "何向南"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信息检索与数据挖掘",
+          "因果推理与机器学习",
+          "多媒体信息处理"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "何向南 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2019/0402/c2648a377500/page.htm"
+        }
+      ],
+      "id": "s271d82ba90f92f9c",
+      "fetched_at": "2026-12-29T16:45:55.475Z",
+      "content_hash": "0be0e17e63132d9d236d132d28f660ac4b81a33520579c10fcbe83aa2b23a18d",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2019/0402/c2648a377500/page.htm"
+      ]
+    }
+  ]
+}

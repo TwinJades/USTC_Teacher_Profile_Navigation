@@ -1,0 +1,117 @@
+{
+  "id": "t29d15c60ba41aad0",
+  "name": "顾永刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "顾永刚"
+        ],
+        "units": [
+          "工程科学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6605"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guyonggang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sab2a56f891adc2ed",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "3602230a4fb3b1b6652794fbcfad5e4d423048855bdb90f7aaac5e9b56353621",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guyonggang/zh_CN",
+        "faculty:6605"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "顾永刚"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "顾永刚 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0308/c19781a414205/page.htm"
+        }
+      ],
+      "id": "sc123f2f1c41a86f3",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "92d047685fa031763c390f05168e71e69b69def230c000e8edcc53fdd8f2ce4a",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0308/c19781a414205/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guyonggang/zh_CN/index.htm",
+      "id": "s43037a02847dd723",
+      "fetched_at": "2026-12-29T16:29:00.977Z",
+      "content_hash": "e0e0215a11bdb0339edbcc2d3cf9555d5fa63d099f37b903266192835b2ba15f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "顾永刚"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/guyonggang/zh_CN/zdylm/1042151/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guyonggang/zh_CN/zdylm/1042152/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guyonggang/zh_CN/zdylm/1042153/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t29d15c60ba41aad0"
+      ]
+    }
+  ]
+}

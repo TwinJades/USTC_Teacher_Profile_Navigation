@@ -1,0 +1,75 @@
+{
+  "id": "t49770b25f9a1f159",
+  "name": "丁伯江",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "丁伯江"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20950"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingbojiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s55d02237ca8bf8dd",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "baacaf1cef11db8c3b3248d8822baf71b12712c863a7a8ea74cc3955106cb481",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingbojiang/zh_CN",
+        "faculty:20950"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingbojiang/zh_CN/index.htm",
+      "id": "s3c12c5fe7e571a20",
+      "fetched_at": "2026-12-29T16:34:42.588Z",
+      "content_hash": "ce48db73f2d3d8f2113765c3bdecfd4e9cd095d636d4f033b58f2885d441a9a1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁伯江"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/dingbojiang/zh_CN/zdylm/807158/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dingbojiang/zh_CN/zdylm/807159/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dingbojiang/zh_CN/zdylm/807160/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t49770b25f9a1f159"
+      ]
+    }
+  ]
+}

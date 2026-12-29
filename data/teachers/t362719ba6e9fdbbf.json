@@ -1,0 +1,140 @@
+{
+  "id": "t362719ba6e9fdbbf",
+  "name": "范天龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "范天龙"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:24573"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/FANTIANLONG/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda9ff10ddab03d1f",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a0da615a39c03b593bc6b65caff6a638cddaefde92eae9efdf53264082d75a47",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/FANTIANLONG/zh_CN",
+        "faculty:24573"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "范天龙"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "范天龙 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2023/0925/c25039a613291/page.htm"
+        }
+      ],
+      "id": "s3a4b50326373e7fb",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "f05fe5e5f75a2bda9279e7b4d9ed0eab1041398e5de3d8e8100aabe9aa0280a9",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2023/0925/c25039a613291/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/FANTIANLONG/zh_CN/index.htm",
+      "id": "s15d4e0f915796ad8",
+      "fetched_at": "2026-12-29T16:28:59.604Z",
+      "content_hash": "76d0a819c513270f1bc9e88bafeac6f76646308f02132d60e7e13f2b4ed4c596",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "范天龙"
+        ],
+        "directions": [
+          "主要从事网络社会空间安全",
+          "复杂系统与复杂网络等相关研究。具体包括网络信息挖掘",
+          "社交网络分析",
+          "网络谱分析",
+          "传播等动力学建模",
+          "重要结构识别",
+          "复杂网络应用及其与深度学习算法的交叉研究。"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区（复兴路100号）"
+        ],
+        "education": [
+          "主持国家自然科学基金青年基金C类、中国博士后科学基金面上项目",
+          "入选2024年度国家资助博士后研究人员计划"
+        ],
+        "honors": [
+          "入选2024年度国家资助博士后研究人员计划"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 范天龙 特任副研究员 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 办公地点：中国科学技术大学高新校区（复兴路100号） 学位：博士 主要任职：Special Associate Researcher 毕业院校：University of Fribourg 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/FANTIANLONG/zh_CN/zdylm/1024994/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/FANTIANLONG/zh_CN/zdylm/1024995/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/FANTIANLONG/zh_CN/zdylm/1024996/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t362719ba6e9fdbbf"
+      ]
+    }
+  ]
+}

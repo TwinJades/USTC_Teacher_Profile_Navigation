@@ -1,0 +1,118 @@
+{
+  "id": "t78fce93ea955cb76",
+  "name": "袁平波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "袁平波"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7047"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuanpingbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0d22fba6ec35d850",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "7a5a216b9844144113315b17476d5c657b52c51447054fdbddca4cdb5651ad6c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuanpingbo/zh_CN",
+        "faculty:7047"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2593/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 讲师及其他",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "袁平波"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信息安全"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "袁平波 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2593a190456/page.htm"
+        }
+      ],
+      "id": "sb0911466bb0032ae",
+      "fetched_at": "2026-12-29T16:45:56.757Z",
+      "content_hash": "73ceab54868691e1fc2a816996b2f1f6e6656c5e7427e6c117aeca92d85c3d9a",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2593a190456/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuanpingbo/zh_CN/index.htm",
+      "id": "s963bced686ecb43a",
+      "fetched_at": "2026-12-29T16:29:02.507Z",
+      "content_hash": "f63a52f6fcf2db78f64adbd0d19c2ee5e3b30917497a11e15b002d90dfe01cf6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "袁平波"
+        ],
+        "emails": [
+          "ypb@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 袁平波 电子邮箱： 联系方式：ypb@ustc.edu.cn 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ],
+        "ids": [
+          "email:ypb@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yuanpingbo/zh_CN/zdylm/962973/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuanpingbo/zh_CN/zdylm/962974/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuanpingbo/zh_CN/zdylm/962975/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t78fce93ea955cb76",
+        "email:ypb@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "t14bd84a794e78f4c",
+  "name": "杨国民",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "杨国民"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:3914"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangguomin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s05ff7e120fd197b8",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "64dd8785fd91a0aae2851ba8069340182040772c2540aa3cf4c4b10058f7bda2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangguomin/zh_CN",
+        "faculty:3914"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangguomin/zh_CN/index.htm",
+      "id": "s997b86d8ee93c295",
+      "fetched_at": "2026-12-29T16:29:03.236Z",
+      "content_hash": "6db93739f5c62c1a4d2ca7ba7b2b49a16f7e2ba02cbead1c666fd7001f5e6509",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨国民"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t14bd84a794e78f4c"
+      ]
+    }
+  ]
+}

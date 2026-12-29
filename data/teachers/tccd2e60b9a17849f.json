@@ -1,0 +1,214 @@
+{
+  "id": "tccd2e60b9a17849f",
+  "name": "林箐",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "林箐"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8262"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/linqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8613bc6f483e6fc3",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "3b0b343c2c6e133ab817af308ea4adee449fe3e3dbf858bef85162942941784f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/linqing/zh_CN",
+        "faculty:8262"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "林箐"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070202 粒子物理与原子核物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070202 粒子物理与原子核物理"
+        ],
+        "ids": [
+          "dslx:101412"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（林箐）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=101412"
+        }
+      ],
+      "id": "sddf2683d3366f9e7",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "15a79f52d900e556a9de989c104c1b9fd3d2906b4051f9e39fcf94e58be679e9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101412"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "林箐"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、暗物质中微子研究",
+          "2、深空磁单极子/轴子探测"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:101412"
+        ]
+      },
+      "id": "s65bf507e44e45b67",
+      "fetched_at": "2026-12-29T16:10:56.960Z",
+      "content_hash": "fc5313e16d53c1bd4667df9bc94b7aa62c1bc4e4a00ca683154d380369e2a1a5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101412"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "林箐"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "粒子物理与原子核物理"
+        ],
+        "directions": [
+          "深空深地粒子物理实验",
+          "粒子探测技术及应用"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "qinglin@ustc.edu.cn"
+        ],
+        "offices": [
+          "物质楼A楼905-2"
+        ],
+        "recruitment": [
+          "2027年招生：2人"
+        ]
+      },
+      "id": "s691eb49435595850",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "a48f0485c878f8357e7daa5bcbad67bf377d293292494a46670070599471690b",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:林箐:qinglin@ustc.edu.cn",
+        "email:qinglin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/linqing/zh_CN/index.htm",
+      "id": "sb674707e2f98db48",
+      "fetched_at": "2026-12-29T16:29:02.875Z",
+      "content_hash": "e4fb7a9d47d41493a459c0e0220cbe23b31282db673601879b1e6f1353c747aa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "林箐"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "暗物质直接探测",
+          "中微子探测",
+          "粒子物理中基于机器学习的分析方法",
+          "高灵敏探测器研发。"
+        ],
+        "education": [
+          "2006.09 - 2010.07 上海交通大学物理系 学士",
+          "2010.09 - 2015.07 上海交通大学物理系 博士",
+          "2015.07 - 2019.07 美国哥伦比亚大学物理系 博士后研究员 (Postdoctoral Scientist)",
+          "2019.10 - 2020.07 斯坦福线性加速器国家实验室 (SLAC) 副研究员 (Research Associate)",
+          "2020.08 - 至今 中国科学技术大学 特任研究员"
+        ],
+        "recruitment": [
+          "更多"
+        ],
+        "groups": [
+          "斯坦福线性加速器国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/linqing/zh_CN/zdylm/998438/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/linqing/zh_CN/zdylm/998439/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/linqing/zh_CN/zdylm/998440/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tccd2e60b9a17849f"
+      ]
+    }
+  ]
+}

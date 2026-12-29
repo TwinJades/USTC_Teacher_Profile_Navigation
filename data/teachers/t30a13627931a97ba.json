@@ -1,0 +1,76 @@
+{
+  "id": "t30a13627931a97ba",
+  "name": "田兴友",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "田兴友"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21284"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianxingyou/zh_CN/index.htm"
+        }
+      ],
+      "id": "sde0411886ffdeb71",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c4f7e17e3771aa04e70590581d414ab95eeead5164d3a41a38fd12405ec38e3a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianxingyou/zh_CN",
+        "faculty:21284"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianxingyou/zh_CN/index.htm",
+      "id": "s4e372ed17c65535f",
+      "fetched_at": "2026-12-29T16:29:03.251Z",
+      "content_hash": "16c6c7cc2b951e898c9613bd826982ec7a7bfcd0543def402264e7a65b758f94",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田兴友"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 田兴友 的个人主页 http://faculty.ustc.edu.cn/tianxingyou/zh_CN/index.htm",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/tianxingyou/zh_CN/zdylm/807178/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tianxingyou/zh_CN/zdylm/807179/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tianxingyou/zh_CN/zdylm/807180/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t30a13627931a97ba"
+      ]
+    }
+  ]
+}

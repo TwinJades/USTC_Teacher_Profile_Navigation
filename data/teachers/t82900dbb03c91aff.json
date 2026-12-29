@@ -1,0 +1,40 @@
+{
+  "id": "t82900dbb03c91aff",
+  "name": "余玉童",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "余玉童"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yyt@ustc.edu.cn"
+        ],
+        "offices": [
+          "1422"
+        ]
+      },
+      "id": "s5c484804ee4dd3ec",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "8e5e63bf9207540e037ee0037f777f6ba3d2259b8ae230d59e2c1276c9762197",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:余玉童:yyt@ustc.edu.cn",
+        "email:yyt@ustc.edu.cn"
+      ]
+    }
+  ]
+}

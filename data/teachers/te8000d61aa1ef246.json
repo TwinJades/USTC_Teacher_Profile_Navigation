@@ -1,0 +1,65 @@
+{
+  "id": "te8000d61aa1ef246",
+  "name": "祝玉泉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "祝玉泉"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "ids": [
+          "faculty:1124"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyuquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s43d828642f7bdae1",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "71fe2ce4858602b92447877dad092235f9bed7e8b0e4ee491509ba38a0b74b4f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyuquan/zh_CN",
+        "faculty:1124"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuyuquan/zh_CN/index.htm",
+      "id": "s77e526a3aa4bdc41",
+      "fetched_at": "2026-12-29T16:40:34.517Z",
+      "content_hash": "f7bb0bb771450ed27d9de7335ffd4985bcb3249df9d412b7e8e59bfd3996ddb9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "祝玉泉"
+        ],
+        "recruitment": [
+          "当前位置： 中文主页 >> 共0条 0/0 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuyuquan/zh_CN/zsxx/4949/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te8000d61aa1ef246"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "te742ebaf3bed9c15",
+  "name": "王进",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "王进"
+        ],
+        "units": [
+          "修缮服务中心"
+        ],
+        "ids": [
+          "faculty:5294"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7a267e01d74c89d8",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "8fbd80339878112a4eb85f9827770a66497c40bf3427f40038005d68ffca47af",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjin12/zh_CN",
+        "faculty:5294"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/index.htm",
+      "id": "s46cd58cbc1134198",
+      "fetched_at": "2026-12-29T16:29:01.595Z",
+      "content_hash": "cd02e43f8e8c53f8e7540026a178262dd11fd8b2a11a4e8f2456e86bedfa1e48",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王进"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/zhym/138384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/jxzy/138385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/skxx/138386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/jxcg/138387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/hjxx/138388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangjin12/zh_CN/zsxx/138389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te742ebaf3bed9c15"
+      ]
+    }
+  ]
+}

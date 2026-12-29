@@ -1,0 +1,132 @@
+{
+  "id": "t11e2a4cfa6be3a32",
+  "name": "王健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王健"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:3960"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjian1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s10217ecb0d580c1f",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "e6caef8fd312af0a8a3a521bcfdf49e285a71edae6d1651bd53d215c7772e5f2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjian1/zh_CN",
+        "faculty:3960"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王健"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:3960"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjian1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sefb49e50618c05cb",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "c84f53a9f3b11f44a2a2afc72f4120bf04910fe3c041968c958e95183901151f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjian1/zh_CN",
+        "faculty:3960"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjian1/zh_CN/index.htm",
+      "id": "s543e8483c161989d",
+      "fetched_at": "2026-12-29T16:28:59.718Z",
+      "content_hash": "f589dae68ea89cde58ee59a117eb11b17d18ce819c7db58956fe761bb2cc8cd1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王健"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "量子光学与量子信息"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "emails": [
+          "jwang28@ustc.edu.cn"
+        ],
+        "offices": [
+          "Room 315，CAS key laboratory of quantum information, USTC，HeFei，230026，China"
+        ],
+        "education": [
+          "2012——2017 中国科学技术大学 > 博士 > 博士研究生毕业",
+          "2008——2012 武汉理工大学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2026-至今 中国科学技术大学 > 副研究员",
+          "2020-2026 中国科学技术大学 > 特任副研究员",
+          "2017-2020 中国科学技术大学 > 博士后研究员"
+        ],
+        "groups": [
+          "原子腔QED",
+          "合肥国家实验室"
+        ],
+        "ids": [
+          "email:jwang28@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t11e2a4cfa6be3a32",
+        "email:jwang28@ustc.edu.cn"
+      ]
+    }
+  ]
+}

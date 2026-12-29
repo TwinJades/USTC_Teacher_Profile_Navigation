@@ -1,0 +1,127 @@
+{
+  "id": "t873333ba34f0313c",
+  "name": "王艳明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "王艳明"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:19731"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/WangYanming/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfe6ada53a98d9b3e",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "2ca0fee257dfa37e2e6c50180a1417b13134f61a0edad8eab03aef3b91b6c740",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/WangYanming/zh_CN",
+        "faculty:19731"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list4.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王艳明"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "神经调控",
+          "神经影像",
+          "深度学习"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王艳明 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690196/page.htm"
+        }
+      ],
+      "id": "s3901cfa5149e4dd1",
+      "fetched_at": "2026-12-29T16:45:56.328Z",
+      "content_hash": "f8537a47a48d9e6f4dd3d739a9ccb75f55f4b62ba2b5f3bcbc3649d109e6fd57",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2025/0704/c2615a690196/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/WangYanming/zh_CN/index.htm",
+      "id": "s9b650cd1460212a9",
+      "fetched_at": "2026-12-29T16:29:01.649Z",
+      "content_hash": "5368acdedb64f447bf887cad43bed566213b8aab8be3dbfcba4afde027474ccf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王艳明"
+        ],
+        "directions": [
+          "神经调控",
+          "神经影像",
+          "深度学习"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王艳明 特任副研究员 硕士生导师 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/WangYanming/zh_CN/zdylm/922949/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/WangYanming/zh_CN/zdylm/922950/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/WangYanming/zh_CN/zdylm/922951/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t873333ba34f0313c"
+      ]
+    }
+  ]
+}

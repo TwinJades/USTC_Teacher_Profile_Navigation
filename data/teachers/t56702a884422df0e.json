@@ -1,0 +1,114 @@
+{
+  "id": "t56702a884422df0e",
+  "name": "郑文曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "郑文曦"
+        ],
+        "units": [
+          "现代教育技术中心",
+          "教务处"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4621"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengwenxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5500d0d74d37f69e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "94898187e829efc5ebb9d318efcaf46b32e0d69f95b6faaa15d88c7b22ee774b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengwenxi/zh_CN",
+        "faculty:4621"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5129&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：软件工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郑文曦"
+        ],
+        "units": [
+          "现代教育技术中心",
+          "教务处"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4621"
+        ],
+        "disciplines": [
+          "软件工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengwenxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s75cdfd288eb258cd",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "77682f0dab4a5e824998e3d7a8165e8a21845298e7c77012cde9ba21b64c2a17",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengwenxi/zh_CN",
+        "faculty:4621"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengwenxi/zh_CN/index.htm",
+      "id": "s71e1e578409b5dd5",
+      "fetched_at": "2026-12-29T16:29:00.770Z",
+      "content_hash": "d9c61e66dbed0a5df822bc499b89b926458e11e5dfd58c99c469338da36fb10d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑文曦"
+        ],
+        "directions": [
+          "教育软件工程",
+          "数据科学"
+        ],
+        "experience": [
+          "2012.3 -- 至今 中国科学技术大学 教务处"
+        ],
+        "honors": [
+          "并多次获得安徽省教学成果奖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengwenxi/zh_CN/zdylm/1000165/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t56702a884422df0e"
+      ]
+    }
+  ]
+}

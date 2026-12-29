@@ -1,0 +1,128 @@
+{
+  "id": "t5f5c877eb5a45ce1",
+  "name": "邵利民",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "邵利民"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5829"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shaolimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s57eb415fd531b9f3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "65645f57e09779dbbf74dae1ac6dd64393c667e01e12496f948b08cdcf6b63b3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shaolimin/zh_CN",
+        "faculty:5829"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邵利民"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "分析化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "lshao@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603430"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "邵利民 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1029/c2473a17175/page.htm"
+        }
+      ],
+      "id": "s2d752c19bb26b21f",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "770858135657cc139bfb058dad17ca1d41fdcc72c5986c47bd2a23c3e7edb94f",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1029/c2473a17175/page.htm",
+        "email:lshao@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shaolimin/zh_CN/index.htm",
+      "id": "sad7a6c18c82073c4",
+      "fetched_at": "2026-12-29T16:38:15.786Z",
+      "content_hash": "54db72ab1ba4286a52db2d40aab959d5e991bf7e42a426d3861abfa4bae40aef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邵利民"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "化学计量学方法的研究和应用",
+          "红外光谱分析",
+          "大气红外监测"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1995年7月，中国科学技术大学应用化学系，获分析化学学士学位",
+          "1999年7月，中国科学技术大学化学系，获分析化学硕士学位",
+          "2003年7月，中国科学技术大学化学系，获分析化学博士学位"
+        ],
+        "experience": [
+          "1995年7月至今，中国科学技术大学化学系，讲师，副教授",
+          "2004年6月-2006年6月，美国 Idaho 大学化学系，博士后研究人员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~lshao"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5f5c877eb5a45ce1"
+      ]
+    }
+  ]
+}

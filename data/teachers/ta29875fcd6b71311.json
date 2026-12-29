@@ -1,0 +1,149 @@
+{
+  "id": "ta29875fcd6b71311",
+  "name": "童伟华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "童伟华"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9272"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd7092446b08db2ec",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "796086176e41e90769047d96a787f0fed8efcf7a4ee85fe748b560aadc389d2f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tongwh/zh_CN",
+        "faculty:9272"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "童伟华"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "tongwh@ustc.edu.cn"
+        ],
+        "offices": [
+          "1205"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "童伟华 教师主页",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/index.htm"
+        }
+      ],
+      "id": "s547ec1f15622dad3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "0cf76d2e73b7a3f75c7717378c6a3e2eceff221139338fd04abb548b46044672",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/tongwh/zh_CN",
+        "email:tongwh@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/index.htm",
+      "id": "s61e4017d93146153",
+      "fetched_at": "2026-12-29T16:35:54.318Z",
+      "content_hash": "a5742812598122336417f69ced326760d87e1204405191d93e4fc3e54534a612",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "童伟华"
+        ],
+        "directions": [
+          "计算机辅助几何设计",
+          "计算机图形学"
+        ],
+        "education": [
+          "于1999年获理学学士学位",
+          "随后被免试推荐攻读博士学位",
+          "2004年毕业获理学博士学位"
+        ],
+        "experience": [
+          "毕业后，留校参加工作至今，期间分别赴韩国首尔国立大学、新加坡南洋理工大学做博士后，美国纽约大学库朗数学科学研究所访问学者。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/zhym/1000066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/jxzy/1000072/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/jxcg/1000079/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/hjxx/1000068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/zsxx/1000070/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~tongwh/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta29875fcd6b71311"
+      ]
+    }
+  ]
+}

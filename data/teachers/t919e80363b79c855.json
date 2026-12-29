@@ -1,0 +1,62 @@
+{
+  "id": "t919e80363b79c855",
+  "name": "张敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "张敏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:7261"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9cbeef720134a9fd",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b09bf21932902cb7de8eca711a90877cc18319d7a6376e0578b1ef2641d81504",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmin1/zh_CN",
+        "faculty:7261"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangmin1/zh_CN/index.htm",
+      "id": "sb9135a29edb76201",
+      "fetched_at": "2026-12-29T16:35:37.996Z",
+      "content_hash": "0026c261dab6fb98ab64665e1d34d43a58f58c5d9e34f431f0562ce55a72278e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张敏"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t919e80363b79c855"
+      ]
+    }
+  ]
+}

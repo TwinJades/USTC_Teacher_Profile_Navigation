@@ -1,0 +1,80 @@
+{
+  "id": "t651c8e4f58b9573c",
+  "name": "菲利普",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "菲利普"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:25714"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/feilipu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfe140eb768bdd5c5",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c92fa94e836302ef80a9e88fdb1cc12ae4eb3d4fd5dc41b6f10141ed09159f4d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/feilipu/zh_CN",
+        "faculty:25714"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/feilipu/zh_CN/index.htm",
+      "id": "s751969817d9ceb5d",
+      "fetched_at": "2026-12-29T16:35:01.316Z",
+      "content_hash": "6072bbaf78c7bd7134e9855878edd4d4ca43de07bcd15b8c883b21e41ba389fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "菲利普"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 菲利普 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/feilipu/zh_CN/index.htm 教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/feilipu/zh_CN/zdylm/939379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/feilipu/zh_CN/zdylm/939380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/feilipu/zh_CN/zdylm/939381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t651c8e4f58b9573c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "t363d36794db746be",
+  "name": "翁清雄",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "翁清雄"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4869"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wengqingxiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc0fba64b854fae70",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "d64514d66a4cd8e3591c8157e9440ccb02e172699aad069754efb02448e60604",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wengqingxiong/zh_CN",
+        "faculty:4869"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wengqingxiong/zh_CN/index.htm",
+      "id": "s5158a5f3a1da48dd",
+      "fetched_at": "2026-12-29T16:38:46.532Z",
+      "content_hash": "db724b7cfaf83f47e30de2935ec20a5be48a0f44b1a1ab1bc9b58f54c130fb23",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "翁清雄"
+        ],
+        "directions": [
+          "主要研究方向包括人才测评与人才发展、创业行为与创业发展、职业心理与行为、情绪管理、领导行为等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "是新加坡国立大学、美国明尼苏达大学访问学者"
+        ],
+        "experience": [
+          "中国科学技术大学管理学院教授、博士生导师，国际金融研究院副院长，组织与人力资源管理研究所负责人",
+          "曾先后在华中科技大学、西安交通大学、比利时根特大学、澳大利亚昆士兰大学从事研究工作"
+        ],
+        "honors": [
+          "主要研究方向包括人才测评与人才发展、创业行为与创业发展、职业心理与行为、情绪管理、领导行为等"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录",
+          "报考联系：欢迎优秀的本科生和研究生提前邮件联系我，同时也欢迎博士后、访问学者加盟我们的研究团队。"
+        ],
+        "groups": [
+          "访问学者加盟我们的研究团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wengqingxiong/zh_CN/zdylm/997339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wengqingxiong/zh_CN/zdylm/997340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wengqingxiong/zh_CN/zdylm/997341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t363d36794db746be"
+      ]
+    }
+  ]
+}

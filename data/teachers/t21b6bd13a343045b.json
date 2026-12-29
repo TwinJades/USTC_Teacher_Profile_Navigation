@@ -1,0 +1,94 @@
+{
+  "id": "t21b6bd13a343045b",
+  "name": "金邦坤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "金邦坤"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7966"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/index.htm"
+        }
+      ],
+      "id": "see04a6ad0792a4bf",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "c4e1ad0cc581d06f0c530937a671ae7894d957bb77f6ad2cc8504cc8ae8447c2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinbangkun/zh_CN",
+        "faculty:7966"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/index.htm",
+      "id": "s18663828075f51bb",
+      "fetched_at": "2026-12-29T16:29:02.425Z",
+      "content_hash": "8beab0929fcdf26244a09dce1bb23465eea607323434c1d067e6631f0f830619",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金邦坤"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/zhym/223888/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/jxzy/223889/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/skxx/223890/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/jxcg/223891/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/hjxx/223892/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jinbangkun/zh_CN/zsxx/223893/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t21b6bd13a343045b"
+      ]
+    }
+  ]
+}

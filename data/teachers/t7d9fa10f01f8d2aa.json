@@ -1,0 +1,127 @@
+{
+  "id": "t7d9fa10f01f8d2aa",
+  "name": "关艳芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "关艳芳"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7490"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6566e359e5e1e987",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "e14daf56e68cfd375e26909d16eb36a4cbf8379e68d38e8680fcadb2523c82e2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guanyanfang/zh_CN",
+        "faculty:7490"
+      ]
+    },
+    {
+      "url": "https://soe.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "环境学院 · 副高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "关艳芳"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "directions": [
+          "膜界面污染机制与调控",
+          "孔道界面过程与分离机制",
+          "了解详情 >"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "关艳芳 个人页面",
+          "url": "https://soe.ustc.edu.cn/2022/0923/c26809a599773/page.htm"
+        }
+      ],
+      "id": "s45fc78e20e894b83",
+      "fetched_at": "2026-12-29T16:45:58.251Z",
+      "content_hash": "61993755118e3b47e5892475aaeece30f0428f1f731a4daec91030fbe975dd31",
+      "collector": "colleges",
+      "anchors": [
+        "soe.ustc.edu.cn/2022/0923/c26809a599773/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/index.htm",
+      "id": "sf6dbc5acdf080885",
+      "fetched_at": "2026-12-29T16:29:01.968Z",
+      "content_hash": "002c36dfb62fb6eb2c28130186d477b6700183fe2de718ac3ba43911455b2a67",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "关艳芳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/zhym/208656/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/jxzy/208657/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/skxx/208658/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/jxcg/208659/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/hjxx/208660/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guanyanfang/zh_CN/zsxx/208661/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7d9fa10f01f8d2aa"
+      ]
+    }
+  ]
+}

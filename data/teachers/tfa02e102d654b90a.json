@@ -1,0 +1,151 @@
+{
+  "id": "tfa02e102d654b90a",
+  "name": "陈昱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "陈昱"
+        ],
+        "units": [
+          "统计与金融系",
+          "公共管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7546"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s72331d2c81b77b8a",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "7eecce61afd0a51bf342c7d82ad4457d8c4c070e5527583e301575329f57af79",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyu1/zh_CN",
+        "faculty:7546"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈昱"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈昱 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2025/0303/c29507a675026/page.htm"
+        }
+      ],
+      "id": "s79860ae4e463a632",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "5aa408ab9362758b3ba11ac87245db4aec855f8ea0794f517d0559c90639747d",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2025/0303/c29507a675026/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/index.htm",
+      "id": "sabb212c9c1c536f0",
+      "fetched_at": "2026-12-29T16:43:21.542Z",
+      "content_hash": "47209b3a0063f4f336759c62c7f34c57e7d22bb253cdbebf2f56a2ce02f78413",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈昱"
+        ],
+        "directions": [
+          "Risk measure",
+          "Ruin theory， extreme value theory",
+          "Network analysis"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "Room 1006, School of Management, 96 Jinzhai, Hefei, Anhui, China"
+        ],
+        "education": [
+          "2000, B.S. in Statistics, Department of Statistics and Finance, USTC",
+          "2005, Ph.D. in Probability and Statistics, Department of Statistics and Finance, USTC",
+          "1996-2005年，中国科学技术大学本硕博"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/zhym/210448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/jxzy/210449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/jxcg/210451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/hjxx/210452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/zsxx/210453/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~cyu"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfa02e102d654b90a"
+      ]
+    }
+  ]
+}

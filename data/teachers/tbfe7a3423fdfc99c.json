@@ -1,0 +1,84 @@
+{
+  "id": "tbfe7a3423fdfc99c",
+  "name": "夏彤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "夏彤"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:26960"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiatong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5e8683f47dce0889",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "789e46f0f8c490e38ab5b1bea67bf6303d3836f9020a5eed548b29e63d6905c9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiatong1/zh_CN",
+        "faculty:26960"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiatong1/zh_CN/index.htm",
+      "id": "s05ee3baa7961a032",
+      "fetched_at": "2026-12-29T16:29:01.942Z",
+      "content_hash": "f44336c3d10eedbef72b76aa8269b91b40f1fca64a1d257532bddd5f9ce9fb4e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "夏彤"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "directions": [
+          "瞬变电磁理论和应用研究"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xiatong1/zh_CN/zdylm/1006542/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiatong1/zh_CN/zdylm/1006543/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiatong1/zh_CN/zdylm/1006544/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbfe7a3423fdfc99c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tadeb72bf6e6336b2",
+  "name": "叶东恒",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "叶东恒"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "ydrj163@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "1402"
+        ]
+      },
+      "id": "sc4e50732273b2a59",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "2cc6ba7f347a83340fc6dc78ed5ef43355d10e8f39033339221306ce4ad5ece8",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:叶东恒:ydrj163@mail.ustc.edu.cn",
+        "email:ydrj163@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

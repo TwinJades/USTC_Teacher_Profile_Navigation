@@ -1,0 +1,211 @@
+{
+  "id": "t3d75d03c820d9c52",
+  "name": "高飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "高飞",
+          "Fei Gao"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26539"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaofei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdf49661840d18c07",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "3173406d65cd5b244e8d5a5d653b3f34493a4dda1342b86b8fcdb0a6e5c36154",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaofei1/zh_CN",
+        "faculty:26539"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "高飞"
+        ],
+        "units": [
+          "工程科学学院",
+          "生物医学工程学院"
+        ],
+        "disciplines": [
+          "080401 精密仪器及机械",
+          "083100 生物医学工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0804仪器科学与技术｜080401 精密仪器及机械",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜生物医学工程学院｜0831生物医学工程｜083100 生物医学工程"
+        ],
+        "ids": [
+          "dslx:6572452"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（高飞）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572452"
+        }
+      ],
+      "id": "se663919acce8e50f",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "a8ef2cc5ea80b4a2dc1c3c0680d3f9a45e28e809d5623b4791d65d9f6c6a37f6",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572452"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "高飞"
+        ],
+        "units": [
+          "工程科学学院",
+          "生命科学与医学部-生物医学工程学院"
+        ],
+        "disciplines": [
+          "080400 仪器科学与技术",
+          "083100 生物医学工程"
+        ],
+        "directions": [
+          "1、光声成像的前沿基础研究，设备与算法研发，以及临床医学应用",
+          "2、超声成像的前沿基础研究，设备与算法研发，以及临床医学应用"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080400 仪器科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜916 生命科学与医学部-生物医学工程学院｜083100 生物医学工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572452"
+        ]
+      },
+      "id": "s5db09fff1a23d487",
+      "fetched_at": "2026-12-29T16:10:56.950Z",
+      "content_hash": "71664fac2e12fd6d51a25cdb8005f7c8f91468127e83415a2125539e4fef78f8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572452"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高飞"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "光声成像",
+          "超声成像",
+          "医疗器械"
+        ],
+        "titles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "高飞 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2026/0910/c19780a752964/page.htm"
+        }
+      ],
+      "id": "s8d016d9d92f2e224",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "41f2b6ed2462b76f1093b3a044447ef77b39bab945548ec871297a4778645a1f",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2026/0910/c19780a752964/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaofei1/zh_CN/index.htm",
+      "id": "s4129d2dd51e05e95",
+      "fetched_at": "2026-12-29T16:29:00.691Z",
+      "content_hash": "5d9cfc2977d029c27e8c293a4f7b64f840acbac6b19a788a7b21527b1322c95e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高飞",
+          "Fei Gao"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "江苏省苏州市工业园区仁爱路166号"
+        ],
+        "recruitment": [
+          "登录 高飞 特任研究员 博士生导师 硕士生导师 教师英文名称：Fei Gao 电子邮箱： 职务：Professor 学历：博士研究生毕业 办公地点：江苏省苏州市工业园区仁爱路166号 联系方式：实验室网站：www.hislab.cn 学位：博士 毕业院校：新加坡南洋理工大学",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/gaofei1/zh_CN/zdylm/1002330/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gaofei1/zh_CN/zdylm/1002331/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gaofei1/zh_CN/zdylm/1002332/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3d75d03c820d9c52"
+      ]
+    }
+  ]
+}

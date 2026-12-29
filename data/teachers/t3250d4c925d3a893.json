@@ -1,0 +1,59 @@
+{
+  "id": "t3250d4c925d3a893",
+  "name": "郭钰逢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "郭钰逢"
+        ],
+        "units": [
+          "工程科学实验教学中心"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5934"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoyufeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfb8846a7eecbacb6",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "4b18b1d40a0f14ea3a63cbdbc37b9d4abca0a0880104836f24a4b0087fa813d5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoyufeng/zh_CN",
+        "faculty:5934"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoyufeng/zh_CN/index.htm",
+      "id": "s509dfa3e5b87ad5c",
+      "fetched_at": "2026-12-29T16:29:03.150Z",
+      "content_hash": "861d4c8e65d013a2b9d328182f8293b62891224bab668db24333a091b3267402",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭钰逢"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3250d4c925d3a893"
+      ]
+    }
+  ]
+}

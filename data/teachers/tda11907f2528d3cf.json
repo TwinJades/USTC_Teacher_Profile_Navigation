@@ -1,0 +1,139 @@
+{
+  "id": "tda11907f2528d3cf",
+  "name": "苗付友",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "苗付友",
+          "Fuyou Miao"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3409"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6ffdeb71b565b5d5",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "52ad99892a98c025a3f0ebf993e73b9fcfac153782edd9b7572ee2158727a8e2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/miaofuyou/zh_CN",
+        "faculty:3409"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "苗付友"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "低空智联网智能应用与信息安全",
+          "人工智能与信息理论",
+          "应用密码，后量子密码"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "mfy@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "苗付友 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460126/page.htm"
+        }
+      ],
+      "id": "s4887d79f2a49eb99",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "fd8fa267e2d4654d0ab831347383b0f583b9bd607b0ba8a5fa6ede6f8ff5956a",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460126/page.htm",
+        "email:mfy@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/index.htm",
+      "id": "s6168eed2925d28e1",
+      "fetched_at": "2026-12-29T16:43:25.554Z",
+      "content_hash": "2bab159423660e1fdfee6b81824152355d51c4bdb71155efa84136b5225ded72",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苗付友",
+          "Fuyou Miao"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/zhym/78064/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/jxzy/78065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/skxx/78066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/jxcg/78067/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/hjxx/78068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/miaofuyou/zh_CN/zsxx/78069/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tda11907f2528d3cf"
+      ]
+    }
+  ]
+}

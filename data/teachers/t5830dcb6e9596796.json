@@ -1,0 +1,125 @@
+{
+  "id": "t5830dcb6e9596796",
+  "name": "席铮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "席铮"
+        ],
+        "units": [
+          "物理学院，光学与光学"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7475"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xizheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb31e585a8ada91f1",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2d9587fa672609ae98b58d33cf053adbb6ac10448876221e2fc07f4a3d2141c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xizheng/zh_CN",
+        "faculty:7475"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "席铮"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "光学",
+          "光学工程"
+        ],
+        "directions": [
+          "光场调控与精密测量"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "物质科研楼C909"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "席铮 教师主页",
+          "url": "https://faculty.ustc.edu.cn/xizheng/zh_CN/index/991638/list/index.htm"
+        }
+      ],
+      "id": "s024113d5ec04d0c0",
+      "fetched_at": "2026-12-29T16:45:52.767Z",
+      "content_hash": "866eb995621823199127f52986d65ab96342be784fffa21605a99987fc5d9077",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/xizheng/zh_CN"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xizheng/zh_CN/index.htm",
+      "id": "s1b915dfec55d1074",
+      "fetched_at": "2026-12-29T16:29:02.002Z",
+      "content_hash": "4c0e0ae19e6646bfc4e0d5a229ec087e81e5c12fb1d5244f09c09db09f23a6f0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "席铮"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "物质科研楼C909"
+        ],
+        "experience": [
+          "中国科学技术大学光学与光学工程系特任教授、博导，2022年入选国家高层次人才青年项目。",
+          "2015-2021年 荷兰代尔夫特理工大学，应用物理系，博士后",
+          "2022年至今 中国科学技术大学，光学与光学工程系，特任教授"
+        ],
+        "honors": [
+          "2022年入选国家高层次人才青年项目"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5830dcb6e9596796"
+      ]
+    }
+  ]
+}

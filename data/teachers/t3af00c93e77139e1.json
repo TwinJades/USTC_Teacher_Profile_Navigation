@@ -1,0 +1,156 @@
+{
+  "id": "t3af00c93e77139e1",
+  "name": "姚雨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "姚雨"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6222"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yaoyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1b3c9f4344376bb3",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "07392f5a5c40992ccd64ced579f2b75a8cb881f8c7641166cc5a34e27e2b07e7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yaoyu1/zh_CN",
+        "faculty:6222"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "姚雨"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "080502 材料学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜化学与材料科学学院｜0805材料科学与工程｜080502 材料学"
+        ],
+        "ids": [
+          "dslx:6572922"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（姚雨）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572922"
+        }
+      ],
+      "id": "s265b5dfec3195a96",
+      "fetched_at": "2026-12-29T16:10:56.915Z",
+      "content_hash": "52aebc096d8a988810b3da7d672d8059bacd70c9b2387fcd3e2e4e167c559ab5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572922"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "姚雨"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "080500 材料科学与工程"
+        ],
+        "directions": [
+          "1、主要从事锂离子电池、钠离子电池、钠-硫电池和固态电池材料设计与器件研发。目前，已发表SCI论文100余篇，其中近5年以第一或通讯作者（含共同）在Adv. Mater.、Angew. Chem. Int. Ed.、J. Am. Chem. Soc.、Nat. Commun.、Energy Environ. Sci.等期刊发表论文30余篇。论文他引 7000余次，H因子50。担任Carbon Future、SusMat等期刊青年编委。作为项目负责人，主持国家基金委青年科学基金（B类、C类）项目、基金委面上项目、长三角科技创新共同体联合攻关项目、博士后创新人才支持计划等项目。获得安徽省自然科学一等奖（第二完成人）、中国复合材料学会自然科学一等奖（第四完成人）、安徽省青年拔尖人才、国际先进材料学会青年科学家奖、中国硅酸盐学会优秀博士论文奖和中国科学院院长特别奖等荣誉。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜080500 材料科学与工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572922"
+        ]
+      },
+      "id": "sbcab73aebc7fde95",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "24ab07683adee64b0e54aba53cd2a46e43730aba3d1dbb826b76a603ee8bb768",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572922"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yaoyu1/zh_CN/index.htm",
+      "id": "se22a1bd868f1453e",
+      "fetched_at": "2026-12-29T16:29:02.067Z",
+      "content_hash": "9061ac662634f71d49491d07da13cd86bdd4f5ff75cf1257853d2e62ccb39703",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姚雨"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2015年本科毕业于合肥工业大学",
+          "2020 年在中国科学技术大学获工学博士学位（导师：余彦教授）",
+          "毕业后留校开展博士后研究"
+        ],
+        "experience": [
+          "毕业后留校开展博士后研究，2022年加入中国科大材料系，任特任副研究员，2025年先后晋升为长聘副教授、特任教授。"
+        ],
+        "honors": [
+          "国家青年科学基金B类项目获得者（原国家优青）"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3af00c93e77139e1"
+      ]
+    }
+  ]
+}

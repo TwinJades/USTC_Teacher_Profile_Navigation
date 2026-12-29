@@ -1,0 +1,58 @@
+{
+  "id": "tdd79b3f78827cd74",
+  "name": "赵萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "赵萍"
+        ],
+        "units": [
+          "先进技术研究院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:1523"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s963980909f6473ee",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f384493029e87002fba1032badd6bfbb3d410079c4d1217e5478b3486fd97d5f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoping/zh_CN",
+        "faculty:1523"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoping/zh_CN/index.htm",
+      "id": "s7dfd556f5b58ac09",
+      "fetched_at": "2026-12-29T16:40:45.888Z",
+      "content_hash": "18196af479f1977a796a0145c38898732cc7d5721c1db06ca8eb2694fb21bacd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵萍"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdd79b3f78827cd74"
+      ]
+    }
+  ]
+}

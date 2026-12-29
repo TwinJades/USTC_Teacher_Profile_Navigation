@@ -1,0 +1,48 @@
+{
+  "id": "t8e9d5cebd7d31524",
+  "name": "黄刘生",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄刘生"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "无线传感网",
+          "物联网",
+          "信息安全",
+          "大数据与云计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "lshuang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄刘生 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460081/page.htm"
+        }
+      ],
+      "id": "sefe879d2f214d0bc",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "9426fc253f6f2b6be49dcaa16c4b1ec88cb745fb2195855da5d4c68537b5ac30",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460081/page.htm",
+        "email:lshuang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "t11df561925b31ce4",
+  "name": "张强强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张强强"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4034"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c66836b3140fd8c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e187778ed5f4832421d3ccd9019e24ba02cdbf75596f9e35a9c3116222092680",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqiangqiang/zh_CN",
+        "faculty:4034"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4916&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：地质学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张强强"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4034"
+        ],
+        "disciplines": [
+          "地质学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9a6b56d67808de64",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "8ab0f4ed5090f5ac13872e473ba041fec2b1a540d34d53e07ae660c107b305f8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqiangqiang/zh_CN",
+        "faculty:4034"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/index.htm",
+      "id": "sed21a6d944c090b3",
+      "fetched_at": "2026-12-29T16:34:49.986Z",
+      "content_hash": "c598196d4460a4f26507cbd4650730beb11bae6cbc6cdd81dde6049923c84d41",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张强强"
+        ],
+        "disciplines": [
+          "地质学"
+        ],
+        "recruitment": [
+          "登录 张强强 副教授 电子邮箱： 学位：博士 学科：地质学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/zdylm/928199/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/zdylm/928200/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqiangqiang/zh_CN/zdylm/928201/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t11df561925b31ce4"
+      ]
+    }
+  ]
+}

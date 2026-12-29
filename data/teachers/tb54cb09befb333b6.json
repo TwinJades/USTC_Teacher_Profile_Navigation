@@ -1,0 +1,139 @@
+{
+  "id": "tb54cb09befb333b6",
+  "name": "肖鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "肖鹏"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6248"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44b34a0db9c44842",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "0801bb15bd699fd664cb4b157e7775056eb71c490cb4896c7570f2bb34f98206",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaopeng/zh_CN",
+        "faculty:6248"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖鹏"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信号探测与信号处理",
+          "智能成像方法研究与仪器研制"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "肖鹏 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2021/0423/c2648a481661/page.htm"
+        }
+      ],
+      "id": "sb483a60d1672848f",
+      "fetched_at": "2026-12-29T16:45:55.559Z",
+      "content_hash": "7b38fda48dbe454bc358785d6cdcebb1430959ffc1d9e42906da4cbc33ae9661",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2021/0423/c2648a481661/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/index.htm",
+      "id": "s40cad39f9ab46eb7",
+      "fetched_at": "2026-12-29T16:29:02.352Z",
+      "content_hash": "ec29cf1c0fa10d256c42348e839d1b6ac922ff4bb209fc10430c5558bfbf5e49",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖鹏"
+        ],
+        "directions": [
+          "信号探测与信号处理、智能成像方法研究与仪器研制。"
+        ],
+        "experience": [
+          "相关工作及成果获得2013年湖北省技术发明奖一等奖（排名2），2019年黄家驷生物医学工程奖技术发明一等奖（排名2），入选“2019中国十大科技进展新闻”、“2019年度中国医学重大进展”。"
+        ],
+        "honors": [
+          "形成了集人才培养、技术创新和产业支撑为一体的全球顶尖产学研用平台",
+          "相关工作及成果获得2013年湖北省技术发明奖一等奖（排名2）",
+          "2019年黄家驷生物医学工程奖技术发明一等奖（排名2）",
+          "入选“2019中国十大科技进展新闻”、“2019年度中国医学重大进展”"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/zhym/168912/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/jxzy/168913/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/skxx/168914/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/jxcg/168915/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/hjxx/168916/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaopeng/zh_CN/zsxx/168917/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb54cb09befb333b6"
+      ]
+    }
+  ]
+}

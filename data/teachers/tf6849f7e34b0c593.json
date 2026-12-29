@@ -1,0 +1,91 @@
+{
+  "id": "tf6849f7e34b0c593",
+  "name": "刘雅静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘雅静"
+        ],
+        "units": [
+          "生命科学学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:5671"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s578d04d54021f55a",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "382fa0cd12fccdd3d2c65db2f047d600da5705c77ced5a34dc86efe2c6d7fc09",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyajing/zh_CN",
+        "faculty:5671"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/index.htm",
+      "id": "s10f9ccaf9c72ba95",
+      "fetched_at": "2026-12-29T16:41:39.163Z",
+      "content_hash": "b2548d084a08ae9da9a8556c755480c106f2527fc882a87bb7cb731667cf0735",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘雅静"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/zhym/150448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/jxzy/150449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/skxx/150450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/jxcg/150451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/hjxx/150452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyajing/zh_CN/zsxx/150453/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf6849f7e34b0c593"
+      ]
+    }
+  ]
+}

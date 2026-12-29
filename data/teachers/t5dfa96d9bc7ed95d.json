@@ -1,0 +1,100 @@
+{
+  "id": "t5dfa96d9bc7ed95d",
+  "name": "李喻天",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "李喻天"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "ids": [
+          "faculty:6177"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8af17cecb47d86e3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8fa013a85bf457aa6ebbfe93bcdcb5ce91a0b1b9688e46c5a330a4d513232454",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyutian/zh_CN",
+        "faculty:6177"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/index.htm",
+      "id": "s0d9956751ccbe827",
+      "fetched_at": "2026-12-29T16:38:02.258Z",
+      "content_hash": "7af01467abcfb851c14ac1734191b2467aec7269c171a439a40fad35a51535b2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李喻天"
+        ],
+        "directions": [
+          "Supply chain management",
+          "Supply chain risk management Game theoretic applications",
+          "Healthcare operations management",
+          "Empirical research in operations management"
+        ],
+        "education": [
+          "中国科技大学",
+          "迈阿密大学"
+        ],
+        "recruitment": [
+          "对学术研究有兴趣，具备一定数理基础或计算机基础。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/zhym/166640/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/jxzy/166641/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/skxx/166642/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/jxcg/166643/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/hjxx/166644/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liyutian/zh_CN/zsxx/166645/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5dfa96d9bc7ed95d"
+      ]
+    }
+  ]
+}

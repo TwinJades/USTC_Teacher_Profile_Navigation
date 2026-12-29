@@ -1,0 +1,106 @@
+{
+  "id": "t490719a16309188b",
+  "name": "张培豪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "张培豪"
+        ],
+        "units": [
+          "工程科学学院",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24904"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangpeihao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s97a3dd9888fac6e4",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "f4124a38090bfe601b0a6f4ac4f0b78f00bd728d9d0f9d6868f45cda0c7956a1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangpeihao/zh_CN",
+        "faculty:24904"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张培豪"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张培豪 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753585/page.htm"
+        }
+      ],
+      "id": "sce02fc74beef8002",
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "content_hash": "c794003cef3a8427fb9a717a85a7d25b46064cc7af7952828bd63f5a3d966e1a",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2026/0916/c25536a753585/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangpeihao/zh_CN/index.htm",
+      "id": "s7ab3c3815d5f40e5",
+      "fetched_at": "2026-12-29T16:29:00.852Z",
+      "content_hash": "811f196753a462af6222fe87ad4f16605e6b175f445a0fa0077647966ff3f49a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张培豪"
+        ],
+        "directions": [
+          "人形机器人与智能运动控制",
+          "仿生机器人与地层智能钻探",
+          "水下移动操作机器人 曾获荣誉",
+          "第48届日内瓦国际发明展铜奖,2023-04-28"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "honors": [
+          "相关成果获第48届日内瓦国际发明展铜奖"
+        ],
+        "groups": [
+          "安徽省人形机器人重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t490719a16309188b"
+      ]
+    }
+  ]
+}

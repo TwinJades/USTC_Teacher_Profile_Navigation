@@ -1,0 +1,176 @@
+{
+  "id": "t646888532e7cbac3",
+  "name": "肖正国",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9431"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s551a1320c91f6883",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "df0dbdf268bf64996721bc5f5e9f54aa54b7b047054b5c0c258047d74f80bd3f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaozhengguo/zh_CN",
+        "faculty:9431"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070205 凝聚态物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070205 凝聚态物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070205 凝聚态物理"
+        ],
+        "ids": [
+          "dslx:6135"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（肖正国）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6135"
+        }
+      ],
+      "id": "sedf88329dd6504ef",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "bcf539be83014b284ad4631b6dc620ac30aed5e9de82e4cad40e6bfd9fcf3cdd",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6135"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、钙钛矿太阳能电池",
+          "2、钙钛矿LED 闪烁体 射线探测"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6135"
+        ]
+      },
+      "id": "s9edc4a51e173fd14",
+      "fetched_at": "2026-12-29T16:10:56.987Z",
+      "content_hash": "ef3b3359881cfcbbc26bf6e4013f15ea44dabd58ad788087b5a44817b35caf98",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6135"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/index.htm",
+      "id": "s2f82a6117a9f8b16",
+      "fetched_at": "2026-12-29T16:29:02.552Z",
+      "content_hash": "e26e5cb8bd3dd0713dd4a93c4b145b22c9d2eb790e8e861e0ff79414d213b2e8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖正国"
+        ],
+        "directions": [
+          "Perovskite solar cell 有机无机杂化钙钛矿太阳能电池",
+          "Perovskite LED钙钛矿发光二极管",
+          "Thin film transistor晶体管",
+          "Photodetector光电探测器Memristor忆阻器"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/zhym/270768/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/jxzy/270769/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/skxx/270770/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/jxcg/270771/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/hjxx/270772/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaozhengguo/zh_CN/zsxx/270773/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t646888532e7cbac3"
+      ]
+    }
+  ]
+}

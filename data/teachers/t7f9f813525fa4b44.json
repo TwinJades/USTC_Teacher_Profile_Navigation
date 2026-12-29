@@ -1,0 +1,75 @@
+{
+  "id": "t7f9f813525fa4b44",
+  "name": "梁亭西子",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "梁亭西子"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:28256"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liangtingxizi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s08493edd7e2c21de",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "9f2060b5ff90e21a9fe6429df5365821d8f0511232753c839249cbf2f46a8ccc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liangtingxizi/zh_CN",
+        "faculty:28256"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liangtingxizi/zh_CN/index.htm",
+      "id": "s1d6960b9d416212c",
+      "fetched_at": "2026-12-29T16:29:02.013Z",
+      "content_hash": "a5c9591935126dcde4d3a9a15044cbd04ab72b1db309b8806d29aa5fbae8e32a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "梁亭西子"
+        ],
+        "directions": [],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "honors": [
+          "入选中科院人才计划青年项目 (B类)"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7f9f813525fa4b44"
+      ]
+    }
+  ]
+}

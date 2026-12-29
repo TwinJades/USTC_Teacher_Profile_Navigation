@@ -1,0 +1,143 @@
+{
+  "id": "t148db2a9e0b6c683",
+  "name": "张仁友",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张仁友"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1583"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/index.htm"
+        }
+      ],
+      "id": "se3bbaeb42b72a095",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "e332db7c6010a8d44d32654f96def1bb2b86dad36df186dd7763953d4cefe521",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangrenyou/zh_CN",
+        "faculty:1583"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张仁友"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "粒子物理与原子核物理"
+        ],
+        "directions": [
+          "高能物理唯象理论"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "zhangry@ustc.edu.cn"
+        ],
+        "offices": [
+          "物质楼A楼503-1"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "id": "s3ad784e0a9a1719c",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "e0420fb57e492162adf61573391772c72b14bd55a670fe9c144f294f1eefd6b5",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:张仁友:zhangry@ustc.edu.cn",
+        "email:zhangry@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/index.htm",
+      "id": "s76aaffd67ff6c8d1",
+      "fetched_at": "2026-12-29T16:40:30.701Z",
+      "content_hash": "f3c5e54d856f60f25ae484949f5fd683c561078644a427950bbfadf0062dbfb5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张仁友"
+        ],
+        "directions": [
+          "唯象理论"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 1992年9月-1996年6月，中国科学技术大学，近代物理系，理论物理专业，理学学士",
+          "2021.9 -- 2021.9 1996年9月-2002年6月，中国科学技术大学，近代物理系，粒子物理与核物理专业，理学博士"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2002年9月-2005年11月，中国科学技术大学，近代物理系，粒子物理与核物理专业，讲师",
+          "2021.9 -- 2021.9 2005年12月-今，中国科学技术大学，近代物理系，粒子物理与核物理专业，副教授",
+          "2021.9 -- 2021.9 2013年9月作为访问学者访问法国马赛粒子物理中心（CPPM）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/zhym/19632/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/jxzy/19633/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/skxx/19634/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/jxcg/19635/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/hjxx/19636/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangrenyou/zh_CN/zsxx/19637/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t148db2a9e0b6c683"
+      ]
+    }
+  ]
+}

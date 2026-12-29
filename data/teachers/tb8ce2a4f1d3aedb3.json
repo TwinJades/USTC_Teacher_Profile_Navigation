@@ -1,0 +1,150 @@
+{
+  "id": "tb8ce2a4f1d3aedb3",
+  "name": "季海波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=26&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 26 页）",
+      "facts": {
+        "names": [
+          "季海波"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4405"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2011eac43c39d472",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "bf7dc41260324f356fcdf4f29817efb00614ac9246bf4bb10035449462b41a3c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jihaibo/zh_CN",
+        "faculty:4405"
+      ]
+    },
+    {
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 师资力量",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "季海波"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "自动化系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "季海波 个人页面",
+          "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484887/page.htm"
+        }
+      ],
+      "id": "s5c7dff9eb359f779",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "fd91fd3c95875b60b139514a3cdf20b0ab4071fff482b8e7612e17b419d12fad",
+      "collector": "colleges",
+      "anchors": [
+        "auto.ustc.edu.cn/2021/0510/c25976a484887/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/index.htm",
+      "id": "saeafeba49e6a4125",
+      "fetched_at": "2026-12-29T16:43:34.624Z",
+      "content_hash": "14ba697ccce9f95d686332ff1ac2203ad2fbb60692d0d18b3da520c5d2da132c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "季海波"
+        ],
+        "directions": [
+          "导航与制导、随机与混合系统",
+          "非线性控制及应用",
+          "非线性系统的数值计算方法"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "phones": [
+          "0551-63600604"
+        ],
+        "education": [
+          "1984年毕业于浙江大学力学与机械工程系",
+          "1990年毕业于北京大学力学与工程科学系，获理学博士学位"
+        ],
+        "experience": [
+          "中国科学技术大学自动化系任教"
+        ],
+        "honors": [
+          "获部级科学技术进步三等奖两项"
+        ],
+        "birth_year": 1964
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/zhym/109936/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/jxzy/109937/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/skxx/109938/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/jxcg/109939/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/hjxx/109940/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jihaibo/zh_CN/zsxx/109941/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb8ce2a4f1d3aedb3"
+      ]
+    }
+  ]
+}

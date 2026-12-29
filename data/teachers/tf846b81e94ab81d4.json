@@ -1,0 +1,135 @@
+{
+  "id": "tf846b81e94ab81d4",
+  "name": "朱忠鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "朱忠鹏"
+        ],
+        "units": [
+          "中国科学技术大学苏州",
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:22253"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuzhongpeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "scd4b33c6a2be9eca",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "c806d46044271c76fd34fc612b2de8b7b41bbf60fad5dd9792034700e2cae469",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuzhongpeng/zh_CN",
+        "faculty:22253"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5414&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：纳米科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "朱忠鹏"
+        ],
+        "units": [
+          "中国科学技术大学苏州",
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:22253"
+        ],
+        "disciplines": [
+          "纳米科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuzhongpeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s15a3a09aa167b69b",
+      "fetched_at": "2026-12-29T16:16:51.933Z",
+      "content_hash": "bf1bd90b33423f9f16f9ea96ed461270699df886973f66dc2159d15e39befa88",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuzhongpeng/zh_CN",
+        "faculty:22253"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuzhongpeng/zh_CN/index.htm",
+      "id": "s11b107e393e4d816",
+      "fetched_at": "2026-12-29T16:29:01.429Z",
+      "content_hash": "656145f847b852d09dfb11b87062fd9f94710f571aa8c52c29135e06366f8402",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱忠鹏"
+        ],
+        "directions": [
+          "动态超浸润行为调控及界面热管理（芯片散热等）",
+          "晶态半导体材料（有机功能分子、无机氮化镓等）的制备及其在信息传感领域的应用",
+          "多尺度仿生超亲液微/纳界面的构筑及应用"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学苏州高等研究院 仁爱路校区 亲民楼319-2"
+        ],
+        "education": [
+          "2014.7 - 2019.7 中国科学院理化技术研究所 化学 博士 博士研究生毕业",
+          "2010.7 - 2014.7 吉林大学 化学 学士学位 本科 唐敖庆理科实验班"
+        ],
+        "experience": [
+          "2019.7 - 2022.7 北京航空航天大学 化学学院 博士后",
+          "2022.7 - 至今 中国科学技术大学苏州高等研究院 纳米科学技术学院 在职 特任研究员"
+        ],
+        "recruitment": [
+          "同年加入北京航空航天大学从事博士后研究（直评副研究员），合作导师为江雷院士。"
+        ],
+        "groups": [
+          "多尺度仿生超亲液实验室"
+        ],
+        "birth_year": 1991
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf846b81e94ab81d4"
+      ]
+    }
+  ]
+}

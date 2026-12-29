@@ -1,0 +1,98 @@
+{
+  "id": "t35c70f67452e6dcf",
+  "name": "周丛照",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "周丛照"
+        ],
+        "units": [
+          "校领导"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2229"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb8528d258951a7b9",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "aba0fa4b7ee487bbfdf6aff5f4c87df5ac05732c0c943eee7130a2019ad44a8c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoucongzhao/zh_CN",
+        "faculty:2229"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/index.htm",
+      "id": "sfa3ea1b4cbf0bf01",
+      "fetched_at": "2026-12-29T16:40:08.220Z",
+      "content_hash": "9e2021edb6a1b3c3b3342281904a99c214aa88cd13778d256f9350e798bbae64",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周丛照"
+        ],
+        "directions": [
+          "氧化应激的蛋白质相互作用网络（蛋白质研究计划项目和基金委项目）",
+          "蓝藻异形胞分化和毒素合成的结构生物化学（基金委项目）",
+          "家蚕丝素合成的机理研究（973和基金委项目）"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/zhym/40304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/jxzy/40305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/skxx/40306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/jxcg/40307/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/hjxx/40308/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoucongzhao/zh_CN/zsxx/40309/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t35c70f67452e6dcf"
+      ]
+    }
+  ]
+}

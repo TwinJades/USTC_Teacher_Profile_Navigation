@@ -1,0 +1,90 @@
+{
+  "id": "tb2c452cd0633bc5e",
+  "name": "杨为民",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "杨为民"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1919"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangweimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s075b111a1ea856c5",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "a7d5d3c6bd86176ded11b6c569699c255471a894702a4e4256e852167d76e814",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangweimin/zh_CN",
+        "faculty:1919"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨为民"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "sacfb7e993d8ac93a",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "4e7742893fca6773820cfcce2f1804607caeec039396c650805a4c232ae9f9b3",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:杨为民"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangweimin/zh_CN/index.htm",
+      "id": "s0b02290c325f3ffb",
+      "fetched_at": "2026-12-29T16:40:09.178Z",
+      "content_hash": "c2e960ca3e8939094fc08f67d9806389106c3c577dfb148187eed7171b8a3fa1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨为民"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb2c452cd0633bc5e"
+      ]
+    }
+  ]
+}

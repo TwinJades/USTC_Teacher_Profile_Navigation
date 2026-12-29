@@ -1,0 +1,208 @@
+{
+  "id": "t90b2a92e3dcb5679",
+  "name": "郁司夏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郁司夏",
+          "Sixia Yu"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7170"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yusixia/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb3e8f24f2d58c3b4",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "31ed616583a9bf3fcd7437ea5df286b69b19c9ddea5d518a2cb50d042cf6273f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yusixia/zh_CN",
+        "faculty:7170"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "郁司夏"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070203 原子与分子物理",
+          "990100 量子科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜9901量子科学与技术｜990100 量子科学与技术"
+        ],
+        "ids": [
+          "dslx:1423"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（郁司夏）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1423"
+        }
+      ],
+      "id": "s83cc7eae39a35d5c",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "021025c9adf8b897095e496de9d587128428cf3912631fed08e05d0cd1f49ef3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1423"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "郁司夏"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "079901 量子科学与技术"
+        ],
+        "directions": [
+          "1、量子互文／非定域性",
+          "2、量子关联／量子纠缠"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜079901 量子科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1423"
+        ]
+      },
+      "id": "sbd8732191bf92e8f",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "bceee7762eea00605ddf929e57a3a704fa48027a46462de68cf505a72f0bc832",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1423"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2844/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 原子分子物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郁司夏"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "scbce5d7b2ca090f6",
+      "fetched_at": "2026-12-29T16:45:52.946Z",
+      "content_hash": "25be21d28b53374c16e5e78a4de99060cc0c4a1a9c58b40992a1aa23475a967c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:郁司夏"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yusixia/zh_CN/index.htm",
+      "id": "s63d248bc6b6d079f",
+      "fetched_at": "2026-12-29T16:28:59.699Z",
+      "content_hash": "b7a0285dab7f9379261b0c21c014a5cf6d0914f28a683ea0eb7c4558bb48eec0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郁司夏"
+        ],
+        "directions": [
+          "量子信息理论研究 论文成果更多",
+          "Hefeng Wang",
+          "郁司夏",
+          ":032408.",
+          "Weizhe Gao",
+          ":012466.",
+          "Jia-Xuan Liu",
+          "Hai-Long Shi",
+          "Chunfeng Wu",
+          "Liang-Liang Sun",
+          "Xiang Zhou",
+          "Chengjie Zhang",
+          "Zizhu Wang",
+          "Yong-Shun Song",
+          ":160202.",
+          "Zhen-Peng Xu",
+          "Kishor Bharti",
+          "Leong-Chuan Kwek",
+          "Jingyun Fan",
+          "郁司夏.Uncertainty-disturbance relations and applications.Physical Review Research",
+          ":013287.",
+          ":L010405.",
+          ":3.",
+          "Julio I De Vicente",
+          "郁司夏.Quantum network-entanglement measures.Quantum",
+          "Xingjian Zhang",
+          "Zheng-Da Li",
+          "Xiongfeng Ma",
+          "Jing-Yun Fan",
+          "郁司夏.Certifying quantum randomness with disturbance.Physical Review A",
+          ":042210."
+        ],
+        "education": [
+          "2021年9月~2021年9月， 1997年获奥地利维也纳技术大学博士学位"
+        ],
+        "experience": [
+          "2021年9月~2021年9月， 中国科学技术大学教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t90b2a92e3dcb5679"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "t103b199b96663a4c",
+  "name": "金西",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "金西"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:3482"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb82789ece8003853",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e8684ea588a23f8edfba640bb9a6938d1baeac9993cfefa545122a415bbc4cd0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinxi/zh_CN",
+        "faculty:3482"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金西"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "jinxi@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606564"
+        ]
+      },
+      "id": "s553b4fb568fba314",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "b0b71bde8ab443d20edc2f0c2eb2d3760e758f8b0ec38f8babf5a74f2551fb3f",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:金西:jinxi@ustc.edu.cn",
+        "email:jinxi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinxi/zh_CN/index.htm",
+      "id": "sf641b50dd982aa00",
+      "fetched_at": "2026-12-29T16:35:48.823Z",
+      "content_hash": "a991589f99513adad6d6fab95ecccc911c3bfb3e1901a63d6b4a4ac5bdf96011",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金西"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t103b199b96663a4c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "t5b29213223da845b",
+  "name": "康辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "康辉"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:3779"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kanghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s176fdb374a80c263",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "90686cddab3924dda91c4fc12bc944f1bf5fddb5663f15eef00d502a348cbaa2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kanghui/zh_CN",
+        "faculty:3779"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kanghui/zh_CN/index.htm",
+      "id": "s563967984a21a575",
+      "fetched_at": "2026-12-29T16:29:02.729Z",
+      "content_hash": "eade13167bc22984ec4fad7633bffbe28ed6fd0ed7711193ffbdac796e2e7a96",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "康辉"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5b29213223da845b"
+      ]
+    }
+  ]
+}

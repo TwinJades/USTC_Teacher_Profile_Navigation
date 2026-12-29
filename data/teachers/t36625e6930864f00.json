@@ -1,0 +1,136 @@
+{
+  "id": "t36625e6930864f00",
+  "name": "郑夏冰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "郑夏冰"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9117"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/index.htm"
+        }
+      ],
+      "id": "saee8455d5bcaf117",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "b58eda683764c2a49436306d9d7a47b9e843bc6b251e90633dbfa03b5b8c616b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengxiabing/zh_CN",
+        "faculty:9117"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郑夏冰"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郑夏冰 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2022/0412/c29507a551650/page.htm"
+        }
+      ],
+      "id": "s30da46214a82b8e6",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "53a2addfd7a2a6ec19bf6fd69f434ce58667738e9d1c20a40ed22de69add5e66",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2022/0412/c29507a551650/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/index.htm",
+      "id": "s46717d59f2b66c84",
+      "fetched_at": "2026-12-29T16:36:12.457Z",
+      "content_hash": "60b7c6f585d8981e1adbaa5010cc5eae159628ded66cd685d06fc9b697fdb473",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑夏冰"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "directions": [
+          "Dark Side of IT Use",
+          "Social Media and Social Commerce",
+          "Electronic Marketing and Consumer Behavior",
+          "IT Adoption and Post-Adoption"
+        ],
+        "education": [
+          "2010-2015， 香港城市大学，资讯系统，博士",
+          "2009-2014， 中国科学技术大学，管理科学与工程，博士",
+          "2005-2009， 中国科学技术大学，统计学，学士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/zhym/260720/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/jxzy/260721/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/skxx/260722/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/jxcg/260723/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/hjxx/260724/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengxiabing/zh_CN/zsxx/260725/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t36625e6930864f00"
+      ]
+    }
+  ]
+}

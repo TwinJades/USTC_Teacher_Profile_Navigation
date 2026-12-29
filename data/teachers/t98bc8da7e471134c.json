@@ -1,0 +1,236 @@
+{
+  "id": "t98bc8da7e471134c",
+  "name": "黄海波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "黄海波"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8859"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd481e5eadcc2a8d",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "782957db455e96976ff86d6c9879315312471e24126091b9acee178d6fd5f9e3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huanghaibo/zh_CN",
+        "faculty:8859"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "黄海波"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080103 流体力学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0801力学｜080103 流体力学"
+        ],
+        "ids": [
+          "dslx:2675"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（黄海波）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=2675"
+        }
+      ],
+      "id": "s6de530238dba4c39",
+      "fetched_at": "2026-12-29T16:10:56.918Z",
+      "content_hash": "85fca4d3e430bdaa6b1ab14eadbabfb8f1812a3d076f1af08f5d5c2854aca274",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2675"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "黄海波"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080100 力学"
+        ],
+        "directions": [
+          "1、流固耦合多相流",
+          "2、格子玻尔兹曼方法"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080100 力学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:2675"
+        ]
+      },
+      "id": "s6af188df8893f6bb",
+      "fetched_at": "2026-12-29T16:10:56.954Z",
+      "content_hash": "c650d0e2033f522e738d57968db7a041b3280e4cd46f7b824c2d6cc81f366154",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2675"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4590/list4.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄海波"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄海波 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/0828/c4590a42205/page.htm"
+        }
+      ],
+      "id": "s62d25063fff0d5ca",
+      "fetched_at": "2026-12-29T16:45:54.764Z",
+      "content_hash": "02d9661f89d38b634ae3961c816129079f72aff48619806b4838e8ae38f8408e",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/0828/c4590a42205/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/index.htm",
+      "id": "se63f03a4bea7c58f",
+      "fetched_at": "2026-12-29T16:29:00.724Z",
+      "content_hash": "6c45086782000363805168b24000dedce34e125de7cc8a42d1e2e6eb70395cd7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄海波"
+        ],
+        "directions": [
+          "计算流体力学、格子玻尔兹曼方法、多相流、流固耦合"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 1994.09-1999.07 本科 中国科学技术大学",
+          "2021.9 -- 2021.9 1999.07-2002.07 硕士 中国科学院大学",
+          "2021.9 -- 2021.9 2003.07-2006.11 博士 新加坡国立大学"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2012 教育部新世纪优秀人才 （NCET-12-0506, Supported by Program for New Century Excellent Talents in University, Ministry of Education, China）",
+          "2021.9 -- 2021.9 2010.06- 2011.06 Alexander von Humboldt Research Fellowship, Germany, cooperate with Prof. Krafczyk",
+          "2021.9 -- 2021.9 2013.11-2014.11 Courtesy Assoc. Prof. Florida International Uni., Miami, USA",
+          "2021.9 -- 2021.9 2007.12- 2014.06 Assoc. Prof. Faculty of Dept. of Modern Mechanics, USTC",
+          "2021.9 -- 2021.9 2006.11-2007.11 Post-doc. Florida International Uni., Miami, USA, cooperate with Prof. Sukop"
+        ],
+        "honors": [
+          "2012年入选教育部“新世纪优秀人才”计划",
+          "2012年获中国科学技术大学校友基金会优秀青年教师奖",
+          "入选爱思唯尔（Elsevier）发布的2020“中国高被引学者”（Highly Cited Chinese Researchers）榜单",
+          "2021年入选“全球顶尖前10万科学家排名”榜",
+          "2023~2026连续多年入选斯坦福大学发布的全球前2%顶尖科学家榜单"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/zhym/252464/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/jxzy/252465/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/skxx/252466/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/jxcg/252467/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/hjxx/252468/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huanghaibo/zh_CN/zsxx/252469/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://www.researcherid.com/rid/G-3892-2010"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t98bc8da7e471134c"
+      ]
+    }
+  ]
+}

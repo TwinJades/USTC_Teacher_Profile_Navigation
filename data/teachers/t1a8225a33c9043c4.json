@@ -1,0 +1,38 @@
+{
+  "id": "t1a8225a33c9043c4",
+  "name": "王峰",
+  "sources": [
+    {
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 其他",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王峰"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王峰 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm"
+        }
+      ],
+      "id": "s7a8995d1c62a7754",
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "content_hash": "b86842ff8b1f5d8cca92e8dc87837412201451e4f7e29603c8d03b9ca9db445b",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm"
+      ]
+    }
+  ]
+}

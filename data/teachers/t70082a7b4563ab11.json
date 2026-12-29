@@ -1,0 +1,75 @@
+{
+  "id": "t70082a7b4563ab11",
+  "name": "马富强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "马富强"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:21212"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mafuqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s63baa69e22fb972a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "18032e46779d86ffa460e5cb2f0c50f5a6ed13bf8abc064d93313c14976b4ac5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mafuqiang/zh_CN",
+        "faculty:21212"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mafuqiang/zh_CN/index.htm",
+      "id": "sc820bb9d68afc769",
+      "fetched_at": "2026-12-29T16:34:52.943Z",
+      "content_hash": "08a5f01c919a41421ae583205b970f1719e91d725376f1803ae6878e2f484edf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马富强"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 马富强 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/mafuqiang/zh_CN/zdylm/805468/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/mafuqiang/zh_CN/zdylm/805469/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/mafuqiang/zh_CN/zdylm/805470/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t70082a7b4563ab11"
+      ]
+    }
+  ]
+}

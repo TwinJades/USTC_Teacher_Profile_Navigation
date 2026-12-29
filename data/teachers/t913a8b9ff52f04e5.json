@@ -1,0 +1,104 @@
+{
+  "id": "t913a8b9ff52f04e5",
+  "name": "黄茜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "黄茜"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7017"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfd91e54999eb794e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "213702995f512085a375cee324b75aa61fc8e2b23c28d6ccca94316c7de0c534",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangqian/zh_CN",
+        "faculty:7017"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/index.htm",
+      "id": "s61d002a1b84f0588",
+      "fetched_at": "2026-12-29T16:37:34.654Z",
+      "content_hash": "c4565af73c7436bcc25ec5dac1c53d5cb4f9f9c6e025c0218bb2db32ac71a2ab",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄茜"
+        ],
+        "directions": [
+          "知识管理 (Knowledge Management）",
+          "电子商务(e-commerce)",
+          "网上消费者行为(Online consumer behavior)等"
+        ],
+        "education": [
+          "2009年获中科大管理科学与工程博士学位",
+          "2010年获香港城市大学资讯管理博士"
+        ],
+        "experience": [
+          "2009. 1 – 2009. 7 香港城市大学，研究助理",
+          "2009. 10- 2011. 10 香港城市大学，博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/zhym/193520/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/jxzy/193521/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/skxx/193522/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/jxcg/193523/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/hjxx/193524/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangqian/zh_CN/zsxx/193525/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t913a8b9ff52f04e5"
+      ]
+    }
+  ]
+}

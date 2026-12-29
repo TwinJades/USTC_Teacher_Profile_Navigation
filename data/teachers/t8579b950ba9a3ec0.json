@@ -1,0 +1,200 @@
+{
+  "id": "t8579b950ba9a3ec0",
+  "name": "王皓",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "王皓",
+          "Hao Wang"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:19954"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghao3/zh_CN/index.htm"
+        }
+      ],
+      "id": "s236799b8c21b0f98",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "cbb88c17513657e41f6b2a007046c3507736e9c7e6a7e492aeb1a3c423fca271",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghao3/zh_CN",
+        "faculty:19954"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王皓"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "数据科学",
+          "人工智能",
+          "大语言模型",
+          "推荐系统及AI4Science"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "wanghao3@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王皓 个人页面",
+          "url": "https://cs.ustc.edu.cn/2022/0114/c23239a544029/page.htm"
+        }
+      ],
+      "id": "s631d23e085176993",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "920660d31bc31f8577a940c732ccfea48e04aa2b4fbdaf77142915705f5bf79c",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2022/0114/c23239a544029/page.htm",
+        "email:wanghao3@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghao3/zh_CN/index.htm",
+      "id": "sc9955ce630e39875",
+      "fetched_at": "2026-12-29T16:29:00.559Z",
+      "content_hash": "f77ba256d4930b7e31ad98e84d67d663911be0b626b4982e0e1c855ec238476d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王皓"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "AI4AI：将大语言模型与智能体结合",
+          "研究模型推理",
+          "规划",
+          "工具使用与个性化生成",
+          "并探索大模型的自主进化",
+          "包括推荐系统的递归自我改进（RSI）",
+          "使人工智能系统能够更好地服务",
+          "改进和协作于其他 AI 系统。 Data-centric AI（数据为中心的人工智能）：数据选择",
+          "清洗与合成。 Personalized Recommendation（个性化推荐）：大规模推荐模型",
+          "序列推荐",
+          "跨域推荐",
+          "以及面向个性化服务的 Personal Agent。 AI4Science（科学智能）：面向化学",
+          "生物",
+          "材料与化工等问题的机器学习方法。 近期动态 2026年11月：4 篇论文在 CIKM 2026（罗马",
+          "月7–11日",
+          "CCF-B）发表。 2026年10月：9 篇论文在 EMNLP 2026 发表（主会 4 篇",
+          "Industry Track 1 篇",
+          "Findings 4 篇",
+          "篇被 The Web Conference（WWW 2026",
+          "CCF-A）接收",
+          "人工智能",
+          "数据科学",
+          "数据挖掘",
+          "推荐系统",
+          "大语言模型",
+          "AI4Science"
+        ],
+        "titles": [
+          "副教授",
+          "教授"
+        ],
+        "emails": [
+          "wanghao3@ustc.edu.cn"
+        ],
+        "offices": [
+          "高新区信智楼B709"
+        ],
+        "education": [
+          "2020/1——2021/1 美国伊利诺伊大学厄巴纳-香槟分校 > 计算机学院 > 访问学生",
+          "2015/9——2021/12 中国科学技术大学 > 计算机科学与技术 > 博士"
+        ],
+        "experience": [
+          "2025/3——至今 中国科学技术大学 > 计算机学院 >> 副教授",
+          "2022/1——2025/3 中国科学技术大学 > 计算机学院 >> 特任副研究员"
+        ],
+        "honors": [
+          "安徽省科学技术进步一等奖（序3）",
+          "中国电子学会自然科学一等奖（序5）",
+          "并入选安徽省青年科技人才托举计划、中国科大墨子杰出青年特资津贴、王宽诚育才奖"
+        ],
+        "recruitment": [
+          "更多",
+          "欢迎对上述方向有兴趣、有自我驱动力的本科生、硕士生和博士生加入课题组，也欢迎前来实习。"
+        ],
+        "groups": [
+          "认知智能全国重点实验室",
+          "陈恩红教授团队",
+          "亦为安徽省大数据分析与应用重点实验室"
+        ],
+        "ids": [
+          "github:USTC-StarTeam",
+          "email:wanghao3@ustc.edu.cn"
+        ],
+        "undergraduate": "欢迎对上述方向有兴趣、有自我驱动力的本科生、硕士生和博士生加入课题组，也欢迎前来实习。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao3/zh_CN/zdylm/991590/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao3/zh_CN/zdylm/991591/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao3/zh_CN/zdylm/991592/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://github.com/USTC-StarTeam"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://ustc-starteam.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8579b950ba9a3ec0",
+        "email:wanghao3@ustc.edu.cn"
+      ]
+    }
+  ]
+}

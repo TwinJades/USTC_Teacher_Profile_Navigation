@@ -1,0 +1,94 @@
+{
+  "id": "t95e71b5b133aeb9d",
+  "name": "卢荣德",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "卢荣德"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:6459"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd539b7ab8a373814",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8eedb713db809ed026c8a32e62173e2327aaf5086b630f1c87d732a1e0174532",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lurongde/zh_CN",
+        "faculty:6459"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/index.htm",
+      "id": "s31fb250f640f0ed9",
+      "fetched_at": "2026-12-29T16:37:43.329Z",
+      "content_hash": "0d4e1c64c0ae9dc5749d4bbf31b157452ff2a9f8a989c85936b4ac0e083c9fcf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卢荣德"
+        ],
+        "units": [
+          "物理学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/zhym/175664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/jxzy/175665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/skxx/175666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/jxcg/175667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/hjxx/175668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lurongde/zh_CN/zsxx/175669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t95e71b5b133aeb9d"
+      ]
+    }
+  ]
+}

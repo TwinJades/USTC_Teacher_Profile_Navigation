@@ -1,0 +1,64 @@
+{
+  "id": "t9beb4fbddfd20a7e",
+  "name": "付圣权",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "付圣权"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1506"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fushengquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2e46e013ccd2f80a",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "cf6f2f01ac4fe3d9e92bafb7238de760d5585155002e4c77dd287f9ebfb358c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fushengquan/zh_CN",
+        "faculty:1506"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fushengquan/zh_CN/index.htm",
+      "id": "sedac1f2e84f706c2",
+      "fetched_at": "2026-12-29T16:40:19.387Z",
+      "content_hash": "444832eb14bba16d2c48cb3c51bac0cfac94df1008eef941db9c6ff52fc7d7de",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "付圣权"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9beb4fbddfd20a7e"
+      ]
+    }
+  ]
+}

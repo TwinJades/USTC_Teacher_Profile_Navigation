@@ -1,0 +1,40 @@
+{
+  "id": "t256807b711680668",
+  "name": "朱一鸣",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱一鸣"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "zhuyiming@ustc.edu.cn"
+        ],
+        "offices": [
+          "1219"
+        ]
+      },
+      "id": "sd3f786439c3ce5b3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "eed9906d33593f031fdde18e81acad07d954c0bb896175fed589cfd1da14c29e",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:朱一鸣:zhuyiming@ustc.edu.cn",
+        "email:zhuyiming@ustc.edu.cn"
+      ]
+    }
+  ]
+}

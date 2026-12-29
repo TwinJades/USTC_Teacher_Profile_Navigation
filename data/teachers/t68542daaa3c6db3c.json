@@ -1,0 +1,79 @@
+{
+  "id": "t68542daaa3c6db3c",
+  "name": "杨帆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "杨帆"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:21965"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangfan123/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5d1745e983c13b81",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "529af81318fcab9b446c73e60481e086fb50ac30fc628fe2bc82168335734d47",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangfan123/zh_CN",
+        "faculty:21965"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangfan123/zh_CN/index.htm",
+      "id": "sa2d63b5ffa5593b6",
+      "fetched_at": "2026-12-29T16:36:30.138Z",
+      "content_hash": "04177b774bcc524313cc698832717b0cc72e459398fda3f9170261cdd1f11bde",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨帆"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 杨帆 ( 特任教授 ) 的个人主页 http://faculty.ustc.edu.cn/yangfan123/zh_CN/index.htm 特任教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yangfan123/zh_CN/zdylm/931399/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangfan123/zh_CN/zdylm/931400/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangfan123/zh_CN/zdylm/931401/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t68542daaa3c6db3c"
+      ]
+    }
+  ]
+}

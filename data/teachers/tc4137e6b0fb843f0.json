@@ -1,0 +1,132 @@
+{
+  "id": "tc4137e6b0fb843f0",
+  "name": "金长江",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "金长江"
+        ],
+        "units": [
+          "校医院",
+          "医院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3364"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinzhangjiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9dedb30ac23908ec",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a0e55ad75352d0f47456a4d9f8c756eacc5a88d7e63c8ae9f67f4ee50328abc9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinzhangjiang/zh_CN",
+        "faculty:3364"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinzhangjiang/zh_CN/index.htm",
+      "id": "sebe938c76c70b285",
+      "fetched_at": "2026-12-29T16:29:02.707Z",
+      "content_hash": "c3eedb390cc7eade492691f12d2df5e3be3c78559ded0aeedc45ada07ad9d66e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金长江"
+        ],
+        "directions": [
+          "蛋白质翻译后修饰调控",
+          "细胞周期调控",
+          "膜泡运输 论文成果更多",
+          "Jin C",
+          "Zhang Y",
+          "Zhu H",
+          "Ahmed K",
+          "Fu C",
+          "Ge L",
+          "Ding X",
+          "Chen Y",
+          "Ward T",
+          "Wu F",
+          "Cao X",
+          "Wang Q",
+          "Cai X",
+          "Ma H",
+          "Xue Y",
+          "Yao J",
+          "Liu D",
+          "Du J",
+          "Huang Y",
+          "Yang Y",
+          "Hu R",
+          "Jin C¶",
+          "Yu J",
+          "Lan J",
+          "Zhu Y",
+          "Li X",
+          "Lai X",
+          "Cheng Z",
+          "Ke Y",
+          "Wang F",
+          "Wang H",
+          "Wang W",
+          "Liu Z",
+          "Xu Y",
+          "Aikhionbare F",
+          "Yan H",
+          "Liu J",
+          "Powell M",
+          "Liang S",
+          "Wu Q",
+          "Reddy SE",
+          "Huang H",
+          "Ding X ¶",
+          "Pei S",
+          "Jiang K",
+          "Shi Y",
+          "Lai Y",
+          "Shen J",
+          "Teng M",
+          "Fei Q",
+          "Reddy ES",
+          "Zhu J",
+          "Yuan K",
+          "Li N",
+          "Huo Y",
+          "Yan F",
+          "Zhu T",
+          "Wang C",
+          "Lu J",
+          "Shaw A",
+          "Thomas K",
+          "Zhang J",
+          "Mann D",
+          "Liao J",
+          "Sun J",
+          "专利成果",
+          "姚雪彪",
+          "都建"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc4137e6b0fb843f0"
+      ]
+    }
+  ]
+}

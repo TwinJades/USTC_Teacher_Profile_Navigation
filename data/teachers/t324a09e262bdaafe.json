@@ -1,0 +1,162 @@
+{
+  "id": "t324a09e262bdaafe",
+  "name": "王冠中",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王冠中"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8933"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd3aa58814d586093",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "6e0828a7ab493a678f3d0c44e947f71c0d1fa015337b0bc9da3b966b9892cbc6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangguanzhong/zh_CN",
+        "faculty:8933"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王冠中"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 固体光学性质02 半导体纳米结构和器件03 有机半导体薄膜和器件"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "gzwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63603323"
+        ]
+      },
+      "id": "sa9b34062852860ca",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "c5d5fc0d4da433065953afa8bb56351e6749554a985da498a81b1a8756a5a8a2",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王冠中:gzwang@ustc.edu.cn",
+        "email:gzwang@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王冠中"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "gzwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603323"
+        ]
+      },
+      "id": "s2894bf2d4a45480a",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "f4fb87ce6cd58b72b468f23242fc0744d01c9a869abec1362e9c9a83aa37e836",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王冠中:gzwang@ustc.edu.cn",
+        "email:gzwang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/index.htm",
+      "id": "s3035a1df01669175",
+      "fetched_at": "2026-12-29T16:29:02.301Z",
+      "content_hash": "e6a8d4264b54dd901c6d39f08f1adac865dc5fc0634ce0bb9a980a057ffc7244",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王冠中"
+        ],
+        "directions": [
+          "表面物理",
+          "新型低维材料"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/zhym/254832/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/jxzy/254833/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/skxx/254834/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/jxcg/254835/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/hjxx/254836/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangguanzhong/zh_CN/zsxx/254837/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t324a09e262bdaafe"
+      ]
+    }
+  ]
+}

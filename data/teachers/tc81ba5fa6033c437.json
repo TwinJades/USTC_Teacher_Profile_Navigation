@@ -1,0 +1,67 @@
+{
+  "id": "tc81ba5fa6033c437",
+  "name": "余虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "余虎"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4023"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7316190d563e8d3f",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "abf68feb6e71a451a27ac503c32e88d236b86855e1411c6af55a5c39b6d52391",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuhu/zh_CN",
+        "faculty:4023"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/index.htm",
+      "id": "se90956cd9172b220",
+      "fetched_at": "2026-12-29T16:39:06.582Z",
+      "content_hash": "5984d34b6d845a98fec837b7addcb421d9a53322fbe34b3886dc87c0320fa550",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "余虎"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc81ba5fa6033c437"
+      ]
+    }
+  ]
+}

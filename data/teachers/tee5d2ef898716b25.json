@@ -1,0 +1,65 @@
+{
+  "id": "tee5d2ef898716b25",
+  "name": "丛靖婧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "丛靖婧"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:7371"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/congjingjing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s26df0de03314356b",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "40330866d78de84ef0e9cf801bc658253eb3ffca92a6504e445c72fa5ed40bdc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/congjingjing/zh_CN",
+        "faculty:7371"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/congjingjing/zh_CN/index.htm",
+      "id": "sd35eaa01d4b96208",
+      "fetched_at": "2026-12-29T16:42:07.682Z",
+      "content_hash": "9320efad7fdd6f50446c8ec659d3c232db416ab2351b2504804a2c96c745849e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丛靖婧"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "博士后研究员",
+          "研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tee5d2ef898716b25"
+      ]
+    }
+  ]
+}

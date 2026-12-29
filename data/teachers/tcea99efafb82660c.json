@@ -1,0 +1,111 @@
+{
+  "id": "tcea99efafb82660c",
+  "name": "周磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "周磊"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3108"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoulei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa17a5b86778fe3cd",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "dc1541c7fcc44f8b20dcaab42a111284bf75bd78cedaf22ef5b7182e519714fd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoulei1/zh_CN",
+        "faculty:3108"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周磊"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "周磊 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0520/c29507a516150/page.htm"
+        }
+      ],
+      "id": "s007d2da18bfcf608",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "65e992ab1e7402622d7f886ea42b402b292802e69400520e6413a1c57d97aeb9",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0520/c29507a516150/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoulei1/zh_CN/index.htm",
+      "id": "s0b46e95a4f3995f8",
+      "fetched_at": "2026-12-29T16:41:27.642Z",
+      "content_hash": "8cb163b0e8434f6fc4b253a46d44ff31c5de930e1091520d10443d7766d72e10",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周磊"
+        ],
+        "directions": [
+          "社会风险分析",
+          "数据安全治理",
+          "政策信息学与政策智能"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科大南校区公共事务学院521"
+        ],
+        "honors": [
+          "开发多篇案例入选加拿大Ivey案例库、中国专业学位案例中心案例库",
+          "曾获第三届“全国百篇优秀管理案例”奖、第七届中国研究生公共管理案例大赛“全国百强”（指导老师）、安徽省教学成果奖“二等奖”、合肥市D类高层次人才（市级领军人才）、中国科学技术大学“墨子杰出青年”等荣誉"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcea99efafb82660c"
+      ]
+    }
+  ]
+}

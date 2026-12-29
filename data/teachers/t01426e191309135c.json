@@ -1,0 +1,93 @@
+{
+  "id": "t01426e191309135c",
+  "name": "毛芸芸",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "毛芸芸"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3938"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc8d35df48c7f33ce",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "22ab1f468e8a4462b5bdd6ac9ba18c82c70e45a83633e045a3b24174d4ba4297",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/maoyunyun/zh_CN",
+        "faculty:3938"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/index.htm",
+      "id": "s09afe50e445439fe",
+      "fetched_at": "2026-12-29T16:42:53.046Z",
+      "content_hash": "1d491b99c00414e151e69b7bce5316da3c9b08714b18d0118671ebd258e7dd10",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毛芸芸"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/zhym/94992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/jxzy/94993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/skxx/94994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/jxcg/94995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/hjxx/94996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/maoyunyun/zh_CN/zsxx/94997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t01426e191309135c"
+      ]
+    }
+  ]
+}

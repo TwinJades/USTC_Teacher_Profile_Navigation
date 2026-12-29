@@ -1,0 +1,90 @@
+{
+  "id": "t5582c02aec1bd3d3",
+  "name": "焦学琛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "焦学琛"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:8430"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c00dee557359920",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "ee12e2804d63c5a0108a5cbdfb1720d596066fe5aca26dea061915b989ef76e5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Jiao/zh_CN",
+        "faculty:8430"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/index.htm",
+      "id": "s79c48d1fcaed8dae",
+      "fetched_at": "2026-12-29T16:35:26.591Z",
+      "content_hash": "e8aed34eb28732fe209b33e80284328010af937dcffba11e55767aa9161307b5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "焦学琛"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/zhym/238736/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/jxzy/238737/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/skxx/238738/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/jxcg/238739/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/hjxx/238740/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/Jiao/zh_CN/zsxx/238741/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5582c02aec1bd3d3"
+      ]
+    }
+  ]
+}

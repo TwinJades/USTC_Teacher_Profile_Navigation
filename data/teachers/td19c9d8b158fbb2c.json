@@ -1,0 +1,136 @@
+{
+  "id": "td19c9d8b158fbb2c",
+  "name": "周俊兰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "周俊兰"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4489"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sca24788128011aaf",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "40060bce20ee310f642a72b50b2bf4068a0b8061cefa83528583e293e411c493",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoujunlan/zh_CN",
+        "faculty:4489"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周俊兰"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "junlz@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "周俊兰 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602571/page.htm"
+        }
+      ],
+      "id": "s239211a958edb348",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "f8181f191e0be98db0f78ec1d02beadd66b6c71d687ae45e1eec49812fd26199",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602571/page.htm",
+        "email:junlz@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/index.htm",
+      "id": "s13e3678761d8028e",
+      "fetched_at": "2026-12-29T16:29:02.545Z",
+      "content_hash": "e29f37baf91123b44541d2d2dea861514afc5eed76ab34a1279d7d416abd306f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周俊兰"
+        ],
+        "directions": [
+          "英语教学",
+          "翻译"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "1999.09~2002.07，中国科学技术大学外语系研究生"
+        ],
+        "experience": [
+          "1999.07至今，中国科学技术大学外语系教师（其中2013年——2015年借调校国际合作与交流部、科学院国际合作局、发展中国家TWAS秘书处）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/zhym/112624/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/jxzy/112625/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/skxx/112626/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/jxcg/112627/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/hjxx/112628/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujunlan/zh_CN/zsxx/112629/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td19c9d8b158fbb2c"
+      ]
+    }
+  ]
+}

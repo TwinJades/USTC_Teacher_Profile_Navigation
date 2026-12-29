@@ -1,0 +1,135 @@
+{
+  "id": "t9d3adb643f578a1b",
+  "name": "陈初升",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "陈初升"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2758"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa84bd9444d1445eb",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a9d3843f5a08dc8bae09df29d8fa921e8a2f12f5011ba4d2623497571b31a43c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenchusheng/zh_CN",
+        "faculty:2758"
+      ]
+    },
+    {
+      "url": "https://mse.ustc.edu.cn/3333/list2.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈初升"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "材料科学与工程系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈初升 个人页面",
+          "url": "https://mse.ustc.edu.cn/2010/0707/c3333a28958/page.htm"
+        }
+      ],
+      "id": "se8c1ae95f9c49ade",
+      "fetched_at": "2026-12-29T16:45:53.605Z",
+      "content_hash": "f34f34d2ee0cc546279b6b33631c660a4e4f6e8803137fe698f7e1690c23ffc6",
+      "collector": "colleges",
+      "anchors": [
+        "mse.ustc.edu.cn/2010/0707/c3333a28958/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/index.htm",
+      "id": "s4021149dbaeacae0",
+      "fetched_at": "2026-12-29T16:29:02.660Z",
+      "content_hash": "9abbb368fbec99efad614da76bb693fd339be67f9ce07f7198b5a538f242e5db",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈初升"
+        ],
+        "directions": [
+          "主要研究兴趣是无机材料的合成、制备、加工、结构、输运性质及其内在相互关系，面向能源和环境应用的关键材料和过程技术"
+        ],
+        "education": [
+          "无机化学学士，中国科技大学，1983",
+          "无机化学硕士，中国科技大学，1986",
+          "材料科学博士，荷兰TWENTE大学，1994"
+        ],
+        "experience": [
+          "材料科学与工程系 教授",
+          "中国科学技术大学 副校长"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/zhym/57232/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/jxzy/57233/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/skxx/57234/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/jxcg/57235/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/hjxx/57236/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenchusheng/zh_CN/zsxx/57237/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9d3adb643f578a1b"
+      ]
+    }
+  ]
+}

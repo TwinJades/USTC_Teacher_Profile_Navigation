@@ -1,0 +1,44 @@
+{
+  "id": "tb94ca62f1ec2376b",
+  "name": "金一",
+  "sources": [
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金一"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "高时空分辨率成像探测与智能感知",
+          "人工智能赋能科学仪器",
+          "多模态大模型及智能体"
+        ],
+        "titles": [
+          "特任教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "金一 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2026/0916/c19780a753594/page.htm"
+        }
+      ],
+      "id": "seed16a9bcbcddd6b",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "ca681b2ae7b385ea3753fb6df2a78f19a9480d0276e5d35abdb3fd4ec695252c",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2026/0916/c19780a753594/page.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "tab65d73783d9606d",
+  "name": "童中华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "童中华",
+          "Tong Zhonghua"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6868"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6dabbd41616d722",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "cd0fc0251d4be5480c262e64d04dc25cf109148b30c5302db8eb7aaa5c8bdc7e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tongzhonghua/zh_CN",
+        "faculty:6868"
+      ]
+    },
+    {
+      "url": "https://soe.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "环境学院 · 副高级",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "童中华"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "directions": [
+          "纳米材料环境效应、",
+          "污染物生物毒性及作用机理",
+          "了解详情 >"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "童中华 个人页面",
+          "url": "https://soe.ustc.edu.cn/2021/0624/c26809a514320/page.htm"
+        }
+      ],
+      "id": "s137208ab719d5287",
+      "fetched_at": "2026-12-29T16:45:58.251Z",
+      "content_hash": "d02ceba57d707b05be92fc8b58db73cdcb911e53f45152a523eb949b75fb3906",
+      "collector": "colleges",
+      "anchors": [
+        "soe.ustc.edu.cn/2021/0624/c26809a514320/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/index.htm",
+      "id": "se324c4b9b2e4be47",
+      "fetched_at": "2026-12-29T16:43:08.811Z",
+      "content_hash": "ba8d8611d77894e92a5f914544b93a68278230ed1e7a93f2d629ddded8839273",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "童中华",
+          "Tong Zhonghua"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/zhym/188752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/jxzy/188753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/skxx/188754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/jxcg/188755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/hjxx/188756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tongzhonghua/zh_CN/zsxx/188757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tab65d73783d9606d"
+      ]
+    }
+  ]
+}

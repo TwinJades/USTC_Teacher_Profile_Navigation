@@ -1,0 +1,154 @@
+{
+  "id": "td02e271fc28106e4",
+  "name": "陈卿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "陈卿"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7375"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sddc240d8e6a50421",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "52fb50057cce628e6a8e3fa521455692bcf6fbcba7b59ce30f43ad60db198e71",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenqing/zh_CN",
+        "faculty:7375"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈卿"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "qchen@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607509"
+        ],
+        "offices": [
+          "1427"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "陈卿 教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd64dac44c3aae404",
+      "fetched_at": "2026-12-29T16:45:52.881Z",
+      "content_hash": "6e8a37251dbd41dfef5ccbc2d9c122ca19b41eb105060391cec64d55c330f916",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenqing/zh_CN",
+        "email:qchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/index.htm",
+      "id": "s5fb43ecb5cc5ddaa",
+      "fetched_at": "2026-12-29T16:35:57.150Z",
+      "content_hash": "280f0099ee99e74494436a69a1dfd7579f1baf7d90ffa9ec2d85ac097a69df46",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈卿"
+        ],
+        "directions": [
+          "Kahler几何中的变分问题",
+          "可积系统与子流形几何学",
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1983年毕业后留校任职",
+          "1993年至1996年在东京大学学习并取得博士学位"
+        ],
+        "experience": [
+          "1978年进入中国科学技术大学数学学院，1983年毕业后留校任职，1993年至1996年在东京大学学习并取得博士学位。",
+          "现任中国科学技术大学数学学院教授、博士生导师，同时担任管理委员会for the Special Class for the Gifted Young at USTC的director。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/zhym/204976/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/jxzy/204977/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/skxx/204978/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/jxcg/204979/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/hjxx/204980/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenqing/zh_CN/zsxx/204981/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td02e271fc28106e4"
+      ]
+    }
+  ]
+}

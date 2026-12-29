@@ -1,0 +1,71 @@
+{
+  "id": "t72bf9972aea8bb20",
+  "name": "杨晖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "杨晖"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:1729"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yanghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s35949454f5cd8fa7",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "1db3fb05eb88ad049a7e7c60c1176dc95888785c6fc11d96943e93014220dd66",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yanghui/zh_CN",
+        "faculty:1729"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yanghui/zh_CN/index.htm",
+      "id": "sc458a90fa49df7b3",
+      "fetched_at": "2026-12-29T16:40:38.968Z",
+      "content_hash": "f0ddaceb44d054e2f30b9e031752b41b39a656202eaea9e19c1d656b5e6f32c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨晖"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yanghui/zh_CN/zsxx/24309/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t72bf9972aea8bb20"
+      ]
+    }
+  ]
+}

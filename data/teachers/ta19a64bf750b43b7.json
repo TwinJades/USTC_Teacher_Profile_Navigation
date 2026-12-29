@@ -1,0 +1,170 @@
+{
+  "id": "ta19a64bf750b43b7",
+  "name": "李京",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "李京"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8135"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lijing12345678/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd94014db21216f3b",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "36185798dd155fed8c78e62718930972f9c9a92aab5847b2a8ae1fd7295a956b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lijing12345678/zh_CN",
+        "faculty:8135"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李京"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "组合软件技术",
+          "大型网络系统",
+          "分布式算法"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "lj@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李京 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460094/page.htm"
+        }
+      ],
+      "id": "sa02f49631c94e440",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "31a5ca7054dbdf216634f6bf3e957664ce5425cf6b303b5d3d9d4c331c8d61ef",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460094/page.htm",
+        "email:lj@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lijing12345678/zh_CN/index.htm",
+      "id": "s0aaf95e8bde1f839",
+      "fetched_at": "2026-12-29T16:29:00.441Z",
+      "content_hash": "331d087d33e91d6dd289c871a38888399b19cc298b66dd29d270e7587a0b6525",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李京"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "曾任校网络信息中心主任、超级计算中心主任，安徽省教育和科研计算机网网络中心主任。"
+        ],
+        "honors": [
+          "1998年入选中国科学院“百人计划”（终期评估优秀）",
+          "2004年入选七部委“新世纪百千万人才工程”国家级人选",
+          "2008年作为引进人才调入中国科学技术大学国家高性能计算中心（合肥）",
+          "曾多次获国家和省部级科技进步奖"
+        ],
+        "groups": [
+          "中国科大-联想云计算联合实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta19a64bf750b43b7"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460094/page.htm",
+      "title": "李京 · 学院主页",
+      "id": "s4d068830401eeeaa",
+      "fetched_at": "2026-12-29T17:13:41.268Z",
+      "content_hash": "68b123dae1ab40f02c1eba569d966b4d85deda249fbb7ec6ec6ae7fa6a021ec5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李京"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "组合软件技术",
+          "大型网络系统和分布式算法"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "lj@ustc.edu.cn"
+        ],
+        "education": [
+          "1987年毕业于中国科技大学计算机系",
+          "1990年和1993年分别在该校获计算机软件硕士和博士学位"
+        ],
+        "experience": [
+          "1993年6月至1996年4月在中国科技大学任教，任职副教授，并行分布中心主任。",
+          "2005年任中国人保寿险有限公司信息技术部副总经理主持工作。",
+          "现任网络信息中心主任。"
+        ],
+        "honors": [
+          "获国家科技进步二等奖、中国科学院科技进步一等奖、中石化科技进步一等奖、中国人民银行科技进步奖等多项奖励。",
+          "2008年作为引进人才调入中国科技大学国家高性能计算中心（合肥）",
+          "获国家科技进步二等奖、中国科学院科技进步一等奖、中石化科技进步一等奖、中国人民银行科技进步奖等多项奖励"
+        ],
+        "ids": [
+          "email:lj@ustc.edu.cn"
+        ],
+        "birth_year": 1966
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta19a64bf750b43b7",
+        "email:lj@ustc.edu.cn"
+      ]
+    }
+  ]
+}

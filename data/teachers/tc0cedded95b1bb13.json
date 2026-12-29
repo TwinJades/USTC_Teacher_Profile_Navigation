@@ -1,0 +1,90 @@
+{
+  "id": "tc0cedded95b1bb13",
+  "name": "王林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "王林"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "助教"
+        ],
+        "ids": [
+          "faculty:21966"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanglin12345/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0d28789f8306f932",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bc4b68b1378675288d1bd8052239d747ff36c7cf8fc9fed6ae1190aaf3b1a27b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanglin12345/zh_CN",
+        "faculty:21966"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list2.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王林"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王林 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2022/0911/c1451a567663/page.htm"
+        }
+      ],
+      "id": "s87da224df91f9fd3",
+      "fetched_at": "2026-12-29T16:45:58.122Z",
+      "content_hash": "fe1f3b9d86bec5af376bfc6d3b3e28faba429a154d9f0a523a64c73f7fa07880",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2022/0911/c1451a567663/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanglin12345/zh_CN/index.htm",
+      "id": "s459ee83204b4322c",
+      "fetched_at": "2026-12-29T16:29:02.739Z",
+      "content_hash": "0173a6e8e57f56b576c7af42b7104352e8c0dd4d3058ab0546fdde8aa41b3593",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王林"
+        ],
+        "titles": [
+          "助教"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc0cedded95b1bb13"
+      ]
+    }
+  ]
+}

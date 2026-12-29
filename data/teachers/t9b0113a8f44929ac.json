@@ -1,0 +1,219 @@
+{
+  "id": "t9b0113a8f44929ac",
+  "name": "陈士祥",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "陈士祥"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:23119"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4256facfb3507d6f",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "d14cd07cba890030802f88ba015de1f4149d7f8170f676954c92f8f5b3eb0299",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenshixiang/zh_CN",
+        "faculty:23119"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "陈士祥"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070105 运筹学与控制论"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070105 运筹学与控制论"
+        ],
+        "ids": [
+          "dslx:6570294"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（陈士祥）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6570294"
+        }
+      ],
+      "id": "s7c1120114239e980",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "a3cf4e7c37971438b072251f853d9f0b249a343412442f667ac3df349dec97d8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570294"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "陈士祥"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、优化算法",
+          "2、运筹学"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6570294"
+        ]
+      },
+      "id": "s7cfa2bba699502ae",
+      "fetched_at": "2026-12-29T16:10:56.945Z",
+      "content_hash": "80d937ac92f1e94f89ae4495a4198e368c69bb21d3d121fdcff883ea03ae634e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570294"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈士祥"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "应用数学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "shxchen@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼624"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "陈士祥 教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/index/698248/list/index.htm"
+        }
+      ],
+      "id": "scd78a0be09d0c400",
+      "fetched_at": "2026-12-29T16:45:52.881Z",
+      "content_hash": "2969fcd578288be1707cfbee15b7bfbfc2a006831a8afa9a3615f392e553f332",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenshixiang/zh_CN",
+        "email:shxchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/index.htm",
+      "id": "s606f62a4d9962fd0",
+      "fetched_at": "2026-12-29T16:29:00.098Z",
+      "content_hash": "1fe0542baa76822bd2dc2bda1dd189e363131109a664594af0d9db143d2c0f6d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈士祥"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "数学新楼624"
+        ],
+        "education": [
+          "2011.9-2015.6 南京大学 | 数学与应用数学 | 学士 | 本科",
+          "2015.8-2019.7 香港中文大学 | 运筹学 | 博士 | 博士研究生毕业"
+        ],
+        "experience": [
+          "2023.5-至今 中国科学技术大学 | 数学科学学院 | 特任研究员",
+          "2021.9-2023.4 京东科技 | 探索研究院 | 算法科学家",
+          "2019.9-2021.8 Texas A&M University | 博士后"
+        ],
+        "honors": [
+          "2024年SIAM Review SIGEST奖"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录",
+          "现阶段主要兴趣为分布式优化算法、流形上的优化等，希望能和广大同行进行深度交流和合作，欢迎感兴趣的数理背景优秀或者编程能力较好的本科生和研究生随时联系。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/zdylm/996334/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/zdylm/996335/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/zh_CN/zdylm/996336/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9b0113a8f44929ac"
+      ]
+    }
+  ]
+}

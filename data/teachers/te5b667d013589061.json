@@ -1,0 +1,105 @@
+{
+  "id": "te5b667d013589061",
+  "name": "吴刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "吴刚"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6632"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wugang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a4e08bc0586ab14",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "738bfff08f3e936f84ba6356f7fe0a7ef0bf2a34d5e8acfcb44d172f5813afca",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wugang/zh_CN",
+        "faculty:6632"
+      ]
+    },
+    {
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 师资力量",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴刚"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "自动化系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "吴刚 个人页面",
+          "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484884/page.htm"
+        }
+      ],
+      "id": "s2961cd59bf5783da",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "beb5a3d8d5c0da27234b4eca023f6e966ae29c1d9e1b4f400975ca2b699d8a2d",
+      "collector": "colleges",
+      "anchors": [
+        "auto.ustc.edu.cn/2021/0510/c25976a484884/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wugang/zh_CN/index.htm",
+      "id": "s632ae8b5839481dd",
+      "fetched_at": "2026-12-29T16:37:58.326Z",
+      "content_hash": "6721dbd2b82ae86fdc408d5a893860809f7b9bb616648d9d2b17799972902434",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴刚"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "中国科学技术大学信息科学技术学院自动化系教授、博士生导师"
+        ],
+        "honors": [
+          "获省部级奖励六项"
+        ],
+        "groups": [
+          "中国科学技术大学教学实验室"
+        ],
+        "birth_year": 1964
+      },
+      "collector": "detail",
+      "anchors": [
+        "te5b667d013589061"
+      ]
+    }
+  ]
+}

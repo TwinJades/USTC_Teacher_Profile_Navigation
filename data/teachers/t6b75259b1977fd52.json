@@ -1,0 +1,141 @@
+{
+  "id": "t6b75259b1977fd52",
+  "name": "胡伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "胡伟",
+          "Wei Hu"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:6714"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s046409e23f9c2017",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "599b82bb34f503b80dd0c2c6189df536a0edef0f0edc8f245ffb7da8ef694355",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huwei1/zh_CN",
+        "faculty:6714"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "胡伟",
+          "Wei Hu"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:6714"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2516d4b44930298a",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "2164a970de33ad4cccc09ff546528122b47d75afe5c4bfb3c3ecca92bab53c5b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huwei1/zh_CN",
+        "faculty:6714"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/index.htm",
+      "id": "se442a34f36dcb28d",
+      "fetched_at": "2026-12-29T16:29:01.683Z",
+      "content_hash": "7cd7a510f4f7e6940af29d0df95f45ef4b2223a76a0a33da7bfa01ac72c49c2a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡伟",
+          "Wei Hu"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "weihulp@ustc.edu.cn"
+        ],
+        "offices": [
+          "高新校区3号学科楼356室"
+        ],
+        "recruitment": [
+          "登录 胡伟 特任研究员 教师英文名称：Wei Hu 电子邮箱： 职务：智能化学党支部副书记、博士生导师 学历：博士研究生毕业 办公地点：高新校区3号学科楼356室 联系方式：weihulp@ustc.edu.cn 学位：博士 毕业院校：瑞典皇家工学院、中国科学技术大学 学科：化学",
+          "职务：智能化学党支部副书记、博士生导师",
+          "学历：博士研究生毕业"
+        ],
+        "groups": [
+          "精准智能化学全国重点实验室"
+        ],
+        "ids": [
+          "email:weihulp@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/zdylm/1033731/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/zdylm/1033732/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huwei1/zh_CN/zdylm/1033733/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6b75259b1977fd52",
+        "email:weihulp@ustc.edu.cn"
+      ]
+    }
+  ]
+}

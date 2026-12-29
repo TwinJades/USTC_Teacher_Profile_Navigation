@@ -1,0 +1,66 @@
+{
+  "id": "tc30beaef29bcb643",
+  "name": "冯福利",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "冯福利"
+        ],
+        "units": [
+          "人工智能与数据科学学",
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:19969"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengfuli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s237f511237d5b334",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "043399c88f071088742739141d77e9597add0fc84f7fe7fac1e39dcc84b8dff2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengfuli/zh_CN",
+        "faculty:19969"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengfuli/zh_CN/index.htm",
+      "id": "sb7859a3885e265df",
+      "fetched_at": "2026-12-29T16:40:48.295Z",
+      "content_hash": "59fc5f8d63eb665b1018e97cd4bd99d246e4eb68205fb56dc0ed03d0f88fffdd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯福利"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "emails": [
+          "fulifeng93@gmail.com"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc30beaef29bcb643"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "t79a63cbbe1f2d441",
+  "name": "杨亚宁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "杨亚宁"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8214"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangyaning/zh_CN/index.htm"
+        }
+      ],
+      "id": "s66cd3b3ee0b882b2",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "e26558a7442622fd0067138cbba0c6c5b864ddabcf3e98e7fd87cea6cd2d0b90",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangyaning/zh_CN",
+        "faculty:8214"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杨亚宁"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8214"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangyaning/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd6e5f34198d019d",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "9889dc0a1ac5116c4d6760dc199d4ff5a67788dd48f605f65e23f2f73d2600d7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangyaning/zh_CN",
+        "faculty:8214"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangyaning/zh_CN/index.htm",
+      "id": "s42077e88e908356f",
+      "fetched_at": "2026-12-29T16:37:23.634Z",
+      "content_hash": "97bc55f45fd68a678b8e205dfea0110f6bd82803806db594383114c7168bb7cd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨亚宁"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [
+          "生物统计"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t79a63cbbe1f2d441"
+      ]
+    }
+  ]
+}

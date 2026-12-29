@@ -1,0 +1,78 @@
+{
+  "id": "t60becd579e05eb95",
+  "name": "杨鸣雷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "杨鸣雷"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:25585"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangminglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf641b0120a883dda",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b4c19b926d7c45d2186de42208c9e9b009065d2c42943f5439e28be6bf38f369",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangminglei/zh_CN",
+        "faculty:25585"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangminglei/zh_CN/index.htm",
+      "id": "sb13b8a69e909d9ed",
+      "fetched_at": "2026-12-29T16:29:02.671Z",
+      "content_hash": "491fa83395db168e91f993005edd16cb9a81189f5d254318c761e38b3dd853ec",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨鸣雷"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 杨鸣雷 特任教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yangminglei/zh_CN/zdylm/939589/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangminglei/zh_CN/zdylm/939590/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangminglei/zh_CN/zdylm/939591/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t60becd579e05eb95"
+      ]
+    }
+  ]
+}

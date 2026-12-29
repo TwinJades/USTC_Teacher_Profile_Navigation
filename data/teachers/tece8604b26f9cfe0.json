@@ -1,0 +1,115 @@
+{
+  "id": "tece8604b26f9cfe0",
+  "name": "苏政（Zheng Su）",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "苏政（Zheng Su）",
+          "Zheng Su"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:23182"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suz/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbfc49edef901191a",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b684bd3c266e67ead133ef0b8dab078473925a45378f7e27100df8c0b90ada19",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suz/zh_CN",
+        "faculty:23182"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/suz/zh_CN/index.htm",
+      "id": "sbbcc087572b2f95a",
+      "fetched_at": "2026-12-29T16:29:00.195Z",
+      "content_hash": "6225131282d2c7a74fea20df43c31932e06135f9a6593636b928cb4c0d14d415",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苏政（Zheng Su）"
+        ],
+        "directions": [
+          "骨假体周围感染防治",
+          "细菌生物膜结构揭示",
+          "生物膜器官芯片构建",
+          "便携式感染检测设备"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "研究生导师"
+        ],
+        "emails": [
+          "suz924@ustc.edu.cn"
+        ],
+        "education": [
+          "于 2019 年在中国科学技术大学获得博士学位",
+          "跟随朱晨主任、王育才教授完成博士后培训"
+        ],
+        "experience": [
+          "跟随朱晨主任、王育才教授完成博士后培训，于 2022 年晋升为中国科学技术大学附属第一医院副研究员。"
+        ],
+        "groups": [
+          "骨科实验室",
+          "安徽省优秀研究生导师团队",
+          "安徽省教育厅优秀科研创新团队"
+        ],
+        "ids": [
+          "scholar:JDCVQRoAAAAJ",
+          "orcid:0000-0002-0719-9441",
+          "email:suz924@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "Researchgate个人主页",
+          "url": "https://www.researchgate.net/profile/Zheng-Su"
+        },
+        {
+          "kind": "academic",
+          "title": "Scholar.google个人主页",
+          "url": "https://scholar.google.com/citations?hl=en&tzom=-480&user=JDCVQRoAAAAJ"
+        },
+        {
+          "kind": "academic",
+          "title": "ORCID个人主页",
+          "url": "https://orcid.org/0000-0002-0719-9441"
+        },
+        {
+          "kind": "personal",
+          "title": "WOS个人主页",
+          "url": "https://webofscience.clarivate.cn/wos/author/record/E-5600-2019"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tece8604b26f9cfe0",
+        "email:suz924@ustc.edu.cn"
+      ]
+    }
+  ]
+}

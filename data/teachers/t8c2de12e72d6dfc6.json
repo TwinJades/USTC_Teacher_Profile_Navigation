@@ -1,0 +1,162 @@
+{
+  "id": "t8c2de12e72d6dfc6",
+  "name": "吴锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "吴锋"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6052"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wufeng02/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc916f90d4a7add35",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "b08e3a32b8518da1353cd86fd53d2421c92bdbfbedee7ee8d8ec68690a9e108c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wufeng02/zh_CN",
+        "faculty:6052"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "吴锋"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6052"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wufeng02/zh_CN/index.htm"
+        }
+      ],
+      "id": "se7dc81cddb93b022",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "b86bf10366ff974a157e2ccc9273d0aba44f5fc405ccc461c4a654e4475599e0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wufeng02/zh_CN",
+        "faculty:6052"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴锋"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "智能机器人",
+          "多智能体系统",
+          "强化学习"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "wufeng02@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "吴锋 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460138/page.htm"
+        }
+      ],
+      "id": "sbc258e8ebb9452e1",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "4d626ad33ecdf507878ac3a3f7d4ebc85e0b41f443bef8b7418cb041e4ab5434",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460138/page.htm",
+        "email:wufeng02@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wufeng02/zh_CN/index.htm",
+      "id": "s676cee2eb9b55d14",
+      "fetched_at": "2026-12-29T16:42:17.863Z",
+      "content_hash": "fdfdb2be619284919f4959d07d9ecf319ce8fc51d371c5330c01252380e1b95f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴锋"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2006年获中国科学技术大学计算机科学与技术学士学位",
+          "2011年获中国科学技术大学计算机应用技术博士学位",
+          "2011年至2014年于英国南安普顿大学（University of Southampton）电子与计算机工程学院任博士后研究员"
+        ],
+        "experience": [
+          "2011年至2014年于英国南安普顿大学（University of Southampton）电子与计算机工程学院任博士后研究员。"
+        ],
+        "honors": [
+          "入选中国科学院青年创新促进会"
+        ],
+        "recruitment": [
+          "2011年至2014年于英国南安普顿大学（University of Southampton）电子与计算机工程学院任博士后研究员。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8c2de12e72d6dfc6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "t2e1bdedb7acca817",
+  "name": "杨晓冬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杨晓冬",
+          "Xiaodong Yang"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:19565"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangxiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se7955d0f60cc0560",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "9e474d695ac6195e7cef68e9f0b68d8a45ad70e03f5bf303dfa948187b6620b5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangxiaodong/zh_CN",
+        "faculty:19565"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangxiaodong/zh_CN/index.htm",
+      "id": "sb41594b46075acc0",
+      "fetched_at": "2026-12-29T16:29:01.377Z",
+      "content_hash": "7017a5793696d023f39fb516a593f3c9e8d4adec249f8494dffe7accc562a147",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨晓冬",
+          "Xiaodong Yang"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "教学行政楼1105室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2e1bdedb7acca817"
+      ]
+    }
+  ]
+}

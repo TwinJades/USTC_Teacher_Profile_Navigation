@@ -1,0 +1,97 @@
+{
+  "id": "te86d2f8c4de95ab4",
+  "name": "李煜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "李煜",
+          "Yu Li"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:27539"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyu1234567891011/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdc30937723b3c762",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "89aa425459375f546b9d3c50b984fd00e1a58510bc6fc00fb8ab7439c2c05505",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyu1234567891011/zh_CN",
+        "faculty:27539"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyu1234567891011/zh_CN/index.htm",
+      "id": "s9bd4ecc0a3c0b6a4",
+      "fetched_at": "2026-12-29T16:29:01.767Z",
+      "content_hash": "2d33754d04199b89d5654a1d230f502cd7ea7573547317284cfd24d0e5dbe87b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李煜"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2017.9-2022.11 中国科学技术大学 | 生物医学工程 | 博士 | 博士研究生毕业",
+          "2013.9-2017.6 安徽大学 | 电子信息工程 | 学士 | 本科"
+        ],
+        "honors": [
+          "中国科学技术大学特任副研究员、安徽省高层次人才"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liyu1234567891011/zh_CN/zdylm/1012352/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liyu1234567891011/zh_CN/zdylm/1012353/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liyu1234567891011/zh_CN/zdylm/1012354/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te86d2f8c4de95ab4"
+      ]
+    }
+  ]
+}

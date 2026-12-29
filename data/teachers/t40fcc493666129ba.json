@@ -1,0 +1,61 @@
+{
+  "id": "t40fcc493666129ba",
+  "name": "吴超鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "吴超鹏"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4387"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuchaopeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s748e846db2ef3e42",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "725676c58afc6cccb1a547d4e195e5c71412472a9fe8d7929f56d533fe0487c4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuchaopeng/zh_CN",
+        "faculty:4387"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuchaopeng/zh_CN/index.htm",
+      "id": "s4a0c60b5db56ba4c",
+      "fetched_at": "2026-12-29T16:38:36.803Z",
+      "content_hash": "30f35b988a8e0012862d59124809643d39080547e352cd8d2665349dd69f0719",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴超鹏"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t40fcc493666129ba"
+      ]
+    }
+  ]
+}

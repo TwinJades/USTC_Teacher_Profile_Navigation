@@ -1,0 +1,145 @@
+{
+  "id": "t707e3ffe8dd721e6",
+  "name": "何晓业",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=26&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 26 页）",
+      "facts": {
+        "names": [
+          "何晓业"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1901"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1727a2dc7f548a57",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "52999758d919fd6ba6eaec6d8d1efb8c720b6ebec5d1dd5769051475118ac754",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hexiaoye/zh_CN",
+        "faculty:1901"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5096&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：核科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "何晓业"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "正高级工程师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1901"
+        ],
+        "disciplines": [
+          "核科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/index.htm"
+        }
+      ],
+      "id": "se52c22391e7a38f3",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "bb8cabdaef49bc3cc16b9b6870350f1eee447c23e0b3c5b2bfbf0c07ac22437c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hexiaoye/zh_CN",
+        "faculty:1901"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/index.htm",
+      "id": "s82a887a35950a8eb",
+      "fetched_at": "2026-12-29T16:43:36.568Z",
+      "content_hash": "a84c3f98f5ce43583dc25eb9bfb15735b1fff4a1f2934f9f46d27014c95c0edd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何晓业"
+        ],
+        "directions": [
+          "粒子加速器准直测量的理论、方法、技术和仪器研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "国家同步辐射实验室2号楼"
+        ],
+        "experience": [
+          "参加了合肥光源一期工程建设，作为准直系统负责人完成合肥光源二期工程(1998-2004)、合肥光源升级改造工程(2010-2015)、红外自由电子工程项目 (2016-2021)等工程中的准直工作。"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 同专业博导 同专业硕导 何晓业 的个人主页 http://faculty.ustc.edu.cn/hexiaoye/zh_CN/index.htm 博士生导师 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 办公地点：国家同步辐射实验室2号楼 联系方式：0551 63603302 学位：博士 毕业院校：中国科学技术大学 学科： 核科学与技术",
+          "欢迎您的访问",
+          "学历：研究生(博士)毕业"
+        ],
+        "groups": [
+          "国家同步辐射实验室",
+          "中国科学技术大学国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/zdylm/992133/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/zdylm/992134/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hexiaoye/zh_CN/zdylm/992135/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t707e3ffe8dd721e6"
+      ]
+    }
+  ]
+}

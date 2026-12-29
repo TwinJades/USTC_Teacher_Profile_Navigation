@@ -1,0 +1,93 @@
+{
+  "id": "tb6b22f7d4e8875ca",
+  "name": "王雨松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "王雨松"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1014"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd61620b190f77805",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "b69dfe190d92e733014ff8975d1b68aef43f130e9548a4d82cde431b0139160b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyusong/zh_CN",
+        "faculty:1014"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/index.htm",
+      "id": "s1e051cb9b6cbf18a",
+      "fetched_at": "2026-12-29T16:40:23.031Z",
+      "content_hash": "eefe8305b7bb34da524c65c683b811c3250469e53791c0e24f78587768ec4f1c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王雨松"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 当前位置: 中文主页 >>"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/zhym/1424/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/jxzy/1425/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/skxx/1426/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/jxcg/1427/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/hjxx/1428/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangyusong/zh_CN/zsxx/1429/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb6b22f7d4e8875ca"
+      ]
+    }
+  ]
+}

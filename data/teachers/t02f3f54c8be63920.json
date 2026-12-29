@@ -1,0 +1,81 @@
+{
+  "id": "t02f3f54c8be63920",
+  "name": "陈十一",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "陈十一"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080103 流体力学"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜工程科学学院｜0801力学｜080103 流体力学"
+        ],
+        "ids": [
+          "dslx:6570711"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（陈十一）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6570711"
+        }
+      ],
+      "id": "sa5b06c223e9d2062",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "bb98df59cc821f3b9eadbfe5c8e640c1fb1127b2c2a2359ddfb842b17b1807cb",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570711"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "陈十一"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080100 力学"
+        ],
+        "directions": [
+          "1、主要从事湍流理论与计算流体力学方面的工作。利用直接数值模拟，系统研究了湍流速度场、被动标量场等相关物理量的标度律和时空结构；与合作者提出映射封闭理论，给出了对流扩散、化学反应湍流系统中的概率密度函数；与合作者一起提出二维湍流中大尺度旋涡形成机理，解释了能量反级串现象；发展了格子玻尔兹曼方法，多尺度混合算法与约束大涡模拟等计算流体力学新方法，这些方法在工程实际中得到了应用。 研究方向包括：湍流理论；大涡模拟与亚格子模型；直接数值模拟；湍流的工业应用研究；多相流与燃烧物理；多尺度动力学系统和多尺度计算方法；颗粒介质物理。",
+          "2、-"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080100 力学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6570711"
+        ]
+      },
+      "id": "s16ac5ff8b35e7662",
+      "fetched_at": "2026-12-29T16:10:56.945Z",
+      "content_hash": "cccc44b5bebc16c0d4e37ad9176b3e19e79a0707f2ebeafa91b172645b4d65aa",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570711"
+      ]
+    }
+  ]
+}

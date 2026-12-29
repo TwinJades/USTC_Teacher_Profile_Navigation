@@ -1,0 +1,124 @@
+{
+  "id": "t9cfd13c8a25f8d93",
+  "name": "王浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "王浩"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:9384"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghao1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s83c211815ba3f4c8",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "5a0389634ef0702948bdfe79fb8c976ba7e64fd3ae95b4c01d63a71663ba08d7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghao1/zh_CN",
+        "faculty:9384"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list4.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王浩"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "高速高分辨三维显微成像及图像智能处理技术等"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王浩 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690194/page.htm"
+        }
+      ],
+      "id": "sbc373f52c4fb029f",
+      "fetched_at": "2026-12-29T16:45:56.328Z",
+      "content_hash": "0699037f0cf525e3348f04a719f3dd063d3dc88d940f694ee84e241df1d6e9bd",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2025/0704/c2615a690194/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghao1/zh_CN/index.htm",
+      "id": "sb78d8efa5aa63ae0",
+      "fetched_at": "2026-12-29T16:29:03.176Z",
+      "content_hash": "e9d9679d53ff8573972353e5d6764826da911d2916c9468323cd9efcc9a6cd3d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王浩"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学先进技术研究院嵌入式楼225室"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王浩 副研究员 硕士生导师 电子邮箱： 学历：博士研究生毕业 办公地点：中国科学技术大学先进技术研究院嵌入式楼225室 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao1/zh_CN/zdylm/999444/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao1/zh_CN/zdylm/999445/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghao1/zh_CN/zdylm/999446/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9cfd13c8a25f8d93"
+      ]
+    }
+  ]
+}

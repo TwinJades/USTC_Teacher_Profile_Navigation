@@ -1,0 +1,129 @@
+{
+  "id": "t51356e1f554a290f",
+  "name": "封常青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "封常青"
+        ],
+        "units": [
+          "物理学院、科研部",
+          "科研部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5916"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengchangqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s31eb54000256a302",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "68b16c93b76964bd5229073e803d46dc036487b9775f59b0791704059f3cf95c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengchangqing/zh_CN",
+        "faculty:5916"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "封常青"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "物理电子学"
+        ],
+        "directions": [
+          "高精度时间测量",
+          "低噪声大动态范围电荷测量",
+          "高速实时数据处理"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "fengcq@ustc.edu.cn"
+        ],
+        "offices": [
+          "物质科研楼C1405"
+        ],
+        "recruitment": [
+          "2027年招生：2人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "封常青 教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengchangqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7fec5cecf32ca890",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "08935df26475f0bbdbc86d70e887817275e63d8b1e12c1a0da1cf0e402d02840",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengchangqing/zh_CN",
+        "email:fengcq@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengchangqing/zh_CN/index.htm",
+      "id": "s0f830a58a03850bc",
+      "fetched_at": "2026-12-29T16:29:00.944Z",
+      "content_hash": "7c1427f4d8a7d6b6aa635f35e17da09e107da27c762073f755b87093000b06fb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "封常青"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2006年、2011年于中国科学技术大学先后获得学士、博士学位"
+        ],
+        "honors": [
+          "于2017、2019年度两次获得安徽省科技进步一等奖（3/10"
+        ],
+        "groups": [
+          "核探测与核电子学国家重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t51356e1f554a290f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "t3b5d67168ebcc6dc",
+  "name": "冯群强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "冯群强",
+          "Qunqiang Feng"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6645"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengqq/zh_CN/index.htm"
+        }
+      ],
+      "id": "s78a389d6aebb1d2c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "8652d1dad278ef9ac39bd3190741c6e179ed7d72c90feefc8f33daa0655915a7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengqq/zh_CN",
+        "faculty:6645"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengqq/zh_CN/index.htm",
+      "id": "sc74960ac5da86eb5",
+      "fetched_at": "2026-12-29T16:34:24.020Z",
+      "content_hash": "634e76287dedd41c4229217a975b008b753f71dc3980d156701b728c440754ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯群强"
+        ],
+        "directions": [
+          "概率与统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "1997年9月~2001年7月， 中国科学技术大学 ，统计学 ，本科 ，学士",
+          "2001年9月~2006年7月， 中国科学技术大学 ，概率论与数理统计 ，研究生(博士)毕业 ，博士"
+        ],
+        "experience": [
+          "2006年9月~2008年12月， 中国科学技术大学管理学院 ，博士后",
+          "2015年2月~2016年1月， 新加坡国立大学统计与应用概率系 ，访问学者"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3b5d67168ebcc6dc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "t7c79c4f640c07b1b",
+  "name": "薛美盛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "薛美盛"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1900"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuemeisheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s10e52cca069cad62",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "ccaf78afbd43ba4f5557279e1700ffabde73676532479247de7824892f8d1b18",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuemeisheng/zh_CN",
+        "faculty:1900"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuemeisheng/zh_CN/index.htm",
+      "id": "sa80e7e5ec9f9c3bd",
+      "fetched_at": "2026-12-29T16:40:21.444Z",
+      "content_hash": "b0b100a25868b82ef082db7957411c1fa1e4f6399249e72f226461f651092c62",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "薛美盛"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1992年7月毕业于中国科学技术大学自动化系"
+        ],
+        "experience": [
+          "1992年7月毕业于中国科学技术大学自动化系，1995年7月起留校任教。",
+          "现任中国科学技术大学自动化系副教授，担任国家高技术研究发展计划（863计划）同行评议及会议评审专家、教育部学位与研究生教育发展中心评估专家、工业与信息化部软件服务业专家、国家科学技术奖励工作办公室科技成果评价特聘专家、江苏省科技咨询..."
+        ],
+        "birth_year": 1969
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7c79c4f640c07b1b"
+      ]
+    }
+  ]
+}

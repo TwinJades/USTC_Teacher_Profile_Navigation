@@ -1,0 +1,90 @@
+{
+  "id": "t7428db550dc4437e",
+  "name": "卢建良",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "卢建良"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:5052"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfbe356a32180cb32",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "fc2803d4a2ff4296a58e0aaf8aae981675f8947501d01d4c2f7b0b74b35894f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lujianliang/zh_CN",
+        "faculty:5052"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/index.htm",
+      "id": "scc183fd977d741cc",
+      "fetched_at": "2026-12-29T16:29:02.595Z",
+      "content_hash": "a8ebc1cfa7764855de319e1e89204c83571f3e5e5110c74dbcf17ee47da777ce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卢建良"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/zhym/130640/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/jxzy/130641/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/skxx/130642/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/jxcg/130643/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/hjxx/130644/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lujianliang/zh_CN/zsxx/130645/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7428db550dc4437e"
+      ]
+    }
+  ]
+}

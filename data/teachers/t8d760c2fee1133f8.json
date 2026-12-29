@@ -1,0 +1,144 @@
+{
+  "id": "t8d760c2fee1133f8",
+  "name": "陈宇航",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "陈宇航"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1157"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s87d3b49e49e3d426",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "daa206423589061abc5aaa92073188a811f7d2034a611022e4bb8ef4eb610ddc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyuhang/zh_CN",
+        "faculty:1157"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈宇航"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "新型原子力显微术及其纳米表征应用",
+          "微纳米测量技术以及微纳加工"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈宇航 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414131/page.htm"
+        }
+      ],
+      "id": "s90c1902e468d288e",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "5e356a94ee8fa451c498db02c0a40801afa96c94e751a8d30452c6773c56b1ad",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414131/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/index.htm",
+      "id": "s1e093adf077f320e",
+      "fetched_at": "2026-12-29T16:40:14.606Z",
+      "content_hash": "67f0a98aeadd1579ba47442a772abdd244396f5879c83e6e01be108c879ecf5c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈宇航"
+        ],
+        "directions": [
+          "新型原子力显微术及其纳米表征应用",
+          "微纳米测量技术以及微纳加工"
+        ],
+        "titles": [
+          "副教授",
+          "讲师"
+        ],
+        "education": [
+          "陈宇航副教授于2000年本科毕业于中国科技大学精密机械与精密仪器系",
+          "2005年获中国科学技术大学精密机械与精密仪器系博士学位",
+          "2006年至2008年任中国科学技术大学工程科学学院博士后"
+        ],
+        "groups": [
+          "他与微纳米工程实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/zhym/6000/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/jxzy/6001/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/skxx/6002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/jxcg/6003/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/hjxx/6004/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenyuhang/zh_CN/zsxx/6005/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8d760c2fee1133f8"
+      ]
+    }
+  ]
+}

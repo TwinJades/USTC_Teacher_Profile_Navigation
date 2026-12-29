@@ -1,0 +1,91 @@
+{
+  "id": "t208278026301518a",
+  "name": "魏方庆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "魏方庆"
+        ],
+        "units": [
+          "管理学院",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5069"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s22476b9de41a18f4",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "e6b64d6682a241edbbc143544d6a4dbeb0ff0445aa50a0bd4a89be3f01fe3111",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weifangqing/zh_CN",
+        "faculty:5069"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/index.htm",
+      "id": "sf32277b31a68aba9",
+      "fetched_at": "2026-12-29T16:41:09.888Z",
+      "content_hash": "38ac2907089f9e8df68cbb79874eed308440379cc17713ab5b2ae6df3f7128f0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "魏方庆"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/zhym/131184/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/jxzy/131185/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/skxx/131186/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/jxcg/131187/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/hjxx/131188/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weifangqing/zh_CN/zsxx/131189/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t208278026301518a"
+      ]
+    }
+  ]
+}

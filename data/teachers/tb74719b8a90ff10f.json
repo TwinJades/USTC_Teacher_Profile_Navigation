@@ -1,0 +1,90 @@
+{
+  "id": "tb74719b8a90ff10f",
+  "name": "汪林俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "汪林俊"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:8814"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfc8c445b2bd354bf",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "050fce4d086927b0067f4d568debedacdb60f68a77d25e5a6900f42269d986dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanglinjun/zh_CN",
+        "faculty:8814"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/index.htm",
+      "id": "s0d767e33c71d2e87",
+      "fetched_at": "2026-12-29T16:36:44.770Z",
+      "content_hash": "0af338a0f41a65a83f4db2a67e3e572ffe44dd0f76357c08c592022b2d297673",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪林俊"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/zhym/251024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/jxzy/251025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/skxx/251026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/jxcg/251027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/hjxx/251028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanglinjun/zh_CN/zsxx/251029/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb74719b8a90ff10f"
+      ]
+    }
+  ]
+}

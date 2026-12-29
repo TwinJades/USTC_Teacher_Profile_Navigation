@@ -1,0 +1,108 @@
+{
+  "id": "tf410a40767e1496d",
+  "name": "言小明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "言小明"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6958"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s96e6a2100eb8ebf4",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d0aa037971f325825ffe4705a0b03cad07c508f1bf7dadd11d04599fe26f433f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yanxiaoming/zh_CN",
+        "faculty:6958"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/index.htm",
+      "id": "s154db146fbeed9e0",
+      "fetched_at": "2026-12-29T16:29:02.388Z",
+      "content_hash": "91b93c23b43927682eccfd6b23908cbda911e93a622666dd51fb30fcd6686ece",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "言小明"
+        ],
+        "directions": [
+          "供应链管理、物流工程、消费者行为分析、收益管理、库存理论与动态定价、市场营销与运营管理的交叉研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "中国科学院数学与系统科学研究院运营管理博士"
+        ],
+        "experience": [
+          "现任中国科学技术大学管理学院副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/zhym/191632/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/jxzy/191633/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/skxx/191634/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/jxcg/191635/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/hjxx/191636/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/zsxx/191637/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生方向及要求",
+          "url": "https://faculty.ustc.edu.cn/yanxiaoming/zh_CN/zdylm/276388/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf410a40767e1496d"
+      ]
+    }
+  ]
+}

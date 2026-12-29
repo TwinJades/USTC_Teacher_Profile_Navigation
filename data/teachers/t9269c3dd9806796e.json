@@ -1,0 +1,124 @@
+{
+  "id": "t9269c3dd9806796e",
+  "name": "叶政",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "叶政"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7841"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s20ad6259cc540f06",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "d2d2e0f0a3ca32e4fc0f6ad0efca6a0a59688e1960fc997194491d9d16c230dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yezheng1/zh_CN",
+        "faculty:7841"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "叶政"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "叶政 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597049/page.htm"
+        }
+      ],
+      "id": "s8a36e1fc5524fed8",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "694ade18f1c29f53b91de060c3ac6f3717fd884aaa52aeaf04b72cc36aba4dd3",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597049/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/index.htm",
+      "id": "s3816144e726f9c00",
+      "fetched_at": "2026-12-29T16:37:11.013Z",
+      "content_hash": "04fe84474bf03f138fadb1e91a2686072233bccb1e3e43c256b9879b6781ca8b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "叶政"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/zhym/219888/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/jxzy/219889/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/skxx/219890/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/jxcg/219891/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/hjxx/219892/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yezheng1/zh_CN/zsxx/219893/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9269c3dd9806796e"
+      ]
+    }
+  ]
+}

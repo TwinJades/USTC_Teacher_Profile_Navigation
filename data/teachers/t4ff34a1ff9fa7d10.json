@@ -1,0 +1,90 @@
+{
+  "id": "t4ff34a1ff9fa7d10",
+  "name": "尹浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "尹浩"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:6628"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s59b22c7155eac708",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "fcce905981eb3b6742bf049b035799763f285176afd9c1d1539120b8823528f1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinhao/zh_CN",
+        "faculty:6628"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/index.htm",
+      "id": "s0202c9781e03aae9",
+      "fetched_at": "2026-12-29T16:37:54.906Z",
+      "content_hash": "39317e09bcaa4c92782fcaf8a652c7ec07118ced9318354694600fc9c05164c6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尹浩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/zhym/181072/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/jxzy/181073/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/skxx/181074/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/jxcg/181075/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/hjxx/181076/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yinhao/zh_CN/zsxx/181077/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4ff34a1ff9fa7d10"
+      ]
+    }
+  ]
+}

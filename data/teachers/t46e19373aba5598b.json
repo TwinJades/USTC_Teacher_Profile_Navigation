@@ -1,0 +1,40 @@
+{
+  "id": "t46e19373aba5598b",
+  "name": "王伟华",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王伟华"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "wwh133@ustc.edu.cn"
+        ],
+        "offices": [
+          "1406"
+        ]
+      },
+      "id": "sbd80ca0e03d69f96",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "9cded8c8738b3701c9622b97794ce97795b912cc05f9fb61bd854cb2a3a8b14b",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:王伟华:wwh133@ustc.edu.cn",
+        "email:wwh133@ustc.edu.cn"
+      ]
+    }
+  ]
+}

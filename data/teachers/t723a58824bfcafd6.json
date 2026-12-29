@@ -1,0 +1,30 @@
+{
+  "id": "t723a58824bfcafd6",
+  "name": "张文华",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张文华"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sa0945ad33a42c8fb",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "835be45f7ba145b210495f0db4f5e3fe253a5b67972bc14f2fd089bb687a6005",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:张文华"
+      ]
+    }
+  ]
+}

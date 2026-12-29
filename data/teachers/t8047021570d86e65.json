@@ -1,0 +1,120 @@
+{
+  "id": "t8047021570d86e65",
+  "name": "姜哲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "姜哲",
+          "Zhe Jiang"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2908"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfffc869a3f58c0b1",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "a3698fae8ad671d76b5fa0b130e32d1808f949611f4c3e6248c27a5491e30807",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhejiang/zh_CN",
+        "faculty:2908"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/index.htm",
+      "id": "s0cf40f0d174114b1",
+      "fetched_at": "2026-12-29T16:36:23.136Z",
+      "content_hash": "dc5f2d6eac22f5699b160bd17f8ec21453856c2d646770b96be11c4a07072aa8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜哲",
+          "Zhe Jiang"
+        ],
+        "directions": [
+          "数据和模式协同驱动的研究方法发展",
+          "大气污染物排放变化及其驱动因素",
+          "全球大气环境演化及其健康影响"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "1998-2002 本科， 山西大学",
+          "2002-2005 硕士， 中国工程物理研究院",
+          "2006-2007 硕士， University of Toronto, Canada",
+          "2007-2013 博士， University of Toronto, Canada"
+        ],
+        "experience": [
+          "2013-2016 Postdoc, JPL/California Institute of Technology, USA",
+          "2016-2017 Postdoc, National Center for Atmospheric Research (NCAR), USA",
+          "2017-今 研究员 中国科学技术大学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/zhym/62032/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/jxzy/62033/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/skxx/62034/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/jxcg/62035/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/hjxx/62036/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhejiang/zh_CN/zsxx/62037/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8047021570d86e65"
+      ]
+    }
+  ]
+}

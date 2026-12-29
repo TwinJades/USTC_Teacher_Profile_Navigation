@@ -1,0 +1,61 @@
+{
+  "id": "t4cbebb516d3e51a3",
+  "name": "徐安武",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "徐安武"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:1228"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuanwu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s478dcd1a8f78d42c",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "cb1731ebeb8124de4a025315a86c102bb5ef700a94dad7490bf0661cb5ea6ac6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuanwu/zh_CN",
+        "faculty:1228"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuanwu/zh_CN/index.htm",
+      "id": "s426cc9b40952895f",
+      "fetched_at": "2026-12-29T16:29:00.473Z",
+      "content_hash": "e4a983b55f053b2e118f34f7721e138c9d825e64e8b9982ef366e9a8297e8356",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐安武"
+        ],
+        "titles": [
+          "研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4cbebb516d3e51a3"
+      ]
+    }
+  ]
+}

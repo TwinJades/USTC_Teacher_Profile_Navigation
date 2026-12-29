@@ -1,0 +1,103 @@
+{
+  "id": "t86d762fd82d33503",
+  "name": "Peizhi Du",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "Peizhi Du"
+        ],
+        "units": [
+          "Department of Modern",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26720"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dupeizhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5d399af3f05c8f98",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "cc90ed27bbf365f2aa7c76778171aab5ea88c8f5b4b1d1fcf2a224914e50606b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dupeizhi/zh_CN",
+        "faculty:26720"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dupeizhi/zh_CN/index.htm",
+      "id": "secdeb208d00af6c3",
+      "fetched_at": "2026-12-29T16:28:59.891Z",
+      "content_hash": "54999be9aaa4ac9f2763eed57ce6e81e9316251c89f43d6d8d5d727fe5d34325",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "Peizhi Du"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2014.9 -- 2019.8 美国马里兰大学 物理学 哲学博士学位",
+          "2010.9 -- 2014.6 南京大学 物理学 双学士"
+        ],
+        "experience": [
+          "2026.4 -- 至今 中国科学技术大学 近代物理系 特任教授",
+          "2025.2 -- 2026.3 中国科学技术大学 近代物理系 特任研究员",
+          "2022.9 -- 2025.2 美国罗格斯大学 博士后",
+          "2019.9 -- 2022.8 美国石溪大学 博士后"
+        ],
+        "honors": [
+          "入选国家海外高层次人才计划青年项目和中科院人才计划青年项目"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 Peizhi Du 电子邮箱： 学位：博士 毕业院校：美国马里兰大学 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/dupeizhi/zh_CN/zdylm/1004142/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dupeizhi/zh_CN/zdylm/1004143/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dupeizhi/zh_CN/zdylm/1004144/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t86d762fd82d33503"
+      ]
+    }
+  ]
+}

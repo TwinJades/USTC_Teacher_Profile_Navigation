@@ -1,0 +1,134 @@
+{
+  "id": "t62e62e10079514e0",
+  "name": "许振宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "许振宇"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:5453"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7f3fb9664022343c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "8b28194788358d048e80bb4eb4520542e2f3476bb77c04b6a74f04cbb5b46826",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuzhenyu1/zh_CN",
+        "faculty:5453"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许振宇"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "zyhsu@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许振宇 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602574/page.htm"
+        }
+      ],
+      "id": "sfadcb81ac00508e6",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "d7a3d87da653ae6bb91948fc6855f1579290e54fdc8f5efe1845749e5163872a",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602574/page.htm",
+        "email:zyhsu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/index.htm",
+      "id": "saa677b38afc96274",
+      "fetched_at": "2026-12-29T16:29:02.409Z",
+      "content_hash": "c670ea4cccef0d928685f05339c72b9b299d0b8a329fcdbfd4e5d6074dde3b62",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许振宇"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "1993.09~1997.07，山东大学外国语学院英语言文学专业，本科，文学学士",
+          "2002.09~2005.07，中国科学技术大学外语系，外国语言学与应用语言学专业，硕士研究生"
+        ],
+        "experience": [
+          "1997.07~2002.08，合肥联合大学外语系英语专业从事教学工作",
+          "2005.07至今，中国科学技术大学外语系从事教学工作"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/zhym/143472/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/jxzy/143473/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/skxx/143474/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/jxcg/143475/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/hjxx/143476/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuzhenyu1/zh_CN/zsxx/143477/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t62e62e10079514e0"
+      ]
+    }
+  ]
+}

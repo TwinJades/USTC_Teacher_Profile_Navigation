@@ -1,0 +1,132 @@
+{
+  "id": "tfc6aeacec68ea5ef",
+  "name": "黄石锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "黄石锋"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22098"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s96a41d614dc11ced",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "cc5a2bb51c2e1b8ed617f78940020ba325a30e42d5592a25397bd6f76ee72d15",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangshifeng/zh_CN",
+        "faculty:22098"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄石锋"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "副教授、副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄石锋 个人页面",
+          "url": "https://astro.ustc.edu.cn/2022/0721/c14999a563132/page.htm"
+        }
+      ],
+      "id": "sde0c647c9898a938",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "fba9cfba161cd4cfced61838541f3c1f74924135fd8959faa1ad77c270c78d62",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2022/0721/c14999a563132/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/index.htm",
+      "id": "s129b8b92f467a86b",
+      "fetched_at": "2026-12-29T16:29:00.409Z",
+      "content_hash": "cac6840e0be9417b512ebd6cb742e558c5b87728baf50a33e223dec481f42b9d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄石锋"
+        ],
+        "directions": [
+          "广泛",
+          "包括但不局限于黑洞潮汐撕裂恒星事件（TDE）",
+          "星系中心的准周期爆发（QPE）",
+          "活动星系核光变以及超大质量双黑洞"
+        ],
+        "offices": [
+          "物质楼C1008"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/zhym/668661/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/jxzy/668662/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/skxx/668663/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/jxcg/668664/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/hjxx/668665/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangshifeng/zh_CN/zsxx/668666/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfc6aeacec68ea5ef"
+      ]
+    }
+  ]
+}

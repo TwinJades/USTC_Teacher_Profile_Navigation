@@ -1,0 +1,235 @@
+{
+  "id": "teb0e7fc89030e555",
+  "name": "李骜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "李骜"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8710"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfdaf6c123929404e",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "291be7b5b156e467873751e1d841c18040c753177378967cb9395362bec9d874",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liao/zh_CN",
+        "faculty:8710"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "李骜"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081002 信号与信息处理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0810信息与通信工程｜081002 信号与信息处理"
+        ],
+        "ids": [
+          "dslx:1797"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（李骜）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1797"
+        }
+      ],
+      "id": "s08062ac8ef900fd3",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "4dfe33c314026e8e0109eedf98eb760caa00148d8c43ff2c3da423f1ee6b66f3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1797"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "李骜"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081000 信息与通信工程"
+        ],
+        "directions": [
+          "1、生物医学信号的检测和处理",
+          "2、智能感知与图像分析"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081000 信息与通信工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1797"
+        ]
+      },
+      "id": "s4088178c84121734",
+      "fetched_at": "2026-12-29T16:10:56.960Z",
+      "content_hash": "8191a230ea2dd8df522e28ad112a4fa423cc78af80d578a7073c62ec62a9642c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1797"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李骜"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信号与信息处理",
+          "计算机视觉与图像分析",
+          "人工智能理论及应用"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李骜 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2022/0707/c2615a562056/page.htm"
+        }
+      ],
+      "id": "s2fdf85de37a50246",
+      "fetched_at": "2026-12-29T16:45:56.275Z",
+      "content_hash": "db9e5dbfd273ae7159a44fa22c099d789db78b6749df66b064e0cf1509fc662a",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2022/0707/c2615a562056/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liao/zh_CN/index.htm",
+      "id": "sa6b6a66061b4dc7e",
+      "fetched_at": "2026-12-29T16:41:47.960Z",
+      "content_hash": "4d11cc374cf6ba54392e42b774554b8250a3732b51fcdc6aeee0b59734073b02",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李骜"
+        ],
+        "directions": [
+          "信号与图像处理",
+          "智能感知与人机交互"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "aoli@ustc.edu.cn"
+        ],
+        "education": [
+          "2000年获中国科学技术大学学士学位",
+          "后免试进入中国科学技术大学信息科学与技术学院攻读博士并于2005年获得博士学位",
+          "2006年赴美国耶鲁大学从事博士后工作"
+        ],
+        "experience": [
+          "2006年赴美国耶鲁大学从事博士后工作，参与了美国国家卫生研究院科研项目、美国国防部科研项目以及美国乳腺癌基金会科研项目等课题的研究，工作内容包括高通量信息处理和大数据建模、算法设计、网络模型分析等。",
+          "现任中国科学技术大学信息科学与技术学院博士生导师，主要研究方向为信号与图像处理、智能感知与人机交互。"
+        ],
+        "recruitment": [
+          "更多科研及招生信息，请见智能感知与信息处理实验室主页http://institution.ustc.edu.cn/IPlab/。"
+        ],
+        "groups": [
+          "请见智能感知与信息处理实验室"
+        ],
+        "ids": [
+          "email:aoli@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/zhym/247696/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/jxzy/247697/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/skxx/247698/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/jxcg/247699/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/hjxx/247700/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liao/zh_CN/zsxx/247701/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teb0e7fc89030e555",
+        "email:aoli@ustc.edu.cn"
+      ]
+    }
+  ]
+}

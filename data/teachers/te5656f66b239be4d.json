@@ -1,0 +1,40 @@
+{
+  "id": "te5656f66b239be4d",
+  "name": "王唯",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王唯"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "wangweixtu@ustc.edu.cn"
+        ],
+        "offices": [
+          "1406"
+        ]
+      },
+      "id": "s0a148f893d2e2a93",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b426e953beaeadb1a4f76e76a3ec12aba12d9f8513af6b29bd7325a387313fea",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:王唯:wangweixtu@ustc.edu.cn",
+        "email:wangweixtu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

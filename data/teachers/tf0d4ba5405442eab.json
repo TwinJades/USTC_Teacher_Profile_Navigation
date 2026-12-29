@@ -1,0 +1,93 @@
+{
+  "id": "tf0d4ba5405442eab",
+  "name": "胡源",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "胡源"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:9059"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5463ffd82d1f7fb2",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "45cf14fa22f68131d77221ed725276329170d5fc02a43d86c9b34ae208a4703c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huyuan/zh_CN",
+        "faculty:9059"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/index.htm",
+      "id": "sc45e139e6de89a8f",
+      "fetched_at": "2026-12-29T16:36:57.388Z",
+      "content_hash": "7d1d0ac1b4257f5d93efd95bb04a14424f1100fdc4947b4db72e19bf9a0ca8ce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡源"
+        ],
+        "groups": [
+          "火灾实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/zhym/258864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/jxzy/258865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/skxx/258866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/jxcg/258867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/hjxx/258868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huyuan/zh_CN/zsxx/258869/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf0d4ba5405442eab"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "t2a35ca80d4bee445",
+  "name": "王尧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "王尧"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:7311"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ywang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf8c83f1c1ef277e5",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "413c549070f6f6244bcb63029e585216cb836901c83544b412c91c37d840a4c8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ywang/zh_CN",
+        "faculty:7311"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ywang/zh_CN/index.htm",
+      "id": "s69d39b527fa1936b",
+      "fetched_at": "2026-12-29T16:42:04.198Z",
+      "content_hash": "2cb45ba3724ff1b9bed83761d85b3d7185fdf8e3deba5d5d345e50734bd59209",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王尧"
+        ],
+        "offices": [
+          "东区物质楼B-1304-2"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 | 手机版 王尧 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/ywang/zh_CN/index.htm 特任副研究员 电子邮箱： 学历：博士研究生毕业 办公地点：东区物质楼B-1304-2 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/ywang/zh_CN/zdylm/999086/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ywang/zh_CN/zdylm/999087/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ywang/zh_CN/zdylm/999088/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2a35ca80d4bee445"
+      ]
+    }
+  ]
+}

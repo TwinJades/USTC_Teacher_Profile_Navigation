@@ -1,0 +1,139 @@
+{
+  "id": "t7397507fffa00451",
+  "name": "柯资能",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "柯资能"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6815"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0e944391a45bd1c7",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "05b8183f4a2447d4862e02b7c4b7456b420eba476177926760e55b91ef13f0ee",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kezineng/zh_CN",
+        "faculty:6815"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "柯资能"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "副教授/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "柯资能 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2010/1008/c2771a21789/page.htm"
+        }
+      ],
+      "id": "s9f351aa48ca3f501",
+      "fetched_at": "2026-12-29T16:45:57.080Z",
+      "content_hash": "9807f8dbc59dff98a18236358513cc4a402fb42b951f23926dd23b03982c2bbf",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2010/1008/c2771a21789/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/index.htm",
+      "id": "sa38918199cb0055a",
+      "fetched_at": "2026-12-29T16:37:44.195Z",
+      "content_hash": "0716cec772db9f4c85080282071079b2e0cde9da1fa890aa4962c90906828c22",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "柯资能"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "directions": [
+          "象数思想背景下的中国科技史与科技文化",
+          "中国数学史。"
+        ],
+        "education": [
+          "1986.9—1991.7，中国科大近代力学系 理学学士",
+          "1991.9—1994.7，中国科大科学史研究室理学硕士"
+        ],
+        "experience": [
+          "1994.8—1999.8，中国科大教务处 >",
+          "1999.8至今，任教于中国科大科技史与科技考古系 >"
+        ],
+        "birth_year": 1968
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/zhym/187056/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/jxzy/187057/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/skxx/187058/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/jxcg/187059/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/hjxx/187060/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/kezineng/zh_CN/zsxx/187061/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7397507fffa00451"
+      ]
+    }
+  ]
+}

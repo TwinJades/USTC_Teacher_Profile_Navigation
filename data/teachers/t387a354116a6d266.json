@@ -1,0 +1,128 @@
+{
+  "id": "t387a354116a6d266",
+  "name": "张隆华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "张隆华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5669"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5daee8649751fb2a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7f81af00e20600edde51acd4ff5eddeb9b674509807a74f02a6c304ee9420fd4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanglonghua/zh_CN",
+        "faculty:5669"
+      ]
+    },
+    {
+      "url": "https://biomed.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "生命科学与医学部 · 生命科学与医学部",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张隆华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张隆华 个人页面",
+          "url": "http://biomed.ustc.edu.cn/2015/0320/c41923a735626/page.htm"
+        }
+      ],
+      "id": "sb58bd7db630547ed",
+      "fetched_at": "2026-12-29T16:45:56.909Z",
+      "content_hash": "2b5d49ccfd85fa08111cfc31a7091c9e3942c316f9bfd8c26e7a9a24d08d4be6",
+      "collector": "colleges",
+      "anchors": [
+        "biomed.ustc.edu.cn/2015/0320/c41923a735626/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/index.htm",
+      "id": "s06a94191a11d97df",
+      "fetched_at": "2026-12-29T16:38:12.374Z",
+      "content_hash": "57cb6a8a5a40e80c09c39b807a58a94b2326adbea4224ae752c635d1f0288266",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张隆华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "与心脏疾病相关的受体和离子通道蛋白（主要是钾离子通道）的结构与功能研究",
+          "综合应用分子生物学、电生理膜片钳技术阐述通道蛋白受调控（包括辅助亚基调控、天然毒素调控等）的结构与功能机制"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/zhym/150384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/jxzy/150385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/skxx/150386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/jxcg/150387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/hjxx/150388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglonghua/zh_CN/zsxx/150389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t387a354116a6d266"
+      ]
+    }
+  ]
+}

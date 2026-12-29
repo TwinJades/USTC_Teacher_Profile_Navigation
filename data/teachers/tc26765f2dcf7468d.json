@@ -1,0 +1,91 @@
+{
+  "id": "tc26765f2dcf7468d",
+  "name": "刘应玲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "刘应玲"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:1730"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/index.htm"
+        }
+      ],
+      "id": "s84f99da99454563a",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "a056348d8699e79b86f6b330f4e03d50d0cdd39970d4cec60d01f8b81dca7ddd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyingling/zh_CN",
+        "faculty:1730"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/index.htm",
+      "id": "s31cc60bcf8b640bf",
+      "fetched_at": "2026-12-29T16:40:33.312Z",
+      "content_hash": "52343aea49b9fb7f9ef4f740c95cb7eaba6d4aafa2dd5273c2c5955abc2c1555",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘应玲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/zhym/24336/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/jxzy/24337/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/skxx/24338/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/jxcg/24339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/hjxx/24340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyingling/zh_CN/zsxx/24341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc26765f2dcf7468d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "t2bd4b771706fac3f",
+  "name": "张学和",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "张学和"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:9065"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s083d4d2c1ecc5613",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "7f48d246a1f3fd63de3ad8f9394f4e82a2953ebcc8bfc46e226d8c6a1bec2e85",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxuehe/zh_CN",
+        "faculty:9065"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张学和"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "中级及以下"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张学和 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0410/c29507a516152/page.htm"
+        }
+      ],
+      "id": "s572dd9a41b477c8a",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "7d39b97ae23f5cae9a4df0f4f15d9679b1d561ecd0cece74e39aa799548755f0",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0410/c29507a516152/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/index.htm",
+      "id": "s196fde178bf71601",
+      "fetched_at": "2026-12-29T16:29:02.415Z",
+      "content_hash": "bc7a78f6b60301a9eb6ef2c946792659562c093ac87b8c5c01814bb0138a0419",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张学和"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/zhym/259056/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/jxzy/259057/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/skxx/259058/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/jxcg/259059/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/hjxx/259060/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangxuehe/zh_CN/zsxx/259061/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2bd4b771706fac3f"
+      ]
+    }
+  ]
+}

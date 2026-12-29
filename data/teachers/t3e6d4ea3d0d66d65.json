@@ -1,0 +1,137 @@
+{
+  "id": "t3e6d4ea3d0d66d65",
+  "name": "李小东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李小东",
+          "Li Xiaodong"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8480"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6be39248501dcc80",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "c2485acb3b7d35e25dcb3dcd712d834d6c3b06b5ac419b0cbfc0ad9297dcf7c3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixiaodong/zh_CN",
+        "faculty:8480"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李小东",
+          "Li Xiaodong"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8480"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "saba1300cf5547b67",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "91c3ce71c3bd5b72d34ffb9652d723e3658b4ef9cdceb0eb7e69f11f25fd5bf7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixiaodong/zh_CN",
+        "faculty:8480"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/index.htm",
+      "id": "sc688862ca8827662",
+      "fetched_at": "2026-12-29T16:28:59.840Z",
+      "content_hash": "6835633f4fbc23cdeee7aa317a7e1406be751a7ced99f9c56e0842a673b47e76",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李小东",
+          "Li Xiaodong"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "高新区3号楼572"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 同专业博导 同专业硕导 李小东 ( 特任研究员 ) 的个人主页 http://faculty.ustc.edu.cn/lixiaodong/zh_CN/index.htm 特任研究员 博士生导师 硕士生导师 教师英文名称：Li Xiaodong 电子邮箱： 职务：特任研究员 学历：研究生(博士)毕业 办公地点：高新区3号楼572 学位：博士 毕业院校：中国科学技术大学 学科： 化学",
+          "欢迎您的访问",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/zdylm/926119/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/zdylm/926120/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaodong/zh_CN/zdylm/926121/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3e6d4ea3d0d66d65"
+      ]
+    }
+  ]
+}

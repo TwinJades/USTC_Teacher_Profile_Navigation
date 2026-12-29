@@ -1,0 +1,59 @@
+{
+  "id": "t9f81f823efaa9190",
+  "name": "陈伟恒",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "陈伟恒"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5878"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenweiheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0164dbb55331f6cb",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "1485b1806e808f5516198d3ffe4d54e220fa338a3ea2ffd70158b3e29bc72615",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenweiheng/zh_CN",
+        "faculty:5878"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenweiheng/zh_CN/index.htm",
+      "id": "sbab294366a2ab814",
+      "fetched_at": "2026-12-29T16:38:22.898Z",
+      "content_hash": "b66e27727bc6b43516ad1ac4ab00516dd871973dda554578c02fd9e439bc22f5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈伟恒"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9f81f823efaa9190"
+      ]
+    }
+  ]
+}

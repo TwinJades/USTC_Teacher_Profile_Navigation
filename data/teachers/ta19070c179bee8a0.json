@@ -1,0 +1,96 @@
+{
+  "id": "ta19070c179bee8a0",
+  "name": "张晨曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "张晨曦"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:1645"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s47987352355d432c",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "b8580665124f1e2ce5c28a8b80dccc34622b9e8ee5bed9659414fd9b1bb21493",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangchenxi/zh_CN",
+        "faculty:1645"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/index.htm",
+      "id": "s5e5b8697ab158d7c",
+      "fetched_at": "2026-12-29T16:41:30.337Z",
+      "content_hash": "749b5f4f32462a80fffe8af5cc426d81095b61563b93f9dfc258a724c7f56b7d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张晨曦"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "张晨曦 (博士后研究员)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/zhym/21616/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/jxzy/21617/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/skxx/21618/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/jxcg/21619/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/hjxx/21620/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangchenxi/zh_CN/zsxx/21621/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta19070c179bee8a0"
+      ]
+    }
+  ]
+}

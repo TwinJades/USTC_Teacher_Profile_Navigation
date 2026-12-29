@@ -1,0 +1,111 @@
+{
+  "id": "t1f74971dbbea0f64",
+  "name": "霍沁宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "霍沁宇"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3977"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huoqinyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0a2ea3a66f5344a7",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "7622dca8a2be402e8d44c3d716be44522aebfe606709ac65de67d572f2726642",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huoqinyu/zh_CN",
+        "faculty:3977"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "霍沁宇"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "irisriver@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "霍沁宇 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602597/page.htm"
+        }
+      ],
+      "id": "s08732306b5687d19",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "8c50da6c4386b61db788244da02d93f6adbd2d815c90e6530e3ae95cfad8367a",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602597/page.htm",
+        "email:irisriver@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huoqinyu/zh_CN/index.htm",
+      "id": "s0ec07b010aa737db",
+      "fetched_at": "2026-12-29T16:29:02.939Z",
+      "content_hash": "327140b4db4b9b05f1f129f7b8c6589600de5551fef900f42ef544a8ac35d8de",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "霍沁宇"
+        ],
+        "recruitment": [
+          "登录 霍沁宇 讲师 电子邮箱： 学位：博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huoqinyu/zh_CN/zdylm/944379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huoqinyu/zh_CN/zdylm/944380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huoqinyu/zh_CN/zdylm/944381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1f74971dbbea0f64"
+      ]
+    }
+  ]
+}

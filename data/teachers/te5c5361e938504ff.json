@@ -1,0 +1,95 @@
+{
+  "id": "te5c5361e938504ff",
+  "name": "张志勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "张志勇"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:4155"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sae8b98d33b8c742b",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9989edbd87f2417f630edc1a9fed92b5b5c53fd2c656e13c4add1fc3595d7dd0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangzhiyong/zh_CN",
+        "faculty:4155"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/index.htm",
+      "id": "s540b78de79f6ad49",
+      "fetched_at": "2026-12-29T16:35:29.297Z",
+      "content_hash": "1623e5a8f84fdbc7bf227c65f627e9e2f95109ea7a4654c560c7d500f598eda6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张志勇"
+        ],
+        "directions": [
+          "玉米籽粒灌浆发育以及调控机理的研究",
+          "玉米籽粒中有育种价值的基因和种质资源的挖掘",
+          "玉米胚乳作为生物反应器的生物技术应用研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/zhym/101936/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/jxzy/101937/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/skxx/101938/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/jxcg/101939/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/hjxx/101940/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/zsxx/101941/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te5c5361e938504ff"
+      ]
+    }
+  ]
+}

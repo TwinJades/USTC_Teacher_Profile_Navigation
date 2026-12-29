@@ -1,0 +1,76 @@
+{
+  "id": "t21b43dc0386147cc",
+  "name": "刘非凡",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "刘非凡"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5215"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liufeifan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2701269c2ebc79eb",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "7cbfd0175979b5e9aaa65aab061ba77c5176e6c93692ca53d298dae04b15c184",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liufeifan/zh_CN",
+        "faculty:5215"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liufeifan/zh_CN/index.htm",
+      "id": "sf69563eab011cd6a",
+      "fetched_at": "2026-12-29T16:29:01.670Z",
+      "content_hash": "869420f7ea35817365c6c7cf70105c1491e43f0e81a816b43e7d8f743a89a4c4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘非凡"
+        ],
+        "directions": [
+          "雷暴云顶向上放电机理及效应",
+          "大气-空间电磁耦合",
+          "行星大气电学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2010.9 - 2014.6 西北工业大学 计算机 学士 本科",
+          "2014.9 - 2019.6 中国科学技术大学 空间物理学 博士 研究生"
+        ],
+        "experience": [
+          "2024.1 - 至今 中国科学技术大学 地球和空间科学学院 副教授 副教授",
+          "2022.11 - 2023.12 中国科学技术大学 地球和空间科学学院 特任副研究员 特任副研究员",
+          "2021.11 - 2022.10 丹麦技术大学 国家空间中心 访问学者 访问学者"
+        ],
+        "birth_year": 1994
+      },
+      "collector": "detail",
+      "anchors": [
+        "t21b43dc0386147cc"
+      ]
+    }
+  ]
+}

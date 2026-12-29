@@ -1,0 +1,134 @@
+{
+  "id": "tf33ec49b56514760",
+  "name": "安虹",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "安虹"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4292"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s858e9d6ea57c3a3a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "1dd729c3c97a91a1c5fb9b1523cd33fd2301c8721b583cc88312499c1e087504",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/anhong/zh_CN",
+        "faculty:4292"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "安虹"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "高性能计算芯片和系统结构",
+          "并行程序设计环境与工具",
+          "高性能计算，科学人工智能等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "han@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "安虹 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0426/c23235a460072/page.htm"
+        }
+      ],
+      "id": "s036e8e2806cd4ce7",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "32ec0ff6b7a554d2569df98e6852e628eef4493b599d0fe6c7eabf570b22d591",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0426/c23235a460072/page.htm",
+        "email:han@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/index.htm",
+      "id": "sbbb23dd9020a8060",
+      "fetched_at": "2026-12-29T16:38:48.251Z",
+      "content_hash": "9a8beef959bdecd1c41f032a8b59e16f8b38e119d3691ef89cfeedbdae9ea0c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "安虹"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/zhym/106320/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/jxzy/106321/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/skxx/106322/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/jxcg/106323/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/hjxx/106324/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/anhong/zh_CN/zsxx/106325/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf33ec49b56514760"
+      ]
+    }
+  ]
+}

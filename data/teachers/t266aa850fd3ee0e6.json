@@ -1,0 +1,75 @@
+{
+  "id": "t266aa850fd3ee0e6",
+  "name": "尹大龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "尹大龙"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:26415"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yindalong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdf28564c74c3633c",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "404ee5f2043f05d0d3b3be1ab87c3826b4d9af231c97121cc37339ed8f672916",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yindalong/zh_CN",
+        "faculty:26415"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yindalong/zh_CN/index.htm",
+      "id": "s0b3ab6707201e24f",
+      "fetched_at": "2026-12-29T16:29:03.046Z",
+      "content_hash": "05254158c5963e5d3089680071acee7639735c11713ca0bfde036b25fbb377b0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尹大龙"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yindalong/zh_CN/zdylm/1001088/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yindalong/zh_CN/zdylm/1001089/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yindalong/zh_CN/zdylm/1001090/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t266aa850fd3ee0e6"
+      ]
+    }
+  ]
+}

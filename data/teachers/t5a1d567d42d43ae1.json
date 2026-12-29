@@ -1,0 +1,201 @@
+{
+  "id": "t5a1d567d42d43ae1",
+  "name": "王宝善",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "王宝善"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4982"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangbaoshan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s869f9e6f2929192e",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "fdc3d4803469864e439346898155929ec1e84cff586dde96b67ae208acfbd7d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangbaoshan/zh_CN",
+        "faculty:4982"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王宝善"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070801 固体地球物理学",
+          "0857 资源与环境",
+          "990200 行星科学与探测技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0708地球物理学｜070801 固体地球物理学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0857资源与环境(专业学位)｜0857 资源与环境",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜9902行星科学与探测技术｜990200 行星科学与探测技术"
+        ],
+        "ids": [
+          "dslx:6471"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王宝善）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6471"
+        }
+      ],
+      "id": "s759bc16982e215da",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "9a9c23a49f016da65dcf197fb010db74cf303711b4afe0ef004f2e47d53fa934",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6471"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王宝善"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070800 地球物理学",
+          "079902 行星科学与探测技术",
+          "085700 资源与环境",
+          "089902 行星科学与探测技术"
+        ],
+        "directions": [
+          "1、地震学",
+          "2、光纤传感"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070800 地球物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜079902 行星科学与探测技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜085700 资源与环境｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜089902 行星科学与探测技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6471"
+        ]
+      },
+      "id": "s85080fca0cecb02e",
+      "fetched_at": "2026-12-29T16:10:56.971Z",
+      "content_hash": "dc78cfaa86700a6a46beb2aa7e34fc33cdec3e4795c5c390fdb39114cbcc5163",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6471"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangbaoshan/zh_CN/index.htm",
+      "id": "sce1ccc882c4a58d3",
+      "fetched_at": "2026-12-29T16:29:01.966Z",
+      "content_hash": "e0bee7bd6efb5075fdb8296e9375edafc1c35e57ccb7368c3297e22623dbb7e6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王宝善"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "bwgeo@ustc.edu.cn"
+        ],
+        "education": [
+          "1993.09– 1997.07 中国科学技术大学 地球与空间科学系 学士；计算机科学系 (双)学士",
+          "1997.07– 2003.10 中国科学技术大学 地球和空间科学学院 博士"
+        ],
+        "experience": [
+          "2003.10– 2006.11 中国地震局地球物理研究所 助理研究员",
+          "2004.10– 2005.01 日本爱媛大学 访问学者",
+          "2005.10– 2006.02 日本爱媛大学 访问学者",
+          "2006.12– 2010.11 中国地震局地球物理研究所 副研究员",
+          "2008.04– 2009.03 美国莱斯大学 博士后",
+          "2013.12– 2014.03 美国佐治亚理工学院 访问学者",
+          "2010.12– 2018.12 中国地震局地球物理研究所 研究员",
+          "2012.04– 2018.12 中国地震局地球物理研究所 实验地球物理研究室 主任",
+          "2017.04– 2018.12 中国地震局地震观测与地球物理成像重点实验室 主任",
+          "2019.02–2019.07 日本名古屋大学 高访",
+          "2019.01–今 中国科学技术大学地球和空间科学学院 教授"
+        ],
+        "honors": [
+          "国务院政府特殊津贴获得者",
+          "2012年获得国家自然科学基金委优秀青年基金资助",
+          "曾获赵九章中青年科学奖、中国地球物理学会科技进步一等奖等奖励"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "中国地震局地震观测与地球物理成像重点实验室"
+        ],
+        "ids": [
+          "email:bwgeo@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangbaoshan/zh_CN/zdylm/993575/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangbaoshan/zh_CN/zdylm/993576/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangbaoshan/zh_CN/zdylm/993577/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5a1d567d42d43ae1",
+        "email:bwgeo@ustc.edu.cn"
+      ]
+    }
+  ]
+}

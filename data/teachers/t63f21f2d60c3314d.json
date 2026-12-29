@@ -1,0 +1,58 @@
+{
+  "id": "t63f21f2d60c3314d",
+  "name": "赵伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "赵伟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:8807"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaowei12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4d0feaa4d5c435b0",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "975792e7cc1f3ff4bc54c05273d41f8d9ff0bf575a55b82d35babf62c3711617",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaowei12/zh_CN",
+        "faculty:8807"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaowei12/zh_CN/index.htm",
+      "id": "s4ad512c99fb6ee24",
+      "fetched_at": "2026-12-29T16:36:39.553Z",
+      "content_hash": "53f053a8c8b4e60a04445bad8ff7e9dcb69680800e1eb61e643e696fe9c20d44",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵伟"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t63f21f2d60c3314d"
+      ]
+    }
+  ]
+}

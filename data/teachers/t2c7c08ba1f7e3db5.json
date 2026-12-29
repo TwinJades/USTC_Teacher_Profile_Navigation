@@ -1,0 +1,124 @@
+{
+  "id": "t2c7c08ba1f7e3db5",
+  "name": "李兰兰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "李兰兰"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1043"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lilanlan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8e9308d5d02c2c10",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "d8585a7708ce9da9e3440f2636055f46ebd1b7d4cf181a25a544541b8bd6d566",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lilanlan/zh_CN",
+        "faculty:1043"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李兰兰"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "lilanlan@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李兰兰 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602592/page.htm"
+        }
+      ],
+      "id": "scd4ba4331da489f2",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "3a60fb2d6873ebab603c95cb6b8f66c4ad739019fe2f4dbc7b484fd7720a4e57",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602592/page.htm",
+        "email:lilanlan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lilanlan/zh_CN/index.htm",
+      "id": "sc244d4fb2d5ec30c",
+      "fetched_at": "2026-12-29T16:43:22.298Z",
+      "content_hash": "16b16a616f37f62c10e525033ffafd09dc7a45fa367c9903032dd51b9640b60f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李兰兰"
+        ],
+        "directions": [
+          "二语习得、语言测试和语言教学",
+          "以第一作者身份在语言学国际著名期刊TESOL Quarterly",
+          "SYSTEM等国内外学术期刊上发表十余篇学术论文",
+          "主持省部等级别教学研究项目八项"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "honors": [
+          "获得校级及省级教学大赛一二等奖",
+          "指导学生参加多项省级和国家级专业翻译大赛获得二三等奖"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lilanlan/zh_CN/zdylm/989509/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lilanlan/zh_CN/zdylm/989510/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lilanlan/zh_CN/zdylm/989511/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2c7c08ba1f7e3db5"
+      ]
+    }
+  ]
+}

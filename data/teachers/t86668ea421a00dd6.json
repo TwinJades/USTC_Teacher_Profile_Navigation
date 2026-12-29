@@ -1,0 +1,68 @@
+{
+  "id": "t86668ea421a00dd6",
+  "name": "王展翅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王展翅"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:28772"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zcwang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s661b4df65b2fe8f5",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "9c6e32dca8a65270ae94279d0fde580390439cd0ab10b509b6052fd13d683933",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zcwang/zh_CN",
+        "faculty:28772"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zcwang/zh_CN/index.htm",
+      "id": "sdcb59e3cee5d6252",
+      "fetched_at": "2026-12-29T16:29:02.268Z",
+      "content_hash": "a063145cea264d626d4483b18b3e537a5575662e0894f6c1f44b7b8fc630355d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王展翅"
+        ],
+        "directions": [
+          "柔性机器人与仿生机器人的结构设计",
+          "建模与控制"
+        ],
+        "education": [
+          "2025年获中国科学技术大学计算机科学与技术博士"
+        ],
+        "experience": [
+          "2025年获中国科学技术大学计算机科学与技术博士，2025年10月加入中国科学技术大学通用人工智能研究所。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t86668ea421a00dd6"
+      ]
+    }
+  ]
+}

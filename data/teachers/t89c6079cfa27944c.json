@@ -1,0 +1,124 @@
+{
+  "id": "t89c6079cfa27944c",
+  "name": "刘志峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "刘志峰"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6736"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa0c24bc114e7ecfc",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "91c53065fb9a899490dbd0145a7f5e40f08a001447dd909234a9d4e96b441795",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuzhifeng/zh_CN",
+        "faculty:6736"
+      ]
+    },
+    {
+      "url": "https://tsee.ustc.edu.cn/3266/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授/副研究员/特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘志峰"
+        ],
+        "units": [
+          "工程科学学院",
+          "热科学和能源工程系"
+        ],
+        "roles": [
+          "副教授/副研究员/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘志峰 个人页面",
+          "url": "https://tsee.ustc.edu.cn/2015/0921/c3266a27777/page.htm"
+        }
+      ],
+      "id": "s173827ee1309a757",
+      "fetched_at": "2026-12-29T16:45:54.263Z",
+      "content_hash": "0614eabe1c5199f9067c0f85ec8dfe0c57c1522d7f7228c513ecdd3bbdc99a2a",
+      "collector": "colleges",
+      "anchors": [
+        "tsee.ustc.edu.cn/2015/0921/c3266a27777/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/index.htm",
+      "id": "s783a08fa817af385",
+      "fetched_at": "2026-12-29T16:37:37.034Z",
+      "content_hash": "6bc7f5ac7defa5656d306663b9fcfccb840a062e93219c4bf884eab8118bbe0f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘志峰"
+        ],
+        "birth_year": 1978
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/zhym/184528/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/jxzy/184529/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/skxx/184530/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/jxcg/184531/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/hjxx/184532/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhifeng/zh_CN/zsxx/184533/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t89c6079cfa27944c"
+      ]
+    }
+  ]
+}

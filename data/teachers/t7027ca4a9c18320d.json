@@ -1,0 +1,125 @@
+{
+  "id": "t7027ca4a9c18320d",
+  "name": "褚家如",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "褚家如"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5575"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chujiaru/zh_CN/index.htm"
+        }
+      ],
+      "id": "s16dfa4be3d810f50",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "193166d3ec97f056c81d73f53cb5b7e1b89bb2874724461da4a068cc3d057004",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chujiaru/zh_CN",
+        "faculty:5575"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "褚家如"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "微机电系统技术",
+          "超精密测量",
+          "超精密天文仪器"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "褚家如 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414013/page.htm"
+        }
+      ],
+      "id": "s0da206b78f9aaa43",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "4d9c11e53cbff7f47ff8afaca404b16d77604712ac8b915e078694ba3e64c52c",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0304/c19780a414013/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chujiaru/zh_CN/index.htm",
+      "id": "sa8f9c6496a9f0570",
+      "fetched_at": "2026-12-29T16:29:00.383Z",
+      "content_hash": "d6bd9c9b11b4b44715f77f17f8dcd93b6687324fe8b662def5b0154fcf8cfb05",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "褚家如"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "登录 褚家如 教授 博士生导师 硕士生导师 电子邮箱： 职务：工程科学学院讲席教授 学历：研究生 联系方式：0551-3607504,3602544 学位：博士 毕业院校：中国科学技术大学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chujiaru/zh_CN/zdylm/1044877/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chujiaru/zh_CN/zdylm/1044878/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chujiaru/zh_CN/zdylm/1044879/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7027ca4a9c18320d"
+      ]
+    }
+  ]
+}

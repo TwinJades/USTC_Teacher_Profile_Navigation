@@ -1,0 +1,126 @@
+{
+  "id": "t078881d01b5f07ea",
+  "name": "吴剑琳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "吴剑琳"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2062"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wujianlin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6295f39a1c0b5705",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "7baacc38d2cb01b2ff7e572fdb739df250b6949e6b3c17dc15193dc4e129d7cd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wujianlin/zh_CN",
+        "faculty:2062"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5302&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：工商管理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "吴剑琳"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2062"
+        ],
+        "disciplines": [
+          "工商管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wujianlin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sddbb777061649ed5",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "57aff73ee5b1c3928abdbd7053a1a950ff3769f3c0e924f7e62ddf29c3b08b05",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wujianlin/zh_CN",
+        "faculty:2062"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wujianlin/zh_CN/index.htm",
+      "id": "se3f5cefde424022b",
+      "fetched_at": "2026-12-29T16:29:00.542Z",
+      "content_hash": "4eff3b47c6ffc0e350046149de1a09536656ab11295bf1877f49443b42015cdd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴剑琳"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ],
+        "disciplines": [
+          "工商管理学"
+        ],
+        "directions": [
+          "创新创业",
+          "组织与人力资源",
+          "互联网营销"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "中国科学技术大学 > 管理学 > 博士 > 博士研究生毕业",
+          "中国科学技术大学 > 管理科学 > 硕士 > 硕士研究生毕业",
+          "中国科学技术大学 > 管理科学 > 学士 > 大学本科毕业"
+        ],
+        "experience": [
+          "1999-至今 中国科学技术大学 > 管理学院"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t078881d01b5f07ea"
+      ]
+    }
+  ]
+}

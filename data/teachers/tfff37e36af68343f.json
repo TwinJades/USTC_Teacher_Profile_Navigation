@@ -1,0 +1,119 @@
+{
+  "id": "tfff37e36af68343f",
+  "name": "宋磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "宋磊"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6611"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa6d6c5d0454b99c0",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "561a0e3007e814d0607ece831141ec07118ba22a49767a7b0ef7f816d81a1694",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songlei/zh_CN",
+        "faculty:6611"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/index.htm",
+      "id": "s9f95ab27f381860f",
+      "fetched_at": "2026-12-29T16:37:37.947Z",
+      "content_hash": "dc4b089c68f988fc34cdf881b31b88ab0ed30a68a406ac9e4ec6966e415f5c13",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋磊"
+        ],
+        "directions": [
+          "新型绿色阻燃原理和技术",
+          "高性能聚合物基纳米复合材料",
+          "先进功能材料",
+          "材料火灾安全性评价方法和技术"
+        ],
+        "titles": [
+          "助理研究员",
+          "研究员"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 中国科学技术大学无机化学专业博士(2002)",
+          "中国科学技术大学无机化学专业博士(2002)",
+          "中国科学技术大学博士后（2002-2005）"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 中国科学技术大学助理研究员(2005-2007)",
+          "2021.9 -- 2021.9 中国科学技术大学副研究员(2008至今)",
+          "2021.9 -- 2021.9 中国科学技术大学博士后（2002-2005）",
+          "2021.9 -- 2021.9 火灾实验室火灾化学研究室主任（2014至今)",
+          "2021.9 -- 2021.9 中国科学技术大学教授(2017至今)",
+          "中国科学技术大学助理研究员(2005-2007)",
+          "中国科学技术大学副研究员(2008至今)",
+          "火灾实验室火灾化学研究室主任（2014至今)",
+          "中国科学技术大学教授(2017至今)"
+        ],
+        "groups": [
+          "火灾实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/zhym/180528/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/jxzy/180529/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/skxx/180530/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/jxcg/180531/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/hjxx/180532/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songlei/zh_CN/zsxx/180533/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfff37e36af68343f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "tcc2fd693ee71f630",
+  "name": "周春辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "周春辉"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:2896"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouchunhui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s345ac5728a5352d3",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "04fd8b5b6733658f9f854e380cd5ffe34fb89006ae2c930d146ab7c4cc3419d6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouchunhui/zh_CN",
+        "faculty:2896"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouchunhui/zh_CN/index.htm",
+      "id": "s416cb9bf4204e1ff",
+      "fetched_at": "2026-12-29T16:29:02.647Z",
+      "content_hash": "ec0e28bf4846dd17f427288399d7b33eb006b8fbfd1a1d45e45519b4014961a5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周春辉"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 周春辉 特任教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhouchunhui/zh_CN/zdylm/999609/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouchunhui/zh_CN/zdylm/999610/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouchunhui/zh_CN/zdylm/999611/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcc2fd693ee71f630"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "t423383a27d6a4d3e",
+  "name": "李嫣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "李嫣",
+          "Li Yan"
+        ],
+        "units": [
+          "中国科学技术大学生命",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24848"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyan355/zh_CN/index.htm"
+        }
+      ],
+      "id": "s712c26e231f8aa49",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "6da7ec4cb18c8d2dcfafede09744570a23811620f4d2fa47e3aaa808ad563492",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyan355/zh_CN",
+        "faculty:24848"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyan355/zh_CN/index.htm",
+      "id": "sf0bf1d0cd6db50fa",
+      "fetched_at": "2026-12-29T16:29:02.857Z",
+      "content_hash": "961367a62cd9aa8a2e626952de702ae42e902e76df1ccbcfa25dc1172f15176f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李嫣"
+        ],
+        "directions": [
+          "生物大数据分析",
+          "免疫治疗靶点发现和验证"
+        ],
+        "titles": [
+          "助理研究员",
+          "研究员"
+        ],
+        "education": [
+          "2020年9月~2023年6月， 中山大学 ，临床医学 ，博士研究生毕业 ，医学博士学位",
+          "2015年7月~2019年6月， 中南大学 ，临床医学 ，硕士研究生毕业 ，医学硕士学位",
+          "2010年9月~2015年6月， 中南大学 ，临床医学 ，本科(学士) ，学士学位"
+        ],
+        "experience": [
+          "2024年4月~至今， 中国科学技术大学附属第一医院 ，主治医师",
+          "2023年7月~至今， 中国科学技术大学生命科学与医学部 ，博士后"
+        ],
+        "honors": [
+          "2025年美国免疫治疗协会SITC国际青年学者奖(YIA",
+          "Young Investigator Award)"
+        ],
+        "recruitment": [
+          "中国科学技术大学 生物学 博士后 助理研究员"
+        ],
+        "groups": [
+          "中国科学技术大学免疫学实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t423383a27d6a4d3e"
+      ]
+    }
+  ]
+}

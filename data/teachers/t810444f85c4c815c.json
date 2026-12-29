@@ -1,0 +1,56 @@
+{
+  "id": "t810444f85c4c815c",
+  "name": "方辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "方辉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:3847"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf7cfa11e6413e2f9",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "2e0f966b05c989cedfa2371c9a4a966de2882c004e1b570ee7455b58da4c5436",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanghui/zh_CN",
+        "faculty:3847"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanghui/zh_CN/index.htm",
+      "id": "sb6138edf10effa6e",
+      "fetched_at": "2026-12-29T16:29:02.931Z",
+      "content_hash": "2d8cc1a95a7079f28b41df119dfdc57b01be32baf341834200462bef8e04522c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方辉"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t810444f85c4c815c"
+      ]
+    }
+  ]
+}

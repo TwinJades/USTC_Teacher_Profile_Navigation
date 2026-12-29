@@ -1,0 +1,105 @@
+{
+  "id": "te64bbc254ffa7e29",
+  "name": "何欣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "何欣",
+          "Xin HE Sean"
+        ],
+        "units": [
+          "科技商学院",
+          "先进技术研究院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:26383"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xinhesean/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6628861cbe50a1fd",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "13f0358f8d6d9a61bbcbae5fd53a42db965289ec71b1324ecc8ab10d013b6fbf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xinhesean/zh_CN",
+        "faculty:26383"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xinhesean/zh_CN/index.htm",
+      "id": "s0b93e51f01958784",
+      "fetched_at": "2026-12-29T16:36:19.335Z",
+      "content_hash": "90020b9e919d0a549c1a545ea95e83c42b20adf097f5e48e49052dcbd510a39b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何欣"
+        ],
+        "directions": [
+          "资产定价",
+          "量化投资"
+        ],
+        "titles": [
+          "特任副教授",
+          "副教授"
+        ],
+        "emails": [
+          "mlfina.ustc@gmail.com"
+        ],
+        "offices": [
+          "中国科学技术大学国际金融研究院，1号楼609室"
+        ],
+        "honors": [
+          "并获得了INQUIRE Europe的研究奖项和IQAM研究奖",
+          "2022 INQUIRE Europe Research Grant Award",
+          "2024 IQAM Research Award"
+        ],
+        "groups": [
+          "学术团队"
+        ],
+        "ids": [
+          "github:mlfina"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://mlfina.github.io/home/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://bs.ustc.edu.cn/chinese/profile-2437.html"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://mlfina.github.io/home"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te64bbc254ffa7e29"
+      ]
+    }
+  ]
+}

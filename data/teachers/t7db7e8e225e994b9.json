@@ -1,0 +1,91 @@
+{
+  "id": "t7db7e8e225e994b9",
+  "name": "蒋为",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "蒋为"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:27147"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb3b5dd641911c97e",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "ceecea7d5b7c0f877ff7d75760e65daba1dc466b5f89113313286ad72821336a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangwei123456789/zh_CN",
+        "faculty:27147"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/index.htm",
+      "id": "sb9f363f6205b22e4",
+      "fetched_at": "2026-12-29T16:29:02.077Z",
+      "content_hash": "b17dc2655300345cb08929ed43ce00b95e33732529bc7e066712dcffe9ddfdb6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蒋为"
+        ],
+        "directions": [
+          "器官/细胞靶向能力的mRNA递送载体",
+          "活体成像解析药物载体体内转运机制"
+        ],
+        "emails": [
+          "jwustc@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 蒋为 ( 特任教授 ) 的个人主页 http://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/index.htm 特任教授 电子邮箱： 学历：研究生(博士)毕业 联系方式：jwustc@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：研究生(博士)毕业"
+        ],
+        "ids": [
+          "email:jwustc@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/zdylm/1008412/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/zdylm/1008413/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei123456789/zh_CN/zdylm/1008414/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7db7e8e225e994b9",
+        "email:jwustc@ustc.edu.cn"
+      ]
+    }
+  ]
+}

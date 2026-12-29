@@ -1,0 +1,121 @@
+{
+  "id": "t498697dc5ec52496",
+  "name": "龚庆国",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "龚庆国"
+        ],
+        "units": [
+          "生命科学学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "071010 生物化学与分子生物学",
+          "0860 生物与医药"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜生命科学学院｜0710生物学｜071010 生物化学与分子生物学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜生命科学学院｜0860生物与医药(专业学位)｜0860 生物与医药",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0710生物学｜071010 生物化学与分子生物学"
+        ],
+        "ids": [
+          "dslx:2711"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（龚庆国）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=2711"
+        }
+      ],
+      "id": "sd2a8302d2813f426",
+      "fetched_at": "2026-12-29T16:10:56.916Z",
+      "content_hash": "3e1a7a3e39c72a55294ee33e66a653c42d0936ed4f592022bac95e4cbb8fabe9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2711"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "龚庆国"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "071000 生物学",
+          "086000 生物与医药"
+        ],
+        "directions": [
+          "1、非编码RNA的结构与功能",
+          "2、RNA修饰的形成和识别机制"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜071000 生物学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜910 生命科学与医学部｜071000 生物学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜910 生命科学与医学部｜086000 生物与医药｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:2711"
+        ]
+      },
+      "id": "s81f733fb7e72b699",
+      "fetched_at": "2026-12-29T16:10:56.951Z",
+      "content_hash": "d6c4c97cc16dc3936b6c37e1b2b0cd0f23e78b7bed36d59169fbda4a86881c1e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2711"
+      ]
+    },
+    {
+      "url": "https://biox.ustc.edu.cn/js/list.htm",
+      "kind": "college",
+      "title": "生命科学学院 · 生命科学学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "龚庆国"
+        ],
+        "units": [
+          "生命科学学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "龚庆国 个人页面",
+          "url": "https://biox.ustc.edu.cn/2010/0630/c24188a478342/page.htm"
+        }
+      ],
+      "id": "sa08d89ff23b2ea34",
+      "fetched_at": "2026-12-29T16:45:56.177Z",
+      "content_hash": "3b644524fc50617540cc8bf3f5df11ebe5ca3ba6e35f25d7ec63386c794489fd",
+      "collector": "colleges",
+      "anchors": [
+        "biox.ustc.edu.cn/2010/0630/c24188a478342/page.htm"
+      ]
+    }
+  ]
+}

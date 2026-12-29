@@ -1,0 +1,111 @@
+{
+  "id": "t4cb9ddff3d8fec85",
+  "name": "毛世峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "毛世峰",
+          "Shifeng MAO"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3631"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sfmao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0fbd9b9eecfb6986",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "cc7bf3acd1dc694e5ed62ea5750395a97369117ddd2becd7835c9e5247bd9d8c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sfmao/zh_CN",
+        "faculty:3631"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sfmao/zh_CN/index.htm",
+      "id": "s257d12641e323131",
+      "fetched_at": "2026-12-29T16:29:00.657Z",
+      "content_hash": "31fb16aeec31cd4e322727790f96b58713e5f294dbc7504ff4f64ce4e5a8f5ab",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毛世峰"
+        ],
+        "directions": [
+          "边界等离子体物理及等离子体与材料相互作用",
+          "研究方向包括与芯部高性能等离子体兼容的偏滤器热与粒子集成控制",
+          "输运垒结构形成机理、边界热脉冲缓解方法及机理",
+          "磁约束装置第一壁杂质输运、迁移物理过程和机制",
+          "以及相关边界等离子体模拟程序的自主开发"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学西区科技实验楼东楼1514"
+        ],
+        "education": [
+          "2004.9 -- 2009.12 中国科学技术大学 物理学 研究生 博士",
+          "2000.9 -- 2004.6 中国科学技术大学 物理学 本科 学士"
+        ],
+        "experience": [
+          "2021.5 -- 至今 中国科学技术大学 核科学技术学院 副教授",
+          "2014.1 -- 2014.6 ITER Organization Plasma Operation Division 短期访问",
+          "2012.9 -- 2021.4 中国科学技术大学 核科学技术学院/物理学院 特任副教授、特任副研究员",
+          "2010.4 -- 2012.9 中国科学技术大学 物理学院 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 毛世峰 副教授 硕士生导师 电子邮箱： 办公地点：中国科学技术大学西区科技实验楼东楼1514 联系方式：0551-63607952 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "groups": [
+          "核科学技术学院叶民友教授团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sfmao/zh_CN/zhym/993249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sfmao/zh_CN/zdylm/993250/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sfmao/zh_CN/zdylm/993219/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4cb9ddff3d8fec85"
+      ]
+    }
+  ]
+}

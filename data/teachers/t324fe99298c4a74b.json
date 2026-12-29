@@ -1,0 +1,113 @@
+{
+  "id": "t324fe99298c4a74b",
+  "name": "白天",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "白天",
+          "Tian Bai"
+        ],
+        "units": [
+          "软件学院"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:15988"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/baitian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s91aa0f38af486128",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "dfb949a97d410dd822bda445d7d1285cbbd670c65b24cecc7bfaacf963881b52",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/baitian/zh_CN",
+        "faculty:15988"
+      ]
+    },
+    {
+      "url": "https://sse.ustc.edu.cn/ynjs/list.htm",
+      "kind": "college",
+      "title": "软件学院 · 院内教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "白天"
+        ],
+        "units": [
+          "软件学院",
+          "信息与智能学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "白天 个人页面",
+          "url": "https://sse.ustc.edu.cn/2019/1122/c14655a405731/page.htm"
+        }
+      ],
+      "id": "sb520edb5822ba138",
+      "fetched_at": "2026-12-29T16:45:55.925Z",
+      "content_hash": "781420c358e7486cef82b3409da22a27c7fff2ee69a2ecc916fb4d572b7d1ae5",
+      "collector": "colleges",
+      "anchors": [
+        "sse.ustc.edu.cn/2019/1122/c14655a405731/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/baitian/zh_CN/index.htm",
+      "id": "s3aa2e166d3279b0e",
+      "fetched_at": "2026-12-29T16:29:01.425Z",
+      "content_hash": "3f04ccbaa71a7053fdee28ff83e276dca8fdd680a7fa3cfa8becd69a64621a1d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "白天",
+          "Tian Bai"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 白天 硕士生导师 教师英文名称：Tian Bai 电子邮箱： 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "birth_year": 1975
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/baitian/zh_CN/zdylm/897418/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/baitian/zh_CN/zdylm/897419/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/baitian/zh_CN/zdylm/897420/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t324fe99298c4a74b"
+      ]
+    }
+  ]
+}

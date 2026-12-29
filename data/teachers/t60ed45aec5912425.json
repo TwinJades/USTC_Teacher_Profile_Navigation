@@ -1,0 +1,100 @@
+{
+  "id": "t60ed45aec5912425",
+  "name": "周颖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "周颖",
+          "Zhou Ying"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:14072"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouying1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5400088e980b9a49",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b17baa9c73c407221270796982bc632c9cee338117c72ac7badb7a6d5c286829",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouying1/zh_CN",
+        "faculty:14072"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouying1/zh_CN/index.htm",
+      "id": "sb84ce80b4d5506a9",
+      "fetched_at": "2026-12-29T16:34:52.003Z",
+      "content_hash": "d0768a0bbff55d0fbd8700182f348a170d52a77dff53f203edceb45b7d7bb367",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周颖"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "研究员",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "honors": [
+          "安徽省学术和技术带头人、安徽省特支计划卫生创新领军人才",
+          "安徽省第一届卫生健康杰出人才、第九届“安徽省青年科技创新奖”杰出奖获得者",
+          "获得安徽省科技进步一等奖1项（R1）、二等奖1项（R2）"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhouying1/zh_CN/zdylm/853231/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouying1/zh_CN/zdylm/853232/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouying1/zh_CN/zdylm/853233/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t60ed45aec5912425"
+      ]
+    }
+  ]
+}

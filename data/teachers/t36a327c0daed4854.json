@@ -1,0 +1,131 @@
+{
+  "id": "t36a327c0daed4854",
+  "name": "张曼莉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张曼莉"
+        ],
+        "units": [
+          "心理学系(筹)",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:26895"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmanli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s93b13f36a0a5229f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9dd573f1878c28875a9cf978befad377a5eb2078f2350988014edf2fd28648a8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmanli/zh_CN",
+        "faculty:26895"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张曼莉"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "心理学系（筹）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张曼莉 个人页面",
+          "url": "https://psy.ustc.edu.cn/2024/1013/c27895a656581/page.htm"
+        }
+      ],
+      "id": "s6ef4d6ca4cc6dda0",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "15a98b6e030319a491a22563fe7e36bb9963a7fcec3759dcf8dc157b1ca64939",
+      "collector": "colleges",
+      "anchors": [
+        "psy.ustc.edu.cn/2024/1013/c27895a656581/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangmanli/zh_CN/index.htm",
+      "id": "s565414f683669c93",
+      "fetched_at": "2026-12-29T16:29:03.244Z",
+      "content_hash": "eb2058821658b13a1551c0eb0d4a4682b42f7a97a8525ad08e8c152fdcab5017",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张曼莉"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "人文楼B322"
+        ],
+        "education": [
+          "2010.9 -- 2014.7 北京大学 心理学 大学本科毕业 理学学士 心理学系",
+          "2014.9 -- 2017.7 北京大学 发展与教育心理学 研究生(硕士)毕业 理学硕士学位 心理与认知科学学院",
+          "2017.10 -- 2022.10 荷兰马斯特里赫特大学 认知神经科学 研究生(博士)毕业 哲学博士学位 心理与神经科学学部"
+        ],
+        "experience": [
+          "2022.8 -- 2023.10 香港大学 教育学院 博士后研究员 Educational Neuroscience"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 张曼莉 特任副研究员 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 办公地点：人文楼B322 学位：哲学博士学位 主要任职：Research Scientist 毕业院校：Maastricht University 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业",
+          "学位：哲学博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmanli/zh_CN/zdylm/1005892/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmanli/zh_CN/zdylm/1005893/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmanli/zh_CN/zdylm/1005894/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t36a327c0daed4854"
+      ]
+    }
+  ]
+}

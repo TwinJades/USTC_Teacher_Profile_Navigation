@@ -1,0 +1,132 @@
+{
+  "id": "t8173de504d8108a6",
+  "name": "李保庆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "李保庆"
+        ],
+        "units": [
+          "Dept. of PMPI",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8941"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce45dad2efff8077",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "d4d6938c9414572177855495c31b20e2e325650adddaaddecc434d8ffd3043f9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/libaoqing/zh_CN",
+        "faculty:8941"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李保庆"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "高通量微流控皮升液滴打印技术及其在数字PCR中的应用研究",
+          "新型高带宽高空间频率复合式压电变形镜研究",
+          "214 及以上单元单压电变形镜制备及其控制技术研究"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李保庆 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414140/page.htm"
+        }
+      ],
+      "id": "s9cb4d4789cebfe21",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "a0c3b8da0c7af4d80c28aa32598b48feb2ce3d761bd707e1390cdd6fcfbc062b",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414140/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/index.htm",
+      "id": "s57a79aaf17ff1562",
+      "fetched_at": "2026-12-29T16:41:52.173Z",
+      "content_hash": "f3bf61134c80e0d45ed29405bffcaf7e3ddc9291a135738a8932deb4997feb23",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李保庆"
+        ],
+        "offices": [
+          "西区力学三楼306"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/zhym/255088/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/jxzy/255089/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/skxx/255090/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/jxcg/255091/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/hjxx/255092/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/zsxx/255093/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8173de504d8108a6"
+      ]
+    }
+  ]
+}

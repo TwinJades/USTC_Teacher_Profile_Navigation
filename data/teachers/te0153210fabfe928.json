@@ -1,0 +1,56 @@
+{
+  "id": "te0153210fabfe928",
+  "name": "古晓锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "古晓锋"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:7213"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guxiaofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s449c480928f519f2",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "ac8c377bc3e48b4858fdaf8a8799a9f20eedcd4f7978d9371192e27f5cd16587",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guxiaofeng/zh_CN",
+        "faculty:7213"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guxiaofeng/zh_CN/index.htm",
+      "id": "s4d9a2a2a37ac7bb1",
+      "fetched_at": "2026-12-29T16:42:21.626Z",
+      "content_hash": "490b42132f9b148fe5428d5d5da481baed5e9925ef4bca5a2bd3a099475b612e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "古晓锋"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "te0153210fabfe928"
+      ]
+    }
+  ]
+}

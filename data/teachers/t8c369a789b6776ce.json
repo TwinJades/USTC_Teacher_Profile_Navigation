@@ -1,0 +1,116 @@
+{
+  "id": "t8c369a789b6776ce",
+  "name": "刘国柱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "刘国柱"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5511"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/index.htm"
+        }
+      ],
+      "id": "se86ddc9235d2f31d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "4da9384453c9b66afe47ab117aaaa0db2ab77afd4d70316edbc417b80e9f7782",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuguozhu/zh_CN",
+        "faculty:5511"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘国柱"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s780202f3353486e0",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "40f8f57e382f0b593a1f916ca8c63c1963fe9506b79d468cac66ebcf0333ee16",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:刘国柱"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/index.htm",
+      "id": "s6e67e9d3c72ac3dc",
+      "fetched_at": "2026-12-29T16:38:00.681Z",
+      "content_hash": "ac50b198347bb5cac69d48ac9417900c7ad1ec7f6d16aae274e78e38a1de6314",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘国柱"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/zhym/145328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/jxzy/145329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/skxx/145330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/jxcg/145331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/hjxx/145332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuguozhu/zh_CN/zsxx/145333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8c369a789b6776ce"
+      ]
+    }
+  ]
+}

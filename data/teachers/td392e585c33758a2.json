@@ -1,0 +1,74 @@
+{
+  "id": "td392e585c33758a2",
+  "name": "盛国平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "盛国平"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9424"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbae097b1d19e1d82",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a166247121bdc3f3032be4e7c3f3ac5f7b96af389557ddadec83d418daf5738c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxin/zh_CN",
+        "faculty:9424"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangxin/zh_CN/index.htm",
+      "id": "sb8876d6dd7400066",
+      "fetched_at": "2026-12-29T16:28:59.877Z",
+      "content_hash": "6dbbaec7325feca1ed16b01c078bf93aa9df1b901f9844bca65b57c12bb8ed2d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "盛国平"
+        ],
+        "directions": [
+          "水污染控制与资源化",
+          "环境微生物耐药性",
+          "环境毒理学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师",
+          "研究生导师"
+        ],
+        "honors": [
+          "获国家自然科学二等奖（第三）、国家科技进步二等奖（第三）、教育部自然科学一等奖（第三）、安徽省科技进步一等奖（第二）、中国科学院优秀研究生导师奖、中国科学院朱李月华优秀教师奖等"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td392e585c33758a2"
+      ]
+    }
+  ]
+}

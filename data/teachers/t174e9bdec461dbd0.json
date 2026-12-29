@@ -1,0 +1,102 @@
+{
+  "id": "t174e9bdec461dbd0",
+  "name": "袁双虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "袁双虎",
+          "Shuanghu Yuan"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26325"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuanshuanghu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s12b0a618af866901",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "442d3d2964f1857efa3879c29747ec8a9738ef1ed59193ac3290397c7c451724",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuanshuanghu/zh_CN",
+        "faculty:26325"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuanshuanghu/zh_CN/index.htm",
+      "id": "s3f80510e56be8c5f",
+      "fetched_at": "2026-12-29T16:34:52.454Z",
+      "content_hash": "7348c87998cc8c867c6db0ed735f5dce21aebdec6cc1c2ff794f4b1e247ea11e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "袁双虎"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "yuanshuanghu@sina.com"
+        ],
+        "offices": [
+          "中国科学技术大学西校区医算楼6楼"
+        ],
+        "honors": [
+          "入选国家“万人计划”科技创新领军人才、科技部中青年科技创新领军人才、国务院政府特殊津贴、中国肿瘤青年科学家、泰山学者特聘专家等"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yuanshuanghu/zh_CN/zdylm/1000144/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuanshuanghu/zh_CN/zdylm/1000145/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuanshuanghu/zh_CN/zdylm/1000146/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t174e9bdec461dbd0"
+      ]
+    }
+  ]
+}

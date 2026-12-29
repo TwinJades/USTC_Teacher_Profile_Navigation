@@ -1,0 +1,81 @@
+{
+  "id": "t8f9cdbd430a0a39e",
+  "name": "李志鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "李志鹏"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26314"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhipengli/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf9ed0050c85c1be0",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "e5ae0e4842ce7b56ddf75b0f07e7df4af43ebd082939f1b6050165cd891acde8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhipengli/zh_CN",
+        "faculty:26314"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhipengli/zh_CN/index.htm",
+      "id": "s387d3c0b669d7f1b",
+      "fetched_at": "2026-12-29T16:29:01.834Z",
+      "content_hash": "3a390f642e98d73b55a83a51d95ab079df825f1be610c28941dda70bee18bec7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李志鹏"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "scholar:uAGewFwAAAAJ"
+        ]
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "👆Google Scholar",
+          "url": "https://scholar.google.com/citations?hl=en&user=uAGewFwAAAAJ&view_op=list_works&gmla=AElLoL1YspgbrsXdg6h1wfWilveC9zBfbgfh9reiVQje_bF-nlmii7FDvy_w6SXskhrWOIbn0tqCA338d-ofbVnaFKEfKy1jeIbPGg"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8f9cdbd430a0a39e"
+      ]
+    }
+  ]
+}

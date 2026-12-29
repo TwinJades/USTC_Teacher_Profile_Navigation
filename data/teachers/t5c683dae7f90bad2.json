@@ -1,0 +1,78 @@
+{
+  "id": "t5c683dae7f90bad2",
+  "name": "江雷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "江雷"
+        ],
+        "units": [
+          "仿生界面材料科学全国重点实验室"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:22445"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jianglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sde07559075dce33e",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "f00b7bcf429b99b22caf7e96667776b9289fa2fee89443e4c191533e01bee1e2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jianglei/zh_CN",
+        "faculty:22445"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jianglei/zh_CN/index.htm",
+      "id": "scd7843bd283ea9f0",
+      "fetched_at": "2026-12-29T16:29:01.492Z",
+      "content_hash": "804c1f65296c1925b82246dc45641dc11b465341846835fb3cd557a55d57a7dc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "江雷"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 江雷 教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/jianglei/zh_CN/zdylm/943319/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jianglei/zh_CN/zdylm/943320/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jianglei/zh_CN/zdylm/943321/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5c683dae7f90bad2"
+      ]
+    }
+  ]
+}

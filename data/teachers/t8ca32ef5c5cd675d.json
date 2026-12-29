@@ -1,0 +1,58 @@
+{
+  "id": "t8ca32ef5c5cd675d",
+  "name": "王景赟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王景赟"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4795"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjingyun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2041aed5fd0fccf5",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "55ae4e6c5aa5b75ded210c66e5b85aa0cb0d33d3a89713094d875a6d7a12a8f7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjingyun/zh_CN",
+        "faculty:4795"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjingyun/zh_CN/index.htm",
+      "id": "s082db11356d65610",
+      "fetched_at": "2026-12-29T16:38:39.612Z",
+      "content_hash": "b90c9b10fa9a7d2b353376a9c5e5e250db07d36dfb5e50e92a81b0a74a3a2ede",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王景赟"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8ca32ef5c5cd675d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "t1b02f9ad588b2252",
+  "name": "刘和福",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "刘和福"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4651"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhefu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s91d5ce51252b714c",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "67c9e1429fbf6eab7de48adb53257ac3cc2c7053c5fb10b1aa3a50a645b81e64",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhefu/zh_CN",
+        "faculty:4651"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhefu/zh_CN/index.htm",
+      "id": "scb4a236d522a1c09",
+      "fetched_at": "2026-12-29T16:38:57.639Z",
+      "content_hash": "365e90e58e81fe7f9fd5877338fca87bfed02478e01942378433c45934fbb1e8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘和福"
+        ],
+        "directions": [
+          "信息系统管理、IT价值创造、运营管理、商业模式创新、全渠道管理等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "experience": [
+          "2007.5-2009.8 香港城市大学，研究助理",
+          "2009.12-2010.3 美国Clarkson University, 访问学者",
+          "2009.9-2010.9 香港城市大学，博士后",
+          "2010.9- 2016.12 中国科学技术大学管理学院，副教授",
+          "2017.1- 至今 中国科学技术大学管理学院，教授"
+        ],
+        "honors": [
+          "国家“优秀青年基金”获得者"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 刘和福 教授 电子邮箱： 职务：管理学院副院长（挂职） 联系方式：+86-551-63606822 学位：博士 国家“优秀青年基金”获得者 访问量： 开通时间：.. 最后更新时间：..",
+          "欢迎对学术有追求、坚韧有毅力的同学加入！"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liuhefu/zh_CN/zdylm/991528/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuhefu/zh_CN/zdylm/991529/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuhefu/zh_CN/zdylm/991530/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1b02f9ad588b2252"
+      ]
+    }
+  ]
+}

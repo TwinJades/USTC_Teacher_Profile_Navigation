@@ -1,0 +1,88 @@
+{
+  "id": "t637fea8f3c3eca08",
+  "name": "周正凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "周正凯"
+        ],
+        "units": [
+          "管理学院",
+          "科技商学院、管理学院"
+        ],
+        "ids": [
+          "faculty:1801"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa8b44828482a996e",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "ca22dfbfabd44d523d2ef711f0193e68bf16649d40855381ac946d352e0092e8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouzhengkai/zh_CN",
+        "faculty:1801"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/index.htm",
+      "id": "s1cd2f55228859343",
+      "fetched_at": "2026-12-29T16:40:26.781Z",
+      "content_hash": "97cacda3bee70d9af0f5b5b0c9d7d1dd1b661f0037df9053b17d00a10ae0cdd8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周正凯"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/zhym/26608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/jxzy/26609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/skxx/26610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/jxcg/26611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/hjxx/26612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhengkai/zh_CN/zsxx/26613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t637fea8f3c3eca08"
+      ]
+    }
+  ]
+}

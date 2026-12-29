@@ -1,0 +1,79 @@
+{
+  "id": "tb38998ac41b9e41f",
+  "name": "王雯思",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "王雯思"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:1953"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangwensi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s671afef47afbee06",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "4b08f7e922a5219b2a05cc73803e7eb0436c27a2b10162916ee7e5c199b07e68",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangwensi/zh_CN",
+        "faculty:1953"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangwensi/zh_CN/index.htm",
+      "id": "s3ef857aa49b31727",
+      "fetched_at": "2026-12-29T16:34:24.110Z",
+      "content_hash": "39e3edf0c4622c2dfe4a63817c99cceb492cc3eec504e3216cb17db43ac261ab",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王雯思"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王雯思 特任副研究员 电子邮箱： 学历：研究生(博士)毕业 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangwensi/zh_CN/zdylm/997248/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangwensi/zh_CN/zdylm/997249/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangwensi/zh_CN/zdylm/997250/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb38998ac41b9e41f"
+      ]
+    }
+  ]
+}

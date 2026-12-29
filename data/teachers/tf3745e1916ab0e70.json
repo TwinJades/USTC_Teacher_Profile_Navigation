@@ -1,0 +1,87 @@
+{
+  "id": "tf3745e1916ab0e70",
+  "name": "黄伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "黄伟"
+        ],
+        "units": [
+          "信息与智能学部"
+        ],
+        "ids": [
+          "faculty:2611"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s06322bb8518151b2",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "2d7c2b62e7fdff88278232b1c654b2478e8871d086ed0d6f1a7011769a73e67d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangwei12/zh_CN",
+        "faculty:2611"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/index.htm",
+      "id": "sc8ef392cf628d1f1",
+      "fetched_at": "2026-12-29T16:40:54.929Z",
+      "content_hash": "86e353e625de253a6fa067c28b795e69782797e385993774d8df673fa7ebde03",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄伟"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/zhym/52528/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/jxzy/52529/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/skxx/52530/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/jxcg/52531/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/hjxx/52532/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangwei12/zh_CN/zsxx/52533/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf3745e1916ab0e70"
+      ]
+    }
+  ]
+}

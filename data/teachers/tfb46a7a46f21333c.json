@@ -1,0 +1,108 @@
+{
+  "id": "tfb46a7a46f21333c",
+  "name": "刘铭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "刘铭"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:29557"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mliu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9644ce0534996420",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "6e210fabcbd04ed76515234ddd5b5870f87768d3a354abad2d36dce5550e8243",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mliu/zh_CN",
+        "faculty:29557"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5096&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：核科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘铭"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:29557"
+        ],
+        "disciplines": [
+          "核科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mliu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3cef7e9a395e33fc",
+      "fetched_at": "2026-12-29T16:16:51.921Z",
+      "content_hash": "79b0603bd76baf4b919ac808ed27e1a05c929dab1d99ef66f5af6bcbbcb61bae",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mliu/zh_CN",
+        "faculty:29557"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mliu/zh_CN/index.htm",
+      "id": "s3c96f4dfc84a7e18",
+      "fetched_at": "2026-12-29T16:29:00.844Z",
+      "content_hash": "0a4eee67facb43846b3aa4975a203da1aab99b7b6ee25b90725adfc3bf78106f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘铭"
+        ],
+        "directions": [
+          "射频超导技术"
+        ],
+        "education": [
+          "2017年8月~2021年6月， 哈尔滨工程大学 ，核科学与技术 ，大学本科毕业 ，学士 ，核科学与技术学院",
+          "2021年9月~2026年6月， 中国科学院大学 ，核科学与技术 ，博士研究生毕业 ，博士 ，高能物理研究所"
+        ],
+        "experience": [
+          "2026年7月~至今， 中国科学技术大学 ，国家同步辐射实验室"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfb46a7a46f21333c"
+      ]
+    }
+  ]
+}

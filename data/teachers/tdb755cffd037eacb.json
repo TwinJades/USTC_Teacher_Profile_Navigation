@@ -1,0 +1,136 @@
+{
+  "id": "tdb755cffd037eacb",
+  "name": "浦实",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "浦实"
+        ],
+        "units": [
+          "物理学院近代物理系"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5601"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pushi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3aebe2df4ff8ecf9",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "02b2eaf6e91dd0ef0a5a2c2a0ac1e113699a2f98cf55231f292130f7d3c49abb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pushi/zh_CN",
+        "faculty:5601"
+      ]
+    },
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "浦实"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "粒子物理与原子核物理"
+        ],
+        "directions": [
+          "相对论重离子对撞实验,高能物理唯象理论"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "shipu@ustc.edu.cn"
+        ],
+        "offices": [
+          "物质楼C楼1202"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "浦实 教师主页",
+          "url": "http://faculty.ustc.edu.cn/pushi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa874ccf7a342565c",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "e46f5a5c8e40bd0b3818b5a48c7ee6373f0bfd30e773455d62599c76269f04ae",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/pushi/zh_CN",
+        "email:shipu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pushi/zh_CN/index.htm",
+      "id": "s7d54b54462d04919",
+      "fetched_at": "2026-12-29T16:29:00.373Z",
+      "content_hash": "9ee0cfa7cf70d619f7a1ac549f19f398d9705d62e8aaef20037894e992d74573",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "浦实"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2005 - 2011，中国科学技术大学物理学院，理学博士，理论物理专业；攻读博士学位期间，于2008-2009年国家公派留学项目奖学金，赴德国法兰克福歌德大学联合培养 2001 - 2005，山东大学物理学院，物理学专业，理学学士"
+        ],
+        "experience": [
+          "2019 - 至今，中国科学技术大学近代物理系，特任教授 2016 - 2018，日本东京大学，日本学术振兴会JSPS学者 2015 - 2016，德国法兰克福歌德大学，德国洪堡基金会洪堡学者 2012 - 2014，台湾大学，博士后研究员"
+        ],
+        "honors": [
+          "2019年，入选国家创新人才计划-青年项目（四青） 2016年，日本学术振兴会JSPS学者奖学金 2014年，德国洪堡基金会洪堡学者奖学金 2014年，台湾理论研究中心，2014年最佳博士后论文奖 2011年，中科院院长奖（优秀奖）",
+          "国家创新人才计划-青年项目（QQ）、洪堡学者、日本JSPS学者"
+        ],
+        "groups": [
+          "高能核物理唯象理论团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/pushi/zh_CN/zdylm/721138/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdb755cffd037eacb"
+      ]
+    }
+  ]
+}

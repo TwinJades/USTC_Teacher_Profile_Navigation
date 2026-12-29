@@ -1,0 +1,78 @@
+{
+  "id": "tfdf2e6968b583a8b",
+  "name": "张国颖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "张国颖"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6589"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangguoying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s74b03756e5124cda",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "2275385249e1b8df116b24f80868785a7f6ebaa3105e6a79c8d8d5d85ab1f6fe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangguoying/zh_CN",
+        "faculty:6589"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangguoying/zh_CN/index.htm",
+      "id": "s5f4ea20e0e415eec",
+      "fetched_at": "2026-12-29T16:37:50.500Z",
+      "content_hash": "90c5a3c210899ae08eacfc9661c36970a309243bcbce4ce6426d2753178eecc7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张国颖"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "环境响应性高分子",
+          "高分子药物载体及成像试剂载体"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1988.9—1992.7，合肥工业大学高分子材料与工程系，学士学位",
+          "1992.9—1995.6，合肥工业大学高分子材料与工程系，硕士学位",
+          "1995.9—1998.9，中国科学技术大学高分子科学与工程系，博士学位"
+        ],
+        "experience": [
+          "1998.9—2003.12，中国科学技术大学高分子科学与工程系，讲师",
+          "2004.1—今，中国科学技术大学高分子科学与工程系，副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfdf2e6968b583a8b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "tc80f1a63ec7ff13b",
+  "name": "吴健康",
+  "sources": [
+    {
+      "url": "https://eeis.ustc.edu.cn/2585/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 客座兼职教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴健康"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "传感网络与应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "客座"
+        ]
+      },
+      "id": "s40103adaab2f3311",
+      "fetched_at": "2026-12-29T16:45:56.436Z",
+      "content_hash": "a7ed3bbfdfc62585ac1f88847b9f6dae06eeb565b69ff2f53ce8b15a63221f89",
+      "collector": "colleges",
+      "anchors": [
+        "college:信息科学技术学院:吴健康"
+      ]
+    }
+  ]
+}

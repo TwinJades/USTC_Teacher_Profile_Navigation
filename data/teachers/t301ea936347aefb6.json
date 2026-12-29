@@ -1,0 +1,99 @@
+{
+  "id": "t301ea936347aefb6",
+  "name": "黄涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "黄涛"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:2760"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s62025d2006cd3841",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "39cd52525d1b3262a916b48689f0609d609ff1f68684d98b3193e97305dee46e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangtao1/zh_CN",
+        "faculty:2760"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/index.htm",
+      "id": "s41a521d808b97f5e",
+      "fetched_at": "2026-12-29T16:29:00.531Z",
+      "content_hash": "1b01e6220e9696f806ceb4161c5518a9324d5774c97c9ca8af43908dd5009f3e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄涛"
+        ],
+        "experience": [
+          "2025.7-至今 化学与材料科学学院 | 化学实验教学中心 | 负责MALDI TOF质谱和QCM的日常管理和科研测试任务，以及实验中心部分行政工作、应化系工会工作。",
+          "2023.7-2025.7 化学与材料科学学院 | 伽马射线辐照实验室 | 伽马射线辐照实验室负责人，负责伽马射线的科研测试任务和实验室日常管理，负责应化系工会工作。",
+          "2013.7-2023.7 化学与材料科学学院 | 钱逸泰院士课题组 | 在钱逸泰院士实验室担任实验室主管、院士助理。负责应化系工会工作。"
+        ],
+        "groups": [
+          "伽马射线辐照实验室",
+          "负责伽马射线的科研测试任务和实验室",
+          "钱逸泰院士课题组",
+          "钱逸泰院士实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/zhym/57296/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/jxzy/57297/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/skxx/57298/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/jxcg/57299/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/hjxx/57300/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangtao1/zh_CN/zsxx/57301/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t301ea936347aefb6"
+      ]
+    }
+  ]
+}

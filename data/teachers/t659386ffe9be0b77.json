@@ -1,0 +1,154 @@
+{
+  "id": "t659386ffe9be0b77",
+  "name": "张晓峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "张晓峰",
+          "Xiaofeng Zhang"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:22473"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxiaofeng2022/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8aafa7118bdbc18b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "15ab98243215d6c721ee19c5324e5d1886d379d51b4d741c4899a908e46d1edd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxiaofeng2022/zh_CN",
+        "faculty:22473"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张晓峰",
+          "Xiaofeng Zhang"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:22473"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxiaofeng2022/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7fb0eec824e76698",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "869edd216761a277a585311f608d98723c8649ebc19c002ea1946bfa44e635f4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxiaofeng2022/zh_CN",
+        "faculty:22473"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangxiaofeng2022/zh_CN/index.htm",
+      "id": "s2dac8abe8239c292",
+      "fetched_at": "2026-12-29T16:29:01.999Z",
+      "content_hash": "b07176545835e819f3f5e6cf762bfdfe4425b9cf39137789e87d3552ad77e657",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张晓峰"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "重要RNA功能元件的发现和机制研究",
+          "RNA加工、转运和质量控制的分子机制"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "西区医学楼308"
+        ],
+        "education": [
+          "2011——2015 华中科技大学 > 生物学 > 学士 > 本科",
+          "2015——2019 清华大学 > 生物学 > 博士 > 博士研究生毕业"
+        ],
+        "experience": [
+          "2023-至今 中国科学技术大学 > 生命科学与医学部",
+          "2019-2023 西湖大学 > 生命学院"
+        ],
+        "recruitment": [
+          "2019-2023年于西湖大学先后任博士后、助理研究员。"
+        ],
+        "groups": [
+          "大分子机器结构与功能实验室"
+        ],
+        "ids": [
+          "scholar:wn-h3boAAAAJ"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://biox.ustc.edu.cn/2022/1201/c24188a607480/page.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "谷歌学术主页",
+          "url": "https://scholar.google.com/citations?user=wn-h3boAAAAJ&hl=en"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t659386ffe9be0b77"
+      ]
+    }
+  ]
+}

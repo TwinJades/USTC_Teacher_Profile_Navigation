@@ -1,0 +1,100 @@
+{
+  "id": "t9df4acb7dfce7a1b",
+  "name": "周祥发",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "周祥发"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:5949"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouxiangfa/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7a49613e063cfc47",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "29861c6f4d21016c7616e3d0814b6c8ebfad77d242bcd908d82b82125f0daa8a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouxiangfa/zh_CN",
+        "faculty:5949"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouxiangfa/zh_CN/index.htm",
+      "id": "s5bfa47d44f331bd0",
+      "fetched_at": "2026-12-29T16:42:27.432Z",
+      "content_hash": "bb762e6ee9ab7944536dc17ce730a4118fd1cf33cb6aba8a5e6b3deeb5bb8501",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周祥发"
+        ],
+        "directions": [
+          "量子光学、量子模拟、量子物理基础"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2002.9 -- 2007.7 中国科学技术大学 光学 研究生 博士",
+          "1998.9 -- 2002.7 中国科学技术大学 物理学 本科 学士"
+        ],
+        "experience": [
+          "2017.4 -- 至今 中国科学技术大学 副研究员",
+          "2013.9 -- 2017.3 中国科学技术大学 特任副研究员",
+          "2007.7 -- 2013.9 中国科学技术大学 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 周祥发 副研究员 硕士生导师 电子邮箱： 学历：研究生 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiangfa/zh_CN/zdylm/988835/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiangfa/zh_CN/zdylm/988836/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiangfa/zh_CN/zdylm/988837/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9df4acb7dfce7a1b"
+      ]
+    }
+  ]
+}

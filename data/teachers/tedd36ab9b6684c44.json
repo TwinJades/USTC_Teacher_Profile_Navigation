@@ -1,0 +1,55 @@
+{
+  "id": "tedd36ab9b6684c44",
+  "name": "李芳平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "李芳平"
+        ],
+        "units": [
+          "科研部"
+        ],
+        "ids": [
+          "faculty:1216"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifangping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7a3899f0b96ea873",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "59f512175221050dbf6e7fadd8e72f1f105d51f7ed7564dc03b2a6433a33d237",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifangping/zh_CN",
+        "faculty:1216"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifangping/zh_CN/index.htm",
+      "id": "s387daf074cc6041f",
+      "fetched_at": "2026-12-29T16:40:21.327Z",
+      "content_hash": "ca9abbb223ddadf5410d7ed8f5c6121d9be2f1d29b1c1be0fffe34fda4b18f2a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李芳平"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tedd36ab9b6684c44"
+      ]
+    }
+  ]
+}

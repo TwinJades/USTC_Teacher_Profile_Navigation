@@ -1,0 +1,91 @@
+{
+  "id": "t073a9de1cad9d344",
+  "name": "徐晓燕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "徐晓燕"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3498"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9f62ab56fbd938b9",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "83a17fc2c4b580a79e20abe6c1c627d987738b4b31cbfa80d5ef9921c795fbbd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaoyan/zh_CN",
+        "faculty:3498"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/index.htm",
+      "id": "sdab36fc9116098a5",
+      "fetched_at": "2026-12-29T16:43:19.370Z",
+      "content_hash": "3a8436fcb6d560a39d3fac905fcb7b9e2c58e785ba1766aa3b89184769830616",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐晓燕"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/zhym/80912/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/jxzy/80913/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/skxx/80914/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/jxcg/80915/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/hjxx/80916/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaoyan/zh_CN/zsxx/80917/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t073a9de1cad9d344"
+      ]
+    }
+  ]
+}

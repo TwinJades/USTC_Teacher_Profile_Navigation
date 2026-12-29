@@ -1,0 +1,40 @@
+{
+  "id": "t4f9308dda3db7f69",
+  "name": "杨梦溪",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨梦溪"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "图论组合"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yangmx@ustc.edu.cn"
+        ],
+        "offices": [
+          "1219"
+        ]
+      },
+      "id": "sb8541615b2905491",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "3dca50911ec8300b294b261789742122aae9f3b6889577aad2115797c90f98e8",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:杨梦溪:yangmx@ustc.edu.cn",
+        "email:yangmx@ustc.edu.cn"
+      ]
+    }
+  ]
+}

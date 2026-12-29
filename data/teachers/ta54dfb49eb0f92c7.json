@@ -1,0 +1,124 @@
+{
+  "id": "ta54dfb49eb0f92c7",
+  "name": "胡云峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "胡云峰"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3455"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s32dad30c08729873",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "f46ba668141d9be156239f424f2295117aa98d814162bc48d81b9bf2641186bd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huyunfeng/zh_CN",
+        "faculty:3455"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡云峰"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义基本原理"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡云峰 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0329/c30298a596972/page.htm"
+        }
+      ],
+      "id": "s498693f757477a45",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "b01a804c2c6233b9973135c0d7bb43d7bc951a6f588e29b1b92f2688d550b88e",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0329/c30298a596972/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/index.htm",
+      "id": "s43d714e61eba7902",
+      "fetched_at": "2026-12-29T16:39:18.035Z",
+      "content_hash": "20c5abd89aee256a30bf12d07bee37cccd99320770af883b220ec207c7ffdd30",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡云峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/zhym/79536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/jxzy/79537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/skxx/79538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/jxcg/79539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/hjxx/79540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huyunfeng/zh_CN/zsxx/79541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta54dfb49eb0f92c7"
+      ]
+    }
+  ]
+}

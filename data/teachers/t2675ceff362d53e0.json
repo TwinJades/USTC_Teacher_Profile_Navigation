@@ -1,0 +1,55 @@
+{
+  "id": "t2675ceff362d53e0",
+  "name": "凌盛龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "凌盛龙"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:3828"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lingshenglong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s925bdb7a4262b29b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "b9f4b684d1f44cf729637e89ea855d93b31e243122a50c02dc3e4c1ca6f2ad9e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lingshenglong/zh_CN",
+        "faculty:3828"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lingshenglong/zh_CN/index.htm",
+      "id": "s54cbb07d13b3ac6a",
+      "fetched_at": "2026-12-29T16:29:01.979Z",
+      "content_hash": "c7dfdb089e0e76e852e2621447a090a34f0f9491ee70d7bf6be6403208ab47cc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "凌盛龙"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2675ceff362d53e0"
+      ]
+    }
+  ]
+}

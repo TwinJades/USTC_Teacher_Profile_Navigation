@@ -1,0 +1,132 @@
+{
+  "id": "t5f632dc293f0cd40",
+  "name": "郑昌成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "郑昌成",
+          "Changcheng Zheng"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:11560"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengchangcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5d05583849bc24e6",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5af8c762539e31baacce3e291c0305af6d9a3b142ad9c21545c292d3c8259410",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengchangcheng/zh_CN",
+        "faculty:11560"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5193&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：临床医学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郑昌成",
+          "Changcheng Zheng"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:11560"
+        ],
+        "disciplines": [
+          "临床医学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengchangcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1c95414484a319c3",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "b08ff03482c1d3c232a6269a28205c8ca5b01776c25bae580723f0cb9e40108a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengchangcheng/zh_CN",
+        "faculty:11560"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengchangcheng/zh_CN/index.htm",
+      "id": "s689cc41d84bbb9a7",
+      "fetched_at": "2026-12-29T16:29:02.115Z",
+      "content_hash": "0123fc32f8d98ff1d6f568e6c78212744209b951851d2ae9ee809ff66cc94186",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑昌成",
+          "Changcheng Zheng"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "临床医学"
+        ],
+        "directions": [
+          "血液病学（血液系统疾病的发病机制与临床研究）"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "experience": [
+          "现任中国科学技术大学附属第一医院（安徽省立医院）党委委员、副院长，南区党委书记。"
+        ],
+        "honors": [
+          "安徽省第一届卫生健康杰出人才",
+          "第十六届安徽青年科技奖、安徽省最美科技工作者、安徽省五一劳动奖章获得者",
+          "获安徽省科学技术奖二等奖2项（出血性疾病、造血干细胞移植）"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5f632dc293f0cd40"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tf3c1a5d6590d5afb",
+  "name": "王青松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "王青松"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:5700"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s02dcac0422a1ad9e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "5c4e02573ffe74b475dace0e76d6c484e48ce528de2a5a06b642ec02898aae12",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangqingsong/zh_CN",
+        "faculty:5700"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/index.htm",
+      "id": "se5617e1944b61efa",
+      "fetched_at": "2026-12-29T16:29:00.980Z",
+      "content_hash": "e6549538a445ba8f4e80ef0f7e3498dd9bbb87422cb3c718df2fb2283114cc85",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王青松"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/zhym/151376/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/jxzy/151377/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/skxx/151378/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/jxcg/151379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/hjxx/151380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangqingsong/zh_CN/zsxx/151381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf3c1a5d6590d5afb"
+      ]
+    }
+  ]
+}

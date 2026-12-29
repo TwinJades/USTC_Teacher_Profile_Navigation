@@ -1,0 +1,226 @@
+{
+  "id": "t923c9dbd6d7f7b45",
+  "name": "徐宽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "徐宽"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6355"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s68dd275af3175e08",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "7146a8f46e62ca8ea9750d6e737da03c42eedb736a4742006b8b391828db7ba1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xukuan/zh_CN",
+        "faculty:6355"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "徐宽"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070102 计算数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070102 计算数学"
+        ],
+        "ids": [
+          "dslx:6464"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（徐宽）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6464"
+        }
+      ],
+      "id": "s11a09977ffef0583",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "33e84609af27306514a7e196473b8a2719b13dc7795dfee3aeddce2c78bbb7bc",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6464"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "徐宽"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、谱方法、微分、积分方程的高精度计算方法，各类快速算法",
+          "2、逼近理论与计算方法"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6464"
+        ]
+      },
+      "id": "scbb93f087e4e6990",
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "content_hash": "a4ffc1a0e79a81ea9c12ca2422310cfba8e97462ec537d0b2f85cec1fc436d2e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6464"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐宽"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "kuanxu@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600859"
+        ],
+        "offices": [
+          "1419"
+        ]
+      },
+      "id": "s4fd7edd02e7facca",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "eafb26a03694ea2ad6077c2e4a9e9743c3ee2006b422c7f8e5c5ec18082563ac",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:徐宽:kuanxu@ustc.edu.cn",
+        "email:kuanxu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/index.htm",
+      "id": "sf8cc6a43bf3b9806",
+      "fetched_at": "2026-12-29T16:35:57.954Z",
+      "content_hash": "83092d3e38163531e2a9cca0500e4ae671fd92068ad762780d1312a38ab19d7e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐宽"
+        ],
+        "directions": [
+          "Approximation theory",
+          "Spectral methods",
+          "Fast algorithms",
+          "Orthogonal polynomials",
+          "科学计算"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "PhD, Computational Mathematics New Jersey Institute of Technology & Rutgers, the State University of New Jersey, New Jersey, USA, 2011"
+        ],
+        "experience": [
+          "Professorial Research Fellow ，School of Mathematical Sciences, University of Science and Technology of China, Anhui, China, September 2018 - Present",
+          "Assistant Professor (tenured) ，School of Mathematics, Statistics, and Actuarial Science, University of Kent, Kent, UK, August 2015 - August 2018",
+          "Postdoctoral Research Fellow ，Mathematical Institute, University of Oxford, Oxfordshire, UK, September 2012 - August 2015 Research in numerical analysis. Core member of Chebfun project",
+          "Algorithm Scientist General Electric, Niskayuna, New York, USA, May 2011 - May 2012 Research in scientific computing"
+        ],
+        "groups": [
+          "Team"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/zhym/172336/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/jxzy/172337/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/jxcg/172339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/hjxx/172340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/zsxx/172341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t923c9dbd6d7f7b45"
+      ]
+    }
+  ]
+}

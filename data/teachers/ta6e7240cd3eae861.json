@@ -1,0 +1,91 @@
+{
+  "id": "ta6e7240cd3eae861",
+  "name": "施安峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "施安峰"
+        ],
+        "units": [
+          "工程科学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:5598"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4512a42290d4f8e3",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "dea62f2a1fc802c30261b70d9753d3a4f8dd1dae5c14caad91c0b527b6674abb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shianfeng/zh_CN",
+        "faculty:5598"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/index.htm",
+      "id": "s5fb053564d3cca7c",
+      "fetched_at": "2026-12-29T16:42:19.313Z",
+      "content_hash": "f02c2affc51e3d0bf1253498a824582007c6a4292828b7e93bb17e47638608c4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "施安峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/zhym/148112/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/jxzy/148113/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/skxx/148114/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/jxcg/148115/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/hjxx/148116/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shianfeng/zh_CN/zsxx/148117/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta6e7240cd3eae861"
+      ]
+    }
+  ]
+}

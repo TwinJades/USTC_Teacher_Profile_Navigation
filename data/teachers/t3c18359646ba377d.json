@@ -1,0 +1,62 @@
+{
+  "id": "t3c18359646ba377d",
+  "name": "朱艳华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "朱艳华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3756"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/YanhuaZhu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b68d84765892e93",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "0fc4b89e1f87059ac322849a8fe5eb0171752650336939178ae69753f15242cf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/YanhuaZhu/zh_CN",
+        "faculty:3756"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/YanhuaZhu/zh_CN/index.htm",
+      "id": "se284506233176504",
+      "fetched_at": "2026-12-29T16:35:28.067Z",
+      "content_hash": "bb2008db89f57edcbafcff73a6279018ec3afa3f6ad0940b133e5aeb4bc278d5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱艳华"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3c18359646ba377d"
+      ]
+    }
+  ]
+}

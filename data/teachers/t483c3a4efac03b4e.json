@@ -1,0 +1,107 @@
+{
+  "id": "t483c3a4efac03b4e",
+  "name": "刘行",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘行"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5064"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s05983c9aa2550a75",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "96b65e2a3cf0151f5c2a3bbfe73e3115f99fc2a226b35cda11bd3773c2a27808",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuxing/zh_CN",
+        "faculty:5064"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/index.htm",
+      "id": "sc8689b89a499d1da",
+      "fetched_at": "2026-12-29T16:36:10.240Z",
+      "content_hash": "e8de5ddc678659f2cdff595d9a52617e005aa29de3f6f7a87f0c41c60e449a04",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘行"
+        ],
+        "directions": [
+          "Rank-based estimation/test",
+          "Measure transportation theory",
+          "M-estimation",
+          "Time series",
+          "Generalized dynamic factor models"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "统计专业博士，兰卡斯特大学数学与统计系 2017年10月-2021年3月 ESRC(英国国家经济和社会研究委员会)提供全额奖学金 博士论文：《时间序列的稳健估计》"
+        ],
+        "experience": [
+          "日内瓦大学统计系，2019年 海外院校访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/zhym/131024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/jxzy/131025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/skxx/131026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/jxcg/131027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/hjxx/131028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuxing/zh_CN/zsxx/131029/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t483c3a4efac03b4e"
+      ]
+    }
+  ]
+}

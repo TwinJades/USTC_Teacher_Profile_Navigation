@@ -1,0 +1,190 @@
+{
+  "id": "t28c7234168846b88",
+  "name": "李晓光",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李晓光"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1648"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f17f9513e4019c1",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "637b8b2a5519f14b91a8b0e2062d950e347392ab2218274793a1115fa537f527",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixiaoguang/zh_CN",
+        "faculty:1648"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李晓光"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 电子材料与器件物理02 信息存储/存算一体材料与器件"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "lixg@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63603408"
+        ]
+      },
+      "id": "s04228ea1cd0d675b",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "fd5333f0763d84cb24b670dd70bdaef7b56c978f50e18437442f39b62e67ec46",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:李晓光:lixg@ustc.edu.cn",
+        "email:lixg@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李晓光"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "lixg@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603408"
+        ]
+      },
+      "id": "s303f350acea04a01",
+      "fetched_at": "2026-12-29T16:45:52.985Z",
+      "content_hash": "cfb624356244f714c9828eeaa4b723a9266d2fae0377aecbe08b9864afb9857c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:李晓光:lixg@ustc.edu.cn",
+        "email:lixg@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/index.htm",
+      "id": "s1cd7a137091f434d",
+      "fetched_at": "2026-12-29T16:40:27.595Z",
+      "content_hash": "c2bd3c30cb87f421e35138db6f6e78ec8f035d05bbd5c971a3288afe50792f60",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李晓光"
+        ],
+        "directions": [
+          "多铁性薄膜、异质结构和相关的非易失性存储器件、自旋电子学",
+          "高 Tc 化合物和锰矿材料的显微结构、电子和磁性能",
+          "纳米结构材料的电、磁和热电特性",
+          "信息功能材料与器件，新材料探索",
+          "信息功能材料与器件，原型器件制作",
+          "超导电性，新材料探索",
+          "超导电性，微结构与超导电性",
+          "超导电性，临界电流密度与磁通动力学",
+          "能量存储与转换材料，介质储能",
+          "铁电电子学与自旋电子学",
+          "能量存储与转换材料，热电转换",
+          "超导电性",
+          "关联电子材料（磁电耦合及高温超导材料）合成与性能薄膜物性及相关器件原理",
+          "能量存储与转换材料"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "offices": [
+          "Physics Building, Room 308A"
+        ],
+        "education": [
+          "Xiaoguang Li received his Ph.D. in physics from the Institute of Solid State Physics, Chinese Academy of Sciences (CAS) in the March of 1989. After a postdoctoral position at the University of Science and Technology of China (USTC), he joined the Structure Research Laboratory, USTC in 1990. He visit",
+          "He has authored and co-authored more than 350 refereed journal publications, 4 invited book chapters, and 15 patents. He serves as editorial board members of international journals such as Journal of Materiomics, Materials Letters, Results in Physics, Chinese Physics B, as well as Journal of the Chi"
+        ],
+        "recruitment": [
+          "专著 超导电性"
+        ],
+        "groups": [
+          "电子材料与器件物理研究组"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/zhym/21712/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/jxzy/21713/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/skxx/21714/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/jxcg/21715/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/hjxx/21716/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaoguang/zh_CN/zsxx/21717/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t28c7234168846b88"
+      ]
+    }
+  ]
+}

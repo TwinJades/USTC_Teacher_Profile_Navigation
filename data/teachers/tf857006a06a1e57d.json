@@ -1,0 +1,52 @@
+{
+  "id": "tf857006a06a1e57d",
+  "name": "李鑫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "李鑫"
+        ],
+        "ids": [
+          "faculty:9385"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixin1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "see17b181cd36c26c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "c49667b71c0ff628304c866b089721387d8444c69bb31655fc1e752b64a95f58",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixin1234/zh_CN",
+        "faculty:9385"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixin1234/zh_CN/index.htm",
+      "id": "s49bbca05f260a296",
+      "fetched_at": "2026-12-29T16:29:02.182Z",
+      "content_hash": "4d00d911a5c387e4d9babe502193ebb8b62b779265a29f084088731372e73f37",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李鑫"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf857006a06a1e57d"
+      ]
+    }
+  ]
+}

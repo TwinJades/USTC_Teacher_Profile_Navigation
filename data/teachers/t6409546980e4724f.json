@@ -1,0 +1,93 @@
+{
+  "id": "t6409546980e4724f",
+  "name": "李俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "李俊"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1003"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s874e46ca6e5546fd",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2a7d7aacafdabbd0e12ecdefe320d41d038447f0e00158030770fb4454f8bd53",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lijun/zh_CN",
+        "faculty:1003"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/index.htm",
+      "id": "s360459d99e1a7be7",
+      "fetched_at": "2026-12-29T16:40:09.646Z",
+      "content_hash": "2632fc51281b1e2fd3cf30baea59e3550ab586fda4a2c92ef435754197bab744",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李俊"
+        ],
+        "phones": [
+          "0551-63601999"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/zhym/1072/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/jxzy/1073/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/skxx/1074/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/jxcg/1075/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/hjxx/1076/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lijun/zh_CN/zsxx/1077/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6409546980e4724f"
+      ]
+    }
+  ]
+}

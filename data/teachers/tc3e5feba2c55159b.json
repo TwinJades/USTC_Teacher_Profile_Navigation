@@ -1,0 +1,127 @@
+{
+  "id": "tc3e5feba2c55159b",
+  "name": "韩志勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "韩志勇"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8216"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad753b3e2fd0d93d",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "72906e1c24a2656030fd0358c72b366f822024695098dbd93a74c9e751310f4f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/HANZHIYONG/zh_CN",
+        "faculty:8216"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "韩志勇"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "hanzy2014@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "韩志勇 教师主页",
+          "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/zhym/231882/list/index.htm"
+        }
+      ],
+      "id": "s0fc8c258e2fa3836",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "0538714b0fb121e22f62ee0bb1f387fd0a8df457b591a3cc786fac777f0f91c5",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/HANZHIYONG/zh_CN",
+        "email:hanzy2014@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/index.htm",
+      "id": "s1fa97a783f1d4add",
+      "fetched_at": "2026-12-29T16:29:01.634Z",
+      "content_hash": "6b54585c651fc6faa67de1607552e372945fd7aa7f9610ab7c11a7cefcbc5ac0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韩志勇"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "登录 韩志勇 副教授 博士生导师 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 学位：博士 毕业院校：中国科学技术大学",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/zdylm/1034082/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/zdylm/1034083/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/HANZHIYONG/zh_CN/zdylm/1034084/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc3e5feba2c55159b"
+      ]
+    }
+  ]
+}

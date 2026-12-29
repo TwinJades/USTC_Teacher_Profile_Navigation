@@ -1,0 +1,103 @@
+{
+  "id": "taa76350bf54278ed",
+  "name": "孙成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "孙成"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9004"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa7195d900a10481d",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "9c02ad78969b4903794ffc9855c17f29db015d8efb1e59149ffcfdf352b0fd96",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suncheng/zh_CN",
+        "faculty:9004"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/index.htm",
+      "id": "s87d09ff91b0fa351",
+      "fetched_at": "2026-12-29T16:36:36.267Z",
+      "content_hash": "8b3c2df9185fbc1225f2ea218597568ec4944ea179ff84cbde96e04d2f555441",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙成"
+        ],
+        "directions": [
+          "人类肝脏NK细胞免疫属性及功能调控",
+          "生物大数据分析肝脏时空异质性",
+          "人NK细胞免疫治疗靶点发现与验证"
+        ],
+        "recruitment": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/zhym/257104/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/jxzy/257105/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/skxx/257106/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/jxcg/257107/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/hjxx/257108/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/zsxx/257109/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/suncheng/zh_CN/zdylm/277302/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "taa76350bf54278ed"
+      ]
+    }
+  ]
+}

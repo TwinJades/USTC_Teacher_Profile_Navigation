@@ -1,0 +1,66 @@
+{
+  "id": "tf08460329f277713",
+  "name": "陶余勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "陶余勇"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4948"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/taoyuyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa06ad6bea23fac9e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8c156ca52e8a793b09a070690faf14e356b31faffbf7a7f12767e78507f71b56",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/taoyuyong/zh_CN",
+        "faculty:4948"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/taoyuyong/zh_CN/index.htm",
+      "id": "s817247eff78fae8f",
+      "fetched_at": "2026-12-29T16:38:52.704Z",
+      "content_hash": "f9b4d2425d34dde6f3ef6d01b0728d103bf810962c54d3f6476401b9f157e28a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陶余勇"
+        ],
+        "directions": [
+          "膜蛋白结构与功能研究。利用结构生物学研究方法，阐述高等生物跨膜蛋白介导物质转运和信号转导的分子机制",
+          "抗体设计与蛋白质工程改造。设计抗体、蛋白质文库并筛选具有所需活性的蛋白变体，用于基础研究和药物开发。",
+          "合成生物学。设计真核细胞正交信号通路，用于智能细胞设计和改造，达到针对特定疾病的精准治疗。"
+        ],
+        "groups": [
+          "中国科大-长春卓谊联合实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf08460329f277713"
+      ]
+    }
+  ]
+}

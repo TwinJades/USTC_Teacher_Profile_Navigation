@@ -1,0 +1,158 @@
+{
+  "id": "te4a0e7011ee6404f",
+  "name": "魏逸丰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "魏逸丰"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7222"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6aed10940a14a1ec",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a0eaae86d200296a75602c939b7d33e6e55bfaed54cfa77fd1d7ec52244f5edd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weiyifeng/zh_CN",
+        "faculty:7222"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "魏逸丰"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7222"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "see6cc1c342e25d42",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "c4d317bcc0c4b7d7b03174572bcfc34937ca9d0fc1e6c74331148a21741fe19a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weiyifeng/zh_CN",
+        "faculty:7222"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/index.htm",
+      "id": "sca9281bec51b224d",
+      "fetched_at": "2026-12-29T16:28:59.506Z",
+      "content_hash": "f491cfe4df3926191b3985d64fc2ed1f4a779fd9765a657c52a10fc4b12a11dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "魏逸丰"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "空间宇宙线粒子探测",
+          "空间探测器研制与标定"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2011.9 -- 2016.11 中国科学技术大学 粒子物理与原子核物理 研究生(博士)毕业 博士",
+          "2007.9 -- 2011.6 中国科学技术大学 应用物理学 本科 学士"
+        ],
+        "experience": [
+          "2023.4 -- 至今 中国科学技术大学 副教授",
+          "2019.12 -- 2023.3 中国科学技术大学 特任副研究员",
+          "2016.12 -- 2019.11 中国科学技术大学 博士后研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/zhym/200080/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/jxzy/200081/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/skxx/200082/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/jxcg/200083/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/hjxx/200084/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/zsxx/200085/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te4a0e7011ee6404f"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/skxx/200082/list/index.htm",
+      "title": "魏逸丰 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s765feb02be20443a",
+      "fetched_at": "2026-12-29T17:26:55.453Z",
+      "content_hash": "87879c4731361e53280c89ed860512b4c077568dfd3f71952be25956f2bde79f"
+    }
+  ]
+}

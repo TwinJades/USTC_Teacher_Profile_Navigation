@@ -1,0 +1,177 @@
+{
+  "id": "t67fddbcfe6aec1d3",
+  "name": "程林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "程林"
+        ],
+        "units": [
+          "集成电路学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5200"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Cheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sef2df9172a86bcf0",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "0c1b19ca321e0a42fd49bd9bdd924fdc80c67591606d0e80d5e6b2cd3a69a919",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Cheng/zh_CN",
+        "faculty:5200"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "程林"
+        ],
+        "units": [
+          "集成电路学院"
+        ],
+        "disciplines": [
+          "080902 电路与系统",
+          "085403 集成电路工程",
+          "140100 集成电路科学与工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜0809电子科学与技术｜080902 电路与系统",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜0854电子信息(专业学位)｜085403 集成电路工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜1401集成电路科学与工程｜140100 集成电路科学与工程"
+        ],
+        "ids": [
+          "dslx:6366"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（程林）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6366"
+        }
+      ],
+      "id": "s4972025e3def58eb",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "7a9ea581effb0d34f44dcf6311b03621d1684fbd98cdb5b5f5e61b7c9bac4acc",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6366"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "程林"
+        ],
+        "units": [
+          "集成电路学院"
+        ],
+        "disciplines": [
+          "080900 电子科学与技术",
+          "085400 电子信息",
+          "140100 集成电路科学与工程"
+        ],
+        "directions": [
+          "1、功率集成电路设计",
+          "2、模拟及混合信号集成电路设计"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜080900 电子科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜140100 集成电路科学与工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6366"
+        ]
+      },
+      "id": "scbfc6ad42d283ccb",
+      "fetched_at": "2026-12-29T16:10:56.947Z",
+      "content_hash": "ae04bcffa9a4989d8dbc1f2d5449cc22bb162524198ab3915e91837e68c97e61",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6366"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Cheng/zh_CN/index.htm",
+      "id": "s0765f5aae83ebccd",
+      "fetched_at": "2026-12-29T16:29:01.405Z",
+      "content_hash": "8e2dff1bf07e1603517da01b8dd14878f3fae0022b438293e784e86853f5d421",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程林"
+        ],
+        "directions": [
+          "电源管理及模拟集成电路设计",
+          "包括算力芯片供电架构与电路、全集成电压调节器（IVR）、隔离电源芯片和模拟前端芯片等。课题组常年招收集成电路、电子相关专业硕博研究生",
+          "有意者请将简历、成绩单发至pmic@ustc.edu.cn。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "pmic@ustc.edu.cn"
+        ],
+        "education": [
+          "2016年9月~2018年7月， 香港科技大学 ，研究生(博士后)",
+          "2011年9月~2016年7月， 香港科技大学 ，电子及计算机工程 ，研究生(博士)毕业 ，博士学位",
+          "2008年9月~2011年7月， 复旦大学 ，微电子与固体电子学 ，研究生 ，硕士",
+          "2004年9月~2008年7月， 合肥工业大学 ，电子科学与技术 ，本科 ，学士"
+        ],
+        "experience": [
+          "现任中国科学技术大学集成电路学院教授、博士生导师、副院长。",
+          "担任ISSCC电源管理技术分委会委员，曾任IEEE ICTA指导委员会（2025年）、技术委员会主席（2024年）等学术职务。"
+        ],
+        "recruitment": [
+          "课题组常年招收集成电路、电子相关专业硕博研究生，有意者请将简历、成绩单发至pmic@ustc.edu.cn。"
+        ],
+        "ids": [
+          "email:pmic@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t67fddbcfe6aec1d3",
+        "email:pmic@ustc.edu.cn"
+      ]
+    }
+  ]
+}

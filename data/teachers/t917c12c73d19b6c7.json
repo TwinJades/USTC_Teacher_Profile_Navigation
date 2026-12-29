@@ -1,0 +1,146 @@
+{
+  "id": "t917c12c73d19b6c7",
+  "name": "崔育宝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "崔育宝"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7476"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuiyubao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s754b8d31ebe3ce0a",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "d9f88bb03f530bd96b6844d2629bc05a5b335107826aae7a13871a510e2b706f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuiyubao/zh_CN",
+        "faculty:7476"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5312&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：公共管理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "崔育宝"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7476"
+        ],
+        "disciplines": [
+          "公共管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuiyubao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s01ee2c68545d2c98",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "2ebbab3a0c752d0f5846659cfcb6545ab47a124e719690415d045e9eb652b9c3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuiyubao/zh_CN",
+        "faculty:7476"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "崔育宝"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "崔育宝 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0410/c29507a516154/page.htm"
+        }
+      ],
+      "id": "s20e9f368f7722e84",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "1c33c3045c86971bfc3900eabf2c88e5f4d839cc0d386ad12be2c706ac84d92f",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0410/c29507a516154/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuiyubao/zh_CN/index.htm",
+      "id": "s40902abb3401c74b",
+      "fetched_at": "2026-12-29T16:29:00.065Z",
+      "content_hash": "d15bbc2847e7d96a25b1ebb5fdaeda3bbd9720a49eab2c17342134074a2f7247",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔育宝"
+        ],
+        "disciplines": [
+          "公共管理学"
+        ],
+        "directions": [
+          "行政管理 科教政策与管理 公共治理与政策 环境政策与管理",
+          "讲授课程：",
+          "案例研究方法 公共管理案例编写与分析 公共管理学 质性研究方法"
+        ],
+        "recruitment": [
+          "团队相册 登录 崔育宝 副教授 电子邮箱： 学位：博士 学科：公共管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cuiyubao/zh_CN/zdylm/995161/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t917c12c73d19b6c7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "t3b7e868daab565a1",
+  "name": "吕志炀",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吕志炀"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "lyuzhiyang@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼607"
+        ]
+      },
+      "id": "sefc0f2fe8821e973",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "832eca0fc8cba0387a625c097657cb3e5128158fac754ff6007ef96f43cc5ac5",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:吕志炀:lyuzhiyang@ustc.edu.cn",
+        "email:lyuzhiyang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

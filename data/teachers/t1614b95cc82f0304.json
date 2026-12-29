@@ -1,0 +1,94 @@
+{
+  "id": "t1614b95cc82f0304",
+  "name": "胡洋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "胡洋"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4022"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huyang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s264c4b47d1f33695",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "047664b061a690d9d75e550495fd290b3d31cec15228e6181f7dac4b25346997",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huyang1/zh_CN",
+        "faculty:4022"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡洋"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡洋 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2017/0922/c1451a191705/page.htm"
+        }
+      ],
+      "id": "se8d94524bfaec25f",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "6a63e94ff9f9e79564cbb57496624ef2e284d06d228d2c3ac455d51ff15e7795",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2017/0922/c1451a191705/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huyang1/zh_CN/index.htm",
+      "id": "s7497bfed31903b8c",
+      "fetched_at": "2026-12-29T16:29:02.665Z",
+      "content_hash": "8481e1f242634e1a5b83d2741f177698bf8f1aa0a6d7290ca2b68bad61ec780f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡洋"
+        ],
+        "units": [
+          "本科生院（含外语教学中心",
+          "体育教学中心"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1614b95cc82f0304"
+      ]
+    }
+  ]
+}

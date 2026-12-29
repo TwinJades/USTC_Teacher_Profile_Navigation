@@ -1,0 +1,123 @@
+{
+  "id": "ta7ea7338ad79cfcb",
+  "name": "张印俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "张印俊"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:4559"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ec28727283f85e1",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "dfe89fa0adc9f27d9411596c3f9f498a3214e6efbdf620f9308fb6d2742b0863",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyinjun/zh_CN",
+        "faculty:4559"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张印俊"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "emails": [
+          "yjzhang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601122"
+        ]
+      },
+      "id": "s8a2532f4fedc3a65",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "3413fbd66d821a1a7a23fcb14538888b2e4f2f603adc9ad3494afc3c9e6d2b40",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:张印俊:yjzhang@ustc.edu.cn",
+        "email:yjzhang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/index.htm",
+      "id": "s6ee42a01260c6707",
+      "fetched_at": "2026-12-29T16:38:45.272Z",
+      "content_hash": "17f1555e2fc590c67733c015b1ac5ebb2cd89006487e1baa997319855e07da99",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张印俊"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/zhym/114864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/jxzy/114865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/skxx/114866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/jxcg/114867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/hjxx/114868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyinjun/zh_CN/zsxx/114869/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta7ea7338ad79cfcb"
+      ]
+    }
+  ]
+}

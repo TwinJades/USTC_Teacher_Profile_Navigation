@@ -1,0 +1,30 @@
+{
+  "id": "t9e398fb8cbf9a8f6",
+  "name": "李赛",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李赛"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "s3ce3d3e55b59cd5a",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "bac9cfebd4855c1a41214c55463cb2db29dd24227b793664433fbc644570dfeb",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:李赛"
+      ]
+    }
+  ]
+}

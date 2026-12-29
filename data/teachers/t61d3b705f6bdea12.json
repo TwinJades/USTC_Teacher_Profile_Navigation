@@ -1,0 +1,86 @@
+{
+  "id": "t61d3b705f6bdea12",
+  "name": "胡晓芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "胡晓芳"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:22733"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huxiaofang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7ef7401359ba5a91",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "ceb575778126a6fdc4c7f03536e141bf5bfc90adc0648a988a6ef7d05fb46607",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huxiaofang1/zh_CN",
+        "faculty:22733"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huxiaofang1/zh_CN/index.htm",
+      "id": "s3af9eb054ed8e383",
+      "fetched_at": "2026-12-29T16:29:01.740Z",
+      "content_hash": "541ce769d5495bca418f15a822836aa70b3cf4d9ceff1d0ff60af5294bef1312",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡晓芳"
+        ],
+        "directions": [
+          "加速器微波数字低电平控制、高频腔快联锁保护。现主持国家自然科学基金项目，负责国家重大科技基础设施合肥先进光源注入器低电平控制系统、高频腔联锁保护系统研制",
+          "担任国家重点研发计划MeV阿秒脉冲电子源项目低电平控制系统负责人，承担国家重大科研仪器设备红外自由电子激光装置低电平控制系统升级改造任务。"
+        ],
+        "education": [
+          "2008.9 -- 2013.7 中国科学技术大学 研究生 博士",
+          "2004.9 -- 2008.7 中国科学技术大学 本科 学士"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 胡晓芳 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huxiaofang1/zh_CN/zdylm/937979/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huxiaofang1/zh_CN/zdylm/937980/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huxiaofang1/zh_CN/zdylm/937981/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t61d3b705f6bdea12"
+      ]
+    }
+  ]
+}

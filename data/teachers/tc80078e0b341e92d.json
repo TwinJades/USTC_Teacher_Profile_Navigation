@@ -1,0 +1,126 @@
+{
+  "id": "tc80078e0b341e92d",
+  "name": "王翔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "units": [
+          "人工智能与数据科学学",
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:20104"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s553ae19a3d81cf9b",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "e5f2cfa60fa513b2c849176f5b103d3b83ede74ef560be9ea1a8ca2e9edbc73f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiangwang/zh_CN",
+        "faculty:20104"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/index.htm",
+      "id": "s961001c6c58aafc6",
+      "fetched_at": "2026-12-29T16:29:03.281Z",
+      "content_hash": "1376e2fa203671bbfc2b454469baaf909a1ebd065bbb923b43b54ec0893b2a40",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "directions": [
+          "可信人工智能、信息检索、数据挖掘和机器学习",
+          "特别关注于图学习中的可解释性、泛化性和鲁棒性",
+          "以实现更好的、更值得信赖的深度学习与人工智能算法"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2019年2月在新加坡国立大学获得博士学位"
+        ],
+        "experience": [
+          "2019年2月在新加坡国立大学获得博士学位，入选2021年“国家自然科学基金优秀青年科学基金项目（海外）”，于2022年2月加入中科大。"
+        ],
+        "recruitment": [
+          "同时也欢迎本科生加入课题组进行科研锻炼和毕业设计。"
+        ],
+        "ids": [
+          "scholar:HdhaQB0AAAAJ",
+          "github:xiangwang1223"
+        ],
+        "undergraduate": "同时也欢迎本科生加入课题组进行科研锻炼和毕业设计。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/zhym/608503/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/jxzy/608504/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/skxx/608505/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/jxcg/608506/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/hjxx/608507/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/zsxx/608508/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "个人主页",
+          "url": "https://scholar.google.com.sg/citations?user=HdhaQB0AAAAJ&hl=en"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://xiangwang1223.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc80078e0b341e92d"
+      ]
+    }
+  ]
+}

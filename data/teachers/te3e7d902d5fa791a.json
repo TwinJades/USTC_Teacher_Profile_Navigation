@@ -1,0 +1,210 @@
+{
+  "id": "te3e7d902d5fa791a",
+  "name": "王翔",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "085410 人工智能",
+          "085411 大数据技术与工程",
+          "140500 智能科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜0854电子信息(专业学位)｜085410 人工智能",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜0854电子信息(专业学位)｜085411 大数据技术与工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜1405智能科学与技术｜140500 智能科学与技术"
+        ],
+        "ids": [
+          "dslx:6566358"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王翔）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566358"
+        }
+      ],
+      "id": "s2ef2671404306319",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "a0284b1bc55ff1aff86c7e0a22ff3dd4263eab637ff703dfdbd58d5231e2bae0",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566358"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "085400 电子信息",
+          "140500 智能科学与技术"
+        ],
+        "directions": [
+          "1、大模型基础技术； 智能体基础技术； 大模型及智能体安全可信；",
+          "2、大模型驱动的智能推荐系统； 可信可解释人工智能；"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜140500 智能科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6566358"
+        ]
+      },
+      "id": "s93d7a1066b895e1b",
+      "fetched_at": "2026-12-29T16:10:56.974Z",
+      "content_hash": "8c3a9c800c7f69997d6e5d036b824515c2ed9f2e1565dd5a8792209705f6167c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566358"
+      ]
+    },
+    {
+      "url": "https://saids.ustc.edu.cn/zjs/list.htm",
+      "kind": "college",
+      "title": "人工智能与数据科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "units": [
+          "人工智能与数据科学学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王翔 个人页面",
+          "url": "https://saids.ustc.edu.cn/2022/0321/c36362a549612/page.htm"
+        }
+      ],
+      "id": "s5c20521563b614f5",
+      "fetched_at": "2026-12-29T16:45:55.028Z",
+      "content_hash": "b0f34199f05cf045bb906580d5d3934a793ddea336633a36608de12e7bbb0d2c",
+      "collector": "colleges",
+      "anchors": [
+        "saids.ustc.edu.cn/2022/0321/c36362a549612/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://saids.ustc.edu.cn/2022/0321/c36362a549612/page.htm",
+      "title": "王翔 · 学院主页",
+      "id": "s49a79f6f3590a4f1",
+      "fetched_at": "2026-12-29T17:13:48.938Z",
+      "content_hash": "017f0cd586fb11254bcb30f45314416adf9f170482e7e7a3973f0e87d75b10dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王翔"
+        ],
+        "directions": [
+          "My research interests include information retrieval",
+          "data mining",
+          "and trustworthy and explainable AI",
+          "particularly in recommender systems",
+          "graph learning",
+          "and social media analysis. I have over 40 publications appeared in several top conferences (e.g.",
+          "NeurIPS",
+          "ICLR",
+          "SIGIR",
+          "WWW",
+          "KDD",
+          "CVPR",
+          "IEEE S&P) and journals (e.g.",
+          "TKDE",
+          "TOIS). Moreover",
+          "I have served as the PC member for top-tier conferences including NeurIPS",
+          "SIGIR and KDD",
+          "and the invited reviewer for prestigious journals including JMLR",
+          "TOIS",
+          "TKDD",
+          "and TIST."
+        ],
+        "emails": [
+          "xiangwang@ustc.edu.cn"
+        ],
+        "education": [
+          "Sep 2010 - June 2014, Bachelor in Computer Science and Technology, Beihang University (BUAA), China July 2014 - Feb 2019, Ph.D. in Computer Science, National University of Singapore (NUS), Singapore 研究经历： Feb 2022 - Present, Professor, University of Science and Technology of China July 2021 - Feb 2022, Senior Research Fellow, National University of Singapore Feb 2019 - July 2021, Research Fellow, National University of Singapore 主要论著：",
+          "Xiang Wang, Xiangnan He, Meng Wang, Fuli Feng, Tat-Seng Chua. Neural Graph Collaborative Filtering. In SIGIR 2019.",
+          "Xiang Wang, Xiangnan He, Yixin Cao, Meng Liu, Tat-Seng Chua. KGAT: Knowledge Graph Attention Network for Recommendation. In KDD 2019.",
+          "Xiang Wang, Xiangnan He, Liqiang Nie, Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. In SIGIR 2017.",
+          "Xiang Wang, Dingxian Wang, Canran Xu, Xiangnan He, Yixin Cao, TatSeng Chua. ExplainableReasoning over Knowledge Graphs for Recommendation. In AAAI 2019.",
+          "Xiang Wang, Xiangnan He, Fuli Feng, Liqiang Nie, Tat-Seng Chua. TEM: Tree-enhanced Embedding Model for Explainable Recommendation. In WWW 2018.",
+          "Xiang Wang, Yingxin Wu, An Zhang, Xiangnan He* & Tat-Seng Chua. Towards Multi-Grained Explainability for Graph Neural Networks. In NeurIPS 2021.",
+          "Ying-Xin Wu, Xiang Wang, An Zhang, Xiangnan He & Tat-Seng Chua. Discovering Invariant Rationales for Graph Neural Networks. In ICLR 2022.",
+          "Jiancan Wu, Xiang Wang, Fuli Feng, Xiangnan He, Liang Chen, Jianxun Lian, Xing Xie. Self-supervised Graph Learning for Recommendation. In SIGIR 2021.",
+          "Xiang Wang, Tinglin Huang, Dingxian Wang, Yancheng Yuan, Zhenguang Liu, Xiangnan He, Tat-Seng Chua. Learning Intents behind Interactions with Knowledge Graph for Recommendation. In WWW 2021.",
+          "Xiaoyu Du, Xiang Wang, Xiangnan He, Zechao Li, Jinhui Tang, Tat-Seng Chua. How to Learn Item Representation for Cold-Start Multimedia Recommendation? In ACM MM 2020.",
+          "Yinwei Wei, Xiang Wang, Liqiang Nie, Xiangnan He, Tat-Seng Chua. Graph-Refined Convolutional Network for Multimedia Recommendation with Implicit Feedback. In ACM MM 2020.",
+          "Wenqiang Lei, Gangyi Zhang, Xiangnan He, Yisong Miao, Xiang Wang, Liang Chen, Tat-Seng Chua. Interactive Path Reasoning on Graph for Conversational Recommendation. In KDD 2020.",
+          "Xiang Wang, Hongye Jin, An Zhang, Xiangnan He, Tong Xu, Tat-Seng Chua. Disentangled Graph Collaborative Filtering. In SIGIR 2020.",
+          "Xiangnan He, Kuan Deng, Xiang Wang, Yan Li, YongDong Zhang, Meng Wang. LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation. In SIGIR 2020.",
+          "Xingchen Li, Xiang Wang, Xiangnan He, Long Chen, Jun Xiao, Tat-Seng Chua. Hierarchical Fashion Graph Network for Personalized Outfit Recommendation. In SIGIR 2020.",
+          "Xiang Wang, Yaokun Xu, Xiangnan He, Yixin Cao, Meng Wang, Tat-Seng Chua. Reinforced Negative Sampling over Knowledge Graph for Recommendation. In WWW 2020.",
+          "Jingjing Chen, Liangming Pan, Zhipeng Wei, Xiang Wang, Chong-Wah Ngo, Tat-Seng Chua. Zero-shot Ingredient Recognition by Multi-Relational Graph Convolutional Network. In AAAI 2020.",
+          "Yinwei Wei, Xiang Wang, Liqiang Nie, Xiangnan He, Richang Hong, Tat-Seng Chu. MMGCN: Multi-modal Graph Convolution Network for Personalized Recommendation of Micro-video. In ACM MM 2019.",
+          "Xun Yang, Xiangnan He, Xiang Wang, Yunshan Ma, Fuli Feng, Meng Wang, Tat-Seng Chua. Interpretable Fashion Matching with Rich Attributes. In SIGIR 2019.",
+          "Yixin Cao, Xiang Wang, Xiangnan He, Zikun Hu, Tat-Seng Chua. Unifying Knowledge Graph Learning and Recommendation: Towards a Better Understanding of User Preferences. In WWW 2019.",
+          "Xiangnan He, Xiaoyu Du, Xiang Wang, Feng Tian, Jinhui Tang, Tat-Seng Chua. Outer Product-based Neural Collaborative Filtering. In IJCAI 2018.",
+          "Fuli Feng, Liqiang Nie, Xiang Wang, Richang Hong, Tat Seng Chua. Computational Social Indicators: A Case Study of Chinese University Ranking. In SIGIR 2017.",
+          "Yinwei Wei, Xiang Wang, Weili Guan, Liqiang Nie, Zhouchen Lin, Baoquan Chen. Neural Multimodal Cooperative Learning Toward Micro-Video Understanding. In TIP 2019.",
+          "Feng Xue, Xiangnan He, Xiang Wang, Jiandong Xu, Kai Liu, Richang Hong. Deep Item-based Collaborative Filtering for Top-N Recommendation. In TOIS 2019.",
+          "Fuli Feng, Xiangnan He, Xiang Wang, Cheng Luo, Yiqun Liu, Tat Seng Chua. Temporal Relational Ranking for Stock Prediction. In TOIS 2019.",
+          "Meng Liu, Liqiang Nie, Xiang Wang, Qi Tian, Baoquan Chen. Online Data Organizer: Micro-Video Categorization by Structure-Guided Multimodal Dictionary Learning. In TIP 2018.",
+          "Xiang Wang, Liqiang Nie, Xuemeng Song, Dongxiang Zhang, Tat-Seng Chua. Unifying Virtual and Physical Worlds: Learning Toward Local and Global Consistency. In TOIS 2017.",
+          "Qi Wan, Xiangnan He, Xiang Wang, Jiancan Wu, Wei Guo, Ruiming Tang. Cross Pairwise Ranking for Unbiased Item Recommendation. In WWW 2022."
+        ],
+        "recruitment": [
+          "Hiring tenure-track faculties and postdocs in NLP/IR/DM. Requirements: - With PhD degree (or graduate soon) - At least three first-author papers on tier-1 conferences",
+          "Hiring PhD students from USTC and masters. Requirements: - Strong code ability (C/C++ or Python) - English (CET-6 score 500+, or equal levels) - Determination to do high-quality research.",
+          "Hiring master students and undergraduate interns. Requirements: - Strong code ability (C/C++ or Python) - Determination to do high-quality research. - Experience in high-level competitions (e.g., ACM-ICPC and KDD-Cup) will be considered."
+        ],
+        "ids": [
+          "email:xiangwang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~xiangwang/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te3e7d902d5fa791a",
+        "email:xiangwang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

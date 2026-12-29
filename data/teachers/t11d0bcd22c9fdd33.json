@@ -1,0 +1,109 @@
+{
+  "id": "t11d0bcd22c9fdd33",
+  "name": "赵斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵斌"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8272"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Bin_Zhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s60d435f118f132c9",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a8a831150fddbb6566062d52d5200e2f738dbd160402809ac597982819bbc60c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Bin_Zhao/zh_CN",
+        "faculty:8272"
+      ]
+    },
+    {
+      "url": "https://tsee.ustc.edu.cn/3267/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授/研究员/特任研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵斌"
+        ],
+        "units": [
+          "工程科学学院",
+          "热科学和能源工程系"
+        ],
+        "roles": [
+          "教授/研究员/特任研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "赵斌 个人页面",
+          "url": "https://tsee.ustc.edu.cn/2021/0119/c3267a468752/page.htm"
+        }
+      ],
+      "id": "sd23fa921fedb914b",
+      "fetched_at": "2026-12-29T16:45:54.140Z",
+      "content_hash": "039e4081dc66cf6899e17f33ee2e0d6639784870c271957fe92226265acb6379",
+      "collector": "colleges",
+      "anchors": [
+        "tsee.ustc.edu.cn/2021/0119/c3267a468752/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Bin_Zhao/zh_CN/index.htm",
+      "id": "saf5eba1251fd3a15",
+      "fetched_at": "2026-12-29T16:28:59.796Z",
+      "content_hash": "cecb91598f4bcd2c695283df8a8b3395f339d978aba3186eecbeecf488957404",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵斌"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "emails": [
+          "zb630@ustc.edu.cn"
+        ],
+        "honors": [
+          "国家自然科学基金青年基金B类（原国家自然科学基金优秀青年基金）获得者",
+          "获世界可持续能源技术协会创新奖（WSSET Innovation Awards）等奖励与荣誉",
+          "入选安徽省杰青、中国科协青年托举人才、安徽省青年拔尖人才、小米青年学者等人才项目",
+          "入选美国斯坦福大学发布的“全球前2%顶尖科学家（2022-2025）”榜单"
+        ],
+        "ids": [
+          "email:zb630@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t11d0bcd22c9fdd33",
+        "email:zb630@ustc.edu.cn"
+      ]
+    }
+  ]
+}

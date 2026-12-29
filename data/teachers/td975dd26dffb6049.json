@@ -1,0 +1,75 @@
+{
+  "id": "td975dd26dffb6049",
+  "name": "兰荣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "兰荣"
+        ],
+        "units": [
+          "档案文博院"
+        ],
+        "ids": [
+          "faculty:1007"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lanrong/zh_CN/index.htm"
+        }
+      ],
+      "id": "scbb9591a47c4f9a8",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "74983d218b6dd0fe989f58ee18a333be5d2ec05b157c7cd1f2181b77cfe59d5a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lanrong/zh_CN",
+        "faculty:1007"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lanrong/zh_CN/index.htm",
+      "id": "sdf0d91bed3a86e04",
+      "fetched_at": "2026-12-29T16:43:07.743Z",
+      "content_hash": "1408e345d63f85e87509a6783734808944af95ac3ffd1492841ac4e563254153",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "兰荣"
+        ],
+        "offices": [
+          "中国科学技术大学东校区"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lanrong/zh_CN/zhym/1200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lanrong/zh_CN/jxzy/1201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lanrong/zh_CN/skxx/1202/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td975dd26dffb6049"
+      ]
+    }
+  ]
+}

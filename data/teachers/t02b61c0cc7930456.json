@@ -1,0 +1,230 @@
+{
+  "id": "t02b61c0cc7930456",
+  "name": "肖力",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "肖力"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:15740"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaoli/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb5bc45bd3dd62b04",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "e15290396d1818847fd8167bb01d88676e1f61c98eef638419ef962a44fb854b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaoli/zh_CN",
+        "faculty:15740"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "肖力"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081002 信号与信息处理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0810信息与通信工程｜081002 信号与信息处理"
+        ],
+        "ids": [
+          "dslx:6566257"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（肖力）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566257"
+        }
+      ],
+      "id": "s18a8f7ee181d7088",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "618a99cbc2f242c58ba73354674fb3acd78bda5cf3202f02097fb5e6237e00c3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566257"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "肖力"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081000 信息与通信工程"
+        ],
+        "directions": [
+          "1、人工智能影像组学",
+          "2、医学图像处理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081000 信息与通信工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6566257"
+        ]
+      },
+      "id": "s4514d623eb476eb8",
+      "fetched_at": "2026-12-29T16:10:56.977Z",
+      "content_hash": "224fd77d3c810755e68725a207b066453518c092a58e0a2835b5266095581965",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566257"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖力"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "信号处理",
+          "机器学习",
+          "脑影像数据智能分析"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "肖力 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2022/1114/c2648a580265/page.htm"
+        }
+      ],
+      "id": "s0455e9ce7a829679",
+      "fetched_at": "2026-12-29T16:45:55.559Z",
+      "content_hash": "e9058682db0fa6b69d76cad5205b3bafe106ea4976e24c9d0ca4179b96de7b15",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2022/1114/c2648a580265/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaoli/zh_CN/index.htm",
+      "id": "sb8669c0cc3c3e636",
+      "fetched_at": "2026-12-29T16:42:38.259Z",
+      "content_hash": "9020a7307ac9864cccede5c86f08a18bde31f37988dc82160530ca34941df235",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖力"
+        ],
+        "directions": [
+          "人工智能、医学影像分析等"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2012.8 -- 2017.8 University of Delaware 信号处理 博士研究生毕业 博士",
+          "2009.9 -- 2012.6 南开大学 概率论与数理统计 硕士研究生 硕士",
+          "2005.9 -- 2009.6 武汉大学 数学基地班 本科 学士"
+        ],
+        "experience": [
+          "2022.11 -- 至今 中国科学技术大学 信息科学技术学院 特任教授",
+          "2021.9 -- 2022.10 中国科学技术大学 信息科学技术学院 特任研究员",
+          "2019.10 -- 2021.6 Tulane University 生物医学工程系 研究助理教授",
+          "2017.7 -- 2019.9 Tulane University 生物医学工程系 博士后"
+        ],
+        "honors": [
+          "入选国家海外高层次人才计划青年项目"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 肖力 特任教授 电子邮箱： 访问量： 开通时间：.. 最后更新时间：..",
+          "欢迎对医疗大数据、人工智能、脑影像感兴趣的同学保送/报考我们的硕士/博士研究生，也欢迎有意向读研的本科生与我们联系，尽早进入实验室一起学习。",
+          "每年招收博士生1-2名，硕士生3-4名。",
+          "同时，我们也招聘博士后和副研究员，待遇从优，详情请参考http://employment.ustc.edu.cn/cn/indexnews.aspx?"
+        ],
+        "groups": [
+          "信息科学技术学院类脑智能技术及应用国家工程实验室"
+        ],
+        "ids": [
+          "scholar:h3Wjbp8AAAAJ"
+        ],
+        "undergraduate": "欢迎对医疗大数据、人工智能、脑影像感兴趣的同学保送/报考我们的硕士/博士研究生，也欢迎有意向读研的本科生与我们联系，尽早进入实验室一起学习。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xiaoli/zh_CN/zdylm/991658/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaoli/zh_CN/zdylm/991659/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaoli/zh_CN/zdylm/991660/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "https://scholar.google.com/citations?user=h3Wjbp8AAAAJ&hl=en",
+          "url": "https://scholar.google.com/citations?user=h3Wjbp8AAAAJ&hl=en"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t02b61c0cc7930456"
+      ]
+    }
+  ]
+}

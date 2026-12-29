@@ -1,0 +1,103 @@
+{
+  "id": "tfa5f156ffebcb9f6",
+  "name": "易建新",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "易建新"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:7830"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s17475026048b26d0",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "ef737749cbb53c17cac3bef999d6e2a25231042ca7f90597ebafa67b93b41be8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yijianxin/zh_CN",
+        "faculty:7830"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/index.htm",
+      "id": "sa8d8a38c14ed4b3c",
+      "fetched_at": "2026-12-29T16:41:45.871Z",
+      "content_hash": "6262fe426ae024f3906a203c354dab024a1d046bc90e70c9e2e66d2db1a3d76b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "易建新"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "火灾科学国家重点实验室科研楼304"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室",
+          "火灾安全全国重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/zhym/219536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/jxzy/219537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/skxx/219538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/jxcg/219539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/hjxx/219540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yijianxin/zh_CN/zsxx/219541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfa5f156ffebcb9f6"
+      ]
+    }
+  ]
+}

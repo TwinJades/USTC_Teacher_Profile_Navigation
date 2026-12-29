@@ -1,0 +1,85 @@
+{
+  "id": "t201f1ce3c47789c6",
+  "name": "陈国良",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/ys_23622/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 院士",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈国良"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "计算机网络和神经计算",
+          "并行算法",
+          "计算机体系结构"
+        ],
+        "titles": [
+          "院士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈国良 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0806/c23622a463258/page.htm"
+        }
+      ],
+      "id": "s290bd200bb01f3ae",
+      "fetched_at": "2026-12-29T16:45:54.921Z",
+      "content_hash": "831c7dd4b27c8ddf747db34217745514df467ce9fd37f40138762d89cd15530d",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0806/c23622a463258/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0806/c23622a463258/page.htm",
+      "title": "陈国良 · 学院主页",
+      "id": "sb4c4cb7d16b46d51",
+      "fetched_at": "2026-12-29T17:13:27.466Z",
+      "content_hash": "2fe7549d3eeaed19acdad9d27a2a566d1e2c69d63d9f3f8bf133414fb2bf6e20",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈国良"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "并行算法",
+          "计算机体系结构",
+          "计算机网络和神经计算等。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "glchen@ustc.edu.cn"
+        ],
+        "honors": [
+          "曾获国家科技进步二等奖、国家级教学成果二等奖、中科院科技进步二等奖等共12项"
+        ],
+        "ids": [
+          "email:glchen@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t201f1ce3c47789c6",
+        "email:glchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

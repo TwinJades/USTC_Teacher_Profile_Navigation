@@ -1,0 +1,58 @@
+{
+  "id": "t22eb8513808f9215",
+  "name": "张前磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张前磊"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "ids": [
+          "faculty:2866"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqianlei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sefa0109f29ef9176",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "84a83ea91e3590280aa2c467c67ee02b3ec97a383d47d47b454daba25364fe56",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqianlei/zh_CN",
+        "faculty:2866"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqianlei/zh_CN/index.htm",
+      "id": "s5ddb8caa5338ac3b",
+      "fetched_at": "2026-12-29T16:35:10.466Z",
+      "content_hash": "6278b76e41874f0a0b97603e0b74bc5a3f5cd1cdbfb13c3e88809ee072ea9c2c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张前磊"
+        ],
+        "groups": [
+          "中国科大-皖维PVA新材料联合实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t22eb8513808f9215"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "t1cc08266cbbd83be",
+  "name": "刘明依",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘明依",
+          "Mingyi Liu"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:25677"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liumingyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51d983ef68f9fa73",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "423efe869f9feaf01861643692b08c69e6e4050ec3537852e0e58d2525319d14",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liumingyi/zh_CN",
+        "faculty:25677"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liumingyi/zh_CN/index.htm",
+      "id": "s8a597e6a90209d40",
+      "fetched_at": "2026-12-29T16:28:59.482Z",
+      "content_hash": "ab48d9ccf593c6314d09e3f15a1e636ac1bd8f230fa037fc6901994ca1b9de7e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘明依",
+          "Mingyi Liu"
+        ],
+        "offices": [
+          "东校区物质科研楼A606"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录| English | 手机版 刘明依 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/liumingyi/zh_CN/index.htm 特任副研究员 教师英文名称：Mingyi Liu 电子邮箱： 职务：Associated Researcher 学历：博士研究生毕业 办公地点：东校区物质科研楼A606 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liumingyi/zh_CN/zdylm/933919/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liumingyi/zh_CN/zdylm/933920/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liumingyi/zh_CN/zdylm/933921/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1cc08266cbbd83be"
+      ]
+    }
+  ]
+}

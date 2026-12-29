@@ -1,0 +1,123 @@
+{
+  "id": "td04decfe82e98954",
+  "name": "王何",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王何"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2994"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s819014165d8a0ae5",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "754e523f8dc475716f9673c345e5fe9774f296928adf518c113da2133e50ad82",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghe/zh_CN",
+        "faculty:2994"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王何"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2994"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s474b8430546fde0b",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "de62d221c14df26740f3b2d9f9c3a5e2a751730f2cf7e8923b338983d3d69681",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghe/zh_CN",
+        "faculty:2994"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/index.htm",
+      "id": "s362e9b9185433089",
+      "fetched_at": "2026-12-29T16:28:59.701Z",
+      "content_hash": "9d8ab0966b62ce9469ed8f372fb174b4be69e2ddf365b09bd47a2f294d4d65f3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王何"
+        ],
+        "directions": [
+          "激波诱导界面不稳定性（Richtmyer-Meshkov不稳定性）、激波动力学、气体动力学"
+        ],
+        "honors": [
+          "获中科大墨子杰出青年特资津贴（一等）资助"
+        ],
+        "groups": [
+          "中科院稳定支持基础研究领域青年团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/zdylm/926751/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/zdylm/926749/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghe/zh_CN/zdylm/926750/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td04decfe82e98954"
+      ]
+    }
+  ]
+}

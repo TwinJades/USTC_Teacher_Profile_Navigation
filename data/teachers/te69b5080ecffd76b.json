@@ -1,0 +1,99 @@
+{
+  "id": "te69b5080ecffd76b",
+  "name": "汪帆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "汪帆",
+          "Wang Fan"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:1890"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangfan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf440873ec200a4f7",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2b7a0ce556e828f4b73d0ca64ddafadbff34c18cd43ef531adbd7ffcc6428fd5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangfan/zh_CN",
+        "faculty:1890"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangfan/zh_CN/index.htm",
+      "id": "s1894065bed7f35d4",
+      "fetched_at": "2026-12-29T16:29:02.111Z",
+      "content_hash": "faaec731601fd2cdde6aaa4c975d7f46edc710681dd2445c732c513b0fa28c38",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪帆",
+          "Wang Fan"
+        ],
+        "directions": [
+          "能源政策",
+          "低碳转型",
+          "技术经济与管理。"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2012.9 -- 2016.6 华中农业大学 公共管理学 本科 学士",
+          "2016.9 -- 2021.6 中国科学技术大学 工商管理学 博士研究生毕业 博士学位"
+        ],
+        "experience": [
+          "2024.6 -- 至今 中国科学技术大学 管理学院 特任副研究员",
+          "2021.6 -- 2024.5 中国科学技术大学 管理学院 博士后研究员"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 汪帆 特任副研究员 教师英文名称：Wang Fan 职务：特任副研究员 学历：博士研究生毕业 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangfan/zh_CN/zdylm/922489/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangfan/zh_CN/zdylm/922490/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangfan/zh_CN/zdylm/922491/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te69b5080ecffd76b"
+      ]
+    }
+  ]
+}

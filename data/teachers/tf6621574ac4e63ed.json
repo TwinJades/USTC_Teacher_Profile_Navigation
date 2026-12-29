@@ -1,0 +1,76 @@
+{
+  "id": "tf6621574ac4e63ed",
+  "name": "孙亮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "孙亮"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5335"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa466ec185179df55",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "62416098a809c8ce4e353692862831692083873db8fbab3f8b76cdc0469eb676",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunliang/zh_CN",
+        "faculty:5335"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunliang/zh_CN/index.htm",
+      "id": "s79b2d6e53bbe9b12",
+      "fetched_at": "2026-12-29T16:38:27.978Z",
+      "content_hash": "96fdb9cc6aea3477a1236d43f636589e32ecc1e415b35112192ef29f60d61405",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙亮"
+        ],
+        "directions": [
+          "地球流体力学(Geophysical Fluid Dyanmics)",
+          "海洋遥感及应用(Application of Ocean Remote Sensing)",
+          "台风海洋相互作用(Ocean-Tropical cyclone interactions)",
+          "海洋中尺度涡（Oceanic Mesoscale Eddies）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1993.09-1998.07：中国科学技术大学、近代力学系、理论与应用力学 学士",
+          "1993.09-1998.07：B.S, Theory and Application of Mechanics, Department of Modern Mechanics, University of Science and Technology of China",
+          "2000.09-2005.12：中国科学技术大学、近代力学系、流体力学专业 博士"
+        ],
+        "experience": [
+          "2005-2007年，中国科学技术大学地球与空间科学学院博士后。"
+        ],
+        "birth_year": 1974
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf6621574ac4e63ed"
+      ]
+    }
+  ]
+}

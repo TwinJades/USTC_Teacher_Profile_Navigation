@@ -1,0 +1,84 @@
+{
+  "id": "tdf47063e98e80ef7",
+  "name": "王红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "王红"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:27914"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghong1234567/zh_CN/index.htm"
+        }
+      ],
+      "id": "s27627cc563de702a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "893efa5e3bf866a87b8ec5cc10b052b8af6fdc3f66be308937f929c7e3041428",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghong1234567/zh_CN",
+        "faculty:27914"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghong1234567/zh_CN/index.htm",
+      "id": "sf907c0e33c9732ef",
+      "fetched_at": "2026-12-29T16:34:51.742Z",
+      "content_hash": "fb7365afdab73251f7e541e96473d3d00b4d3068d456a6c73511e23e9bfbb8d5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王红"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "recruitment": [
+          "更多"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghong1234567/zh_CN/zdylm/1016524/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghong1234567/zh_CN/zdylm/1016525/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghong1234567/zh_CN/zdylm/1016526/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdf47063e98e80ef7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "tbf819d59ab66d9ff",
+  "name": "张远航",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张远航"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜1405智能科学与技术｜140500 智能科学与技术"
+        ],
+        "ids": [
+          "dslx:6573483"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张远航）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573483"
+        }
+      ],
+      "id": "s17692aa8398e0df9",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "8b2a13062478e43c558f743c0b3d2d17d3d716027006f5bde7459c67f7bbe1ee",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573483"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张远航"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "directions": [
+          "1、主要从事人工智能、物理学与计算科学交叉方向的研究，聚焦于：(1) 大语言模型驱动的端到端自主科研系统；(2) 利用非线性系统的长程关联与集体动力学开展高效、低能耗的类脑计算；(3) 面向量子多体问题与动力学系统的通用机器学习模型。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜140500 智能科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573483"
+        ]
+      },
+      "id": "s4e05d98953ea42de",
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "content_hash": "513e4868a300a21f164cb117c878002fb588097e7f1f3355977a0d507c67ec50",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573483"
+      ]
+    },
+    {
+      "url": "https://saids.ustc.edu.cn/zjs/list2.htm",
+      "kind": "college",
+      "title": "人工智能与数据科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张远航"
+        ],
+        "units": [
+          "人工智能与数据科学学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张远航 个人页面",
+          "url": "https://saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm"
+        }
+      ],
+      "id": "s183d96ec59185ab7",
+      "fetched_at": "2026-12-29T16:45:55.039Z",
+      "content_hash": "d9efb6872f96f8925afabcd840177f727acaa50c00f3a291725427149a22bad6",
+      "collector": "colleges",
+      "anchors": [
+        "saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm",
+      "title": "张远航 · 学院主页",
+      "id": "s1f1ee595cf82743f",
+      "fetched_at": "2026-12-29T17:13:44.429Z",
+      "content_hash": "b7c2d8863e7fcf0c6915b342a31ecee662ba0c86581102107bdfdd707aa522ab",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张远航"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "directions": [
+          "人工智能驱动的自动化科研",
+          "物理启发的机器学习与类脑计算",
+          "AI for Physics & Physics for AI"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "emails": [
+          "yuanhangzhang@ustc.edu.cn"
+        ],
+        "education": [
+          "2019年获中国科学技术大学少年班学院物理学学士学位",
+          "2024年获美国加州大学圣地亚哥分校物理学博士学位"
+        ],
+        "ids": [
+          "github:yuanhangzhang98",
+          "email:yuanhangzhang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://yuanhangzhang98.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbf819d59ab66d9ff",
+        "email:yuanhangzhang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

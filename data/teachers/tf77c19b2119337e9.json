@@ -1,0 +1,132 @@
+{
+  "id": "tf77c19b2119337e9",
+  "name": "夏百荣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "夏百荣"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25800"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa9e2fd6c0407127a",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "e57efe3ce87cf70a3d65f54b73fa6ab7f246644baca35c691084a6338173f36d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiabairong/zh_CN",
+        "faculty:25800"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5193&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：临床医学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "夏百荣"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25800"
+        ],
+        "disciplines": [
+          "临床医学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s49e66088843a5db3",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "7c76f66ed230f7bc009d159b706e56e12681a3628371585346f61db2a02878b3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiabairong/zh_CN",
+        "faculty:25800"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/index.htm",
+      "id": "s23938fb803f93a10",
+      "fetched_at": "2026-12-29T16:29:02.085Z",
+      "content_hash": "031dca3139c3e21af9c30d5b589852b4e9a387ee880f6dc6697c1a2e18189a0b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "夏百荣"
+        ],
+        "disciplines": [
+          "临床医学"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/zdylm/831718/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/zdylm/831719/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiabairong/zh_CN/zdylm/831720/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf77c19b2119337e9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "t2a8c99f82270db08",
+  "name": "张俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "张俊",
+          "Zhang Jun"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1503"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s90c3b1055cb3bc94",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "0afe8d44b4ecb4145bfed3823875df0500b5011153ba397a2978eb30288c0269",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjun/zh_CN",
+        "faculty:1503"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjun/zh_CN/index.htm",
+      "id": "s8dde6672869dadd1",
+      "fetched_at": "2026-12-29T16:41:36.378Z",
+      "content_hash": "4d58658f4bd59841ca1af0f1c8dab91423689d1e6aac9f26e5cf3467d50551ce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张俊"
+        ],
+        "directions": [
+          "行人交通动力学分析",
+          "人员安全疏散与疏导",
+          "灾害应急能力评估",
+          "虚拟现实技术应用"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2021.9-2021.9 德国Wuppertal大学土木工程专业博士（2012）"
+        ],
+        "experience": [
+          "2021.9-2021.9 德国于利希研究中心博士后（2012-2016）",
+          "2021.9-2021.9 中国科学技术大学教授 (2017-)"
+        ],
+        "honors": [
+          "第12批国家创新人才计划青年项目入选者"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "中国科学技术大学火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjun/zh_CN/zdylm/991718/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjun/zh_CN/zdylm/991719/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjun/zh_CN/zdylm/991720/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2a8c99f82270db08"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tbf372c1f021a537f",
+  "name": "国静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "国静"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:6029"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guojing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s65db5efde90112e0",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "9cd5579938ee49d79ef627e216845512cf3837d38ae01d84fd756b13c60132b8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guojing/zh_CN",
+        "faculty:6029"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guojing/zh_CN/index.htm",
+      "id": "sac3baf67eaff3c29",
+      "fetched_at": "2026-12-29T16:42:56.346Z",
+      "content_hash": "a531cfe40941470eb0fca4fb7b36f76912fc2b8993292495179771eecbd333a6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "国静"
+        ],
+        "directions": [
+          "细胞有丝分裂过程中的物质能量代谢调控，细胞分裂调控与抗肿瘤药物的作用机理"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "中国科学院上海生物化学与细胞生物学研究所 细胞生物学专业 博士 博士研究生毕业",
+          "山东大学 微生物学专业 学士 本科"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbf372c1f021a537f"
+      ]
+    }
+  ]
+}

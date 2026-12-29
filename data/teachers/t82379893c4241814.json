@@ -1,0 +1,127 @@
+{
+  "id": "t82379893c4241814",
+  "name": "肖腾飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "肖腾飞"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "助教"
+        ],
+        "ids": [
+          "faculty:24144"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbc7d56f57282ea22",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "8197a976faf94a55a8d17736039e7316f2f7db4c1d327f7114dd39c455513edf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaotengfei/zh_CN",
+        "faculty:24144"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list2.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖腾飞"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "肖腾飞 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2023/0904/c1451a611126/page.htm"
+        }
+      ],
+      "id": "s7f72d394f6ed00a5",
+      "fetched_at": "2026-12-29T16:45:58.123Z",
+      "content_hash": "687ef303c76642e414a2e893c2ebdabe358c2da61786c3a6047e116bef054d6b",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2023/0904/c1451a611126/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/index.htm",
+      "id": "sc7bb365d4e75fcd6",
+      "fetched_at": "2026-12-29T16:29:00.130Z",
+      "content_hash": "c8eaf0a2d33a2268ec2ee747b13da09ece9dc473e03074ec81e2416815038fc4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖腾飞"
+        ],
+        "education": [
+          "2021.9 -- 2023.6 北京体育大学 体育教育训练学 研究生(硕士)毕业 硕士学位",
+          "2017.9 -- 2021.12 北京体育大学 民族传统体育学 本科 学士学位"
+        ],
+        "experience": [
+          "2023毕业于北京体育大学运动训练（民族民间体育）专业，研究生，硕士学位，武术套路国家一级运动员、舞龙舞狮国家健将级运动员、武术套路国家一级裁判员、武术散打国家一级裁判员、社会体育一级指导员、中国武术六段，曾多次担任全国重大武术套路比赛裁判员工作，现承担基础体育、武术、舞龙舞狮、导引养生等课程，参与国家社科论文撰写，发表国内外期刊会议论文数篇。"
+        ],
+        "birth_year": 1998
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/zhym/730383/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/jxzy/730384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/skxx/730385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/jxcg/730386/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/hjxx/730387/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/zsxx/730388/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t82379893c4241814"
+      ]
+    }
+  ]
+}

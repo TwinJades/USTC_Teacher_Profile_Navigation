@@ -1,0 +1,127 @@
+{
+  "id": "tad43f2fda3153333",
+  "name": "何东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "何东",
+          "He Dong"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4204"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hedong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s15ab20a97b77731b",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "04370409cd49ced45ef4ab85bced60c2c2bdf4c4125c0b21f2233b3550ea7c33",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hedong/zh_CN",
+        "faculty:4204"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "何东",
+          "He Dong"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:4204"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hedong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3ceaeadba8546325",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "bfa2641fff892f3fefd9f89f694f0d2d94dc5fc47097dfabf8ece2267d5181d9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hedong/zh_CN",
+        "faculty:4204"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hedong/zh_CN/index.htm",
+      "id": "s0b66b5d91d3261cb",
+      "fetched_at": "2026-12-29T16:29:00.049Z",
+      "content_hash": "9b58c41f845dea60ba499f9fcc3b946f7e02ca2f702c72d2a025a95b1f3efd90",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何东",
+          "He Dong"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "力学"
+        ],
+        "directions": [
+          "宽温域气体热化学非平衡效应的实验模拟研究",
+          "宽温域热化学非平衡流动研究"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "中国科学技术大学西区 力五楼 617办公室"
+        ],
+        "education": [
+          "2017——2021 清华大学 > 动力工程及工程热物理 > 博士 > 研究生",
+          "2018——2019 杜伊斯堡-埃森大学 > 动力工程及工程热物理 国家留学基金委资助联合培养",
+          "2014——2017 华北电力大学 > 动力工程及工程热物理 > 硕士 > 研究生",
+          "2010——2014 华北电力大学 > 动力工程及工程热物理 > 学士 > 本科"
+        ],
+        "experience": [
+          "2023-至今 中国科学技术大学 > 特任副研究员",
+          "2021-2023 中国科学技术大学 > 工程科学学院 > 博士后"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tad43f2fda3153333"
+      ]
+    }
+  ]
+}

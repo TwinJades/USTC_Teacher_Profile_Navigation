@@ -1,0 +1,135 @@
+{
+  "id": "t7ef056c942f4d70b",
+  "name": "周颢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "周颢"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2308"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s76009fa73d9b85d3",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "eff6d53ffd5d7d0110ee2e1e3c96034323c043eae7ae0802c433d6b2e1487f47",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouhao/zh_CN",
+        "faculty:2308"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周颢"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "下一代通信网络",
+          "物联网",
+          "资源调度与优化"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "kitewind@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "周颢 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460148/page.htm"
+        }
+      ],
+      "id": "sfbaa8dc159d18289",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "c0f28e5e9e1497b46a5e3dad552599189d295ccc67af9c24f54698687d3fc8d1",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460148/page.htm",
+        "email:kitewind@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouhao/zh_CN/index.htm",
+      "id": "s97cfcf7a7ab325cd",
+      "fetched_at": "2026-12-29T16:28:59.972Z",
+      "content_hash": "c2afb8b68ed8b178071c84d9575cf73f865435e1d319423a27e6bb87663b8466",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周颢"
+        ],
+        "directions": [
+          "磁共振无线充电",
+          "无线感知"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "周颢于1997、2002年于中国科学技术大学计算机系分别获得学士、博士学位"
+        ],
+        "experience": [
+          "2011~2016期间累计三年在日本国立情报学研究所进行交流访问，现任中国科学技术大学计算机学院副教授。"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhao/zh_CN/zdylm/999768/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhao/zh_CN/zdylm/999769/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhao/zh_CN/zdylm/999770/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7ef056c942f4d70b"
+      ]
+    }
+  ]
+}

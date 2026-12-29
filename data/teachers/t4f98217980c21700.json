@@ -1,0 +1,58 @@
+{
+  "id": "t4f98217980c21700",
+  "name": "王大欣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "王大欣"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:3247"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf96de88c6591d9d2",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "91a78d0647248bbbcc863f570d50e1beb82efdece7c6c92dc9e1d202995d28e7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangdaxin/zh_CN",
+        "faculty:3247"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/index.htm",
+      "id": "sb62b0e4e64b250d2",
+      "fetched_at": "2026-12-29T16:29:03.159Z",
+      "content_hash": "a2be411526e76d819b97e12cdc3558814ece99b3e76c4a64d4fd414ca519d6ec",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王大欣"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4f98217980c21700"
+      ]
+    }
+  ]
+}

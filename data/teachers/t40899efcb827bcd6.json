@@ -1,0 +1,81 @@
+{
+  "id": "t40899efcb827bcd6",
+  "name": "贺剑峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "贺剑峰"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4955"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hejianfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s68e4cd2c944361aa",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "cb979d3fc8b7fbb8b889d67a759e954ee70a6cbc06dd19e9d962397dea62f04b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hejianfeng/zh_CN",
+        "faculty:4955"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hejianfeng/zh_CN/index.htm",
+      "id": "sf3139e9594b4a953",
+      "fetched_at": "2026-12-29T16:29:01.991Z",
+      "content_hash": "1679659693f948311e631e498be4dcb78de79674cd2cdb1046f2842fd68e3d06",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "贺剑峰"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hejianfeng/zh_CN/zdylm/933159/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hejianfeng/zh_CN/zdylm/933160/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hejianfeng/zh_CN/zdylm/933161/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t40899efcb827bcd6"
+      ]
+    }
+  ]
+}

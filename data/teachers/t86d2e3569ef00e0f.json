@@ -1,0 +1,168 @@
+{
+  "id": "t86d2e3569ef00e0f",
+  "name": "朱弘",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "朱弘"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8809"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb2d0f4d8f7ea173f",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "b2f47d94f48273b821f59c9ee4c1d96248cfc9cf555b99c339e090cd673c6ce6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuhong1/zh_CN",
+        "faculty:8809"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱弘"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 掺杂锰氧化物庞磁电阻和相关物性研究"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "zhuh@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600797"
+        ]
+      },
+      "id": "s437ea195298f5af0",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "57109726f8798211db05c0023772e1b6561b51398c4ba750262bbe924d0f2426",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:朱弘:zhuh@ustc.edu.cn",
+        "email:zhuh@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱弘"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "zhuh@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600797"
+        ]
+      },
+      "id": "sd91205ac46bf6761",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "62ec3e72dd74d75e58f1ca9d449dd25862ff4e19d623483b0df3790560263e10",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:朱弘:zhuh@ustc.edu.cn",
+        "email:zhuh@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/index.htm",
+      "id": "sff1c1e8dd0e7b58a",
+      "fetched_at": "2026-12-29T16:36:57.471Z",
+      "content_hash": "ba765585cc9927639f112816cbabbd15e6107a9500940a5fc133d41ddfbf7024",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱弘"
+        ],
+        "directions": [
+          "过渡金属氧化物中的磁有序和相关物性",
+          "钙钛矿结构锰氧化物中的多铁性",
+          "氧化物薄膜外延生长",
+          "过渡金属氧化物人工多层膜结构",
+          "结构表征及物性研究"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/zhym/250864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/jxzy/250865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/skxx/250866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/jxcg/250867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/hjxx/250868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/zhuhong1/zh_CN/zdylm/277369/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t86d2e3569ef00e0f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "tfbad3e919e812774",
+  "name": "孙鹏飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "孙鹏飞"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:25745"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pfsun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s101e2b2493e2af27",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "b9da310966e86f0c75cf4d780d07055f150922414ba2c440db90efca87f1148d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pfsun/zh_CN",
+        "faculty:25745"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pfsun/zh_CN/index.htm",
+      "id": "s49c1b49b85dcdfe5",
+      "fetched_at": "2026-12-29T16:42:31.057Z",
+      "content_hash": "05be1f1215787a7ae6964fcc1a4928562d4e4e497e1e65c50212e72d78707858",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙鹏飞"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfbad3e919e812774"
+      ]
+    }
+  ]
+}

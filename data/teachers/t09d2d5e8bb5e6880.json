@@ -1,0 +1,123 @@
+{
+  "id": "t09d2d5e8bb5e6880",
+  "name": "张青川",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "张青川"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7627"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "scc94b79798285dd2",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "13743e454bf6a8e16e2fea0a9d534fa458df6bff6a0c363d2ead9492706eb1f8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqingchuan/zh_CN",
+        "faculty:7627"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4590/list4.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张青川"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张青川 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/0827/c4590a42196/page.htm"
+        }
+      ],
+      "id": "s78062506adc7f38c",
+      "fetched_at": "2026-12-29T16:45:54.764Z",
+      "content_hash": "211c523e9aa605b3332027120a1231c18eb8b354fa772e321cb25a21cd12432b",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/0827/c4590a42196/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/index.htm",
+      "id": "s5791af8b389b4992",
+      "fetched_at": "2026-12-29T16:37:21.337Z",
+      "content_hash": "9976b04c22a359c6cbc7285abcc73baf9cf073e12dfee04b2a43acbcdd30573f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张青川"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/zhym/213040/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/jxzy/213041/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/skxx/213042/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/jxcg/213043/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/hjxx/213044/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqingchuan/zh_CN/zsxx/213045/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t09d2d5e8bb5e6880"
+      ]
+    }
+  ]
+}

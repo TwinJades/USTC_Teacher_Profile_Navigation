@@ -1,0 +1,76 @@
+{
+  "id": "td269cd4ec2ff598c",
+  "name": "张毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "张毅"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:15269"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyi1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4c0cc7c75afcfb5f",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "e24b9f47d5a4a13cc9ab0558e364d5d58ba0c946661b1edf5ae7fcdc1e9525c6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyi1234/zh_CN",
+        "faculty:15269"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyi1234/zh_CN/index.htm",
+      "id": "s50a6c4e761757263",
+      "fetched_at": "2026-12-29T16:29:01.803Z",
+      "content_hash": "ef6fd8e465b2c3bfa7776ecb89f41b8df9867b48009a734deec6cccac7d87f90",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张毅"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张毅 的个人主页 http://faculty.ustc.edu.cn/zhangyi1234/zh_CN/index.htm 电子邮箱：",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyi1234/zh_CN/zdylm/854011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyi1234/zh_CN/zdylm/854012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyi1234/zh_CN/zdylm/854013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td269cd4ec2ff598c"
+      ]
+    }
+  ]
+}

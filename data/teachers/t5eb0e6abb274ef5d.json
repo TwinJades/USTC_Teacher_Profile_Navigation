@@ -1,0 +1,90 @@
+{
+  "id": "t5eb0e6abb274ef5d",
+  "name": "哈吉拉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "哈吉拉"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22585"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hajila/zh_CN/index.htm"
+        }
+      ],
+      "id": "s200e512874d74ee6",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "27168ff8d734b4f7e65a7082341d8921a842792e06ae8a5d7862da9172bc679c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hajila/zh_CN",
+        "faculty:22585"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hajila/zh_CN/index.htm",
+      "id": "sac411e0e53bd1522",
+      "fetched_at": "2026-12-29T16:29:03.265Z",
+      "content_hash": "3db3eabeea814d808ee8d76ad1ef98cb7a6fd67d6f22c3795987c281de8f632b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "哈吉拉"
+        ],
+        "education": [
+          "2005.9 -- 2012.7 University of Calcutta, India 物理学 研究生(博士)毕业 博士学位",
+          "2003.9 -- 2005.7 University of Calcutta, India 物理学 研究生(硕士)毕业 硕士学位"
+        ],
+        "experience": [
+          "2023.12 -- 2025.4 中国科学技术大学 地球和空间科学学院 特任教授",
+          "2023.1 -- 2023.11 中国科学技术大学 地球和空间科学学院 特任研究员",
+          "2019.11 -- 2022.11 Indian Institute of Technology Indore, India Ramanujan Fellow",
+          "2018.11 -- 2019.10 National Atmospheric Research Laboratory, India Ramanujan Fellow",
+          "2016.3 -- 2018.10 Centre National de la Recherche Scientifique, France Postdoctoral Fellow",
+          "2012.8 -- 2015.9 Instituto Nacional de Pesquisas Espaciais, Brazil Postdoctoral Fellow"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 哈吉拉 特任教授 电子邮箱： 职务：Special Professor 联系方式：University of Science and Technology of China, 96 Jinzhai Road, Hefei, Anhui Province, P. R. China 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hajila/zh_CN/zdylm/941599/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hajila/zh_CN/zdylm/941600/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hajila/zh_CN/zdylm/941601/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5eb0e6abb274ef5d"
+      ]
+    }
+  ]
+}

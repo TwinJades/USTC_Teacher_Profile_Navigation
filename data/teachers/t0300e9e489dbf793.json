@@ -1,0 +1,131 @@
+{
+  "id": "t0300e9e489dbf793",
+  "name": "段雅丽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "段雅丽"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7629"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7181641bf5c642fe",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "acc280a168b1a6f21e1353a3e3968a0fbb9fc10319803d08b8d93e7c3fcc72db",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanyali/zh_CN",
+        "faculty:7629"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "段雅丽"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "ylduan01@ustc.edu.cn"
+        ],
+        "offices": [
+          "1229"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "段雅丽 教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/index.htm"
+        }
+      ],
+      "id": "s943a878970c72730",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b9370690b7542fb095719e7372f9f4264ce1cd8c9d05044e751bd77627c3964b",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanyali/zh_CN",
+        "email:ylduan01@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/index.htm",
+      "id": "s664a3b7a78c70a8f",
+      "fetched_at": "2026-12-29T16:43:20.628Z",
+      "content_hash": "9a8316493f03fc81aa42a1d19def4ed7a4b2c1dfe04ca705a9a261bdc570d815",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "段雅丽"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/zhym/213104/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/jxzy/213105/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/skxx/213106/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/jxcg/213107/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/hjxx/213108/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/duanyali/zh_CN/zsxx/213109/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0300e9e489dbf793"
+      ]
+    }
+  ]
+}

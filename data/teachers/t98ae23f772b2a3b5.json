@@ -1,0 +1,76 @@
+{
+  "id": "t98ae23f772b2a3b5",
+  "name": "杨永太",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "杨永太"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1337"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangyongtai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1d19f4ed8231328f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "34df7d588904b553e24e837aa6a8c3f7748a74d372dc96fc7dc1c97fe800e9df",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangyongtai/zh_CN",
+        "faculty:1337"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangyongtai/zh_CN/index.htm",
+      "id": "s1fe60f3c93ef4583",
+      "fetched_at": "2026-12-29T16:29:02.800Z",
+      "content_hash": "3df9e34e4a5a032bdb650ce0f27ee133d35a04e916bd53f6df4f45f00fd76e71",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨永太"
+        ],
+        "directions": [
+          "沉积地质学",
+          "大地构造",
+          "中亚和东亚中生代地层-构造演化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1993年7月，大庆石油学院，勘探系，矿场勘查地球物理，学士",
+          "1996年7月，中国石油勘探开发科学研究院，研究生部，沉积地质学，硕士",
+          "2008年11月，加拿大多伦多大学(University of Toronto)，地质系，沉积盆地分析，博士"
+        ],
+        "experience": [
+          "1996年7月-2003年8月，中国石油勘探开发科学研究院地质所，石油工程师",
+          "2008年12月－2010年12月，爱尔兰都柏林大学(University College Dublin)，地质学院，博士后",
+          "2011年1月－现今，中国科学技术大学，地球和空间科学学院，教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t98ae23f772b2a3b5"
+      ]
+    }
+  ]
+}

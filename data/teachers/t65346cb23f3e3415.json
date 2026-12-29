@@ -1,0 +1,105 @@
+{
+  "id": "t65346cb23f3e3415",
+  "name": "解围",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "解围"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5182"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiewei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4464dc7dc259865e",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "36dfd1de9d4fdd206b91a26317e265b339eaf91e5b3be55e662085f927642f25",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiewei/zh_CN",
+        "faculty:5182"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "解围"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "量子算法设计与分析",
+          "量子计算系统设计与优化",
+          "人工智能赋能量子计算"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xxieww@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "解围 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/1125/c23239a461596/page.htm"
+        }
+      ],
+      "id": "s03034856bb419598",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "10efbb6d4cee2b30d8a8a55dfa8b509291cf5998a2a140d503087dec6f8e574b",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/1125/c23239a461596/page.htm",
+        "email:xxieww@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiewei/zh_CN/index.htm",
+      "id": "s508fc9231719fc2e",
+      "fetched_at": "2026-12-29T16:29:01.907Z",
+      "content_hash": "45fd41aae14826c265ae685ab04b3d36d57d6010a1bbcd2c65a694dcd0a51b58",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "解围"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t65346cb23f3e3415"
+      ]
+    }
+  ]
+}

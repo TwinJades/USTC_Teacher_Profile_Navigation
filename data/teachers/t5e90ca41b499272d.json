@@ -1,0 +1,74 @@
+{
+  "id": "t5e90ca41b499272d",
+  "name": "宦道明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "宦道明",
+          "Huan Daoming"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5101"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huandaoming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6056acf7f50c4216",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "36bd73c8a606f13c69aacc22351bcb01963a6a660b151cefe2ba3ac8279aa937",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huandaoming/zh_CN",
+        "faculty:5101"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huandaoming/zh_CN/index.htm",
+      "id": "s8d66d2766f43cd2f",
+      "fetched_at": "2026-12-29T16:35:16.085Z",
+      "content_hash": "4ba9aeec3bb4f8ad44c56db03a4add63491ec3b3ebae57fc5ed8122a05f0547d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宦道明"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "emails": [
+          "hdm@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学东校区材料楼北204"
+        ],
+        "ids": [
+          "email:hdm@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5e90ca41b499272d",
+        "email:hdm@ustc.edu.cn"
+      ]
+    }
+  ]
+}

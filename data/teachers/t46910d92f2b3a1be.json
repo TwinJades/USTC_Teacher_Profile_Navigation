@@ -1,0 +1,94 @@
+{
+  "id": "t46910d92f2b3a1be",
+  "name": "姚培军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "姚培军"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1222"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s88113ae750c693f3",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "4c61df88cbf65e137de2108d43a92b4655c86d878b7bb4b2d498137e63f0a357",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yaopeijun/zh_CN",
+        "faculty:1222"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/index.htm",
+      "id": "s517aae390b69458e",
+      "fetched_at": "2026-12-29T16:40:37.147Z",
+      "content_hash": "9e10ba182da1231ce9c556ab1ff21e5846ff302950dad81f1b5fac6db8b2ff3b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姚培军"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/zhym/8080/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/jxzy/8081/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/skxx/8082/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/jxcg/8083/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/hjxx/8084/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yaopeijun/zh_CN/zsxx/8085/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t46910d92f2b3a1be"
+      ]
+    }
+  ]
+}

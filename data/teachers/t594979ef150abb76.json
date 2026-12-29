@@ -1,0 +1,95 @@
+{
+  "id": "t594979ef150abb76",
+  "name": "张鹏飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "张鹏飞"
+        ],
+        "units": [
+          "工程与应用物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4646"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangpengfei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd3cc3bf107b52f6b",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "9d9a27bc41de312491bac847f7611aaab5cce0d72dd9985e890c3e6853f93340",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangpengfei1/zh_CN",
+        "faculty:4646"
+      ]
+    },
+    {
+      "url": "https://eap.ustc.edu.cn/15069/list2.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资概览",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张鹏飞"
+        ],
+        "units": [
+          "物理学院",
+          "工程与应用物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张鹏飞 个人页面",
+          "url": "https://eap.ustc.edu.cn/2018/0601/c15089a263414/page.htm"
+        }
+      ],
+      "id": "sc1855ab262aa6ecf",
+      "fetched_at": "2026-12-29T16:45:53.294Z",
+      "content_hash": "a5d7f52154f43a888ffece13184ea1654a1d26f4e4f8a14808bf50b3d5cf8b6b",
+      "collector": "colleges",
+      "anchors": [
+        "eap.ustc.edu.cn/2018/0601/c15089a263414/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangpengfei1/zh_CN/index.htm",
+      "id": "s37593b05f269694f",
+      "fetched_at": "2026-12-29T16:39:00.863Z",
+      "content_hash": "b51ec09184d9b3a59baaa01c7e9193eaac4f3ce0586c2b7c4f8c3eba8c40fe64",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张鹏飞"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t594979ef150abb76"
+      ]
+    }
+  ]
+}

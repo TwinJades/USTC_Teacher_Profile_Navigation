@@ -1,0 +1,37 @@
+{
+  "id": "t940ed12890ba3b91",
+  "name": "黄玉明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "黄玉明"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "ids": [
+          "faculty:6803"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangyuming/en/index.htm"
+        }
+      ],
+      "id": "s67cf60d162eebd26",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "f80ff4f3df8a63812d3e898c6f09cc74b7e45d4ab759b4efa4a1774b036ac264",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangyuming/zh_CN",
+        "faculty:6803"
+      ]
+    }
+  ]
+}

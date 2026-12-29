@@ -1,0 +1,90 @@
+{
+  "id": "tfab9e7ec63ae85c3",
+  "name": "张东恒",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "张东恒"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8421"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6a8eb90c88f4a88f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e3b68935d4d4687fe91b0a788ea265e2f836526848ce6d3c9e718e35ecb479af",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangdongheng/zh_CN",
+        "faculty:8421"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张东恒"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张东恒 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2022/0311/c25039a548369/page.htm"
+        }
+      ],
+      "id": "s51a1d32e196781d9",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "1a3fb81291aef333fd6a24ab513dcd55729ff1cee88422c7f208d3d915d15f43",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2022/0311/c25039a548369/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm",
+      "id": "s6014785b80de1d3a",
+      "fetched_at": "2026-12-29T16:35:22.470Z",
+      "content_hash": "1c99ade2714a961f7cef6cf322af1f0751ecd58b1168e25a7838cd61f2040b83",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张东恒"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfab9e7ec63ae85c3"
+      ]
+    }
+  ]
+}

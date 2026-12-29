@@ -1,0 +1,87 @@
+{
+  "id": "t91a1c01f963b451c",
+  "name": "方智勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "方智勇"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "ids": [
+          "faculty:9090"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s174b1375fa6a8e3d",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "927c18be6e0872472a673f7bb239f73ff2c5a01aeddfd4672e957edc21b464d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangzhiyong/zh_CN",
+        "faculty:9090"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/index.htm",
+      "id": "sd1afab479c7b5290",
+      "fetched_at": "2026-12-29T16:36:47.338Z",
+      "content_hash": "61c0d97d1185f3fdec3e199bfba3d82eba8fcfed9ce327dc71ce9a05404768ca",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方智勇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/zhym/259856/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/jxzy/259857/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/skxx/259858/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/jxcg/259859/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/hjxx/259860/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fangzhiyong/zh_CN/zsxx/259861/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t91a1c01f963b451c"
+      ]
+    }
+  ]
+}

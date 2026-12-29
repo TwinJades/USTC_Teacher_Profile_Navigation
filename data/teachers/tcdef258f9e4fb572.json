@@ -1,0 +1,40 @@
+{
+  "id": "tcdef258f9e4fb572",
+  "name": "高宸",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高宸"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "gaochen123@ustc.edu.cn"
+        ],
+        "offices": [
+          "1422"
+        ]
+      },
+      "id": "s5e876d0e7201e6fe",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "94297d19320e7a96339aa1bfac210d80d16ba225647e0c258577b6c0926b62a8",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:高宸:gaochen123@ustc.edu.cn",
+        "email:gaochen123@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "t023932d94b2f90f0",
+  "name": "胡诣哲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "胡诣哲",
+          "Yizhe Hu"
+        ],
+        "units": [
+          "集成电路学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:21902"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huyz/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbcdb5058bb13c2a4",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "208e08a7d6a10559747b6ef8935f5aa9f43ab6130cc330578c89c92f2a54d727",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huyz/zh_CN",
+        "faculty:21902"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "胡诣哲"
+        ],
+        "units": [
+          "集成电路学院"
+        ],
+        "disciplines": [
+          "080902 电路与系统",
+          "085403 集成电路工程",
+          "140100 集成电路科学与工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜0809电子科学与技术｜080902 电路与系统",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜0854电子信息(专业学位)｜085403 集成电路工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜集成电路学院｜1401集成电路科学与工程｜140100 集成电路科学与工程"
+        ],
+        "ids": [
+          "dslx:6569650"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（胡诣哲）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6569650"
+        }
+      ],
+      "id": "s8a8c773ab2975500",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "7a7d61c1690cbe98f5658ef5f05a6f113bc2ca0d5d9f2237bfb2ebfe3968c42b",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569650"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "胡诣哲"
+        ],
+        "units": [
+          "集成电路学院"
+        ],
+        "disciplines": [
+          "080900 电子科学与技术",
+          "085400 电子信息",
+          "140100 集成电路科学与工程"
+        ],
+        "directions": [
+          "1、数字化射频集成电路设计",
+          "2、数模混合集成电路设计"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜080900 电子科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜219 集成电路学院｜140100 集成电路科学与工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6569650"
+        ]
+      },
+      "id": "sa1e7be6d8be1f448",
+      "fetched_at": "2026-12-29T16:10:56.953Z",
+      "content_hash": "e68c8bedfd5546bd4c847d7b8ef20cc821fcbb6768208bba1df107a87817c828",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6569650"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huyz/zh_CN/index.htm",
+      "id": "s39e1cfe054801c00",
+      "fetched_at": "2026-12-29T16:29:00.210Z",
+      "content_hash": "a29b7b3bc16bfbf0186316e167396ea5b35bb387036a61b22612516de084220b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡诣哲"
+        ],
+        "directions": [
+          "但不限于：数字化射频集成电路设计（Digital-RF）",
+          "新型相控阵芯片",
+          "全数字锁相环",
+          "毫米波数字雷达",
+          "高性能振荡器",
+          "数字化功率放大器"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "huyz@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区"
+        ],
+        "education": [
+          "2015.5-2019.5 爱尔兰都柏林大学（University College Dublin） | 电气与电子工程（Electrical & Electronic Engineering） 博士（PhD）",
+          "2013.9-2015.4 复旦大学（Fudan University） | 微电子学与固体电子学（Microelectronics） 硕士（MSc）",
+          "2009.9-2013.7 哈尔滨工业大学（Harbin Institute of Technology） | 电子科学与技术（Electronic Science and Technology） 本科（BSc）"
+        ],
+        "experience": [
+          "2022.10-至今 中国科学技术大学（University of Science and Technology of China） | 教授（Professor）",
+          "2020.10-2022.9 爱尔兰微电子电路中心（MCCI） | 责任研究员（PI）",
+          "2019.5-2020.10 爱尔兰都柏林大学（University College Dublin） | 博士后研究员（Postdoctoral Researcher）",
+          "2018.6-2022.4 台积电（TSMC） | 技术顾问（兼职）（Technical Consultant, Part-time）",
+          "2016.5-2017.11 华为海思（HiSilicon） | 技术顾问（兼职）（Technical Consultant, Part-time）"
+        ],
+        "honors": [
+          "师从全数字锁相环（ADPLL）与数字化射频集成电路（Digital-RF）创始人 IEEE Fellow R. Bogdan Staszewski 教授",
+          "TCAS-I/O-JSSCS/TCAS-II/SSC-L 7篇（入选TCAS-I 2022 Highlight",
+          "招收硕士研究生（“全国大学生电子设计竞赛”国家二等奖及以上可以直接获得面试资格）、博士研究生、博士后研究员和特任副研究员等"
+        ],
+        "recruitment": [
+          "其他栏目 登录",
+          "招收科大大二、大三优秀本科生进组实习，参与先进 CMOS 22-nm 工艺流片；",
+          "招收硕士研究生（“全国大学生电子设计竞赛”国家二等奖及以上可以直接获得面试资格）、博士研究生、博士后研究员和特任副研究员等。"
+        ],
+        "ids": [
+          "email:huyz@ustc.edu.cn"
+        ],
+        "undergraduate": "招收科大大二、大三优秀本科生进组实习，参与先进 CMOS 22-nm 工艺流片；"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huyz/zh_CN/zdylm/941969/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huyz/zh_CN/zdylm/941970/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huyz/zh_CN/zdylm/941971/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t023932d94b2f90f0",
+        "email:huyz@ustc.edu.cn"
+      ]
+    }
+  ]
+}

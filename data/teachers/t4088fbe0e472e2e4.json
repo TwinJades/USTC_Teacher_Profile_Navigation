@@ -1,0 +1,77 @@
+{
+  "id": "t4088fbe0e472e2e4",
+  "name": "杨阳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "杨阳"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1882"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s304936f3836e9d31",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "a87c80c072dba3e36cb66864c9f7471f1a6d8abc6af36c1b456757d9cbdbf7ad",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangyang/zh_CN",
+        "faculty:1882"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangyang/zh_CN/index.htm",
+      "id": "s3981f545fcacbed7",
+      "fetched_at": "2026-12-29T16:29:02.201Z",
+      "content_hash": "001aa113b2b18cba0e57a23403bf1b013439005bb790ee6966130a3c52f325c3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨阳"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "offices": [
+          "中科大东校区理化大楼7018室"
+        ],
+        "education": [
+          "2018年博士毕业于中国科学技术大学材料系(导师陈乾旺教授)",
+          "Prof. Yujie Sun）和合肥微尺度物质科学国家研究中心先后担任博士后研究员"
+        ],
+        "experience": [
+          "2018年博士毕业于中国科学技术大学材料系(导师陈乾旺教授),随后在美国University of Cincinnati（合作导师，Prof. Yujie Sun）和合肥微尺度物质科学国家研究中心先后担任博士后研究员，现任中国科学技术大学微尺度物质科学国家研究中心副研究员。"
+        ],
+        "recruitment": [
+          "2018年博士毕业于中国科学技术大学材料系(导师陈乾旺教授),随后在美国University of Cincinnati（合作导师，Prof. Yujie Sun）和合肥微尺度物质科学国家研究中心先后担任博士后研究员，现任中国科学技术大学微尺度物质科学国家研究中心副研究员。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4088fbe0e472e2e4"
+      ]
+    }
+  ]
+}

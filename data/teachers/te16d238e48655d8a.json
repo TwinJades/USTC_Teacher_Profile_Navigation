@@ -1,0 +1,94 @@
+{
+  "id": "te16d238e48655d8a",
+  "name": "蔡俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "蔡俊"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6080"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "se71c35090b384a8f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "849621ca060769174a7aacc474c86e430b67785181f2580972abc96ab8ef6fa3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caijun/zh_CN",
+        "faculty:6080"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/index.htm",
+      "id": "s780b311542e1c9b1",
+      "fetched_at": "2026-12-29T16:38:24.199Z",
+      "content_hash": "1675636cc17b4499c10fa8875374064735560cccf474cfbab8b78173d8021c0e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蔡俊"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/zhym/163536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/jxzy/163537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/skxx/163538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/jxcg/163539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/hjxx/163540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caijun/zh_CN/zsxx/163541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te16d238e48655d8a"
+      ]
+    }
+  ]
+}

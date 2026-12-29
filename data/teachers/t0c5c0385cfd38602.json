@@ -1,0 +1,90 @@
+{
+  "id": "t0c5c0385cfd38602",
+  "name": "胡俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "胡俊"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "特任高级工程师"
+        ],
+        "ids": [
+          "faculty:1934"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s950e0c20e15061f4",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "dfb01c74981444dc144e2631f5fe4450f96d206a61bbf88eb8a3eff8acdc333f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hujun/zh_CN",
+        "faculty:1934"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/index.htm",
+      "id": "s0ef5cb02b73af4bd",
+      "fetched_at": "2026-12-29T16:35:36.564Z",
+      "content_hash": "19188e58813692ac00370265dff72385b019f5c00951800c189d64bb98e5781c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡俊"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/zhym/30864/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/jxzy/30865/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/skxx/30866/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/jxcg/30867/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/hjxx/30868/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hujun/zh_CN/zsxx/30869/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0c5c0385cfd38602"
+      ]
+    }
+  ]
+}

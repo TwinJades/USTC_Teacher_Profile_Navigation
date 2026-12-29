@@ -1,0 +1,135 @@
+{
+  "id": "tf582150c1421b514",
+  "name": "张明波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "张明波"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5554"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "se60ee28540282866",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "088cd3137777480cb3ee931e575f725f4388961ee1866f58b511b9cc59e3b51e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmingbo/zh_CN",
+        "faculty:5554"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张明波"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "mbzhang@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼428"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "张明波 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3d2ffaa4cd9271c9",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "9489ca2cfe495a022119eb5a56bba3be29f8e42e4aba1a8e374b84f790609b25",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmingbo/zh_CN",
+        "email:mbzhang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/index.htm",
+      "id": "seb04662b58d7fcea",
+      "fetched_at": "2026-12-29T16:35:59.592Z",
+      "content_hash": "750369aba4837e8b92405c1f52b44ad23176abb990dda6ec55da91531d4a99d1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张明波"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/zhym/146704/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/jxzy/146705/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/skxx/146706/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/jxcg/146707/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/hjxx/146708/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmingbo/zh_CN/zsxx/146709/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf582150c1421b514"
+      ]
+    }
+  ]
+}

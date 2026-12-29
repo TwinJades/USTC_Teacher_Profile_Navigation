@@ -1,0 +1,123 @@
+{
+  "id": "tad5bc90149bc8459",
+  "name": "王谢平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "王谢平"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4068"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0cd5c3b7166af650",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8aa5fe0a1dbce71ae1dae25f912f127a64097db122413f64529c55cc085939ae",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxieping/zh_CN",
+        "faculty:4068"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王谢平"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "分析"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xpwang008@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼508"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "王谢平 教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb7cb30f6c4eedeeb",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "7ef9851bbc51396e724ebf4ba0f38eaffbec6bc80717561929ae4e13a6e54efb",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxieping/zh_CN",
+        "email:xpwang008@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/index.htm",
+      "id": "sb65a756ffbe05276",
+      "fetched_at": "2026-12-29T16:29:02.711Z",
+      "content_hash": "9b0e1894790259d97b5ea63040155e49e457abb5363add1415332268869d3131",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王谢平"
+        ],
+        "directions": [
+          "多复变"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王谢平 副教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/zdylm/1017736/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/zdylm/1017737/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxieping/zh_CN/zdylm/1017738/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tad5bc90149bc8459"
+      ]
+    }
+  ]
+}

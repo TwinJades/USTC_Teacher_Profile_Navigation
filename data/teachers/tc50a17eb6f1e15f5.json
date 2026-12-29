@@ -1,0 +1,192 @@
+{
+  "id": "tc50a17eb6f1e15f5",
+  "name": "高道能",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "高道能"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1329"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd4804e281f0150d8",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "bcf56300c55a1e0e0a7c21470c91997307db9528db87f86cd8355bf09f51ccd1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaodaoneng/zh_CN",
+        "faculty:1329"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "高道能"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070201 理论物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070201 理论物理"
+        ],
+        "ids": [
+          "dslx:982"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（高道能）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=982"
+        }
+      ],
+      "id": "sec9b1e33c9bf5090",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "8dec0d439215f81db41b2b6b6fe2ecd5d1e08fc1f0164b493751f4eea84a91d0",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:982"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "高道能"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、粒子物理理论",
+          "2、粒子物理理论"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:982"
+        ]
+      },
+      "id": "s390dabb923f6311d",
+      "fetched_at": "2026-12-29T16:10:56.950Z",
+      "content_hash": "b3f10118fa4f0c9d4a94955b334a71beb28621259e24e781194386b72fe20a2a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:982"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高道能"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "sc26c55ddf0d08b3f",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "fae991da32056234f6838f132da00b3ffff470d73ec42fe62c574383837ca2ef",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:高道能"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/index.htm",
+      "id": "s4d452628ad62d4ca",
+      "fetched_at": "2026-12-29T16:40:38.464Z",
+      "content_hash": "ee5ac530626f8a68f463260d2468e0842f1fd8c6eb37171e3767c41c1f65c0f2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高道能"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/zhym/11504/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/jxzy/11505/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/skxx/11506/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/jxcg/11507/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/hjxx/11508/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gaodaoneng/zh_CN/zsxx/11509/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc50a17eb6f1e15f5"
+      ]
+    }
+  ]
+}

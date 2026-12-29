@@ -1,0 +1,144 @@
+{
+  "id": "td630ec2dd1bce881",
+  "name": "刘建党",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘建党"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研级高工"
+        ],
+        "ids": [
+          "faculty:2508"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda5b36aaaa188c97",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "89e5f4c1d2e07771da6295dabf6185d6ac91a9bbabc8be44bd5167a13fe09f1e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujiandang/zh_CN",
+        "faculty:2508"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘建党"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研级高工"
+        ],
+        "ids": [
+          "faculty:2508"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc1f1bd1b20077ee0",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "1b19dc4592bdb8631b1542e75639aa901dceddd354189d2f09151f931fd3c1c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujiandang/zh_CN",
+        "faculty:2508"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/index.htm",
+      "id": "seaaee381a34927f2",
+      "fetched_at": "2026-12-29T16:41:37.944Z",
+      "content_hash": "d4827cdceeae56f45e673afbce272c6c5d76754547d8a03e25e599b820897ebf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘建党"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "正电子湮没谱学及其应用",
+          "正电子湮没态理论分析",
+          "核技术应用",
+          "核物理实验教学"
+        ],
+        "offices": [
+          "物质科研楼C1208"
+        ],
+        "groups": [
+          "粒子束交叉应用实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/zhym/995808/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/jxzy/995814/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/skxx/995816/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/hjxx/995809/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/zsxx/995811/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "[4] 核物理实验教学",
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/yjfx/995806/content/5293.htm#yjfx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td630ec2dd1bce881"
+      ]
+    }
+  ]
+}

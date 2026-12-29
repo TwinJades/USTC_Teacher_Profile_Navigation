@@ -1,0 +1,108 @@
+{
+  "id": "t39a3d9892df11012",
+  "name": "周展如",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "周展如"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9422"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa36470a2ded3f120",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "310771462042181d2883cc4d4dc789cb85a139aa7c3ace287206db02ac147d49",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouzhanru/zh_CN",
+        "faculty:9422"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/index.htm",
+      "id": "sa89a84d616fe158e",
+      "fetched_at": "2026-12-29T16:29:03.209Z",
+      "content_hash": "ec18699b2576246577ca3443b85f9a92f395e8d168299b1c6a76abd85f675778",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周展如"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "offices": [
+          "Room 513, Mechanics Building V, West Campus"
+        ],
+        "education": [
+          "2018年毕业于南京航空航天大学",
+          "获工学博士学位并获得国家奖学金",
+          "2018年于中国科学技术大学从事博士后工作"
+        ],
+        "experience": [
+          "2018年于中国科学技术大学从事博士后工作；"
+        ],
+        "honors": [
+          "获工学博士学位并获得国家奖学金"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/zhym/270480/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/jxzy/270481/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/skxx/270482/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/jxcg/270483/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/hjxx/270484/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzhanru/zh_CN/zsxx/270485/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t39a3d9892df11012"
+      ]
+    }
+  ]
+}

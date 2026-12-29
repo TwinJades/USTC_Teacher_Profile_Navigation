@@ -1,0 +1,90 @@
+{
+  "id": "t11045307b96a3557",
+  "name": "王冬梅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王冬梅"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:9155"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9663ac19dd7936d4",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "97863cb366f414d0a4db5e76c7dfc02aaed74659753b54fbc7a7fdee26ae3e27",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangdongmei1/zh_CN",
+        "faculty:9155"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/index.htm",
+      "id": "s12abf437e16656b2",
+      "fetched_at": "2026-12-29T16:29:02.320Z",
+      "content_hash": "5f31f6d90c92bce2a17577419e05098f92a0a640ab092b5a0ac5edada55e1bc6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王冬梅"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/zhym/261936/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/jxzy/261937/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/skxx/261938/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/jxcg/261939/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/hjxx/261940/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangdongmei1/zh_CN/zsxx/261941/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t11045307b96a3557"
+      ]
+    }
+  ]
+}

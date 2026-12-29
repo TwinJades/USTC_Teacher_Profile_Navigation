@@ -1,0 +1,90 @@
+{
+  "id": "tfc662af56987db44",
+  "name": "祝清源",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "祝清源"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:2627"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s95fe36c72ec8cedb",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e7b9db62fbdba7bf317b161be3b1132d8027da70c3f9aafe945a6c4fec14b23f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuqingyuan/zh_CN",
+        "faculty:2627"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/index.htm",
+      "id": "s5b969656b0df7b05",
+      "fetched_at": "2026-12-29T16:29:02.762Z",
+      "content_hash": "f9476802cdb79c15b08e010442685eea63883c45faf914c2f992a6516417a0ee",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "祝清源"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/zhym/53040/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/jxzy/53041/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/skxx/53042/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/jxcg/53043/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/hjxx/53044/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuqingyuan/zh_CN/zsxx/53045/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfc662af56987db44"
+      ]
+    }
+  ]
+}

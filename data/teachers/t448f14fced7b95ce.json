@@ -1,0 +1,113 @@
+{
+  "id": "t448f14fced7b95ce",
+  "name": "于慧敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "于慧敏"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:1595"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "see6edf5a60b0186f",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "196470d611ca880cb4ca69c20ea58a907827e8bc0ff266a4f7a0a46ec7d5e20d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuhuimin/zh_CN",
+        "faculty:1595"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/index.htm",
+      "id": "s83e2c575dfd6bdf2",
+      "fetched_at": "2026-12-29T16:40:28.416Z",
+      "content_hash": "ffd231570924aab129334f8e3072de275f6c87de7192b6be0bd8c377e150fdd3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "于慧敏"
+        ],
+        "directions": [
+          "分析方法开发",
+          "Ba同位素地球化学",
+          "Si同位素地球化学",
+          "Cd同位素地球化学"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "1998.09-2002.07 中国科学技术大学 地球化学 学士（导师：夏群科）",
+          "2002.09-2005.07 中国科学技术大学 地球化学 硕士（导师：夏群科）",
+          "2005.07-2011.12 美国迈阿密大学(Ohio) 地球化学 博士 (导师: Elisabeth Widom)"
+        ],
+        "experience": [
+          "2011.08-2013.12 美国宾州州立大学 金属稳定同位素实验室 实验室主管",
+          "2013.12-2015.12 中国科学技术大学 地空学院 博士后",
+          "2016.01至今 中国科学技术大学 地空学院 特任副研究员"
+        ],
+        "groups": [
+          "金属稳定同位素实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/zhym/20016/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/jxzy/20017/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/skxx/20018/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/jxcg/20019/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/hjxx/20020/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin/zh_CN/zsxx/20021/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t448f14fced7b95ce"
+      ]
+    }
+  ]
+}

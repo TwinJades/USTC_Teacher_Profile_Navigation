@@ -1,0 +1,75 @@
+{
+  "id": "tb9304f02b3bc5548",
+  "name": "伍志鲲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "伍志鲲"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20871"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzhikun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s85567006a68b3ed0",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "3e930a966d35a3de97a207fd3fc9fb6f1ff854ca705436d7d7338027076cd4c0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzhikun/zh_CN",
+        "faculty:20871"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzhikun/zh_CN/index.htm",
+      "id": "sb479a54c3f62119d",
+      "fetched_at": "2026-12-29T16:34:22.465Z",
+      "content_hash": "2fb94b90af60ba67d59bb0c4d4556299630e98be9373ce7a7a7c0d8095fcffbe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "伍志鲲"
+        ],
+        "recruitment": [
+          "登录 伍志鲲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhikun/zh_CN/zdylm/806288/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhikun/zh_CN/zdylm/806289/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhikun/zh_CN/zdylm/806290/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb9304f02b3bc5548"
+      ]
+    }
+  ]
+}

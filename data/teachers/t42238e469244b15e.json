@@ -1,0 +1,127 @@
+{
+  "id": "t42238e469244b15e",
+  "name": "杨利",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "杨利"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8232"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s54d525e69b77a4dc",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "e27d2f5a1de72f71f4d4015a209ea0b9069c845421ddeb863457b95cd0d25201",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangli1/zh_CN",
+        "faculty:8232"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨利"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "微波",
+          "毫米波及光波理论与技术"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杨利 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2015/0721/c2615a19456/page.htm"
+        }
+      ],
+      "id": "s4e8f7f49cbe3f9c7",
+      "fetched_at": "2026-12-29T16:45:56.355Z",
+      "content_hash": "05876c31764546976eb35c68afbbc3528a827bae9893df8914ecd783a190111b",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2015/0721/c2615a19456/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/index.htm",
+      "id": "s67d6a1a0f8f0e6e1",
+      "fetched_at": "2026-12-29T16:37:03.144Z",
+      "content_hash": "f3df85809d462d24e802dbb8df38783d2c33cfa359161c5525712fd74cfd1eb4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨利"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/zhym/232400/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/jxzy/232401/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/skxx/232402/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/jxcg/232403/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/hjxx/232404/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangli1/zh_CN/zsxx/232405/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t42238e469244b15e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "t29ffe34b16fda9e7",
+  "name": "李海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "李海"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22533"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lihai1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc06b8a86595bb010",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "2f58afc59d99687bdd1fa6746bc8022f031d81fb212abd793a492a2606e0704e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lihai1/zh_CN",
+        "faculty:22533"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李海"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22533"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lihai1/zh_CN/index.htm"
+        }
+      ],
+      "id": "scef777cedd038cb3",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "641691e75fedaea8192495b239757d1358fd516d29c73841b156f665503bb257",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lihai1/zh_CN",
+        "faculty:22533"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lihai1/zh_CN/index.htm",
+      "id": "s03ca5169fc5178e5",
+      "fetched_at": "2026-12-29T16:36:30.888Z",
+      "content_hash": "763ea4b4468239f0999a0d3d569517c63459ceef94cf8df7ace75f6dd83a7847",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李海"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "experience": [
+          "2022年12月~至今， 中国科学技术大学 ，生命科学与医学部 ，特任教授",
+          "2017年7月~2022年9月， 瑞士小岛医院 ，肠道科研究中心 ，高级科学家"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t29ffe34b16fda9e7"
+      ]
+    }
+  ]
+}

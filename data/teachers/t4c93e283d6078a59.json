@@ -1,0 +1,133 @@
+{
+  "id": "t4c93e283d6078a59",
+  "name": "张一波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "张一波"
+        ],
+        "units": [
+          "稀土学院（科教融合学院）"
+        ],
+        "ids": [
+          "faculty:21532"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4bac8530dd693faf",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "17720377608c0e9d6601a6c5db160c15c51b88b64bfc4b5f7a2ad5c2e4322ffe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyibo/zh_CN",
+        "faculty:21532"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4966&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：材料科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张一波"
+        ],
+        "units": [
+          "稀土学院（科教融合学院）"
+        ],
+        "ids": [
+          "faculty:21532"
+        ],
+        "disciplines": [
+          "材料科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s625ff943bf2fca41",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "a3cc73279215362e067438df47aa7706266ffb702fa46e21a050bc6761668a9d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyibo/zh_CN",
+        "faculty:21532"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张一波"
+        ],
+        "units": [
+          "稀土学院（科教融合学院）"
+        ],
+        "ids": [
+          "faculty:21532"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyibo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0e2afcd9dbba841a",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "aef1fff3ed5cf5d8e152b5f17a8dcd1c91ba04c630a897531151709b377d5a14",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyibo/zh_CN",
+        "faculty:21532"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyibo/zh_CN/index.htm",
+      "id": "sd4e67fd998205326",
+      "fetched_at": "2026-12-29T16:29:02.062Z",
+      "content_hash": "d2e457869f7474b8a4e9e33bf57ce25733132919cef39969f009c6fed39a54f7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张一波"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [],
+        "titles": [
+          "研究员"
+        ],
+        "groups": [
+          "中国科学院赣江创新研究院-稀土催化团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4c93e283d6078a59"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "t7d66cd3d2feb3c34",
+  "name": "肖益林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "肖益林"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2412"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaoyilin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5040303c8d0ee3bb",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bf74ac83840d2791eac863dd15f46a7675d5e5574df21266e39b9d496d6fadbe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaoyilin/zh_CN",
+        "faculty:2412"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaoyilin/zh_CN/index.htm",
+      "id": "sebec015e888ed279",
+      "fetched_at": "2026-12-29T16:29:02.698Z",
+      "content_hash": "3408e866d8ca6ebcdfd7fb4a5aa89d14d2cfc0c79924feb2418bef2ba020b7e6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "肖益林"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7d66cd3d2feb3c34"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "t468d4a19863485fe",
+  "name": "马啸",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "马啸"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:3923"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4d27c0bd1dd0fe18",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "1b47494bccae41f8c9598afd2d979e876cd5617310ecae29c742f924145f3fd2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/maxiao/zh_CN",
+        "faculty:3923"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "马啸"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "动力系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xiaoma@ustc.edu.cn"
+        ],
+        "offices": [
+          "1422"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "马啸 教师主页",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8dc7ae6f5fb22430",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "85419f932ec5a2254dc863e542e1a8a58fa08c4f00e63b7b7f4a8e1d7183ee39",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/maxiao/zh_CN",
+        "email:xiaoma@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/index.htm",
+      "id": "s04b646f13ac1e575",
+      "fetched_at": "2026-12-29T16:29:00.247Z",
+      "content_hash": "d603b3fce28654773a0fb1d4db226177cd5d6b852bef22b3759cc91707f94eb6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马啸"
+        ],
+        "directions": [
+          "动力系统"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/zhym/94512/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/jxzy/94513/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/skxx/94514/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/jxcg/94515/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/hjxx/94516/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/zsxx/94517/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t468d4a19863485fe"
+      ]
+    }
+  ]
+}

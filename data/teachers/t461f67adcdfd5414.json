@@ -1,0 +1,92 @@
+{
+  "id": "t461f67adcdfd5414",
+  "name": "杨凯超 Kaichao Yang",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "杨凯超 Kaichao Yang",
+          "Kaichao Yang"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29830"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangkaichao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd5439bd859972a73",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "217834d11b89b9264ae6584400c3805fdad8e1f6de6a2654e61436143cc0b036",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangkaichao/zh_CN",
+        "faculty:29830"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangkaichao/zh_CN/index.htm",
+      "id": "s0f7a996d288ba91e",
+      "fetched_at": "2026-12-29T16:28:59.901Z",
+      "content_hash": "0ecaa22d4002d469ebae95b1281a23a14ecefa7060ca27e996afc09924fce35a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨凯超 Kaichao Yang",
+          "Kaichao Yang"
+        ],
+        "directions": [
+          "专注于利用电化学",
+          "膜/界面蒸发与机器学习/人工智能促进低碳污水资源化和关键矿物回收"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "kaichaoy@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科大南校区第一实验楼711"
+        ],
+        "honors": [
+          "入选国家级海外高层次人才引进计划（青年项目）"
+        ],
+        "groups": [
+          "水-能源-资源创新实验室"
+        ],
+        "ids": [
+          "email:kaichaoy@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t461f67adcdfd5414",
+        "email:kaichaoy@ustc.edu.cn"
+      ]
+    }
+  ]
+}

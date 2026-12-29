@@ -1,0 +1,55 @@
+{
+  "id": "t537e93396c0335b2",
+  "name": "刘际",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘际"
+        ],
+        "units": [
+          "电子工程与信息科学系"
+        ],
+        "ids": [
+          "faculty:8508"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuji/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf52c4adac5417252",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "0bb6f129a2cd42b577941c7c7d640335c734d34f87d86d13436e6b09a88fcd26",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuji/zh_CN",
+        "faculty:8508"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuji/zh_CN/index.htm",
+      "id": "sed8ac893e543b989",
+      "fetched_at": "2026-12-29T16:41:33.195Z",
+      "content_hash": "dd527762046bf7d5993bac2ae8e2d10cfd73ec92b711e0b64c6685d91553f6a5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘际"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t537e93396c0335b2"
+      ]
+    }
+  ]
+}

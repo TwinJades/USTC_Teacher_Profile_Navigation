@@ -1,0 +1,55 @@
+{
+  "id": "t70da638d0ecc3653",
+  "name": "刘艺舟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "刘艺舟"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:26656"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyizhou/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c6c20c9d845c39f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d92ee2e3adfd33ed8fdcb2bc7f3942a08b852bd2bf5928ff8b128925483a25c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyizhou/zh_CN",
+        "faculty:26656"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyizhou/zh_CN/index.htm",
+      "id": "s74e03117e3de9e67",
+      "fetched_at": "2026-12-29T16:29:03.095Z",
+      "content_hash": "7932518a0512a72998f302a8750b8571ff6e2323cbfbea23051e1ed85ca04374",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘艺舟"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t70da638d0ecc3653"
+      ]
+    }
+  ]
+}

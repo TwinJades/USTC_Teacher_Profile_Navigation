@@ -1,0 +1,93 @@
+{
+  "id": "t58dd421c16b5315c",
+  "name": "张和平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "张和平"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2358"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s074bd48c0f54cf5b",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e10a4e5af46a08c93dcf790d521223d5480709c6b7c1f0ecc7e7ada5ab76e745",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangheping/zh_CN",
+        "faculty:2358"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/index.htm",
+      "id": "sa1e7c0069e7b38d9",
+      "fetched_at": "2026-12-29T16:29:02.680Z",
+      "content_hash": "52ad6a97daaea5921c660bb93d2758c20e04cd0102418244ddb0bf864052d8ff",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张和平"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/zhym/44432/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/jxzy/44433/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/skxx/44434/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/jxcg/44435/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/hjxx/44436/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangheping/zh_CN/zsxx/44437/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t58dd421c16b5315c"
+      ]
+    }
+  ]
+}

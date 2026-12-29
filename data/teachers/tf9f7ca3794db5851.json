@@ -1,0 +1,126 @@
+{
+  "id": "tf9f7ca3794db5851",
+  "name": "徐筱春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "徐筱春"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7679"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/index.htm"
+        }
+      ],
+      "id": "se72d745068a30656",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "9d1025d64b73ede1e4183a3fef04acf177e566719ed9f5401055ab8040547e86",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxiaochun/zh_CN",
+        "faculty:7679"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐筱春"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "xxc@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐筱春 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602575/page.htm"
+        }
+      ],
+      "id": "s76393710ec765244",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "c9ce8b5761198e1b0b7eb09512d297ac0be15f72f6f7afcd2050c55296c7699c",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602575/page.htm",
+        "email:xxc@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/index.htm",
+      "id": "s64d144e4a8463257",
+      "fetched_at": "2026-12-29T16:37:22.037Z",
+      "content_hash": "3de6379c218f437907f09c214c32e4cf8815ec837d88f649ab64bdde028ae834",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐筱春"
+        ],
+        "honors": [
+          "译著"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/zhym/214704/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/jxzy/214705/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/skxx/214706/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/jxcg/214707/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/hjxx/214708/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/zsxx/214709/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf9f7ca3794db5851"
+      ]
+    }
+  ]
+}

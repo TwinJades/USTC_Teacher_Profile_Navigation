@@ -1,0 +1,129 @@
+{
+  "id": "t4d96934b8f4260af",
+  "name": "项国勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "项国勇"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "中科院级科研机构"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5356"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiangguoyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4ce73ad08b28cfca",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "daa359a472dc672dd0f6ad1ebaa9e93ceced0482241f592244a2b2c068993be7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiangguoyong/zh_CN",
+        "faculty:5356"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "项国勇"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "中科院级科研机构"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5356"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiangguoyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2dcec6494412ec84",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "333712e2c23e40c88401dc2aaefe0748c7928fae82b2c5869f0969c817f1dc45",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiangguoyong/zh_CN",
+        "faculty:5356"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiangguoyong/zh_CN/index.htm",
+      "id": "s08ac8e417076143f",
+      "fetched_at": "2026-12-29T16:29:01.014Z",
+      "content_hash": "3594f53e260ea54ddb4ae7f11509477bf6606fb5302e64a7de04a9378dd92174",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "项国勇"
+        ],
+        "directions": [
+          "量子光学",
+          "量子信息",
+          "量子精密测量",
+          "量子测量基本问题的实验研究"
+        ],
+        "education": [
+          "2000年9月~2005年6月， 中国科学技术大学，光学，博士",
+          "1996年9月~2000年6月， 安徽师范大学，物理教育，学士"
+        ],
+        "experience": [
+          "2005年6月~2007年7月， University of Science & Technology of China，Post-doctor",
+          "2007年11月~2010年7月， Griffith University (Center for Quantum Dynamics)，Research Fellow",
+          "2010年9月~2012年9月， University Science & Technology of China，Associate professor",
+          "2012年10月~2024年2月， University Science & Technology of China，Professor"
+        ],
+        "honors": [
+          "国家优秀青年基金获得者,2012",
+          "国家特支计划领军人才,2021 曾获荣誉",
+          "王宽诚育才奖,2024-07-01",
+          "国家特殊支持计划科技领军人才,2021-11-01",
+          "中国科学院优秀导师奖,2021-08-01",
+          "China. He was a research fellow at Griffith University"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4d96934b8f4260af"
+      ]
+    }
+  ]
+}

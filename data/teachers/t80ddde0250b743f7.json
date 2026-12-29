@@ -1,0 +1,87 @@
+{
+  "id": "t80ddde0250b743f7",
+  "name": "孔祥印",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "孔祥印"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3059"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kongxiangyin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sefdab62126546568",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "bddc7cb8e98e09af2d7af1ffb3af19f6e98029134be3d7170ecd37bc3bfce607",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kongxiangyin/zh_CN",
+        "faculty:3059"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kongxiangyin/zh_CN/index.htm",
+      "id": "s32c985727d69c233",
+      "fetched_at": "2026-12-29T16:29:01.827Z",
+      "content_hash": "ef8d498d625f70083d6de596f0d97ed90c51e6bb48a2b669158bc61df0b6b196",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孔祥印"
+        ],
+        "directions": [
+          "契约理论与激励机制设计；",
+          "库存与供应链管理；",
+          "运营与营销交叉研究；",
+          "行为运营管理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2010-2014，西安交通大学，管理学学士（2+4+X）",
+          "2015-2020，香港城市大学，管理科学博士（联合培养）",
+          "2014-2020，西安交通大学，管理科学与工程博士（长学制）"
+        ],
+        "experience": [
+          "2025.4 -- 至今 中国科学技术大学管理学院 管理科学系 副教授",
+          "2020.4 -- 2025.3 中国科学技术大学管理学院 管理科学系 特任副教授"
+        ],
+        "recruitment": [
+          "拟招收硕士研究生1名，数理基础扎实者优先，请有意向的同学邮件联系，并附上简历与成绩单."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/kongxiangyin/zh_CN/zdylm/998579/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t80ddde0250b743f7"
+      ]
+    }
+  ]
+}

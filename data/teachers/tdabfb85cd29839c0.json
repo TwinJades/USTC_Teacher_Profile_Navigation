@@ -1,0 +1,91 @@
+{
+  "id": "tdabfb85cd29839c0",
+  "name": "周意",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "周意"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:6008"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/index.htm"
+        }
+      ],
+      "id": "saa4e4e1275fb2f1a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "ea045a1e768aaa3836b7bf86c1d7eda5b0a0528c0207c787b77c3d8313594a08",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouyi1/zh_CN",
+        "faculty:6008"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/index.htm",
+      "id": "s476d490e220b9df7",
+      "fetched_at": "2026-12-29T16:38:08.238Z",
+      "content_hash": "75ccb0be6fc63fb1c35f1fd85c979e1c738b7bb40cea463002bb9554f18f7356",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周意"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/zhym/161232/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/jxzy/161233/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/skxx/161234/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/jxcg/161235/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/hjxx/161236/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyi1/zh_CN/zsxx/161237/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdabfb85cd29839c0"
+      ]
+    }
+  ]
+}

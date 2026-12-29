@@ -1,0 +1,75 @@
+{
+  "id": "t372862e2c661f334",
+  "name": "吴正岩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "吴正岩"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20652"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzhengyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc9b3349f2edb79b4",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a27813acaf182e7af6fb2baddb625f2d9ed32498f819955ebe04a680f6aaa0be",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzhengyan/zh_CN",
+        "faculty:20652"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzhengyan/zh_CN/index.htm",
+      "id": "sbe0736f9b62b5446",
+      "fetched_at": "2026-12-29T16:29:03.094Z",
+      "content_hash": "8927cf3b58055fea6a922050fddbcf50579b79a63ddb85d7dc40b3929451e265",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴正岩"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 吴正岩 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhengyan/zh_CN/zdylm/806618/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhengyan/zh_CN/zdylm/806619/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuzhengyan/zh_CN/zdylm/806620/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t372862e2c661f334"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "t72f3a3686e76e075",
+  "name": "潘海斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "潘海斌"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:1313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1c3f568556013923",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "af764b432280ba113bd1432a6b27ad1857e658292b08191ed9720e7b0bdaf158",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panhaibin/zh_CN",
+        "faculty:1313"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/index.htm",
+      "id": "s7da42db6e9774a30",
+      "fetched_at": "2026-12-29T16:40:33.248Z",
+      "content_hash": "2ae67405426633e232d853e074b31e35c32a0a73bfbb0b790012ce07f51984fb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘海斌"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/zhym/10992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/jxzy/10993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/skxx/10994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/jxcg/10995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/hjxx/10996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/panhaibin/zh_CN/zsxx/10997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t72f3a3686e76e075"
+      ]
+    }
+  ]
+}

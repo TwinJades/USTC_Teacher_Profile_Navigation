@@ -1,0 +1,93 @@
+{
+  "id": "t9c8274e8796a453f",
+  "name": "汪铭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "汪铭"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5907"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa3c0ccbb3601e0dc",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "046540e9c3986816b6dd76fea9a776d2c8488e80d60539f991e42aff103b8679",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangming/zh_CN",
+        "faculty:5907"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/index.htm",
+      "id": "s2e554f0cdcd6a59d",
+      "fetched_at": "2026-12-29T16:38:32.514Z",
+      "content_hash": "b58a2edfea1b5a695f09a995ab86a87f4fb4268dfff1f8654fd90b42a1bd643f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪铭"
+        ],
+        "directions": [
+          "纳米材料、铅、铝等对海马突触可塑性的影响及其机制的研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/zhym/158000/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/jxzy/158001/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/skxx/158002/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/jxcg/158003/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/hjxx/158004/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangming/zh_CN/zsxx/158005/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9c8274e8796a453f"
+      ]
+    }
+  ]
+}

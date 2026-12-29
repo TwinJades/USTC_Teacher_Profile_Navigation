@@ -1,0 +1,125 @@
+{
+  "id": "t4fed24f96274ad77",
+  "name": "黄颖青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "黄颖青"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9126"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yqhuang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7afdb6001b5938c4",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b7d57ca59390f754a66699dd3bae1d910839e55be43e2691fdde7e8d88c886f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yqhuang/zh_CN",
+        "faculty:9126"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list2.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄颖青"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄颖青 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/0828/c4588a42246/page.htm"
+        }
+      ],
+      "id": "s888f86cc421b6837",
+      "fetched_at": "2026-12-29T16:45:55.278Z",
+      "content_hash": "934b45dc23ff2c6b4d5ae05637a081f23cba2c1c3d113e6c5e1cfd3ff0f29c73",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/0828/c4588a42246/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yqhuang/zh_CN/index.htm",
+      "id": "sb3a05c5b0ab67c97",
+      "fetched_at": "2026-12-29T16:29:01.103Z",
+      "content_hash": "4e91ad0d2cce5f02cb123b0e4f046cc43ce6d83c38ea9e47dfa8d44d176615e3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄颖青"
+        ],
+        "recruitment": [
+          "登录 黄颖青 副教授 电子邮箱： 学位：博士"
+        ],
+        "ids": [
+          "orcid:0000-0002-2373-7684"
+        ],
+        "birth_year": 1969
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yqhuang/zh_CN/zdylm/1029796/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yqhuang/zh_CN/zdylm/1029797/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yqhuang/zh_CN/zdylm/1029798/list/index.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "ORCID",
+          "url": "https://orcid.org/0000-0002-2373-7684"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://astam.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4fed24f96274ad77"
+      ]
+    }
+  ]
+}

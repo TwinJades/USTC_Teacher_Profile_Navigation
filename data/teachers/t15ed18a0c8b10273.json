@@ -1,0 +1,245 @@
+{
+  "id": "t15ed18a0c8b10273",
+  "name": "孙达",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25905"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunda/zh_CN/index.htm"
+        }
+      ],
+      "id": "se890b60e07461f0c",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "7f60fe03144e51ecc0dbb96ef444a22b8343d86e58b45d9f3bb52b5e037d2433",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunda/zh_CN",
+        "faculty:25905"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081203 计算机应用技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜计算机科学与技术学院｜0812计算机科学与技术｜081203 计算机应用技术"
+        ],
+        "ids": [
+          "dslx:6571196"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（孙达）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6571196"
+        }
+      ],
+      "id": "sa758ecc8d0d6bdc6",
+      "fetched_at": "2026-12-29T16:10:56.923Z",
+      "content_hash": "bf1cb6793c7ce4680141d39f996a8cce79bbb40cf997d0b383c085deeec9013a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571196"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "disciplines": [
+          "081200 计算机科学与技术"
+        ],
+        "directions": [
+          "1、机器人系统学习，感知，和控制",
+          "2、人机交互"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜215 计算机科学与技术学院｜081200 计算机科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6571196"
+        ]
+      },
+      "id": "seb15ab3545f4400b",
+      "fetched_at": "2026-12-29T16:10:56.969Z",
+      "content_hash": "3f0cb38604d23fa872b623594f0b15aa78a03c9870dcbc1b4d35b79777bbaedf",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571196"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "机器人系统的学习与感知",
+          "自动化控制",
+          "智能算法及应用"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "emails": [
+          "dasun@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "孙达 个人页面",
+          "url": "https://cs.ustc.edu.cn/2022/0418/c23236a640205/page.htm"
+        }
+      ],
+      "id": "s8965d615ed3f57d5",
+      "fetched_at": "2026-12-29T16:45:55.210Z",
+      "content_hash": "6b2f29fdd7797e60dbf010bf1d0895dd81d67c6d1852e7febe4a9aa03e7aad88",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2022/0418/c23236a640205/page.htm",
+        "email:dasun@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunda/zh_CN/index.htm",
+      "id": "sbd6c25de8fa239b5",
+      "fetched_at": "2026-12-29T16:36:20.683Z",
+      "content_hash": "28af649b4944eb4fb50983ec102ae0fef99bd3f4d45cdfc6de317ffed7edd932",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "directions": [
+          "机器人与智能系统",
+          "并以第一或通讯作者身份发表多篇论文在领域权威期刊上",
+          "如IEEE TRO、IEEE TPAMI、IEEE TFS、Automatica"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "高新校区一号楼A518B"
+        ],
+        "education": [
+          "于2012年和2016年在澳大利亚伍伦贡大学获得学士和博士学位"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t15ed18a0c8b10273"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2022/0418/c23236a640205/page.htm",
+      "title": "孙达 · 学院主页",
+      "id": "sb1536475e2ee05b5",
+      "fetched_at": "2026-12-29T17:13:26.106Z",
+      "content_hash": "58bd296d7edbdce76e4ba76a6cccd2931819b983181602a7df538cce7e3b75bb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙达"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "机器人系统的学习与感知",
+          "自动化控制",
+          "智能算法及应用等"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "dasun@ustc.edu.cn"
+        ],
+        "education": [
+          "于2012年和2016年在澳大利亚伍伦贡大学获得学士和博士学位"
+        ],
+        "honors": [
+          "获奖情况：2016年获国家留学管理委员会优秀自费留学生奖学金"
+        ],
+        "recruitment": [
+          "招生信息：欢迎对机器人相关方向感兴趣的同学与我联系。"
+        ],
+        "ids": [
+          "email:dasun@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t15ed18a0c8b10273",
+        "email:dasun@ustc.edu.cn"
+      ]
+    }
+  ]
+}

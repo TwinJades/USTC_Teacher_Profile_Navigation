@@ -1,0 +1,129 @@
+{
+  "id": "t27ac1e9af65df917",
+  "name": "方刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "方刚"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9137"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s43fd41756d97a025",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "4746e48efc840301f2fd79c7afc146b10dffbda950be036790f4181980ab44a2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanggang/zh_CN",
+        "faculty:9137"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "方刚"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ],
+        "roles": [
+          "主任"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "方刚 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511045/page.htm"
+        }
+      ],
+      "id": "s7173ba4605db93eb",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "556c6fb003d6d2f79a6567d8a083d9b15a69bd380d434eeca5e2eff035856224",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511045/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/index.htm",
+      "id": "se56e8746a6dcfc59",
+      "fetched_at": "2026-12-29T16:36:48.299Z",
+      "content_hash": "419a6b213a2353d29e856f14913ca93f18c6faa171bd6994575c9529f8640a86",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方刚"
+        ],
+        "directions": [
+          "新闻传播理论以及相关实务",
+          "电影理论以及作家电影、类型电影研究",
+          "语言学、符号学、政治学与新闻传播的相关性研究",
+          "西方哲学特别是存在主义、精神分析学说与传播和电影的关系研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/zhym/261360/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/jxzy/261361/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/skxx/261362/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/jxcg/261363/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/hjxx/261364/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fanggang/zh_CN/zsxx/261365/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t27ac1e9af65df917"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "t7fde2eea8ddf2ca5",
+  "name": "刘强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘强"
+        ],
+        "units": [
+          "发展和改革办公室、发展与规划处（合署办公）"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8104"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuqiang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbd0f4803cbabd5cf",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "f325dd6c1b8e0a98a3e42660a5829439bd180c9a69f3c725793299a27ba877de",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuqiang1/zh_CN",
+        "faculty:8104"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuqiang1/zh_CN/index.htm",
+      "id": "s6706b8b89e25d9e9",
+      "fetched_at": "2026-12-29T16:36:30.539Z",
+      "content_hash": "6eaaac48256e0a594fdc9580c49ccf4e429f8237263875d1652743b7ad9cb703",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘强"
+        ],
+        "directions": [
+          "学习记忆的分子神经生物学机制，阿尔茨海默病的发病机理以及动物模型的研究；",
+          "中枢神经系统的能量代谢调控与神经退行性疾病以及衰老的关系；",
+          "中枢神经系统脂代谢调控与肥胖糖尿病的关系；",
+          "脂代谢在神经退行性疾病以及衰老中的分子细胞机制；",
+          "包括学习记忆",
+          "能量代谢等过程。 曾获荣誉",
+          "国家创新人才计划,2012-08-23",
+          "国家优秀青年科学基金,2014-08-20",
+          "国家杰出青年科学基金,2021-08-25"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2005年9月~2010年12月， 华盛顿大学医学院 ，神经科学 ，研究生(博士后) ，博士",
+          "2000年9月~2005年6月， 中国科学院生物物理研究所 ，生物物理 ，研究生(博士)毕业 ，博士"
+        ],
+        "experience": [
+          "2012年12月~至今， 中国科学技术大学 ，生命科学与医学部 ，教授"
+        ],
+        "honors": [
+          "国家杰出青年科学基金获得者（2021）",
+          "国家创新人才计划（2012）",
+          "国家优秀青年科学基金获得者（2014）"
+        ],
+        "groups": [
+          "中科院脑功能与脑疾病重点实验室",
+          "衰老生物医学安徽省重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7fde2eea8ddf2ca5"
+      ]
+    }
+  ]
+}

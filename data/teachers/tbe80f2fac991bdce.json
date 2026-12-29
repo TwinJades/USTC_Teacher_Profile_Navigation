@@ -1,0 +1,78 @@
+{
+  "id": "tbe80f2fac991bdce",
+  "name": "张忠义",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张忠义"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9652"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangzhongyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5308d91811c9c30e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "30ecf34584f32714174b834e4562e8a38fde0193c0d6fe4135bbdc22788cac05",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangzhongyi/zh_CN",
+        "faculty:9652"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangzhongyi/zh_CN/index.htm",
+      "id": "sd6b34b59ea0df3b9",
+      "fetched_at": "2026-12-29T16:34:26.470Z",
+      "content_hash": "e17c4eb72d3645e1f49bae66c8dc868947e2d78020b3fdc417171c0ea5b60996",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张忠义"
+        ],
+        "recruitment": [
+          "登录 张忠义 特任副研究员 电子邮箱： 学位：博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhongyi/zh_CN/zdylm/943619/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhongyi/zh_CN/zdylm/943620/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhongyi/zh_CN/zdylm/943621/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbe80f2fac991bdce"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "t3739eabd3aad748c",
+  "name": "李春杰",
+  "sources": [
+    {
+      "url": "https://sse.ustc.edu.cn/ynjs/list.htm",
+      "kind": "college",
+      "title": "软件学院 · 院内教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李春杰"
+        ],
+        "units": [
+          "软件学院",
+          "信息与智能学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李春杰 个人页面",
+          "url": "https://sse.ustc.edu.cn/2019/1122/c14655a405729/page.htm"
+        }
+      ],
+      "id": "sae1fc6c2b32b81a4",
+      "fetched_at": "2026-12-29T16:45:55.925Z",
+      "content_hash": "81fc400256853dbc412d99f9d7a5e446ef1bbb11b2f8bfe7cba146556363ec6d",
+      "collector": "colleges",
+      "anchors": [
+        "sse.ustc.edu.cn/2019/1122/c14655a405729/page.htm"
+      ]
+    }
+  ]
+}

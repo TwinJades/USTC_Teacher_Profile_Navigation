@@ -1,0 +1,136 @@
+{
+  "id": "t5a0332a7510bb45a",
+  "name": "刘安雯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘安雯"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:5299"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0582618adcf27bb6",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "303f8b0f182915811e0b4df2cacf554552586a05557bcdd41e8f6adb060c1dd3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuanwen/zh_CN",
+        "faculty:5299"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘安雯"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "awliu@ustc.edu.cn"
+        ],
+        "phones": [
+          "63607632"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘安雯 个人页面",
+          "url": "http://dcp.ustc.edu.cn/2013/1210/c4449a39463/page.htm"
+        }
+      ],
+      "id": "s44221c83a1865d9b",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "6233dbf4bd502dba2c6d0c097c466251330fa2d44baebfd7e6ad9359e0884241",
+      "collector": "colleges",
+      "anchors": [
+        "dcp.ustc.edu.cn/2013/1210/c4449a39463/page.htm",
+        "email:awliu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/index.htm",
+      "id": "sb3f0cb48f5c869b5",
+      "fetched_at": "2026-12-29T16:41:43.795Z",
+      "content_hash": "8223e89e9bc208bb5ab3373c4e48b914265d68a09f39a49c4f55f3ad2fe4ccba",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘安雯"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "groups": [
+          "合肥微尺度物质与科学国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/zhym/138544/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/jxzy/138545/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/skxx/138546/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/jxcg/138547/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/hjxx/138548/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuanwen/zh_CN/zsxx/138549/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5a0332a7510bb45a"
+      ]
+    }
+  ]
+}

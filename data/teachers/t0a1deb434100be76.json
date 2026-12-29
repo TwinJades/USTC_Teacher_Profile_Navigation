@@ -1,0 +1,94 @@
+{
+  "id": "t0a1deb434100be76",
+  "name": "彭冉冉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "彭冉冉"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1414"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pengranran/zh_CN/index.htm"
+        }
+      ],
+      "id": "s41ffed8316d53316",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "3100b3e86e3f0c50d645f2e5d70caf467ea54e791828cf647b2a99967df90399",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pengranran/zh_CN",
+        "faculty:1414"
+      ]
+    },
+    {
+      "url": "https://mse.ustc.edu.cn/3331/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "彭冉冉"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "材料科学与工程系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "彭冉冉 个人页面",
+          "url": "https://mse.ustc.edu.cn/2011/0422/c3331a29053/page.htm"
+        }
+      ],
+      "id": "s90b04405f1169716",
+      "fetched_at": "2026-12-29T16:45:53.628Z",
+      "content_hash": "9978d0a26dec7fef11212a68f7b596e47f7d2b4f4181bda7cdd633941da5499d",
+      "collector": "colleges",
+      "anchors": [
+        "mse.ustc.edu.cn/2011/0422/c3331a29053/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pengranran/zh_CN/index.htm",
+      "id": "se3e9d2213b1f7538",
+      "fetched_at": "2026-12-29T16:34:56.421Z",
+      "content_hash": "c99d8b7435ddb05bbebfa56a71b31abab7b2f1c02d9b08f03a81468a3cd01c43",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "彭冉冉"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t0a1deb434100be76"
+      ]
+    }
+  ]
+}

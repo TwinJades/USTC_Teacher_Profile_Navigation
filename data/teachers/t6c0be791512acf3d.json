@@ -1,0 +1,115 @@
+{
+  "id": "t6c0be791512acf3d",
+  "name": "戴志阳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "戴志阳"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6690"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30ea72f36b8ff072",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "dc1f7bdbaff42f73a94259fed3e499546dbcc6546d73f9b240af1fdbce07b5d3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/daizhiyang/zh_CN",
+        "faculty:6690"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/index.htm",
+      "id": "s9c829e812bd700c5",
+      "fetched_at": "2026-12-29T16:43:17.712Z",
+      "content_hash": "839b638be71344b15fb409a866fd79e209de632277167752226164e8b6fda4ee",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "戴志阳"
+        ],
+        "directions": [
+          "主要从事地震波传播",
+          "地球内部结构及地震形变"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "1995.09-1999.06, 吉林大学，应用地球物理系，学士",
+          "1999.09-2002.06, 吉林大学，地球探测与信息技术学院，硕士",
+          "2003.09-2008.06, 中国科学技术大学，地球和空间科学学院, 博士"
+        ],
+        "experience": [
+          "2002.07-2004.06, 中国科学技术大学，地球和空间科学学院，助教",
+          "2004.06-2014.06, 中国科学技术大学，地球和空间科学学院，讲师",
+          "2010.09-2011.09, 美国纽约州立大学石溪分校，地球科学系，访问学者",
+          "2014.06-至今， 中国科学技术大学，地球和空间科学学院，副教授",
+          "2015.02-2016.02， 美国南卫理公会大学，地球科学系，访问学者"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/zhym/183056/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/jxzy/183057/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/skxx/183058/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/jxcg/183059/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/hjxx/183060/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/zsxx/183061/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6c0be791512acf3d"
+      ]
+    }
+  ]
+}

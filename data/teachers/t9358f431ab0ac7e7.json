@@ -1,0 +1,122 @@
+{
+  "id": "t9358f431ab0ac7e7",
+  "name": "崔洪斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "崔洪斌",
+          "Hongbin Cui"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22221"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuihongbin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbab4a4e6db4f93f2",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "a2969884eb8f3eb5f8a9124505b1c15d860c4431558331017a3e871ab35bfbd6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuihongbin1/zh_CN",
+        "faculty:22221"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "崔洪斌"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "cuihongbin@ustc.edu.cn"
+        ],
+        "offices": [
+          "1304"
+        ]
+      },
+      "id": "s78bb935f9e800008",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "259d7a5e87f6eb0a81fa36ab7e0c2f49ab7d18298fa59fb4a1d9e6c9472de4a1",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:崔洪斌:cuihongbin@ustc.edu.cn",
+        "email:cuihongbin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuihongbin1/zh_CN/index.htm",
+      "id": "sbed42c367f741e16",
+      "fetched_at": "2026-12-29T16:42:34.645Z",
+      "content_hash": "4f44864e9177de3b3331cce015f4787e53304791c5b1114622759b0ff997b0ee",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔洪斌"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "中国科学院大学 博士",
+          "中国科学院大学 硕士",
+          "山东大学 学士"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/cuihongbin1/zh_CN/zdylm/997198/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cuihongbin1/zh_CN/zdylm/997199/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cuihongbin1/zh_CN/zdylm/997200/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9358f431ab0ac7e7"
+      ]
+    }
+  ]
+}

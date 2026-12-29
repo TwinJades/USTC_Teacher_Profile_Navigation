@@ -1,0 +1,57 @@
+{
+  "id": "t02c1a3c01b461c07",
+  "name": "乔乔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "乔乔"
+        ],
+        "units": [
+          "语言科学交叉研究中心",
+          "人文与社会科学学院"
+        ],
+        "ids": [
+          "faculty:4692"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiaoqiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc5d9a6c9624dd573",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "29a896e80003b56ce143d0f2592bc679a97d4e4ce0488bd90b5f8ca65d1c2b23",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiaoqiao/zh_CN",
+        "faculty:4692"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiaoqiao/zh_CN/index.htm",
+      "id": "s2d4ce0d44a78b53b",
+      "fetched_at": "2026-12-29T16:29:02.615Z",
+      "content_hash": "72a80aa79580627ef3f5da99bed0c6650463bd48c7927f4d5d0e06af72aaf590",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "乔乔"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t02c1a3c01b461c07"
+      ]
+    }
+  ]
+}

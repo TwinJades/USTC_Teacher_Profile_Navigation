@@ -1,0 +1,62 @@
+{
+  "id": "tedc43b3db5252425",
+  "name": "张欢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "张欢"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1690"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sca8863b40e47a1a4",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "cba6f1d1a6361d93ab5b83227442c0635f1d157972fc515b6ad213efdb682770",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghuan/zh_CN",
+        "faculty:1690"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghuan/zh_CN/index.htm",
+      "id": "sc88a84114243b723",
+      "fetched_at": "2026-12-29T16:29:02.786Z",
+      "content_hash": "4b1ec9d7d92bafd75d466923a0f41c64e1eaf5db4f8b3e614a8fb8a8313c350b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张欢"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tedc43b3db5252425"
+      ]
+    }
+  ]
+}

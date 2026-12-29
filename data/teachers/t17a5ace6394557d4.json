@@ -1,0 +1,61 @@
+{
+  "id": "t17a5ace6394557d4",
+  "name": "何淳宽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "何淳宽"
+        ],
+        "units": [
+          "党政办公室、机关党委、网络安全和信息化办公室（合署办公）"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5593"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hechunkuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s72d2cf2e6878298d",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "a50cbe470bfc758f12d6cd7463c060733d6fe6be1c68d2a1feb385598ce665c6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hechunkuan/zh_CN",
+        "faculty:5593"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hechunkuan/zh_CN/index.htm",
+      "id": "s72a8f29679197c24",
+      "fetched_at": "2026-12-29T16:29:02.413Z",
+      "content_hash": "fe2ed03998da83173c1fcd7378cd5b226edee4c6964928dedec0b42722ba8ef7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何淳宽"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t17a5ace6394557d4"
+      ]
+    }
+  ]
+}

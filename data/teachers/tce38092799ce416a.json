@@ -1,0 +1,144 @@
+{
+  "id": "tce38092799ce416a",
+  "name": "薛明萱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "薛明萱"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3928"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s90daf552f053f23f",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "550e24f288d2cafb72ec8062e7cda203a42b8260d215a7b0db9231d95d4e5e4d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuemingxuan/zh_CN",
+        "faculty:3928"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "薛明萱"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3928"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s294de1f96a4048e5",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "f2084fd124bc2092bafe59cd8c0c0c43c1a92d17808c9b26402ccdffe8d32c3d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuemingxuan/zh_CN",
+        "faculty:3928"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/index.htm",
+      "id": "sf9de316d924f68ef",
+      "fetched_at": "2026-12-29T16:29:01.946Z",
+      "content_hash": "dd5472b118c10c5ffb692289e27b8f0819c170f4e8f74d103f53f2cc688bfcff",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "薛明萱"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "无中微子双贝塔衰变实验",
+          "新型荧光-热量两维读出低温晶体量热器",
+          "高灵敏半导体温度传感器NTD-Ge"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2014.9 -- 2019.10 中国科学技术大学 粒子物理与原子核物理 博士",
+          "2010.9 -- 2014.6 兰州大学 辐射防护与环境工程 学士"
+        ],
+        "experience": [
+          "2026.3 -- 至今 中国科学技术大学 物理学院 副教授",
+          "2022.4 -- 2026.3 中国科学技术大学 物理学院 特任副研究员",
+          "2019.10 -- 2022.3 中国科学技术大学 物理学院 博士后"
+        ],
+        "honors": [
+          "获中国科学院粒子物理前沿卓越创新中心“赵忠尧博士后”、中国科学技术大学“墨子杰出青年特资津贴一等”"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 薛明萱 副教授 电子邮箱： 学位：博士 学科：物理学 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "groups": [
+          "参加意大利格兰萨索地下实验室",
+          "中国锦屏地下实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/zdylm/1031621/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/zdylm/1031622/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuemingxuan/zh_CN/zdylm/1031623/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tce38092799ce416a"
+      ]
+    }
+  ]
+}

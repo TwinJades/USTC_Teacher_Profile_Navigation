@@ -1,0 +1,89 @@
+{
+  "id": "tc819d2874f197f73",
+  "name": "刘静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "刘静"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:28534"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujing12345678910/zh_CN/index.htm"
+        }
+      ],
+      "id": "s54cb1162883722df",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "8527b06a994726f74965db52413a2cdda380b841cb0019b9a2d2844abd5277ad",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujing12345678910/zh_CN",
+        "faculty:28534"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liujing12345678910/zh_CN/index.htm",
+      "id": "sac2d61005b8d6436",
+      "fetched_at": "2026-12-29T16:29:01.592Z",
+      "content_hash": "cc5bfe984ebdc25608bb8921f491c2404d98fcb001eb2290f5a9cf1101b40f04",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘静"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liujing12345678910/zh_CN/zdylm/1023776/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liujing12345678910/zh_CN/zdylm/1023777/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liujing12345678910/zh_CN/zdylm/1023778/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc819d2874f197f73"
+      ]
+    }
+  ]
+}

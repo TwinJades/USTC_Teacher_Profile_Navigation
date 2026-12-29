@@ -1,0 +1,77 @@
+{
+  "id": "t950f5bbfa9df26bc",
+  "name": "郭闯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "郭闯"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7274"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guochuang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfb4d6fe2fcac0bb7",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "f5cca1a162da7b6161cfdbcfb8bb934ceced742b2753f437c48de03120332c88",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guochuang/zh_CN",
+        "faculty:7274"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guochuang/zh_CN/index.htm",
+      "id": "sd237f5505802fee4",
+      "fetched_at": "2026-12-29T16:29:02.083Z",
+      "content_hash": "975f6054cbc1ea431f8cbc9248306845bd1a7616778dd327056417509c547cf8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭闯"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "gchuang@ustc.edu.cn"
+        ],
+        "education": [
+          "2009.9 - 2016.6 中国科学技术大学 细胞生物学 博士学位 博士研究生毕业",
+          "2005.9 - 2009.6 中国科学技术大学 生物科学 学士学位 本科(学士)"
+        ],
+        "experience": [
+          "2023.4 - 至今 中国科学技术大学 生命科学与医学部 副教授",
+          "2019.2 - 2023.3 中国科学技术大学 生命科学与医学部 副研究员",
+          "2016.10 - 2019.1 中国科学技术大学 生命科学与医学部 博士后"
+        ],
+        "ids": [
+          "email:gchuang@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t950f5bbfa9df26bc",
+        "email:gchuang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

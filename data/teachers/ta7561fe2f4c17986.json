@@ -1,0 +1,90 @@
+{
+  "id": "ta7561fe2f4c17986",
+  "name": "邢伟义",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "邢伟义"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9111"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s11e7b13ea6142683",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "82e8a98f66bba7c815a18b263c46f9c4b39ff794f13d5cef9231c7dca02d5a45",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xingweiyi/zh_CN",
+        "faculty:9111"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/index.htm",
+      "id": "sbc52ba2d6009fac5",
+      "fetched_at": "2026-12-29T16:36:43.733Z",
+      "content_hash": "bce8768c5a7cdda1d2cced7e8d330235970b5b6016fc260186f1c3c06cfb05a4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邢伟义"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/zhym/260528/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/jxzy/260529/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/skxx/260530/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/jxcg/260531/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/hjxx/260532/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xingweiyi/zh_CN/zsxx/260533/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta7561fe2f4c17986"
+      ]
+    }
+  ]
+}

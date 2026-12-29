@@ -1,0 +1,101 @@
+{
+  "id": "ta9fa31f42582872f",
+  "name": "陈福坤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "陈福坤"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3260"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenfukun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa13a1158dc45497b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d1cf63badcf4a2efe9f42da1b39bbee826a76ba14c365f93bca5e12fdefd1ec2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenfukun/zh_CN",
+        "faculty:3260"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenfukun/zh_CN/index.htm",
+      "id": "s5e025269a71f5845",
+      "fetched_at": "2026-12-29T16:29:02.029Z",
+      "content_hash": "aa769e331a584f021123566b65d704c6c121241920083bd90aa4d180aa4a18e0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈福坤"
+        ],
+        "directions": [
+          "同位素地球化学",
+          "同位素地质年代学",
+          "造山带地壳演化"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1987年毕业于中国科技大学地球与空间科学系，获理学学士学位",
+          "1990年毕业于中国科学院地质研究所，获理学硕士学位",
+          "2000年毕业于德国图宾根大学，获地质学博士学位"
+        ],
+        "experience": [
+          "1990-1996年任职于中国科学院地质研究所助理研究员",
+          "1998-2002年任职于德国图宾根大学研究助理和博士后工作",
+          "2002-2004年任职于中国科学院地质与地球物理研究所副研究员",
+          "2005-2008年任职于中国科学院地质与地球物理研究所研究员",
+          "2008年9月至今任职于中国科学技术大学教授"
+        ],
+        "honors": [
+          "2005年获得国家杰出青年科学基金资助 (岩石学)"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 陈福坤 教授 电子邮箱： 联系方式：0551-63603723 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenfukun/zh_CN/zdylm/987404/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenfukun/zh_CN/zdylm/987405/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenfukun/zh_CN/zdylm/987406/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta9fa31f42582872f"
+      ]
+    }
+  ]
+}

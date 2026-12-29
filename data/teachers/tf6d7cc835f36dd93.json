@@ -1,0 +1,158 @@
+{
+  "id": "tf6d7cc835f36dd93",
+  "name": "王洪波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王洪波"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7406"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~whbyn"
+        }
+      ],
+      "id": "sedbcbdb94f02d02f",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "1a770ebc262ac535b4e2416b2210ddf273d10b369a16c460e88fdbcd3f4f119c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:7406"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王洪波"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080401 精密仪器及机械",
+          "080402 测试计量技术及仪器"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0804仪器科学与技术｜080401 精密仪器及机械",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0804仪器科学与技术｜080402 测试计量技术及仪器"
+        ],
+        "ids": [
+          "dslx:6566487"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王洪波）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566487"
+        }
+      ],
+      "id": "sa514717e6cfb223f",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "14cd694d14083f5065f09b19de94933510eb2b0924e76b0c5adb082cff3719c8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566487"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王洪波"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080400 仪器科学与技术"
+        ],
+        "directions": [
+          "1、医疗健康柔性传感器",
+          "2、机器人多维力与触觉传感器"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080400 仪器科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6566487"
+        ]
+      },
+      "id": "sfd976e193c534999",
+      "fetched_at": "2026-12-29T16:10:56.972Z",
+      "content_hash": "361ffdfd30395013d1ed130973ef19557c5caf0a0b74a73379791cfbd1bdf288",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566487"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王洪波"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "新型传感器与致动器",
+          "柔性力与触觉传感器",
+          "智能软体机器人"
+        ],
+        "titles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王洪波 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2021/0514/c19780a506023/page.htm"
+        }
+      ],
+      "id": "sbb248e9d8c79bfe8",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "e11143538f16186d9f636897a3f49a7fd4e88626934babba651f4a246c5feced",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2021/0514/c19780a506023/page.htm"
+      ]
+    }
+  ]
+}

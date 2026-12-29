@@ -1,0 +1,91 @@
+{
+  "id": "tf6dfb32c5143cab9",
+  "name": "胡东栋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "胡东栋"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:3110"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s70c4b42c55e9d90d",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "e45c6ab17e42f987d02c7ec51d47f0f588da754132156757b8bbaa0daa32281f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hudongdong/zh_CN",
+        "faculty:3110"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/index.htm",
+      "id": "sa5acfa9cb8153f06",
+      "fetched_at": "2026-12-29T16:41:09.174Z",
+      "content_hash": "a5cf9072c998fcf4c51e582a07b5e19a39fc75591819b70161af520f50b175a3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡东栋"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/zhym/68496/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/jxzy/68497/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/skxx/68498/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/jxcg/68499/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/hjxx/68500/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hudongdong/zh_CN/zsxx/68501/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf6dfb32c5143cab9"
+      ]
+    }
+  ]
+}

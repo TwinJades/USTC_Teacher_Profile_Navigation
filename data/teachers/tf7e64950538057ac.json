@@ -1,0 +1,148 @@
+{
+  "id": "tf7e64950538057ac",
+  "name": "赵创奇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "赵创奇"
+        ],
+        "units": [
+          "仿生界面材料科学全国",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22581"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s23a2cc526d84a4d6",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "8224dcbd14179f57b5a268cbe92842c462fdf93ea3b581585b5663ca75f0a614",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaochuangqi/zh_CN",
+        "faculty:22581"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵创奇"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "应用化学",
+          "仿生材料"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "emails": [
+          "zhaochuangqi@ustc.edu.cn"
+        ]
+      },
+      "id": "s4beaafe8c8128502",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "61f17c13317d96182a4042ae5f93d759891d0301c34248c2fe268dcc449bd4b7",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:赵创奇:zhaochuangqi@ustc.edu.cn",
+        "email:zhaochuangqi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/index.htm",
+      "id": "s4ca8db265d0f8e5c",
+      "fetched_at": "2026-12-29T16:42:34.411Z",
+      "content_hash": "5b4d3586c4f124509e1f64d885d0ff89d99d74c570fd364816c10cf6fc7b5f0f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵创奇"
+        ],
+        "directions": [
+          "仿生高强韧纳米复合材料"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2012年于长春工业大学获学士学位",
+          "2015年于北京航空航天大学获硕士学位",
+          "2019年于北京航空航天大学获博士学位",
+          "2020年入选博士后创新人才支持计划"
+        ],
+        "experience": [
+          "2020年入选博士后创新人才支持计划。",
+          "2022年加入中国科学技术大学化学与材料科学学院/苏州高等研究院。"
+        ],
+        "honors": [
+          "入选中国科学院百人计划青年项目（择优）",
+          "2020年入选博士后创新人才支持计划"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/zhym/684017/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/jxzy/684018/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/skxx/684019/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/jxcg/684020/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/hjxx/684021/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaochuangqi/zh_CN/zsxx/684022/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf7e64950538057ac"
+      ]
+    }
+  ]
+}

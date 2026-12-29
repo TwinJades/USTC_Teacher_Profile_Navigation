@@ -1,0 +1,75 @@
+{
+  "id": "tdc7e1ecfd33aee64",
+  "name": "胡磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "胡磊"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:12896"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hulei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd45169110a9f230a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c50e1465cebf41263617f616a0bec5ce834e99c7b63a80214d867c289d30493d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hulei/zh_CN",
+        "faculty:12896"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hulei/zh_CN/index.htm",
+      "id": "s84d12aa3e2bdd262",
+      "fetched_at": "2026-12-29T16:35:41.495Z",
+      "content_hash": "3bfcdd9ccc93c0f8e7dba39f308023cfd5302392258527cfa7058021a4cb5743",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡磊"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 胡磊 电子邮箱： 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hulei/zh_CN/zdylm/853331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hulei/zh_CN/zdylm/853332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hulei/zh_CN/zdylm/853333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdc7e1ecfd33aee64"
+      ]
+    }
+  ]
+}

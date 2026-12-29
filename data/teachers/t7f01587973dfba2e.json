@@ -1,0 +1,95 @@
+{
+  "id": "t7f01587973dfba2e",
+  "name": "彭莉君",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "彭莉君"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4723"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/penglijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1b898ed9e98c27a4",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "5f5fe949cbfdf829044673984fddd7aa7643a8609f7c94da42f14c6aa6fd635f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/penglijun/zh_CN",
+        "faculty:4723"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "彭莉君"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "彭莉君 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597052/page.htm"
+        }
+      ],
+      "id": "s9abe13c6bd5239d7",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "e7c0bf9f924381608d29a5499198a248b3835ab329e12f007cb3af19eba1b03c",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597052/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/penglijun/zh_CN/index.htm",
+      "id": "s0c69d77bbf49d1fd",
+      "fetched_at": "2026-12-29T16:38:43.818Z",
+      "content_hash": "5ed83a300b4b29848a1474fd850c6e1c26b6f6f2ebb46d8e007c2832241b809f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "彭莉君"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7f01587973dfba2e"
+      ]
+    }
+  ]
+}

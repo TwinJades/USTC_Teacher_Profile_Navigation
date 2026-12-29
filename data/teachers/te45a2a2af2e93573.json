@@ -1,0 +1,103 @@
+{
+  "id": "te45a2a2af2e93573",
+  "name": "秦进",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "秦进"
+        ],
+        "units": [
+          "研究生院（校学位委员办公室）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4784"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4f0f94c4318fd33b",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a9ff89be7d2827e54f80a5646564be2ebec017a7a942230c05528296442d45b3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinjin/zh_CN",
+        "faculty:4784"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/index.htm",
+      "id": "sf534f9d894729e42",
+      "fetched_at": "2026-12-29T16:29:02.613Z",
+      "content_hash": "a36d6a25b80d3800b3dcbf648c2ba91b0c91bb976ff4d2fe57d8e83db1df04bf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦进"
+        ],
+        "directions": [
+          "互联网金融行为研究",
+          "服务补救",
+          "互联网环境下的口碑行为和传播"
+        ],
+        "titles": [
+          "副教授",
+          "研究员"
+        ],
+        "recruitment": [
+          "副教授，中国科学技术大学学士、硕士，美国马里兰大学可靠性工程博士、博士后，美国国家标准计量局访问研究员。"
+        ],
+        "undergraduate": "诚邀有志于探索新问题的本科生、研究生加入课题组！"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/zhym/122064/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/jxzy/122065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/skxx/122066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/jxcg/122067/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/hjxx/122068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qinjin/zh_CN/zsxx/122069/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te45a2a2af2e93573"
+      ]
+    }
+  ]
+}

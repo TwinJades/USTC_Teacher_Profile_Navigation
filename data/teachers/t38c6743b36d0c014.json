@@ -1,0 +1,65 @@
+{
+  "id": "t38c6743b36d0c014",
+  "name": "吴燕峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "吴燕峰"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4376"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuyanfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4cd69eae01898da6",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "56b43dcbc61c01fee0d302f4ab5fe77cc99549c4bd8bd6c9f23debda0418af39",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuyanfeng/zh_CN",
+        "faculty:4376"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuyanfeng/zh_CN/index.htm",
+      "id": "s0c6c4b4eb7d253bc",
+      "fetched_at": "2026-12-29T16:29:02.619Z",
+      "content_hash": "31e50826cf15ad45fb5ee758fee9860f195b1520d9cf8ff344408b981a9cbe26",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴燕峰"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t38c6743b36d0c014"
+      ]
+    }
+  ]
+}

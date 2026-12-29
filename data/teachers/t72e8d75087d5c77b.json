@@ -1,0 +1,107 @@
+{
+  "id": "t72e8d75087d5c77b",
+  "name": "薛佳伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "薛佳伟"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:7314"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuejiawei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s85cd6d90172c484c",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "12c90f46dbf7f7bd70406a63ea5c0c3e362d04b4c20656889b2b4d96d2e4f552",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuejiawei/zh_CN",
+        "faculty:7314"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuejiawei/zh_CN/index.htm",
+      "id": "s13f02bfea039625c",
+      "fetched_at": "2026-12-29T16:29:01.659Z",
+      "content_hash": "189097c845745c98fb2bb3f9bb1806ab886367282d16ed7b3fe9966163316100",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "薛佳伟"
+        ],
+        "directions": [
+          "自由电子激光原子力显微红外光谱",
+          "飞秒瞬态吸收光谱",
+          "光催化"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "国家同步辐射实验室3号楼425"
+        ],
+        "education": [
+          "2017.10 -- 2020.9 日本大阪大学 化学 研究生(博士)毕业 博士",
+          "2014.9 -- 2017.6 中国科学技术大学 化学 研究生(硕士)毕业 硕士",
+          "2010.9 -- 2014.6 中国科学技术大学 化学 本科 学士"
+        ],
+        "experience": [
+          "2025.4 -- 至今 中国科学技术大学 国家同步辐射实验室 高级工程师",
+          "2023.10 -- 2025.3 中国科学技术大学 国家同步辐射实验室 特任高级工程师",
+          "2020.10 -- 2023.9 中国科学技术大学 国家同步辐射实验室 特任副研究员"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 薛佳伟 高级工程师 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 办公地点：国家同步辐射实验室3号楼425 学位：博士 主要任职：合肥红外自由电子激光-原子力显微红外光谱实验站负责人 毕业院校：日本大阪大学 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业"
+        ],
+        "groups": [
+          "国家同步辐射实验室",
+          "博士毕业后入职国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuejiawei/zh_CN/zdylm/935499/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuejiawei/zh_CN/zdylm/935500/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuejiawei/zh_CN/zdylm/935501/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t72e8d75087d5c77b"
+      ]
+    }
+  ]
+}

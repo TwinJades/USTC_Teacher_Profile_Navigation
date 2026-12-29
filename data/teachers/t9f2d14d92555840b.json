@@ -1,0 +1,126 @@
+{
+  "id": "t9f2d14d92555840b",
+  "name": "杨建明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "杨建明"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4286"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s693a2eafb0757bb9",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "62a2da39e1d4744b4cba4a46bd983a986d9d4fa7d5463bb590134679871e86ee",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangjianming/zh_CN",
+        "faculty:4286"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨建明"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杨建明 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0114/c15000a259659/page.htm"
+        }
+      ],
+      "id": "s1a48fa0c0219a69d",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "804a570475dc1e6268cb02358ca01eb4e8dce27c7f3f8cd6535206337581c69a",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0114/c15000a259659/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/index.htm",
+      "id": "s8ef64b689620757b",
+      "fetched_at": "2026-12-29T16:29:02.543Z",
+      "content_hash": "0978e09012c8de11aaa8eb0d3196d8b388e3a6567097ce7331b61f8c41993007",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨建明"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/zhym/106128/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/jxzy/106129/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/skxx/106130/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/jxcg/106131/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/hjxx/106132/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangjianming/zh_CN/zsxx/106133/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9f2d14d92555840b"
+      ]
+    }
+  ]
+}

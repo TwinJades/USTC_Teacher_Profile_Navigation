@@ -1,0 +1,78 @@
+{
+  "id": "td56a245b3e6b4ebc",
+  "name": "顾理",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "顾理"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:1081"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1106406643ff34aa",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0b6fefe0fa1cfffc9aefc83346aa83b304ffd5194f4de131f2e940928d482314",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guli/zh_CN",
+        "faculty:1081"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guli/zh_CN/index.htm",
+      "id": "s3a21f2d80bb24eba",
+      "fetched_at": "2026-12-29T16:29:02.821Z",
+      "content_hash": "d824b6395ccf381ffc781692a88ace6aba4caedfb25e492b84a991a9213d8547",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "顾理"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/guli/zh_CN/zdylm/963373/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guli/zh_CN/zdylm/963374/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guli/zh_CN/zdylm/963375/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td56a245b3e6b4ebc"
+      ]
+    }
+  ]
+}

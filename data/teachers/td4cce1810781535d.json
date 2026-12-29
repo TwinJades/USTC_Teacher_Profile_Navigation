@@ -1,0 +1,183 @@
+{
+  "id": "td4cce1810781535d",
+  "name": "王海峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "王海峰"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "ids": [
+          "faculty:25307"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghaifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb4dc45361047558b",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "d4e8e720d900677793e05d7d7fecc6ec9a9e76d7c8066194c34bb4ab63b15cd6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghaifeng/zh_CN",
+        "faculty:25307"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王海峰"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081101 控制理论与控制工程",
+          "085406 控制工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0811控制科学与工程｜081101 控制理论与控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0854电子信息(专业学位)｜085406 控制工程"
+        ],
+        "ids": [
+          "dslx:101319"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王海峰）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=101319"
+        }
+      ],
+      "id": "s85247fb9be7aea7c",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "d4e93fd2a46605ba144322888732ff2141e9433720e617d0d05323f1655dbf4d",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101319"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王海峰"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081100 控制科学与工程",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、电机与电器",
+          "2、电力电子技术"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081100 控制科学与工程｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:101319"
+        ]
+      },
+      "id": "s00824163525ae878",
+      "fetched_at": "2026-12-29T16:10:56.972Z",
+      "content_hash": "0c9f27bc628f3d839dd89d6494f18434609db67d1c16e4713078b33d74f5ead4",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101319"
+      ]
+    },
+    {
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 师资力量",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王海峰"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "自动化系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王海峰 个人页面",
+          "url": "https://auto.ustc.edu.cn/2022/0608/c25976a557814/page.htm"
+        }
+      ],
+      "id": "s7077512d14279a94",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "4bab57693ac151995ed55cc8e5ffdf47fbf4f97e1f89420bc9603ed60cdf6a60",
+      "collector": "colleges",
+      "anchors": [
+        "auto.ustc.edu.cn/2022/0608/c25976a557814/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghaifeng/zh_CN/index.htm",
+      "id": "s87ee99ade17917ac",
+      "fetched_at": "2026-12-29T16:34:38.935Z",
+      "content_hash": "a3a3d984c031c0d0ad7c152344756e78f09a2b775c2ba477feb7a43675e7782a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王海峰"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 王海峰 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaifeng/zh_CN/zdylm/783678/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaifeng/zh_CN/zdylm/783679/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaifeng/zh_CN/zdylm/783680/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td4cce1810781535d"
+      ]
+    }
+  ]
+}

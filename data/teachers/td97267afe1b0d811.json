@@ -1,0 +1,109 @@
+{
+  "id": "td97267afe1b0d811",
+  "name": "金百锁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "金百锁"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4593"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s500e1cc6d261c867",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "e0de41f9b33064479359feefd97e720a0d83bf6cfabee616138578119cddf61b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinbaisuo/zh_CN",
+        "faculty:4593"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/index.htm",
+      "id": "sb49a3f20ef32608e",
+      "fetched_at": "2026-12-29T16:39:03.122Z",
+      "content_hash": "20f030b460cd0a383104d9a5679e6d767b5b2a3b521e2aacd836a37afd138875",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金百锁"
+        ],
+        "directions": [
+          "大维随机矩阵",
+          "实验设计",
+          "模型选择",
+          "变点",
+          "空间统计。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1997年9月－2001年7月中国科学技术大学获得理学学士学位",
+          "2001年9月－2006年7月中国科学技术大学获得理学博士学位"
+        ],
+        "experience": [
+          "本科毕业后留校任教",
+          "博士毕业后在台湾中山大学从事为期一年的博士后研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/zhym/115952/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/jxzy/115953/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/skxx/115954/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/jxcg/115955/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/hjxx/115956/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jinbaisuo/zh_CN/zsxx/115957/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td97267afe1b0d811"
+      ]
+    }
+  ]
+}

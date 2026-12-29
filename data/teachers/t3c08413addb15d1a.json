@@ -1,0 +1,40 @@
+{
+  "id": "t3c08413addb15d1a",
+  "name": "周宇航",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周宇航"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "zyh@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼515"
+        ]
+      },
+      "id": "s742279ea2c0c845d",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "e3c04fb41ca55e546f57ae643eb612ce7b57d1545625aa67486082033fccc4cc",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:周宇航:zyh@ustc.edu.cn",
+        "email:zyh@ustc.edu.cn"
+      ]
+    }
+  ]
+}

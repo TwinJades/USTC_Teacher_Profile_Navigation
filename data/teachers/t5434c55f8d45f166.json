@@ -1,0 +1,64 @@
+{
+  "id": "t5434c55f8d45f166",
+  "name": "潘宗浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "潘宗浩"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:1304"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panzonghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6be3fb6f7ed74e62",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0f1359b824194dfef8cc7adf0f0b730a7617321223cf0087c8d5d738044307c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panzonghao/zh_CN",
+        "faculty:1304"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panzonghao/zh_CN/index.htm",
+      "id": "s4ffc15c77196de59",
+      "fetched_at": "2026-12-29T16:29:02.791Z",
+      "content_hash": "7e4b4b011c00c65c0be121ef918682d2747c481c83cd6c567ee9af550bedb1a3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘宗浩"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5434c55f8d45f166"
+      ]
+    }
+  ]
+}

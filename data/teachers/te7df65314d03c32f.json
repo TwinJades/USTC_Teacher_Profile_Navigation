@@ -1,0 +1,111 @@
+{
+  "id": "te7df65314d03c32f",
+  "name": "刘华蓉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "刘华蓉"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2112"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s808242fd674d184a",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2c8026c153d688c0dcb78dc71a0c68cf647c129f4dc632845b0c0bf61d6084eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhuarong/zh_CN",
+        "faculty:2112"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/index.htm",
+      "id": "sc552535603cd97b3",
+      "fetched_at": "2026-12-29T16:40:03.411Z",
+      "content_hash": "41ddf5e829eb8ae293d5ddb9b9cc77690b5af0b8477086a99e4fafed917cf8df",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘华蓉"
+        ],
+        "directions": [
+          "乳液与辐射技术应用",
+          "无机/有机纳米复合材料的制备与应用",
+          "纳微结构材料的制备与应用",
+          "中空微球和多孔材料的制备与应用"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1986.9—1990.7，华东理工大学高分子材料系高分子材料专业，学士学位",
+          "1990.9—1993.6，中国科学技术大学材料科学与工程系高分子化学专业，硕士学位",
+          "1995.9—1999.9，中国科学技术大学应用化学系辐射化学专业，博士学位"
+        ],
+        "experience": [
+          "1993.7—1998.8，中国科学技术大学实业总公司，助理工程师、工程师",
+          "1998.9—2001.8，中国科学技术大学应用化学系，工程师、副教授",
+          "2001.4—2004.8，葡萄牙里斯本技术大学高等技术学院，博士后、访问学者",
+          "2001.9—至今，中国科学技术大学高分子科学与工程系，副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/zhym/36560/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/jxzy/36561/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/skxx/36562/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/jxcg/36563/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/hjxx/36564/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuhuarong/zh_CN/zsxx/36565/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te7df65314d03c32f"
+      ]
+    }
+  ]
+}

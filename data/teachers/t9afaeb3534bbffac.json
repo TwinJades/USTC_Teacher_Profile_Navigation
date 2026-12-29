@@ -1,0 +1,199 @@
+{
+  "id": "t9afaeb3534bbffac",
+  "name": "张彦增",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "张彦增",
+          "Yanzeng Zhang"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:28171"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyanzeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9faaad2b02e7c86e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "a5844958762a1c6dbc3f4e29e825a11509837326b35e7668dfc06ee4f5c74721",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyanzeng/zh_CN",
+        "faculty:28171"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张彦增"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "disciplines": [
+          "070204 等离子体物理",
+          "082701 核能科学与工程",
+          "0858 能源动力"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0702物理学｜070204 等离子体物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0827核科学与技术｜082701 核能科学与工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0858能源动力(专业学位)｜0858 能源动力"
+        ],
+        "ids": [
+          "dslx:6572801"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张彦增）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572801"
+        }
+      ],
+      "id": "s64cc9f89ba83b029",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "f5b9b2b379ac803bd77e6b48cd50984a00c223f454bcff47a356852c4a29190c",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572801"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张彦增"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "082700 核科学与技术",
+          "085800 能源动力"
+        ],
+        "directions": [
+          "1、托卡马克破裂与缓解、稳态热量排出等磁约束聚变等离子体物理问题",
+          "2、等离子体不稳定性、非线性、波粒和波波相互作用、激波等基础等离子体物理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜082700 核科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜085800 能源动力｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572801"
+        ]
+      },
+      "id": "s4e07e79e532e6b27",
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "content_hash": "5064ffc444b03143f38955fb2aba1f47ef58953b234741d5bb0895c8bfffe894",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572801"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyanzeng/zh_CN/index.htm",
+      "id": "s53d800f94023ad9a",
+      "fetched_at": "2026-12-29T16:29:00.717Z",
+      "content_hash": "bfa2c24021439799e9c2963c97eb1b6a8ecbeda0c4ce384e8b0075fbf5aaff5b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张彦增",
+          "Yanzeng Zhang"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "西区科技实验楼东楼1406室"
+        ],
+        "education": [
+          "2015.9 -- 2020.6 美国加州大学圣地亚哥分校 (University of California San Diego) 工程物理 (Engineering Physics) 博士 (P.h. D)",
+          "2011.9 -- 2015.6 中国科学技术大学 应用物理 本科(学士)"
+        ],
+        "experience": [
+          "2025.7 -- 至今 中国科学技术大学 核科学技术学院 特任研究员",
+          "2022.10 -- 2025.4 美国洛斯阿拉莫斯国家实验室 (Los Alamos National Laboratory) 二级科学家 (Scientist II)",
+          "2020.8 -- 2022.10 美国洛斯阿拉莫斯国家实验室 (Los Alamos National Laboratory) 主任博士后 (Director's Postdoc Fellow)"
+        ],
+        "honors": [
+          "随后在美国洛斯阿拉莫斯国家实验室做博士后（主任博士后奖",
+          "Director’s Postdoctoral Fellow）和二级科学家（Scientist II）"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 张彦增 特任研究员 博士生导师 硕士生导师 教师英文名称：Yanzeng Zhang 电子邮箱： 办公地点：西区科技实验楼东楼1406室 学位：博士 毕业院校：美国加州大学圣地亚哥分校 (University of California San Diego) 美国洛斯阿拉莫斯国家实验室主任博士后奖 美国加州大学圣地亚哥分校机械与航天工程系Distinguished Fellowship 访问量： 开通时间：.. 最后更新时间：..",
+          "欢迎有志于从事磁约束聚变以及基础等离子体物理相关研究工作的同学（博士生、硕士生以及本科生）加入。",
+          "也常年招聘有等离子体物理、核能物理、计算科学、原子分子物理和材料科学等相关背景的博士后或特任副研究员（需满足中国科学技术大学相关岗位的聘任要求），有意者请将个人简历及相关材料发送至邮箱，额满为止。",
+          "美国洛斯阿拉莫斯国家实验室主任博士后奖"
+        ],
+        "groups": [
+          "随后在美国洛斯阿拉莫斯国家实验室",
+          "美国洛斯阿拉莫斯国家实验室"
+        ],
+        "undergraduate": "欢迎有志于从事磁约束聚变以及基础等离子体物理相关研究工作的同学（博士生、硕士生以及本科生）加入。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanzeng/zh_CN/zdylm/1019636/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanzeng/zh_CN/zdylm/1019637/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyanzeng/zh_CN/zdylm/1019638/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9afaeb3534bbffac"
+      ]
+    }
+  ]
+}

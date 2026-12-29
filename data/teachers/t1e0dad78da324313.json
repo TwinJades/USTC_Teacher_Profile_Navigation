@@ -1,0 +1,87 @@
+{
+  "id": "t1e0dad78da324313",
+  "name": "黄成栋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "黄成栋"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7318"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangchengdong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b9e7e018fbed2a9",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "a7b95f88a43f31d05802fd3b9c193ead65938b6ae1917e53e39a5a313f376579",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangchengdong/zh_CN",
+        "faculty:7318"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangchengdong/zh_CN/index.htm",
+      "id": "sd9830e310cac674c",
+      "fetched_at": "2026-12-29T16:36:24.465Z",
+      "content_hash": "872823632e92c2683c3c0063e162c43f7b6c49995da326d608d50b35eaa16ac4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄成栋"
+        ],
+        "directions": [
+          "以高场液体核磁共振为核心，研究生物大分子的动态功能机制。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "huangcd@ustc.edu.cn"
+        ],
+        "offices": [
+          "中科大西校区生命科学院k703"
+        ],
+        "education": [
+          "2021.9 - 2021.9 2001-2004年，中科院大连化学物理研究所，获硕士学位",
+          "2021.9 - 2021.9 2004-2010年，美国奥本大学，化学及生物化学系，获博士学位",
+          "2021.9 - 2021.9 2010-2012年，美国石溪大学，生物化学及细胞生物学系，博士后"
+        ],
+        "honors": [
+          "期间获得Alabama EPSCoR 基金的全额奖学金资助"
+        ],
+        "ids": [
+          "email:huangcd@ustc.edu.cn"
+        ],
+        "birth_year": 1980
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1e0dad78da324313",
+        "email:huangcd@ustc.edu.cn"
+      ]
+    }
+  ]
+}

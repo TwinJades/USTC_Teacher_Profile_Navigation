@@ -1,0 +1,55 @@
+{
+  "id": "t0ec892132bb3c5c0",
+  "name": "高峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "高峰"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:5023"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaofeng12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5de67587d6528488",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "05d691ad4c5983c8e3afbe4b85926c172889e43f9c31d7d6c5a5e212774e491b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaofeng12/zh_CN",
+        "faculty:5023"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaofeng12/zh_CN/index.htm",
+      "id": "sf06967d6c98eb7b0",
+      "fetched_at": "2026-12-29T16:38:42.462Z",
+      "content_hash": "19be99ecf77f08de4fd5cb77eeebea4bf2f6e8647aadf4d3466b7ee052ffbc14",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高峰"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t0ec892132bb3c5c0"
+      ]
+    }
+  ]
+}

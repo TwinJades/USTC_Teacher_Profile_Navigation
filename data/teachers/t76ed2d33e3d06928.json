@@ -1,0 +1,134 @@
+{
+  "id": "t76ed2d33e3d06928",
+  "name": "李辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "李辉",
+          "Li Hui"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8724"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s59ed7381e63580fd",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f151e110a94d4159146fa49dacd17e6c92c9730288461b3afcaf2b3434175585",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lihui1234/zh_CN",
+        "faculty:8724"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李辉"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "通信信号处理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李辉 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2013/0502/c2615a19427/page.htm"
+        }
+      ],
+      "id": "s38249192aec5fe36",
+      "fetched_at": "2026-12-29T16:45:56.275Z",
+      "content_hash": "367c53196ee7d5f8ab46da34fb70b994f45ba0d0ac2053f912f3a3712d2b603d",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2013/0502/c2615a19427/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/index.htm",
+      "id": "s5687f3ce59b43d34",
+      "fetched_at": "2026-12-29T16:41:50.547Z",
+      "content_hash": "ac778866380f67b8a545cb96776573755342fbec32c474a1e67c92853d1219ef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李辉",
+          "Li Hui"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/zhym/248144/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/jxzy/248145/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/skxx/248146/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/jxcg/248147/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/hjxx/248148/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1234/zh_CN/zsxx/248149/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t76ed2d33e3d06928"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "t65b89e0fe2ba148a",
+  "name": "高硕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "高硕",
+          "Shuo Gao"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:28063"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gaoshuo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5963bf19aaa6181c",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "c65841b2da6f7aa1983a91fd78e5e46551960e27c9a4be0fcaf5624c8d67f552",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gaoshuo/zh_CN",
+        "faculty:28063"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高硕"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "高硕 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2025/0623/c29507a688727/page.htm"
+        }
+      ],
+      "id": "sdc81f069ea2faeef",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "9bc1834b1a77e10c269c4ad773e0dbc848f8351beb4afc62a73f0d7bc2185655",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2025/0623/c29507a688727/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gaoshuo/zh_CN/index.htm",
+      "id": "s00c8ec872dc70405",
+      "fetched_at": "2026-12-29T16:28:59.887Z",
+      "content_hash": "936b76a1203b05952ef358f77d81bc824e4bddd68250e8de60bda74409a5a3e9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高硕",
+          "Shuo Gao"
+        ],
+        "directions": [
+          "环境与发展",
+          "环境政策与治理",
+          "可持续城市",
+          "生态经济学与社会生态系统。"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "honors": [
+          "2023年先后获欧陆基金会欧陆奖、国家留学基金委优自奖",
+          "2022-24年连续三年获牛津大学圣希尔达学院科研奖"
+        ],
+        "groups": [
+          "Environment, development and governance"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t65b89e0fe2ba148a"
+      ]
+    }
+  ]
+}

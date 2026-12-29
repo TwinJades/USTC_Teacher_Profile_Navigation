@@ -1,0 +1,108 @@
+{
+  "id": "tb428b28d645718b5",
+  "name": "王善勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "王善勇"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8285"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshanyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8c220a658f10cfeb",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "d4704faf2af6110af8eacab19f1f2b4cced301cb1c9ab6976d62aab9dcc834ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangshanyong/zh_CN",
+        "faculty:8285"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王善勇"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王善勇 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0318/c29507a516117/page.htm"
+        }
+      ],
+      "id": "se469ca4bccc1b0d0",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "714adef8c5a408515d6a026c20a0f063fa5f90e54028a289fcc48f27ecaa43b3",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0318/c29507a516117/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangshanyong/zh_CN/index.htm",
+      "id": "s1f66d3ef020c9d0e",
+      "fetched_at": "2026-12-29T16:29:01.541Z",
+      "content_hash": "1b647577f3543f39fae0beb4604e4faa3d81956da7ca46f7e162adfb64e80713",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王善勇"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "honors": [
+          "先后入选爱思唯尔（Elsevier）中国高被引学者榜单、斯坦福大学发布的全球前2%顶尖科学家榜单（终身科学影响力）、‌ScholarGPS 全球前0.05%顶尖学者榜单等",
+          "获全国大学生能源经济学术创意大赛“优秀指导教师”奖、安徽省教学成果一等奖、安徽省自然科学奖三等奖、中国科学技术大学“墨子杰出青年”、中国科学技术大学“学术领军人才”、中国科学院院长奖等奖项"
+        ],
+        "recruitment": [
+          "博士后研究员、特任副研究员、副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb428b28d645718b5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "t22cee39a29cf5774",
+  "name": "石名俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "石名俊"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6694"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shimingjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "scf62e472586f4c58",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "36090030aeda3e73e67facbaebbcd6d5b0cf9aa11eb6397c94157a39b5135a54",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shimingjun/zh_CN",
+        "faculty:6694"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石名俊"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "secbeba09ffbcab3c",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "39d9864ac6314397e43a38c0cfe042526f1d8b3deb46b6fbac476fb7732ff78e",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:石名俊"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/lzxxwlx_17993/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 自旋物理学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石名俊"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s63ce3642dc903d4a",
+      "fetched_at": "2026-12-29T16:45:53.375Z",
+      "content_hash": "def7cd50219aad48faa401dc94a8e59e00aaee5e0da4aff358c0040fba4ee1ab",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:石名俊"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shimingjun/zh_CN/index.htm",
+      "id": "sf1a65aeda5ded049",
+      "fetched_at": "2026-12-29T16:37:57.664Z",
+      "content_hash": "1914d84425f87982ed2523ae9a06de28024085c307ff0fe6c097f05015e511a5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石名俊"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t22cee39a29cf5774"
+      ]
+    }
+  ]
+}

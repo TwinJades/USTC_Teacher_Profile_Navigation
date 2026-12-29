@@ -1,0 +1,121 @@
+{
+  "id": "t1a5d8b364f40d813",
+  "name": "刘欢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "刘欢"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:19770"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa88089917870355d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "72754d68f876daa11e637b1545a3a4e7d3bb26b80b0e8c01b6e40a6c975fee4d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhuan/zh_CN",
+        "faculty:19770"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘欢"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "副教授/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘欢 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2022/0112/c2771a543807/page.htm"
+        }
+      ],
+      "id": "s5b1d1df41f62d2a1",
+      "fetched_at": "2026-12-29T16:45:57.080Z",
+      "content_hash": "a343a09bce5f07d1ac72413cdc83664a095a4805b1b099989232fc019835d17b",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2022/0112/c2771a543807/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhuan/zh_CN/index.htm",
+      "id": "s0a0066b4d6152ce9",
+      "fetched_at": "2026-12-29T16:34:46.264Z",
+      "content_hash": "a0d7f08155ead801db597c1142cb0205b3e03475c2bc5020632eb9b3e2260628",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘欢"
+        ],
+        "directions": [
+          "病毒学史，医学史，健康教育，科学普及"
+        ],
+        "titles": [
+          "副教授",
+          "研究员",
+          "特聘研究员"
+        ],
+        "education": [
+          "1999年9月~2003年6月， 武汉大学生命科学学院 ，生物学 ，本科 ，学士",
+          "2003年9月~2010年6月， 武汉大学病毒学国家重点实验室 ，微生物 ，研究生(博士)毕业 ，理学博士学位",
+          "2008年11月~2010年8月， 美国科罗拉多大学国家犹太健康研究中心（National Jewish Health, University of Colorado） ，免疫学 ，研究生(博士后)"
+        ],
+        "experience": [
+          "2010年10月~2020年8月， 中国科学院武汉病毒研究所 ，历任助理研究员、副研究员",
+          "2020年9月~2021年11月， 中国疾病预防控制中心 ，副研究员",
+          "2021年12月~至今， 中国科学技术大学人文与社会科学院 ，科技史与科技考古系 ，副教授"
+        ],
+        "honors": [
+          "获五次全国优秀科普作品奖",
+          "三次全国优秀科普微视频作品奖",
+          "省部级以上奖励十余次",
+          "被授予“典赞·科普中国”科普特别人物、“国际科普作品大赛科普贡献者”、“生命英雄”健康传播大使等荣誉"
+        ],
+        "groups": [
+          "武汉大学病毒学国家重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1a5d8b364f40d813"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "t27683709ee7bfcef",
+  "name": "杜晓健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杜晓健"
+        ],
+        "units": [
+          "中国科学技术大学上海研究院维尔切克量子中心"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29404"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiaojiandu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5c4b0ff79119e335",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "de3f93023e8cbcd354f062003e7ab585c641e1d8d36aee95d63a37545321553c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiaojiandu/zh_CN",
+        "faculty:29404"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiaojiandu/zh_CN/index.htm",
+      "id": "sf42187540a8df150",
+      "fetched_at": "2026-12-29T16:29:01.253Z",
+      "content_hash": "a33856da46d0ccaf0c0f06215dc9fcb97cd92fea6b6396e607d1b204232b54b0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杜晓健"
+        ],
+        "directions": [
+          "规范场的非平衡动力学"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "xiaojiandu@outlook.com"
+        ],
+        "offices": [
+          "中国科学技术大学上海研究院4-311"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 杜晓健 研究员 博士生导师 电子邮箱： 职务：长聘教轨助理教授，研究员 办公地点：中国科学技术大学上海研究院4-311 联系方式：xiaojiandu@outlook.com 学位：博士 主要任职：中国科学技术大学上海研究院维尔切克量子中心、合肥国家实验室、上海量子科学研究中心 毕业院校：美国德州农工大学 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "groups": [
+          "合肥国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojiandu/zh_CN/zdylm/1034318/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojiandu/zh_CN/zdylm/1034319/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiaojiandu/zh_CN/zdylm/1034320/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t27683709ee7bfcef"
+      ]
+    }
+  ]
+}

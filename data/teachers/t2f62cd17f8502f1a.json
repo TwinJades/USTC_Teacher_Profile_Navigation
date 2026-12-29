@@ -1,0 +1,59 @@
+{
+  "id": "t2f62cd17f8502f1a",
+  "name": "黄秋萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "黄秋萍"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:9083"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangqiuping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2e88e175794635ec",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "84c5aeeae2e1e95e65c5427e6c19adbc401ecb4f5a81ef49a27fd34bf43669b2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangqiuping/zh_CN",
+        "faculty:9083"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangqiuping/zh_CN/index.htm",
+      "id": "se4d7a9a6389fe342",
+      "fetched_at": "2026-12-29T16:36:40.511Z",
+      "content_hash": "708dafd40b7cf11610bd5f4d3d924cb98067018093aae2c1145556c16d62169b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄秋萍"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2f62cd17f8502f1a"
+      ]
+    }
+  ]
+}

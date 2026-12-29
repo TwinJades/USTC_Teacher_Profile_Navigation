@@ -1,0 +1,58 @@
+{
+  "id": "t2b368d99a909b450",
+  "name": "王学辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "王学辉"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:1794"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/WANGXUEHUI/zh_CN/index.htm"
+        }
+      ],
+      "id": "s74ca71cbfc1df89c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "a60be007e602824b60135e9fa4abe808033682a67451b7c55dd313eedf739889",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/WANGXUEHUI/zh_CN",
+        "faculty:1794"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/WANGXUEHUI/zh_CN/index.htm",
+      "id": "sdc30795c6dcf7b85",
+      "fetched_at": "2026-12-29T16:35:35.257Z",
+      "content_hash": "fc0bf991e3663da446aed9a19444a597a7b08b835d570dad8d0d2270beb07ff7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王学辉"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2b368d99a909b450"
+      ]
+    }
+  ]
+}

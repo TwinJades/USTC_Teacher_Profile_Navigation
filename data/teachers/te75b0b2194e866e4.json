@@ -1,0 +1,96 @@
+{
+  "id": "te75b0b2194e866e4",
+  "name": "沈延安",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "沈延安"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2374"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfa538e1cf649c518",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "89b02b0f2940a77e46de2ae703c1ac059d55331222a0c5ffdaaf77d8015b57c2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shenyanan/zh_CN",
+        "faculty:2374"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/index.htm",
+      "id": "s69bf32dabacb13e1",
+      "fetched_at": "2026-12-29T16:29:02.677Z",
+      "content_hash": "9200dc6390b6cf7b04b346defdc59428601ffcd76b11e59a9704af79b833d87b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "沈延安"
+        ],
+        "directions": [
+          "Earth’s Environment: Past, Present, and Future"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/zhym/44944/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/jxzy/44945/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/skxx/44946/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/jxcg/44947/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/hjxx/44948/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shenyanan/zh_CN/zsxx/44949/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te75b0b2194e866e4"
+      ]
+    }
+  ]
+}

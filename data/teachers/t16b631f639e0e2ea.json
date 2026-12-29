@@ -1,0 +1,112 @@
+{
+  "id": "t16b631f639e0e2ea",
+  "name": "吴许芬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "吴许芬"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3854"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuxufen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s94e3f4f61b4bdcf5",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "cf4a59e21aa625fb98502fcb561424f0e5e4b1524356a208fc8df9cd7e6b30a5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuxufen/zh_CN",
+        "faculty:3854"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴许芬"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "副教授、副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "吴许芬 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0114/c14999a259677/page.htm"
+        }
+      ],
+      "id": "s556fcb7a4286664c",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "71658470a943680725da8a8007df5191fbba567d528ff8d604b9272e32fff2fd",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0114/c14999a259677/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuxufen/zh_CN/index.htm",
+      "id": "s1f1f21c705e38369",
+      "fetched_at": "2026-12-29T16:36:15.597Z",
+      "content_hash": "fbeb559dca586ae69dba20c270faf13b4c31ca090d690a6caebc3b8dd01510a8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴许芬"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 吴许芬 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/wuxufen/zh_CN/index.htm 副教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wuxufen/zh_CN/zdylm/1016389/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuxufen/zh_CN/zdylm/1016390/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuxufen/zh_CN/zdylm/1016391/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t16b631f639e0e2ea"
+      ]
+    }
+  ]
+}

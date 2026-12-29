@@ -1,0 +1,97 @@
+{
+  "id": "tef6d2ac6710f3004",
+  "name": "夏波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "夏波"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5266"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9b3eb4299db633ef",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "c86a93f0b2f369c45332eac6a8a4831f865b9195b8c02fc6c24e03e552a3f0f9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiabo/zh_CN",
+        "faculty:5266"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/index.htm",
+      "id": "sada0bd412c6d40cb",
+      "fetched_at": "2026-12-29T16:41:26.320Z",
+      "content_hash": "e88695df8f02f65f3599fc8a99a312ea011d7843cfd163c9de97fd8dab9f2c99",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "夏波"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/zhym/137488/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/jxzy/137489/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/skxx/137490/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/jxcg/137491/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/hjxx/137492/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiabo/zh_CN/zsxx/137493/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tef6d2ac6710f3004"
+      ]
+    }
+  ]
+}

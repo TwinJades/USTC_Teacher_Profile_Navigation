@@ -1,0 +1,123 @@
+{
+  "id": "t97330e927fefff9d",
+  "name": "陈永虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "陈永虎"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1413"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s579b04e86bfa3190",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "e9e2c090dfee46979de0d54bbb9d9d61c753ee1e115320283eeb9e399cabe926",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyonghu/zh_CN",
+        "faculty:1413"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈永虎"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "yhuchen@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606024"
+        ]
+      },
+      "id": "sfb42a9813266bc7f",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "e58f65061ca557e26fc77e446616f785ab3b219065b66b0045325d9f33afcea8",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:陈永虎:yhuchen@ustc.edu.cn",
+        "email:yhuchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/index.htm",
+      "id": "s8b1cb40cd849bf33",
+      "fetched_at": "2026-12-29T16:40:09.114Z",
+      "content_hash": "d93d403c36c40c86878a7ca2b31c10756909312e63a059a3cb076113c19df934",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈永虎"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/zhym/14192/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/jxzy/14193/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/skxx/14194/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/jxcg/14195/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/hjxx/14196/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenyonghu/zh_CN/zsxx/14197/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t97330e927fefff9d"
+      ]
+    }
+  ]
+}

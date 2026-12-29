@@ -1,0 +1,141 @@
+{
+  "id": "t9dcb818aa6f54913",
+  "name": "谢文兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "谢文兵"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7390"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiewenbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s62d66ea7a111752c",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "0bfeb7a8aa119c8e1cb11688f80355272c6f2fb47a1054dd2f291b0a836ba683",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiewenbing/zh_CN",
+        "faculty:7390"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "谢文兵"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:7390"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiewenbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f100a402cd53347",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "1f3526413a996e891a87b6e7f3035597d12514562136db5a884f1be25eeb10eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiewenbing/zh_CN",
+        "faculty:7390"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiewenbing/zh_CN/index.htm",
+      "id": "s04ad9ded885a23f8",
+      "fetched_at": "2026-12-29T16:42:39.670Z",
+      "content_hash": "46768e280b30b7a444cd53e7db2794e584abe3faa2413af5d1bfcd466a935a45",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谢文兵"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "“肿瘤表观遗传学”"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学西校区新医学楼535办公室"
+        ],
+        "education": [
+          "2007——2012 北京大学 > 细胞生物学 > 博士 > 博士研究生毕业",
+          "2003——2007 中央民族大学 > 生物学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2021-至今 中国科学技术大学 > 生命科学与医学部 > 特任教授",
+          "2017-2021 Johns Hopkins Univrsity School of Medicine > Oncology > Research Associate",
+          "2012-2017 Johns Hopkins Univrsity School of Medicine > Oncology > 博士后"
+        ],
+        "honors": [
+          "国家海外引才计划（青年项目）入选者"
+        ],
+        "recruitment": [
+          "2012年9月至2021年6月，在美国约翰霍普金斯大学医学院Sidney Kimmel综合肿瘤中心任博士后研究员和Research Associate，师从著名肿瘤表观遗传学专家、美国科学院院士Stephen Baylin教授。"
+        ],
+        "groups": [
+          "肿瘤表观遗传学实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9dcb818aa6f54913"
+      ]
+    }
+  ]
+}

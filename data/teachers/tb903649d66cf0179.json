@@ -1,0 +1,103 @@
+{
+  "id": "tb903649d66cf0179",
+  "name": "张力",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张力"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "ids": [
+          "faculty:9342"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "s841080dd2cb5d876",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0827c6a88a25f304a670a75220828806f37aed8f233c86f38628307fe4a5b2d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangli1234/zh_CN",
+        "faculty:9342"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/index.htm",
+      "id": "s281e7dbaad5aa986",
+      "fetched_at": "2026-12-29T16:29:03.191Z",
+      "content_hash": "59d460ced579470e0489b3149dcfd05edd3f25cff3ae0c7c6ae61b11d5b178fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张力"
+        ],
+        "directions": [
+          "公司金融",
+          "机构投资者",
+          "公司治理"
+        ],
+        "titles": [
+          "特任副教授",
+          "副教授"
+        ],
+        "education": [
+          "2007年-2011年，新加坡南洋理工大学，数学，本科",
+          "2013年-2019年，新加坡南洋理工大学，金融学，博士"
+        ],
+        "experience": [
+          "2019年-至今，中国科学技术大学，管理学院，特任副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/zhym/267920/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/jxzy/267921/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/skxx/267922/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/jxcg/267923/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/hjxx/267924/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli1234/zh_CN/zsxx/267925/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb903649d66cf0179"
+      ]
+    }
+  ]
+}

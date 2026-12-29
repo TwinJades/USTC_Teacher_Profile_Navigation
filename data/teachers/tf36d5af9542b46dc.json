@@ -1,0 +1,90 @@
+{
+  "id": "tf36d5af9542b46dc",
+  "name": "龚敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "龚敏"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:8624"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc2fd732385dab490",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "45658861ea4767e87b921e59c94f44424742a8bcbe9f003833a85ad04c65e550",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongmin/zh_CN",
+        "faculty:8624"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/index.htm",
+      "id": "s692465b8b107b222",
+      "fetched_at": "2026-12-29T16:36:41.863Z",
+      "content_hash": "4c536fd02abd6fb59f22558cd18149048b8c334741b9f5f1bca4b89e5480a3fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "龚敏"
+        ],
+        "honors": [
+          "下地幔底部大型结构体成因的认识获得重要进展"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/zhym/244944/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/jxzy/244945/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/skxx/244946/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/jxcg/244947/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/hjxx/244948/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gongmin/zh_CN/zsxx/244949/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf36d5af9542b46dc"
+      ]
+    }
+  ]
+}

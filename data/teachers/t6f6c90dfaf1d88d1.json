@@ -1,0 +1,64 @@
+{
+  "id": "t6f6c90dfaf1d88d1",
+  "name": "李阳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "李阳"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3995"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s16b7697508e39a6b",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "daff6b142c5611a5322480fc2faec06f5628b0e1c657630caf14bb65c829cfe1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyang1/zh_CN",
+        "faculty:3995"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyang1/zh_CN/index.htm",
+      "id": "see2b577d8c1d51f3",
+      "fetched_at": "2026-12-29T16:29:01.334Z",
+      "content_hash": "29954e1987c1f13059e6e62159ad6bda7ab5902e69c06587e1c9482c0d4febac",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李阳"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "birth_year": 1994
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6f6c90dfaf1d88d1"
+      ]
+    }
+  ]
+}

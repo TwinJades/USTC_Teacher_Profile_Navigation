@@ -1,0 +1,106 @@
+{
+  "id": "t74edb9131282bec3",
+  "name": "王占锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王占锋"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4639"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s754064ea1619ed2a",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "1c34c4378c34a5b3076a9c021de87615e29246ed2c9bd81229bd348da98990a0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangzhanfeng/zh_CN",
+        "faculty:4639"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/index.htm",
+      "id": "s2c2e9af05c396738",
+      "fetched_at": "2026-12-29T16:38:53.421Z",
+      "content_hash": "d54ea2957b66ce6d20542496741e8541bda38cf13e01859b25023aa871d92a7d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王占锋"
+        ],
+        "directions": [
+          "统计渐近理论",
+          "生物统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2003年于中国科学技术大学统计与金融系获得统计学学士学位",
+          "2008年于中国科学技术大学统计与金融系获得概率论与数理统计专业理学博士学位"
+        ],
+        "experience": [
+          "2008年-2010年台湾中央研究院统计研究所从事博士后工作",
+          "2011年2月聘为中国科学技术大学副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/zhym/117424/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/jxzy/117425/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/skxx/117426/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/jxcg/117427/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/hjxx/117428/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhanfeng/zh_CN/zsxx/117429/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t74edb9131282bec3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "tdc582848af38a9ca",
+  "name": "任德馨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "任德馨"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9443"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/DexinRen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8bf044649127845e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "1e25e117d6bffbde698b5371d82c37a2e2c70044daff7cd80541368c31bc02d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/DexinRen/zh_CN",
+        "faculty:9443"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/DexinRen/zh_CN/index.htm",
+      "id": "sff1992a388f3899b",
+      "fetched_at": "2026-12-29T16:29:00.581Z",
+      "content_hash": "6065da3b5c07c311489b8dc30a40dad8abcdec645691073e76e355e56a0602a2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "任德馨"
+        ],
+        "directions": [
+          "近地空间天气数值预报",
+          "中高层大气-电离层耦合"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "教学行政楼1302"
+        ],
+        "education": [
+          "2017.9-2021.6 中国科学技术大学 | 空间物理 | 博士 | 研究生",
+          "2013.9-2017.6 中国科学技术大学 | 地球物理学 | 学士 | 本科"
+        ],
+        "experience": [
+          "2024.2-至今 中国科学技术大学 | 地球和空间科学学院 | 特任副研究员",
+          "2021.6-2024.1 中国科学技术大学 | 地球和空间科学学院 | 博士后研究员"
+        ],
+        "honors": [
+          "小米青年学者",
+          "入选2024年度“中国博士后科学基金资助者选介”百人名单"
+        ],
+        "groups": [
+          "近地空间天气数值预报团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/DexinRen/zh_CN/hjxx/23276/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdc582848af38a9ca"
+      ]
+    }
+  ]
+}

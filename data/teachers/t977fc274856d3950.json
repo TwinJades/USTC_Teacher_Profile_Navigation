@@ -1,0 +1,91 @@
+{
+  "id": "t977fc274856d3950",
+  "name": "郑媛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "郑媛"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:6012"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdacb136209bb943c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "368b4fbf7419d907b20527194bca682a9905280870156acc4d2ae5a255ada96b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengyuan/zh_CN",
+        "faculty:6012"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/index.htm",
+      "id": "s1c164ba5d6242299",
+      "fetched_at": "2026-12-29T16:29:02.355Z",
+      "content_hash": "c33997e73adf70d16f0dcdebdf06d5dca6cdf508a75b3e40fb9ed261a29f14d3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑媛"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/zhym/161360/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/jxzy/161361/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/skxx/161362/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/jxcg/161363/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/hjxx/161364/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengyuan/zh_CN/zsxx/161365/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t977fc274856d3950"
+      ]
+    }
+  ]
+}

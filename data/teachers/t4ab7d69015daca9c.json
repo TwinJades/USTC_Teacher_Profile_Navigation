@@ -1,0 +1,136 @@
+{
+  "id": "t4ab7d69015daca9c",
+  "name": "陆守香",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "陆守香"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2079"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc6b1baef5a6b6c7c",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b33e78720c4efd1b6ef28e39329bedd896dae32effe294937a656c664da5a085",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lushouxiang/zh_CN",
+        "faculty:2079"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陆守香"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2079"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "se133e709a6a8cfa9",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "4b6ba573f65d40524feacafa9ed1397a914e33b7cba7fa94276c888bf9e9f470",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lushouxiang/zh_CN",
+        "faculty:2079"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/index.htm",
+      "id": "s989a3efcaf4ec1dd",
+      "fetched_at": "2026-12-29T16:29:03.082Z",
+      "content_hash": "c6d8a9f1e40b675deccc90b5900ff9a34d908d3d4c6355a72862b6352b098d6a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陆守香"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "groups": [
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/zhym/35504/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/jxzy/35505/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/skxx/35506/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/jxcg/35507/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/hjxx/35508/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lushouxiang/zh_CN/zsxx/35509/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4ab7d69015daca9c"
+      ]
+    }
+  ]
+}

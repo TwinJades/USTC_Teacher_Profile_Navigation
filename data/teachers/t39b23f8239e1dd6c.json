@@ -1,0 +1,118 @@
+{
+  "id": "t39b23f8239e1dd6c",
+  "name": "申伊塃",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "申伊塃",
+          "Yi-Huang Shen"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8549"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yhshen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9743130a80dcba91",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "fed88f83326df5d2c458b94bed0813530318927e72939e20dede52fadd47f856",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yhshen/zh_CN",
+        "faculty:8549"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "申伊塃"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yhshen@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607570"
+        ],
+        "offices": [
+          "1301"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "申伊塃 教师主页",
+          "url": "https://faculty.ustc.edu.cn/yhshen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf2e6e29d84f43d6c",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "84aaf0bcf8ffb9cb1ca2526f4d65a8cc45019c2ad42adf58b4c75e9225ef7f4c",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/yhshen/zh_CN",
+        "email:yhshen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yhshen/zh_CN/index.htm",
+      "id": "scf1318ecf1991d00",
+      "fetched_at": "2026-12-29T16:43:06.526Z",
+      "content_hash": "dd5e24aea352c8f99cc34bf1d23b2e81a899b1a37ac380ed720eab8d67bf9005",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "申伊塃"
+        ],
+        "ids": [
+          "github:yihuangshen-ustc"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "《线性代数与解析几何学习辅导》的勘误表",
+          "url": "https://yihuangshen-ustc.github.io/LAAG.html"
+        },
+        {
+          "kind": "personal",
+          "title": "本人在github的简单主页",
+          "url": "https://yihuangshen-ustc.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t39b23f8239e1dd6c"
+      ]
+    }
+  ]
+}

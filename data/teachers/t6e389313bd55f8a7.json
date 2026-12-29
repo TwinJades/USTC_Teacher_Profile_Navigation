@@ -1,0 +1,88 @@
+{
+  "id": "t6e389313bd55f8a7",
+  "name": "沈仲弢",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "沈仲弢"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:6163"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shenzhongtao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s55346a89e9bb338a",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "21cc4c240bf39d24a1f420bca11d9f5913f0b2a78ee06c1a483a102d1444174f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shenzhongtao/zh_CN",
+        "faculty:6163"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/wlxdzx/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理电子学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "沈仲弢"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s2d6bad47c666b4db",
+      "fetched_at": "2026-12-29T16:45:53.116Z",
+      "content_hash": "80869dd56dfd9354ae19e3e89d53abdf2ce16686f308660093912210d932e855",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:沈仲弢"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shenzhongtao/zh_CN/index.htm",
+      "id": "s420c2a50ede5ca59",
+      "fetched_at": "2026-12-29T16:35:48.337Z",
+      "content_hash": "49bef3036fb366c6427694265dd96b3f6dd487eaaf33ff896dd25faacf03a90f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "沈仲弢"
+        ],
+        "directions": [],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6e389313bd55f8a7"
+      ]
+    }
+  ]
+}

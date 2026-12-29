@@ -1,0 +1,87 @@
+{
+  "id": "te00d88d53a62af4e",
+  "name": "舒其望",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "舒其望"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "ids": [
+          "faculty:4768"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfc1d6c80ee742655",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "a7db5c2bb138452c207b064ecce4190dc4f6163e4764b160b17183444e67ad8a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shuqiwang1/zh_CN",
+        "faculty:4768"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/index.htm",
+      "id": "sc5e77fda13de1d7c",
+      "fetched_at": "2026-12-29T16:39:03.067Z",
+      "content_hash": "71069b5552f2a953f58adb0eac61a0e7b99b58bf4d72725c233a84d10e580be5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "舒其望"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/zhym/121552/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/jxzy/121553/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/skxx/121554/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/jxcg/121555/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/hjxx/121556/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shuqiwang1/zh_CN/zsxx/121557/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te00d88d53a62af4e"
+      ]
+    }
+  ]
+}

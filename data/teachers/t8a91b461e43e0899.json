@@ -1,0 +1,121 @@
+{
+  "id": "t8a91b461e43e0899",
+  "name": "沈娅云",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "沈娅云",
+          "Yayun Shen"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27489"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shenyayun/zh_CN/index.htm"
+        }
+      ],
+      "id": "se2fd45b6a407b56d",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "01b1a102a87ad8f74049bbf7871746dc519ebac561f1eacef724ec23d48de124",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shenyayun/zh_CN",
+        "faculty:27489"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "沈娅云"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "沈娅云 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2024/1127/c29507a661985/page.htm"
+        }
+      ],
+      "id": "s04dc0afaa89f65ec",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "f8462e35ebf36a5987d6ef7ad73d5b50305d4c7e3edd1d6a764099d713beec3c",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2024/1127/c29507a661985/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shenyayun/zh_CN/index.htm",
+      "id": "s2ef2b8000402eeee",
+      "fetched_at": "2026-12-29T16:29:00.349Z",
+      "content_hash": "93daea57725ca21e3b5cc15a2f5ec5f879e1cbcc8bc5399b2e6a0402ddca0088",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "沈娅云",
+          "Yayun Shen"
+        ],
+        "emails": [
+          "yayunshen60062@gmail.com",
+          "shenyayun@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "登录 沈娅云 特任副研究员 教师英文名称：Yayun Shen 电子邮箱： 学历：研究生(博士)毕业 联系方式：yayunshen60062@gmail.com; shenyayun@ustc.edu.cn 学位：博士 毕业院校：Erasmus University Rotterdam",
+          "学历：研究生(博士)毕业"
+        ],
+        "ids": [
+          "email:shenyayun@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shenyayun/zh_CN/zdylm/1011852/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shenyayun/zh_CN/zdylm/1011853/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shenyayun/zh_CN/zdylm/1011854/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8a91b461e43e0899",
+        "email:shenyayun@ustc.edu.cn"
+      ]
+    }
+  ]
+}

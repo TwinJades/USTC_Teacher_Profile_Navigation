@@ -1,0 +1,85 @@
+{
+  "id": "tb463c2f8bed98ab7",
+  "name": "孙协鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "孙协鹏"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:5118"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunxiepeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s12e6a84183d793bb",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "4bbe15dfc85131755a62f33ba9c64a78f14ee1df4e45a14472bbba808c406acb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunxiepeng/zh_CN",
+        "faculty:5118"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunxiepeng/zh_CN/index.htm",
+      "id": "sf159501790565b0f",
+      "fetched_at": "2026-12-29T16:29:01.914Z",
+      "content_hash": "335802acfb2002108476d0315437bf6cb693739184a89fe253460672eb0eb85f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙协鹏"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 孙协鹏 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/sunxiepeng/zh_CN/index.htm 副教授 硕士生导师 电子邮箱： 学历：研究生 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiepeng/zh_CN/zdylm/876456/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiepeng/zh_CN/zdylm/876457/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiepeng/zh_CN/zdylm/876458/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb463c2f8bed98ab7"
+      ]
+    }
+  ]
+}

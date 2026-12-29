@@ -1,0 +1,75 @@
+{
+  "id": "tbd21747c55c25769",
+  "name": "王飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "王飞"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:27736"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangfei12345678/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8a883bbed0be251d",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "4a2f4e2a4318eed92d77371b53dfc13f6e6deea4c5b5806aa0e3daf5281f379c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangfei12345678/zh_CN",
+        "faculty:27736"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangfei12345678/zh_CN/index.htm",
+      "id": "s75e64ec193fd8dd6",
+      "fetched_at": "2026-12-29T16:28:59.942Z",
+      "content_hash": "0b6c9b6a8806ddd2e4f6e86ec3278d65dd6201db085fcc839dbf2ea3affad370",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王飞"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangfei12345678/zh_CN/zdylm/1014322/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangfei12345678/zh_CN/zdylm/1014323/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangfei12345678/zh_CN/zdylm/1014324/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbd21747c55c25769"
+      ]
+    }
+  ]
+}

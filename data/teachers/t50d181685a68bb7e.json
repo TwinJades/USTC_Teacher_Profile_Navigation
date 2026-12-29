@@ -1,0 +1,94 @@
+{
+  "id": "t50d181685a68bb7e",
+  "name": "孙潇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "孙潇"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:7202"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s42b860e275c515aa",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "ed232ca4e26feb0f55705b81d95953abb71d93ce0783bf8e736a5616bf896fa6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunxiao/zh_CN",
+        "faculty:7202"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/index.htm",
+      "id": "sd66be3b40a1ffd6d",
+      "fetched_at": "2026-12-29T16:29:02.531Z",
+      "content_hash": "db731f330422a425d37c053b9324e3b02087c9ad97d3c7fe422caf3c99c6bfe3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙潇"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/zhym/199440/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/jxzy/199441/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/skxx/199442/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/jxcg/199443/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/hjxx/199444/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunxiao/zh_CN/zsxx/199445/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t50d181685a68bb7e"
+      ]
+    }
+  ]
+}

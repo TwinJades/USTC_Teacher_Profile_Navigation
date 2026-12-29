@@ -1,0 +1,102 @@
+{
+  "id": "tcc7206628ef3bf75",
+  "name": "陈绍青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "陈绍青"
+        ],
+        "units": [
+          "信息科学实验中心",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:8156"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5af4cf3040f16661",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "536ae13f6e30e7e626ca62a851e504ecb17fbadd86bffe93c2da05ce0d02c738",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenshaoqing/zh_CN",
+        "faculty:8156"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/index.htm",
+      "id": "s56a01312325ecccc",
+      "fetched_at": "2026-12-29T16:37:13.301Z",
+      "content_hash": "ef282b44706cb64e1c4d267c19530ccba4d06d5cf7e3e954cd1686c545103f4c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈绍青"
+        ],
+        "directions": [
+          "自适应控制",
+          "振动主动控制"
+        ],
+        "education": [
+          "2003年9月至2007年7月中国科学技术大学自动化系本科",
+          "2007年9月至2013年3月中国科学技术大学自动化系硕博连读"
+        ],
+        "honors": [
+          "实验室地址"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/zhym/229968/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/jxzy/229969/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/skxx/229970/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/jxcg/229971/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/hjxx/229972/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenshaoqing/zh_CN/zsxx/229973/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcc7206628ef3bf75"
+      ]
+    }
+  ]
+}

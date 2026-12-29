@@ -1,0 +1,116 @@
+{
+  "id": "taa494a65e18a2dae",
+  "name": "郑柘炀",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "郑柘炀"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:24567"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengzy/zh_CN/index.htm"
+        }
+      ],
+      "id": "s092067cf05917a97",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "3f844eb89d6fcf039a7df4409375ef432e44df1539b33ac9f3eaf6f534d32b05",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengzy/zh_CN",
+        "faculty:24567"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengzy/zh_CN/index.htm",
+      "id": "sbe70c24d83d8592e",
+      "fetched_at": "2026-12-29T16:35:08.306Z",
+      "content_hash": "80fb52306b3bfe963697fdc8ad71451a05c73b188d2f86defb3df94898522723",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑柘炀"
+        ],
+        "directions": [
+          "半导体理论、器件物理、器件设计、器件-电路交互、以及器件与集成电路的制备工艺",
+          "尤其是宽禁带半导体材料与电子器件在高效电能转换（电力电子/功率电子）以及无线通信（射频电路）的应用"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2016.9 -- 2021.6 香港科技大学 电子及计算机工程 哲学博士",
+          "2012.9 -- 2016.6 浙江大学 电子科学与技术 学士"
+        ],
+        "experience": [
+          "2023.9 -- 至今 中国科学技术大学 国家示范性微电子学院 特任教授",
+          "2022.4 -- 2023.9 香港科技大学 电子及计算机工程系 研究助理教授（研发副校长办公室支持项目）",
+          "2022.2 -- 2022.3 香港科技大学 电子及计算机工程系 客席助理教授",
+          "2021.7 -- 2022.1 香港科技大学 电子及计算机工程系 博士后研究员"
+        ],
+        "honors": [
+          "其中关于GaN CMOS IC的研究获得2021年度中国半导体十大进展提名奖"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 郑柘炀 博士生导师 硕士生导师 电子邮箱： 访问量： 开通时间：.. 最后更新时间：..",
+          "招生信息：课题组长期招收硕士/博士研究生、博士后，欢迎感兴趣的学生、学者通过邮件来函垂询。"
+        ],
+        "ids": [
+          "github:eezyzheng"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzy/zh_CN/zdylm/1018602/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzy/zh_CN/zdylm/1018603/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzy/zh_CN/zdylm/1018604/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://eezyzheng.github.io/website"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "taa494a65e18a2dae"
+      ]
+    }
+  ]
+}

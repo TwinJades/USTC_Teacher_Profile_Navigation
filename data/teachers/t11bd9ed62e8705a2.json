@@ -1,0 +1,116 @@
+{
+  "id": "t11bd9ed62e8705a2",
+  "name": "张捷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "张捷"
+        ],
+        "units": [
+          "科技商学院",
+          "先进技术研究院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2492"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s753f1647b9afc588",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "fbf09987afda597edcbf95704de537a6b855e12b8cd86927bf4657a6e4addbd6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjie/zh_CN",
+        "faculty:2492"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/index.htm",
+      "id": "s75df751864fb6da4",
+      "fetched_at": "2026-12-29T16:40:01.449Z",
+      "content_hash": "f5c3c83e6c31d98655c7808c93e49c6797b40f621a69a5f6590f098b265cb147",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张捷"
+        ],
+        "directions": [
+          "地震监测与预测",
+          "医疗成像",
+          "生物医学"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "education": [
+          "1986年于中国科大地球物理专业获学士学位",
+          "1991年于美国Penn State取得地球物理学硕士学位",
+          "1996年于美国MIT获地球物理博士学位"
+        ],
+        "experience": [
+          "读书学习期间以及毕业之后，曾在Shell， USGS，Blackhawk Geometrics工作, 从事地球物理成像科研与应用",
+          "1998年创建美国GeoTomo地球物理勘探公司",
+          "2009年起先后在MIT和Stanford开设研究生课程",
+          "2011年受聘中国科大"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/zhym/48720/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/jxzy/48721/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/jxcg/48723/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/hjxx/48724/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/zsxx/48725/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~jzh2011/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t11bd9ed62e8705a2"
+      ]
+    }
+  ]
+}

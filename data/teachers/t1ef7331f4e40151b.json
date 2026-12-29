@@ -1,0 +1,64 @@
+{
+  "id": "t1ef7331f4e40151b",
+  "name": "徐春叶",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "徐春叶"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5582"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuchunye/zh_CN/index.htm"
+        }
+      ],
+      "id": "see7afc6295f18e5e",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "a67a4c4a36260f608765e2c4bc095db10ff63f328235bed744390bc070efdce9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuchunye/zh_CN",
+        "faculty:5582"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuchunye/zh_CN/index.htm",
+      "id": "s5d1075f03f14ca45",
+      "fetched_at": "2026-12-29T16:29:02.317Z",
+      "content_hash": "93e91747c1f1ab1d8e0e2ad211f36c19588cf675a550cf2664ee893a73042710",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐春叶"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1ef7331f4e40151b"
+      ]
+    }
+  ]
+}

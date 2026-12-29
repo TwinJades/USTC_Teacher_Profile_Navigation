@@ -1,0 +1,58 @@
+{
+  "id": "t948b50a223a1d498",
+  "name": "张强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "张强"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:2800"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqiang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s84d09d3d3169967e",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "05e76d26f6ce20fa4a57d5746998d28cd7814add1274347d1af158d294be6638",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqiang1/zh_CN",
+        "faculty:2800"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqiang1/zh_CN/index.htm",
+      "id": "s3f2a9f0f200debcb",
+      "fetched_at": "2026-12-29T16:42:55.806Z",
+      "content_hash": "e4be13251ea6d6a872d87f7086bafab8c511b26e9b1de6116168a7e5f9c8d098",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张强"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t948b50a223a1d498"
+      ]
+    }
+  ]
+}

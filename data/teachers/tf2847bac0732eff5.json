@@ -1,0 +1,88 @@
+{
+  "id": "tf2847bac0732eff5",
+  "name": "姜志全",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "姜志全"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研级高工"
+        ],
+        "ids": [
+          "faculty:8860"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangzhiquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbc425f2d42ef65af",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "4ac0dc8d624cbfb2b5a3ab249cc3c68d71b88573662c66bf79880f34d382b46d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangzhiquan/zh_CN",
+        "faculty:8860"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangzhiquan/zh_CN/index.htm",
+      "id": "sf3cb9eaa94379ce4",
+      "fetched_at": "2026-12-29T16:29:00.830Z",
+      "content_hash": "52cd097cb71c5b608ec017e9222819a2162b06e81785d5bf5555929f62c2d653",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜志全"
+        ],
+        "directions": [
+          "多相催化剂的动态表征和结构－性能关系研究：在不同层次构筑纳米催化模型体系",
+          "利用各种光谱和能谱技术对物质进行测试和分析",
+          "同时致力于构建原位测试表征系统",
+          "力图在原子分子水平上揭示研究体系的构效关系和作用机制"
+        ],
+        "offices": [
+          "中国科学技术大学中校区理化科学实验中心215房间"
+        ],
+        "education": [
+          "1993.9 -- 1998.7 中国科学技术大学 物理化学 本科 学士",
+          "1998.9 -- 2005.1 中国科学院大连化学物理研究所 物理化学 研究生 博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jiangzhiquan/zh_CN/zhym/252496/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jiangzhiquan/zh_CN/skxx/252498/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jiangzhiquan/zh_CN/jxzy/252497/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf2847bac0732eff5"
+      ]
+    }
+  ]
+}

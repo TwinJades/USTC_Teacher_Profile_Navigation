@@ -1,0 +1,142 @@
+{
+  "id": "t650ae0929467e164",
+  "name": "光寿红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "光寿红",
+          "Shouhong Guang"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6925"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1716432e67f7e6fe",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "446fa5e6b58874cf98c514cb7ba2749f7c3e1c918c83d426a8cac203ccdcade8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guangshouhong/zh_CN",
+        "faculty:6925"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "光寿红",
+          "Shouhong Guang"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6925"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd7b157cbd7b5abcb",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "fb02e08931192c1af990514d5e5c6a6dc0866445723f17b999aeb93a0dfe8057",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guangshouhong/zh_CN",
+        "faculty:6925"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/index.htm",
+      "id": "saa34026edfc57ff2",
+      "fetched_at": "2026-12-29T16:29:03.125Z",
+      "content_hash": "e3a76437aec9d32a2e6df3974e8de789bad58090c03d6ed36708015b3c6c27c7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "光寿红",
+          "Shouhong Guang"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "2010.1 -- 至今 中国科学技术大学 生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/zhym/190576/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/jxzy/190577/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/skxx/190578/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/jxcg/190579/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/hjxx/190580/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guangshouhong/zh_CN/zsxx/190581/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t650ae0929467e164"
+      ]
+    }
+  ]
+}

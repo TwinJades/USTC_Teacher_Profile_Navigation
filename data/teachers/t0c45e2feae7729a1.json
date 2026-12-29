@@ -1,0 +1,90 @@
+{
+  "id": "t0c45e2feae7729a1",
+  "name": "刘毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "刘毅"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1596"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd0c523d938012f01",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b79e716694517e71e8f82ae53c5f496801470bd1972eca0cc6d6f222e1792136",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyi/zh_CN",
+        "faculty:1596"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/index.htm",
+      "id": "sf12c495bdbd0cdd6",
+      "fetched_at": "2026-12-29T16:29:02.681Z",
+      "content_hash": "9f630a1fc907a36d2848c5bf8677d81d812dd8ba7e8d3bb3f3f65cdd824d12dc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘毅"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/zhym/20048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/jxzy/20049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/skxx/20050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/jxcg/20051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/hjxx/20052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyi/zh_CN/zsxx/20053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0c45e2feae7729a1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "tb75f542733802f53",
+  "name": "徐军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "徐军"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8868"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa09fff0677ccd829",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "52dfc3e0b49d00add71682ede7a70fffa6559acf132ec6926e36f78bebcf4800",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xujung/zh_CN",
+        "faculty:8868"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/index.htm",
+      "id": "sf7edc25d867b13d2",
+      "fetched_at": "2026-12-29T16:29:02.500Z",
+      "content_hash": "e5dca8cb89d29788989d264a2d48986da75a10b3282f076a01bf23bdca6b2adf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐军"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/zhym/252752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/jxzy/252753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/skxx/252754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/jxcg/252755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/hjxx/252756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xujung/zh_CN/zsxx/252757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb75f542733802f53"
+      ]
+    }
+  ]
+}

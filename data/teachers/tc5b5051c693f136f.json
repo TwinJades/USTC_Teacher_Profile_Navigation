@@ -1,0 +1,80 @@
+{
+  "id": "tc5b5051c693f136f",
+  "name": "岳川",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "岳川"
+        ],
+        "units": [
+          "紫金山天文台"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜紫金山天文台｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:6572950"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（岳川）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572950"
+        }
+      ],
+      "id": "se23f681186d4a347",
+      "fetched_at": "2026-12-29T16:10:56.928Z",
+      "content_hash": "af07843a866206519054144ee20c7def5be32be2f716f6bef66740889667dd23",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572950"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "岳川"
+        ],
+        "units": [
+          "天文与空间科学学院（紫台）"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "directions": [
+          "1、主要研究领域为空间高能粒子探测和宇宙线物理，是暗物质粒子探测卫星”悟空“号数据分析主要负责人之一，长期专注于“悟空“号探测器模拟、在轨标定、物理事例重建和科学数据分析工作，并开展相关的宇宙线物理研究，在空间高能粒子探测技术和数据分析方法等方面具有丰富的科研经验，积极参与未来空间高能望远镜的物理设计和关键技术研究。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜170 天文与空间科学学院（紫台）｜070401 天体物理｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572950"
+        ]
+      },
+      "id": "s09573c997a2048e4",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "5a34546efe6826bd39b1c2463b4b9f7ce8b25e0b50c26c87c01fad88cb1a7015",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572950"
+      ]
+    }
+  ]
+}

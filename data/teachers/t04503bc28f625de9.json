@@ -1,0 +1,147 @@
+{
+  "id": "t04503bc28f625de9",
+  "name": "蒋诗威",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "蒋诗威"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9463"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangshiwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s639592bdd388febc",
+      "fetched_at": "2026-12-29T16:16:51.876Z",
+      "content_hash": "4689bb416cea7d1c78211aa81b9196c6d6412480aa4872f2ddb0bfa566dfb22c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangshiwei/zh_CN",
+        "faculty:9463"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4902&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：大气科学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "蒋诗威"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9463"
+        ],
+        "disciplines": [
+          "大气科学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangshiwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce22f8052e58eec8",
+      "fetched_at": "2026-12-29T16:16:51.928Z",
+      "content_hash": "473459320dd3c790e23dc55756fb70abc41489e17e1ccdad02ede095b6139770",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangshiwei/zh_CN",
+        "faculty:9463"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4916&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：地质学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "蒋诗威"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9463"
+        ],
+        "disciplines": [
+          "地质学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangshiwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "scd25eab3edd4ffb2",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "e7ddae29901b5d8845b9122b6c9e7f48838cc53d91209dc05b58a5635381334e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangshiwei/zh_CN",
+        "faculty:9463"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangshiwei/zh_CN/index.htm",
+      "id": "s8f24ced670c9735e",
+      "fetched_at": "2026-12-29T16:28:59.450Z",
+      "content_hash": "a95f0c0f422d80c955ac842e26eb8b46ae49e2ae8992e717d8ce45425f19a528",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蒋诗威"
+        ],
+        "directions": [
+          "湖泊沉积与古气候重建",
+          "气候变化与人类活动响应"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2021年于中国科学技术大学获博士学位",
+          "2022年获批中国博士后科学基金会面上项目",
+          "2023年获批中国博士后科学基金会特别资助项目"
+        ],
+        "experience": [
+          "2022年获批中国博士后科学基金会面上项目，2023年获批中国博士后科学基金会特别资助项目，2024年获批国家自然科学基金委青年科学基金项目。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t04503bc28f625de9"
+      ]
+    }
+  ]
+}

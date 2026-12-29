@@ -1,0 +1,126 @@
+{
+  "id": "t6c065509221e5e7f",
+  "name": "宋艳枝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "宋艳枝"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4978"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songyanzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc1efa61955c255a7",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "4b1da0919033d6721a8ca54e7bae6f6ee04243e570ec11ae7fc8960f4bd43214",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songyanzhi/zh_CN",
+        "faculty:4978"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "宋艳枝"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "应用数学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yanzhis@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼608"
+        ]
+      },
+      "id": "s65ab0219cfa03c1e",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "77df774ffe9896e727a98dd0d7f9aa092edeec57056f2ce9e35e5b2fd4c748bd",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:宋艳枝:yanzhis@ustc.edu.cn",
+        "email:yanzhis@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songyanzhi/zh_CN/index.htm",
+      "id": "sd8fac5d18de54614",
+      "fetched_at": "2026-12-29T16:28:59.569Z",
+      "content_hash": "58116b4607da4565a376906545eb4781e8cee68674bc77d6e967545310571484",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋艳枝"
+        ],
+        "directions": [
+          "机器学习与工业视觉检测",
+          "计算几何与智能工业设计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "offices": [
+          "东校区新数学楼608"
+        ],
+        "honors": [
+          "曾获“小米青年学者”、墨子杰出青年特资津贴一等资助、蜀山区“最美科技工作者”及专业技术拔尖人才（产业领域）等荣誉"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/songyanzhi/zh_CN/zdylm/927809/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songyanzhi/zh_CN/zdylm/927810/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songyanzhi/zh_CN/zdylm/927811/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6c065509221e5e7f"
+      ]
+    }
+  ]
+}

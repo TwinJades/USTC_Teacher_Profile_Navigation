@@ -1,0 +1,64 @@
+{
+  "id": "te45dd46bd87364ee",
+  "name": "姚奇志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "姚奇志"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "正高级实验师"
+        ],
+        "ids": [
+          "faculty:7134"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yaoqizhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "scb9c199fc949dab6",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "acf0f86fe44b4d15bb23b7eadbe64c16741a028ef0f2b7082b9190215a5454ad",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yaoqizhi/zh_CN",
+        "faculty:7134"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yaoqizhi/zh_CN/index.htm",
+      "id": "sb3776e101b5e5afc",
+      "fetched_at": "2026-12-29T16:29:03.112Z",
+      "content_hash": "16ba0197d08dc9556ec8ea99e527f7badae6b5d19378e5ed3dcfc74d0d432902",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姚奇志"
+        ],
+        "titles": [
+          "正高级实验师"
+        ],
+        "offices": [
+          "科大东区环资楼605"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te45dd46bd87364ee"
+      ]
+    }
+  ]
+}

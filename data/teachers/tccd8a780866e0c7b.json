@@ -1,0 +1,130 @@
+{
+  "id": "tccd8a780866e0c7b",
+  "name": "王鹏飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王鹏飞"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:7118"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "se4569aa0bca38ad4",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3bb7fbee140cf4c7071e65a0fc37d19a0a513074480c9fbfa06c8a6aed9dfe63",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangpengfei1/zh_CN",
+        "faculty:7118"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王鹏飞"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王鹏飞 个人页面",
+          "url": "https://mech.ustc.edu.cn/2022/0414/c4588a551884/page.htm"
+        }
+      ],
+      "id": "s00f895958249be5d",
+      "fetched_at": "2026-12-29T16:45:55.267Z",
+      "content_hash": "eebf4b49f311efcdc2a28220a3df59318b1ad8ac945c11160347cdbb04bcf118",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2022/0414/c4588a551884/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/index.htm",
+      "id": "s78af85fdde7a337d",
+      "fetched_at": "2026-12-29T16:37:34.244Z",
+      "content_hash": "53295ef28dc26c302eee5eb368cc3063fa0ebbd1c92098ae45617899a4d91926",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王鹏飞"
+        ],
+        "emails": [
+          "pfwang5@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:pfwang5@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/zhym/196752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/jxzy/196753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/skxx/196754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/jxcg/196755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/hjxx/196756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangpengfei1/zh_CN/zsxx/196757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tccd8a780866e0c7b",
+        "email:pfwang5@ustc.edu.cn"
+      ]
+    }
+  ]
+}

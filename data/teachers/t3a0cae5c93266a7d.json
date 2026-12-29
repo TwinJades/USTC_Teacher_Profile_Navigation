@@ -1,0 +1,99 @@
+{
+  "id": "t3a0cae5c93266a7d",
+  "name": "徐榭",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "徐榭"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2410"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s06068ab4dac1b05c",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "145f1e3471e0c01f073c336a2d97400bb82e11130e8ac95a248be0cf4db88ffc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuxie/zh_CN",
+        "faculty:2410"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/index.htm",
+      "id": "sa7f56c9b0a107eec",
+      "fetched_at": "2026-12-29T16:29:02.697Z",
+      "content_hash": "9c31313e024291e99e0a3f3a6cea5c64bf8b232a896e81bef0be1c77da428730",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐榭"
+        ],
+        "directions": [
+          "放疗治疗计划软件系统设计和优化",
+          "辐射剂量学在医学影像和放疗中的应用",
+          "工业核辐射探测和辐射防护",
+          "实时蒙特卡洛多粒子（光子、质子、重离子、中子）模拟计算方法"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/zhym/46096/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/jxzy/46097/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/skxx/46098/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/jxcg/46099/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/hjxx/46100/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuxie/zh_CN/zsxx/46101/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3a0cae5c93266a7d"
+      ]
+    }
+  ]
+}

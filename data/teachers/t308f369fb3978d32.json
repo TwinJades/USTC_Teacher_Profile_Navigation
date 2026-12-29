@@ -1,0 +1,128 @@
+{
+  "id": "t308f369fb3978d32",
+  "name": "江慧军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "江慧军",
+          "JIANG Huijun"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2483"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/JiangHuiJun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfd6a44c219cdb58e",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "7f78e6f60e32a61426470aa98ddf654e89115aa10535efe6125b74704fe746eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/JiangHuiJun/zh_CN",
+        "faculty:2483"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "江慧军",
+          "JIANG Huijun"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2483"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/JiangHuiJun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb702e86ecd7b6ea",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "7a39db6d69d061cf3a214d77e27d0c42750b774a53265c153bee95e7e09d53c3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/JiangHuiJun/zh_CN",
+        "faculty:2483"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/JiangHuiJun/zh_CN/index.htm",
+      "id": "sb5284d4da750e734",
+      "fetched_at": "2026-12-29T16:29:01.685Z",
+      "content_hash": "b4bc4159b62fbf9538b3e87ff149d1d8b3dabb795bca9e705adbedaa7352e1fa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "江慧军",
+          "JIANG Huijun"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [
+          "微尺度体系统计动力学理论与计算方法发展",
+          "及其在相关物理、化学、生物体系中的应用"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "honors": [
+          "iChEM Fellow"
+        ],
+        "groups": [
+          "精准智能化学全国重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t308f369fb3978d32"
+      ]
+    }
+  ]
+}

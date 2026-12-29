@@ -1,0 +1,40 @@
+{
+  "id": "t1ea1ccb0c1f5765d",
+  "name": "王晓晨",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王晓晨"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "动力系统"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "xcwang97@ustc.edu.cn"
+        ],
+        "offices": [
+          "1502"
+        ]
+      },
+      "id": "s2031a8ead23ff765",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "03e1147f26450031e6f50ee7432f535d5e197748ebaebfb619f95a212dda0e5a",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:王晓晨:xcwang97@ustc.edu.cn",
+        "email:xcwang97@ustc.edu.cn"
+      ]
+    }
+  ]
+}

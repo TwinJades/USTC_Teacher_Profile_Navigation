@@ -1,0 +1,76 @@
+{
+  "id": "tb1400b3e34dac753",
+  "name": "秦琳琳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "秦琳琳"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4375"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinlinlin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s29c8c6c884e6fb5d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "84e8144bec256d29fcb95fcaf38886276220d8589d496c9c1b0cbe63f39bc592",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinlinlin/zh_CN",
+        "faculty:4375"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinlinlin/zh_CN/index.htm",
+      "id": "sd59129ab0fb2f8dd",
+      "fetched_at": "2026-12-29T16:29:03.143Z",
+      "content_hash": "1275cd093ecbad5c01bed94cfe4b78f975f62bd37041889494dcd476f42bdbbd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦琳琳"
+        ],
+        "directions": [],
+        "titles": [
+          "讲师"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "phones": [
+          "0551-63601519"
+        ],
+        "education": [
+          "中国科学技术大学信息科学技术学院自动化系高级工程师、硕士生导师",
+          "中国科学技术大学自动化系控制理论与控制工程专业博士生"
+        ],
+        "experience": [
+          "2010年10月-2011年8月，荷兰瓦赫宁根大学，访问学者"
+        ],
+        "birth_year": 1975
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb1400b3e34dac753"
+      ]
+    }
+  ]
+}

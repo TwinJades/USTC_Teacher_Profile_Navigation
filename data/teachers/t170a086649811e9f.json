@@ -1,0 +1,106 @@
+{
+  "id": "t170a086649811e9f",
+  "name": "石震波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "石震波",
+          "Zhenbo Shi"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:24274"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/SHIZHENBO/zh_CN/index.htm"
+        }
+      ],
+      "id": "s75ccfdb5740605ca",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "c46c9a86453835adfc344bda229e97f8aef51bb35662b4847b4801c3569fd8d8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/SHIZHENBO/zh_CN",
+        "faculty:24274"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "石震波"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "人工智能安全",
+          "计算机视觉",
+          "AI for Science"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "zbshi@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "石震波 个人页面",
+          "url": "https://cs.ustc.edu.cn/2025/0623/c23240a688847/page.htm"
+        }
+      ],
+      "id": "sf42138ec7db4f785",
+      "fetched_at": "2026-12-29T16:45:55.715Z",
+      "content_hash": "ee93aa485ea00060923491173183c77c108967f8d01a474f7fc824bd4a5f6be1",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2025/0623/c23240a688847/page.htm",
+        "email:zbshi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/SHIZHENBO/zh_CN/index.htm",
+      "id": "s2747c0980c13c061",
+      "fetched_at": "2026-12-29T16:29:02.244Z",
+      "content_hash": "35a03cb008d7ca7662bf6a97c6881f3d20ecbe9ed44c3c7005e8c576228a4ec4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石震波"
+        ],
+        "directions": [
+          "AI for Science"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t170a086649811e9f"
+      ]
+    }
+  ]
+}

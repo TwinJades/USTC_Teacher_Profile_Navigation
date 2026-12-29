@@ -1,0 +1,96 @@
+{
+  "id": "t6791525d31c84565",
+  "name": "周泽然",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "周泽然"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5882"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbc0faec7f5f3c8fc",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "126c92908a944836213da7d7390d3edc2b5a0d05b3944a0fe8052a0887d1bae4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouzeran/zh_CN",
+        "faculty:5882"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/index.htm",
+      "id": "s03bc3396febe953c",
+      "fetched_at": "2026-12-29T16:38:14.155Z",
+      "content_hash": "a7937470d1793ca9d858814cce4520f7a56c3993e92805ad7d341d76d1aafa14",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周泽然"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/zhym/157200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/jxzy/157201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/skxx/157202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/jxcg/157203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/hjxx/157204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouzeran/zh_CN/zsxx/157205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6791525d31c84565"
+      ]
+    }
+  ]
+}

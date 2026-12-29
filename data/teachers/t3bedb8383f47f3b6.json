@@ -1,0 +1,181 @@
+{
+  "id": "t3bedb8383f47f3b6",
+  "name": "张结",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "张结"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4115"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jzhang6/zh_CN/index.htm"
+        }
+      ],
+      "id": "s703c9dd208f0ac85",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "0e6ff91603b9ced26840ac147d957aef722f6dc0151bcf185b4e332d9f7fddbb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jzhang6/zh_CN",
+        "faculty:4115"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张结"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:4115"
+        ],
+        "disciplines": [
+          "信息与通信工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jzhang6/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1059e526879802d1",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "410d29aa72097c63e0a5fed92da1f37fc0d543cd09dbeb122c3bcb7f7726a183",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jzhang6/zh_CN",
+        "faculty:4115"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list5.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张结"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "具身听觉计算",
+          "分布式麦克风阵列",
+          "脑启发语音信号处理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张结 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2020/0508/c2615a420335/page.htm"
+        }
+      ],
+      "id": "s729e9e46fde4485d",
+      "fetched_at": "2026-12-29T16:45:56.355Z",
+      "content_hash": "f8bdbd0d19f91e1faf61bca3b06e3b4fda98501ed89a6d888d8dcde0f75bed13",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2020/0508/c2615a420335/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jzhang6/zh_CN/index.htm",
+      "id": "s534da6c90453a575",
+      "fetched_at": "2026-12-29T16:28:59.906Z",
+      "content_hash": "0b195eadd8402b3edeacfd6ff265e48c72afc3e2e1f07d96470a35281b7c676d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张结"
+        ],
+        "directions": [
+          "分布式麦克风阵列语音信号处理",
+          "面向听力器具的耳语音信号处理(双耳声源定位、分离与增强)"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "jzhang6@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学西区科技实验楼西座416、高新园区信智楼A203"
+        ],
+        "education": [
+          "2015.11 -- 2020.1 Delft University of Technology (TU Delft) 信号与信息处理 博士研究生毕业 博士 导师: Richard C. Hendriks, Richard Heusdens, Alle-Jan van der Veen",
+          "2012.9 -- 2015.7 北京大学 计算机应用技术 研究生 硕士 导师：刘宏",
+          "2008.9 -- 2012.7 云南大学 信息与通信工程 本科 学士"
+        ],
+        "experience": [
+          "2025.4 -- 至今 中国科学技术大学信息科学技术学院 副教授",
+          "2020.3 -- 2025.3 中国科学技术大学电子工程与信息科学6系 特任副研究员"
+        ],
+        "recruitment": [
+          "科研建议 温情记忆 扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张结 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/jzhang6/zh_CN/index.htm 副教授 电子邮箱： 职务：Associate Professor 学历：研究生(博士)毕业 办公地点：中国科学技术大学西区科技实验楼西座416、高新园区信智楼A203 联系方式：jzhang6@ustc.edu.cn 学位：博士 毕业院校：荷兰代尔夫特理工大学（TU Delft） 学科： 信息与通信工程",
+          "欢迎您的访问",
+          "学历：研究生(博士)毕业"
+        ],
+        "ids": [
+          "email:jzhang6@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/jzhang6/zh_CN/zdylm/999271/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jzhang6/zh_CN/zdylm/999273/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3bedb8383f47f3b6",
+        "email:jzhang6@ustc.edu.cn"
+      ]
+    }
+  ]
+}

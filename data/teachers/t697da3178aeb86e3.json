@@ -1,0 +1,94 @@
+{
+  "id": "t697da3178aeb86e3",
+  "name": "居晓宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "居晓宇"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:23915"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/juxiaoyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd2a75b4263c7cace",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "1d7e478c9f5701d8a8d816ddbd9dd606281c2d205d49f0e293fa8e80e4fe376e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/juxiaoyu/zh_CN",
+        "faculty:23915"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/juxiaoyu/zh_CN/index.htm",
+      "id": "s6483bbf6bc4a6ea4",
+      "fetched_at": "2026-12-29T16:28:59.831Z",
+      "content_hash": "7b1ba71303971342bde3a03ff9605cf1e686f5d6ea59f8b9d1346cbcc95ffb48",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "居晓宇"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "ju.xiaoyu@ustc.edu.cn"
+        ],
+        "offices": [
+          "State Key Laboratory of Fire Science, University of Science and Technology of China, Hefei, 230026, Anhui, P. R. China"
+        ],
+        "honors": [
+          "火灾安全全国重点实验室（中国科学院）副主任、国家优秀青年科学基金（海外）获得者",
+          "国际火灾安全科学学会副主席、国际燃烧学会会士）和美国加州大学伯克利分校（合作导师：Michael J. Gollner教授",
+          "并担任国际燃烧会议火灾分会场主席、美国燃烧会议火灾分会主席、The Innovation Energy青年编委、Fire期刊客座编辑、国际火灾安全科学学会青年学者委员会委员等"
+        ],
+        "groups": [
+          "城市火灾防控研究团队",
+          "火灾安全全国重点实验室"
+        ],
+        "ids": [
+          "scholar:Cn9W2tIAAAAJ",
+          "email:ju.xiaoyu@ustc.edu.cn"
+        ],
+        "undergraduate": "热烈欢迎安全科学与工程、消防工程、工程热物理、化学与材料科学、流体力学、新能源、计算机科学与技术、机械工程等专业的本科生、研究生、特任副研究员、博士后加入本团队。"
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=Cn9W2tIAAAAJ&hl=zh-CN"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t697da3178aeb86e3",
+        "email:ju.xiaoyu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

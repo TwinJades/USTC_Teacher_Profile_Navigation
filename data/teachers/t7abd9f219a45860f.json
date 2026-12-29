@@ -1,0 +1,141 @@
+{
+  "id": "t7abd9f219a45860f",
+  "name": "史毅茜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "史毅茜"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2376"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb9282363ed5bb6f5",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "cf3bf22d01d0b36018d8111479aa179dc17cc162566c289664f62a2a8ecdd1da",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyiqian/zh_CN",
+        "faculty:2376"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "史毅茜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yqshi@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600210"
+        ],
+        "offices": [
+          "1407"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "史毅茜 教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sabc6da7923af9852",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "8d2c5a45c3e7a9f0b8b34b115bc86dff1276f64b46037c97cbc0eb1915727ae7",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyiqian/zh_CN",
+        "email:yqshi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/index.htm",
+      "id": "s7496de0b9c021d02",
+      "fetched_at": "2026-12-29T16:36:02.787Z",
+      "content_hash": "d6390bf370cb1de08bef8f198fb3e4a49b82af1f5fac218ece039d88d02980b0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "史毅茜"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/zhym/45008/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/jxzy/45009/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/skxx/45010/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/jxcg/45011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/hjxx/45012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shiyiqian/zh_CN/zsxx/45013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7abd9f219a45860f"
+      ]
+    }
+  ]
+}

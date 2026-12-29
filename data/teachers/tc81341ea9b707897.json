@@ -1,0 +1,35 @@
+{
+  "id": "tc81341ea9b707897",
+  "name": "黎浩书",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黎浩书"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "lihaoshu@ustc.edu.cn"
+        ]
+      },
+      "id": "s9f8407248005895a",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "2cda3c70daf7cc52755f5157663c407da2f69cc8f8ca50323157cd39c025dbe0",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:黎浩书:lihaoshu@ustc.edu.cn",
+        "email:lihaoshu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

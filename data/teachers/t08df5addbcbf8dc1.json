@@ -1,0 +1,113 @@
+{
+  "id": "t08df5addbcbf8dc1",
+  "name": "姜海峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "姜海峰"
+        ],
+        "units": [
+          "工程与应用物理系",
+          "中国科学院量子信息与量子科技创新研究院"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6378"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jianghaifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "se40c4438be8f146f",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "8c762ffa3bbaef930e470f07d64dde29a61a8643333d30b7052d64954831a195",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jianghaifeng/zh_CN",
+        "faculty:6378"
+      ]
+    },
+    {
+      "url": "https://eap.ustc.edu.cn/15069/list2.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资概览",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "姜海峰"
+        ],
+        "units": [
+          "物理学院",
+          "工程与应用物理系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "姜海峰 个人页面",
+          "url": "https://eap.ustc.edu.cn/2021/0412/c15089a480295/page.htm"
+        }
+      ],
+      "id": "s9210cf1c88f95736",
+      "fetched_at": "2026-12-29T16:45:53.294Z",
+      "content_hash": "613bcfa751ce4245e31bb62e2d519bcb9e95d42d05350d602af4d747f17ada70",
+      "collector": "colleges",
+      "anchors": [
+        "eap.ustc.edu.cn/2021/0412/c15089a480295/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jianghaifeng/zh_CN/index.htm",
+      "id": "se807895033fab18e",
+      "fetched_at": "2026-12-29T16:29:00.181Z",
+      "content_hash": "7cfaf28465fc17db5591214e4b991f632ff6e83f6bf280ea90d93cf72a88d3d3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜海峰"
+        ],
+        "directions": [],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2010年获得巴黎第十三大学博士学位"
+        ],
+        "experience": [
+          "姜海峰，1973年生于黑龙江，无党派人士，中国科技大学研究员，2010年获得巴黎第十三大学博士学位，先后在上海光机所、国家授时中心、法国巴黎天文台、美国NIST和中国科大从事时频技术研究，主要聚焦超稳激光源、飞秒光频梳、光生微波源等装置研制，研制的仪器在国家授时中心、中国科大、华东师大等单位有效支撑了基准频标、精密光谱等多种精密物理测量应用。"
+        ],
+        "groups": [
+          "量子光学实验室"
+        ],
+        "birth_year": 1973
+      },
+      "collector": "detail",
+      "anchors": [
+        "t08df5addbcbf8dc1"
+      ]
+    }
+  ]
+}

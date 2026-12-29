@@ -1,0 +1,90 @@
+{
+  "id": "t786531d7337104f3",
+  "name": "唐雷雷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "唐雷雷"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:6153"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4f437b0d42f050bf",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "045b6d442ba4a92db387f171aff5d3eeeb464488f73adba36bda1cc60e752b0d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangleilei/zh_CN",
+        "faculty:6153"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/index.htm",
+      "id": "sb767d0bf39edfd0b",
+      "fetched_at": "2026-12-29T16:29:02.511Z",
+      "content_hash": "2146540b197ea1d5359a524adc6e65b08d08dfa5072620c69448d3fad5586241",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐雷雷"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/zhym/165872/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/jxzy/165873/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/skxx/165874/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/jxcg/165875/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/hjxx/165876/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tangleilei/zh_CN/zsxx/165877/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t786531d7337104f3"
+      ]
+    }
+  ]
+}

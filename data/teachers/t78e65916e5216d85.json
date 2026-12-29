@@ -1,0 +1,91 @@
+{
+  "id": "t78e65916e5216d85",
+  "name": "纳德",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "纳德"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3021"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb501bd791fb2f97",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9104fd882da5312139e7e16d798c18912b0ff99f5eb758a553b44efb90acb82b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nade/zh_CN",
+        "faculty:3021"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/nade/zh_CN/index.htm",
+      "id": "se23d37b125824667",
+      "fetched_at": "2026-12-29T16:35:32.334Z",
+      "content_hash": "3b544ff0e5c72e196dc4db380c53924424f0d5daf97f6550209abbba08aa8820",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "纳德"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/zhym/65648/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/jxzy/65649/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/skxx/65650/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/jxcg/65651/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/hjxx/65652/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/nade/zh_CN/zsxx/65653/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t78e65916e5216d85"
+      ]
+    }
+  ]
+}

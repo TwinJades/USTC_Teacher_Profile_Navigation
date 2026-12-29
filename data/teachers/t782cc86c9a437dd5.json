@@ -1,0 +1,128 @@
+{
+  "id": "t782cc86c9a437dd5",
+  "name": "陈先进",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "陈先进"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:6606"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s06164af5d2ed1644",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "04a9489555878775938af6b9afe16a715686b0af5af29e02d032a96a57fb66d6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxianjin/zh_CN",
+        "faculty:6606"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈先进"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "emails": [
+          "chenxjin@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607297"
+        ],
+        "offices": [
+          "1225"
+        ]
+      },
+      "id": "sd9bf58d499795254",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "6a455d9389af10e446638a31a7c11de0ec38306592c12da92cc4b864c98d97c6",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:陈先进:chenxjin@ustc.edu.cn",
+        "email:chenxjin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/index.htm",
+      "id": "sa31b13339dcefd5f",
+      "fetched_at": "2026-12-29T16:29:02.446Z",
+      "content_hash": "5b202d8c7b008b5202af84b0b791a1818968fba83742b65cb50d3b6b230fe663",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈先进"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/zhym/180368/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/jxzy/180369/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/skxx/180370/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/jxcg/180371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/hjxx/180372/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianjin/zh_CN/zsxx/180373/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t782cc86c9a437dd5"
+      ]
+    }
+  ]
+}

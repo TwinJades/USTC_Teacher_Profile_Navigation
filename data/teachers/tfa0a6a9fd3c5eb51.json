@@ -1,0 +1,111 @@
+{
+  "id": "tfa0a6a9fd3c5eb51",
+  "name": "解扬洋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "解扬洋"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8310"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd73dc547332ffc94",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "795a31868147fbf47c9a8f9f1a927659e932dc3a8b6d34b2f3beb961c5626dfb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jieyangyang/zh_CN",
+        "faculty:8310"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/index.htm",
+      "id": "s972dda18fee91e89",
+      "fetched_at": "2026-12-29T16:29:02.571Z",
+      "content_hash": "8c110332deb0d42ba2189530c3ba8ab5248a99e7709af86baf25558698675f2a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "解扬洋"
+        ],
+        "directions": [
+          "定价与库存动态控制",
+          "供应链协调合同",
+          "顾客选择行为"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2007-2011 清华大学自动化系 自动化专业学士",
+          "2011-2017 清华大学自动化系 控制科学与工程专业博士"
+        ],
+        "experience": [
+          "2017-2018 香港城市大学 商学院 博士后",
+          "2018-现在 中国科学技术大学 管理学院 特任副教授"
+        ],
+        "recruitment": [
+          "对学术研究有兴趣，具备一定数学基础。",
+          "加入中国科学技术大学前，于香港城市大学商学院担任博士后研究员。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/zhym/234896/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/jxzy/234897/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/skxx/234898/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/jxcg/234899/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/hjxx/234900/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jieyangyang/zh_CN/zsxx/234901/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfa0a6a9fd3c5eb51"
+      ]
+    }
+  ]
+}

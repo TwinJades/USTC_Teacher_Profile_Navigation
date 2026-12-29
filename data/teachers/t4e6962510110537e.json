@@ -1,0 +1,135 @@
+{
+  "id": "t4e6962510110537e",
+  "name": "田涌波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "田涌波"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7801"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "scc0f50a9ff3b498f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "95141e7d48a74ead55bed5404e087001aa4381740b12e25e94bd84e2000dd9e5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianyongbo/zh_CN",
+        "faculty:7801"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "田涌波"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "tyb@ustc.edu.cn"
+        ],
+        "offices": [
+          "1322"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "田涌波 教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda095a7e533d31e8",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "3ef4c8c767b51019b833120d210e12fbcffbfa54513d9d202dd6373c56fca3a4",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianyongbo/zh_CN",
+        "email:tyb@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/index.htm",
+      "id": "s95495fa9a99f3225",
+      "fetched_at": "2026-12-29T16:35:55.345Z",
+      "content_hash": "78e37fec6b2e123352ce181fbe9d2c018b1975a7d9f90ad1228c3a94afa566f7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田涌波"
+        ],
+        "directions": [
+          "数学物理"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/zhym/218608/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/jxzy/218609/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/skxx/218610/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/jxcg/218611/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/hjxx/218612/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tianyongbo/zh_CN/zsxx/218613/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4e6962510110537e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "tcea92684ed426361",
+  "name": "刘锐",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘锐"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2594"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd7cc166f02a16583",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "5c8a61a2a64eb63d51b5c5210687f08a2e9f7071e968ec6eb869ce04f5bfe8fc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liurui1/zh_CN",
+        "faculty:2594"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘锐"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "副教授/特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘锐 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2016/0707/c2771a21783/page.htm"
+        }
+      ],
+      "id": "sc61ccbf4172d0042",
+      "fetched_at": "2026-12-29T16:45:57.080Z",
+      "content_hash": "a17dc57d219d9e73b18dda512aca90d9f040d7e6de048daa1b8e5f639aedc32a",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2016/0707/c2771a21783/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/index.htm",
+      "id": "sf96ce759036ed470",
+      "fetched_at": "2026-12-29T16:41:36.024Z",
+      "content_hash": "2cff45847c3cd99d0a2084af36007b0421f682730ed1c43f3462a1fc7b1bc388",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘锐"
+        ],
+        "directions": [
+          "生命科学史",
+          "近现代科学技术史"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2007-2010中国科学技术大学科技史与科技考古系硕士研究生",
+          "2010-2014中国科学技术大学科技史与科技考古系博士研究生"
+        ],
+        "experience": [
+          "2010-2012 安徽省选调生",
+          "2014-至今中国科学技术大学科技史与科技考古系博士后、特任副研究员、副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/zhym/51984/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/jxzy/51985/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/skxx/51986/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/jxcg/51987/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/hjxx/51988/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/zsxx/51989/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcea92684ed426361"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "t74cd8c28a505c485",
+  "name": "程绍银",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "程绍银"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2343"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb3c0fcb9fd801cbe",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "a183c1a77a87f8990ea8563ccf2c21b24ab1776261448817dc27f56691112244",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengshaoyin/zh_CN",
+        "faculty:2343"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程绍银"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "程绍银 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm"
+        }
+      ],
+      "id": "sdc973ad82053f26e",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "e3cb4b54c7e0f2030e55ba491c95ed99cb448271b1ea273fe4a0d20600287db5",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/index.htm",
+      "id": "s55c93d8bd65285bf",
+      "fetched_at": "2026-12-29T16:43:14.676Z",
+      "content_hash": "0b445d90da1568c66783f3173e46931c3267672ccd29dcfad41a371e6eb714cb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程绍银"
+        ],
+        "directions": [
+          "智能系统与软件安全：软件脆弱性，二进制程序分析，智能系统安全，信息安全测评"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2003.9 -- 2009.6 中国科学技术大学 计算机科学与技术 博士研究生毕业 博士",
+          "1999.9 -- 2003.6 中国科学技术大学 信息安全 大学本科毕业 学士"
+        ],
+        "experience": [
+          "2003.7 -- 至今 中国科学技术大学 信息科学技术学院/网络空间安全学院 助教/讲师/副教授",
+          "2014.5 -- 2015.5 美国纽约州立大学石溪分校 访问学者"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 程绍银 电子邮箱： 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "birth_year": 1981
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/zhym/993410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/hjxx/993411/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/zsxx/993413/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t74cd8c28a505c485"
+      ]
+    }
+  ]
+}

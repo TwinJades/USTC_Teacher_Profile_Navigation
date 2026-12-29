@@ -1,0 +1,123 @@
+{
+  "id": "tfadedd49a80ef2b1",
+  "name": "王晓蓉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "王晓蓉"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:8753"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8d9ce182a8b982a9",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "69ea6da9bd1ed9e902be6a0e76e9c36632c2eeb21cc112171a898261cf7ed8dc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiaorong1/zh_CN",
+        "faculty:8753"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王晓蓉"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "wxr@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王晓蓉 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602578/page.htm"
+        }
+      ],
+      "id": "sf907b4c30e3eb4ab",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "c17b0c3ab6cc96d458ac14ad207b597ae573964cd7ee94f6ccc4757beb59deae",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602578/page.htm",
+        "email:wxr@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/index.htm",
+      "id": "sa61bf0369b7401ee",
+      "fetched_at": "2026-12-29T16:29:02.525Z",
+      "content_hash": "f254706eece4aaf10e5f100e2c07660acb784efbb1c199cd8ea4c7e5ca4ed2f4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王晓蓉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/zhym/249072/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/jxzy/249073/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/skxx/249074/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/jxcg/249075/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/hjxx/249076/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/zsxx/249077/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfadedd49a80ef2b1"
+      ]
+    }
+  ]
+}

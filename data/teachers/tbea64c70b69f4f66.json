@@ -1,0 +1,93 @@
+{
+  "id": "tbea64c70b69f4f66",
+  "name": "张佳妹",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "张佳妹"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:7038"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc632a82c73269482",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "d0e572f50aef0e8748b6a5c03f490103a89a0b89ddd592f960c0fd56d2ddb2b1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjiamei/zh_CN",
+        "faculty:7038"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/index.htm",
+      "id": "sd5998926f8febcec",
+      "fetched_at": "2026-12-29T16:41:26.967Z",
+      "content_hash": "72eb1f7c835da7115d30accd42ac5f23ae00b7367a32343aba94e058653adbe9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张佳妹"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/zhym/194192/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/jxzy/194193/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/skxx/194194/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/jxcg/194195/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/hjxx/194196/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjiamei/zh_CN/zsxx/194197/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbea64c70b69f4f66"
+      ]
+    }
+  ]
+}

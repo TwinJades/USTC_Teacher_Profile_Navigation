@@ -1,0 +1,80 @@
+{
+  "id": "t1f564cd2b8381159",
+  "name": "邱榕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "邱榕"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5388"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiurong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0a9393410650b54b",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "f0a5691796e681eb26d69a22a24c41e0ac2f398add4f3d070e5570d246b4c47e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiurong/zh_CN",
+        "faculty:5388"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiurong/zh_CN/index.htm",
+      "id": "s49f23afb9805bacc",
+      "fetched_at": "2026-12-29T16:38:25.526Z",
+      "content_hash": "51f864e0122eae892f1d2e8f10146ad76ec8d647c4b7e4dfd4709d172e4e4c92",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邱榕"
+        ],
+        "directions": [
+          "化学反应动力学机理",
+          "火灾调查",
+          "火灾毒害物质的生成及其损伤机理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2021.9 - 2021.9 江苏理工大学生物与环境工程学院博士(1999)",
+          "2021.9 - 2021.9 江苏理工大学生物与环境工程学院硕士(1996)",
+          "江苏理工大学生物与环境工程学院硕士(1996)"
+        ],
+        "experience": [
+          "2021.9 - 2021.9 清华大学化学工程联合国家重点实验室合作研究（1999）",
+          "2021.9 - 2021.9 火灾科学国家重点实验室博士后（2000-2002）",
+          "2021.9 - 2021.9 火灾科学国家重点实验室副教授（2002至今）"
+        ],
+        "groups": [
+          "清华大学化学工程联合国家重点实验室",
+          "火灾科学国家重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1f564cd2b8381159"
+      ]
+    }
+  ]
+}

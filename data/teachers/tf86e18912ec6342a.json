@@ -1,0 +1,115 @@
+{
+  "id": "tf86e18912ec6342a",
+  "name": "张力",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "张力"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2997"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangli/zh_CN/index.htm"
+        }
+      ],
+      "id": "sedd4da02da013ac6",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a93cbcde02b7766b29d37e14f065ff013d54defa4e7c9fae080a8c937bba98d9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangli/zh_CN",
+        "faculty:2997"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangli/zh_CN/index.htm",
+      "id": "s825adbd10ce3d2b4",
+      "fetched_at": "2026-12-29T16:28:59.938Z",
+      "content_hash": "c16c068373b0c3a2e0d57ef956d79e780a44d3f13f0adc02e1552ae0b9d9e630",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张力"
+        ],
+        "directions": [
+          "实验岩石学",
+          "扩散动力学",
+          "岩浆脱气",
+          "金属元素富集"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "zl12345@ustc.edu.cn"
+        ],
+        "offices": [
+          "东区教学行政楼"
+        ],
+        "education": [
+          "2009.9 -- 2013.7 中国科学技术大学 地球化学 本科 学士",
+          "2013.9 -- 2019.5 中国科学技术大学 地质学 研究生(博士)毕业 博士"
+        ],
+        "experience": [
+          "2026.4 -- 至今 中国科学技术大学 地球和空间科学学院 副研究员",
+          "2022.3 -- 2026.3 中国科学技术大学 地球和空间科学学院 特任副研究员",
+          "2019.5 -- 2022.2 中国科学技术大学 地球和空间科学学院 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 张力 副研究员 硕士生导师 电子邮箱： 学历：博士研究生毕业 办公地点：东区教学行政楼 联系方式：zl12345@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "2019-2026任中国科学技术大学博士后和特任副研究员。",
+          "学历：博士研究生毕业"
+        ],
+        "ids": [
+          "email:zl12345@ustc.edu.cn"
+        ],
+        "birth_year": 1991
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli/zh_CN/zdylm/1031916/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli/zh_CN/zdylm/1031917/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangli/zh_CN/zdylm/1031918/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf86e18912ec6342a",
+        "email:zl12345@ustc.edu.cn"
+      ]
+    }
+  ]
+}

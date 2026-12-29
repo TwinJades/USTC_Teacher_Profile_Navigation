@@ -1,0 +1,40 @@
+{
+  "id": "t30857dfbdf0e7a1d",
+  "name": "程元元",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程元元"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "chyy@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼604"
+        ]
+      },
+      "id": "s782004aaa9f0516b",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "51a84396e6a21a37e42ca50ded2d85026a0206702d40b197bdb71abd89f242dc",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:程元元:chyy@ustc.edu.cn",
+        "email:chyy@ustc.edu.cn"
+      ]
+    }
+  ]
+}

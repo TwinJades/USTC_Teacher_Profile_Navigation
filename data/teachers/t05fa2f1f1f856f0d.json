@@ -1,0 +1,130 @@
+{
+  "id": "t05fa2f1f1f856f0d",
+  "name": "陈东明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "陈东明"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6654"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chendongming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2e16f9272d2e7df4",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "6ae1118396bda71ce4a47ba7cdd22ab0e54723335bd66e6b76138f9cca5edad0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chendongming/zh_CN",
+        "faculty:6654"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈东明"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "dmchen@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606145"
+        ]
+      },
+      "id": "s0838a21644061e76",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "db5be7551038cd5f4748efea827fff06c467b51729cd4297fee12385bc59e59c",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:陈东明:dmchen@ustc.edu.cn",
+        "email:dmchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chendongming/zh_CN/index.htm",
+      "id": "s4c3e3345a63633f8",
+      "fetched_at": "2026-12-29T16:37:51.189Z",
+      "content_hash": "bb6fb35ce520b9d55bd5ca091159df387c5e2d01600bedc5080122c4d12b8ed2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈东明"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "拉曼光谱与分子结构",
+          "分子光谱的量子化学计算",
+          "分子聚集体、分子复合物的结构与谱学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "dmchen@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606145"
+        ],
+        "education": [
+          "1992-1997 香港科技大学化学系，攻读博士",
+          "1986-1989 中国科学技术大学近代化学系，攻读硕士",
+          "1980-1984 山东大学物理系，本科学习"
+        ],
+        "experience": [
+          "2004- 中国科学技术大学化学物理系，任教授",
+          "2000-2004 中国科学技术大学化学物理系，任副教授",
+          "1989-2000 中国科学技术大学化学物理系，任助教、讲师"
+        ],
+        "ids": [
+          "email:dmchen@ustc.edu.cn"
+        ],
+        "birth_year": 1963
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://dcp.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t05fa2f1f1f856f0d",
+        "email:dmchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "t979e3b6d7b19b529",
+  "name": "方文娟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "方文娟"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8334"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9e161590cf7669af",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "6f1781be2188592ed6d574bc2dfb82732b51be3b47aadc55e982aef6adcfabc5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangwenjuan/zh_CN",
+        "faculty:8334"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "方文娟"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:5672"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（方文娟）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=5672"
+        }
+      ],
+      "id": "s7b0b85c7e421e7da",
+      "fetched_at": "2026-12-29T16:10:56.912Z",
+      "content_hash": "f2d4fb71f9e1ba4eff73423d684ab8190e77f5fff67e88a0bfc0bf4e1f795862",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5672"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "方文娟"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070400 天文学"
+        ],
+        "directions": [
+          "1、基础物理的宇宙学检验(暗能量、修正引力、中微子质量等)",
+          "2、宇宙学巡天项目（DESI、CSST、WFST、AliCPT等）"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070400 天文学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:5672"
+        ]
+      },
+      "id": "sff179be4ddd399a5",
+      "fetched_at": "2026-12-29T16:10:56.949Z",
+      "content_hash": "28d3898e99026691bf5f4647687d19b83995bd1e77f1c4a137f5d663a88bd5a5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5672"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "方文娟"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "教授、研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "方文娟 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/1020/c14965a259665/page.htm"
+        }
+      ],
+      "id": "s308711145bc8f8f4",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "c4cf455ff6b911e52d9aeea326392f867170e4876ff9411e18bacc741383392b",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/1020/c14965a259665/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/index.htm",
+      "id": "s7960bd2f6bffd3c7",
+      "fetched_at": "2026-12-29T16:29:02.369Z",
+      "content_hash": "0c73e0cb505f0978d5d56851b587e3f4819c6cb3343d34a9ef54fa6db8b795d0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方文娟"
+        ],
+        "directions": [
+          "探测原初引力波",
+          "基于天体物理的宇宙学探针",
+          "引力理论的宇宙学检验",
+          "暗能量探测"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 2009年于美国哥伦比亚大学获得博士学位",
+          "2021.9 -- 2021.9 2003年毕业于北京大学物理系，获学士学位"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2018年9月任特任教授",
+          "2021.9 -- 2021.9 2016年起任中国科学技术大学天文系特任研究员",
+          "2021.9 -- 2021.9 先后在美国密歇根大学和伊利诺伊大学香槟分校从事博士后研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/zhym/235664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/jxzy/235665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/skxx/235666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/jxcg/235667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/hjxx/235668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fangwenjuan/zh_CN/zsxx/235669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t979e3b6d7b19b529"
+      ]
+    }
+  ]
+}

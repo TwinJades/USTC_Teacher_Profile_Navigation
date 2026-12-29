@@ -1,0 +1,175 @@
+{
+  "id": "tbd09926ee4b38e6d",
+  "name": "陈香兰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "陈香兰"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1486"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxianglan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s69947c5039bddf01",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "78323d96f242350b16fabbbf5550f07f4b74924ec1daea00aa910895b81abdf1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxianglan/zh_CN",
+        "faculty:1486"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈香兰"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "操作系统",
+          "时间可预测计算"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xlanchen@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈香兰 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0120/c23239a468933/page.htm"
+        }
+      ],
+      "id": "sb8c7a30feab3a438",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "e3c8119a2859d9c6dcb6f5bd1cc57741ac07bdf73bbc0058fc5b751a1cbcdc4c",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0120/c23239a468933/page.htm",
+        "email:xlanchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxianglan/zh_CN/index.htm",
+      "id": "sb25a43e670cca853",
+      "fetched_at": "2026-12-29T16:41:51.914Z",
+      "content_hash": "a71b3de8b47aaa7a4f2ec8764a38e56eb6ec7f22ad53b83cee92dca09c30c17d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈香兰"
+        ],
+        "directions": [
+          "实时系统",
+          "操作系统",
+          "时间可预测计算",
+          "智能计算系统"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 陈香兰 副教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "birth_year": 1977
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianglan/zh_CN/zdylm/997540/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianglan/zh_CN/zdylm/997541/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianglan/zh_CN/zdylm/997542/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbd09926ee4b38e6d"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2021/0120/c23239a468933/page.htm",
+      "title": "陈香兰 · 学院主页",
+      "id": "scde1492638ae2a65",
+      "fetched_at": "2026-12-29T17:13:43.956Z",
+      "content_hash": "fbcff063579a695690b40085f623ac839b8a2a035ac2c04f5525284aa197665d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈香兰"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "操作系统",
+          "时间可预测计算"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "emails": [
+          "xlanchen@ustc.edu.cn"
+        ],
+        "education": [
+          "2007年获得中国科学技术大学计算机软件与理论专业博士学位",
+          "2000年获得中国科学技术大学计算机科学与技术专业学士学位、经济法（双）学位"
+        ],
+        "experience": [
+          "2017年10月-2018年10月美国芝加哥大学计算机系访问学者，合作者是卢山教授；"
+        ],
+        "honors": [
+          "2015年中国科学技术大学惠普信息科学青年教师奖 2014年第三届青年教师教学基本共竞赛三等奖 2009年校优秀辅导员 2008年安徽省教育成果二等奖（4/5） 2008年校教育成果一等奖（4/5）"
+        ],
+        "ids": [
+          "email:xlanchen@ustc.edu.cn"
+        ],
+        "birth_year": 1977
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbd09926ee4b38e6d",
+        "email:xlanchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

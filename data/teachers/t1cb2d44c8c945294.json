@@ -1,0 +1,62 @@
+{
+  "id": "t1cb2d44c8c945294",
+  "name": "曾文茹",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "曾文茹"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:6114"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cengwenru/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfb5d7c8c26c1740a",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "68d79feea298468e99206abec80c7fe5bffefe8dbc718e92b61276a7ef562c30",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cengwenru/zh_CN",
+        "faculty:6114"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cengwenru/zh_CN/index.htm",
+      "id": "s2b46cdf40a1ea96b",
+      "fetched_at": "2026-12-29T16:29:02.489Z",
+      "content_hash": "fdfd9f84adb24246aa1d261242a288ff6a2d4c8d5f17f80743f277acd55cc2d2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾文茹"
+        ],
+        "directions": [],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1cb2d44c8c945294"
+      ]
+    }
+  ]
+}

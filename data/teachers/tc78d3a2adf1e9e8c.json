@@ -1,0 +1,93 @@
+{
+  "id": "tc78d3a2adf1e9e8c",
+  "name": "赵继印",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "赵继印"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7284"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbbcb5d7dc9d080d6",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "9ddc75d6059053f8779d77911f96cb844a31481ed21176e033cc7501af3af5bd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaojiyin/zh_CN",
+        "faculty:7284"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/index.htm",
+      "id": "s4d0ea32c8988d899",
+      "fetched_at": "2026-12-29T16:37:32.950Z",
+      "content_hash": "6ac8beeabcc16ddd54b97bb4c768d6a0bd23ec5e9d039be324e1e501e2533197",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵继印"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/zhym/202064/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/jxzy/202065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/skxx/202066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/jxcg/202067/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/hjxx/202068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaojiyin/zh_CN/zsxx/202069/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc78d3a2adf1e9e8c"
+      ]
+    }
+  ]
+}

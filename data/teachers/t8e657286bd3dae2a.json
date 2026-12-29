@@ -1,0 +1,91 @@
+{
+  "id": "t8e657286bd3dae2a",
+  "name": "张菊芝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "张菊芝"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9349"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4f92c79e89ed914f",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "8178888bc1d0fc7ce9dd316dd3fd5a1cc1c1c445f881740a214efc016c66beff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjuzhi/zh_CN",
+        "faculty:9349"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/index.htm",
+      "id": "s6fdbf298e751ad30",
+      "fetched_at": "2026-12-29T16:41:24.116Z",
+      "content_hash": "7a84739724dc763dc1c5592728c9eb8bdaf61549756ba597b2c68b530f8bcf60",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张菊芝"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/zhym/268144/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/jxzy/268145/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/skxx/268146/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/jxcg/268147/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/hjxx/268148/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjuzhi/zh_CN/zsxx/268149/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8e657286bd3dae2a"
+      ]
+    }
+  ]
+}

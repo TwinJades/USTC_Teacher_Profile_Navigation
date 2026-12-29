@@ -1,0 +1,68 @@
+{
+  "id": "t56de33f216b5f227",
+  "name": "杨巾英",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "杨巾英"
+        ],
+        "units": [
+          "信息科学实验中心",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:1955"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s492a4025463d1f28",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "f4137e8fa81381aca2eb9d518bcd5ced8bdc891588f7e7b69bdf237f23cce42b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jinying/zh_CN",
+        "faculty:1955"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jinying/zh_CN/index.htm",
+      "id": "s007d3f24c6b49427",
+      "fetched_at": "2026-12-29T16:29:00.202Z",
+      "content_hash": "2499f0cc9a4fa834eb0463b88bf937fac4b6637ff2ab9bfeaf7adfab3570b9cd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨巾英"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "offices": [
+          "中区医学楼103室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t56de33f216b5f227"
+      ]
+    }
+  ]
+}

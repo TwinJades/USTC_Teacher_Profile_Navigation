@@ -1,0 +1,80 @@
+{
+  "id": "t8d90eaa74010150d",
+  "name": "沈芳",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "沈芳"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070802 空间物理学"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜地球和空间科学学院｜0708地球物理学｜070802 空间物理学"
+        ],
+        "ids": [
+          "dslx:6573498"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（沈芳）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573498"
+        }
+      ],
+      "id": "s95f8f0fbce7a5465",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "f1e3b4d7286d4c40fdd2b146d7d1141aa011d0d9dbaf16fbb8d6bb0683e65d08",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573498"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "沈芳"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070800 地球物理学"
+        ],
+        "directions": [
+          "1、主要致力于空间天气事件的日冕/行星际过程方面的三维建模研究，现已在A&A, ApJS、GRL、ApJ、JGR 等本领域国内外主流期刊上共发表论文百余篇，其中一作或通讯作者论文60余篇。近五年主要研究方向可归结为三个方面： 1. 太阳风大尺度结构及日冕物质抛射（CME）爆发及传播过程的三维磁流体数值模拟 在全空间太阳风环境的数值模拟研究中，将数据同化方法融入到三维背景太阳风建模中，对MAVEN和天问一号联合观测到的太阳风大尺度结构---流相互作用区（SIR）事件进行模拟，对火星附近SIRs的模拟和同化中可以看到，该方法可以校正比观测提前捕获到SIRs结构的模拟值，使SIRs结构的起止时间以及流界面(SI)的时间更接近观测值。这是首次对MAVEN和天问一号联合观测到的流相互作用区事件进行模拟，表明了该磁流体力学模型结合数据同化方法之后有效提升了在大尺度行星际空间模拟的准确性[Zhang, Shen* et al., Space Weather, 2023; Zhang, Shen* et al., ApJ, 2024]. 在背景太阳风基础上，我们提出一种观测约束的三维CME柱壳磁绳新模型，研究并细致分析CME模型的初始参数对行星际空间模拟结果产生的不同影响，我们还受国际期刊Reviews of Modern Plasma Physics的邀请，和中科大地空学院学者共同系统地综述了近年来基于先进的观测手段、理论及数值模拟方法，在CME的三维形态、动力学传播演化特征、到达地球的时间及强度的预测、CME传播过程中的偏转特性、多个CME相互作用以及相关的粒子加速、地磁效应等方面的系列研究进展。上述工作先后发表于The Astrophysical Journal Supplement Series、The Astrophysical Journal及RMPP杂志[Shen* et al., ApJS., 2021a；Shen* et al., ApJ, 2021b；Liu, Shen* et al., ApJ, 2022；F. Shen*, C. Shen* et al., RMPP, 2022; Ma, Yang*, Shen* et al., ApJ, 2024]。 2. 磁流体与SEP混合模拟研究 把三维太阳风背景场的实时数据耦合到粒子的传播模型中，建立MHD-SEP 的耦合模型，可有效模拟SEP在SIR及CME中的传播与加速过程。用上述耦合模型对卫星观测到的一系列SIR及CME驱动的SEP事件进行了模拟研究，结果与观测吻合，并进一步探究了这些能量粒子事件形成及通量变化的原因。上述工作先后发表于A&A, ApJ, EPP等杂志 [Tao, Shen* et al., A&A, 2024；Zhu, Shen* et al., EPP, 2024; Tao, Shen* et al., ApJ, 2025a; ApJ, 2025b]。 3. 机器学习在空间天气建模及预报中的应用 主要是将机器学习与MHD 模拟相结合用于近地太阳风预报研究，构建基于机器学习和多种观测数据驱动的三维行星际太阳风模型，并提出基于机器学习的CME及其激波识别、追踪及参数获取新方法. 我们将多种观测数据和ANN等机器学习方法融入MHD建模中, 进一步改进三维行星际太阳风MHD模式，新模型能够得到一些更加精细的三维太阳风结构，尤其对于高纬区域改善显著，与Ulysses卫星的就位太阳风探测数据符合程度更好。 我们还根据多角度日冕仪数据，研发了基于机器学习的CME识别、追踪与参数获取新方法，该方法的效率高、速度快，能够识别较为微弱的CME信号，给出准确的CME形态信息；进而提出了一套无需像素级标注的CME自动分析系统，实现了CME的自动分割、图像修复和事件追踪。尤其是该模型能够有效恢复部分受损的观测数据，为后续自动识别和参数测量提供更加稳定的输入。在CME激波自动识别方面，首次提出并建立了一种基于三维CNN的深度学习模型，能够直接从三维数值模拟数据中自动、高效、准确地识别CME驱动的激波结构。上述工作先后发表在ApJS、ApJ、JGR-ML等期刊[Li, Yang*, Shen* et al., ApJ, 2024; Lin, Yang*, Shen* et al., ApJS, 2024; ApJS, 2025; Li, Shen* et al., ApJ, 2026; Wang, Yang*, Shen* et al., ApJ, 2026; Wang, Shen* et al., JGR-ML, 2026]。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070800 地球物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573498"
+        ]
+      },
+      "id": "sb6216c4f5be76a01",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "8a638eb9e796c9ba608a288aa543eb6c474583027659ca1490a8874c7c42c75d",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573498"
+      ]
+    }
+  ]
+}

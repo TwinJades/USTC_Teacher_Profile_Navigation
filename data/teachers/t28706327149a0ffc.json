@@ -1,0 +1,91 @@
+{
+  "id": "t28706327149a0ffc",
+  "name": "何海燕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "何海燕"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7729"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hehaiyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6a1068c6e79234a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "489142fee1f1db0850364569b9a417b6e2e28e7bb2e006f86466eaaa24b0c638",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hehaiyan/zh_CN",
+        "faculty:7729"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "何海燕"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "hyhe@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600697"
+        ]
+      },
+      "id": "s0af8013c57a82067",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "320648fc9e6b6f96fdc023a36e998508a105989bfbb3020c927e45749f0b71cf",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:何海燕:hyhe@ustc.edu.cn",
+        "email:hyhe@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hehaiyan/zh_CN/index.htm",
+      "id": "s5ddb769f25a482d9",
+      "fetched_at": "2026-12-29T16:37:13.146Z",
+      "content_hash": "850819f6f4f611c3e0162d5559c71f171a1dd22cb7f39f5a0e0e141262518e34",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何海燕"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t28706327149a0ffc"
+      ]
+    }
+  ]
+}

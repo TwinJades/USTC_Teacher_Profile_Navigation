@@ -1,0 +1,97 @@
+{
+  "id": "t64e861d427f04a20",
+  "name": "李万财",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "李万财"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:3406"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3fc2e3671ed8c739",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "fe797cbe54d5d17501112ae85cdcbe5d026ddd2cdc90f1886c88064853d93bc6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liwancai/zh_CN",
+        "faculty:3406"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/index.htm",
+      "id": "s3f57a4aa88ffb2c1",
+      "fetched_at": "2026-12-29T16:29:00.680Z",
+      "content_hash": "da4204772645de106277b2ecefe3b7ee34e46f6b28f3e660310850116404f1ea",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李万财"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "理化大楼13001"
+        ],
+        "birth_year": 1986
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/zhym/77968/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/jxzy/77969/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/skxx/77970/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/jxcg/77971/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/hjxx/77972/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liwancai/zh_CN/zsxx/77973/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t64e861d427f04a20"
+      ]
+    }
+  ]
+}

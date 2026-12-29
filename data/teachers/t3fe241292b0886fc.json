@@ -1,0 +1,59 @@
+{
+  "id": "t3fe241292b0886fc",
+  "name": "王敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王敏"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:8269"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangmin12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda22c28c170e6abf",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3a2008ca8929a9c72c54989c12e5a5ee8ada83da1171e525c0b98fe7bd7c598f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangmin12/zh_CN",
+        "faculty:8269"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangmin12/zh_CN/index.htm",
+      "id": "sce0d5be3f14f2abe",
+      "fetched_at": "2026-12-29T16:37:20.001Z",
+      "content_hash": "71e2ae4bd270ec9a60c715a317b006be0b90391de7ccac5a3f3d42937d469d3f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王敏"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3fe241292b0886fc"
+      ]
+    }
+  ]
+}

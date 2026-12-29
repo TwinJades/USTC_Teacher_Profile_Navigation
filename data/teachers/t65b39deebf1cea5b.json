@@ -1,0 +1,136 @@
+{
+  "id": "t65b39deebf1cea5b",
+  "name": "陆松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "陆松",
+          "Lu Song"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "教授级高级工程师"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2723"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lusong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4c5442a7ec5646a6",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "606656fff7700da1040f78de0528a78952c4e180cb8242c87d7386d22bf2785f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lusong/zh_CN",
+        "faculty:2723"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陆松",
+          "Lu Song"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "教授级高级工程师"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2723"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lusong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s91e59f5bda65f0ec",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "fecf6772f292c3849c8c800404d6c6345a64d9f618913475bba53621dbcbee3f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lusong/zh_CN",
+        "faculty:2723"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lusong/zh_CN/index.htm",
+      "id": "s9d1a951ca23be55b",
+      "fetched_at": "2026-12-29T16:29:03.202Z",
+      "content_hash": "9a76769b9f444b03eb3c875b5c4a6c1c5633ecd6da82ced70057e326ebcd499b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陆松",
+          "Lu Song"
+        ],
+        "directions": [
+          "飞机灭火剂浓度测试技术",
+          "多参量火灾烟雾探测技术",
+          "飞机防火系统仿真",
+          "航空超细干粉灭火技术"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "lusong@ustc.edu.cn"
+        ],
+        "offices": [
+          "中科大西区特种实验楼"
+        ],
+        "honors": [
+          "中国科学院技术支撑人才"
+        ],
+        "ids": [
+          "email:lusong@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lusong/zh_CN/hjxx/56116/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t65b39deebf1cea5b",
+        "email:lusong@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "t143d5974667ad44a",
+  "name": "冯志华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "冯志华"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3338"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s25706174b51f81ec",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "371a7397edaed423c7f5281ce9f7b83f7f62c35777e403613e4f69c39b39677d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengzhihua/zh_CN",
+        "faculty:3338"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "冯志华"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "精密传感与致动"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "冯志华 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414014/page.htm"
+        }
+      ],
+      "id": "sdcbfddafdf74746a",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "12b9a5ff88af05f0e71aed12497992a3358b0a3371b32bc78752a82b31163b93",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0304/c19780a414014/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/index.htm",
+      "id": "s2d1c416e2d12169d",
+      "fetched_at": "2026-12-29T16:39:34.869Z",
+      "content_hash": "1eedc71f425b2106aaf3c63bea45ec95463419ce473329a67dd8007af8e54436",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯志华"
+        ],
+        "directions": [
+          "致力于压电材料应用研究，包括压电马达，压电变压器以及压电发电装置，精密微位移驱动",
+          "精密位移传感器研究，涡流及电容位移传感器"
+        ],
+        "education": [
+          "1981.9-1987.7 中国科学技术大学，精密机械与仪器系，本科",
+          "1987.9-1990.7 中国科学技术大学，精密机械与仪器系，硕士研究生",
+          "1997.9-2005.7 中国科学技术大学，精密机械与仪器系，博士研究生"
+        ],
+        "experience": [
+          "1990.07－今 中国科学技术大学 精密机械与精密仪器系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/zhym/75792/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/jxzy/75793/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/skxx/75794/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/jxcg/75795/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/hjxx/75796/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/zsxx/75797/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://lasm.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t143d5974667ad44a"
+      ]
+    }
+  ]
+}

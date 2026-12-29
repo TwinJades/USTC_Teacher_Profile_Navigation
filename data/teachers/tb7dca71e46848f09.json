@@ -1,0 +1,61 @@
+{
+  "id": "tb7dca71e46848f09",
+  "name": "周勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "周勇"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7864"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2ed4e4a31bf51e1c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "7d12f42c1bbe43477c7923d7b0dc01dfceffddd87a27bc09e9298879b39822fb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouyong/zh_CN",
+        "faculty:7864"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouyong/zh_CN/index.htm",
+      "id": "sbd371b740055723f",
+      "fetched_at": "2026-12-29T16:29:02.308Z",
+      "content_hash": "36f3caa947261391b8892c9749141ac6cc5d7686bcb144d485371e45aa577223",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周勇"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb7dca71e46848f09"
+      ]
+    }
+  ]
+}

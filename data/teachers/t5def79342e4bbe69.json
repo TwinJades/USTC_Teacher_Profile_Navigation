@@ -1,0 +1,145 @@
+{
+  "id": "t5def79342e4bbe69",
+  "name": "洪泂",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "洪泂"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7615"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb647aa82524e26a",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "6dd751e2fa3eee701ad8b2d4731a94d8be1cfe69528918b579fd09fb839d0b30",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hongjiong/zh_CN",
+        "faculty:7615"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "洪泂"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7615"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf858289b5c81a033",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "fbf4f9ddeca69bf922bb7c3228aa1f7c17113f272709cc5adc3361a50299d68d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hongjiong/zh_CN",
+        "faculty:7615"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/index.htm",
+      "id": "scdfc854cd4efa5cf",
+      "fetched_at": "2026-12-29T16:29:01.369Z",
+      "content_hash": "dc797edd613553118740460afb12900fc2c0c204e91a5ad5612b0e83646dcd45",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "洪泂"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "重组蛋白高温表达体系的构建。在耐热酵母及耐热丝状真菌中构建重组蛋白的表达系统"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1999.10 -- 2003.3 日本京都大学 应用生命科学 研究生(博士)毕业 博士",
+          "1993.9 -- 1996.7 北京师范大学 生物学 研究生(硕士)毕业 硕士",
+          "1989.9 -- 1993.7 安徽师范大学 生物学 本科 学士"
+        ],
+        "experience": [
+          "1996.7 -- 2003.9 北京师范大学 助教/讲师",
+          "2003.11 -- 2006.8 日本京都大学 博士后",
+          "2006.8 -- 2008.2 美国弗吉尼亚理工大学 生物系统工程系 博士后",
+          "2008.3 -- 至今 中国科学技术大学 生命科学与医学部"
+        ],
+        "honors": [
+          "2008年4月作为中国科技大学优秀人才引进",
+          "获高等教育国家级教学成果二等奖（2018）、2024年度安徽省科学技术奖（科技进步一等奖",
+          "2025）、安徽省教学成果一等奖（2013",
+          "2026）、 华东五校科艺“微”画最佳指导奖（2024"
+        ],
+        "groups": [
+          "合成生物学实验室",
+          "中国科学技术大学合成生物学实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/zdylm/5756/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/zdylm/5757/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hongjiong/zh_CN/zdylm/5758/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5def79342e4bbe69"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "t9a2527970afd0afd",
+  "name": "王俊贤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8215"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjunxian"
+        }
+      ],
+      "id": "s911d59046cdc187f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3952c621aabf2d20f15dbde8741596c5e99910f6184df9a78840ad22e8df0425",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjunxian",
+        "faculty:8215"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:738"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王俊贤）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=738"
+        }
+      ],
+      "id": "s46ba34dbe570df2d",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "06e28162e4acbff392b25c11250765602b247c537ee4fd51320d3816f62e1ea3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:738"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070400 天文学"
+        ],
+        "directions": [
+          "1、活动星系核",
+          "2、高红移星系"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070400 天文学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:738"
+        ]
+      },
+      "id": "sadf80d21e666216f",
+      "fetched_at": "2026-12-29T16:10:56.973Z",
+      "content_hash": "b07ea3a2250b2ca4d9a9738b1d53f80c7b987b938f2057ee00c465b441b36e9f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:738"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王俊贤 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c15007a259653/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "王俊贤 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c14965a259653/page.htm"
+        }
+      ],
+      "id": "s89d6b4b2ef428b2e",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "ffb74c2a8a1e5161481981c2c77637186121ec50d0bffb6bfb2f283832ce1d99",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0113/c15007a259653/page.htm",
+        "astro.ustc.edu.cn/2016/0113/c14965a259653/page.htm"
+      ]
+    }
+  ]
+}

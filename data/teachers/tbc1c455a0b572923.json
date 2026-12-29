@@ -1,0 +1,75 @@
+{
+  "id": "tbc1c455a0b572923",
+  "name": "陈鲁同",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "陈鲁同"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:26334"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://www.elliot98.top/"
+        }
+      ],
+      "id": "s2891db111c14e513",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "3915eb4d245ff8e349847f0632abb4b48ef57df72206501f8f53ee460a2c3945",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:26334"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5394&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：网络空间安全教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈鲁同"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:26334"
+        ],
+        "disciplines": [
+          "网络空间安全"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://www.elliot98.top/"
+        }
+      ],
+      "id": "sbca4c9d7e9b9a683",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "a363be9c795cbfd151e57dbe5a69dcc8bbabccf7180cd742804d51e1ea356d70",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:26334"
+      ]
+    }
+  ]
+}

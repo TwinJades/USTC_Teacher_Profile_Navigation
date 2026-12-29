@@ -1,0 +1,82 @@
+{
+  "id": "t4d4e678254d69efd",
+  "name": "孙立林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "孙立林"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:21612"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/SunLilin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ac43d30f58971a2",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9b832f0d448351b813bc85fccad55ac7afc677e2cd425127de7186753cce19d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/SunLilin/zh_CN",
+        "faculty:21612"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/SunLilin/zh_CN/index.htm",
+      "id": "sce14e2d49e4047d2",
+      "fetched_at": "2026-12-29T16:34:36.610Z",
+      "content_hash": "94779586a178f105e486df885f367e355fd0dce3e8394f1b04c16fd853ac1b19",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙立林"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "孙立林 (博士后研究员)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/SunLilin/zh_CN/zdylm/935519/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/SunLilin/zh_CN/zdylm/935520/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/SunLilin/zh_CN/zdylm/935521/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4d4e678254d69efd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "t26459f8f77d58379",
+  "name": "张梦萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "张梦萍"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5592"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s494fcdd0ebd121d5",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "26e080ca4fde061f35312488be22acdb2b3227dab24e2a21887715298c28cd6f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmengping/zh_CN",
+        "faculty:5592"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张梦萍"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "mpzhang@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63601855"
+        ],
+        "offices": [
+          "1227"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "张梦萍 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a5d271f6083f8cf",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "13a6876ac17cf914f2bb8a3490bd5d8f2b62774eb8cbb947d4a1e817960ed82d",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmengping/zh_CN",
+        "email:mpzhang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/index.htm",
+      "id": "s924c6b66e178101d",
+      "fetched_at": "2026-12-29T16:36:00.292Z",
+      "content_hash": "22ce18b260cd2980506f58565896458a1282a2dc2464f6b1bb89cc25d25afd65",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张梦萍"
+        ],
+        "directions": [
+          "科学计算"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/zhym/147920/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/jxzy/147921/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/skxx/147922/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/jxcg/147923/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/hjxx/147924/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmengping/zh_CN/zsxx/147925/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t26459f8f77d58379"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "t8b0e8ac01f2ac71a",
+  "name": "朱冰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "朱冰",
+          "Zhu Bing"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5496"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhubing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c4c2094add04ecf",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "779432cc88d2434f5c3c886ea33366f817884730d82d5b3d1e70523ecea75a72",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhubing/zh_CN",
+        "faculty:5496"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list8.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "朱冰"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "光电子学",
+          "光纤器件, 光纤传感器等"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "朱冰 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2010/0825/c2648a19498/page.htm"
+        }
+      ],
+      "id": "s7d3bedfeda2a0bd3",
+      "fetched_at": "2026-12-29T16:45:55.631Z",
+      "content_hash": "008bcd1e959c14696194edf790d2ca10116d77f730facd88fd1299f0d5d7831f",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2010/0825/c2648a19498/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhubing/zh_CN/index.htm",
+      "id": "s9ed7a9cc9558b337",
+      "fetched_at": "2026-12-29T16:29:01.016Z",
+      "content_hash": "15a09178eb409871d771a2b904fdb5a60c6cc1cc0df85bdf5b5ee711b84eb182",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱冰",
+          "Zhu Bing"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "高新校区1号学科楼"
+        ],
+        "education": [
+          "1986.9-1989.6 中国科学技术大学物理系 硕士生",
+          "1999.4- 2002.3 东京大学大学院工学系研究科电子工学专攻 博士生",
+          "2002.3-2003.9 东京大学 工学部 电子工学科任职 博士后研究员"
+        ],
+        "experience": [
+          "1989.6 -1992.5 中国科学技术大学 电子工程与信息科学系任教 助教",
+          "1992.5-1996.9 中国科学技术大学 电子工程与信息科学系任教 讲师",
+          "1997.3.-1998.5 中国科学技术大学电子工程与信息科学系任教 讲师",
+          "1998.5-1998.11 中国科学技术大学电子工程与信息科学系任教 副教授",
+          "2002.3-2003.9 东京大学 工学部 电子工学科任职 博士后研究员",
+          "2003.9- 现在 中国科学技术大学电子工程与信息科学系任教 副教授"
+        ],
+        "recruitment": [
+          "2002.3-2003.9 东京大学 工学部 电子工学科任职 博士后研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8b0e8ac01f2ac71a"
+      ]
+    }
+  ]
+}

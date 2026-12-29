@@ -1,0 +1,134 @@
+{
+  "id": "tdbe3bd138a967884",
+  "name": "张昕昱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "张昕昱",
+          "Xinyu Zhang"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8460"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxinyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "se556327a4ff2d2cc",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "ab013e7bdcde72892a8c9ce11f037c8ba40714678c977bedfc1b80a9dfc2b029",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxinyu/zh_CN",
+        "faculty:8460"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4960&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：光学工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张昕昱",
+          "Xinyu Zhang"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8460"
+        ],
+        "disciplines": [
+          "光学工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangxinyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s62be1ef658d18d3d",
+      "fetched_at": "2026-12-29T16:16:51.917Z",
+      "content_hash": "df5dd58da4668c5457c00b7b68f069929bc1df0de78f681952b2f2105ee3fe78",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangxinyu/zh_CN",
+        "faculty:8460"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangxinyu/zh_CN/index.htm",
+      "id": "s82dd6e845a188843",
+      "fetched_at": "2026-12-29T16:29:01.624Z",
+      "content_hash": "20352f145f050a51d8ad7c2a0d67224e089a54f29263ce410b91906b47e4191d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张昕昱",
+          "Xinyu Zhang"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "光学工程"
+        ],
+        "directions": [
+          "半导体照明；光学传感器；植物工厂；植物光度学；光电转化；光合作用；光伏技术；"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "物质科学楼C814"
+        ],
+        "education": [
+          "2016——2021 中国科学技术大学 > 光学工程 > 工学博士学位 > 研究生(博士)毕业",
+          "2012——2016 大连理工大学 > 光学工程 > 学士 > 本科"
+        ],
+        "experience": [
+          "2023-至今 物理学院 > 光学与光学工程系 > 特任副研究员",
+          "2021-2023 物理学院 > 光学与光学工程系 > 博士后"
+        ],
+        "honors": [
+          "主导的光电农业项目获得国务院国资委首届双碳案例征集一等奖、第二届全国博士后创新创业大赛优胜奖",
+          "获得人社部“全国优秀创新创业博士后”荣誉称号"
+        ],
+        "groups": [
+          "高效光生物器件研究组"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdbe3bd138a967884"
+      ]
+    }
+  ]
+}

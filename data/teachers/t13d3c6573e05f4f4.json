@@ -1,0 +1,91 @@
+{
+  "id": "t13d3c6573e05f4f4",
+  "name": "姜贺敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "姜贺敏"
+        ],
+        "units": [
+          "科技商学院",
+          "先进技术研究院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:2814"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9568d3e0c58ec07d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "bcca640b19df6bbee1d28dea6ff57ea0000d64b0cc281e332f05ead6bd7d7a92",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jianghemin/zh_CN",
+        "faculty:2814"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/index.htm",
+      "id": "sac4c92e1c6cb3986",
+      "fetched_at": "2026-12-29T16:35:32.784Z",
+      "content_hash": "c169aa3f16f066ee038bd8d20d619c4e643424cc4f9168e072cd9e81c02322c4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜贺敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/zhym/59024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/jxzy/59025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/skxx/59026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/jxcg/59027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/hjxx/59028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jianghemin/zh_CN/zsxx/59029/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t13d3c6573e05f4f4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "tb7737e9d8eb5509e",
+  "name": "储琪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "储琪"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2868"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qchu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30f2196cb0b13c57",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "9a389f5b9be3ed253f9b4fa16006976f2a83d22ab8355773fdde5e940c75d859",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qchu/zh_CN",
+        "faculty:2868"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "储琪"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "储琪 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0612/c25039a512718/page.htm"
+        }
+      ],
+      "id": "sc99506a2a1ca8234",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "c71741940358c8806fff9b9e358ec25175b77a1ee4b5f71cead2f4068f96d7ec",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0612/c25039a512718/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qchu/zh_CN/index.htm",
+      "id": "s4e53806daa367159",
+      "fetched_at": "2026-12-29T16:42:05.366Z",
+      "content_hash": "403c74599fa37aa65dbb3e513586d9520f5f1031d4567c48ab9dd99204f37477",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "储琪"
+        ],
+        "directions": [
+          "计算机视觉、人工智能安全等",
+          "在国际著名学术期刊和会议上发表论文50余篇",
+          "包括TPAMI、TIP、TIFS、TOG、TMM、CVPR、ICCV、ECCV、AAAI、IJCAI等",
+          "授权发明专利7项"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "honors": [
+          "入选微软亚洲研究院“铸星学者”",
+          "中国科大“墨子杰出青年”"
+        ],
+        "groups": [
+          "视觉智能与安全课题组",
+          "工业数据智能安徽省重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb7737e9d8eb5509e"
+      ]
+    }
+  ]
+}

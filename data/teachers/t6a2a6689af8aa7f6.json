@@ -1,0 +1,180 @@
+{
+  "id": "t6a2a6689af8aa7f6",
+  "name": "张国庆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "张国庆"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3451"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangguoqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd29f20d1e96354c3",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "4967beb2fca121ac9b364c2522c5f1cc0ea139348e87166f49b1e25ca46caf09",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangguoqing/zh_CN",
+        "faculty:3451"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张国庆"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "未来技术学院"
+        ],
+        "disciplines": [
+          "070304 物理化学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0703化学｜070304 物理化学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜未来技术学院｜0703化学｜070304 物理化学"
+        ],
+        "ids": [
+          "dslx:2789"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张国庆）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=2789"
+        }
+      ],
+      "id": "sd073501f094d7baa",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "0e41da0b8fe1ef06d19a91055bbc127a16b363e47c2bccd2636df0f71c5285a4",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2789"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张国庆"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070300 化学"
+        ],
+        "directions": [
+          "1、有机分子光物理，室温磷光",
+          "2、有机手性自旋材料"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070300 化学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:2789"
+        ]
+      },
+      "id": "sfd6b82db9a794287",
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "content_hash": "aae0cb32e58a91f7124776800579eba2b9945d4fe5719b55c49b839d11cbaa61",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2789"
+      ]
+    },
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张国庆"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sb78fb38fb25f1d04",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "125158f4abdefd3623f4a6497a1509bfbd48004eea01f51ccd14f987bdae1dfc",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:张国庆"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangguoqing/zh_CN/index.htm",
+      "id": "see12f5d647649314",
+      "fetched_at": "2026-12-29T16:39:18.816Z",
+      "content_hash": "a452c0b3d04288caf98ddfe60781bcde8a999d8dceaee0b2c6a01c4aa8815ffd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张国庆"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张国庆 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/zhangguoqing/zh_CN/index.htm 教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangguoqing/zh_CN/zdylm/995984/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangguoqing/zh_CN/zdylm/995985/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangguoqing/zh_CN/zdylm/995986/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6a2a6689af8aa7f6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "t6a24b888e6fe75d1",
+  "name": "胡洋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "胡洋",
+          "Yang Hu"
+        ],
+        "units": [
+          "Dept. of Electronic",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8427"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yanghu/en/index.htm"
+        }
+      ],
+      "id": "s42f54de422a42805",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e115b4a480b825e28bf2d9fa6a2050764e49620421cf5877b01a34358766de3a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yanghu/zh_CN",
+        "faculty:8427"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡洋"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "多模态感知",
+          "多媒体信号处理及计算机视觉等"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡洋 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690191/page.htm"
+        }
+      ],
+      "id": "sb75b5fa0b3014562",
+      "fetched_at": "2026-12-29T16:45:56.275Z",
+      "content_hash": "40c0ea6a096a523aef93b959ed8d05ce3d3dd835e622a0c2cfe5b3c83bab798e",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2025/0704/c2615a690191/page.htm"
+      ]
+    }
+  ]
+}

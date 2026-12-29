@@ -1,0 +1,38 @@
+{
+  "id": "td84e2452b3883896",
+  "name": "千坤",
+  "sources": [
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "千坤"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "qiankun@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600437"
+        ]
+      },
+      "id": "s33264faaf0c94091",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "528f0c48cca68a812340742315bb50378079b90596088bdc532183e58faf0abf",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:千坤:qiankun@ustc.edu.cn",
+        "email:qiankun@ustc.edu.cn"
+      ]
+    }
+  ]
+}

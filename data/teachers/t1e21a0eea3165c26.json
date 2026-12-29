@@ -1,0 +1,66 @@
+{
+  "id": "t1e21a0eea3165c26",
+  "name": "何立",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "何立"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8307"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/heli12/zh_CN/index.htm"
+        }
+      ],
+      "id": "se49fbc778bb602b8",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "50b6a9258dd79e21dc00161fde20704bd680d7edd8731dbe002039bb165fa23e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/heli12/zh_CN",
+        "faculty:8307"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/heli12/zh_CN/index.htm",
+      "id": "sbcebe42b53c94e4e",
+      "fetched_at": "2026-12-29T16:37:15.467Z",
+      "content_hash": "12655ea8e2ace4b7854b3cf9703de8d030f17770e8716ea532ea73b1b57f004c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何立"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "experience": [
+          "2012-2019年，哈佛大学遗传学系，博士后"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1e21a0eea3165c26"
+      ]
+    }
+  ]
+}

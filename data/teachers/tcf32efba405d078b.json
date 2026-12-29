@@ -1,0 +1,71 @@
+{
+  "id": "tcf32efba405d078b",
+  "name": "吕炯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "吕炯"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:9103"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lvjiong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa0d8eb3d67c19f45",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "fb3027231fa78686159196f773835c030120447fe0c9bbf4f97d6d9f5b0aeea2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lvjiong/zh_CN",
+        "faculty:9103"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lvjiong/zh_CN/index.htm",
+      "id": "s6771cea0f09038ce",
+      "fetched_at": "2026-12-29T16:29:01.466Z",
+      "content_hash": "8abfaa2a7f5924bfb9d5de31933c43279af7e56f370f38ebe5607e71ff10aa08",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吕炯"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "1996.09~2000.07，安徽大学外语系英语专业本科，文学学士",
+          "2011.09~2013.07，中国科学技术大学科技传播与科技政策系传播学专业，文学硕士"
+        ],
+        "experience": [
+          "2000.07至今，中国科学技术大学人文学院从事教学及学生工作 (现任人文与社会科学学院团委书记，外语系团总支书记)"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcf32efba405d078b"
+      ]
+    }
+  ]
+}

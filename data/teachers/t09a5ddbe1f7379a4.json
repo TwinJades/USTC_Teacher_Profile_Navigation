@@ -1,0 +1,109 @@
+{
+  "id": "t09a5ddbe1f7379a4",
+  "name": "陈仙辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "陈仙辉",
+          "Xianhui Chen"
+        ],
+        "units": [
+          "碳中和研究院",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3084"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1adbd941e772d144",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "910cc01e34e0956368c987f1b8afcc3c043d66a71262a2ce5d2623d4b5bd270e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxianhui/zh_CN",
+        "faculty:3084"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/index.htm",
+      "id": "s04b72b9063215548",
+      "fetched_at": "2026-12-29T16:29:01.725Z",
+      "content_hash": "03def2ac0deeb2eee3df7424d4274c4f2f15a53c056a85540fc32747acb296f1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈仙辉",
+          "Xianhui Chen"
+        ],
+        "directions": [
+          "等离子体强化煤制乙炔",
+          "清洁能源驱动的天然气（甲烷）活化与定向转化技术",
+          "乙炔转化制烯烃和氯乙烯等高值化学品技术",
+          "可再生能源耦合的水泥/冶金工业近零碳排放的关键技术研究。"
+        ],
+        "emails": [
+          "chenxian@ustc.edu.cn"
+        ],
+        "groups": [
+          "化石能源优化利用研究部"
+        ],
+        "ids": [
+          "email:chenxian@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/zhym/67664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/jxzy/67665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/skxx/67666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/jxcg/67667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/hjxx/67668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenxianhui/zh_CN/zsxx/67669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t09a5ddbe1f7379a4",
+        "email:chenxian@ustc.edu.cn"
+      ]
+    }
+  ]
+}

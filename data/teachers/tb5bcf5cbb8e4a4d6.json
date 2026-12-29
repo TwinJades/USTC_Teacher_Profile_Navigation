@@ -1,0 +1,94 @@
+{
+  "id": "tb5bcf5cbb8e4a4d6",
+  "name": "陈伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "陈伟"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4307"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenwei1234/zh_CN/index.htm"
+        }
+      ],
+      "id": "sed2f7b3f11fda884",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "474a4a442d7f912af8c9641ddace0272cc09c79c8ed4175ce56e65854374cf64",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenwei1234/zh_CN",
+        "faculty:4307"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈伟"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈伟 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0409/c29507a516109/page.htm"
+        }
+      ],
+      "id": "sc4a6d3428a2e3df8",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "b215c59b5cad0aba158e08608982aca9b0108160d2dcae47d8f54d678df3e9e5",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0409/c29507a516109/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenwei1234/zh_CN/index.htm",
+      "id": "s6b7865fc93580d19",
+      "fetched_at": "2026-12-29T16:29:02.625Z",
+      "content_hash": "5de5a631d3066b160f86fc8f377977757404db8b0fdbce6ff9548f78a902569c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈伟"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb5bcf5cbb8e4a4d6"
+      ]
+    }
+  ]
+}

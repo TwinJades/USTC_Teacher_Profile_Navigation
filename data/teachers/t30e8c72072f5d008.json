@@ -1,0 +1,56 @@
+{
+  "id": "t30e8c72072f5d008",
+  "name": "丁丹",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "丁丹"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:8621"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingdan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1dd14f8b2ab0cb96",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "20bd684eb87946f3f5661dd61877507ede6ce49684a3ce1c9cbc790616b2ae83",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingdan/zh_CN",
+        "faculty:8621"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingdan/zh_CN/index.htm",
+      "id": "sa79fc59004d132b7",
+      "fetched_at": "2026-12-29T16:29:03.145Z",
+      "content_hash": "cfc8493a7035ef11175fbac812d4dcbd4e7bcf2ff8b3e925290687074e01073e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁丹"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t30e8c72072f5d008"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "t131393f1291ecfd8",
+  "name": "曹喆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "曹喆",
+          "Cao Zhe"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8118"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9d5942bbb8ad26f6",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c906ad959a192ecba5a28d8665f7de5c08809f139618567151f837a0350ac4d5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caozhe/zh_CN",
+        "faculty:8118"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4991&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：电子科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "曹喆",
+          "Cao Zhe"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8118"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/index.htm"
+        }
+      ],
+      "id": "scde593c8e6e60d7d",
+      "fetched_at": "2026-12-29T16:16:51.919Z",
+      "content_hash": "6abd00563e5e465c5aabfa79030530324a5f0ed6fc8356e8f3d55bb94a79c6d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caozhe/zh_CN",
+        "faculty:8118"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/index.htm",
+      "id": "s4c028bc81b053b6e",
+      "fetched_at": "2026-12-29T16:35:20.360Z",
+      "content_hash": "e37301a35b0032dfd5aff607d9bc317f23920af029f74545ee8d288deae2eec5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曹喆",
+          "Cao Zhe"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "Research direction"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "offices": [
+          "东区物质科研楼C1401-2"
+        ],
+        "experience": [
+          "Work experience"
+        ],
+        "recruitment": [
+          "曹喆 同专业硕导 Personal profile"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/hjxx/1017183/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/skxx/1017182/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/zdylm/1017138/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/zdylm/1017139/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caozhe/zh_CN/zdylm/1017140/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t131393f1291ecfd8"
+      ]
+    }
+  ]
+}

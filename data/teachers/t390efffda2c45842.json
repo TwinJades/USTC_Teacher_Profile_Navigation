@@ -1,0 +1,40 @@
+{
+  "id": "t390efffda2c45842",
+  "name": "陈雨露",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈雨露"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yuluchen@ustc.edu.cn"
+        ],
+        "offices": [
+          "1217"
+        ]
+      },
+      "id": "sca7fa0b0b9cfafa1",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "7f4e3cb2346ba94a80894a9c95ce9926b142191527c4b1be4f1ea5e9fda8a11f",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:陈雨露:yuluchen@ustc.edu.cn",
+        "email:yuluchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

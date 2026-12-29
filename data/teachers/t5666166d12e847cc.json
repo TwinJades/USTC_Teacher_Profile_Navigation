@@ -1,0 +1,90 @@
+{
+  "id": "t5666166d12e847cc",
+  "name": "郭赟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "郭赟"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8273"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3c6d8b81b8335725",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "58f76cf2769bad5471346f4d4812f4de93e6c684bf06e6f44c55d4ab2028b69e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoyun/zh_CN",
+        "faculty:8273"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/index.htm",
+      "id": "s5a0bc9fbe218cbb7",
+      "fetched_at": "2026-12-29T16:37:09.949Z",
+      "content_hash": "44f88f66ad79e4b7d8bc4df81d2111ebf8e78ad8a3f432824d5a26fd7316c8f2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭赟"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/zhym/233712/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/jxzy/233713/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/skxx/233714/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/jxcg/233715/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/hjxx/233716/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guoyun/zh_CN/zsxx/233717/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5666166d12e847cc"
+      ]
+    }
+  ]
+}

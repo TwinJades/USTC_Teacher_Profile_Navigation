@@ -1,0 +1,124 @@
+{
+  "id": "t1fe35fbb6c147ed7",
+  "name": "王挺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "王挺"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1929"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/index.htm"
+        }
+      ],
+      "id": "s006b4279c4623dcb",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "84daee7d075db0b0c9c32a67f51fb0ad26b0023161280a84d5cb703d6ea64a45",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangting/zh_CN",
+        "faculty:1929"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王挺"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "中国近现代史基本问题研究"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王挺 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597039/page.htm"
+        }
+      ],
+      "id": "sa02782e328c609dc",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "35cd9dac73feff3c917b1203a0ab85f16ea04308a6c68fded33dd22df72815a8",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597039/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/index.htm",
+      "id": "s4564b1259889a752",
+      "fetched_at": "2026-12-29T16:29:02.783Z",
+      "content_hash": "ce205266a123043e3b6258b660b8aff433c5b2b27f74ffb72a05da77c3d40e0b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王挺"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/zhym/30704/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/jxzy/30705/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/skxx/30706/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/jxcg/30707/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/hjxx/30708/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangting/zh_CN/zsxx/30709/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1fe35fbb6c147ed7"
+      ]
+    }
+  ]
+}

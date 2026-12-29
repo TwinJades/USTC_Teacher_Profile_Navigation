@@ -1,0 +1,135 @@
+{
+  "id": "ta8b284364434b0d1",
+  "name": "杨树",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杨树"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:22901"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangshu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf75bd09057344615",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "a1bbfa9d0f02ef5da88195e372fa8fdba0107ff0b8c72d80cb4821cc609dfcf7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangshu/zh_CN",
+        "faculty:22901"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4991&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：电子科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杨树"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:22901"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangshu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8adc6a296237f98a",
+      "fetched_at": "2026-12-29T16:16:51.919Z",
+      "content_hash": "1b6e4a7fee7109d2710b986b1cc1c016ae9e577c1f432474d78d762d2ddeca32",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangshu/zh_CN",
+        "faculty:22901"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangshu/zh_CN/index.htm",
+      "id": "s59976ea4c156c79a",
+      "fetched_at": "2026-12-29T16:29:01.359Z",
+      "content_hash": "81aeee3356241984047fc47c695b7519847d1ad6716bce814fd28ef8d7df9e56",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨树"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "eesyang@ustc.edu.cn"
+        ],
+        "offices": [
+          "School of Microelectronics, University of Science and Technology of China"
+        ],
+        "education": [
+          "2010年于复旦大学获微电子学学士学位",
+          "2014年于香港科技大学获电子计算机工程博士学位（导师：IEEE Fellow",
+          "2014年-2016年分别于香港科技大学担任客座助理教授、英国剑桥大学任博士后（合作教授：英国皇家工程院院士Florin Udrea教授）"
+        ],
+        "experience": [
+          "2014年-2016年分别于香港科技大学担任客座助理教授、英国剑桥大学任博士后（合作教授：英国皇家工程院院士Florin Udrea教授）。"
+        ],
+        "honors": [
+          "国家海外高层次青年人才计划入选者",
+          "2014年于香港科技大学获电子计算机工程博士学位（导师：IEEE Fellow"
+        ],
+        "ids": [
+          "email:eesyang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangshu/zh_CN/hjxx/692101/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta8b284364434b0d1",
+        "email:eesyang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

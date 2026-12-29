@@ -1,0 +1,120 @@
+{
+  "id": "tfe4ce48bea369b06",
+  "name": "郑航",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "郑航"
+        ],
+        "units": [
+          "工程科学实验教学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:8689"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a7f433670713789",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "503dfae14bd5d61cad1bbe124e18a3eff8c490ce36e07beb1dc95c86ccef612f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhenghang/zh_CN",
+        "faculty:8689"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郑航"
+        ],
+        "units": [
+          "工程科学实验教学中心",
+          "工程科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:8689"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4bf4f046c8553bd0",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "a39784a7a0c6dcb42aabad7a5b2f48e9a73053ed201b6f5bd517e527cb035293",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhenghang/zh_CN",
+        "faculty:8689"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/index.htm",
+      "id": "s11427a98b2bed903",
+      "fetched_at": "2026-12-29T16:42:25.149Z",
+      "content_hash": "bcf21de915042ef6533295c8157e8bdcd9a2e993e19436b395707a478c5aa7e0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑航"
+        ],
+        "disciplines": [
+          "力学"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/zdylm/998154/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/zdylm/998155/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghang/zh_CN/zdylm/998156/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfe4ce48bea369b06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tc4460dd0662cc3fc",
+  "name": "胡国平",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/kzjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 兼职教授/博导",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡国平"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "智能语音",
+          "语音数据库",
+          "语言核心技术"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ],
+        "roles": [
+          "兼职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡国平 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0115/c20191a468268/page.htm"
+        }
+      ],
+      "id": "s8bcd1a800cba341b",
+      "fetched_at": "2026-12-29T16:45:55.886Z",
+      "content_hash": "8c6baab2c0f5df1b4dd41ea01cce3eafd33ecf7d0cd6af9990bb784f3a5b53bc",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0115/c20191a468268/page.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "t4dab470c8229b5d9",
+  "name": "朱晨昕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "朱晨昕"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:24613"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuchenxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbb76e4ab6b915376",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "f58132c2f484adfc01f22be67aebed0f5ad28e7e780af5ebba15039a1720c6df",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuchenxin/zh_CN",
+        "faculty:24613"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuchenxin/zh_CN/index.htm",
+      "id": "s9fb34cdef67930b4",
+      "fetched_at": "2026-12-29T16:29:02.518Z",
+      "content_hash": "9bf778f39ca0434462c2520f1a0928a3bea0dd6bd7df849b07b3142a997f95f3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱晨昕"
+        ],
+        "recruitment": [
+          "登录 朱晨昕 特任教授 电子邮箱： 学位：博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhuchenxin/zh_CN/zdylm/940009/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuchenxin/zh_CN/zdylm/940010/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuchenxin/zh_CN/zdylm/940011/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4dab470c8229b5d9"
+      ]
+    }
+  ]
+}

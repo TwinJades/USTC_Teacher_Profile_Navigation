@@ -1,0 +1,75 @@
+{
+  "id": "t2c46a6cde982c915",
+  "name": "何杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "何杰"
+        ],
+        "units": [
+          "中国科学院金属研究所"
+        ],
+        "ids": [
+          "faculty:21452"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hejie1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s26edb00f9890db8e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "aa908ac058075dfc6f46855c5abfe541764fa75ff9bd868c1c3f49294baaf9f0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hejie1/zh_CN",
+        "faculty:21452"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hejie1/zh_CN/index.htm",
+      "id": "s373096d577acad21",
+      "fetched_at": "2026-12-29T16:35:06.013Z",
+      "content_hash": "6611190f95422fc4d71527a49dbe7512881b3ecf07abef54dc3ec9bcd30ba85c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何杰"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hejie1/zh_CN/zdylm/809778/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hejie1/zh_CN/zdylm/809779/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hejie1/zh_CN/zdylm/809780/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2c46a6cde982c915"
+      ]
+    }
+  ]
+}

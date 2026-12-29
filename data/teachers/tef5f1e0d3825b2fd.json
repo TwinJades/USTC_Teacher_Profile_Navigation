@@ -1,0 +1,224 @@
+{
+  "id": "tef5f1e0d3825b2fd",
+  "name": "卢金鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "卢金鹏",
+          "Jinpeng Lu"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:29355"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lujinpeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3cd2d39b95edc49e",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "67c791244fbdbe6439bf1f34b5f4a5721f55d9c231b19ca3a8aa03381e6ad5e0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lujinpeng/zh_CN",
+        "faculty:29355"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "卢金鹏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070104 应用数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070104 应用数学"
+        ],
+        "ids": [
+          "dslx:6573511"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（卢金鹏）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573511"
+        }
+      ],
+      "id": "sd547ccc665293905",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "a8822025a1d1e952d2774e95304881cbb4bd9f632eeb7145ff488b3289f5be76",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573511"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "卢金鹏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、反问题的数学理论与应用"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573511"
+        ]
+      },
+      "id": "s7b78e69204ab32d3",
+      "fetched_at": "2026-12-29T16:10:56.963Z",
+      "content_hash": "453e0280fe7d91d75004cd4fc062c2f6bea00d2aae6284a56d68db24026aa662",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573511"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "卢金鹏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "lujinpeng@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼406"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "卢金鹏 教师主页",
+          "url": "https://faculty.ustc.edu.cn/lujinpeng/"
+        }
+      ],
+      "id": "s7f4ae80a081cd2e7",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "bd27f3654c1542c7f94c35db5603d21e305ef9b70b0f7d2ad1f3f7b6ddb6247c",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/lujinpeng",
+        "email:lujinpeng@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lujinpeng/zh_CN/index.htm",
+      "id": "s857ee9a874b33a2e",
+      "fetched_at": "2026-12-29T16:28:59.503Z",
+      "content_hash": "23992f1e18f8264d7f4d046e8de38efdf9083774619c0f9d8331931ac8e11409",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卢金鹏",
+          "Jinpeng Lu"
+        ],
+        "directions": [
+          "反问题的数学理论与应用"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "数学科学学院406"
+        ],
+        "education": [
+          "2013.8 -- 2019.5 Pennsylvania State University 数学 博士",
+          "2011.8 -- 2013.7 清华大学 数学 硕士",
+          "2007.8 -- 2011.7 清华大学 工程物理 学士"
+        ],
+        "experience": [
+          "2026.6 -- 至今 中国科学技术大学 特任教授",
+          "2024.1 -- 2026.5 University of Helsinki Senior Researcher",
+          "2019.8 -- 2023.12 University of Helsinki 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 登录 卢金鹏 特任教授 博士生导师 硕士生导师 教师英文名称：Jinpeng Lu 电子邮箱： 办公地点：数学科学学院406 学位：博士 毕业院校：Pennsylvania State University 访问量： 开通时间：.. 最后更新时间：..",
+          "欢迎对反问题及相关领域感兴趣的同学报考研究生或申请博士后！"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lujinpeng/zh_CN/zdylm/1033691/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lujinpeng/zh_CN/zdylm/1033692/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lujinpeng/zh_CN/zdylm/1033693/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tef5f1e0d3825b2fd"
+      ]
+    }
+  ]
+}

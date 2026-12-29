@@ -1,0 +1,59 @@
+{
+  "id": "t8187d043a8f15982",
+  "name": "刘维来",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "刘维来"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:3008"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuweilai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc98136bdadf15e25",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "6da8b1c58b99a7f961467708f4fd97fa198f3cebf8d4078ad491e9e58a892736",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuweilai/zh_CN",
+        "faculty:3008"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuweilai/zh_CN/index.htm",
+      "id": "seb2e1095be296127",
+      "fetched_at": "2026-12-29T16:29:02.656Z",
+      "content_hash": "04b9ddd1332ba3e4c81cef233d53a9eb2461bd8de3d15328f317540969b0410d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘维来"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8187d043a8f15982"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "t72cd926694c46bc1",
+  "name": "许胤龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "许胤龙"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8911"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s95346c01107a221c",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "fac3f87ecfcd9a292e0eee4b0139c1bc22e9d478b1d6d20387668431baf590c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuyinlong/zh_CN",
+        "faculty:8911"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许胤龙"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "存储系统",
+          "数据处理",
+          "高性能计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "ylxu@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许胤龙 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm"
+        }
+      ],
+      "id": "s5210b8cf73abb587",
+      "fetched_at": "2026-12-29T16:45:55.132Z",
+      "content_hash": "8ebaa546160b894baf8c697cccf8fd5e4e648b66579c02d70bcbf6124f829ceb",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm",
+        "email:ylxu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/index.htm",
+      "id": "s705bfc9a1d714740",
+      "fetched_at": "2026-12-29T16:29:00.431Z",
+      "content_hash": "89b8edd79588a4fb0074dede4250394ed3a272ec6161dc197d36e294987b9458",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许胤龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/zhym/254128/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/jxzy/254129/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/skxx/254130/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/jxcg/254131/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/hjxx/254132/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuyinlong/zh_CN/zsxx/254133/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t72cd926694c46bc1"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm",
+      "title": "许胤龙 · 学院主页",
+      "id": "s46d9499dbec42192",
+      "fetched_at": "2026-12-29T17:13:37.202Z",
+      "content_hash": "87ba98be7c46501c88ff6d318c2d3b5408e4c2619127c06712a0395b3526da99",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许胤龙"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "存储系统",
+          "数据处理",
+          "高性能计算等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "指导教师"
+        ],
+        "emails": [
+          "ylxu@ustc.edu.cn"
+        ],
+        "education": [
+          "1983年于北京大学数学系获学士学位",
+          "1989、2004年于中国科学技术大学计算机系分别获硕士、博士学位"
+        ],
+        "experience": [
+          "曾任计算机科学与技术学院副院长、中国科学技术大学第九届学术委员会委员。"
+        ],
+        "honors": [
+          "指导的博士论文“因特网接入与传输服务的定价策略研究”（学生：王昕）获2018年度中国科学技术大学优秀博士论文 指导的硕士论文“分布式存储系统中异步编码的动态条带构建”（学生：魏舒展）获2018年度安徽省优秀硕士论文 2017、2008年度中国科学院朱李月华优秀教师奖 指导的博士论文“分布式存储系统中基于纠删码的容错技术研究”获2015年度ACM中国合肥分会优秀博士论文奖（合肥分会两人获奖，全国分会共16位博士获奖。学生：朱云锋，2013年度阿里巴巴校招阿里星获得者。） 2014年度宝钢优秀教师奖 指导的硕士论文“基于网络编码的延迟约束广播调度机制的研究”（学生：董政）获2014年度安徽省优秀硕士论文 “计算机学科研究生国际化合作培养探索与实践”，2012年度安徽省教学成果二等奖（个人排名第3）。 “十一五”国家重点图书、中国科学技术大学精品教材《组合数学引论》（第二版）获中国大学出版社第二届优秀教材二等奖，许胤龙、孙淑玲编著，中国科学技术大学出版社，2010年4月第二版。 指导的硕士论文“无线自组网中多播问题的研究”获首届（2008年度）安徽省优秀硕士论文奖（学生：徐晨光）。 指导的博士论文“无线自组网中节能策略的研究”获2006年度中国科学院优秀博士论文,2007年全国优秀博士论文提名奖（学生：王鲲，导师：许胤龙，黄刘生）。 2006年度中国科学院优秀研究生指导教师奖 论文“Energy Efficient Cooperative Rate Adaptation in IEEE 802.11-based Multi-hop Networks”，（作者：K. Wang, F. Yang, Q. Zhang, D. Wu，Y. Xu）获the Third International Conference on Quality of Service in Heterogeneous Wired/Wireless Networks (QShine 2006)（August 7-9 in Waterloo, Ontario, Canada）最佳论文奖。 并行算法类教学基地建设，2001年度安徽省教学成果一等奖，国家级教学成果二等奖（个人排名第4）。"
+        ],
+        "groups": [
+          "安徽省高性能计算重点实验室"
+        ],
+        "ids": [
+          "email:ylxu@ustc.edu.cn"
+        ],
+        "birth_year": 1963
+      },
+      "collector": "detail",
+      "anchors": [
+        "t72cd926694c46bc1",
+        "email:ylxu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

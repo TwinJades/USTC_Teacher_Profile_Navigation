@@ -1,0 +1,39 @@
+{
+  "id": "td7dc54f88724e8f6",
+  "name": "申勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "申勇"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6054"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://ndrc.ustc.edu.cn/main.htm"
+        }
+      ],
+      "id": "s2a9d91e2d6d71ef6",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "8b47fec6932fe066b229f87a74d3ba34364db929e92e5f59448380d77b86a39d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:6054"
+      ]
+    }
+  ]
+}

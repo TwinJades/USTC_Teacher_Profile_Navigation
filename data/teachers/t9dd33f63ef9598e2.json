@@ -1,0 +1,127 @@
+{
+  "id": "t9dd33f63ef9598e2",
+  "name": "许旻",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "许旻"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4467"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb4563e5baf2d6fdf",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "cb4ea0f719c1b3fee23cccca580e7a4d31d4f03a2c7530b5c2dc30e3725c73b5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xumin/zh_CN",
+        "faculty:4467"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许旻"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "智能机械",
+          "智能材料与仿生机器人"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许旻 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0308/c19781a414204/page.htm"
+        }
+      ],
+      "id": "s570eb91273a74597",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "f3d894541605fad33ed828b9bbd1abd2c9ad6aaf61973036fac1beb6e0197d26",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0308/c19781a414204/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/index.htm",
+      "id": "sc6915c05d0a6e8d3",
+      "fetched_at": "2026-12-29T16:29:02.626Z",
+      "content_hash": "603c4e81647e991ecae5a4273722b823c49971ed34cc4c85b41e2628dbbf1f79",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许旻"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/zhym/111920/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/jxzy/111921/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/skxx/111922/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/jxcg/111923/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/hjxx/111924/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xumin/zh_CN/zsxx/111925/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9dd33f63ef9598e2"
+      ]
+    }
+  ]
+}

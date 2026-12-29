@@ -1,0 +1,134 @@
+{
+  "id": "tc95b828c459d9498",
+  "name": "文莉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "文莉"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6967"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wenli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f6e5cd596c844bd",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "edc47698e2911801b929ddd6869d5e836301ea6c841373d665c066ffc7f32ed8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wenli/zh_CN",
+        "faculty:6967"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "文莉"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "微纳米加工技术",
+          "微等离子体技术及应用",
+          "微纳机电系统"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "文莉 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414155/page.htm"
+        }
+      ],
+      "id": "s2ec45953d02b3bb6",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "b2ef359d671fa188de5160e850a2d991e599370b442515a676fb7f8bdaa75b74",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414155/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wenli/zh_CN/index.htm",
+      "id": "sd382f28177702686",
+      "fetched_at": "2026-12-29T16:37:50.135Z",
+      "content_hash": "41c3767d61d5dcbb92e877f9399ef77aa5ef727b0689739538e82f9a74b705b1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "文莉"
+        ],
+        "directions": [
+          "微纳米加工技术",
+          "微等离子体技术及应用",
+          "微纳机电系统"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "文莉副教授于1995年获安徽工程大学机械工程系学士学位",
+          "2002年获合肥工业大学机械工程系硕士学位",
+          "2012年获中国科学技术大学精密机械与精密仪器系博士学位"
+        ],
+        "experience": [
+          "2014年3月至2015年3月任美国南加州大学电子工程系访问学者。"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 文莉 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/wenli/zh_CN/index.htm 副教授 电子邮箱： 联系方式：0551-63600214 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wenli/zh_CN/zdylm/999556/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wenli/zh_CN/zdylm/999557/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wenli/zh_CN/zdylm/999558/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc95b828c459d9498"
+      ]
+    }
+  ]
+}

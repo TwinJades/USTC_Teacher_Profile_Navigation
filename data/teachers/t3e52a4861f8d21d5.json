@@ -1,0 +1,87 @@
+{
+  "id": "t3e52a4861f8d21d5",
+  "name": "葛章志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "葛章志"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "ids": [
+          "faculty:3908"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s90b8f2650b139cca",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "dd12ddecbb71fddd2f8a592d749598524ca8f0cbe2d6b86830c341af618b73c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gezhangzhi/zh_CN",
+        "faculty:3908"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/index.htm",
+      "id": "s74680e18bb63ebf4",
+      "fetched_at": "2026-12-29T16:34:20.962Z",
+      "content_hash": "917355ea44e3a4bbf67e4ef561005b51b7ff23944091a05d8883de086b867c9a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "葛章志"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/zhym/94032/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/jxzy/94033/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/skxx/94034/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/jxcg/94035/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/hjxx/94036/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gezhangzhi/zh_CN/zsxx/94037/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3e52a4861f8d21d5"
+      ]
+    }
+  ]
+}

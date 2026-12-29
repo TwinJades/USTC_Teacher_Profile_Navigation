@@ -1,0 +1,109 @@
+{
+  "id": "t341b39823a394f9c",
+  "name": "陈向阳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈向阳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7319"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5c607e483bb403d8",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "c5f0353bf45a91f7587ee9a91fd02ad26df033c860259dbe8a31f299b78aa2a5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxiangyang/zh_CN",
+        "faculty:7319"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/index.htm",
+      "id": "s966ffbb8f6c0b3c9",
+      "fetched_at": "2026-12-29T16:28:59.577Z",
+      "content_hash": "a12e5402eab2584aecab0d27448ccc9c75e6a3039bf2a27c0c0df4b6387ba229",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈向阳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2012年在安徽农业大学获得学士学位",
+          "2018年1月至2020年12月在中国科学技术大学生命科学与医学部从事博士后研究员工作"
+        ],
+        "experience": [
+          "2018年1月至2020年12月在中国科学技术大学生命科学与医学部从事博士后研究员工作；"
+        ],
+        "honors": [
+          "期间曾获“求是研究生奖学金”（2017）与“中科院朱李月华奖学金”（2017）"
+        ],
+        "recruitment": [
+          "2018年1月至2020年12月在中国科学技术大学生命科学与医学部从事博士后研究员工作；"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/zhym/203184/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/jxzy/203185/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/skxx/203186/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/jxcg/203187/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/hjxx/203188/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenxiangyang/zh_CN/zsxx/203189/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t341b39823a394f9c"
+      ]
+    }
+  ]
+}

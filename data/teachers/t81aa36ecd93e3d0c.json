@@ -1,0 +1,61 @@
+{
+  "id": "t81aa36ecd93e3d0c",
+  "name": "汪啸",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "汪啸"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:4809"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiao12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s11acc021ca9e64f8",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "0737ee4abd09fc0ef2fed61328b4e5175fa0ef670868c570da04afd8f779696d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiao12/zh_CN",
+        "faculty:4809"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiao12/zh_CN/index.htm",
+      "id": "seda97c951ee2bc4b",
+      "fetched_at": "2026-12-29T16:38:52.185Z",
+      "content_hash": "b54458f1ab1b110e3a5c7ab47249988e870f0bdbb81d5f66c4f7e47f2d2ecba1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪啸"
+        ],
+        "titles": [
+          "工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t81aa36ecd93e3d0c"
+      ]
+    }
+  ]
+}

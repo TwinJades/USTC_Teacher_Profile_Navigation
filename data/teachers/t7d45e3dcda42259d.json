@@ -1,0 +1,94 @@
+{
+  "id": "t7d45e3dcda42259d",
+  "name": "王宪伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "王宪伟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3085"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxianwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf8b94f9a81752540",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c5993a8c9116b0f718a51d4df0e7e33c71ca1fb11d0fd6de2e974cb201e1d6f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxianwei/zh_CN",
+        "faculty:3085"
+      ]
+    },
+    {
+      "url": "https://jcyx.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "基础医学院 · 基础医学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王宪伟"
+        ],
+        "units": [
+          "基础医学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王宪伟 个人页面",
+          "url": "https://jcyx.ustc.edu.cn/2021/0826/c24424a520801/page.htm"
+        }
+      ],
+      "id": "s4cf51eacf91d0c0b",
+      "fetched_at": "2026-12-29T16:45:57.895Z",
+      "content_hash": "979b8460d1b74330c77501c398050fa7bac97d07777121b8cc66bfe04821aaa4",
+      "collector": "colleges",
+      "anchors": [
+        "jcyx.ustc.edu.cn/2021/0826/c24424a520801/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxianwei/zh_CN/index.htm",
+      "id": "sd6b800ce47418e3c",
+      "fetched_at": "2026-12-29T16:35:30.853Z",
+      "content_hash": "4046661ee728c408592870831fff45258b5bb5727ffd320dd207b4948c0a27de",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王宪伟"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7d45e3dcda42259d"
+      ]
+    }
+  ]
+}

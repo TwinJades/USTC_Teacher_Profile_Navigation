@@ -1,0 +1,152 @@
+{
+  "id": "t98bf5ca98e2a2f6c",
+  "name": "郭育松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "郭育松"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:26939"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4fb8aafdd9ec5e92",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b88feea4021ece4e83c3925e9d7dd34a6de08d08f5e3d9ab7b9a6b797244464a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoyusong1/zh_CN",
+        "faculty:26939"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4792&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：马克思主义理论教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郭育松"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:26939"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s83c0666d171142f9",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "16444ef3487fb82845c1b68f1bd237cebfb18b12a8fa83cb7ffb0ce06f3e9fb0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoyusong1/zh_CN",
+        "faculty:26939"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郭育松"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "id": "saaead5927e513b4d",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "0e871aeef73bc29d149d403644071539002a524e0af765e43f1990a0302aa21e",
+      "collector": "colleges",
+      "anchors": [
+        "college:马克思主义学院:郭育松"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/index.htm",
+      "id": "sfb373dbbafed6b20",
+      "fetched_at": "2026-12-29T16:29:01.235Z",
+      "content_hash": "81bc80ec4eca38a7663bb711dd9e52ca551e01a9fea4c113055950ad19975527",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭育松"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ],
+        "directions": [
+          "科学技术与社会"
+        ],
+        "education": [
+          "2018.9 -- 2024.6 清华大学 社会学 博士研究生毕业 法学博士学位",
+          "2014.9 -- 2018.6 哈尔滨工业大学 社会学 大学本科毕业 法学学士学位"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 郭育松 讲师 学位：博士 学科：马克思主义理论 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/zdylm/1006332/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/zdylm/1006333/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/zdylm/1006334/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t98bf5ca98e2a2f6c"
+      ]
+    }
+  ]
+}

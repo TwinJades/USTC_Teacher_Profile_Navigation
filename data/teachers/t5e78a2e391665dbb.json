@@ -1,0 +1,41 @@
+{
+  "id": "t5e78a2e391665dbb",
+  "name": "向守平",
+  "sources": [
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "向守平"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "向守平 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c15008a259655/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "向守平 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c14965a259655/page.htm"
+        }
+      ],
+      "id": "s0dc4063baecb9e2e",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "234770643593c94ddd291031412e3e5add4219e8582de947e61bcc9ac8e605b6",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0113/c15008a259655/page.htm",
+        "astro.ustc.edu.cn/2016/0113/c14965a259655/page.htm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "ta9d28ded53c6b02e",
+  "name": "秦晓卫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "秦晓卫"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:9276"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/index.htm"
+        }
+      ],
+      "id": "scd6ab44cbbb2d0fb",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "0a9383bcdbecd7938177545db592a8cf825643ef1df5f54fa105314a9ece8395",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinxiaowei/zh_CN",
+        "faculty:9276"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list6.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦晓卫"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "移动通信网大数据与数据建模",
+          "智能服务",
+          "情景智能等"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "秦晓卫 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190453/page.htm"
+        }
+      ],
+      "id": "s4ea12edfa631b025",
+      "fetched_at": "2026-12-29T16:45:56.387Z",
+      "content_hash": "08713aac437f32e139809342101e3ce15afd38d03a4b779e4a17d90ce25b2907",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190453/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/index.htm",
+      "id": "s9e7a9975d9044cd0",
+      "fetched_at": "2026-12-29T16:43:16.748Z",
+      "content_hash": "c167507b7c45782f23d41adffbc7b8e2750225b9e2b225df762a66d0c0d94351",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦晓卫"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/zhym/265808/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/jxzy/265809/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/skxx/265810/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/jxcg/265811/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/hjxx/265812/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qinxiaowei/zh_CN/zsxx/265813/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta9d28ded53c6b02e"
+      ]
+    }
+  ]
+}

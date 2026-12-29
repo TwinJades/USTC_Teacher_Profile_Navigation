@@ -1,0 +1,42 @@
+{
+  "id": "tc1bdd877019f84b4",
+  "name": "李玉虎",
+  "sources": [
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李玉虎"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "通信",
+          "FPGA"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李玉虎 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190451/page.htm"
+        }
+      ],
+      "id": "s3b4d35a5e8d8374d",
+      "fetched_at": "2026-12-29T16:45:56.275Z",
+      "content_hash": "01c6f1f31a60adf6d6f43819e53b4972f2673ca43c347eeda5e4a571d647234d",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190451/page.htm"
+      ]
+    }
+  ]
+}

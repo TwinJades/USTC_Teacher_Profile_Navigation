@@ -1,0 +1,110 @@
+{
+  "id": "tfd07b6b73573a0bb",
+  "name": "毕功兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "毕功兵"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2392"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7efe9e3405be6d75",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "597f4fee04776c472739741a5e4eda4d743bf3be8a6c70d674765521ad449324",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/bigongbing/zh_CN",
+        "faculty:2392"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/index.htm",
+      "id": "s246134463083fd3e",
+      "fetched_at": "2026-12-29T16:40:05.673Z",
+      "content_hash": "6c04d9eb21ed76da256648dd966febf992867a4120b9d6b09d127972db9d52c3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毕功兵"
+        ],
+        "directions": [
+          "社会运作管理、物流与供应链金融等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "目前任职于中国科学技术大学管理科学系"
+        ],
+        "recruitment": [
+          "欢迎数理基础好、勤奋、有志于学术研究的学子加入我们的研究团队！"
+        ],
+        "groups": [
+          "研究团队",
+          "访问学者加盟我们的研究团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/zhym/45520/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/jxzy/45521/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/skxx/45522/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/jxcg/45523/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/hjxx/45524/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/bigongbing/zh_CN/zsxx/45525/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfd07b6b73573a0bb"
+      ]
+    }
+  ]
+}

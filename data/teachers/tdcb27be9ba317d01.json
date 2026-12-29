@@ -1,0 +1,112 @@
+{
+  "id": "tdcb27be9ba317d01",
+  "name": "方俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "方俊"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5545"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s40fa4648838b06ed",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "74e6dcf81fac0a365d23ac32c9b42ac617996ea415d0d417ff9d9e297f27ed61",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangjun12/zh_CN",
+        "faculty:5545"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/index.htm",
+      "id": "s633aa5d43f64c0eb",
+      "fetched_at": "2026-12-29T16:38:13.551Z",
+      "content_hash": "288becadeea04642d3b6696610c7ebb1dd657121e76c344b734dc2ce9e2b178b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方俊"
+        ],
+        "directions": [
+          "特殊条件下着火、燃烧、火蔓延火灾动力学机理与防控技术"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 中国科学技术大学安全技术及工程博士(2004)",
+          "中国科学技术大学安全技术及工程博士(2004)",
+          "中国科学技术大学博士后 (2004-2006)"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 University of California, San Diego 访问学者（2014-2015）",
+          "2021.9 -- 2021.9 教育部新世纪优秀人才支持计划 (2012)",
+          "2021.9 -- 2021.9 中国科学技术大学副研究员(2007-至今)",
+          "2021.9 -- 2021.9 中国科学技术大学博士后 (2004-2006)",
+          "中国科学技术大学副研究员(2007-至今)",
+          "University of California, San Diego 访问学者（2014-2015）"
+        ],
+        "honors": [
+          "教育部新世纪优秀人才支持计划 (2012)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/zhym/146416/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/jxzy/146417/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/skxx/146418/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/jxcg/146419/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/hjxx/146420/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fangjun12/zh_CN/zsxx/146421/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdcb27be9ba317d01"
+      ]
+    }
+  ]
+}

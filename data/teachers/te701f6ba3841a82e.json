@@ -1,0 +1,63 @@
+{
+  "id": "te701f6ba3841a82e",
+  "name": "胡璞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "胡璞"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2610"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hupu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2087151a323ef637",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f44621d0f5badfa38d1bb3e7a53c2731e50b18dafbc8c391b5d92c93c669fce3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hupu/zh_CN",
+        "faculty:2610"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hupu/zh_CN/index.htm",
+      "id": "s04f239515fc17ef5",
+      "fetched_at": "2026-12-29T16:41:40.812Z",
+      "content_hash": "466ed8b367b613d73a09f897aa4845a2c2047a8565d65d5e1001bf631148327e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡璞"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te701f6ba3841a82e"
+      ]
+    }
+  ]
+}

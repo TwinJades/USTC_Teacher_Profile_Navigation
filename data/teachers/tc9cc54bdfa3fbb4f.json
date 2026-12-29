@@ -1,0 +1,112 @@
+{
+  "id": "tc9cc54bdfa3fbb4f",
+  "name": "胡青松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "胡青松"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:5196"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9a6a6fc3a9a98da2",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "3d8952084e4fe6e9a29f711fc90a15575cadb94d8e9f007560cb7dd06e91df58",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huqingsong/zh_CN",
+        "faculty:5196"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/index.htm",
+      "id": "s783555b8456ef0f3",
+      "fetched_at": "2026-12-29T16:29:02.877Z",
+      "content_hash": "28bee542d709722ba74f835ace7b2006caaefacfaa6683f8411012cb05a7f045",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡青松"
+        ],
+        "directions": [
+          "肿瘤免疫治疗耐受产生的分子基础",
+          "神经递质与受体在肿瘤免疫代谢微环境中的作用",
+          "基于神经性受体分子的抗肿瘤药物开发研究"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 l2003年--2007年，安徽师范大学，生物科学专业，学士",
+          "2021.9 -- 2021.9 l2007年--2012年，中国科学技术大学，神经生物学专业，博士",
+          "2021.9 -- 2021.9 l2012年--2014年，苏州大学，药学院，博士后",
+          "2021.9 -- 2021.9 l2015年--2018年，美国安德森肿瘤研究中心，博士后"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 l2019年--2020年，美国安德森肿瘤研究中心，Research Scientist"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/zhym/135248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/jxzy/135249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/skxx/135250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/jxcg/135251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/hjxx/135252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/zdylm/277366/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huqingsong/zh_CN/zsxx/135253/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc9cc54bdfa3fbb4f"
+      ]
+    }
+  ]
+}

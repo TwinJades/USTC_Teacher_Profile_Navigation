@@ -1,0 +1,62 @@
+{
+  "id": "t631a816bc46aaf32",
+  "name": "邢宇航",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "邢宇航"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:24201"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xingyuhang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3b2b4d5d2eab3cac",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "3567766e94b8f6b5e7e4aa1432879ec9e8cf53c5c3ea1acb2aec2d295f2b578e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xingyuhang/zh_CN",
+        "faculty:24201"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xingyuhang/zh_CN/index.htm",
+      "id": "s51324c300704e943",
+      "fetched_at": "2026-12-29T16:29:02.591Z",
+      "content_hash": "7d7c290f3bb1769d17fdc065482e1e192d590cef9e923fc792580f07e81a927c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邢宇航"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t631a816bc46aaf32"
+      ]
+    }
+  ]
+}

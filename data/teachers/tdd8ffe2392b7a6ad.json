@@ -1,0 +1,149 @@
+{
+  "id": "tdd8ffe2392b7a6ad",
+  "name": "胡太忠",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "胡太忠"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4546"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s22591f6355994e87",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "1f378e750af5ebae7d5f35bdc5eed9f3e44ce85f91d18fb0cd1a095aa40e99d8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hutaizhong/zh_CN",
+        "faculty:4546"
+      ]
+    },
+    {
+      "url": "https://bs.ustc.edu.cn/chinese/teachers.php?type=cl",
+      "kind": "college",
+      "title": "科技商学院、管理学院 · 国家级人才项目 | 中国科学技术大学科技商学院、管理学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡太忠"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "directions": [
+          "概率与统计"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡太忠 个人页面",
+          "url": "https://bs.ustc.edu.cn/chinese/profile-80.html"
+        }
+      ],
+      "id": "s23e5ae049afe1bc3",
+      "fetched_at": "2026-12-29T16:45:56.868Z",
+      "content_hash": "6ec65b08d6306c51073e3afbdee7ce3150a750114dd010d43ac58408a02165f9",
+      "collector": "colleges",
+      "anchors": [
+        "bs.ustc.edu.cn/chinese/profile-80.html"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/index.htm",
+      "id": "sa7c32a667536afdc",
+      "fetched_at": "2026-12-29T16:39:04.433Z",
+      "content_hash": "c982e53d050fabdcaf0687fe6051affa9442421bb128f4123dd48c83295310f5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡太忠"
+        ],
+        "directions": [
+          "概率与统计"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1994年于中国科技大学获概率论与数理统计专业博士学位"
+        ],
+        "experience": [
+          "2001年晋升为教授，并被聘为博士生导师"
+        ],
+        "honors": [
+          "曾于1992年和1994年两次获中国科学院研究生院长奖优秀奖",
+          "2004年入选教育部“新世纪优秀人才支持计划”",
+          "获2010年教育部自然科学奖一等奖（排名第三）",
+          "安徽省科学技术奖三等奖",
+          "有3人获得中国科学院院长奖优秀奖",
+          "1人获得全国首届“博士研究生学术新人奖”"
+        ],
+        "birth_year": 1965
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/zhym/114448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/jxzy/114449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/skxx/114450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/jxcg/114451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/hjxx/114452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hutaizhong/zh_CN/zsxx/114453/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdd8ffe2392b7a6ad"
+      ]
+    }
+  ]
+}

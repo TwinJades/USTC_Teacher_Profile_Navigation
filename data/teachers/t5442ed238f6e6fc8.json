@@ -1,0 +1,76 @@
+{
+  "id": "t5442ed238f6e6fc8",
+  "name": "宋永慧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "宋永慧",
+          "Yong-Hui Song"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:28326"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songyonghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3eb9099abef4a55a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "99a1d3f45ce6ee18e45f2c1817ae152b4241635ab3bd894dd51599942d00afe5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songyonghui/zh_CN",
+        "faculty:28326"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songyonghui/zh_CN/index.htm",
+      "id": "sed81bfecd57d6ba4",
+      "fetched_at": "2026-12-29T16:29:03.196Z",
+      "content_hash": "f35a0c0dba385605c01ecfd1dca96261d151cc01400676fcc1d771143d02c0a0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋永慧",
+          "Yong-Hui Song"
+        ],
+        "directions": [
+          "高性能电致发光器件",
+          "卤化物钙钛矿发光薄膜调控"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2018.9 - 2023.7 中国科学技术大学 无机化学 博士 研究生",
+          "2013.9 - 2017.7 中南大学 新能源材料与器件 学士 本科"
+        ],
+        "experience": [
+          "宋永慧，男，现任中国科学技术大学特任副研究员。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5442ed238f6e6fc8"
+      ]
+    }
+  ]
+}

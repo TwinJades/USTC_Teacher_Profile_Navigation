@@ -1,0 +1,137 @@
+{
+  "id": "tff4500b3722847b7",
+  "name": "李思敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "李思敏"
+        ],
+        "units": [
+          "研究生院（校学位委员办公室）"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9464"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c5ec0b49ceda00b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "1bc0c0dd95803705b518ca8658c9321cfed89369eaf36dd2ee9b04bdb21a08dc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lisimin/zh_CN",
+        "faculty:9464"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李思敏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "动力系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "lsm@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63602597"
+        ],
+        "offices": [
+          "1505"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "李思敏 教师主页",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6721d39d09299efa",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "16b7f6207fc23169b0d2cea0167843000fa6949112c5d83840b09c23ed6b9ba4",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/lisimin/zh_CN",
+        "email:lsm@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/index.htm",
+      "id": "s9c902f0d6718a0e4",
+      "fetched_at": "2026-12-29T16:29:02.522Z",
+      "content_hash": "9947dc4501edbe72be4ef6c4662bdff068ac6b712fca83b4f7c83446fe114182",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李思敏"
+        ],
+        "directions": [
+          "动力系统"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/zhym/271824/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/jxzy/271825/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/skxx/271826/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/jxcg/271827/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/hjxx/271828/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lisimin/zh_CN/zsxx/271829/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tff4500b3722847b7"
+      ]
+    }
+  ]
+}

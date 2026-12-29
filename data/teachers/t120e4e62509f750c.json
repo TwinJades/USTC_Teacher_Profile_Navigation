@@ -1,0 +1,137 @@
+{
+  "id": "t120e4e62509f750c",
+  "name": "侯雁北",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "侯雁北",
+          "Hou Yanbei"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25695"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houyanbei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s91394f056a84813d",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "622d0fa19cd80d44a8999d2460f695a83733df88ef38d4a48f5851c2ce9c09e6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/houyanbei/zh_CN",
+        "faculty:25695"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "侯雁北",
+          "Hou Yanbei"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25695"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houyanbei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s248a1057da5c78de",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "826c6d0d9153a638073f4f3aa1184583d00a0fdfb19284b6b00d30e65b41b9b7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/houyanbei/zh_CN",
+        "faculty:25695"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/houyanbei/zh_CN/index.htm",
+      "id": "s3d7c0725fccd5e8d",
+      "fetched_at": "2026-12-29T16:29:00.765Z",
+      "content_hash": "81e02cafe8ed66e1b7cb5a132cd33acca37178c416e956d6e68fd1b0fd54e5fa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "侯雁北"
+        ],
+        "directions": [
+          "安全工程材料",
+          "先进制造技术",
+          "火安全材料",
+          "功能火安全材料"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2014年9月~2019年6月， 中国科学技术大学 ，安全科学与工程 ，研究生(博士)毕业 ，博士",
+          "2010年9月~2014年6月， 西南交通大学 ，材料科学与工程 ，大学本科毕业 ，学士"
+        ],
+        "experience": [
+          "2021年9月~2024年2月， 南洋理工大学（Nanyang Technological University） ，Research fellow",
+          "2019年7月~2021年8月， 伦敦大学学院（University College London） ，材料研发所 ，Research fellow"
+        ],
+        "honors": [
+          "国家优秀青年科学基金（海外）获得者",
+          "师从火灾安全全国重点实验室胡源研究员（国家自然科学二等奖第一完成人）",
+          "担任 Research Fellow",
+          "2024 年通过中国科学院“百人计划”青年项目引进（当年度火安全材料领域唯一入选者）",
+          "2025 年入选国家高层次人才计划"
+        ],
+        "groups": [
+          "师从火灾安全全国重点实验室"
+        ],
+        "birth_year": 1992
+      },
+      "collector": "detail",
+      "anchors": [
+        "t120e4e62509f750c"
+      ]
+    }
+  ]
+}

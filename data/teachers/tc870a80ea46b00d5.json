@@ -1,0 +1,93 @@
+{
+  "id": "tc870a80ea46b00d5",
+  "name": "陈出新",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "陈出新"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8063"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc8459e835f714643",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "0674ef47793ad9747b6e1674f66206dbf9253c092f853e4286112dfc03caffdd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenchuxin/zh_CN",
+        "faculty:8063"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/index.htm",
+      "id": "s394730a8689bdb56",
+      "fetched_at": "2026-12-29T16:37:07.597Z",
+      "content_hash": "49ecf78aa41d86f88ec5ac6ad647ba717222b997b111e73be98b03c8f3d93cf1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈出新"
+        ],
+        "roles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/zhym/226992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/jxzy/226993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/skxx/226994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/jxcg/226995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/hjxx/226996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenchuxin/zh_CN/zsxx/226997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc870a80ea46b00d5"
+      ]
+    }
+  ]
+}

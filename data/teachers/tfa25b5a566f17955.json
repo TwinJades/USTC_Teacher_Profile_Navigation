@@ -1,0 +1,64 @@
+{
+  "id": "tfa25b5a566f17955",
+  "name": "占成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "占成"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8295"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhancheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0664c162c554b35",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "91a81723839fb859db20919cd149b2114b99179183228a0cc42b4dd18abab471",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhancheng/zh_CN",
+        "faculty:8295"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhancheng/zh_CN/index.htm",
+      "id": "sae177d97a431510a",
+      "fetched_at": "2026-12-29T16:29:02.255Z",
+      "content_hash": "44811f759b404b709660bbc7e82fca8ce4fc05085c475cf2f532a7a930beb92b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "占成"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfa25b5a566f17955"
+      ]
+    }
+  ]
+}

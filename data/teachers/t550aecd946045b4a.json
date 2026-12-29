@@ -1,0 +1,65 @@
+{
+  "id": "t550aecd946045b4a",
+  "name": "陈佐龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "陈佐龙"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:9140"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenzuolong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8ae94e3a686e29f8",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f517ec7f88f8533d1d358c2ec39c91bcb5c7ced6f51226bf2bffa50dfca74e3b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenzuolong/zh_CN",
+        "faculty:9140"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenzuolong/zh_CN/index.htm",
+      "id": "s2c8ac7509c824611",
+      "fetched_at": "2026-12-29T16:41:14.405Z",
+      "content_hash": "18be1969f1c72d52077282025949297b194c8202dd81966e185092d7feeb8eb5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈佐龙"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "博士后研究员",
+          "研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t550aecd946045b4a"
+      ]
+    }
+  ]
+}

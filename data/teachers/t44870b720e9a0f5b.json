@@ -1,0 +1,69 @@
+{
+  "id": "t44870b720e9a0f5b",
+  "name": "刘胜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "刘胜"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8363"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liusheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s02513c4ea03fb1fb",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "d3d25f879d1ea925527fcaba0aa9842e8197e6293a239b0367f8c8614d67d2e0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liusheng/zh_CN",
+        "faculty:8363"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liusheng/zh_CN/index.htm",
+      "id": "s18a4f66b35c6bc21",
+      "fetched_at": "2026-12-29T16:41:24.530Z",
+      "content_hash": "97033d701b3f78423358a6a31671de54902e9b70fc95be92006b8a65fd444639",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘胜"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "中国科学技术大学量子信息重点实验室"
+        ],
+        "groups": [
+          "中国科学技术大学量子信息重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t44870b720e9a0f5b"
+      ]
+    }
+  ]
+}

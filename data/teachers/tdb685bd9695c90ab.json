@@ -1,0 +1,130 @@
+{
+  "id": "tdb685bd9695c90ab",
+  "name": "朱晓兰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "朱晓兰"
+        ],
+        "units": [
+          "烟草与健康研究中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6603"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaolan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7ad838490569d8ec",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "1a700ed519fe6584fd4f587aa99b20dd86f24c7c6ea27f204c8d9427d5f3522c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuxiaolan/zh_CN",
+        "faculty:6603"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "朱晓兰"
+        ],
+        "units": [
+          "烟草与健康研究中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6603"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaolan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s976503de76375980",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "590014fce4350ce484aa3d57449254ff6e20367c123a065800e0eb93a1fe8e9e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuxiaolan/zh_CN",
+        "faculty:6603"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuxiaolan/zh_CN/index.htm",
+      "id": "s108ec41591bdebb6",
+      "fetched_at": "2026-12-29T16:29:03.170Z",
+      "content_hash": "85e156a01f4ad0cbf08d4d3e3c2fabddac10cbe982532588efa5b47897155991",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱晓兰"
+        ],
+        "directions": [
+          "新型分离材料的制备及性能研究 论文成果更多",
+          "-62；.",
+          ".",
+          "Glucose-Histidine Heyns compound: Preparation",
+          "characterization and fragrance enhancement 2023.10 CARBOHYDRATE RESEARCH 532",
+          ". 专利成果",
+          "朱晓兰",
+          "徐迎波",
+          "周顺",
+          "杨俊",
+          "朱青林",
+          "高芸",
+          "烤烟烟叶淀粉的分离提取方法及分析方法",
+          "-09-07",
+          "科研项目更多",
+          "天然果汁中非挥发性物质分析方法,",
+          "基于磁性耦合离子印记技术重金属分析研究及应用 ；,",
+          "再造梗丝提质增香技术研究与应用,",
+          "不同预处理方式和催化剂类型对烟草低温热解产物的影响,",
+          "烟草木质素结构的二维核磁共振波谱研究与应用,进行,",
+          "烟草近红外光谱在烤烟烟叶分类及果胶含量测定中的应用研究,进行,",
+          "烟草果胶和纤维素核磁共振定量分析新技术开发与应用,进行,",
+          "壳聚糖膨胀阻燃材料的制备及其减害应用研究,进行,",
+          "基于核磁共振光谱分析技术的淀粉结构解析及应用研究,进行,",
+          "固态核磁共振波谱法在生物大分子结构中的研究,进行,"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdb685bd9695c90ab"
+      ]
+    }
+  ]
+}

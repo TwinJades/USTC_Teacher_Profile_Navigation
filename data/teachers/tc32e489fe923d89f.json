@@ -1,0 +1,72 @@
+{
+  "id": "tc32e489fe923d89f",
+  "name": "周增祥",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "周增祥"
+        ],
+        "units": [
+          "工程科学实验教学中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:3464"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouzengxiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2f226d03ca35872a",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "19034fcc27a3cbd3ceeab6f6c416ca547756c12a87b7eba37b6bab66aa5f2941",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouzengxiang/zh_CN",
+        "faculty:3464"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouzengxiang/zh_CN/index.htm",
+      "id": "sed451755b42ba1bc",
+      "fetched_at": "2026-12-29T16:29:01.072Z",
+      "content_hash": "d646449a14e74b7c60da675964b09cf319b24ab9249669291d2c3167d8af7081",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周增祥"
+        ],
+        "directions": [
+          "大尺度精密几何量测量",
+          "天文仪器研制过程中几何量测量相关测量技术研究"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "education": [
+          "2002年在中国科学技术大学获得学士学位",
+          "2007年于中国科学技术大学获得硕士学位"
+        ],
+        "groups": [
+          "2010年-2012年在美国劳伦斯伯克利国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc32e489fe923d89f"
+      ]
+    }
+  ]
+}

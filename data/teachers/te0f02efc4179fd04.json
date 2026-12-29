@@ -1,0 +1,116 @@
+{
+  "id": "te0f02efc4179fd04",
+  "name": "卫子安",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "卫子安"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:6108"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weizian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbe239b60e0ecbc6f",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "53cf3726173162a28d495abb1db6bd1e0fa76ccd301f5bbce576657e57d9ff7c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weizian/zh_CN",
+        "faculty:6108"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "卫子安"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:6108"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weizian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s58d921cf1ad2a380",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "4ab853a2354182d8bf014a3530f280719fc28956f7d430025bfd5ed00c8208eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weizian/zh_CN",
+        "faculty:6108"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weizian/zh_CN/index.htm",
+      "id": "s5a7915c220657766",
+      "fetched_at": "2026-12-29T16:41:21.511Z",
+      "content_hash": "ba97eaef5edbcd3a0a1b237cf28e40b8ac8a7d24fb14059f48ef7367ef873812",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卫子安"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "磁约束聚变诊断",
+          "等离子体放电技术",
+          "等离子体波动",
+          "等离子体鞘层",
+          "尘埃等离子体"
+        ],
+        "education": [
+          "2016年6月在中国科学技术大学近代物理系取得博士学位",
+          "先后在中科大物理学院、University of Iowa天文物理系从事博士后研究"
+        ],
+        "experience": [
+          "现任职于中国科学技术大学核科学技术学院，负责国内首个反场箍缩磁约束聚变装置“科大一环”KTX装置的运行维护。",
+          "先后在中科大物理学院、University of Iowa天文物理系从事博士后研究，2018年8月回国在科大任教至今。"
+        ],
+        "honors": [
+          "Postdoctoral Research Fellow"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te0f02efc4179fd04"
+      ]
+    }
+  ]
+}

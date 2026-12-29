@@ -1,0 +1,97 @@
+{
+  "id": "t62c39149330d8b91",
+  "name": "倪晓杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "倪晓杰"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:23111"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nixiaojie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd99ad1c446fb3047",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "2146014ec21b7597f4b3d3568a2fb9faa0fa196abe96ec11ad21fd95924e47d7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nixiaojie/zh_CN",
+        "faculty:23111"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/nixiaojie/zh_CN/index.htm",
+      "id": "sa1d7ffee6a0f6d34",
+      "fetched_at": "2026-12-29T16:35:18.621Z",
+      "content_hash": "2b9d53023e8b595376b46d004d12892e6f5196c021c561d2ebca735184e55252",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "倪晓杰"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "粒子束（缪子、正电子）交叉应用"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2013/9——2019/6 中国科学技术大学 > 粒子物理与原子核物理 > 博士 > 博士研究生毕业",
+          "2009/9——2013/6 兰州大学 > 核科学与技术 > 学士 > 本科"
+        ],
+        "experience": [
+          "2023/4——至今 物理学院 > 中国科学技术大学 > 特任副研究员",
+          "2019/9——2022/12 中子与缪子部门 > 瑞士保罗谢勒研究所 > 博士后研究员"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/nixiaojie/zh_CN/zdylm/928639/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/nixiaojie/zh_CN/zdylm/928640/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/nixiaojie/zh_CN/zdylm/928641/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t62c39149330d8b91"
+      ]
+    }
+  ]
+}

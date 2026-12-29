@@ -1,0 +1,81 @@
+{
+  "id": "tf899d1d0aa0899fd",
+  "name": "余跃",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "余跃",
+          "Yu Yue"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:12771"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuyuemd/zh_CN/index.htm"
+        }
+      ],
+      "id": "s77b997324802d8b9",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "7849643ff695dd2eb5c259485733a02963119c63de59699d292c5341d70de373",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuyuemd/zh_CN",
+        "faculty:12771"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuyuemd/zh_CN/index.htm",
+      "id": "scd9f623fed901b24",
+      "fetched_at": "2026-12-29T16:40:51.093Z",
+      "content_hash": "8031402b787d0945e009aed187a396f8d60b5e5776bca5cfcc763cb5ae87dcc3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "余跃",
+          "Yu Yue"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "消化道肿瘤（尤其是胰腺癌）早期诊断和精准治疗 2 胃肠动力和功能性胃肠病 基础与临床 3 炎症性肠病的基础与临床 4 消化内镜技术"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "合肥市天鹅湖路1号 中国科学技术大学附属第一医院南区消化内科"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf899d1d0aa0899fd"
+      ]
+    }
+  ]
+}

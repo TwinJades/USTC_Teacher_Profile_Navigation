@@ -1,0 +1,129 @@
+{
+  "id": "t14e92630cb615eff",
+  "name": "陆广华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "陆广华"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5885"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s16961c68ff82a3a3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "3b718dbd42efb05697b6a2bd105a463802c2a131c9d15ab3c62c483119cbb606",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/luguanghua/zh_CN",
+        "faculty:5885"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list3.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陆广华"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "微波电路与系统"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陆广华 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2010/0825/c2615a19509/page.htm"
+        }
+      ],
+      "id": "s7170e1d39abfc906",
+      "fetched_at": "2026-12-29T16:45:56.303Z",
+      "content_hash": "9aa18ce0f1699ee678a6a2a9defff84207de9528a18eaee2eb6836c3f9ccace5",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2010/0825/c2615a19509/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/index.htm",
+      "id": "sa91e6423b66e8ac6",
+      "fetched_at": "2026-12-29T16:38:15.366Z",
+      "content_hash": "11bb7da6305c9011660d943aebcfc0b095bd20b2e3dab751329844986a9d7b47",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陆广华"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/zhym/157296/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/jxzy/157297/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/skxx/157298/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/jxcg/157299/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/hjxx/157300/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/luguanghua/zh_CN/zsxx/157301/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t14e92630cb615eff"
+      ]
+    }
+  ]
+}

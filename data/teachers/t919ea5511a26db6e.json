@@ -1,0 +1,148 @@
+{
+  "id": "t919ea5511a26db6e",
+  "name": "邱玲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "邱玲"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7997"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/index.htm"
+        }
+      ],
+      "id": "s290cb7dc37f28707",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "44dc182619ca4e8fbbde72ed8a97af3b14aa653abc4831b9e1402c6435bc424f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qiuling/zh_CN",
+        "faculty:7997"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list4.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邱玲"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "扩频通信",
+          "个人移动通信"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "邱玲 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2010/0825/c2648a20136/page.htm"
+        }
+      ],
+      "id": "sc5de8d3eb499acc0",
+      "fetched_at": "2026-12-29T16:45:55.531Z",
+      "content_hash": "25e23b2cc5292bbcbc8b511cc0e87da8b5a608ad782680e845b3135bc66f5ff4",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2010/0825/c2648a20136/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/index.htm",
+      "id": "s3931a9bc7d8f58a6",
+      "fetched_at": "2026-12-29T16:37:02.400Z",
+      "content_hash": "62b4b68c3c6b18606b8e48e7df778d4d23d689a155083b01a6df0b0c629e5fdb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邱玲"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "directions": [
+          "扩频通信及移动通信"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1994年9月～1997年7月，中国科学技术大学硕士研究生，获工学硕士学位",
+          "1997年2月～1999年12月，中国科学技术大学博士研究生，获博士学位。"
+        ],
+        "experience": [
+          "1997年9月～1998年3月，香港中文大学信息工程系助研 >",
+          "1999年12月至今，担任中国科学技术大学电子工程与信息科学教师 >"
+        ],
+        "birth_year": 1963
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/zhym/224880/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/jxzy/224881/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/skxx/224882/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/jxcg/224883/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/hjxx/224884/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qiuling/zh_CN/zsxx/224885/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t919ea5511a26db6e"
+      ]
+    }
+  ]
+}

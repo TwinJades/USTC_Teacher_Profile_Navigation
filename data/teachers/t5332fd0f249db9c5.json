@@ -1,0 +1,111 @@
+{
+  "id": "t5332fd0f249db9c5",
+  "name": "张瑞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张瑞"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4517"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "http://rui.github.io/"
+        }
+      ],
+      "id": "s1e6ef7d86380c5b6",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "5d6c278e43d6328b30488627d3b3c5edeae4b0c7cf003035f55d0dcebf2b287e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4517"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张瑞"
+        ],
+        "units": [
+          "计算与应用数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4517"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "http://rui.github.io/"
+        }
+      ],
+      "id": "s82f34d7f5478c97f",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "abc3ddcd0009ee7c1dd1c9a77e7534af56edceb1bd9b6ae2088295a796a6638e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:4517"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张瑞"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "科学计算"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "emails": [
+          "rui@ustc.edu.cn"
+        ],
+        "offices": [
+          "1415"
+        ]
+      },
+      "id": "s0cb9aeabfbbc1d65",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "3e7e424b9ad43ee9cfb510de3ae1ae6cdeefad99e9f2ae960a114056f4b00c09",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:张瑞:rui@ustc.edu.cn",
+        "email:rui@ustc.edu.cn"
+      ]
+    }
+  ]
+}

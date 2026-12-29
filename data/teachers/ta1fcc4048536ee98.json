@@ -1,0 +1,103 @@
+{
+  "id": "ta1fcc4048536ee98",
+  "name": "李文忠",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "李文忠"
+        ],
+        "units": [
+          "科技哲学系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:1700"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sba69a868c906567b",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8c53720bb832df45d48dcc206edfc2b2110271b6e2df1a3b2197218a4d938e4f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liwenzhong/zh_CN",
+        "faculty:1700"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/index.htm",
+      "id": "s15a462d4f60d6023",
+      "fetched_at": "2026-12-29T16:29:02.770Z",
+      "content_hash": "d0f56cc7c6039d5ff39c0c59f8faec6c94a7a799b9c54c716c5b863657defc51",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李文忠"
+        ],
+        "directions": [
+          "科技伦理",
+          "中外思想史"
+        ],
+        "education": [
+          "1989.09~1993.06，武汉理工大学电子工程系，工学学士",
+          "1996.09~1999.07，中国科学技术大学哲学社会科学部，法学硕士"
+        ],
+        "experience": [
+          "1999.07~2004.05，中国科学技术大学学生工作部",
+          "2004.05~~ 至今， 中国科学技术大学科技哲学教研部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/zhym/23376/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/jxzy/23377/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/skxx/23378/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/jxcg/23379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/hjxx/23380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liwenzhong/zh_CN/zsxx/23381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta1fcc4048536ee98"
+      ]
+    }
+  ]
+}

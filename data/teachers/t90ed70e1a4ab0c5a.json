@@ -1,0 +1,70 @@
+{
+  "id": "t90ed70e1a4ab0c5a",
+  "name": "蔡刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "蔡刚"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9032"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caigang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s04a55b5380d55577",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "4c66a8517fc9980eced85fe285d33b2171ea5d8dd651cae42059dc062675103a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caigang/zh_CN",
+        "faculty:9032"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caigang/zh_CN/index.htm",
+      "id": "s4dcca34fd45053ca",
+      "fetched_at": "2026-12-29T16:36:49.831Z",
+      "content_hash": "dd304591e123849e540bf69ac88b9f9d7e3f587b7727a8b99be9e4e5b0d0db1b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蔡刚"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "利用冷冻电镜解析基因组稳定性和减数分裂重组调控的分子机制",
+          "为疾病",
+          "药物等研究提供理论依据和结构基础",
+          "并在此基础上开发肿瘤治疗新型药物"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t90ed70e1a4ab0c5a"
+      ]
+    }
+  ]
+}

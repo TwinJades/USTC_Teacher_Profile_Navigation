@@ -1,0 +1,47 @@
+{
+  "id": "t13ecfd71b2c5a830",
+  "name": "胡伟武",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/kzjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 兼职教授/博导",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "胡伟武"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "微处理器设计",
+          "计算机系统结构",
+          "集成电路设计"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ],
+        "roles": [
+          "兼职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "胡伟武 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0115/c20191a468105/page.htm"
+        }
+      ],
+      "id": "s5fee3fa192ee00f4",
+      "fetched_at": "2026-12-29T16:45:55.886Z",
+      "content_hash": "979ec938b1c2e5ab8df07eb4cc36ee97e91e5e44bfe1c48a35f6b019594487cd",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0115/c20191a468105/page.htm"
+      ]
+    }
+  ]
+}

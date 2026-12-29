@@ -1,0 +1,68 @@
+{
+  "id": "t40741f26385ce4e5",
+  "name": "黎中黎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "黎中黎"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:27465"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s36c1ee47ffa8514a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0cb2977ded14aed8d28d3e7f0b9e78c60af5e6bcb396dc59e57dce05551eea7c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lizhongli/zh_CN",
+        "faculty:27465"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/index.htm",
+      "id": "s93d29c6258a01bd1",
+      "fetched_at": "2026-12-29T16:29:03.034Z",
+      "content_hash": "1bccdeabd24a1c43ab9573d5c1b510c9c8392cb1ebc9ce8605ff3cedee3bfe20",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黎中黎"
+        ],
+        "directions": [
+          "热层大气成分变化",
+          "中高层大气-电离层耦合机理研究"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "黎中黎，地球和空间科学学院博士后研究员，空间物理专业博士。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t40741f26385ce4e5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "t36c4c65d883771bf",
+  "name": "田扬超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "田扬超"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:2587"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9ea68da13f08983f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "45401e64a4b50e5a21e16432f390bda9de535c1e2ada67f48946273cd75e277a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianyangchao/zh_CN",
+        "faculty:2587"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/index.htm",
+      "id": "sd82bd6510141dc4a",
+      "fetched_at": "2026-12-29T16:29:02.662Z",
+      "content_hash": "73c474e272e92964c0fe86f92306edd62aacc7b306bcdd9ba96d97f69b8db6dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田扬超"
+        ],
+        "groups": [
+          "中国科学技术大学国家同步辐射实验室",
+          "国家同步辐射实验室",
+          "年1月晋升国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/zhym/51760/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/jxzy/51761/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/skxx/51762/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/jxcg/51763/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/hjxx/51764/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tianyangchao/zh_CN/zsxx/51765/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t36c4c65d883771bf"
+      ]
+    }
+  ]
+}

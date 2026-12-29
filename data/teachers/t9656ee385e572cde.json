@@ -1,0 +1,133 @@
+{
+  "id": "t9656ee385e572cde",
+  "name": "程艺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "程艺"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7969"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s12e226bf9780b84f",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "59aa0ee7cb703a173aa14eb3d3bf46e9b0a33588109bd75a9f38b49ff98db406",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengyi/zh_CN",
+        "faculty:7969"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程艺"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "chengy@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607507"
+        ],
+        "offices": [
+          "1509"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "程艺 教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda71f8551114c860",
+      "fetched_at": "2026-12-29T16:45:52.881Z",
+      "content_hash": "96100c725fb69cfbbb82e639455e12337940ea09c1aa92042de46e752582ac09",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengyi/zh_CN",
+        "email:chengy@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/index.htm",
+      "id": "sf6df4822c1bcb2f4",
+      "fetched_at": "2026-12-29T16:42:49.203Z",
+      "content_hash": "013e6ffc59bc3039a051ee2363c472e07ee43004ff4b7b9f35f446113c2afdb6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程艺"
+        ],
+        "directions": [
+          "非线性科学中若干数学问题研究（如非线性系统的可积性",
+          "非线性微分方程",
+          "Yang-Baxter方程等）。"
+        ],
+        "roles": [
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/zhym/223984/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/jxzy/223985/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/skxx/223986/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chengyi/zh_CN/jxcg/223987/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9656ee385e572cde"
+      ]
+    }
+  ]
+}

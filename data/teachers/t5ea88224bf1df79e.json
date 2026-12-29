@@ -1,0 +1,90 @@
+{
+  "id": "t5ea88224bf1df79e",
+  "name": "王浩波",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "王浩波"
+        ],
+        "units": [
+          "招生就业处"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:7887"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb7e8d4e17682e2e2",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "4de1a896514cc114d9cecad2613ce2f03f3944676927f1cd12c8a224643319f1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanghaobo/zh_CN",
+        "faculty:7887"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/index.htm",
+      "id": "s7462515cc99a1e16",
+      "fetched_at": "2026-12-29T16:37:04.211Z",
+      "content_hash": "10b865803cdff831d4d82a9500ec232a18c64749fbbb5e6c002fdd0da68286cf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王浩波"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/zhym/221360/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/jxzy/221361/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/skxx/221362/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/jxcg/221363/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/hjxx/221364/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wanghaobo/zh_CN/zsxx/221365/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5ea88224bf1df79e"
+      ]
+    }
+  ]
+}

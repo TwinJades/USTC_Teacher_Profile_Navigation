@@ -1,0 +1,103 @@
+{
+  "id": "ta29f9d7cd6119482",
+  "name": "方子遥",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "方子遥"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6223"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangziyao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3301818bd1e554cc",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "e2c13804e533555ed5de6e716f4e26d9307108b61e61fadc1afb790d559f1295",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangziyao/zh_CN",
+        "faculty:6223"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangziyao/zh_CN/index.htm",
+      "id": "s712afa566382e212",
+      "fetched_at": "2026-12-29T16:28:59.640Z",
+      "content_hash": "2ec0b59d71a4dd79d05cadd3eb2a7063016f43ebb6fb99607160d11302beb6b4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方子遥"
+        ],
+        "directions": [
+          "金属稳定同位素示踪古环境演化",
+          "类火星环境综合研究",
+          "元素和同位素生命痕迹的特征和保存"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员",
+          "副教授"
+        ],
+        "education": [
+          "2014.9 -- 2020.7 中国科学技术大学 地球化学 博士",
+          "2010.9 -- 2014.7 中国科学技术大学 环境科学 本科 学士"
+        ],
+        "experience": [
+          "2025.4 -- 至今 中国科学技术大学 副教授",
+          "2022.7 -- 2024.6 英国爱丁堡大学 访问学者",
+          "2022.7 -- 2025.3 中国科学技术大学 特任副研究员",
+          "2020.7 -- 2022.6 中国科学技术大学 博士后"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 方子遥 副教授 电子邮箱： 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：..",
+          "2014年获中国科学技术大学环境科学学士学位，2020年获中国科学技术大学地球化学博士学位，2020-2025年历任中国科学技术大学地球化学与行星科学系博士后、特任副研究员，其中2022-2024年赴英国爱丁堡大学访问，2025年4月起任中国科学技术大学地球化学与行星科学系副教授。"
+        ],
+        "birth_year": 1993
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/fangziyao/zh_CN/zdylm/1034458/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fangziyao/zh_CN/zdylm/1034459/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fangziyao/zh_CN/zdylm/1034460/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta29f9d7cd6119482"
+      ]
+    }
+  ]
+}

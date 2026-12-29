@@ -1,0 +1,90 @@
+{
+  "id": "t5abc720c24664492",
+  "name": "翟晓芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "翟晓芳"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副教授"
+        ],
+        "ids": [
+          "faculty:3616"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7c03218f2e2bb752",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "16c292a026c745320a574fbe8aff6ca9d2cc6e82a59b6d5ce79f9023345f22bc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaixiaofang/zh_CN",
+        "faculty:3616"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/index.htm",
+      "id": "s87a05d390353e3a4",
+      "fetched_at": "2026-12-29T16:43:00.994Z",
+      "content_hash": "613499d2f2dcf992d560a3e747cee527918d123381ff96bc4b3b8a49a934300c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "翟晓芳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/zhym/84688/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/jxzy/84689/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/skxx/84690/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/jxcg/84691/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/hjxx/84692/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaofang/zh_CN/zsxx/84693/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5abc720c24664492"
+      ]
+    }
+  ]
+}

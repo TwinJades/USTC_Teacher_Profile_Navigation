@@ -1,0 +1,81 @@
+{
+  "id": "tec21d8582d25db28",
+  "name": "黄瑞萱",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "黄瑞萱"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1696"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangruixuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s38ec6c0c838fcf42",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "98f3d8dc764236c10ffe2a6006ce04f1e581bbb26d37afbc44eba99e2dc504db",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangruixuan/zh_CN",
+        "faculty:1696"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangruixuan/zh_CN/index.htm",
+      "id": "sf2de080dda32995a",
+      "fetched_at": "2026-12-29T16:29:02.781Z",
+      "content_hash": "26727726310a6f5a499d1e5d5d02055508be290d0d86e8bf38c3f59188911a1d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄瑞萱"
+        ],
+        "directions": [
+          "粒子加速器物理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2013年9月~2015年7月， 美国劳伦斯伯克利国家实验室 ，联合培养博士研究生",
+          "2010年9月~2016年6月， 中国科学技术大学 ，核科学与技术 ，研究生 ，博士",
+          "2006年9月~2010年6月， 四川大学 ，核工程与核技术 ，本科 ，学士"
+        ],
+        "experience": [
+          "2024年4月~至今， 中国科学技术大学 ，副教授",
+          "2018年8月~2024年3月， 中国科学技术大学 ，特任副研究员",
+          "2016年7月~2018年7月， 中国科学技术大学 ，博士后"
+        ],
+        "groups": [
+          "国家同步辐射实验室",
+          "美国劳伦斯伯克利国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tec21d8582d25db28"
+      ]
+    }
+  ]
+}

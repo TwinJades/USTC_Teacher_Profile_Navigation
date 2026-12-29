@@ -1,0 +1,62 @@
+{
+  "id": "t4deb31bc79cf0558",
+  "name": "陈泉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "陈泉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3546"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s610972e3bd8f453b",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "6e2e070adf24d4e09731d93121755973fb7c5706ee9007e676e674591c9635f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenquan/zh_CN",
+        "faculty:3546"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenquan/zh_CN/index.htm",
+      "id": "s55f4fe94b8d5da20",
+      "fetched_at": "2026-12-29T16:39:06.916Z",
+      "content_hash": "cc1a93c86ed156ca01795d5b13b46da6128046444a5da3dd10c887a26bf4dea2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈泉"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4deb31bc79cf0558"
+      ]
+    }
+  ]
+}

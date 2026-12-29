@@ -1,0 +1,92 @@
+{
+  "id": "t9b0014b09bb9bff1",
+  "name": "潘建伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "潘建伟"
+        ],
+        "units": [
+          "合肥微尺度物质科学国",
+          "未来技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5810"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c567c45f94af4b0",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "a7112ea74efd82931e1183be4d83304fed1feb393369b31bcfb4acd8af16cf00",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panjianwei/zh_CN",
+        "faculty:5810"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/index.htm",
+      "id": "sd3361246235a3cde",
+      "fetched_at": "2026-12-29T16:35:10.872Z",
+      "content_hash": "a210a1534ccd02232b9a463d8d94e85c305e024ce7d2186cea5f521d5755541e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘建伟"
+        ],
+        "birth_year": 1970
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/zhym/154896/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/jxzy/154897/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/skxx/154898/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/jxcg/154899/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/hjxx/154900/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/panjianwei/zh_CN/zsxx/154901/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9b0014b09bb9bff1"
+      ]
+    }
+  ]
+}

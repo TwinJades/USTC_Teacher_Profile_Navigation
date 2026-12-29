@@ -1,0 +1,82 @@
+{
+  "id": "t964a7d6d03ee5f00",
+  "name": "崔雅文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "崔雅文"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:28201"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuiyawen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa94dc1f5024da510",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "a7c3f724ca953363020f740d35bd0da7b9d55c3c5034eab4df54027ab124d886",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuiyawen/zh_CN",
+        "faculty:28201"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuiyawen/zh_CN/index.htm",
+      "id": "s82a7585b4e9f4c4d",
+      "fetched_at": "2026-12-29T16:29:01.424Z",
+      "content_hash": "c5b1cb06dfe0a2c939219de37ea2027f14dfe9711cb2bcac9091c9f3bc3514fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔雅文"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "崔雅文 (博士后研究员)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/cuiyawen/zh_CN/zdylm/1019954/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cuiyawen/zh_CN/zdylm/1019955/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cuiyawen/zh_CN/zdylm/1019956/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t964a7d6d03ee5f00"
+      ]
+    }
+  ]
+}

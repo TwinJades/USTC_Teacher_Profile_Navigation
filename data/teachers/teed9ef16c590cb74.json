@@ -1,0 +1,134 @@
+{
+  "id": "teed9ef16c590cb74",
+  "name": "郑浩然",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "郑浩然"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8028"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/index.htm"
+        }
+      ],
+      "id": "s34aaa884ae74c8cb",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "ee1f1597e4161601fabe3e0eed7c89a39be88959c547220cb205fc0a8d70246b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhenghaoran/zh_CN",
+        "faculty:8028"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "郑浩然"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "人工智能与大数据分析",
+          "智慧医疗系统建构应用",
+          "计算智能及应用研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "hrzheng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "郑浩然 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460152/page.htm"
+        }
+      ],
+      "id": "scb53fb4dea9bf1d4",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "bad853b748fe3cda40cfd76ec3e401ad580704aab8f412f7d0358a27ad6170b4",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460152/page.htm",
+        "email:hrzheng@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/index.htm",
+      "id": "s4e5b9bd3cccb7415",
+      "fetched_at": "2026-12-29T16:37:01.019Z",
+      "content_hash": "a9f287683f6d6fa01a97e9bb175c2e22725b04c829672a64a3cabce94d6d11fb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑浩然"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zhym/225872/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxzy/225873/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/skxx/225874/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxcg/225875/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/hjxx/225876/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zsxx/225877/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teed9ef16c590cb74"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "t04705a3db1176a48",
+  "name": "曾晖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "曾晖"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:8011"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf8a953b61586596e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "96ce3fc2567b2ca2d634b214dcf01118bff887cdb241e4d0e429fde3994e4005",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cenghui/zh_CN",
+        "faculty:8011"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/index.htm",
+      "id": "s4ee4ab904ec588d8",
+      "fetched_at": "2026-12-29T16:37:17.290Z",
+      "content_hash": "658138760756f2dce1bee2b33dad730aea6148f1020d360fdc552a15cb2e61c3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾晖"
+        ],
+        "units": [
+          "物理学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/zhym/225328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/jxzy/225329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/skxx/225330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/jxcg/225331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/hjxx/225332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cenghui/zh_CN/zsxx/225333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t04705a3db1176a48"
+      ]
+    }
+  ]
+}

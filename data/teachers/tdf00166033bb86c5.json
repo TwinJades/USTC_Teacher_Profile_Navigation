@@ -1,0 +1,113 @@
+{
+  "id": "tdf00166033bb86c5",
+  "name": "王毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6484"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9db4f0d07ee2d368",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "a9c4b8d506f5d4343a2f6ff8face0eb88e99143635d697fb11cb50c55fb9dbf6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyi12/zh_CN",
+        "faculty:6484"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/index.htm",
+      "id": "s6bd369a21284ca4d",
+      "fetched_at": "2026-12-29T16:37:45.551Z",
+      "content_hash": "dde8dac72a12d09d65c6d35fef8ce4424bcb953c5f3f1773dd5089b3c6036abe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "directions": [
+          "地震学",
+          "矿物物理",
+          "行星科学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "学士：地球物理，1998年9月—2003年7月，中国科学技术大学地球和空间科学学院",
+          "硕士：地球物理，2003年8月—2006年8月，Department of Geosciences, State University of New York at Stony Brook, USA",
+          "博士：地球物理，2006年8月—2009年8月，Department of Geosciences, State University of New York at Stony Brook, USA"
+        ],
+        "experience": [
+          "博士后研究员：Geophysics Group, Los Alamos National Laboratory, 2009年9月—2010年11月，研究方向为勘探地球物理",
+          "副教授: 中国科学技术大学地球和空间科学学院，2010年11月至今，主要研究方向为地震学，矿物物理和行星科学"
+        ],
+        "recruitment": [
+          "2009年9月至2010年11月任美国阿拉莫斯国家实验室（Los Alamos National Laboratory）博士后研究员。"
+        ],
+        "groups": [
+          "09年9月至2010年11月任美国阿拉莫斯国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/zhym/176464/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/jxzy/176465/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/skxx/176466/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/jxcg/176467/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/hjxx/176468/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi12/zh_CN/zsxx/176469/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdf00166033bb86c5"
+      ]
+    }
+  ]
+}

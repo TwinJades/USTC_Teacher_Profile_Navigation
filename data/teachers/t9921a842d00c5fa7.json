@@ -1,0 +1,120 @@
+{
+  "id": "t9921a842d00c5fa7",
+  "name": "汤俪瑾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "汤俪瑾"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8a9f47dd48a3648c",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "528ca9898c785afa0b26dc7b2ceaa67b6f9b246e424073a0538c98f82b1fd401",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tanglijin/zh_CN",
+        "faculty:2313"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "汤俪瑾"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "思想政治教育"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "id": "s7a3b0328b8a02615",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "3d484145b45093c0c4565c362ea19ee321179911a6a2fb0c54cee490cf1676b4",
+      "collector": "colleges",
+      "anchors": [
+        "college:马克思主义学院:汤俪瑾"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/index.htm",
+      "id": "sf4210dab688984f8",
+      "fetched_at": "2026-12-29T16:29:02.724Z",
+      "content_hash": "10a04804d2ab58e5af65b68f211c07828cea0ad4f52876311a81d45e516b4c60",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汤俪瑾"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/zhym/42992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/jxzy/42993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/skxx/42994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/jxcg/42995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/hjxx/42996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tanglijin/zh_CN/zsxx/42997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9921a842d00c5fa7"
+      ]
+    }
+  ]
+}

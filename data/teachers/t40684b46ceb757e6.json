@@ -1,0 +1,90 @@
+{
+  "id": "t40684b46ceb757e6",
+  "name": "张振宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "张振宇"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3743"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd0affaa0ae45ffa8",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "9df26a6512745aaacaf9b1a335af39aac725a0f50ff65abbcffa8c0b5a9bc567",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangzhenyu/zh_CN",
+        "faculty:3743"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/index.htm",
+      "id": "s797bb8c50e59839f",
+      "fetched_at": "2026-12-29T16:29:02.637Z",
+      "content_hash": "baea7c730934f92946ce06b984dac7b29e95673320dcaa7e952ff8757ea3ef38",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张振宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/zhym/88752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/jxzy/88753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/skxx/88754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/jxcg/88755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/hjxx/88756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhenyu/zh_CN/zsxx/88757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t40684b46ceb757e6"
+      ]
+    }
+  ]
+}

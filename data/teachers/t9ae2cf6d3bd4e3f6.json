@@ -1,0 +1,65 @@
+{
+  "id": "t9ae2cf6d3bd4e3f6",
+  "name": "蒋俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "蒋俊"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5475"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd153a1ebfa92400f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7cf2636a20f45450ad3b5083fa6ddf067bff72f42b2d3992e34d956978b289fb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangjun/zh_CN",
+        "faculty:5475"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangjun/zh_CN/index.htm",
+      "id": "s177a2e0307fb14d7",
+      "fetched_at": "2026-12-29T16:38:18.493Z",
+      "content_hash": "9d7ee676fc4b1fbe556d3c8f59a897c93db8f164044da350eb4282059e366df7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蒋俊"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t9ae2cf6d3bd4e3f6"
+      ]
+    }
+  ]
+}

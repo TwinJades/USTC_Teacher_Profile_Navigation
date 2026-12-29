@@ -1,0 +1,82 @@
+{
+  "id": "t7bd9aba70536c5ad",
+  "name": "万宏艳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "万宏艳",
+          "Sarah Wan"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "ids": [
+          "faculty:9049"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sarahwan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0a02e43bce9e65d1",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "5ba48d3cbda0b848cf537a392238883321042ce892ca9ab99d3d84ca057e5212",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sarahwan/zh_CN",
+        "faculty:9049"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sarahwan/zh_CN/index.htm",
+      "id": "s23731bb09450513d",
+      "fetched_at": "2026-12-29T16:29:01.519Z",
+      "content_hash": "b81a39d33d10be581d874bf1ad064d82f05df4e85bf987ce4082e33b2fa06f83",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "万宏艳",
+          "Sarah Wan"
+        ],
+        "offices": [
+          "数学院新楼202"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 万宏艳 的个人主页 http://faculty.ustc.edu.cn/wanhongyan1/en/index.htm 教师英文名称：Sarah Wan 电子邮箱： 学历：硕士研究生 办公地点：数学院新楼202 联系方式：0551-63601002 学位：硕士 毕业院校：UIUC",
+          "欢迎您的访问",
+          "学历：硕士研究生"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sarahwan/zh_CN/zdylm/1018872/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sarahwan/zh_CN/zdylm/1018873/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sarahwan/zh_CN/zdylm/1018874/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7bd9aba70536c5ad"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "t5148d4bb3a7c7546",
+  "name": "张博",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "张博"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7495"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangbo12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2ed5ca25a973d087",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "af8f35162f4e958394fd004ee1ecc33adbfb184622b323753333a24d3feba317",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangbo12/zh_CN",
+        "faculty:7495"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangbo12/zh_CN/index.htm",
+      "id": "sad3ae10c2ecaffd9",
+      "fetched_at": "2026-12-29T16:37:38.174Z",
+      "content_hash": "3d640cdc209807a1c70cc152d99251bf75874b77943bf35af65b4ee363c82a95",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张博"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2017年于新加坡南洋理工大学获得博士学位",
+          "2017年4月至2019年8月于澳大利亚莫纳什大学从事博士后工作"
+        ],
+        "experience": [
+          "2017年4月至2019年8月于澳大利亚莫纳什大学从事博士后工作。",
+          "2019年9月加入管理学院统计与金融系。",
+          "2017年4月至2019年8月于澳大利亚莫纳什大学从事博士后工作",
+          "2019年9月加入管理学院统计与金融系"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5148d4bb3a7c7546"
+      ]
+    }
+  ]
+}

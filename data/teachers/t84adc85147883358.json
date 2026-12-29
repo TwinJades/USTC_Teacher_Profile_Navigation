@@ -1,0 +1,99 @@
+{
+  "id": "t84adc85147883358",
+  "name": "王纪凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "王纪凯"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2946e7647d36914b",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "88b24ec8c12b3401365a0ab4affd48e08c1bc3431825b2d1a8fb265800d1a989",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangjikai/zh_CN",
+        "faculty:8313"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/index.htm",
+      "id": "s1670debbc4d3c2b3",
+      "fetched_at": "2026-12-29T16:35:21.502Z",
+      "content_hash": "199e443ada8d9ad323b4e4aa0cbecac7e61f6475081367f7828abf4b5bbc5185",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王纪凯"
+        ],
+        "directions": [
+          "图神经网络",
+          "三维场景重建",
+          "移动机器人环境感知与自主导航"
+        ],
+        "education": [
+          "2020年7月毕业于中国科学技术大学，获控制科学与工程专业博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/zhym/234992/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/jxzy/234993/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/skxx/234994/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/jxcg/234995/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/hjxx/234996/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangjikai/zh_CN/zsxx/234997/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t84adc85147883358"
+      ]
+    }
+  ]
+}

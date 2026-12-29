@@ -1,0 +1,75 @@
+{
+  "id": "t75a3ccf0ed2916fa",
+  "name": "徐国盛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "徐国盛"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21282"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuguosheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf72dae782a7ec063",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1110f4beec4963bae188d51073a154a970ccc06ba9600b0c26b91997bd17f1f7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuguosheng/zh_CN",
+        "faculty:21282"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuguosheng/zh_CN/index.htm",
+      "id": "s930eed1b68f58fde",
+      "fetched_at": "2026-12-29T16:34:42.094Z",
+      "content_hash": "0374c664f5b16b54cb642a71854c5940a8c330018407d9ab38ad3f164b91131d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐国盛"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuguosheng/zh_CN/zdylm/807318/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuguosheng/zh_CN/zdylm/807319/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuguosheng/zh_CN/zdylm/807320/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t75a3ccf0ed2916fa"
+      ]
+    }
+  ]
+}

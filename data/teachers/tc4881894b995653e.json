@@ -1,0 +1,87 @@
+{
+  "id": "tc4881894b995653e",
+  "name": "范煜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "范煜"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:1738"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sea5afb829ebc17c3",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "17a76ed3404ebb0fbac1e07856f650fb945184e444ca2078677feaf03de2b2e6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fanyu/zh_CN",
+        "faculty:1738"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/index.htm",
+      "id": "s31ec36b6a987f3e0",
+      "fetched_at": "2026-12-29T16:29:02.794Z",
+      "content_hash": "750a0dd1d2aeb44ed4d3e3772da44bddd2b76ae0aca9fd7bd1ec0825dff8468f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "范煜"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/zhym/1015677/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/jxzy/1015684/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/skxx/1015688/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/jxcg/1015690/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/hjxx/1015678/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fanyu/zh_CN/zsxx/1015681/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc4881894b995653e"
+      ]
+    }
+  ]
+}

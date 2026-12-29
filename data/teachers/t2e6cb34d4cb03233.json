@@ -1,0 +1,31 @@
+{
+  "id": "t2e6cb34d4cb03233",
+  "name": "金革",
+  "sources": [
+    {
+      "url": "https://mphy.ustc.edu.cn/wlxdzx/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理电子学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金革"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "id": "sb4fddba05665a33a",
+      "fetched_at": "2026-12-29T16:45:53.116Z",
+      "content_hash": "58b317d0fd99bab5b414351a5c6fae7665bc87f14e9648e53f69cb9f1d516383",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:金革"
+      ]
+    }
+  ]
+}

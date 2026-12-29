@@ -1,0 +1,151 @@
+{
+  "id": "t0de5170126fde539",
+  "name": "李东海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "李东海"
+        ],
+        "units": [
+          "未来技术学院",
+          "国家级科研机构"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9620"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd0b3ff8c61c38f87",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "9379637753d0bda7a9d48466354c04c8872ba73ecad3302e189a619c0348e0c6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lidonghai/zh_CN",
+        "faculty:9620"
+      ]
+    },
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李东海"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "s3554ecbf8b724fd5",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "ee95db50f2926e06336febbe7fec4eb1034fd9371dbb91b79c7d01df1520ff86",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:李东海"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/index.htm",
+      "id": "s8a69cade2ece51fe",
+      "fetched_at": "2026-12-29T16:42:40.104Z",
+      "content_hash": "0b258c747a7fb0fb8c2647fc6e703ff0f283f3e211f603c6b8d3feac184ecd98",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李东海"
+        ],
+        "directions": [
+          "表界面微观结构及载流子动力学",
+          "低维材料异构体中的多体相互作用",
+          "新型飞秒多维光谱技术"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "物质科研楼BC-404"
+        ],
+        "education": [
+          "2010.9 -- 2013.7 中国科学院大学 物理化学 研究生 博士",
+          "2007.9 -- 2010.7 中国工程物理研究院 光学 研究生 硕士",
+          "2003.9 -- 2007.7 西安交通大学 应用物理 本科 学士"
+        ],
+        "experience": [
+          "2021.12 -- 至今 中国科学技术大学 未来技术学院 特任研究员",
+          "2021.7 -- 2021.11 中国科学技术大学 未来技术学院 特任副研究员",
+          "2016.9 -- 2021.6 维尔兹堡大学 化学系 博士后",
+          "2013.7 -- 2016.8 北京大学 物理学院 博士后"
+        ],
+        "honors": [
+          "中科院百人计划B类入选者"
+        ],
+        "groups": [
+          "相干多维与界面光谱成像实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/zhym/277024/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/jxzy/277025/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/skxx/277026/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/jxcg/277027/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/hjxx/277028/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lidonghai/zh_CN/zsxx/277029/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0de5170126fde539"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "t3f422c733f615355",
+  "name": "王超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "王超"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5177"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3e714b0c017b2b32",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0decb78d207b1cac3562122c6ec253ec7db1477de5f55e931ea8ddde4b40ead6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangchao12/zh_CN",
+        "faculty:5177"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/index.htm",
+      "id": "s03e4122194969545",
+      "fetched_at": "2026-12-29T16:29:02.594Z",
+      "content_hash": "cd4e54901a7535279b99abd673567dbd8dd73a93456ba079d1e0df4537feda3f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/zhym/134640/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/jxzy/134641/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/skxx/134642/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/jxcg/134643/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/hjxx/134644/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangchao12/zh_CN/zsxx/134645/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3f422c733f615355"
+      ]
+    }
+  ]
+}

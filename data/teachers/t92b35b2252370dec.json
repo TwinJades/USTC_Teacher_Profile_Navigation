@@ -1,0 +1,98 @@
+{
+  "id": "t92b35b2252370dec",
+  "name": "刘淇",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘淇"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "数据挖掘与知识发现",
+          "机器学习方法及其应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "qiliuql@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘淇 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm"
+        }
+      ],
+      "id": "s871def9a792cb5bd",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "a348d3c265c11deb6702bfbe823c4bb3cc3af45862668646dff82a81fe9779b7",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm",
+        "email:qiliuql@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460099/page.htm",
+      "title": "刘淇 · 学院主页",
+      "id": "s7a502d878f3ba0f2",
+      "fetched_at": "2026-12-29T17:13:40.353Z",
+      "content_hash": "d12784a4ae7c26d98909c578e202dbb3839c190bdd221faea1b0e6487e319478",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘淇"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "数据挖掘与知识发现",
+          "机器学习方法及其应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "qiliuql@ustc.edu.cn"
+        ],
+        "education": [
+          "2013年获得中国科学技术大学计算机应用技术专业博士学位",
+          "还曾获中科院院长特别奖和优秀博士学位论文奖、教育部自然科学一等奖（2018年"
+        ],
+        "honors": [
+          "2019年获阿里巴巴达摩院青橙奖 2018年获中科院青年创新促进会优秀会员 2018年获教育部高等学校科学研究优秀成果奖自然科学一等奖 2018年获中科大新创校友基金会“院长研究奖” 2018年获KDD 2018研究序列最佳学生论文奖 2017年入选中国科协“青年人才托举工程” 2017年获中科大“科学与社会”课程优秀论文导师奖 2016年获CCF-腾讯犀牛鸟科研基金优秀奖 2015年获Best of SDM 2015奖 2014年获中科院优秀博士学位论文奖 2013年获KSEM2013最佳论文奖 2013年获CCML2013优秀学生论文奖 2012年获博士生国家奖学金 2012年获中科院院长特别奖 2011年获ICDM2011最佳研究论文奖"
+        ],
+        "ids": [
+          "email:qiliuql@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~qiliuql/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t92b35b2252370dec",
+        "email:qiliuql@ustc.edu.cn"
+      ]
+    }
+  ]
+}

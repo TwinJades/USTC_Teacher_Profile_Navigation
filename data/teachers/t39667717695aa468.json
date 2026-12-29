@@ -1,0 +1,35 @@
+{
+  "id": "t39667717695aa468",
+  "name": "耿罡",
+  "sources": [
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "耿罡"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "emails": [
+          "genggang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601122"
+        ]
+      },
+      "id": "s2a64c03ad9eed70a",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "9eac993861aa9a5015f6ee4217adb3ed51f54d74d3b5f654785f392f69113c2c",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:耿罡:genggang@ustc.edu.cn",
+        "email:genggang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "t5b8a28c59ade876d",
+  "name": "聂旋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "聂旋"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:1816"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/NieXuan/en/index.htm"
+        }
+      ],
+      "id": "scc2e177a70bebfd0",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2c5e3ee0ce8b5bfeded5a756d0f73c763bda4a75f62bc0ab628e056d51666f0d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/NieXuan/zh_CN",
+        "faculty:1816"
+      ]
+    }
+  ]
+}

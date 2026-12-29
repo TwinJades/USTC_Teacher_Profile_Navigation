@@ -1,0 +1,79 @@
+{
+  "id": "t20f2db51f2abb90d",
+  "name": "刘桂建",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "刘桂建"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2152"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuguijian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6272579b2cec3e59",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "b353aebc71c8da8bfac92fbf11884881e0577e53f6fff15260ae830c37d9ca94",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuguijian/zh_CN",
+        "faculty:2152"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuguijian/zh_CN/index.htm",
+      "id": "sa494e69178961ad8",
+      "fetched_at": "2026-12-29T16:29:01.825Z",
+      "content_hash": "08754fd21246cc07db860808b78d3b83cde2c51635c62a1e314e94e9d599b11d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘桂建"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 刘桂建 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/liuguijian/zh_CN/index.htm 教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liuguijian/zh_CN/zdylm/1032438/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuguijian/zh_CN/zdylm/1032439/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuguijian/zh_CN/zdylm/1032440/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t20f2db51f2abb90d"
+      ]
+    }
+  ]
+}

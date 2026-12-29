@@ -1,0 +1,161 @@
+{
+  "id": "t5706df535f7bd732",
+  "name": "曾凡平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "曾凡平",
+          "Fanping Zeng"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6662"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zengfanping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5c560b3c3033d1a1",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "cc98dabd27827d191112b17f5144de925e277e28b248c5938ccc879cb21c0c68",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zengfanping/zh_CN",
+        "faculty:6662"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "曾凡平",
+          "Fanping Zeng"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6662"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zengfanping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s80df541cbeedd7f4",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "a1ca4e5a58aafef0c33586d8759c8898358e9427604af78042717ec87aff3435",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zengfanping/zh_CN",
+        "faculty:6662"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "曾凡平"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "网络与系统安全分析",
+          "物联网安全测试与评估",
+          "云边端资源协同优化"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "billzeng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "曾凡平 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460145/page.htm"
+        }
+      ],
+      "id": "s0a58bf5ed08f81f0",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "14aaf70acac7294ec475829169165fdaee4ebdaf6d1e197cff9871dd88f95bae",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460145/page.htm",
+        "email:billzeng@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zengfanping/zh_CN/index.htm",
+      "id": "s313b56d400c05446",
+      "fetched_at": "2026-12-29T16:29:00.407Z",
+      "content_hash": "65158c17fba7a439c1fc82768fa682a2142b88cbb0f2491bfe93e39e6c0a3f8f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾凡平",
+          "Fanping Zeng"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区"
+        ],
+        "experience": [
+          "自2001起，面向国家高科技方面的重大需求，主要从事智能物联网、网络与系统安全等方面的研究工作。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5706df535f7bd732"
+      ]
+    }
+  ]
+}

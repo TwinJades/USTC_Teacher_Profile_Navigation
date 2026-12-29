@@ -1,0 +1,90 @@
+{
+  "id": "t2ceef2e6276f73b0",
+  "name": "司友志",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "司友志"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5746"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/siyouzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5668d2ed3786324a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a6e4a1f322d88d0ed7a75723124bdf4e50bead4033a750d1c37729c78b89664a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/siyouzhi/zh_CN",
+        "faculty:5746"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "司友志"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "司友志 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2010/0608/c1451a6251/page.htm"
+        }
+      ],
+      "id": "sad7045f04d7c5c4b",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "f50c930c265113afc2dd6b47e2310d66f912f943e0f18e8c44d5f4990cb1a8cb",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2010/0608/c1451a6251/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/siyouzhi/zh_CN/index.htm",
+      "id": "s85f468bc444e5c2c",
+      "fetched_at": "2026-12-29T16:29:02.582Z",
+      "content_hash": "9804ecc0b0fcb230f36e87c13eb8fa605f39e3999adf39f138d8a289cbfa228a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "司友志"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2ceef2e6276f73b0"
+      ]
+    }
+  ]
+}

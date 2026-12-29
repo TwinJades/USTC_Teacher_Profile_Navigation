@@ -1,0 +1,122 @@
+{
+  "id": "t818071261c4280c1",
+  "name": "李鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "李鹏"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:19967"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lipeng18/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb5eb1eedbb1c65bd",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "7252d757076b103829fb95545d4f10785e76b5fe27c7442cf10a01dce755f13e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lipeng18/zh_CN",
+        "faculty:19967"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4991&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：电子科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "李鹏"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:19967"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lipeng18/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa1813eec6cb802ae",
+      "fetched_at": "2026-12-29T16:16:51.919Z",
+      "content_hash": "c6efb27958cc2becedefbdcd7030100d9df3fbcb85c5e2495c8f2bf83e9c7d87",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lipeng18/zh_CN",
+        "faculty:19967"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lipeng18/zh_CN/index.htm",
+      "id": "s2b6e3dd2f2695997",
+      "fetched_at": "2026-12-29T16:42:37.036Z",
+      "content_hash": "f4b38cd7ef48f6a2566686c8663fecc809f5a594bdf7adab935e8cf860811ee0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李鹏"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "offices": [
+          "No.96 JinZhai Road Baohe District,"
+        ],
+        "education": [
+          "于2007年和2009年在华中科技大学获学士、硕士学位",
+          "2014年获美国圣母大学博士学位、优秀毕业生称号"
+        ],
+        "experience": [
+          "李鹏老师于2022年2月加入中科大信息科学技术学院及微电子学院，担任特任教授、博导，国家青年特聘专家。"
+        ],
+        "honors": [
+          "获2021年美国Ralph E. Powe Junior Faculty Enhancement Award 奖",
+          "导师：Gary Bernstein教授（IEEE会士）"
+        ],
+        "recruitment": [
+          "先后在斯坦福大学、科罗拉多州立大学担任博士后研究员，Seagate Technology高级工程师。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t818071261c4280c1"
+      ]
+    }
+  ]
+}

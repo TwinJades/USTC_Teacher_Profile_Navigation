@@ -1,0 +1,58 @@
+{
+  "id": "t5b8c74d3097326ab",
+  "name": "任敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "任敏"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:7344"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/RenMin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s70a8a025a9782bd7",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f8643a3904f818585b7778ef5c4156a2351eee5d9b12fa3b798f437d968dd6a0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/RenMin/zh_CN",
+        "faculty:7344"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/RenMin/zh_CN/index.htm",
+      "id": "scd164f15cc3888d9",
+      "fetched_at": "2026-12-29T16:40:52.678Z",
+      "content_hash": "e7dc13f160a487bb969cc63082b7f98ef7a8d84a28a58d7bc4bb3cfdc5ebf300",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "任敏"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5b8c74d3097326ab"
+      ]
+    }
+  ]
+}

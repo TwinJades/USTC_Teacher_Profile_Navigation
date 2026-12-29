@@ -1,0 +1,119 @@
+{
+  "id": "td8f055fd5b666841",
+  "name": "李鹏飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "李鹏飞"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:7484"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pfli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3f5b11fa511d55d1",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "2265d82285cb44571815366e45b8767fad034ec757fc5a788a2c550c48322afd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pfli/zh_CN",
+        "faculty:7484"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pfli/zh_CN/index.htm",
+      "id": "s7cdae6c9da4faac9",
+      "fetched_at": "2026-12-29T16:29:01.121Z",
+      "content_hash": "33cd72cc0a0ba74e5dc5f0f6e1fefd81fc1f45b1fc8c318ac272c7dde9d9ada5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李鹏飞"
+        ],
+        "directions": [
+          "人机混合智能系统 针对由操作者与竞速无人机/智能座舱/其他自主无人平台等组成的人机混合智能系统",
+          "研究人机互理解模型",
+          "研究人机遥操作系统",
+          "研究人机协同态势感知与分析",
+          "研究人机协同决策与控制。 模型预测控制 研究低算力需求的MPC算法",
+          "研究基于学习的MPC",
+          "研究网络化MPC",
+          "DMPC",
+          "EMPC等",
+          "智能电网",
+          "无人机等场景的应用。 指导学生 王若山（研二",
+          "ruoshanwang@mail.ustc.edu.cn",
+          "本科：厦门大学） 刘金伟（研一",
+          "liujinweiouc@163.com",
+          "本科：中国海洋大学） 2026年已无推免名额 论文成果更多",
+          "李鹏飞",
+          "王涛",
+          "李鲲",
+          ":2735–2749.",
+          "康宇",
+          "许镇义",
+          "赵云波.王涛",
+          "Man",
+          "and Cybernetics: Systems",
+          ":7435–7449.",
+          "王涛,李鹏飞.康宇.基于自适应事件触发分布式模型预测控制的多智能体系统跟踪一致性.[J].中国科学：技术科学,2021,",
+          "赵云波",
+          ":2109-2124.",
+          ":306-310.",
+          "秦家虎",
+          "-11.",
+          "-7989."
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "ruoshanwang@mail.ustc.edu.cn",
+          "liujinweiouc@163.com"
+        ],
+        "education": [
+          "2010.09-2014.06 学士 杭州电子科技大学自动化学院自动化专业",
+          "2014.09-2020.06 博士 中国科学技术大学自动化系控制科学与工程",
+          "2020.06-2022.06 博士后 中国科学技术大学信息科学技术学院",
+          "中国博士后科学基金会"
+        ],
+        "experience": [
+          "2020.06-2022.06 博士后 中国科学技术大学信息科学技术学院",
+          "基于预测控制的无线网络化非线性系统的调度与控制，中国博士后科学基金会，2020.11-2022.06，主持，已结题"
+        ],
+        "honors": [
+          "并获得中国科学技术大学2020年度“墨子杰出青年特资津贴”项目一等资助"
+        ],
+        "groups": [
+          "并参与康宇教授团队"
+        ],
+        "ids": [
+          "email:ruoshanwang@mail.ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td8f055fd5b666841",
+        "email:ruoshanwang@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "td76e88ad7ba2b217",
+  "name": "孙梅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "孙梅"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4245"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunmei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51d1e10de69a2bbe",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "6a0008d5c07fe3a1af071b2a98a57932688cfa62fc28c8662dd1a9ef0f013dd7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunmei1/zh_CN",
+        "faculty:4245"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunmei1/zh_CN/index.htm",
+      "id": "sa5044bc58b9abccc",
+      "fetched_at": "2026-12-29T16:38:39.179Z",
+      "content_hash": "b514b9d9afc23f052155055f3554fd5dbad907f8523e336c6a67099fef9e0a0a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙梅"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td76e88ad7ba2b217"
+      ]
+    }
+  ]
+}

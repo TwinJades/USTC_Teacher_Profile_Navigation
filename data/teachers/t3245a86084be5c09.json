@@ -1,0 +1,132 @@
+{
+  "id": "t3245a86084be5c09",
+  "name": "尚世界",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "尚世界"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6406"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1d744f1b7b82b34f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b13669b57cebd0c10903c09b36ae00a2e1d4091d569c238aa1dc8b292f134fa0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shangshijie/zh_CN",
+        "faculty:6406"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "尚世界"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率论与数理统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "sjshang@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼612"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "尚世界 教师主页",
+          "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/index.htm"
+        }
+      ],
+      "id": "se32cdc8295c5c5d3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "af910401fd9514bbb557a2d389428deb7439359c894a96e3f797647e77e9fdb0",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/shangshijie/zh_CN",
+        "email:sjshang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/index.htm",
+      "id": "s98b177c2d333af70",
+      "fetched_at": "2026-12-29T16:35:41.059Z",
+      "content_hash": "679d72d5518996ed35b7fa216cb8a18c858575e868c8a7df5161a0ddd12bf207",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尚世界"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/zdylm/1017706/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/zdylm/1017707/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shangshijie/zh_CN/zdylm/1017708/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3245a86084be5c09"
+      ]
+    }
+  ]
+}

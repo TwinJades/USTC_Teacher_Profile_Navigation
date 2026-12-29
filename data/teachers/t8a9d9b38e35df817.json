@@ -1,0 +1,206 @@
+{
+  "id": "t8a9d9b38e35df817",
+  "name": "黄坤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "黄坤",
+          "Kun HUANG"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4947"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangkun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s67f08ed32c8027cb",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "20f483611a30f6eed4cc8c47d21b0485eea7f0ed50c30cdfaa2368351c2647ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangkun/zh_CN",
+        "faculty:4947"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "黄坤"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070207 光学",
+          "080300 光学工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070207 光学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0803光学工程｜080300 光学工程"
+        ],
+        "ids": [
+          "dslx:5931"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（黄坤）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=5931"
+        }
+      ],
+      "id": "s7ac29829e1a21268",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "9d18a9d185b848ed927aa8b79220789b2cabf9009ec15e0639e4db2e74ad2dc8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5931"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "黄坤"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "080300 光学工程"
+        ],
+        "directions": [
+          "1、远场超分辨成像；超表面光学；三维彩色全息显示及应用",
+          "2、全光智能器件及系统"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜080300 光学工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:5931"
+        ]
+      },
+      "id": "sc185893bbf7ef0e8",
+      "fetched_at": "2026-12-29T16:10:56.954Z",
+      "content_hash": "9a9826107cdc8641ddf4bdf889afdac1fe67123161d6607f34e88105e564c93a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5931"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangkun/zh_CN/index.htm",
+      "id": "s2aa73f2856797ae9",
+      "fetched_at": "2026-12-29T16:29:00.647Z",
+      "content_hash": "032421df1e8975d74d099bd8a2d5eb16ac940be806f257891e98110c21350d48",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄坤",
+          "Kun HUANG"
+        ],
+        "directions": [
+          "超构表面光学",
+          "纳米全息及显示应用",
+          "无荧光、超分辨远场成像",
+          "基于量子效应的纳米器件",
+          "纳米加工"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "huangk17@ustc.edu.cn",
+          "huang918@mail.ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600773"
+        ],
+        "offices": [
+          "中科大东校区物质科研楼C302"
+        ],
+        "education": [
+          "2008年9月-2012年5月，博士研究生，中国科学技术大学，光学与光学工程系",
+          "2004年9月-2008年6月，本科生，武汉大学，光电信息工程系"
+        ],
+        "experience": [
+          "2023年9月--------至今，特任教授，中国科学技术大学，光学与光学工程系",
+          "2023年4月-2023年9月，长聘副教授，中国科学技术大学，光学与光学工程系",
+          "2017年9月-2023年4月，特任研究员，中国科学技术大学，光学与光学工程系",
+          "2015年8月-2017年9月，Research Scientist, 新加坡科技局（A*STAR），材料与工程研究所",
+          "2012年7月-2015年7月，Research Fellow，新加坡国立大学，电子与计算机工程系"
+        ],
+        "honors": [
+          "2017年入选中科院人才计划青年学者",
+          "入选英国物理学会“Emerging Leaders 2021”"
+        ],
+        "groups": [
+          "纳米光子学课题组"
+        ],
+        "ids": [
+          "email:huangk17@ustc.edu.cn",
+          "email:huang918@mail.ustc.edu.cn"
+        ],
+        "birth_year": 1985
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangkun/zh_CN/zdylm/739931/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huangkun/zh_CN/zhym/754676/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8a9d9b38e35df817",
+        "email:huangk17@ustc.edu.cn",
+        "email:huang918@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

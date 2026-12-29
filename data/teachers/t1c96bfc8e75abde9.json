@@ -1,0 +1,90 @@
+{
+  "id": "t1c96bfc8e75abde9",
+  "name": "周慧琳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "周慧琳"
+        ],
+        "units": [
+          "修缮服务中心"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:1925"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s13afa60b1b65c7e4",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "b7f9df703af94abb528b44d943e15686bfe6d9d28f79a7c6f35bcea20c901235",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouhuilin/zh_CN",
+        "faculty:1925"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/index.htm",
+      "id": "se8a69e6054f579d2",
+      "fetched_at": "2026-12-29T16:29:02.817Z",
+      "content_hash": "f2729a28509efe91e2a6a978505a2c56b1d34ca043033133d6c4190eb688d969",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周慧琳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/zhym/30576/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/jxzy/30577/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/skxx/30578/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/jxcg/30579/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/hjxx/30580/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouhuilin/zh_CN/zsxx/30581/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1c96bfc8e75abde9"
+      ]
+    }
+  ]
+}

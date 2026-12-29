@@ -1,0 +1,132 @@
+{
+  "id": "tec2a02a16d09941a",
+  "name": "王喜世",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "王喜世",
+          "Xishi WANG"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6507"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sde42c8b07bdd9b85",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "7cdf5632eade337ade8e629fbae7ae25ba38f8881e1e8fd93c6679e8dd4da4fb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxishi/zh_CN",
+        "faculty:6507"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/index.htm",
+      "id": "s6517a4bd3669ba81",
+      "fetched_at": "2026-12-29T16:29:02.914Z",
+      "content_hash": "5fda41885a6d6e855e34d084094a1077f321e71fc9a33148b31e984beb5946ed",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王喜世"
+        ],
+        "directions": [
+          "清洁高效灭火技术原理及应用",
+          "清洁高效抑爆技术原理及应用",
+          "清洁高效易燃易爆危化品洗消技术原理及应用",
+          "激光多参数流场测量方法及应用"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "西区特种楼"
+        ],
+        "education": [
+          "1986.9-1990.6 平凉地区师范学校",
+          "1990.9-1994.6 西北师范大学 | 物理学其他专业 | 学士学位 | 本科",
+          "1994.9-1997.7 中科院安徽光机所 | 光学 | 理学硕士学位 | 硕士研究生",
+          "1999.9-2002.6 中国科学技术大学 | 固体力学 | 工学博士学位 | 博士研究生毕业"
+        ],
+        "experience": [
+          "2021.9-2021.9 中国科学技术大学火灾科学国家重点实验室助教、讲师(1997-2003)",
+          "2021.9-2021.9 中国科学技术大学火灾科学国家重点实验室副研究员(2004.1-2018.6)",
+          "2021.9-2021.9 中国科学技术大学火灾科学国家重点实验室教授（2018.7-）",
+          "2021.9-2021.9 日本东京大学访问学者（2002）",
+          "2021.9-2021.9 香港科技大学博士后(2003-2005)",
+          "2021.9-2021.9 香港理工大学访问学者(2009)"
+        ],
+        "honors": [
+          "教育部新世纪优秀人才计划入选者"
+        ],
+        "groups": [
+          "中国科学技术大学火灾科学国家重点实验室",
+          "火灾实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/zhym/177200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/jxzy/177201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/skxx/177202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/jxcg/177203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/hjxx/177204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxishi/zh_CN/zsxx/177205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tec2a02a16d09941a"
+      ]
+    }
+  ]
+}

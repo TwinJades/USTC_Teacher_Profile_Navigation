@@ -1,0 +1,68 @@
+{
+  "id": "t23d16b1617d50d2c",
+  "name": "赖颖蕾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "赖颖蕾"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5264"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/laiyinglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ffd828eac18e172",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bae5c5de531c0676bbe81c69d029845bce916efe9004d63c51021147c7c77fea",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/laiyinglei/zh_CN",
+        "faculty:5264"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/laiyinglei/zh_CN/index.htm",
+      "id": "s0b48fbd292e596b8",
+      "fetched_at": "2026-12-29T16:29:02.601Z",
+      "content_hash": "4e734209af3d8d3ed4f86935232675056dcd207f8c1f4da5589a2e2551fcdaf9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赖颖蕾"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t23d16b1617d50d2c"
+      ]
+    }
+  ]
+}

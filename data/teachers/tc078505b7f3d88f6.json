@@ -1,0 +1,40 @@
+{
+  "id": "tc078505b7f3d88f6",
+  "name": "王峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "王峰"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:5357"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangfeng12/en/index.htm"
+        }
+      ],
+      "id": "s007e4a94bc9ec686",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "fcaf84e3b49dee9e7d663181db45108f38cc1232d29eaf3dbce306ca38a09dc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangfeng12/zh_CN",
+        "faculty:5357"
+      ]
+    }
+  ]
+}

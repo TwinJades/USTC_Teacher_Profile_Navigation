@@ -1,0 +1,81 @@
+{
+  "id": "tb721120369ea224d",
+  "name": "刘超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "刘超"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:1959"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuchao1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdd741fdda153d25d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "08d4c49143bed2e37f61dff4f3f8d62df6664ac223413580a7fa4b357162956e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuchao1/zh_CN",
+        "faculty:1959"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuchao1/zh_CN/index.htm",
+      "id": "s0da7771675bc89c6",
+      "fetched_at": "2026-12-29T16:35:06.722Z",
+      "content_hash": "fc3d78fb48262d5b5ec162e884cd6b0daece71e194f26bc07ecb21badb66d57e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘超"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 刘超 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/liuchao1/zh_CN/index.htm 特任副研究员 电子邮箱： 学历：博士研究生毕业 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liuchao1/zh_CN/zdylm/1018898/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuchao1/zh_CN/zdylm/1018899/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuchao1/zh_CN/zdylm/1018900/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb721120369ea224d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "td7ef45036ca3495b",
+  "name": "牛立文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "牛立文"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc56d09c958eb3864",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "650b4871e52d552995bb2ada7aa6f0562ec4b7ee3cae64cd26c772022c49c5ce",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/niuliwen/zh_CN",
+        "faculty:3321"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/index.htm",
+      "id": "s26c08005eb7ad243",
+      "fetched_at": "2026-12-29T16:29:02.731Z",
+      "content_hash": "e46b9f462f0b96b03657ffa7a3cb684214dfcb7f03653588a0dd0ff3a50ef523",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "牛立文"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/zhym/75248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/jxzy/75249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/skxx/75250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/jxcg/75251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/hjxx/75252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/niuliwen/zh_CN/zsxx/75253/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td7ef45036ca3495b"
+      ]
+    }
+  ]
+}

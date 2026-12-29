@@ -1,0 +1,124 @@
+{
+  "id": "t471fd117b20ff363",
+  "name": "殷礼鸣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "殷礼鸣",
+          "Liming Yin"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24215"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinliming/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa545e49874326c21",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "d55188808a5464647ac9bd028d57058bdba63c58f09d43d98ffa096940bc0f22",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinliming/zh_CN",
+        "faculty:24215"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "殷礼鸣"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "几何分析"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yinliming@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼509"
+        ]
+      },
+      "id": "s835f853febe9866b",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ff5ee4f60b1df835d0b26626e68588451c0c32d91c1d0e4fec6fa4e01fcc3494",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:殷礼鸣:yinliming@ustc.edu.cn",
+        "email:yinliming@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinliming/zh_CN/index.htm",
+      "id": "se04614cc5774a28b",
+      "fetched_at": "2026-12-29T16:42:32.172Z",
+      "content_hash": "b72f1221293817783056a0e452dd4a53dee8fe88205b0b668bb965b110fee32f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "殷礼鸣",
+          "Liming Yin"
+        ],
+        "offices": [
+          "地空楼209"
+        ],
+        "recruitment": [
+          "登录 殷礼鸣 博士后研究员 教师英文名称：Liming Yin 电子邮箱： 职务：Postdoc Researcher 学历：研究生(博士)毕业 办公地点：地空楼209 联系方式：13621733603 学位：博士 主要任职：Postdoc Researcher 毕业院校：Shanghai Jiao Tong University",
+          "博士后研究员",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yinliming/zh_CN/zdylm/908667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yinliming/zh_CN/zdylm/908669/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yinliming/zh_CN/zdylm/908671/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "Bang-Xian Han",
+          "url": "https://sites.google.com/site/bangxianhanspage/home"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t471fd117b20ff363"
+      ]
+    }
+  ]
+}

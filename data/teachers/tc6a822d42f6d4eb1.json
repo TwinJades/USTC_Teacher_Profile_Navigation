@@ -1,0 +1,116 @@
+{
+  "id": "tc6a822d42f6d4eb1",
+  "name": "张艺馨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "张艺馨"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24282"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyixin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4de3574f5d0f5894",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "e72d5f9a0e71a494e9a5aa164a47d40d21b2955c0cc9bf384e31c963f419a2e7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyixin/zh_CN",
+        "faculty:24282"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张艺馨"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "zhangyx23@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼618"
+        ]
+      },
+      "id": "s248247502d7fe050",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "d880a8111d40e660e85f080ac898da461a76d0fb7133eb54998daa2c327d0018",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:张艺馨:zhangyx23@ustc.edu.cn",
+        "email:zhangyx23@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyixin/zh_CN/index.htm",
+      "id": "se088a434eddf0919",
+      "fetched_at": "2026-12-29T16:42:32.318Z",
+      "content_hash": "98f4ec7df110a40c3ce6673f31a04e67400291d886460f42c2174b4727b88e91",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张艺馨"
+        ],
+        "offices": [
+          "管理楼1502"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 张艺馨 特任副研究员 电子邮箱： 学历：研究生(博士)毕业 办公地点：管理楼1502 学位：博士 毕业院校：York Univerisity 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "学历：研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyixin/zh_CN/zdylm/940979/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyixin/zh_CN/zdylm/940980/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyixin/zh_CN/zdylm/940981/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc6a822d42f6d4eb1"
+      ]
+    }
+  ]
+}

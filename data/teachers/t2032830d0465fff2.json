@@ -1,0 +1,101 @@
+{
+  "id": "t2032830d0465fff2",
+  "name": "高级",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "高级",
+          "Ji Gao"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1544"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/GaoJi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdfbcfcd9934f0ad0",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "0dd718669dc2f23d4377cbf520e7f77188ad41db646e38eafaca79a185b75be9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/GaoJi/zh_CN",
+        "faculty:1544"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/GaoJi/zh_CN/index.htm",
+      "id": "s755c999ae56a8fee",
+      "fetched_at": "2026-12-29T16:29:00.331Z",
+      "content_hash": "6d8e8baa004eb01f3249da9b9f60bb059b25d88c122210a7a7b4e63bedfa6c44",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "高级",
+          "Ji Gao"
+        ],
+        "directions": [
+          "背景噪声、微动不同尺度结构成像：包括地热、火山、活动断裂等区域结构成像，以及矿产资源、工程及城市地下空间等小尺度探测",
+          "地震电磁联合反演，发展基于结构、物性约束的联合反演算法。"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "教学行政楼"
+        ],
+        "education": [
+          "2002.9 -- 2006.7 中国矿业大学 本科 学士",
+          "2006.9 -- 2009.7 中国矿业大学 固体地球物理 硕士",
+          "2013.9 -- 2016.7 中国科学技术大学 固体地球物理 博士"
+        ],
+        "experience": [
+          "2016.9 -- 2018.7 中国科学技术大学 地球和空间科学学院 博士后",
+          "2018.7 -- 2021.4 中国科学技术大学 地球和空间科学学院 特任副研究员",
+          "2021.4 -- 至今 中国科学技术大学 地球和空间科学学院 副研究员"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 高级 副研究员 硕士生导师 教师英文名称：Ji Gao 办公地点：教学行政楼 学位：博士 毕业院校：中国科学技术大学 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/GaoJi/zh_CN/zdylm/1024810/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/GaoJi/zh_CN/zdylm/1024811/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2032830d0465fff2"
+      ]
+    }
+  ]
+}

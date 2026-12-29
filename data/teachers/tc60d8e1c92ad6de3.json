@@ -1,0 +1,67 @@
+{
+  "id": "tc60d8e1c92ad6de3",
+  "name": "罗建川",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "罗建川"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:9556"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/luojianchuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "se92d90fba050f52e",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "ef09edb82ae31e3eeeb6f4bf0770ded012ac3de5c73c14a97dc130364d12f939",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/luojianchuan/zh_CN",
+        "faculty:9556"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/luojianchuan/zh_CN/index.htm",
+      "id": "sf37423f592d35bf0",
+      "fetched_at": "2026-12-29T16:29:00.858Z",
+      "content_hash": "845108599bc570b427f201f19a63e05e9048642204d40b60af5d46d0248c99f1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "罗建川"
+        ],
+        "directions": [],
+        "roles": [],
+        "experience": [
+          "现任中国科学技术大学生命科学实验教学中心专职教师，主要承担动物学、基础生态学、生物学野外实习等课程教学工作。"
+        ],
+        "honors": [
+          "曾获安徽省教学成果奖一等奖和二等奖各1项、全国高校教师教学创新大赛安徽省三等奖、全国高等学校“青年教师基础医学实践教学创新能力大赛”铜奖、中国科学技术大学青年教师教学竞赛二等奖和最佳教案奖等",
+          "多次指导学生参加学科竞赛并获省级和国家级奖项"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc60d8e1c92ad6de3"
+      ]
+    }
+  ]
+}

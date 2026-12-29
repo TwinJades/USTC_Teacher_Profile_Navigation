@@ -1,0 +1,59 @@
+{
+  "id": "tba03c85dd022e301",
+  "name": "夏雨健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "夏雨健"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:4112"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/XIAYUJIAN/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9d0ee64d0b314561",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "ad32108abd55cdf702e66d116983d08442a7fdd4909c894a27d100403c3800f6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/XIAYUJIAN/zh_CN",
+        "faculty:4112"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/XIAYUJIAN/zh_CN/index.htm",
+      "id": "s73c70b1bb05273b6",
+      "fetched_at": "2026-12-29T16:35:14.267Z",
+      "content_hash": "d695ce4c6e25cd17345535b52c78453dbc8580ae4eac3d08198fb1d965931586",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "夏雨健"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "tba03c85dd022e301"
+      ]
+    }
+  ]
+}

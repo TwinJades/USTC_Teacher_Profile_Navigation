@@ -1,0 +1,101 @@
+{
+  "id": "tb933d926b617d280",
+  "name": "杨旭东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "杨旭东"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:6167"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangxudong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s160f257240388d99",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "47805c2eaa12f36a9b69bbeb857bc0934ec98c6231c0feb5451c6ca1d0c522c4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangxudong/zh_CN",
+        "faculty:6167"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨旭东"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杨旭东 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2017/0922/c1451a191706/page.htm"
+        }
+      ],
+      "id": "se032d718d359c543",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "b4152e833a6dc8477dbedea14e8a6405b6e19bfdda8c159e594a78ae2b1ae96d",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2017/0922/c1451a191706/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangxudong/zh_CN/index.htm",
+      "id": "se5d16e8f4c0b622f",
+      "fetched_at": "2026-12-29T16:40:56.182Z",
+      "content_hash": "6e2078883ef568369877cfff76182a725fbc1a086dba0926537098a29d7ac5b8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨旭东"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "2014年9月~2017年6月， 上海体育大学 ，研究生 ，硕士"
+        ],
+        "experience": [
+          "2017年6月~至今， 本科生院 ，体育教学中心"
+        ],
+        "honors": [
+          "曾获中国科学技术大学青年教师教学竞赛“二等奖”",
+          "安徽省高校体育教师教学技能大赛“三等奖”"
+        ],
+        "birth_year": 1991
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb933d926b617d280"
+      ]
+    }
+  ]
+}

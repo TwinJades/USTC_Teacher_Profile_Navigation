@@ -1,0 +1,90 @@
+{
+  "id": "t9acdcc010db48813",
+  "name": "蔡伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "蔡伟"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "ids": [
+          "faculty:6476"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s702746b0030cba86",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "1d115cc87185282ad2c1acd104b23371b955c3dcc9b45abc0a7389d772577587",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caiwei1/zh_CN",
+        "faculty:6476"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/index.htm",
+      "id": "sa015f1ac50b418cd",
+      "fetched_at": "2026-12-29T16:37:40.038Z",
+      "content_hash": "600f43c2b8b21f1fdec3769871c4ebf93576bbcd4a32aee84428f94c59ceaaa8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蔡伟"
+        ],
+        "emails": [],
+        "ids": []
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/zhym/176208/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/jxzy/176209/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/skxx/176210/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/jxcg/176211/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/hjxx/176212/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caiwei1/zh_CN/zsxx/176213/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9acdcc010db48813"
+      ]
+    }
+  ]
+}

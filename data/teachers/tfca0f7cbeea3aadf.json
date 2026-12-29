@@ -1,0 +1,76 @@
+{
+  "id": "tfca0f7cbeea3aadf",
+  "name": "胡顺星",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "胡顺星"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21176"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hushunxing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s67c1bcc2a48bab9a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d02c053ee871a9f422a7ac3ef9d07c3e2fe881550b02a6524f1d637090353e95",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hushunxing/zh_CN",
+        "faculty:21176"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hushunxing/zh_CN/index.htm",
+      "id": "sbd695a5fa8a5cced",
+      "fetched_at": "2026-12-29T16:29:03.198Z",
+      "content_hash": "58a3f51f564fbb4b5e37ece68fc0b7bdb2b4cfb754ee28c5f0d6859a7818e834",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡顺星"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 胡顺星 的个人主页 http://faculty.ustc.edu.cn/hushunxing/zh_CN/index.htm",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hushunxing/zh_CN/zdylm/807258/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hushunxing/zh_CN/zdylm/807259/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hushunxing/zh_CN/zdylm/807260/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfca0f7cbeea3aadf"
+      ]
+    }
+  ]
+}

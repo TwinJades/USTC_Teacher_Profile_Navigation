@@ -1,0 +1,97 @@
+{
+  "id": "tda118911a06d29ff",
+  "name": "胡治水",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "胡治水"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5001"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf8710f7d2b3cd9e3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "63b77c6b58d70945c34ac50020d23668c2ea0f4223c43f771c81e1e1a6948695",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huzhishui/zh_CN",
+        "faculty:5001"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/index.htm",
+      "id": "sa5cefbdacaeea7eb",
+      "fetched_at": "2026-12-29T16:38:50.622Z",
+      "content_hash": "a3656c7de78572f1dde07bdbc06eb91e4591646875c33e45a851b657917c2690",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡治水"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2005年6月获得概率论与数理统计博士学位．现为统计与金融系副教授．"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/zhym/129008/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/jxzy/129009/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/skxx/129010/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/jxcg/129011/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/hjxx/129012/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huzhishui/zh_CN/zsxx/129013/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tda118911a06d29ff"
+      ]
+    }
+  ]
+}

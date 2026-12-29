@@ -1,0 +1,170 @@
+{
+  "id": "t4aa9b4d31e9f565e",
+  "name": "张凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "张凯",
+          "Zhang Kevin"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:23862"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangkai123/zh_CN/index.htm"
+        }
+      ],
+      "id": "s33dcfbb7b4ffe364",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "64c0dae19cf774867f55910135a2d5fd32ba1dbec301751829b14c1ebdba39ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangkai123/zh_CN",
+        "faculty:23862"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张凯"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "人工智能",
+          "自然语言处理",
+          "文本表示学习"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "kkzhang08@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张凯 个人页面",
+          "url": "https://cs.ustc.edu.cn/2023/0614/c23240a605918/page.htm"
+        }
+      ],
+      "id": "sddaad95a73ae2a16",
+      "fetched_at": "2026-12-29T16:45:55.715Z",
+      "content_hash": "5d554530e499011622a6782ff375ed027a2e1717aca43b848d98fa88e92570aa",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2023/0614/c23240a605918/page.htm",
+        "email:kkzhang08@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangkai123/zh_CN/index.htm",
+      "id": "sc9f4bd0a9c41683f",
+      "fetched_at": "2026-12-29T16:29:00.653Z",
+      "content_hash": "d34f58ac5a0c3902af293d699c36eefb15b81254367c3cc838233112596c9f2a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张凯"
+        ],
+        "directions": [
+          "Multimodal Data Mining & AI for Science（多模态数据挖掘与科学智能）",
+          "Language Intelligence & Large Language Models（语言智能与大模型）"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "研究生导师"
+        ],
+        "emails": [
+          "kkzhang08@ustc.edu.cn"
+        ],
+        "offices": [
+          "高新区地址：中国科大高新校区信智大楼B706室"
+        ],
+        "recruitment": [
+          "欢迎校内研究生、本科生加入 “认知智能全国重点实验室—认知组” 从事科研探索工作，本人始终在科研一线，会在算法设计、代码编写、实验验证、论文撰写、专利申请、科研成果展示、汇报等环节给予你全方位的有效指导。"
+        ],
+        "groups": [
+          "认知智能全国重点实验室"
+        ],
+        "ids": [
+          "github:cogaiweb",
+          "email:kkzhang08@ustc.edu.cn"
+        ],
+        "undergraduate": "欢迎校内研究生、本科生加入 “认知智能全国重点实验室—认知组” 从事科研探索工作，本人始终在科研一线，会在算法设计、代码编写、实验验证、论文撰写、专利申请、科研成果展示、汇报等环节给予你全方位的有效指导。"
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangkai123/zh_CN/hjxx/986687/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangkai123/zh_CN/zsxx/986688/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://cogaiweb.github.io/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://home.ustc.edu.cn/~sa517494"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://cogal.iflytek.com/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://cogai.ustc.com/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://home.ustc.edu.cn/~zhangkai"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4aa9b4d31e9f565e",
+        "email:kkzhang08@ustc.edu.cn"
+      ]
+    }
+  ]
+}

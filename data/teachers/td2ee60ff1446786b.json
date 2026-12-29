@@ -1,0 +1,64 @@
+{
+  "id": "td2ee60ff1446786b",
+  "name": "胡伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "胡伟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:24608"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huwei123456/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a97a5505376cc58",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "600ae02522c715b825b9ce9f62e409a5f4ed9be7aded3ca26ff2476b546137ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huwei123456/zh_CN",
+        "faculty:24608"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huwei123456/zh_CN/index.htm",
+      "id": "s9f201da9cb7bb20b",
+      "fetched_at": "2026-12-29T16:35:52.601Z",
+      "content_hash": "0c89248d3a117d7b3e9c90e76248bb3f3afe9a6ba4a4e53519c68a1e026d32b1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡伟"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td2ee60ff1446786b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "t4245d34572edb315",
+  "name": "宋礼",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "宋礼"
+        ],
+        "units": [
+          "研究生院（校学位委员办公室）"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3495"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songli/en/index.htm"
+        }
+      ],
+      "id": "sd055aaac7961fda7",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "6fa4d15bdb841a57be8baf1ef4749a18a966ced908c1ed3695e596caa12af3d4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songli/zh_CN",
+        "faculty:3495"
+      ]
+    }
+  ]
+}

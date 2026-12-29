@@ -1,0 +1,92 @@
+{
+  "id": "t816e94b514157324",
+  "name": "王潇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "王潇"
+        ],
+        "units": [
+          "Statistics and Finan",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授（特聘）"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1769"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5aa9a179d51c1b8e",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "9cf95b687c3cead407b789fcde9c4d265448ed9e606f597398f76ba933deee66",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiao/zh_CN",
+        "faculty:1769"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiao/zh_CN/index.htm",
+      "id": "s4d45b37aef5971bf",
+      "fetched_at": "2026-12-29T16:42:45.306Z",
+      "content_hash": "288f95697dab5f8b8c5304a646705bc68017933ed1890ad5bc8f5bba0676f7e5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王潇"
+        ],
+        "units": [
+          "科技商学院",
+          "管理学院"
+        ],
+        "directions": [
+          "研究兴趣"
+        ],
+        "titles": [
+          "教授（特聘）"
+        ],
+        "offices": [
+          "1031 Management Building"
+        ],
+        "education": [
+          "1999——2003 北京大学 > 经济学 > 学士 > 本科",
+          "2003——2005 北京大学 > 经济学 > 硕士",
+          "2005——2011 威斯康星大学麦迪逊分校 > 经济学 > 博士"
+        ],
+        "experience": [
+          "入职北达科他大学，并于2017年拿到终身教职",
+          "于2018年加入中国科技大学。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~iriswx/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t816e94b514157324"
+      ]
+    }
+  ]
+}

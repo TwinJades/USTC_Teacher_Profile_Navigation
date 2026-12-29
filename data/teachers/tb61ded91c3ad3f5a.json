@@ -1,0 +1,61 @@
+{
+  "id": "tb61ded91c3ad3f5a",
+  "name": "方黑虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "方黑虎"
+        ],
+        "units": [
+          "档案文博院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5313"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fangheihu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44d257dc350af435",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "c2c3b23bf46fb0ac7b53f554494273a4110e9419d038be21df7079d2c740e74e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fangheihu/zh_CN",
+        "faculty:5313"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fangheihu/zh_CN/index.htm",
+      "id": "s5f4fb96864d8bc84",
+      "fetched_at": "2026-12-29T16:38:25.445Z",
+      "content_hash": "af3b53ce55215205b64d76ec521bf199d8e19b227d35227ef0210f88430dbe43",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方黑虎"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb61ded91c3ad3f5a"
+      ]
+    }
+  ]
+}

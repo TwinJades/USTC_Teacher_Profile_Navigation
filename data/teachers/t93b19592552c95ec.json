@@ -1,0 +1,81 @@
+{
+  "id": "t93b19592552c95ec",
+  "name": "李明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "李明",
+          "Ming Li"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3945"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liming12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6d5a60e91a15ec1",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "050816c98512cd3ed10be22492e8c839ecaaf8b9a479212dfa33563bb00dd300",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liming12/zh_CN",
+        "faculty:3945"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liming12/zh_CN/index.htm",
+      "id": "s38e96d0eca96a9aa",
+      "fetched_at": "2026-12-29T16:28:59.908Z",
+      "content_hash": "62b72ee22cf83c6e00e071b7899b3e91c27cb5b28adcf860e510b7a0eab6d14d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李明"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2012——2017 中国科学技术大学 > 物理学 > 博士 > 博士研究生毕业",
+          "2008——2012 中国科学技术大学 > 物理学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2017-2019 浙江大学 > 光电科学与工程学院 > 博士后",
+          "2019-2021 中国科学技术大学 > 物理学院 > 博士后",
+          "2021-2024 中国科学技术大学 > 物理学院 > 特任副研究员",
+          "2024-至今 中国科学技术大学 > 副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t93b19592552c95ec"
+      ]
+    }
+  ]
+}

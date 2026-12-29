@@ -1,0 +1,90 @@
+{
+  "id": "t77aedc432ac797db",
+  "name": "周晓冬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "周晓冬"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:2208"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb13d47803cc5233b",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "0c1fe1f187936206ec5c480388665c32f18302b7ace8529212717c44803f12d6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouxiaodong/zh_CN",
+        "faculty:2208"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/index.htm",
+      "id": "s4d8014da6d24e12c",
+      "fetched_at": "2026-12-29T16:40:00.666Z",
+      "content_hash": "d507192ef9188ee48e0c287bdbb4bf0e2eeb848a4aec2debd26f75026c650c3f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周晓冬"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/zhym/39632/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/jxzy/39633/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/skxx/39634/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/jxcg/39635/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/hjxx/39636/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouxiaodong/zh_CN/zsxx/39637/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t77aedc432ac797db"
+      ]
+    }
+  ]
+}

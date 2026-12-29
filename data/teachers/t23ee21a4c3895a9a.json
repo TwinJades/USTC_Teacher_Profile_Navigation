@@ -1,0 +1,110 @@
+{
+  "id": "t23ee21a4c3895a9a",
+  "name": "苏振源",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "苏振源"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:21722"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suzhenyuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51ce17c78a160316",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "5c03c1a001c78783a674a45651b8c11c0cf3a6a4912dd1125646e4d0956ed2da",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suzhenyuan/zh_CN",
+        "faculty:21722"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "苏振源"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义基本原理"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "id": "s3cfc0adf768d9c2c",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "053ed692ed399dd180d217ea163f92ddf9f61c4c3c2c42f8ed6acab3a5e2daa7",
+      "collector": "colleges",
+      "anchors": [
+        "college:马克思主义学院:苏振源"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/suzhenyuan/zh_CN/index.htm",
+      "id": "sb2fdc3d1e40669d4",
+      "fetched_at": "2026-12-29T16:42:35.583Z",
+      "content_hash": "69b92609432b26854498259ad45498348d66052af87b05b93c9cdd214cfb1ae6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苏振源"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "2019.8-2022.6 南京大学 | 哲学 | 哲学博士 | 研究生(博士)毕业",
+          "2016.8-2019.6 南京大学 | 马克思主义理论 | 法学硕士学位 | 研究生(硕士)毕业",
+          "2012.9-2016.6 上海交通大学 | 法学 | 学士 | 本科"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/suzhenyuan/zh_CN/zhym/656499/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/suzhenyuan/zh_CN/skxx/656501/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/suzhenyuan/zh_CN/jxcg/656502/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t23ee21a4c3895a9a"
+      ]
+    }
+  ]
+}

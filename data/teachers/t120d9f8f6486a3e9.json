@@ -1,0 +1,110 @@
+{
+  "id": "t120d9f8f6486a3e9",
+  "name": "刘勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "刘勇",
+          "Yong Liu"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4195"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce5a7a155d45531c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "bb2f2fcfa7bb99c3cca32bfef922bc82e5b2e218acb656bf6f0bae24f4bb0512",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyong1/zh_CN",
+        "faculty:4195"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/index.htm",
+      "id": "s5ae2b707f37c6a80",
+      "fetched_at": "2026-12-29T16:35:00.310Z",
+      "content_hash": "b6caefcd936e49df3a8ee55029492474d32a0a4b61e20026367009d32ad60c17",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘勇",
+          "Yong Liu"
+        ],
+        "directions": [
+          "非线性分析，微分方程"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学东区管理科研楼1518"
+        ],
+        "education": [
+          "1998.9 -- 2002.7 四川大学 基础数学 本科(学士)",
+          "2002.9 -- 2007.7 北京大学 基础数学 博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/zhym/4437/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/jxzy/4445/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/skxx/4447/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/jxcg/4450/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/hjxx/4439/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyong1/zh_CN/zsxx/4440/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t120d9f8f6486a3e9"
+      ]
+    }
+  ]
+}

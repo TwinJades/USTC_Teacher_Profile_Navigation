@@ -1,0 +1,81 @@
+{
+  "id": "t1cf0887b52e35ca7",
+  "name": "陈聚涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "陈聚涛"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2020"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjutao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5a030ef0694eb35c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5d5e58ebd0b4bc0210f35e9cbbc56f4f42e791109bc9d581103fbe7226c4bbf2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjutao/zh_CN",
+        "faculty:2020"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjutao/zh_CN/index.htm",
+      "id": "sdc71fb81d8c6c135",
+      "fetched_at": "2026-12-29T16:29:02.176Z",
+      "content_hash": "58b22b2ea7dd3d08819317da264a26d9065173aff26ff976e42542e8edce20e3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈聚涛"
+        ],
+        "directions": [
+          "环境因素影响学习记忆的神经毒理机制"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 陈聚涛 副教授 电子邮箱： 职务：生命科学学院党总支书记 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenjutao/zh_CN/zdylm/1028721/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenjutao/zh_CN/zdylm/1028722/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenjutao/zh_CN/zdylm/1028723/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1cf0887b52e35ca7"
+      ]
+    }
+  ]
+}

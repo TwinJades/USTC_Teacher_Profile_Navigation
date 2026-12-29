@@ -1,0 +1,94 @@
+{
+  "id": "tf13219f6e12b8a6d",
+  "name": "薄立军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "薄立军"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9595"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa8a7327668ffb437",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "cf1624b2425474cf3d2086381f870bc62ad1b32e7e11e03b8624a4764501366e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/bolijun/zh_CN",
+        "faculty:9595"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/index.htm",
+      "id": "s151653b2613288c2",
+      "fetched_at": "2026-12-29T16:35:53.718Z",
+      "content_hash": "8dcd88cab90a130ff45877c283ee03c02bc644e1f6e37eaa079ca55859beb68a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "薄立军"
+        ],
+        "directions": [
+          "概率统计"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/zhym/276016/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/jxzy/276017/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/skxx/276018/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/jxcg/276019/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/hjxx/276020/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/zsxx/276021/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf13219f6e12b8a6d"
+      ]
+    }
+  ]
+}

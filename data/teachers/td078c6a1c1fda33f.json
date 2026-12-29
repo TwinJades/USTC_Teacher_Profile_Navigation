@@ -1,0 +1,87 @@
+{
+  "id": "td078c6a1c1fda33f",
+  "name": "刘斌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "刘斌"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3369"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liubin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s311b8cd8575bf7df",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "bb93d5030ea7fa5c7d554570d982d5a132535e1e33ee17d2dd43a1fa7d42d73d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liubin/zh_CN",
+        "faculty:3369"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liubin/zh_CN/index.htm",
+      "id": "s77a4527d7f75e68d",
+      "fetched_at": "2026-12-29T16:29:00.992Z",
+      "content_hash": "cd2c56b8b5fc831d8163f7cee70971d0c8fb45132bb87e0108afa8e56432e536",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘斌"
+        ],
+        "directions": [
+          "地震学",
+          "地球动力学",
+          "岩石物理学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1986年7月毕业于中国科学技术大学地球和空间科学系",
+          "1986年9月至1991年12月在中国科学技术大学固体地球物理专业攻读研究生",
+          "1991年12月获理学博士学位后留校任教",
+          "1995年1月至1996年9月德国基尔大学博士后(洪堡学者)",
+          "同年4月被聘为博士生导师"
+        ],
+        "experience": [
+          "1986年9月至1991年12月在中国科学技术大学固体地球物理专业攻读研究生，1991年12月获理学博士学位后留校任教。",
+          "1995年1月至1996年9月德国基尔大学博士后(洪堡学者)。",
+          "1986年9月至1991年12月在中国科学技术大学固体地球物理专业攻读研究生，1991年12月获理学博士学位后留校任教",
+          "1995年1月至1996年9月德国基尔大学博士后(洪堡学者)"
+        ],
+        "honors": [
+          "2012年获宝钢优秀教师特等奖提名奖",
+          "2014年4月入选“大学素质教育精品通选课”",
+          "编著的《中国科学技术大学交叉学科基础物理教程·力学》2015年9月获第四届中国大学出版社图书奖优秀教材一等奖"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td078c6a1c1fda33f"
+      ]
+    }
+  ]
+}

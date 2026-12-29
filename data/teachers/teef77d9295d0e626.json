@@ -1,0 +1,100 @@
+{
+  "id": "teef77d9295d0e626",
+  "name": "谈海生",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/trjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "谈海生"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "网络计算算法与系统",
+          "边缘计算",
+          "工业互联网",
+          "AI+Edge"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "emails": [
+          "hstan@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "谈海生 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23236a460130/page.htm"
+        }
+      ],
+      "id": "sdcaaaf3313521286",
+      "fetched_at": "2026-12-29T16:45:55.210Z",
+      "content_hash": "46c4c402070d210f17760bb498c2a10b60f095cdec549957b726bff2b9c53102",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23236a460130/page.htm",
+        "email:hstan@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23236a460130/page.htm",
+      "title": "谈海生 · 学院主页",
+      "id": "s8083ffc2e4cc4602",
+      "fetched_at": "2026-12-29T17:13:51.660Z",
+      "content_hash": "cfd04b69e7cc0b813fdda5d3f23362ee944a63340adc2d6f05287d4bf1ec6490",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谈海生"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "网络计算算法与系统",
+          "边缘计算",
+          "工业互联网",
+          "AI+Edge"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "hstan@ustc.edu.cn"
+        ],
+        "honors": [
+          "本科毕业于中国科学技术大学(获郭沫若奖学金)",
+          "入选国家高层次人才(青年)特殊支持计划"
+        ],
+        "ids": [
+          "email:hstan@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~hstan/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teef77d9295d0e626",
+        "email:hstan@ustc.edu.cn"
+      ]
+    }
+  ]
+}

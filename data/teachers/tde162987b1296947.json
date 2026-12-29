@@ -1,0 +1,124 @@
+{
+  "id": "tde162987b1296947",
+  "name": "唐国强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "唐国强",
+          "Guoqiang Tang"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:25799"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangguoqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1e446bfc8dafb672",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "32baabe77fe130dcb774310b2829fb9418f01a06c4f66426ca43d1d307496505",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangguoqiang/zh_CN",
+        "faculty:25799"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "唐国强"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070203 原子与分子物理",
+          "070304 物理化学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0703化学｜070304 物理化学"
+        ],
+        "ids": [
+          "dslx:6571197"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（唐国强）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6571197"
+        }
+      ],
+      "id": "s43efd3e2b1375f80",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "f1236be19a3b94420102ca002b23c095c092ea7085ac99559308ba2921641484",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571197"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "唐国强"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "070300 化学"
+        ],
+        "directions": [
+          "1、利用电子束、纳秒激光和超快激光等技术，研究气相小分子和团簇分子的电子贴附解离动力学，以及分子负离子解离过程中的超快动力学，探测反应中的量子效应，揭示化学反应机理，实现对化学反应的精准操控。",
+          "2、利用斯塔克减速和六极杆选态等技术，精准操控分子的速度和量子态。结合分子交叉束与合并束技术，研究气相小分子间的非弹性冷碰撞，理解分子间相互作用，检验和修正量子化学最新的模型和理论。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070300 化学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6571197"
+        ]
+      },
+      "id": "s5ea6e6bb1cef8c48",
+      "fetched_at": "2026-12-29T16:10:56.970Z",
+      "content_hash": "f2652f3334ef6e821d22136487a02d135f1181fceca69a43e61060912e53f521",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571197"
+      ]
+    }
+  ]
+}

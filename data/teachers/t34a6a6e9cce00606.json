@@ -1,0 +1,79 @@
+{
+  "id": "t34a6a6e9cce00606",
+  "name": "黄辰曦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "黄辰曦"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22342"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangchenxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbc6a48b91dfe7e67",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "aa215bc6fa3eecdd9b62396432ca382bb85fd245461429f4f882848757d2e741",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangchenxi/zh_CN",
+        "faculty:22342"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangchenxi/zh_CN/index.htm",
+      "id": "sf4c5d7a681dcdfac",
+      "fetched_at": "2026-12-29T16:29:00.710Z",
+      "content_hash": "617a2bc41d649c368f62fd7fb1348239aa1a6f3fe4ce2b1e242578170db449ef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄辰曦"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 黄辰曦 特任副研究员 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenxi/zh_CN/zdylm/920069/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenxi/zh_CN/zdylm/920070/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenxi/zh_CN/zdylm/920071/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t34a6a6e9cce00606"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ta8933d8f04e47a77",
+  "name": "甄一政",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "甄一政",
+          "Zhen Yi-Zheng"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5073"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhenyizheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd74a9aaad9dacbac",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "e3e2017945c2aaccb08d1ca11d581b3d0d27bd4ca99325ea9cb98f93208d0c2a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhenyizheng/zh_CN",
+        "faculty:5073"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhenyizheng/zh_CN/index.htm",
+      "id": "s3323c44d59fd392e",
+      "fetched_at": "2026-12-29T16:29:01.970Z",
+      "content_hash": "3b4d9d89685969ecada964f737fa8d363cc62f14e96b1eb5e5908dd8dfa1840f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "甄一政",
+          "Zhen Yi-Zheng"
+        ],
+        "directions": [
+          "超导-自旋混合量子系统表征与操控理论",
+          "设备无关量子密码理论",
+          "量子信息热力学理论"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2011.9 - 2017.6 中国科学技术大学 物理学 博士 研究生",
+          "2007.9 - 2011.6 中国科学技术大学 物理学 学士学位 本科"
+        ],
+        "experience": [
+          "2025.4 - 至今 中国科学技术大学 副研究员",
+          "2020.12 - 2025.3 中国科学技术大学 博士后、特任副研究员（合作导师：Barry Sanders 教授）",
+          "2018.11 - 2020.10 南方科技大学 博士后（合作导师：Oscar Dahlsten教授）"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta8933d8f04e47a77"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "t0704efbb26866f96",
+  "name": "徐栋哲",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "徐栋哲"
+        ],
+        "units": [
+          "招生就业处"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:1186"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/index.htm"
+        }
+      ],
+      "id": "see812ced1a4fb334",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "27fc77c36a9af5474ba108a580f0e2cbd0fddf7a5bb2e3d79c6bd4e4a556bc9f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xudongzhe/zh_CN",
+        "faculty:1186"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/index.htm",
+      "id": "s03eea650e25a62a2",
+      "fetched_at": "2026-12-29T16:40:20.476Z",
+      "content_hash": "568a15a2d06220c3810b6a12716292f25b81455067cc6ae3222236ef6d8e8863",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐栋哲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/zhym/6928/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/jxzy/6929/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/skxx/6930/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/jxcg/6931/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/hjxx/6932/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xudongzhe/zh_CN/zsxx/6933/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0704efbb26866f96"
+      ]
+    }
+  ]
+}

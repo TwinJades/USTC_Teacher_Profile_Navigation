@@ -1,0 +1,40 @@
+{
+  "id": "t29df0a8c44f24731",
+  "name": "盛曦",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "盛曦"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "sunx@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "1410"
+        ]
+      },
+      "id": "saba2a042a7c69ca6",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "744ec55a9da7688f8276a94e6dd2871f1502b7c2be386ce4e697867f6c6e106a",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:盛曦:sunx@mail.ustc.edu.cn",
+        "email:sunx@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

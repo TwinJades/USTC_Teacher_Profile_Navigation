@@ -1,0 +1,52 @@
+{
+  "id": "te120b4147e6dead9",
+  "name": "伍林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "伍林"
+        ],
+        "ids": [
+          "faculty:6754"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wulin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a51fb1402cca632",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "5a20395efe217f7c3e6a7a232683567a990512c9d23ac79c8f88db296b2eb05e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wulin1/zh_CN",
+        "faculty:6754"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wulin1/zh_CN/index.htm",
+      "id": "sa78c45a9423eff61",
+      "fetched_at": "2026-12-29T16:37:46.730Z",
+      "content_hash": "f797592ef8542a740a7c8dbb816771ac581f343ad544ab85812bd79a6d276dc2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "伍林"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te120b4147e6dead9"
+      ]
+    }
+  ]
+}

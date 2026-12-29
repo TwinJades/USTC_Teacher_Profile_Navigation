@@ -1,0 +1,148 @@
+{
+  "id": "tbd832a4b79cc93fb",
+  "name": "牛一凡",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "牛一凡"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:28654"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3218464a29400983",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "cfd2134f688aefb97c8b50d8d8f55f2df4b50d9f4150474412ca8c97e2992add",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/NiuYifan/zh_CN",
+        "faculty:28654"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4792&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：马克思主义理论教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "牛一凡"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:28654"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4595370bf64a7cf1",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "29c788bcb9e15cff26f9f96a010bcae9bfa12d88ed37aa468b74d81e39aa9f15",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/NiuYifan/zh_CN",
+        "faculty:28654"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "牛一凡"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "id": "sdbe67cacf5617e50",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "55ecada3adb83f1c7f88b999e2f233ae7bead4c25aaecd6b06b94a5652ce32b2",
+      "collector": "colleges",
+      "anchors": [
+        "college:马克思主义学院:牛一凡"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/index.htm",
+      "id": "s6950ab329df7db07",
+      "fetched_at": "2026-12-29T16:28:59.768Z",
+      "content_hash": "cd142ff25357d3bf25b97907d44a51521a998e7119bfae23198dcaef0073b721",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "牛一凡"
+        ],
+        "disciplines": [
+          "马克思主义理论"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/zdylm/1025153/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/zdylm/1025154/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/NiuYifan/zh_CN/zdylm/1025155/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbd832a4b79cc93fb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tcbc2806520b9276b",
+  "name": "沙力",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "沙力"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:9454"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/index.htm"
+        }
+      ],
+      "id": "s048fa5bc6559a060",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "01144708101025d0268808c019d9a1a89a76c9fc910d8a28a5bffabfa2e89fc3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shali/zh_CN",
+        "faculty:9454"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shali/zh_CN/index.htm",
+      "id": "s94ce388eb91658f8",
+      "fetched_at": "2026-12-29T16:42:42.369Z",
+      "content_hash": "2b34ca907d9a20888418f3b245cd508e6cc9241fa4635f2e9923198eb725f7b3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "沙力"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/zhym/271504/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/jxzy/271505/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/skxx/271506/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/jxcg/271507/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/hjxx/271508/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shali/zh_CN/zsxx/271509/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcbc2806520b9276b"
+      ]
+    }
+  ]
+}

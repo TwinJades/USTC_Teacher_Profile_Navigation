@@ -1,0 +1,40 @@
+{
+  "id": "t29e8ea279e733f81",
+  "name": "李伟洋",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李伟洋"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "liweiyang@ustc.edu.cn"
+        ],
+        "offices": [
+          "1331"
+        ]
+      },
+      "id": "scdb5439a841772fd",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "e965c8c1a4e3ffab8531327ef65f11238a977a0010ea38857ca2c889a49c329b",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:李伟洋:liweiyang@ustc.edu.cn",
+        "email:liweiyang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

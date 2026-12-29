@@ -1,0 +1,38 @@
+{
+  "id": "t1e8fe793d515000d",
+  "name": "余庆选",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "余庆选"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "yuqx@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603943"
+        ]
+      },
+      "id": "s828932094bd15a62",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "83054654b713035e0ed49def0e3e971ebc16d71fc4ec213e98e3bc7345a9fedc",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:余庆选:yuqx@ustc.edu.cn",
+        "email:yuqx@ustc.edu.cn"
+      ]
+    }
+  ]
+}

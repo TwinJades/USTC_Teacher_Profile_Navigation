@@ -1,0 +1,76 @@
+{
+  "id": "t7153f080168a05b7",
+  "name": "陈俊凌",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "陈俊凌"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20745"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjunling/zh_CN/index.htm"
+        }
+      ],
+      "id": "saf31f31b2e96fa0c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "f035bd7fa1eb912951a97ac3ec9089472f6a1559802651103c65423f99b06744",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenjunling/zh_CN",
+        "faculty:20745"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenjunling/zh_CN/index.htm",
+      "id": "s5443aae8fbe28883",
+      "fetched_at": "2026-12-29T16:34:40.572Z",
+      "content_hash": "f6f934ba84f819b5d45ac358b2c43fd1872182262418087cb8c93a8fd3dc5f92",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈俊凌"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 陈俊凌 的个人主页 http://faculty.ustc.edu.cn/chenjunling/zh_CN/index.htm",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunling/zh_CN/zdylm/807398/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunling/zh_CN/zdylm/807399/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenjunling/zh_CN/zdylm/807400/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7153f080168a05b7"
+      ]
+    }
+  ]
+}

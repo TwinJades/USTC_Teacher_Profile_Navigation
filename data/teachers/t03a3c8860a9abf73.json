@@ -1,0 +1,43 @@
+{
+  "id": "t03a3c8860a9abf73",
+  "name": "金西",
+  "sources": [
+    {
+      "url": "https://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+      "kind": "college",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "金西"
+        ],
+        "units": [
+          "集成电路学院、国家示范性微电子学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "CPU",
+          "DSP",
+          "FPGA异构IP核芯片技术混合应用到弱信号数据加速处理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "金西 个人页面",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c31000a556948/page.htm"
+        }
+      ],
+      "id": "sc694e00da89fc5c2",
+      "fetched_at": "2026-12-29T16:45:55.860Z",
+      "content_hash": "d9f19e1dbe43c34092d42f31b36a3aa643c29d15e29ad760acb6518f1aa0054b",
+      "collector": "colleges",
+      "anchors": [
+        "sme.ustc.edu.cn/2022/0601/c31000a556948/page.htm"
+      ]
+    }
+  ]
+}

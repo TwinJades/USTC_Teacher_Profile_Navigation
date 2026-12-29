@@ -1,0 +1,93 @@
+{
+  "id": "t7e6c854b6d2b6c76",
+  "name": "陈明城",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "陈明城"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7221"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s72ce0453eb4d4ce4",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "fa625b6fdd27036effd1c365e8708894c2b684560cb32a7bd3f76732dc44c6b2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenmingcheng/zh_CN",
+        "faculty:7221"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/index.htm",
+      "id": "sd79c69bfe95c8bb8",
+      "fetched_at": "2026-12-29T16:29:02.383Z",
+      "content_hash": "0576423e0f6b31566c6c89e49ca9a402354e3c94a785866972492a34d74e17b7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈明城"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/zhym/200048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/jxzy/200049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/skxx/200050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/jxcg/200051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/hjxx/200052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenmingcheng/zh_CN/zsxx/200053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7e6c854b6d2b6c76"
+      ]
+    }
+  ]
+}

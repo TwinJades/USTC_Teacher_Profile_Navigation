@@ -1,0 +1,139 @@
+{
+  "id": "t82004a494efb48ef",
+  "name": "梁琰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "梁琰"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8167"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7263c88619a64c53",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "571b632537eae6f6d83fc65b6b30a1f8ce0109539156b997d460b3c4236bfd77",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liangyan12/zh_CN",
+        "faculty:8167"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "梁琰"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "梁琰 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511043/page.htm"
+        }
+      ],
+      "id": "s2e67b5d8587baaa0",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "74e3857990050ed46aacc1652ee9afe96673c36cb55acc03d51f6cf75658c158",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511043/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/index.htm",
+      "id": "sddc17adabbea344b",
+      "fetched_at": "2026-12-29T16:37:22.413Z",
+      "content_hash": "dccc0418f316ab8f31e41c5981af3a91009d5f5de8bf8cf7bbdcc6d0f74e431e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "梁琰"
+        ],
+        "directions": [
+          "面向科技研究人员的科学可视化",
+          "面向学生的数字化教学",
+          "面向大众的科学传播"
+        ],
+        "education": [
+          "2002年7月获得清华大学化学学士学位",
+          "2005年7月获得清华大学物理化学硕士学位",
+          "2011年2月获得美国明尼苏达大学材料学博士学位"
+        ],
+        "experience": [
+          "2011-2012，就职于美国Digizyme公司，参与名为E. O. Wilson’s Life on Earth的数字教科书的开发。 2012-2013，作为自由职业者，为研究人员提供科学图像动画咨询服务。客户来自美国哈佛大学，麻省理工学院，斯坦福，康奈尔，哥伦比亚等20多所知名院校。发表科技期刊封面20多幅，其中包括Science, Nature Biotechnology, Nature Chemical Biology, PNAS等知名期刊。",
+          "2012-2013，作为自由职业者，为研究人员提供科学图像动画咨询服务"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/zhym/230320/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/jxzy/230321/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/skxx/230322/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/jxcg/230323/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/hjxx/230324/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/zsxx/230325/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "面向学生的数字化教学",
+          "url": "https://faculty.ustc.edu.cn/liangyan12/zh_CN/yjfx/230313/content/2978.htm#yjfx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t82004a494efb48ef"
+      ]
+    }
+  ]
+}

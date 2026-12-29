@@ -1,0 +1,87 @@
+{
+  "id": "t4892310d1a02ad8b",
+  "name": "温联星",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "温联星"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:4507"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0634624084b7a670",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "e59256a17198e0ca1640f67a06645ec33265057c686b9cbf3aef36bc6119679b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wenlianxing/zh_CN",
+        "faculty:4507"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/index.htm",
+      "id": "sf267e25308cf053c",
+      "fetched_at": "2026-12-29T16:29:01.927Z",
+      "content_hash": "c280c5f14ace472d963e6d4b53f0acbfaf7eb642ff4e3bb4490dc7110e8c9ca4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "温联星"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/zhym/113200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/jxzy/113201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/skxx/113202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/jxcg/113203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/hjxx/113204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wenlianxing/zh_CN/zsxx/113205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4892310d1a02ad8b"
+      ]
+    }
+  ]
+}

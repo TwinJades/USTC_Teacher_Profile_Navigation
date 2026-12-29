@@ -1,0 +1,88 @@
+{
+  "id": "t08e9b01230f66c60",
+  "name": "盛捷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "盛捷"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "ids": [
+          "faculty:6321"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sff247a8d2fbe8de4",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "5104477b5b0cc909a2fe32aa3ed20d575147b2fdc6621896ab1392cfd74f450d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shengjie/zh_CN",
+        "faculty:6321"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/index.htm",
+      "id": "sc0d45980745e11e4",
+      "fetched_at": "2026-12-29T16:29:02.487Z",
+      "content_hash": "92e2fad3bb46a1eaceff5feed5f84d7a8432f4435bc7861df4b3c3a2e94f59f6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "盛捷"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/zhym/171248/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/jxzy/171249/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/skxx/171250/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/jxcg/171251/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/hjxx/171252/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shengjie/zh_CN/zsxx/171253/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t08e9b01230f66c60"
+      ]
+    }
+  ]
+}

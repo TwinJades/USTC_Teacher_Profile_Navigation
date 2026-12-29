@@ -1,0 +1,110 @@
+{
+  "id": "tf41d615d96e73d0d",
+  "name": "何劲松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "何劲松",
+          "Jingsong He"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2589"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s59ceba121ccaad24",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "f9d625a87cc8283443b028e47c671662bf456d0e8713ac7b2c2b933f69e90acc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hejingsong/zh_CN",
+        "faculty:2589"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/index.htm",
+      "id": "s892c05200fc820a7",
+      "fetched_at": "2026-12-29T16:41:59.098Z",
+      "content_hash": "8a01d5be523d94bf5056074e065d8384deb282d79ff0de5c891654078dfe72e3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何劲松"
+        ],
+        "directions": [
+          "机器学习",
+          "智能信息处理",
+          "演化硬件。主持完成了3项国家自然科学基金项目",
+          "发表学术论文70余篇。"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "hjss@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:hjss@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/zhym/51824/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/jxzy/51825/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/skxx/51826/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/jxcg/51827/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/hjxx/51828/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/zsxx/51829/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf41d615d96e73d0d",
+        "email:hjss@ustc.edu.cn"
+      ]
+    }
+  ]
+}

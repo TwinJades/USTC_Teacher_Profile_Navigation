@@ -1,0 +1,152 @@
+{
+  "id": "te05110efc0f172b3",
+  "name": "刘嘉威",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "刘嘉威"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6122"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujiawei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb562ced26efe59be",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "57af3be55e9edb28c4b22ff791a042a9edf185ad71fa282d43a13e69f6e16c01",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujiawei/zh_CN",
+        "faculty:6122"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5001&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：控制科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘嘉威"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6122"
+        ],
+        "disciplines": [
+          "控制科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujiawei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s30627d0147aae722",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "30e8452d5395b11018f851353a1a26aa8d5194bb7b139952b4ca0eb3edec2913",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujiawei/zh_CN",
+        "faculty:6122"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liujiawei/zh_CN/index.htm",
+      "id": "sc80315a82976efc5",
+      "fetched_at": "2026-12-29T16:29:00.820Z",
+      "content_hash": "83302af063dc6029fcef3d9152f8d8884ad2bac0fcc2afe5c3f759adc0e8caa2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘嘉威"
+        ],
+        "disciplines": [
+          "控制科学与工程"
+        ],
+        "directions": [
+          "计算机视觉",
+          "多媒体内容分析",
+          "多模态大模型",
+          "具身智能",
+          "机器学习"
+        ],
+        "titles": [
+          "副教授",
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2014.9-2019.6 中国科学技术大学 | 控制科学与工程 | 博士 | 研究生(博士)毕业",
+          "2009.8-2013.6 合肥工业大学 | 自动化 | 学士 | 本科"
+        ],
+        "experience": [
+          "2026.5-至今 中国科学技术大学 | 信息学院自动化系 | 副教授",
+          "2021.12-2026.4 中国科学技术大学 | 信息学院自动化系 | 特任副研究员",
+          "2025.9-2026.8 新加坡国立大学 | 计算机学院 | 访问学者 （合作导师：颜水成）",
+          "2019.10-2021.11 中国科学技术大学 | 信息学院自动化系 | 博士后研究员 （合作导师：查正军、张勇东）",
+          "2019.7-2019.10 京东人工智能研究院 | 博士管培生（团队负责人：梅涛，刘武）",
+          "2016.10-2017.1 微软亚洲研究院 | 实习生（指导老师：梅涛）"
+        ],
+        "groups": [
+          "隶属于类脑智能技术及应用国家工程实验室",
+          "査正军教授团队",
+          "多模态具身智能实验室",
+          "中科院稳定支持基础研究领域青年团队"
+        ],
+        "ids": [
+          "github:jiaweiliu92"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖荣誉",
+          "url": "https://faculty.ustc.edu.cn/liujiawei/zh_CN/zdylm/1028042/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学服务",
+          "url": "https://faculty.ustc.edu.cn/liujiawei/zh_CN/zdylm/1028043/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "（个人最新简介见英文主页）",
+          "url": "https://jiaweiliu92.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te05110efc0f172b3"
+      ]
+    }
+  ]
+}

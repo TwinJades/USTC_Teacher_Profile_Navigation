@@ -1,0 +1,186 @@
+{
+  "id": "t5681b64a41d9c998",
+  "name": "张永兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "张永兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3674"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad884204a037be53",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "78d5580ce157d64ae904eba5d213e688d1696739d1f6da0eb4815da60e07ed1a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyongbing1/zh_CN",
+        "faculty:3674"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "张永兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3674"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c7a6b0c7dad13f4",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "ce99e1ee083ad809213d9072ce84266a0383876e858833b98116cceb5a6e80eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyongbing1/zh_CN",
+        "faculty:3674"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张永兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "ybzhang@amss.ac.cn"
+        ],
+        "offices": [
+          "新楼424"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "张永兵 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb12cb8bb1b6cc9e2",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "a5be7356e3ba919a7523204340094f4836bb10037d3584135102d907068d2fa3",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyongbing1/zh_CN"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/index.htm",
+      "id": "s85d7a65504f4127c",
+      "fetched_at": "2026-12-29T16:42:54.038Z",
+      "content_hash": "3315ab795d80ab875aa9cab4c63fd00fca5361be1890f0e3a29d0d7d3462cd91",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张永兵"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [
+          "微分几何，偏微分方程"
+        ],
+        "emails": [
+          "ybzhang@amss.ac.cn"
+        ],
+        "offices": [
+          "管理科研楼1306"
+        ],
+        "education": [
+          "2005.5-2006.4 汉诺威大学 | 基础数学 | 博士 | 研究生 导师：Knut Smoczyk",
+          "2002.10-2005.4 马克斯普朗克数学研究所（莱比锡） | 基础数学 研究生 导师：Knut Smoczyk",
+          "2000.9-2002.9 中国科学院数学与系统研究院 | 基础数学 研究生 导师：李嘉禹",
+          "1996.9-2000.6 中国科学技术大学 | 基础数学 | 学士 | 本科 班主任：陈长松；毕业论文导师：陈卿"
+        ],
+        "experience": [
+          "2017.1-2018.1 普林斯顿大学 | 数学系 | 合作导师：Alice Chang, Paul Yang",
+          "2010.11-2011.8 弗莱堡大学 | 数学系 | 合作导师：王国芳",
+          "2007.6-至今 中国科学技术大学 | 数学系",
+          "2006.5-2007.4 汉诺威大学 | 微分几何研究所 | 博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/zhym/86544/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/jxzy/86545/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/skxx/86546/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/jxcg/86547/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyongbing1/zh_CN/zsxx/86549/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5681b64a41d9c998"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "tb5dfec46255c62d0",
+  "name": "贺伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "贺伟"
+        ],
+        "units": [
+          "学报编辑部",
+          "科研部"
+        ],
+        "titles": [
+          "编辑"
+        ],
+        "ids": [
+          "faculty:9035"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hewei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1d96da4dc8534971",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "42b81431d433a12b52831ed803d58dc0e7d6874e2f09aaab342ccde091132281",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hewei1/zh_CN",
+        "faculty:9035"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hewei1/zh_CN/index.htm",
+      "id": "s6dee27ec6af6a724",
+      "fetched_at": "2026-12-29T16:29:02.520Z",
+      "content_hash": "550c3090a3f74bb995c6a818ab420dd989475b024e433f78591012935798d8c6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "贺伟"
+        ],
+        "titles": [
+          "编辑"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tb5dfec46255c62d0"
+      ]
+    }
+  ]
+}

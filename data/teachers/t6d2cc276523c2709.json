@@ -1,0 +1,90 @@
+{
+  "id": "t6d2cc276523c2709",
+  "name": "黎昌海",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "黎昌海"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:7581"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/index.htm"
+        }
+      ],
+      "id": "seaaf35edc33bc1ab",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "cfe404bc69018fcb5dfd5e924bbc28188122e558471f112612f68ae46ef6cbf8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lichanghai/zh_CN",
+        "faculty:7581"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/index.htm",
+      "id": "s2adea6d133f2f67f",
+      "fetched_at": "2026-12-29T16:29:02.555Z",
+      "content_hash": "e5a7bee32d029ef7d53a86c57420e3ea07599a0046626cc7564530d69ac17bf7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黎昌海"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/zhym/211568/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/jxzy/211569/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/skxx/211570/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/jxcg/211571/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/hjxx/211572/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lichanghai/zh_CN/zsxx/211573/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6d2cc276523c2709"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "t6d0792a9ee04ea45",
+  "name": "程文龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "程文龙",
+          "Cheng Wen-Long"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2275"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdf98367f703657a9",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "54e0aab0812ac6853d8e76936188d6d3d8d2e5865a830e66cbeb7cb60113b633",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengwenlong/zh_CN",
+        "faculty:2275"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5385&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：动力工程及工程热物理教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "程文龙",
+          "Cheng Wen-Long"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2275"
+        ],
+        "disciplines": [
+          "动力工程及工程热物理"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44f5703cc32659d2",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "ac1f9bebb6a8a6325f87f8d9e043a9b6d579220992b2fbb0c89d369d2536998a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chengwenlong/zh_CN",
+        "faculty:2275"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "程文龙"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080701 工程热物理",
+          "080702 热能工程",
+          "080705 制冷及低温工程",
+          "0858 能源动力"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0807动力工程及工程热物理｜080701 工程热物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0807动力工程及工程热物理｜080702 热能工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0807动力工程及工程热物理｜080705 制冷及低温工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0858能源动力(专业学位)｜0858 能源动力"
+        ],
+        "ids": [
+          "dslx:1372"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（程文龙）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1372"
+        }
+      ],
+      "id": "se64f359992e1d411",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "ee41b9c86b10ca6f3eb2c5565d534164f7e35243131b8b2a363223d7486242ce",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1372"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "程文龙"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "disciplines": [
+          "080700 动力工程及工程热物理",
+          "085800 能源动力"
+        ],
+        "directions": [
+          "1、高热流密度散热机理及应用研究",
+          "2、先进热控方法及热管理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080700 动力工程及工程热物理｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜085800 能源动力｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1372"
+        ]
+      },
+      "id": "s84e768b65c1a83b3",
+      "fetched_at": "2026-12-29T16:10:56.947Z",
+      "content_hash": "35789967cef70b85f1a3ca2ad4011c549818069dbf1ec3d7c130b4428aadcaec",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1372"
+      ]
+    },
+    {
+      "url": "https://tsee.ustc.edu.cn/3267/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授/研究员/特任研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程文龙"
+        ],
+        "units": [
+          "工程科学学院",
+          "热科学和能源工程系"
+        ],
+        "roles": [
+          "教授/研究员/特任研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "程文龙 个人页面",
+          "url": "https://tsee.ustc.edu.cn/2015/0715/c3267a27747/page.htm"
+        }
+      ],
+      "id": "s576f6026b5361076",
+      "fetched_at": "2026-12-29T16:45:54.140Z",
+      "content_hash": "41df56a0e43e3af50879fd24495f56bfce6fb2c5bde3cb35b5c518422dd55c1f",
+      "collector": "colleges",
+      "anchors": [
+        "tsee.ustc.edu.cn/2015/0715/c3267a27747/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/index.htm",
+      "id": "s7601e3453eb54d0b",
+      "fetched_at": "2026-12-29T16:29:01.251Z",
+      "content_hash": "b6be1bd8993dbcda3c5a8c183715a7d2021a7bd81d4afffa660a5073a89eb964",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程文龙",
+          "Cheng Wen-Long"
+        ],
+        "directions": [
+          "高热流密度散热、热控及热管理",
+          "复杂系统热分析及热物性测量",
+          "能量转化和先进动力系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "wlcheng@ustc.edu.cn"
+        ],
+        "education": [
+          "1999.9 -- 2021.9 1999.9～2002.11 中国科学技术大学热科学和能源工程系 工程热物理 博士",
+          "1993.9 -- 2021.9 1993.9～1996.7 中国科学技术大学热科学和能源工程系 工程热物理 硕士",
+          "1988.9 -- 2021.9 1988.9～1993.7 中国科学技术大学工程热物理系 工程热物理 学士"
+        ],
+        "experience": [
+          "2014.6 -- 至今 中国科学技术大学热科学和能源工程系 热科学和能源工程系 教授",
+          "2005.1 -- 2014.6 中国科学技术大学热科学和能源工程系 副教授",
+          "2000.1 -- 2004.1 中国科学技术大学热科学和能源工程系 讲师",
+          "1996.8 -- 2001.1 中国科学技术大学热科学和能源工程系 助教",
+          "2001.9 -- 2002.9 日本东京农工大学生物系统研究科 访问学者",
+          "1997.9 -- 1998.9 日本九州大学工学部 访问学者"
+        ],
+        "honors": [
+          "获安徽省科学技术二等奖等省部级奖励多项"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 同专业博导 同专业硕导 程文龙 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/chengwenlong/zh_CN/index.htm 教授 博士生导师 硕士生导师 教师英文名称：Cheng Wen-Long 电子邮箱： 联系方式：0551－63600305 wlcheng@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学 学科： 动力工程及工程热物理",
+          "欢迎您的访问"
+        ],
+        "groups": [
+          "热能利用与传热实验室"
+        ],
+        "ids": [
+          "email:wlcheng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/zdylm/994638/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/zdylm/994639/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chengwenlong/zh_CN/zdylm/994640/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6d0792a9ee04ea45",
+        "email:wlcheng@ustc.edu.cn"
+      ]
+    }
+  ]
+}

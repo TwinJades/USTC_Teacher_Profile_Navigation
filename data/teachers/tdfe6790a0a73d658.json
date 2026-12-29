@@ -1,0 +1,94 @@
+{
+  "id": "tdfe6790a0a73d658",
+  "name": "陈雪涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "陈雪涛"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5261"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7b44b20b0968a523",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "bc545504a71992ffe9f5213fe6dbbbf595ca3e74a37f8cf3d4ca9b2e93d1e108",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxuetao/zh_CN",
+        "faculty:5261"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/index.htm",
+      "id": "s389338722b6878a1",
+      "fetched_at": "2026-12-29T16:35:23.661Z",
+      "content_hash": "913a58cc9fe078235ab36f189e2cf76f1bed616641af114aa36b7aac8ae5b21b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈雪涛"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/zhym/137328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/jxzy/137329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/skxx/137330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/jxcg/137331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/hjxx/137332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenxuetao/zh_CN/zsxx/137333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdfe6790a0a73d658"
+      ]
+    }
+  ]
+}

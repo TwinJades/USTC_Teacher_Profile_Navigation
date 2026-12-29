@@ -1,0 +1,179 @@
+{
+  "id": "t624a7b67ab18be76",
+  "name": "许雷叶",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "许雷叶"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:4950"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuleiye/zh_CN/index.htm"
+        }
+      ],
+      "id": "s090dd33a081702a2",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "543e924903126fdf8c81b09e0df968d885007344cb03f9b8927fb4cbc9ab464c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuleiye/zh_CN",
+        "faculty:4950"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "许雷叶"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:6570962"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（许雷叶）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6570962"
+        }
+      ],
+      "id": "sc95bfd7d43f8142b",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "0ec9181b1bea1161439f4d03a111d9639fa002d4672e157e5a25f767704aaf29",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570962"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "许雷叶"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、拓扑动力系统和遍历理论"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6570962"
+        ]
+      },
+      "id": "s2cb1dbf2aa86f52c",
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "content_hash": "588e05cd97e49c2d048bbbc4709c9949fa809ca265050e3f8ca1e93bfb9263f5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570962"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许雷叶"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "动力系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "leoasa@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "1413"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "许雷叶 教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuleiye/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6782d210eac6fe6c",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "22a6e1ba7c64f24fe5cab786b3332743d89151a694f826926899ba0a17ee1dfa",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuleiye/zh_CN",
+        "email:leoasa@mail.ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuleiye/zh_CN/index.htm",
+      "id": "sbf77b9771f6ae313",
+      "fetched_at": "2026-12-29T16:29:02.261Z",
+      "content_hash": "a0f36d90ec9f6f88bad8145e2e8f92df9ad466442c1676805a52296ea783bb62",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许雷叶"
+        ],
+        "directions": [],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t624a7b67ab18be76"
+      ]
+    }
+  ]
+}

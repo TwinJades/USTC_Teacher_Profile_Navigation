@@ -1,0 +1,96 @@
+{
+  "id": "t789a45f3970d49eb",
+  "name": "韩聚广",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "韩聚广"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:6180"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb039989e81260d88",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "afadb6c4e8071f3f12c40614c7c326bd53026c1412c2f9b989516479026dbf05",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hanjuguang/zh_CN",
+        "faculty:6180"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/index.htm",
+      "id": "sb6576204a7ef5633",
+      "fetched_at": "2026-12-29T16:38:04.618Z",
+      "content_hash": "c8d446197ebc4eb41a5623f6ed2f0efb7c6dd6b29332d8c3b11cfd485aa7b68f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韩聚广"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/zhym/166736/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/jxzy/166737/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/skxx/166738/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/jxcg/166739/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/hjxx/166740/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hanjuguang/zh_CN/zsxx/166741/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t789a45f3970d49eb"
+      ]
+    }
+  ]
+}

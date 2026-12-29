@@ -1,0 +1,90 @@
+{
+  "id": "t9914110093d33e4e",
+  "name": "朱洪影",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "朱洪影"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:6382"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8fe306265d6bd89c",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "b5280c9f80a5f507b7e59d635e3121a0510c5753ae33598f1f6d6eca6b051887",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuhongying/zh_CN",
+        "faculty:6382"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/index.htm",
+      "id": "sce83db7316b00310",
+      "fetched_at": "2026-12-29T16:38:08.394Z",
+      "content_hash": "485ab358f682f55e7f3480639b021ed7e4f23ce52ca057e446212218aef60756",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱洪影"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/zhym/173200/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/jxzy/173201/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/skxx/173202/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/jxcg/173203/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/hjxx/173204/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuhongying/zh_CN/zsxx/173205/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9914110093d33e4e"
+      ]
+    }
+  ]
+}

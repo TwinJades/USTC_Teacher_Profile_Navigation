@@ -1,0 +1,102 @@
+{
+  "id": "ta177a3e9998b258a",
+  "name": "郑权",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "郑权"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7436"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s71a415c9d970d66f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "11430ca35ead5a2c2f1a143b567aaaa8bd122e7a50f385f3130c71fc4d4611c7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengquan/zh_CN",
+        "faculty:7436"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/index.htm",
+      "id": "s2d4c3f25aebe8e00",
+      "fetched_at": "2026-12-29T16:37:49.567Z",
+      "content_hash": "4a981489d18c702763f1778b1275bb179a26562f65ec68277c021e6c8111a7bd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑权"
+        ],
+        "directions": [
+          "Retail and Platform Operations",
+          "Behavioral Pricing,",
+          "Supply Chain Management",
+          "Sustainability and Social Responsibility",
+          "OM-Marketing/IS/Economics Interface"
+        ],
+        "education": [
+          "Xi'an Jiaotong University, Xi'an, China M.Phil., Operations Management B.Eng., Microelectronic Engineering",
+          "University of Florida, Gainesville, FL Ph.D., Operations Management, 2018"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/zhym/206928/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/jxzy/206929/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/skxx/206930/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/jxcg/206931/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/hjxx/206932/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengquan/zh_CN/zsxx/206933/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta177a3e9998b258a"
+      ]
+    }
+  ]
+}

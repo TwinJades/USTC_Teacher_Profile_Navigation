@@ -1,0 +1,78 @@
+{
+  "id": "tdfe9d4d8c35f002c",
+  "name": "阚永春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "阚永春"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5843"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kanyongchun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb1b0c64ca4f53f54",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a5c123d861a87f65d6b40e2a36e574e4c6d8c88d17d5334ce9b0a4049a2b3710",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kanyongchun/zh_CN",
+        "faculty:5843"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kanyongchun/zh_CN/index.htm",
+      "id": "sa7c5d6984a0499f5",
+      "fetched_at": "2026-12-29T16:29:02.830Z",
+      "content_hash": "62fccd0fc9ad7be8726c35ebbe28ccdf7730a0e53d2b89453aa302e099ec39bc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "阚永春"
+        ],
+        "directions": [
+          "锂离子电池安全性能防护",
+          "环保防火涂料",
+          "功能化高分子火安全材料"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2021年9月~2021年9月， 中国科学技术大学安全科学与工程专业博士(2015)",
+          "2021年9月~2021年9月， 美国阿贡国家实验室访问博士生(2012-2014)",
+          "2021年9月~2021年9月， 中国科学技术大学高分子科学与工程专业学士(2008)"
+        ],
+        "experience": [
+          "2021年9月~2021年9月， 中国科学技术大学副研究员(2018至今)",
+          "2021年9月~2021年9月， 中国科学技术大学博士后(2015-2018)"
+        ],
+        "groups": [
+          "美国阿贡国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdfe9d4d8c35f002c"
+      ]
+    }
+  ]
+}

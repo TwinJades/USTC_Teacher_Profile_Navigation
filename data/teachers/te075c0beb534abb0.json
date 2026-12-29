@@ -1,0 +1,112 @@
+{
+  "id": "te075c0beb534abb0",
+  "name": "毛甜甜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "毛甜甜"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:4650"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc76182333e78c8a8",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2f6b1d7f5522cdbe882a1eec992f0b75447fdc99e6e6935c2753259857832249",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/maotiantian/zh_CN",
+        "faculty:4650"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/index.htm",
+      "id": "sbfeb06a8341cac43",
+      "fetched_at": "2026-12-29T16:29:02.258Z",
+      "content_hash": "b3f7840092d1661ddf4921e34cbacf0d703b54c3991b2bd099958ed3ce2a2afd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "毛甜甜"
+        ],
+        "directions": [
+          "风险度量",
+          "风险管理",
+          "随机比较/随机占优和极值理论"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2012年5月于中国科技大学大学获理学博士学位后留校工作至今"
+        ],
+        "experience": [
+          "2016.02-至今 中国科学技术大学 统计与金融系 副教授",
+          "2014.04-2016.01 中国科学技术大学 统计与金融系 副研究员",
+          "2014.04-2015.04 滑铁卢大学统计与精算科学系 博士后",
+          "2012.5-2014.03 中国科学技术大学 统计与金融系 博士后",
+          "2012.11-2013.02 香港大学 统计与精算科学系 访问学者"
+        ],
+        "honors": [
+          "获得国际精算协会2020年度Bob Alting von Geusau 奖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/zhym/117776/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/jxzy/117777/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/skxx/117778/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/jxcg/117779/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/hjxx/117780/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/maotiantian/zh_CN/zsxx/117781/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te075c0beb534abb0"
+      ]
+    }
+  ]
+}

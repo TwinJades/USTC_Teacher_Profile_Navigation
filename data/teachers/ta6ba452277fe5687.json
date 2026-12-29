@@ -1,0 +1,79 @@
+{
+  "id": "ta6ba452277fe5687",
+  "name": "程广珲",
+  "sources": [
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程广珲"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "凝聚态物理"
+        ],
+        "directions": [
+          "低维物理"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "cghui@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "程广珲 个人主页",
+          "url": "https://team.ustc.edu.cn/cheng"
+        }
+      ],
+      "id": "sdaed052fee41a55c",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "2d721ad4478f2c2188f6c18e9678f5e6ed941dd4314271a1bf4c198b5b51921e",
+      "collector": "colleges",
+      "anchors": [
+        "team.ustc.edu.cn/cheng",
+        "email:cghui@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程广珲"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "cghui@ustc.edu.cn"
+        ]
+      },
+      "id": "s9849e472f906520b",
+      "fetched_at": "2026-12-29T16:45:52.985Z",
+      "content_hash": "62a748f2986b8b6f5776c335e7cae08c5745ca345fd2576717367c06fc831b3c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:程广珲:cghui@ustc.edu.cn",
+        "email:cghui@ustc.edu.cn"
+      ]
+    }
+  ]
+}

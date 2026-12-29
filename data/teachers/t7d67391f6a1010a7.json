@@ -1,0 +1,124 @@
+{
+  "id": "t7d67391f6a1010a7",
+  "name": "赵思蕊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "赵思蕊"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:26903"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaosirui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51f994bac1f80ffd",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "ec8de0e0d640806fece2c0b03c16fc9e030e3549423847bb58d2176b8d5c10ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaosirui/zh_CN",
+        "faculty:26903"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/trfyjy/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任副研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵思蕊"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "情感智能",
+          "多模态大模型",
+          "人机交互"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "siruit@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "赵思蕊 个人页面",
+          "url": "https://cs.ustc.edu.cn/2022/0707/c23240a741779/page.htm"
+        }
+      ],
+      "id": "saaf57887719c726a",
+      "fetched_at": "2026-12-29T16:45:55.715Z",
+      "content_hash": "c3d68f787109a6d3e2e6423678c3344365bc1fabfbb51d2a2cd3ae5a15283f76",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2022/0707/c23240a741779/page.htm",
+        "email:siruit@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaosirui/zh_CN/index.htm",
+      "id": "sbdfa98c410b145fd",
+      "fetched_at": "2026-12-29T16:29:01.213Z",
+      "content_hash": "aff1af8388413fdb52e4ead92f62d0241928e5ff2e17d29ccc76adb6e19f7ba5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵思蕊"
+        ],
+        "directions": [
+          "情感计算、多模态理解、人机交互"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "研究生导师"
+        ],
+        "education": [
+          "2023年6月于中国科学技术大学获得计算机科学与技术专业博士学位",
+          "随后留校做博士后"
+        ],
+        "experience": [
+          "2023年6月于中国科学技术大学获得计算机科学与技术专业博士学位，随后留校做博士后，师从陈恩红教授。"
+        ],
+        "honors": [
+          "ACF优秀青年科学家",
+          "中国科大墨子杰出青年"
+        ],
+        "groups": [
+          "认知智能全国重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7d67391f6a1010a7"
+      ]
+    }
+  ]
+}

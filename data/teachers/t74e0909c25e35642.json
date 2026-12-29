@@ -1,0 +1,115 @@
+{
+  "id": "t74e0909c25e35642",
+  "name": "古继宝",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "古继宝"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:8055"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s92bcbd856a8b1676",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "d5689957eab3d541f52c96d977c855cf7b6be0848b1b0699f60ae25e85f660c9",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gujibao/zh_CN",
+        "faculty:8055"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/index.htm",
+      "id": "sfc12794a128e8300",
+      "fetched_at": "2026-12-29T16:37:24.580Z",
+      "content_hash": "22fd1d0a745354b0dd3b014f66dfdbf211668320258a9f9cb1f82275f55c62ff",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "古继宝"
+        ],
+        "directions": [
+          "数字化与智慧企业",
+          "战略与人力资源管理",
+          "创新与创业"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1987/09-1991/06，武汉大学，思想政治教育系，本科",
+          "1991/09-1994/06，武汉大学，政治与公共管理学院，硕士",
+          "2000/09-2004/06，中国科学技术大学，管理学院，博士"
+        ],
+        "experience": [
+          "1996/06-2001/01，中国科学技术大学，管理学院，讲师",
+          "2001/02-2010/05，中国科学技术大学，管理学院，副教授",
+          "2010/06-至今，中国科学技术大学，管理学院，教授"
+        ],
+        "groups": [
+          "中国科大企业管理实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/zhym/226736/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/jxzy/226737/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/skxx/226738/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/jxcg/226739/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/hjxx/226740/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gujibao/zh_CN/zsxx/226741/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t74e0909c25e35642"
+      ]
+    }
+  ]
+}

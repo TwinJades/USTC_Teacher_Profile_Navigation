@@ -1,0 +1,80 @@
+{
+  "id": "td9818fa4cbaa7632",
+  "name": "张娇娇",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张娇娇"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081104 模式识别与智能系统"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜信息科学技术学院｜0811控制科学与工程｜081104 模式识别与智能系统"
+        ],
+        "ids": [
+          "dslx:6573586"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张娇娇）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573586"
+        }
+      ],
+      "id": "sbb008bdb4b7434ec",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "ecbba165a01c2adda1a9fa64240535e89c4b23e1aff05e5feda099eb9d55b164",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573586"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张娇娇"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081100 控制科学与工程"
+        ],
+        "directions": [
+          "1、研究方向：最优化理论与算法及其在分布式优化、安全隐私联邦学习中的应用 张娇娇以最优化算法与理论为主要研究基础，研究内容涉及分布式优化、联邦学习、安全鲁棒计算及隐私保护。成果发表于 IEEE Transactions on Signal Processing（信号处理领域顶级期刊）、IEEE Transactions on Automatic Control（自动控制领域顶级期刊）、Automatica（自动控制领域顶级期刊），以及 NeurIPS（CCF A类、机器学习领域顶级会议）、ICLR（机器学习领域顶级会议）等。其第一作者论文获得 IEEE ICASSP 2024 唯一最佳论文奖，从会议录用的约3000篇论文中获选为唯一最佳论文。具体研究包括以下三个方面。 一是复杂目标与约束下的联邦学习算法。针对含非光滑项的复合联邦学习问题，提出解耦技术，处理通信过程与邻近算子的耦合，提高异质数据条件下的算法效率。针对流形约束的非凸联邦学习问题，设计基于投影的黎曼梯度下降算法，并引入矫正项缓解节点漂移，建立相应的收敛理论。相关成果发表于 Automatica、NeurIPS及 IEEE ICASSP。二是通信高效的无中心分布式优化。针对无中心分布式交替方向乘子法，提出与惩罚参数无关的步长策略，改善求解精度与收敛速度之间的折中。结合梯度跟踪、海森跟踪及方差消减技术，研究分布式牛顿与拟牛顿方法，减少随机梯度噪声和通信限制对优化过程的影响，建立线性及超线性收敛分析。相关成果发表于 IEEE Transactions on Signal Processing 和 IEEE Transactions on Signal and Information Processing over Networks。三是隐私保护与安全鲁棒的分布式学习。针对在线联邦学习，设计基于时间相关噪声的差分隐私算法，分析隐私保障并建立动态遗憾上界；利用托普利兹结构与带状矩阵，研究降低存储开销的相关噪声机制。针对存在恶意节点的个性化联邦学习，结合随机通信策略与Huber函数正则化，兼顾拜占庭鲁棒性和通信效率。相关成果发表于 IEEE Transactions on Signal Processing 和 IEEE MLSP。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081100 控制科学与工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573586"
+        ]
+      },
+      "id": "s77c436f71e2ad764",
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "content_hash": "f5cf7eb80ec325d35619ec59b13ba27b293633020981138d0f6fd8edfd5bc58a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573586"
+      ]
+    }
+  ]
+}

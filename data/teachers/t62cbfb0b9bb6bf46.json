@@ -1,0 +1,137 @@
+{
+  "id": "t62cbfb0b9bb6bf46",
+  "name": "单革",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "单革"
+        ],
+        "units": [
+          "生命科学与医学部，中"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5141"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad229cba7c79c27f",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "ccd7b0725775a73e88c56dcafea53a8f65376685019fc6c532eec0aef1f143e3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Shange/zh_CN",
+        "faculty:5141"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "单革"
+        ],
+        "units": [
+          "生命科学与医学部，中"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5141"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/index.htm"
+        }
+      ],
+      "id": "s193512caa2d6b124",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "08c94f8c9e3b4fdb15799504d6086ebe73ff06ae69b90e7cbf45450e67136b65",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Shange/zh_CN",
+        "faculty:5141"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/index.htm",
+      "id": "s1ef8a2f9714b1dc6",
+      "fetched_at": "2026-12-29T16:28:59.572Z",
+      "content_hash": "639022f2e96ef648b0e1e9e18cb55544feba173f98e1b13001091edd7d4a2897",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "单革"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "环境对动物基因表达的调控（通过非编码RNA）",
+          "非编码RNA（如环形RNA、反义RNA在动物细胞中的调控与功能）",
+          "转录及转录后调控在模式动物（秀丽线虫及小鼠）神经发育中的功能"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "研究生导师"
+        ],
+        "education": [
+          "1999——2005 美国佐治亚州立大学 > 神经生物学 > 博士 导师：Walter W. Walthall教授",
+          "1995——1998 中国科学院上海细胞生物学研究所 > 发育生物学 > 硕士 导师：严缘昌研究员",
+          "1991——1995 兰州大学 > 细胞生物学 > 学士"
+        ],
+        "experience": [
+          "2019-至今 中国科学技术大学 > 基础医学院（生命科学与医学部） > 二级教授，讲席教授，博导"
+        ],
+        "honors": [
+          "国家杰出青年基金获得者",
+          "RNA酶的发现人之一、1989诺贝尔化学奖）进行博士后研究",
+          "入选Nature mRNA splicing 40 years on collection）",
+          "教育部“新世纪人才”（2010）",
+          "科技部“中青年科技创新领军人才”（2016）",
+          "基金委“国家杰出青年基金”（2017）"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t62cbfb0b9bb6bf46"
+      ]
+    }
+  ]
+}

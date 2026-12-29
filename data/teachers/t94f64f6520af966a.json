@@ -1,0 +1,87 @@
+{
+  "id": "t94f64f6520af966a",
+  "name": "谢超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "谢超"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "ids": [
+          "faculty:9156"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf935e06382795fef",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "f5d3a1a2b19170e4b18d0072969264a39c79cc027793a3be47cf9c660222f15d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiechao/zh_CN",
+        "faculty:9156"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/index.htm",
+      "id": "s2d6439d1d3e30c76",
+      "fetched_at": "2026-12-29T16:43:04.332Z",
+      "content_hash": "2e65bbe3464d7fad0a0654db3df2097e5b5e302ab7b244887cf2de7e7682e8a2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谢超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zhym/261968/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/jxzy/261969/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/skxx/261970/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/jxcg/261971/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/hjxx/261972/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zsxx/261973/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t94f64f6520af966a"
+      ]
+    }
+  ]
+}

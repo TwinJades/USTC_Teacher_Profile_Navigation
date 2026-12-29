@@ -1,0 +1,40 @@
+{
+  "id": "te7021201890ef02f",
+  "name": "赵琦",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵琦"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "qzhao620@ustc.edu.cn"
+        ],
+        "offices": [
+          "1215"
+        ]
+      },
+      "id": "s4f4d1dd5ed809a71",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "abc9b542747ef66044ab2eacd893cc2131eaa9f532e4823d25a55b3e7708bf8c",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:赵琦:qzhao620@ustc.edu.cn",
+        "email:qzhao620@ustc.edu.cn"
+      ]
+    }
+  ]
+}

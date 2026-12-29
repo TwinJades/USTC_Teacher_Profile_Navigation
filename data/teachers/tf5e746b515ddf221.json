@@ -1,0 +1,79 @@
+{
+  "id": "tf5e746b515ddf221",
+  "name": "黎阮黄英",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "黎阮黄英"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:6226"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liruanhuangying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8c1871a1b1c203e9",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "32cd06c5971a03b662bb256a6b80cb0e34b3d555ea49cf825495601de8a6cdfd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liruanhuangying/zh_CN",
+        "faculty:6226"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liruanhuangying/zh_CN/index.htm",
+      "id": "sf2d2527806cb3f8d",
+      "fetched_at": "2026-12-29T16:38:13.397Z",
+      "content_hash": "89040f2dc1b8d3a9730ea425d7bc17b5ec049ddcadcd50ba97196a17c5569844",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黎阮黄英"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 黎阮黄英 副研究员 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liruanhuangying/zh_CN/zdylm/998530/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liruanhuangying/zh_CN/zdylm/998531/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liruanhuangying/zh_CN/zdylm/998532/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf5e746b515ddf221"
+      ]
+    }
+  ]
+}

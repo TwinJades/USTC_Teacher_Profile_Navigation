@@ -1,0 +1,79 @@
+{
+  "id": "td7354a1d864b0adb",
+  "name": "章梅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "章梅"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:7220"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangmei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1896a85fdc05eaee",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "391395cb3e5096f2f7349839089cc3e9b80a8afd35192bc9149f8aaf280baf81",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangmei/zh_CN",
+        "faculty:7220"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangmei/zh_CN/index.htm",
+      "id": "sd003c03a428d23bc",
+      "fetched_at": "2026-12-29T16:41:45.019Z",
+      "content_hash": "f66aa46bf5ddc17189670e048275b54e6f628ad630be163323cdf70c9e117bd8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "章梅"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 章梅 ( 副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/zhangmei/zh_CN/index.htm 副研究员 电子邮箱： 学历：研究生 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmei/zh_CN/zdylm/987394/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmei/zh_CN/zdylm/987395/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangmei/zh_CN/zdylm/987396/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td7354a1d864b0adb"
+      ]
+    }
+  ]
+}

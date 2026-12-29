@@ -1,0 +1,90 @@
+{
+  "id": "t57906667729c7c01",
+  "name": "文健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "文健"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:3400"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s53bfa24c298c4f27",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "c702607bf9541a7a41484b5847d5b4abd9d636f7ea475f3277227dcff63d8343",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wenjian/zh_CN",
+        "faculty:3400"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/index.htm",
+      "id": "s908388998f632fe7",
+      "fetched_at": "2026-12-29T16:29:02.017Z",
+      "content_hash": "392e512162824e49bde88c5a1421f30b770e1fd574c0b65ebd84aac07de5d425",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "文健"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/zhym/77776/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/jxzy/77777/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/skxx/77778/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/jxcg/77779/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/hjxx/77780/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wenjian/zh_CN/zsxx/77781/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t57906667729c7c01"
+      ]
+    }
+  ]
+}

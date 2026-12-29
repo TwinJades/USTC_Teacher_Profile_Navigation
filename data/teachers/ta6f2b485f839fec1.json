@@ -1,0 +1,123 @@
+{
+  "id": "ta6f2b485f839fec1",
+  "name": "邢鸿飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "邢鸿飞"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5647"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s428d3f6f570da867",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "ab6065c6e34136619200c662e85ddedea380e86c0f87568ec5a3d9c04cfb9614",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xinghongfei/zh_CN",
+        "faculty:5647"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邢鸿飞"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "xhfei@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "邢鸿飞 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602577/page.htm"
+        }
+      ],
+      "id": "s10231e1ba10998b2",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "593dd1be108958892df9bb2ac70c9bad9ba9065d52ed1ef541b0f8bb1ddd4d01",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602577/page.htm",
+        "email:xhfei@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/index.htm",
+      "id": "s174d6637ef5fcd1f",
+      "fetched_at": "2026-12-29T16:38:14.727Z",
+      "content_hash": "c1c169ce0b30b146e7310fa87dfb90f5720da3233d885ed3ce748cbb8bec6757",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邢鸿飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/zhym/149680/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/jxzy/149681/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/skxx/149682/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/jxcg/149683/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/hjxx/149684/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xinghongfei/zh_CN/zsxx/149685/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta6f2b485f839fec1"
+      ]
+    }
+  ]
+}

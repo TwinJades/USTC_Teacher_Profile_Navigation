@@ -1,0 +1,167 @@
+{
+  "id": "t8ea726e7686098a0",
+  "name": "冯锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "冯锋",
+          "Feng Feng"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4468"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s36ab8b21c372103d",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "2fd4729fe2e8826131951a8caf3bbb8dabcb6ee146226b893e21232880da1d5d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengfeng/zh_CN",
+        "faculty:4468"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5302&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：工商管理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "冯锋",
+          "Feng Feng"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4468"
+        ],
+        "disciplines": [
+          "工商管理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc14816cad5caafe7",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "758f21eb80a54ed33e250751d964269ccbd08245c45a6f1b13bafb882432a53c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fengfeng/zh_CN",
+        "faculty:4468"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/index.htm",
+      "id": "s5e8658f318893ac7",
+      "fetched_at": "2026-12-29T16:29:00.505Z",
+      "content_hash": "cf556f609c81d57d3396ebfd3d2bea7e193a5d48b90516a7ebdb3be62f93ac85",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯锋",
+          "Feng Feng"
+        ],
+        "disciplines": [
+          "工商管理学"
+        ],
+        "directions": [
+          "科技成果转化",
+          "创新与创业",
+          "竞争政策与反垄断"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "东校区管理科研楼625室"
+        ],
+        "experience": [
+          "中国科学技术大学管理学院教授，博士生导师"
+        ],
+        "honors": [
+          "2008年获安徽省教学成果特等奖"
+        ],
+        "groups": [
+          "研究团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/zhym/111952/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/jxzy/111953/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/skxx/111954/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/jxcg/111955/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/hjxx/111956/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fengfeng/zh_CN/zsxx/111957/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8ea726e7686098a0"
+      ]
+    }
+  ]
+}

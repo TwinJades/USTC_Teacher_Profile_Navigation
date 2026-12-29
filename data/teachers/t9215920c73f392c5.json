@@ -1,0 +1,90 @@
+{
+  "id": "t9215920c73f392c5",
+  "name": "曹国花",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "曹国花"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5013"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5c3b6ba2b0120a88",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "7e6cd8e97891ff0a1ac0b73b8cbbd3f54498a6858e11b4a773990cd784c3d079",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caoguohua/zh_CN",
+        "faculty:5013"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/index.htm",
+      "id": "sfe25483b3a5db0bf",
+      "fetched_at": "2026-12-29T16:35:27.561Z",
+      "content_hash": "43dadba684ca669c16ba203287250a83ea3a1a2b6bc282dea8364b8c73c5082f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曹国花"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/zhym/129392/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/jxzy/129393/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/skxx/129394/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/jxcg/129395/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/hjxx/129396/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caoguohua/zh_CN/zsxx/129397/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9215920c73f392c5"
+      ]
+    }
+  ]
+}

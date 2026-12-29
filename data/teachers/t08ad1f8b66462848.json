@@ -1,0 +1,64 @@
+{
+  "id": "t08ad1f8b66462848",
+  "name": "陈永艳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "陈永艳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2367"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyongyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6f3a44778a01837",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "113ea9cb9f699d9577e2f772cff1cb576bc01fac5f4604b95465b7fc376d9a0d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyongyan/zh_CN",
+        "faculty:2367"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenyongyan/zh_CN/index.htm",
+      "id": "s265c0e55961cb8ea",
+      "fetched_at": "2026-12-29T16:40:00.365Z",
+      "content_hash": "33470ff68803eed37e1b8c4912fe3796ad4125e2922c59b959ae5f56d02e027e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈永艳"
+        ],
+        "directions": [
+          "As a member of the lab of Tian Zhigang",
+          "I am attempting to study the innate immunity of liver",
+          "and their roles during HBV infection and HBV-associated liver diseases",
+          "The mechanisms of HBV-induced liver immunotolerance"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t08ad1f8b66462848"
+      ]
+    }
+  ]
+}

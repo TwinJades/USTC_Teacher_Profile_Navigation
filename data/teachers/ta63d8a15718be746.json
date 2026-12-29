@@ -1,0 +1,138 @@
+{
+  "id": "ta63d8a15718be746",
+  "name": "黄玲莉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "黄玲莉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:10416"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2edededc574db31f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b9a47b2935b32622104f4085bdb6339001c6792d8cfb5badc66097f4f143b13f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huanglingli/zh_CN",
+        "faculty:10416"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5193&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：临床医学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "黄玲莉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:10416"
+        ],
+        "disciplines": [
+          "临床医学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd6d2b635b4c0f9fd",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "c69467a94493095c9f75745948b1d49f0eb71a933b1d78a9505025181e4bd5e4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huanglingli/zh_CN",
+        "faculty:10416"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/index.htm",
+      "id": "s23e82166919b8d8b",
+      "fetched_at": "2026-12-29T16:35:51.049Z",
+      "content_hash": "3ccb8639a1c9e1de1c0c3858589bb41b639d7641e80f1824dc2e34a29b4d8f1c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄玲莉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "disciplines": [
+          "临床医学"
+        ],
+        "directions": [
+          "卵子发育异常及胚胎发育阻滞等。主持国家自然科学基金2项",
+          "省级课题2项",
+          "以第一作者或通讯作者发表《Am J Hum Genet》、《Hum Reprod》、《eLife》等高水平SCI论文10余篇。"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "huangll163@163.com"
+        ],
+        "education": [
+          "2007/9——2012/6 中南大学 > 医学遗传学 > 博士 > 博士研究生毕业 生殖与干细胞研究所",
+          "2001/9——2008/6 中南大学 > 临床医学 > 学士 > 硕士研究生 湘雅医学院，临床医学七年制，本硕连读"
+        ],
+        "experience": [
+          "2009/1——2010/12 Wowen and Children's Hospital in Adelaide > SA Pathology >> 国家公派留学联合培养博士，访问学者",
+          "2023/12——至今 中国科学技术大学附属第一医院 > 生殖与遗传中心 >> 主任医师",
+          "2018/12——2023/12 中国科学技术大学附属第一医院 > 生殖与遗传分院 >> 副主任医师",
+          "2013/12——2018/12 安徽省立医院 > 生殖中心 >> 主治医师",
+          "2012/7——2013/12 安徽省立医院 > 生殖中心 >> 医师"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/zdylm/853361/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/zdylm/853362/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huanglingli/zh_CN/zdylm/853363/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta63d8a15718be746"
+      ]
+    }
+  ]
+}

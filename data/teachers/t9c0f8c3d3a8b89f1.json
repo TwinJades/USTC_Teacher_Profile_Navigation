@@ -1,0 +1,75 @@
+{
+  "id": "t9c0f8c3d3a8b89f1",
+  "name": "李晓风",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "李晓风"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21382"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixiaofeng12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd976ea14375090c7",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "808b0e41dc57921f6a935089d2f5636fd9c6ce7eca87ecd8695c9dc456bb5cd5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixiaofeng12/zh_CN",
+        "faculty:21382"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixiaofeng12/zh_CN/index.htm",
+      "id": "s779547d35371b61c",
+      "fetched_at": "2026-12-29T16:34:30.845Z",
+      "content_hash": "3014b7bfe80d67aa0b9f4105c402b470ffc1c59c2b5a0abd50d7cc706ee815fd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李晓风"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaofeng12/zh_CN/zdylm/807488/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaofeng12/zh_CN/zdylm/807489/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaofeng12/zh_CN/zdylm/807490/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9c0f8c3d3a8b89f1"
+      ]
+    }
+  ]
+}

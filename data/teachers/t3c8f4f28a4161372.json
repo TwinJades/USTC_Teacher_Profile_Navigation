@@ -1,0 +1,95 @@
+{
+  "id": "t3c8f4f28a4161372",
+  "name": "石春",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "石春"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:5607"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/index.htm"
+        }
+      ],
+      "id": "saf223b17b46c73be",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d4d7753372f571b2bac8f4e7ccb916e4d339633a957c0ea449400c2616eba942",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shichun/zh_CN",
+        "faculty:5607"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/index.htm",
+      "id": "saeabe6bba9a2bdd3",
+      "fetched_at": "2026-12-29T16:29:03.132Z",
+      "content_hash": "27a1335badccf7f4c1a82886a83a03eeb0d2d3e7df6263b813a25df4dd96889b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石春"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/zhym/148400/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/jxzy/148401/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/skxx/148402/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/jxcg/148403/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/zdylm/276293/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/hjxx/148404/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shichun/zh_CN/zsxx/148405/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3c8f4f28a4161372"
+      ]
+    }
+  ]
+}

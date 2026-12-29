@@ -1,0 +1,122 @@
+{
+  "id": "t514baccca060d5b2",
+  "name": "李敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "李敏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:3969"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s297ec5d4f40d6e3e",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "4df42fa605cf79871a43aec7ad7284fd0793ee0a9d6bd9b427351696e7c256e4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/limin12/zh_CN",
+        "faculty:3969"
+      ]
+    },
+    {
+      "url": "https://jcyx.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "基础医学院 · 基础医学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李敏"
+        ],
+        "units": [
+          "基础医学院",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李敏 个人页面",
+          "url": "https://jcyx.ustc.edu.cn/2024/0709/c24422a646998/page.htm"
+        }
+      ],
+      "id": "s40a5e9bc8aed97c7",
+      "fetched_at": "2026-12-29T16:45:57.596Z",
+      "content_hash": "6665af6f68dd9a45034d587968f6512d46328456d5b72e62d517f63ea5d508a0",
+      "collector": "colleges",
+      "anchors": [
+        "jcyx.ustc.edu.cn/2024/0709/c24422a646998/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/index.htm",
+      "id": "s9a0cf68b34733bc4",
+      "fetched_at": "2026-12-29T16:29:00.245Z",
+      "content_hash": "73a5dcd8b94e1dc8ace973f03a8f84f0b4e0eeae0be6f21bca7c441dd6cfa873",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/zhym/95984/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/jxzy/95985/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/skxx/95986/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/jxcg/95987/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/hjxx/95988/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/limin12/zh_CN/zsxx/95989/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t514baccca060d5b2"
+      ]
+    }
+  ]
+}

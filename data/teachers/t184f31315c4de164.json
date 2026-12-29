@@ -1,0 +1,88 @@
+{
+  "id": "t184f31315c4de164",
+  "name": "朱云浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "朱云浩"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "ids": [
+          "faculty:6799"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f863c7367826521",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "24efc8e580f985db7ebc7713582f7dc82cd84b3b70c977937b08326186ea3985",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuyunhao/zh_CN",
+        "faculty:6799"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/index.htm",
+      "id": "s223c69acad50b7cb",
+      "fetched_at": "2026-12-29T16:29:02.310Z",
+      "content_hash": "3f9e7bd5fcd0aff5eec2cf9cd7148535f6a631a2ef191c8cb9df6a0f75aa5149",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱云浩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/zhym/186544/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/jxzy/186545/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/skxx/186546/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/jxcg/186547/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/hjxx/186548/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuyunhao/zh_CN/zsxx/186549/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t184f31315c4de164"
+      ]
+    }
+  ]
+}

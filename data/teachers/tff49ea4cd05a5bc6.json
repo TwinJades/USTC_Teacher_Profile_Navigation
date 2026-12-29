@@ -1,0 +1,30 @@
+{
+  "id": "tff49ea4cd05a5bc6",
+  "name": "曹原",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "曹原"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sfc34c74903f7e25a",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "c5b878416beb0e0925f3b43803d2f7e25db2998109dd17869c7d74d3c99862c2",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:曹原"
+      ]
+    }
+  ]
+}

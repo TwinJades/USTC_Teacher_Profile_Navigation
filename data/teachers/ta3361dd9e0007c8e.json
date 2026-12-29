@@ -1,0 +1,83 @@
+{
+  "id": "ta3361dd9e0007c8e",
+  "name": "潘婉彬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "潘婉彬"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1061"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panwanbin/zh_CN/index.htm"
+        }
+      ],
+      "id": "se1fc7b7fe4688a26",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "ac52f15dfb4e4eda42cf247527a8cf5d88940763808547b73f0fcdf2f2aba57b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panwanbin/zh_CN",
+        "faculty:1061"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panwanbin/zh_CN/index.htm",
+      "id": "s01f29ee1616061d0",
+      "fetched_at": "2026-12-29T16:43:21.532Z",
+      "content_hash": "fd3f31cb5e0121681a51731df2f8eb611ccb3e2b16b156296ef140ccf3628b0a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘婉彬"
+        ],
+        "directions": [
+          "金融"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "金融硕士业界导师制度的实践与探索, 校级教学改革研究项目, 参与性质: 参与(排序5/7), 纵向, ¥20,000.00, 2020-2021,",
+          "url": "https://faculty.ustc.edu.cn/panwanbin/zh_CN/kyxm/2927/content/20668.htm#kyxm"
+        },
+        {
+          "kind": "teaching",
+          "title": "公司金融课程案例开发及教学, 校级教学改革研究项目, 参与性质: 主持, 纵向, ¥15,000.00, 2020-2022,",
+          "url": "https://faculty.ustc.edu.cn/panwanbin/zh_CN/kyxm/2927/content/20667.htm#kyxm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta3361dd9e0007c8e"
+      ]
+    }
+  ]
+}

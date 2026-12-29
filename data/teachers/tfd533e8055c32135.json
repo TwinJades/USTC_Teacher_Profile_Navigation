@@ -1,0 +1,58 @@
+{
+  "id": "tfd533e8055c32135",
+  "name": "聂俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "聂俊"
+        ],
+        "units": [
+          "先进技术研究院"
+        ],
+        "ids": [
+          "faculty:21669"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/niejun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5702eb10b2d55015",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "4b4fff8849c6d14bfa203d69fa5c8083a9a94d5b88cb986d193b5912a52c2575",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/niejun/zh_CN",
+        "faculty:21669"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/niejun/zh_CN/index.htm",
+      "id": "s5cdde353365d8f7b",
+      "fetched_at": "2026-12-29T16:42:21.153Z",
+      "content_hash": "dc389566fd3c82c1f9b2eef5b76d26d8941b514b8a34140680ac696f6bbfd0ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "聂俊"
+        ],
+        "units": [
+          "先进技术研究院"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfd533e8055c32135"
+      ]
+    }
+  ]
+}

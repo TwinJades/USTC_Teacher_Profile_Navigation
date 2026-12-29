@@ -1,0 +1,98 @@
+{
+  "id": "t8efb3ed281d3937a",
+  "name": "卢建新",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "卢建新"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8783"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lujianxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s98de01b60aac769c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "1a73d5106e700efabbd05c3e309ffdd6da5fa6aba39a95eedb16ee93687394f7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lujianxin/zh_CN",
+        "faculty:8783"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "卢建新"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "s4d1534b849fca828",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "e29681c217cc0563e33536e920496a86ca3a4dabdb92f87c626692672355cd3c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:卢建新"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lujianxin/zh_CN/index.htm",
+      "id": "sa88cf41f2669b186",
+      "fetched_at": "2026-12-29T16:29:02.241Z",
+      "content_hash": "e227bff50dddf66dc889a01c7a184df33319ee5179bef6c57535af474b3c9bc7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卢建新"
+        ],
+        "directions": [
+          "量子引力",
+          "超弦/M-理论及相关应用"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "honors": [
+          "2004年教育部人才计划特聘教授",
+          "2005年基金委国家杰出青年基金资助者",
+          "2025年中国物理学会周培源物理奖获得者",
+          "Senior Research Fellow"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t8efb3ed281d3937a"
+      ]
+    }
+  ]
+}

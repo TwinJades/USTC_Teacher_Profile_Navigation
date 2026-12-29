@@ -1,0 +1,90 @@
+{
+  "id": "t1f6811d332ad19f4",
+  "name": "李洋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "李洋",
+          "Li Yang"
+        ],
+        "units": [
+          "环境学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:27710"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyangly/zh_CN/index.htm"
+        }
+      ],
+      "id": "s48955230796c850a",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "909c69261c3836465ebded913c55739a252f18d27941471fff09fb966e0506c4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyangly/zh_CN",
+        "faculty:27710"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyangly/zh_CN/index.htm",
+      "id": "sd43aa42ec9c3f417",
+      "fetched_at": "2026-12-29T16:29:01.178Z",
+      "content_hash": "9281f09a595c4f8d09b29b385543f1d007e619fe3270252cb02a956843780457",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李洋"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [],
+        "education": [
+          "中国科学技术大学 硕博连读 博士学位",
+          "东南大学 本科 学士学位"
+        ],
+        "experience": [
+          "中国科学技术大学 环境学院 博士后研究员"
+        ],
+        "honors": [
+          "获2025年墨子杰出青年特资津贴一等资助、第3批中国博士后科学基金会与安徽省联合资助（特别资助）、国家资助博士后研究人员计划C档资助等资助",
+          "2025年“华骐-蓝必盛杯”安徽省大学生生态环境创新创业大赛特等奖、优秀指导教师"
+        ],
+        "recruitment": [
+          "李洋，中国科学技术大学环境科学与工程系/先进环境装备与污染防治技术全国重点实验室，博士后研究员，合作导师俞汉青院士。"
+        ],
+        "groups": [
+          "先进环境装备与污染防治技术全国重点实验室"
+        ],
+        "ids": [
+          "orcid:0000-0002-3900-3597"
+        ]
+      },
+      "links": [
+        {
+          "kind": "academic",
+          "title": "李洋",
+          "url": "https://orcid.org/0000-0002-3900-3597"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1f6811d332ad19f4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "t975f18306f9ff2b0",
+  "name": "康宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "康宇"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9372"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kangyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4a4c8eb6388c649d",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "09ec43344e8f01ed313d36c40d370ace918cde1015a3d39ba7c5f80b4f56e8e1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kangyu/zh_CN",
+        "faculty:9372"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "康宇"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081101 控制理论与控制工程",
+          "085406 控制工程",
+          "085410 人工智能"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0811控制科学与工程｜081101 控制理论与控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0854电子信息(专业学位)｜085406 控制工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜先进技术研究院｜0854电子信息(专业学位)｜085410 人工智能"
+        ],
+        "ids": [
+          "dslx:1500"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（康宇）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1500"
+        }
+      ],
+      "id": "s244684e21b52b4bb",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "9207a232d44443795cf508c95611c6969bc2ea563b9cf043f4259de6fe816247",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1500"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "康宇"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "先进技术研究院"
+        ],
+        "disciplines": [
+          "081100 控制科学与工程",
+          "085400 电子信息"
+        ],
+        "directions": [
+          "1、人工智能、网络化控制系统",
+          "2、机器学习与数据挖掘"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081100 控制科学与工程｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜085400 电子信息｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜218 先进技术研究院｜085400 电子信息｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1500"
+        ]
+      },
+      "id": "sef3c74cb1bf6e6e1",
+      "fetched_at": "2026-12-29T16:10:56.956Z",
+      "content_hash": "7dddf1517cee173643b9fb2d4fb8ad0fb21d4fe513254f7c84e0659a724dfa32",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1500"
+      ]
+    },
+    {
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 师资力量",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "康宇"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "自动化系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "康宇 个人页面",
+          "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484889/page.htm"
+        }
+      ],
+      "id": "s09cf6107d29fb61f",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "d0c7315473560fc1f3b9072ea02117406b1980402a78c2b4b8974bbdf99a97d4",
+      "collector": "colleges",
+      "anchors": [
+        "auto.ustc.edu.cn/2021/0510/c25976a484889/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kangyu/zh_CN/index.htm",
+      "id": "sf99a78ccbad2a498",
+      "fetched_at": "2026-12-29T16:29:01.987Z",
+      "content_hash": "027b2f57cc46a14fac01777586a0a35ec3e493c07ea5731988638f11f4e31f7c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "康宇"
+        ],
+        "directions": [
+          "系统建模与控制",
+          "城市大气污染源监测技术",
+          "网络化控制",
+          "人工智能"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "honors": [
+          "入选国家高层次人才计划",
+          "国家杰出青年科学基金获得者",
+          "获得了安徽省教学成果特等奖、中国专利优秀奖、中国科协求是杰出青年成果转化奖、安徽省技术发明一等奖、中国自动化学会科学技术进步一等奖和环境部科学技术一等奖等多个省部级成果奖励"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 康宇 教授 电子邮箱： 职务：信息与智能学部副部长 联系方式：0551-63603510 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/kangyu/zh_CN/zdylm/1022847/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/kangyu/zh_CN/zdylm/1022846/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/kangyu/zh_CN/zdylm/1022848/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t975f18306f9ff2b0"
+      ]
+    }
+  ]
+}

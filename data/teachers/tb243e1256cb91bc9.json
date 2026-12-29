@@ -1,0 +1,90 @@
+{
+  "id": "tb243e1256cb91bc9",
+  "name": "谢治",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "谢治"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "助理研究员"
+        ],
+        "ids": [
+          "faculty:1209"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa4c0ababa77f42aa",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "8753f5530634d01ebfcd9abf8cb0da032b99f68eb714164d04bbd070479a6a2a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiezhi/zh_CN",
+        "faculty:1209"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/index.htm",
+      "id": "s63acaa97ff120408",
+      "fetched_at": "2026-12-29T16:40:14.084Z",
+      "content_hash": "990b67a6663729617bcd3840c9584014e56c20ac9e077581d97c6f22f77aeed9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谢治"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/zhym/7664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/jxzy/7665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/skxx/7666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/jxcg/7667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/hjxx/7668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xiezhi/zh_CN/zsxx/7669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb243e1256cb91bc9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "t543056ff54229eae",
+  "name": "李峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "李峰"
+        ],
+        "units": [
+          "校领导"
+        ],
+        "ids": [
+          "faculty:1803"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4060e8ce4a1e1501",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "aef3ec77d8e2786b5cd01d412c794ad19e12a044089a813297fa7b7073681f7f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifeng/zh_CN",
+        "faculty:1803"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifeng/zh_CN/index.htm",
+      "id": "s06b8d62a19f8021c",
+      "fetched_at": "2026-12-29T16:40:28.959Z",
+      "content_hash": "10c32e60a098a154d866fa4e889fae5781e1abdb26211562c3f22077d502ee90",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李峰"
+        ],
+        "directions": [
+          "2011年起，主要从事图像和视频处理，视频缓存处理方面研究",
+          "2007年起，主要进行智能视频监控，图像视频中的目标检测等方面研究",
+          "2000年起，在中国科学技术大学自动化系，从事模式识别和医学图像处理相关研究"
+        ],
+        "education": [
+          "1995年-2000年，中国科学技术大学，自动化系，本科生/学士",
+          "2002年-2006年，中国科学技术大学，自动化系，模式识别与智能系统专业研究生/硕士，导师：周荷琴教授，主要进行医学图像处理方面研究",
+          "2007年-2011年，中国科学技术大学，自动化系，模式识别与智能系统专业研究生/博士，导师：周荷琴教授，主要进行视频中的目标检测研究。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t543056ff54229eae"
+      ]
+    }
+  ]
+}

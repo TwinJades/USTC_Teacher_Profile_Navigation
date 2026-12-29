@@ -1,0 +1,90 @@
+{
+  "id": "ted700d5e676213af",
+  "name": "李凤磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "李凤磊"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:6055"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sacef2dfa4b1a0b38",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e2338facd59dafb85e12137d48e6327e98cc5e923ca758ec77cf93f3bfc856e8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifenglei/zh_CN",
+        "faculty:6055"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/index.htm",
+      "id": "sd537d7aa8898d0c1",
+      "fetched_at": "2026-12-29T16:29:02.930Z",
+      "content_hash": "ac9774a8b949659ebbb0e21b42f76e4e8f99b3fc080e27838f149e85c0bbcae5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李凤磊"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/zhym/162736/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/jxzy/162737/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/skxx/162738/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/jxcg/162739/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/hjxx/162740/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lifenglei/zh_CN/zsxx/162741/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ted700d5e676213af"
+      ]
+    }
+  ]
+}

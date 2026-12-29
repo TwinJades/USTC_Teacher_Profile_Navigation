@@ -1,0 +1,50 @@
+{
+  "id": "t368028baff3f2cef",
+  "name": "常进",
+  "sources": [
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "常进"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "教授、研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "常进 个人页面",
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "常进 个人页面",
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "常进 个人页面",
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm"
+        }
+      ],
+      "id": "s15665660afed4091",
+      "fetched_at": "2026-12-29T16:45:53.069Z",
+      "content_hash": "63fd2d464a8aca962496b665a9f894f263a1a404fc4046b38372d61e381e23e2",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+        "astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+        "astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm"
+      ]
+    }
+  ]
+}

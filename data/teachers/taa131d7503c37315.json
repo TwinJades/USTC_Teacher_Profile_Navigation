@@ -1,0 +1,59 @@
+{
+  "id": "taa131d7503c37315",
+  "name": "何德勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "何德勇"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:8853"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hedeyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0e2b032f7cbd01eb",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "c5dc34dea0c4468475d87bf0b77027df714baf870ca9b76ab736e2aa133513a0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hedeyong/zh_CN",
+        "faculty:8853"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hedeyong/zh_CN/index.htm",
+      "id": "s296e91be6153f4a0",
+      "fetched_at": "2026-12-29T16:36:47.276Z",
+      "content_hash": "faa6fc8793b19093a11a449877c45440fff60956d8e29c7dc512fc18357e2f23",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何德勇"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "taa131d7503c37315"
+      ]
+    }
+  ]
+}

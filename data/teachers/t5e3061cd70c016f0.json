@@ -1,0 +1,230 @@
+{
+  "id": "t5e3061cd70c016f0",
+  "name": "张海江",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "张海江"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5767"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghaijiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "se3b8e5ae2e907e25",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "2c57e3f85b0a43fdfee70c7a1b444ffd8b85d44a3d8a0e3ba59eb9eebb09b74f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghaijiang/zh_CN",
+        "faculty:5767"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "张海江"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070801 固体地球物理学",
+          "0857 资源与环境"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0708地球物理学｜070801 固体地球物理学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0857资源与环境(专业学位)｜0857 资源与环境"
+        ],
+        "ids": [
+          "dslx:3722"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（张海江）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3722"
+        }
+      ],
+      "id": "s47af8689093cfc50",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "2eeb3308f62bda1381bfbcabdb250deedb9a316974583db3f57265a454fd784e",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3722"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "张海江"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070800 地球物理学",
+          "085700 资源与环境"
+        ],
+        "directions": [
+          "1、地震成像新算法的研发及在不同尺度地球内部结构成像的应用",
+          "2、不同类型矿产资源开采微地震和诱发地震监测研究"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070800 地球物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜085700 资源与环境｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:3722"
+        ]
+      },
+      "id": "seda50aa8502a8097",
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "content_hash": "1390ccd301e8df9b7d5ccb9736a931287eafccee676a04228449143f6ad0dc60",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3722"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghaijiang/zh_CN/index.htm",
+      "id": "sf8ca914f68666180",
+      "fetched_at": "2026-12-29T16:38:22.178Z",
+      "content_hash": "e745024529526b86e50ecae7529c9809e5b9e55eea3a5d705d4712f8cb2922af",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张海江"
+        ],
+        "directions": [
+          "发展新的地震定位和地震成像算法",
+          "发展联合地球物理成像新算法（包括电磁、地震和重力）",
+          "研究断层、火山、俯冲带以及地震活动区域速度结构",
+          "研究油气开发过程诱发的微地震",
+          "地球物理成像方法在地热资源勘探与开发中的应用 论文成果更多",
+          "Zhang, H., and C. H. Thurber",
+          "California",
+          "Bull. Seism. Soc. Am",
+          "-1889..",
+          "Zhang, H., C. H. Thurber, C. A. Rowe",
+          "Automatic first-arrival detection and picking with multiscale wavelet analysis",
+          "Bull. Seism. Soc. Am.",
+          "-1912..",
+          "Thurber, C., and H. Zhang",
+          "Geophys. Res. Lett.",
+          "L15613",
+          "Thurber",
+          "C.",
+          "S. Roecker",
+          "H. Zhang",
+          "S. Baher",
+          "and W. Ellsworth",
+          "Du",
+          "W.",
+          "C. H. Thurber",
+          "M. Reyners",
+          "D. Eberhart-Phillips",
+          "and H. Zhang",
+          "Geophys. J. Int.",
+          "-1102..",
+          "Zhang",
+          "H.",
+          "D. Shelly",
+          "S. Ide",
+          "G. C. Beroza",
+          "A. Hasegawa",
+          "High-resolution subducting-slab structure beneath northern Honshu",
+          "Japan",
+          "revealed by double-difference tomography",
+          "Okada, T, et al.",
+          "Earth",
+          "Planets",
+          "and Space",
+          "-440..",
+          "Zhang, H., and C. Thurber",
+          "J. Geophys. Res.",
+          "B04303",
+          "林叶 ,张海江,基于天然地震波形的活跃断层结构成像方法,201910891700.7,2019-12-13,",
+          "郭浩 ,张海江,一种双对双差地震定位方法及装置,201611192581.9,2017-05-31,",
+          "向世明",
+          "张海江",
+          "一种边缘引导和结构约束的全波形反演快速方法",
+          "-10-21",
+          "-05-31.",
+          "张捷",
+          "陈恩红",
+          "郑毅",
+          "况文欢",
+          "地震事件参数估计获取方法和系统",
+          "地震事件搜索引擎",
+          "-10-23",
+          "-12-14. 科研项目更多",
+          "马鞍山姑山铁矿采空区勘察,进行,",
+          "庄子河煤矿背景噪声数据处理与成像研究,进行,",
+          "煤层气水力压裂地面微地震监测数据处理与成像研究,进行,",
+          "煤层气地面密集台阵监测被动源数据处理与成像,进行,",
+          "东兴盐矿开采安全性微地震监测技术研究,进行,",
+          "江西省崇义县暖水地热水可行性勘查项目钻孔干涉成像,进行,",
+          "中国东南部地区地震层析成像合作研究,进行,",
+          "安徽省干热岩地热资源调查合肥东南部地区背景噪声层析成像法勘查,进行,",
+          "中国大洋航次天然地震数据处理,进行,",
+          "华北地区3D速度、密度结构反演,进行,"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "2003年12月获得美国University of Wisconsin-Madison (UW-Madison)地震学和地球物理学博士学位"
+        ],
+        "honors": [
+          "科技部中青年科技领军人才"
+        ],
+        "groups": [
+          "以及地球资源实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://earthquake.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5e3061cd70c016f0"
+      ]
+    }
+  ]
+}

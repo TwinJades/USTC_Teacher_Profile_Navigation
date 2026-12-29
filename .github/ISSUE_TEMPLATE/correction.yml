@@ -1,0 +1,71 @@
+name: 数据纠错
+description: 反馈教师档案中的事实、归属或链接错误，并附公开可核验的来源。
+title: '[纠错] '
+labels:
+  - correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本站只收录公开事实与链接，不收录照片、账号凭据或受限资料；更正前请先核对页面上的原始来源。
+        反馈仅用于定位采集问题。档案以程序从公开来源重新获取的内容为准。
+  - type: input
+    id: teacher
+    attributes:
+      label: 涉及的教师或页面
+      description: 填写教师姓名，以及详情页或栏目链接（如有）。重名时请尽量附上详情页 teacher/<id>/ 链接。
+      placeholder: 例如 张三 · https://.../teacher/t0000000000000001/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 姓名或身份归属
+        - 单位 / 学院
+        - 职称 / 角色
+        - 学科 / 研究方向
+        - 联系方式 / 个人主页
+        - 招生 / 进组信息
+        - 课程 / 教学平台
+        - 来源链接失效或异常
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前内容
+      description: 指出页面上哪里不对，可附具体字段、文字或截图说明（截图请打码个人信息）。
+      placeholder: 当前档案中……
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 正确内容
+      description: 说明应该改成什么；如果无法确认，也请写明哪些部分有疑问。
+      placeholder: 应为……
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 公开来源链接
+      description: 优先官方页面、院系官网或本人公开主页；请勿填写需要登录的页面、临时签名链接或非公开资料。
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 补充依据（可选）
+      description: 可补充原文摘录、页面标题或核验方式，便于对照来源确认。
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我确认以上信息来自公开渠道，不含照片、账号凭据或受限资料。
+          required: true

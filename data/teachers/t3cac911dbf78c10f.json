@@ -1,0 +1,85 @@
+{
+  "id": "t3cac911dbf78c10f",
+  "name": "宾建辉",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "宾建辉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070207 光学",
+          "080300 光学工程"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜物理学院｜0702物理学｜070207 光学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜物理学院｜0803光学工程｜080300 光学工程"
+        ],
+        "ids": [
+          "dslx:101285"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（宾建辉）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=101285"
+        }
+      ],
+      "id": "s1ecfe205b9f6b4b6",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "890014f613aac02737d0616ded314be093a6a789d17e16799b4b9a617d3423ae",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101285"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "宾建辉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "080300 光学工程"
+        ],
+        "directions": [
+          "1、激光驱动离子加速及应用",
+          "2、激光等离子体物理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜080300 光学工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:101285"
+        ]
+      },
+      "id": "s87fb6444c6f83047",
+      "fetched_at": "2026-12-29T16:10:56.943Z",
+      "content_hash": "74e302b21a82fe8813c0084c0db5057af44540337e43c637cbc2ab46edb29902",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101285"
+      ]
+    }
+  ]
+}

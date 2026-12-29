@@ -1,0 +1,95 @@
+{
+  "id": "t0ba6ed1e582fcd7e",
+  "name": "江维",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "江维"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8106"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "se59f395086348f5d",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "c260041857b4b7ee1acbec8bc857b678795f4a7e702c619cc5d79a8e48a145cf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangwei/zh_CN",
+        "faculty:8106"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/index.htm",
+      "id": "sfcf9705fd30f49cb",
+      "fetched_at": "2026-12-29T16:37:05.569Z",
+      "content_hash": "ade4bc51bfb77042ab7612d5bdd19be88d6879b37a5987efad73729f5703cf80",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "江维"
+        ],
+        "directions": [
+          "模式识别受体活化和调控机制研究",
+          "模式识别受体调节肠道粘膜稳态的机制研究",
+          "肠道上皮内淋巴细胞功能及发育分化研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/zhym/228368/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/jxzy/228369/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/skxx/228370/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/jxcg/228371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/hjxx/228372/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwei/zh_CN/zsxx/228373/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0ba6ed1e582fcd7e"
+      ]
+    }
+  ]
+}

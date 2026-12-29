@@ -1,0 +1,94 @@
+{
+  "id": "tcc5488f983999569",
+  "name": "周永刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "周永刚"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7343"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/index.htm"
+        }
+      ],
+      "id": "scffdc88f22d71c65",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "f29f9ca1ac785cade358e789bec43ed68e97cb212abbe9a1bf1084c096173ea6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouyonggang/zh_CN",
+        "faculty:7343"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/index.htm",
+      "id": "sb58c47491523ea4b",
+      "fetched_at": "2026-12-29T16:29:02.508Z",
+      "content_hash": "706db38343bdb4ababc6d764958b72da29a2e6c0a1d9d8e295a0f521a5314674",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周永刚"
+        ],
+        "directions": [
+          "NK细胞转录调控机制研究",
+          "NK细胞在妊娠相关疾病中的作用及机制研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/zhym/203952/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/jxzy/203953/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/skxx/203954/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/jxcg/203955/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/hjxx/203956/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouyonggang/zh_CN/zsxx/203957/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcc5488f983999569"
+      ]
+    }
+  ]
+}

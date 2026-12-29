@@ -1,0 +1,58 @@
+{
+  "id": "te4696ac58b0a5a3b",
+  "name": "逯鹤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "逯鹤"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9131"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/LuHe/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfe063241f338a3c0",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "fd17cbc1907766c287040dafaf127533e9327c816afe79af6652e0d217a83b6d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/LuHe/zh_CN",
+        "faculty:9131"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/LuHe/zh_CN/index.htm",
+      "id": "sd85cef2323ae6547",
+      "fetched_at": "2026-12-29T16:41:35.474Z",
+      "content_hash": "01a41405b4c248c5e7372e7cf874fff79aac2c15a5af5f6242df5f652d4dcbbf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "逯鹤"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "te4696ac58b0a5a3b"
+      ]
+    }
+  ]
+}

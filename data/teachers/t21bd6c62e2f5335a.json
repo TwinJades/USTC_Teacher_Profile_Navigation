@@ -1,0 +1,77 @@
+{
+  "id": "t21bd6c62e2f5335a",
+  "name": "张会敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张会敏"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3932"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghuimin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s61528a0fdfc26c74",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "4542f2f1168399e058859634841f725be84664bfe874c7d99f37180b86cfd540",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghuimin/zh_CN",
+        "faculty:3932"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghuimin/zh_CN/index.htm",
+      "id": "safc609f13cdd36c8",
+      "fetched_at": "2026-12-29T16:41:12.270Z",
+      "content_hash": "c133120f420d2a3e4581116816546419915bd4081fe4fd93479ff5aaa0b4d7ce",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张会敏"
+        ],
+        "directions": [
+          "固有样淋巴细胞免疫代谢调控的机制及其与疾病的关系研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2017年7月博士毕业于中国科学技术大学",
+          "在中国科学技术大学生医部先后任博士后研究员和特任副研究员"
+        ],
+        "experience": [
+          "2017年7月至2024年3月，在中国科学技术大学生医部先后任博士后研究员和特任副研究员。"
+        ],
+        "honors": [
+          "获得校“墨子杰出青年特资津贴”一等资助"
+        ],
+        "recruitment": [
+          "2017年7月至2024年3月，在中国科学技术大学生医部先后任博士后研究员和特任副研究员。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t21bd6c62e2f5335a"
+      ]
+    }
+  ]
+}

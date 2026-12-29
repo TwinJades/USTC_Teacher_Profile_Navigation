@@ -1,0 +1,65 @@
+{
+  "id": "t7dab9201f1a7d8e8",
+  "name": "唐建",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "唐建"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4442"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangjian/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2de47ec8819204e1",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "12e21c9abf02589933a6fbf1d664d5fb6c9d1e8f35d8b4d4fd8302fc60eb66fe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangjian/zh_CN",
+        "faculty:4442"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangjian/zh_CN/index.htm",
+      "id": "s0d4274ff031be968",
+      "fetched_at": "2026-12-29T16:29:01.146Z",
+      "content_hash": "9f3ddc9e43309c54a88db91e92a66d382dad3046c5aa31a51bf01b9a2613bf34",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐建"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7dab9201f1a7d8e8"
+      ]
+    }
+  ]
+}

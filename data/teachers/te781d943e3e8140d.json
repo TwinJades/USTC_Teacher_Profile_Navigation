@@ -1,0 +1,126 @@
+{
+  "id": "te781d943e3e8140d",
+  "name": "孙洪庆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "孙洪庆"
+        ],
+        "units": [
+          "科技史与科技考古系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7752"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunhongqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6210efde4e488027",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "773389639564aeb57f14bbdf38440deb2e521aced946cdb14880dc0eed434a1b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunhongqing/zh_CN",
+        "faculty:7752"
+      ]
+    },
+    {
+      "url": "https://hsta.ustc.edu.cn/2770/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教授/研究员",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙洪庆"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技史与科技考古系"
+        ],
+        "roles": [
+          "讲师/博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "孙洪庆 个人页面",
+          "url": "https://hsta.ustc.edu.cn/2022/0427/c18412a552848/page.htm"
+        }
+      ],
+      "id": "s467c245f4938bf74",
+      "fetched_at": "2026-12-29T16:45:57.080Z",
+      "content_hash": "1bca977d7f4419d90d44639e3693d51981da463424f157e41b184f2c54d4157f",
+      "collector": "colleges",
+      "anchors": [
+        "hsta.ustc.edu.cn/2022/0427/c18412a552848/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunhongqing/zh_CN/index.htm",
+      "id": "s916ad6b5c19e7929",
+      "fetched_at": "2026-12-29T16:29:01.388Z",
+      "content_hash": "406711eae254378d626d4611babf607a30a7b58266517b7e8f1d9a4b5fabd3d6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙洪庆"
+        ],
+        "directions": [
+          "近现代科学史、技术史"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "education": [
+          "2004.09-2010.07，中国科学技术大学科技史与科技考古系，理学博士"
+        ],
+        "experience": [
+          "2011.05-现在，中国科学技术大学科技史与科技考古系，讲师",
+          "2016.11-2019.07，中国科学技术大学校工会，副主席",
+          "2019.07-现在，中国科学技术大学机关党委，副书记"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 孙洪庆 讲师 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "birth_year": 1977
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sunhongqing/zh_CN/zdylm/1036798/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunhongqing/zh_CN/zdylm/1036799/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunhongqing/zh_CN/zdylm/1036800/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te781d943e3e8140d"
+      ]
+    }
+  ]
+}

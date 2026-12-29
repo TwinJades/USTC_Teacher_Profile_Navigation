@@ -1,0 +1,75 @@
+{
+  "id": "t43bf07806393321a",
+  "name": "黄晨光",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "黄晨光"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21302"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangchenguang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8c7b39a76d3f22cf",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "284ed8643192ad413631781030f060b45ed2a7fcc40ad049c59e05f7aff59475",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangchenguang/zh_CN",
+        "faculty:21302"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangchenguang/zh_CN/index.htm",
+      "id": "s54a99c49d9d6e380",
+      "fetched_at": "2026-12-29T16:34:27.742Z",
+      "content_hash": "1c90b8d69bacb2cfdc48e5239f79995dab20b100c3ef0fde2ec24a76c21b4951",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄晨光"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 黄晨光 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenguang/zh_CN/zdylm/806238/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenguang/zh_CN/zdylm/806239/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangchenguang/zh_CN/zdylm/806240/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t43bf07806393321a"
+      ]
+    }
+  ]
+}

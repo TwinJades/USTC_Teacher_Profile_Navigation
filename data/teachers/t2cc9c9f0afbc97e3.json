@@ -1,0 +1,45 @@
+{
+  "id": "t2cc9c9f0afbc97e3",
+  "name": "刘云新",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/kzjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 兼职教授/博导",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘云新"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "移动和边缘计算"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ],
+        "roles": [
+          "兼职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘云新 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0121/c20191a469098/page.htm"
+        }
+      ],
+      "id": "s3f7048d2206bcc80",
+      "fetched_at": "2026-12-29T16:45:55.886Z",
+      "content_hash": "433893e39aa6e5e7f06ad50e2b02eb8cf9e910d17fffdd872409ad439f5dad9c",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0121/c20191a469098/page.htm"
+      ]
+    }
+  ]
+}

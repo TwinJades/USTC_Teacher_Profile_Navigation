@@ -1,0 +1,94 @@
+{
+  "id": "t562cd0cd991daa81",
+  "name": "胡亚森",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "胡亚森"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24556"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huyasen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ecc1f118a188655",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "7d3140079d017595595899501eab23e0f469a22507e05e5ef6e30299ad00087b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huyasen/zh_CN",
+        "faculty:24556"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huyasen/zh_CN/index.htm",
+      "id": "s0ddae689b7d60980",
+      "fetched_at": "2026-12-29T16:29:01.583Z",
+      "content_hash": "14ed26eb0a730e49cd3028d56b29f41997663fd3254e07db395a11ed25049e06",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡亚森"
+        ],
+        "education": [
+          "2018.9 -- 2023.6 中国科学技术大学 流体力学 博士研究生毕业 博士",
+          "2014.9 -- 2018.6 哈尔滨工程大学 飞行器设计与工程 本科 学士"
+        ],
+        "honors": [
+          "博士在读期间获得研究生国家奖学金、中国科学技术大学优秀毕业生等荣誉和奖励"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 胡亚森 特任副研究员 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.."
+        ],
+        "ids": [
+          "github:ysn-hu"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/huyasen/zh_CN/zdylm/995528/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huyasen/zh_CN/zdylm/995529/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huyasen/zh_CN/zdylm/995530/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://ysn-hu.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t562cd0cd991daa81"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "tbda9a8c2222af448",
+  "name": "徐灿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "徐灿"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "ids": [
+          "faculty:29630"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/XuCan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3a5c53dda8ccf0fc",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "3239ceb21eab9746d5e94dcb7a5c6e6809cfc7dad8b149821f22395eac436ac7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/XuCan/zh_CN",
+        "faculty:29630"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "徐灿"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义中国化"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "徐灿 个人页面",
+          "url": "http://marx.ustc.edu.cn/2026/0907/c30298a752342/page.htm"
+        }
+      ],
+      "id": "s677373a74f33b322",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "7860ea4cac1d30feb986b4d4b70ca277082402b0384a0fd4b34df5687ac66585",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2026/0907/c30298a752342/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/XuCan/zh_CN/index.htm",
+      "id": "sb9337a006ee20927",
+      "fetched_at": "2026-12-29T16:28:59.860Z",
+      "content_hash": "3951e42b06d6a4c295d84d04ff99631d9ab43764ac8d00b0914e36c4b7021d90",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐灿"
+        ],
+        "directions": [
+          "马克思主义中国化",
+          "生态文明建设与环境治理",
+          "科学技术与社会"
+        ],
+        "emails": [
+          "canxu@ustc.edu.cn"
+        ],
+        "offices": [
+          "马克思主义学院208室"
+        ],
+        "ids": [
+          "email:canxu@ustc.edu.cn"
+        ],
+        "birth_year": 1999
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbda9a8c2222af448",
+        "email:canxu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

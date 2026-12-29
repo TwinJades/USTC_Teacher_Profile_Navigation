@@ -1,0 +1,123 @@
+{
+  "id": "t3dc0179c4fe0c83e",
+  "name": "李芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "李芳"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8707"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb930d9096ddb7501",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "203145e6c9ac721e02788f8967f53b7805fb4725932939069792ca061e7e6cb6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lifang1/zh_CN",
+        "faculty:8707"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李芳"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李芳 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/1126/c4588a42263/page.htm"
+        }
+      ],
+      "id": "s08ac8b65970c2ec4",
+      "fetched_at": "2026-12-29T16:45:55.267Z",
+      "content_hash": "9b4e5fb2a28faabf71a2992ba21b52376e7c48a33e4d57acd5e3f8b57bf98fb6",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/1126/c4588a42263/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/index.htm",
+      "id": "s235db86d9bf37286",
+      "fetched_at": "2026-12-29T16:36:41.394Z",
+      "content_hash": "82df059ae266c3324a72e1745a8c7b969f797a9a4ce7dfa87faa0b9d7597a7c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李芳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/zhym/247600/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/jxzy/247601/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/skxx/247602/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/jxcg/247603/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/hjxx/247604/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lifang1/zh_CN/zsxx/247605/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3dc0179c4fe0c83e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "t4d4acead3d9cfcd6",
+  "name": "张天舒",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张天舒"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21289"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangtianshu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0661aec986cf4be2",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "cc3b144e2e77ea006c30e6891409943558b5c01edfc4ab9d5cc70dc376b7f687",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangtianshu/zh_CN",
+        "faculty:21289"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangtianshu/zh_CN/index.htm",
+      "id": "s008a1f8347b61eaa",
+      "fetched_at": "2026-12-29T16:29:03.216Z",
+      "content_hash": "aa06dc7b4d3e905595c40fe6c7ab6b8e55007dc4637c41a07b041b39e4c720c3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张天舒"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangtianshu/zh_CN/zdylm/807428/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangtianshu/zh_CN/zdylm/807429/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangtianshu/zh_CN/zdylm/807430/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4d4acead3d9cfcd6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "t5f9e5ef4ea24af10",
+  "name": "韩江萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "韩江萍",
+          "Jiangping Han"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:20255"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jphan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5bfdaf3dd9d7fc86",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "ef7abef36f46636dbe03710e5103eb3eb9a992c38261f4fa411c750a3b2f45b4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jphan/zh_CN",
+        "faculty:20255"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "韩江萍"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "韩江萍 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2022/0331/c25039a550740/page.htm"
+        }
+      ],
+      "id": "se0212c7e1c0fc68b",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "d5b9666ff76ec1f73f4618a2d65a6352d99083c344ab6fb66766dd04ed158821",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2022/0331/c25039a550740/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jphan/zh_CN/index.htm",
+      "id": "sa5d7ea613f706c23",
+      "fetched_at": "2026-12-29T16:42:03.304Z",
+      "content_hash": "512963b56f2433a952d90fab1ae4ccb5869612ae543f94f2e36b2eedb5c23942",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韩江萍"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "directions": [
+          "未来网络架构",
+          "算力网络",
+          "互联网传输"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "2019——2021 亚利桑那州立大学 > CSC联培博士",
+          "2016——2021 中国科学技术大学 > 信息与通信工程",
+          "2012——2016 中国科学技术大学 > 信息与通信工程 > 学士学位 > 本科"
+        ],
+        "experience": [
+          "2024-至今 中国科学技术大学 > 网络空间安全学院 > 特任副研究员",
+          "2022-2024 中国科学技术大学 > 网络空间安全学院 > 博士后研究员"
+        ],
+        "honors": [
+          "中国科大“墨子杰出青年”、“小米青年学者”获得者",
+          "中科大院长奖"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5f9e5ef4ea24af10"
+      ]
+    }
+  ]
+}

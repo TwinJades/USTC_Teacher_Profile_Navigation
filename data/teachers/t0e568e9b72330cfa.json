@@ -1,0 +1,89 @@
+{
+  "id": "t0e568e9b72330cfa",
+  "name": "李彤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "李彤"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:30238"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/litong12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f190ebb571e6dff",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b45ab04568fd99dff069a6693a7f7829143b94ff848a5949452c52c44ae2fb38",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/litong12/zh_CN",
+        "faculty:30238"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/litong12/zh_CN/index.htm",
+      "id": "s0cab4915c0b96cbb",
+      "fetched_at": "2026-12-29T16:29:00.399Z",
+      "content_hash": "598a85a71e3770273a34cbb591c80247ec6a9e45a6b6adab4cb5a7c6faa6090c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李彤"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/litong12/zh_CN/zdylm/1043228/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/litong12/zh_CN/zdylm/1043229/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/litong12/zh_CN/zdylm/1043230/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0e568e9b72330cfa"
+      ]
+    }
+  ]
+}

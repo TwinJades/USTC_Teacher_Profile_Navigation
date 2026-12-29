@@ -1,0 +1,216 @@
+{
+  "id": "t25da77ce202accd0",
+  "name": "李曦",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李曦"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "嵌入式实时系统",
+          "低功耗系统",
+          "智能计算机系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "llxx@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李曦 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460095/page.htm"
+        }
+      ],
+      "id": "sb4ebbd06ebaed4e5",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "bccd0bf8bd5916242e1f19128c795390b2148120535f07ac971729f6ce08a4a6",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460095/page.htm",
+        "email:llxx@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460095/page.htm",
+      "title": "李曦 · 学院主页",
+      "id": "s9a4cb53fe5d37c84",
+      "fetched_at": "2026-12-29T17:13:28.371Z",
+      "content_hash": "c7913a371d9296b53bd71fc87ecb6b98a7778047ec320008e18002de942a0485",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李曦"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "嵌入式实时系统",
+          "低功耗系统",
+          "智能计算机系统"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "llxx@ustc.edu.cn"
+        ],
+        "honors": [
+          "1.唐立新教学名师奖，2018",
+          "2.安徽省教学成果，一等奖，2010，排名第一"
+        ],
+        "ids": [
+          "email:llxx@ustc.edu.cn"
+        ],
+        "birth_year": 1963
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~llxx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t25da77ce202accd0",
+        "email:llxx@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1262/",
+      "kind": "icourse",
+      "title": "李曦 - USTC评课社区",
+      "id": "s5cdd2c10aa1ae312",
+      "fetched_at": "2026-12-29T17:13:10.734Z",
+      "content_hash": "174138f30d006fb9f03082627a92beccf1ecf67c3aeab61810fd18e827f102e8",
+      "facts": {
+        "names": [
+          "李曦"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~llxx/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "高级嵌入式系统设计方法",
+          "code": "COMP6227P01",
+          "url": "https://icourse.club/course/26062/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ]
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114501",
+          "url": "https://icourse.club/course/6251/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ]
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114501",
+          "url": "https://icourse.club/course/6250/",
+          "terms": [
+            "2014春"
+          ]
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114501",
+          "url": "https://icourse.club/course/25104/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ]
+        },
+        {
+          "name": "嵌入式系统设计方法",
+          "code": "COMP6205P01",
+          "url": "https://icourse.club/course/2172/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ]
+        },
+        {
+          "name": "微机原理及系统",
+          "code": "01111501",
+          "url": "https://icourse.club/course/2432/",
+          "terms": [
+            "2006春",
+            "2005春",
+            "2003秋"
+          ]
+        },
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740202",
+          "url": "https://icourse.club/course/21711/",
+          "terms": [
+            "2022春"
+          ]
+        },
+        {
+          "name": "嵌入式系统设计方法、工具与环境",
+          "code": "011822",
+          "url": "https://icourse.club/course/2173/",
+          "terms": [
+            "2011秋"
+          ]
+        },
+        {
+          "name": "微机接口技术",
+          "code": "01102701",
+          "url": "https://icourse.club/course/2439/",
+          "terms": [
+            "2002秋"
+          ]
+        },
+        {
+          "name": "实时系统前沿",
+          "code": "COMP7214P01",
+          "url": "https://icourse.club/course/19162/",
+          "terms": [
+            "2022春",
+            "2020秋"
+          ]
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1262",
+        "t25da77ce202accd0"
+      ]
+    }
+  ]
+}

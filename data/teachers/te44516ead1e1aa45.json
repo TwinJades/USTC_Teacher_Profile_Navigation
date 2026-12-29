@@ -1,0 +1,75 @@
+{
+  "id": "te44516ead1e1aa45",
+  "name": "韩伟静",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "韩伟静"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:16113"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hanweijing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0af47707d5b3cde8",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "c711e8fb626027d9a3abfc7b04e51f67bc7f426852b5b0e22982486ad7b8dbd1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hanweijing/zh_CN",
+        "faculty:16113"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hanweijing/zh_CN/index.htm",
+      "id": "se25f17d9069cfc35",
+      "fetched_at": "2026-12-29T16:34:59.688Z",
+      "content_hash": "fea9f8465e65b01343b3eae107e2559e989f557faebb81e8f3db7dde6c215a79",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "韩伟静"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 韩伟静 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/hanweijing/zh_CN/zdylm/885696/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hanweijing/zh_CN/zdylm/885697/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hanweijing/zh_CN/zdylm/885698/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te44516ead1e1aa45"
+      ]
+    }
+  ]
+}

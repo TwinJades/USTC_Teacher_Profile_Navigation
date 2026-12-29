@@ -1,0 +1,229 @@
+{
+  "id": "t3442ee95b5a10e9f",
+  "name": "杨威",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "杨威"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6853"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa870a2f9e679ac0a",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "05e086e87d8eda0993a4e6af0c0da4705bc6c4b327106a3904f8fb7968bcc62a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangwei1/zh_CN",
+        "faculty:6853"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨威"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "量子人工智能",
+          "信息安全",
+          "计算机视觉",
+          "大数据",
+          "普适计算",
+          "区块链"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "qubit@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杨威 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460149/page.htm"
+        }
+      ],
+      "id": "sd6f9241a03c41a54",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "3c049fb8f6f46ac7382460601d876228762032d5eac0cb393c673f859e8d9072",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460149/page.htm",
+        "email:qubit@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/index.htm",
+      "id": "sa7fcb6d8cbb09b84",
+      "fetched_at": "2026-12-29T16:41:39.533Z",
+      "content_hash": "4446a5184c6d714d52b4590622f9a3a5e175f273ff22fc3b915714d5a0918569",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨威"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/zhym/188272/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/jxzy/188273/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/skxx/188274/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/jxcg/188275/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/hjxx/188276/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangwei1/zh_CN/zsxx/188277/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~qubit/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3442ee95b5a10e9f"
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18133/",
+      "kind": "icourse",
+      "title": "杨威 - USTC评课社区",
+      "id": "sfb5a2b4ab223fee9",
+      "fetched_at": "2026-12-29T17:13:31.027Z",
+      "content_hash": "d5ad031a6ab56d27c5d5b391dfd6ceed3c30e251c3bcd16b6773ad9e4aae7e72",
+      "facts": {
+        "names": [
+          "杨威"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~qubit/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "预防医学",
+          "code": "MED200601",
+          "url": "https://icourse.club/course/24320/",
+          "terms": [
+            "2024春"
+          ]
+        },
+        {
+          "name": "外科学",
+          "code": "MED302701",
+          "url": "https://icourse.club/course/25031/",
+          "terms": [
+            "2024秋"
+          ]
+        },
+        {
+          "name": "急诊医学",
+          "code": "MED301001",
+          "url": "https://icourse.club/course/23707/",
+          "terms": [
+            "2023秋"
+          ]
+        },
+        {
+          "name": "临床实习",
+          "code": "MED302502",
+          "url": "https://icourse.club/course/26103/",
+          "terms": [
+            "2025秋"
+          ]
+        },
+        {
+          "name": "妇产科学",
+          "code": "MED301301",
+          "url": "https://icourse.club/course/26440/",
+          "terms": [
+            "2026春"
+          ]
+        },
+        {
+          "name": "儿科学",
+          "code": "MED302201",
+          "url": "https://icourse.club/course/26447/",
+          "terms": [
+            "2026春"
+          ]
+        },
+        {
+          "name": "精神病学",
+          "code": "MED302401",
+          "url": "https://icourse.club/course/26448/",
+          "terms": [
+            "2026春"
+          ]
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18133",
+        "t3442ee95b5a10e9f"
+      ]
+    }
+  ]
+}

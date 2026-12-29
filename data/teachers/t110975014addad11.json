@@ -1,0 +1,120 @@
+{
+  "id": "t110975014addad11",
+  "name": "孙林峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "孙林峰",
+          "Linfeng Sun"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6781"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunlinfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s82f971d77849a204",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "2f8bd3437d56c5ce49cfce1d4bc7c4259ad2448075c51314acd0475726245a77",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunlinfeng/zh_CN",
+        "faculty:6781"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "孙林峰",
+          "Linfeng Sun"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:6781"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunlinfeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s50e662b4c4e109df",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "3b309c80e4f387b941b51f025029e648ea386f977206b80ae04b1adb96d401c8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunlinfeng/zh_CN",
+        "faculty:6781"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunlinfeng/zh_CN/index.htm",
+      "id": "s9ee2918b5d808184",
+      "fetched_at": "2026-12-29T16:35:51.830Z",
+      "content_hash": "ccfc09980067129295f6dba6d78c1824162f55cf13eeeb6d2d69bccd830ae695",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙林峰"
+        ],
+        "directions": [
+          "植物激素跨膜运输与信号传导机制"
+        ],
+        "education": [
+          "2021年9月~2021年9月， 2005-2009年，清华大学生物科学与技术系，获学士学位",
+          "2021年9月~2021年9月， 2009-2014年，清华大学大学生命科学学院，获理学博士学位",
+          "2021年9月~2021年9月， 2014-2017年，清华大学大学生命科学学院，博士后",
+          "2021年9月~2021年9月， 2017年至今，中国科学技术大学生命科学学院，特任教授、博导"
+        ],
+        "honors": [
+          "国家优秀青年基金获得者,2023 曾获荣誉",
+          "北京市自然科学奖一等奖（6/8）,2025-05-15",
+          "仲英青年学者,2019-06-15",
+          "求是杰出青年学者奖,2017-07-06"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t110975014addad11"
+      ]
+    }
+  ]
+}

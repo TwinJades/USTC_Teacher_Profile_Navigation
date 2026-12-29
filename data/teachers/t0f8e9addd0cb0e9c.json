@@ -1,0 +1,131 @@
+{
+  "id": "t0f8e9addd0cb0e9c",
+  "name": "张志强",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张志强"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "ids": [
+          "faculty:25965"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4d487cb76fff0dae",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "698dea9fb01f58c3aa55c94fed0bc6daf8ce4258574adbdada1fc96b39e588fe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN",
+        "faculty:25965"
+      ]
+    },
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张志强"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "张志强 教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd6ce14294ea9ec08",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "bda2ff0cdd8c7d788e39aa012e2e7a7b33e803abbc7dac8f449ef098b47b1295",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/index.htm",
+      "id": "sa2564dc1841ff338",
+      "fetched_at": "2026-12-29T16:41:00.179Z",
+      "content_hash": "5a4fd686f89f178fc7758cae85c4900183be76a4137e08ce0edd940224cd8893",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张志强"
+        ],
+        "directions": [
+          "基于铷原子的腔量子电动力学",
+          "超辐射和量子相变",
+          "量子模拟和量子信息。导师：Prof.Murray Douglas Barrett"
+        ],
+        "titles": [
+          "研究员",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2015.5-2019.8 新加坡国立大学 | 物理学 | 博士学位 | 博士研究生毕业 博士期间主要研究方向：基于铷原子的腔量子电动力学，超辐射和量子相变，量子模拟和量子信息。导师：Prof.Murray Douglas Barrett",
+          "2010.8-2014.7 西安交通大学 | 应用物理（试验班） | 学士 | 本科"
+        ],
+        "experience": [
+          "2024.1-至今 中国科学技术大学 | 未来技术学院 | 教授",
+          "2024.1-至今 合肥实验室 | 研究员",
+          "2019.9-2023.9 新加坡国立大学 | 量子技术中心 | 高级研究员（Senior Research fellow） | 合作导师：Prof.Murray Douglas Barret, 主要研究基于镥离子和钡离子的原子光钟"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录",
+          "在2019年至2023年间，在新加坡国立大学担任高级博士后研究员，专注于钡离子和镥离子的光钟系统研究，2024年1月全职回国工作，加入了量子物理和量子信息研究部，同年入选国家自然科学基金优秀青年科学基金项目（海外）。"
+        ],
+        "groups": [
+          "合肥实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/zdylm/989397/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/zdylm/989398/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhang_zhiqiang/zh_CN/zdylm/989399/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0f8e9addd0cb0e9c"
+      ]
+    }
+  ]
+}

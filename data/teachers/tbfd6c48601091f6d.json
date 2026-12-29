@@ -1,0 +1,96 @@
+{
+  "id": "tbfd6c48601091f6d",
+  "name": "赵树良",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "赵树良"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7176"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoshuliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd4da9bcd3ec5f433",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7cd9ab5e6625247f24a1bf8d037c2a39ba1145a697aea0fd4da911539b77a572",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoshuliang/zh_CN",
+        "faculty:7176"
+      ]
+    },
+    {
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵树良"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "赵树良 个人页面",
+          "url": "http://sppm.ustc.edu.cn/2020/0410/c29507a516143/page.htm"
+        }
+      ],
+      "id": "s2754141c76025f08",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "2c71ee065c3d72dcae8e583af7bbf9ed129589f6b5731005e206044dbcf52d63",
+      "collector": "colleges",
+      "anchors": [
+        "sppm.ustc.edu.cn/2020/0410/c29507a516143/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuliang/zh_CN/index.htm",
+      "id": "s7357f8492bbffa2a",
+      "fetched_at": "2026-12-29T16:37:28.254Z",
+      "content_hash": "d347e423d01943b537c65f2d3212ab65cf87188910655695c80ecca77d793040",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵树良"
+        ],
+        "units": [
+          "公共管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbfd6c48601091f6d"
+      ]
+    }
+  ]
+}

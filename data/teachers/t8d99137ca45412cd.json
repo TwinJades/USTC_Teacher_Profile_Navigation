@@ -1,0 +1,104 @@
+{
+  "id": "t8d99137ca45412cd",
+  "name": "曹平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "曹平"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7252"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s435c9b056b33d18d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "38fe8a90b66240080c8d4eb93447048a9597948dbbe3885f376af2960c13489a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/caoping/zh_CN",
+        "faculty:7252"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/index.htm",
+      "id": "s08738cca1d1f9f04",
+      "fetched_at": "2026-12-29T16:37:39.270Z",
+      "content_hash": "f6a3fdc790aaffb9029adf0c0c98ef47a0455ca1186a6fcc4d30a54900ef815a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曹平"
+        ],
+        "directions": [
+          "收益管理，动态定价，排队论，随机最优控制。"
+        ],
+        "education": [
+          "2002.9-2006.7 中国科学技术大学数学系数学与应用数学专业，理学学士；",
+          "2006.9-2011.7 中国科学院数学与系统科学研究院运筹学与控制论专业，理学博士；"
+        ],
+        "experience": [
+          "2011.7-2013.7 中国科学院数学与系统科学研究院博士后。"
+        ],
+        "recruitment": [
+          "欢迎本科数学专业、对随机优化、应用概率等方向感兴趣的同学联系读研究生。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/zhym/201040/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/jxzy/201041/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/skxx/201042/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/jxcg/201043/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/hjxx/201044/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/caoping/zh_CN/zsxx/201045/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8d99137ca45412cd"
+      ]
+    }
+  ]
+}

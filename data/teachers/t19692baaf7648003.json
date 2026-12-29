@@ -1,0 +1,72 @@
+{
+  "id": "t19692baaf7648003",
+  "name": "项晟祺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "项晟祺"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:1754"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xiangshengqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa9d511d1ff7143c5",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "a78a4ac4c15d547f5385dc980cbc4a4e1d2337762e2a017020fa435962557ab5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xiangshengqi/zh_CN",
+        "faculty:1754"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xiangshengqi/zh_CN/index.htm",
+      "id": "s87ef112201cdcabb",
+      "fetched_at": "2026-12-29T16:29:02.796Z",
+      "content_hash": "0c1d95973531a9e0a057fa800c06cd30fb9c143b6fc6ff62c7d38703f85e4eab",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "项晟祺"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "2021——2021 2004本科毕业于中国科学技术大学生命科学学院",
+          "2021——2021 2013博士毕业于德国哥廷根大学/马普生物物理化学研究所：液体核磁方向",
+          "2021——2021 2013-2016德国马普生物物理化学研究所博士后：固体核磁方向",
+          "2021——2021 2016-2019荷兰乌德勒支大学化学系博士后：固体核磁方向",
+          "2021——2021 2016-2019荷兰科学发展组织VENI grant"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t19692baaf7648003"
+      ]
+    }
+  ]
+}

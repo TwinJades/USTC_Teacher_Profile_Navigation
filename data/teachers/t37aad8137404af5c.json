@@ -1,0 +1,46 @@
+{
+  "id": "t37aad8137404af5c",
+  "name": "罗奇鸣",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23242/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 讲师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "罗奇鸣"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "程序设计语言理论",
+          "算法设计"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "emails": [
+          "luoq@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "罗奇鸣 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/1203/c23242a462614/page.htm"
+        }
+      ],
+      "id": "sf40ab950c2d8a086",
+      "fetched_at": "2026-12-29T16:45:55.826Z",
+      "content_hash": "28ce502bfbc3e4cf3fbf1062ca4ef103d627d1934f7f607c2c2cafcce0d8b864",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/1203/c23242a462614/page.htm",
+        "email:luoq@ustc.edu.cn"
+      ]
+    }
+  ]
+}

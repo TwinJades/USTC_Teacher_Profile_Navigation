@@ -1,0 +1,59 @@
+{
+  "id": "td92070efdf9cb4a1",
+  "name": "张嘉麟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "张嘉麟",
+          "Jialin Zhang"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:28131"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjialin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s08404d42368d3cd3",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "4c4d49cf012e5a24832dd512a02b5c3c913ec5bb96592f1e82f7f1720203a015",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjialin/zh_CN",
+        "faculty:28131"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjialin/zh_CN/index.htm",
+      "id": "s5803eca4de6e92a9",
+      "fetched_at": "2026-12-29T16:29:02.074Z",
+      "content_hash": "aa958ef074520e055827ecc507213a8a0eb0b00dbcbeb438c03596a065d0c5a6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张嘉麟"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "td92070efdf9cb4a1"
+      ]
+    }
+  ]
+}

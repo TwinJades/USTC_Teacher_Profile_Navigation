@@ -1,0 +1,91 @@
+{
+  "id": "t550edfdf2ca03d76",
+  "name": "李祝飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "李祝飞"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4136"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb11f1f2b8e012ef7",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "8b898f4cb29f926ac4804042fe1e8c37a7caa9ee7ada957b2620d1517204d528",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lizhufei/zh_CN",
+        "faculty:4136"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/index.htm",
+      "id": "sa95d900726b0d515",
+      "fetched_at": "2026-12-29T16:35:07.632Z",
+      "content_hash": "064b4a640ddc84b717f3a9fb5fe5364b12ab4bd88940a016d8b90a2180d97197",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李祝飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/zhym/101328/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/jxzy/101329/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/skxx/101330/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/jxcg/101331/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/hjxx/101332/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lizhufei/zh_CN/zsxx/101333/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t550edfdf2ca03d76"
+      ]
+    }
+  ]
+}

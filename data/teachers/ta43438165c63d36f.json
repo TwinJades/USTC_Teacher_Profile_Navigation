@@ -1,0 +1,81 @@
+{
+  "id": "ta43438165c63d36f",
+  "name": "毛志平",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "毛志平"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070102 计算数学"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜数学科学学院｜0701数学｜070102 计算数学"
+        ],
+        "ids": [
+          "dslx:6570990"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（毛志平）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6570990"
+        }
+      ],
+      "id": "sbe5007058f1a85a8",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "e2b6f7964cfa109fa1660b81619ae654404fe08ac1c87f257b6fc5c145c5e387",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570990"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "毛志平"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、本人专业是计算数学，主要研究方向是深度学习与微分方程数值求解，特别是深度学习/深度算子学习求解微分方程，相场模型建模、分析与模拟。具体来说，谱方法的算法设计与理论分析，包括以下几个方面： 1 深度学习/深度算子学习求解微分方程正反问题，尤其是高速流流体，融合数据与机理的可计算建模、分析，深度学习保结构算法和优化算法等。 2 相场模型的建模、分析与模拟，包括结合实验数据的建模，对所建模型的PDE方面的分析以及数值方法的分析等。",
+          "2、谱方法： 包括非局部微分方程、分数阶微分方程、奇异积分微分方程以及相关复杂问题谱方法算法设计、理论分析及其快速求解。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6570990"
+        ]
+      },
+      "id": "se3f3ec12a8510d3b",
+      "fetched_at": "2026-12-29T16:10:56.965Z",
+      "content_hash": "febfd8fec8c7ec3b18cbb24e8c986ae74430336e48c2ff74acee957002d512fd",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6570990"
+      ]
+    }
+  ]
+}

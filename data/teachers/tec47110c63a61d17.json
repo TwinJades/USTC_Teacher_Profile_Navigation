@@ -1,0 +1,136 @@
+{
+  "id": "tec47110c63a61d17",
+  "name": "祝秀丽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "祝秀丽"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4525"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4b4b3decf372308f",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "e240bfa650b16682e00906e7f80fbdef34792d9d1b2b0e614d6b0a5135c7439a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuxiuli/zh_CN",
+        "faculty:4525"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "祝秀丽"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "祝秀丽 个人页面",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511037/page.htm"
+        }
+      ],
+      "id": "sdda1072b8c5e5302",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "017799f7b83a82488d8a7437cd65185c7e1c9ddd3c1b37d523332f876f10a9dc",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2021/0601/c4503a511037/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/index.htm",
+      "id": "s127ac56f05d33add",
+      "fetched_at": "2026-12-29T16:39:02.452Z",
+      "content_hash": "644384b76808c41165159246876ccad5a0d0b6fe0b080c2549f90af393fb18b6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "祝秀丽"
+        ],
+        "directions": [
+          "主要从事民间文学、文化传播等领域的教学与研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1996年于辽宁大学中文系汉语言文学专业获文学学士学位，师从刘铁教授",
+          "1999年于辽宁大学中文系获民俗学硕士学位，师从乌丙安教授、江帆教授",
+          "2002年于北京师范大学中文系获民俗学博士学位，师从钟敬文教授、董晓萍教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/zhym/113776/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/jxzy/113777/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/skxx/113778/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/jxcg/113779/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/hjxx/113780/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/zsxx/113781/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "[1] 主要从事民间文学、文化传播等领域的教学与研究",
+          "url": "https://faculty.ustc.edu.cn/zhuxiuli/zh_CN/yjfx/113769/content/2935.htm#yjfx"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tec47110c63a61d17"
+      ]
+    }
+  ]
+}

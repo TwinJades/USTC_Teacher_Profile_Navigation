@@ -1,0 +1,90 @@
+{
+  "id": "t3600efacc459fff4",
+  "name": "仓春蕾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "仓春蕾"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1606"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb96ae4f2b105ea1",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "b96763d687901c27ec03a88c6353d6805bc954147f60fc6d1f76922fafd6f998",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cangchunlei/zh_CN",
+        "faculty:1606"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/index.htm",
+      "id": "sf341fb1c47906eb1",
+      "fetched_at": "2026-12-29T16:40:35.895Z",
+      "content_hash": "df8a15b32cd03f73034ea8f34cd34b90c40139efa80c3ce250134d822bbcd92c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "仓春蕾"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/zhym/20368/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/jxzy/20369/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/skxx/20370/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/jxcg/20371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/hjxx/20372/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cangchunlei/zh_CN/zsxx/20373/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3600efacc459fff4"
+      ]
+    }
+  ]
+}

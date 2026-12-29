@@ -1,0 +1,138 @@
+{
+  "id": "t1e5f6b9d39bc273b",
+  "name": "宋国锋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "宋国锋"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:25784"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s24dd5c08654db2b6",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "524208959aaa80bf8f74a850676541734081544e4f21d1ecddf6ae5fc1d71273",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songguofeng/zh_CN",
+        "faculty:25784"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "宋国锋"
+        ],
+        "units": [
+          "物理实验教学中心",
+          "物理学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:25784"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8cab08d12af3a1de",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "615c8a60e82248d4e00cbf94af9edb428bb598a263aee1c6b3cf1ebdea09e098",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songguofeng/zh_CN",
+        "faculty:25784"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/index.htm",
+      "id": "sf56eb689bdb58c28",
+      "fetched_at": "2026-12-29T16:29:01.812Z",
+      "content_hash": "c6c68b14e8ded9227852fd51741d3d9f59a7321ecb731e1e5adb781d141cc90d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋国锋"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "新型粒子探测技术及其应用研究"
+        ],
+        "education": [
+          "2015.9-2021.6 中国科学技术大学 | 粒子物理与原子核物理 | 博士 | 博士研究生毕业",
+          "2011.8-2015.7 中国科学技术大学 | 物理学 | 学士 | 本科"
+        ],
+        "experience": [
+          "2024.3-至今 中国科学技术大学 | 物理学院",
+          "2021.7-2024.3 上海联影医疗科技股份有限公司 | 分子影像事业部 | 探测器工程师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/zhym/778739/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/jxzy/778740/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/skxx/778741/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/hjxx/778743/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songguofeng/zh_CN/zsxx/778744/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1e5f6b9d39bc273b"
+      ]
+    }
+  ]
+}

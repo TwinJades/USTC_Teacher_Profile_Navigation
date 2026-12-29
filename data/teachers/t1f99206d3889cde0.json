@@ -1,0 +1,41 @@
+{
+  "id": "t1f99206d3889cde0",
+  "name": "陆军",
+  "sources": [
+    {
+      "url": "https://cybersec.ustc.edu.cn/ysjs/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 院士介绍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陆军"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "院士"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陆军 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2021/0115/c23817a468255/page.htm"
+        }
+      ],
+      "id": "s1b94f151b69fd6a9",
+      "fetched_at": "2026-12-29T16:45:55.293Z",
+      "content_hash": "cd021c14eeb2797f3972511b2535e60d65b32b5f192f2d7d80a7f845bd9dc570",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2021/0115/c23817a468255/page.htm"
+      ]
+    }
+  ]
+}

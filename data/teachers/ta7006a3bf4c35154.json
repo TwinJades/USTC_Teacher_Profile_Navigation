@@ -1,0 +1,87 @@
+{
+  "id": "ta7006a3bf4c35154",
+  "name": "于慧敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "于慧敏"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:8268"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa42cdb4b1a588aeb",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "46eb846b7cf30e79fbc6fc0df4a3c601b7700db5948a61eecc83724da87804a3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yuhuimin1/zh_CN",
+        "faculty:8268"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/index.htm",
+      "id": "sd00aec5a93bba7df",
+      "fetched_at": "2026-12-29T16:42:50.283Z",
+      "content_hash": "988f4f6f155a72972f1b93d09339e2450e6b38cb4e99bb9b7568a925471e30d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "于慧敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/zhym/233552/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/jxzy/233553/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/skxx/233554/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/jxcg/233555/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/hjxx/233556/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yuhuimin1/zh_CN/zsxx/233557/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta7006a3bf4c35154"
+      ]
+    }
+  ]
+}

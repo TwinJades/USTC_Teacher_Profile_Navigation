@@ -1,0 +1,102 @@
+{
+  "id": "tfe1981943819a01a",
+  "name": "许利",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "许利",
+          "xuli"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5431"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuli1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf6726a125ea03f28",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "eb819d164bdde6bc15488684ead9d2b80ab460ed6510b4a51104043159367235",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuli1/zh_CN",
+        "faculty:5431"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4902&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：大气科学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "许利",
+          "xuli"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:5431"
+        ],
+        "disciplines": [
+          "大气科学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuli1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s38ebbb146f035b49",
+      "fetched_at": "2026-12-29T16:16:51.928Z",
+      "content_hash": "da365ec9c29acda11e5f1cc4032ca7ccf7a5f37d1f36809b13480d27e116526e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuli1/zh_CN",
+        "faculty:5431"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuli1/zh_CN/index.htm",
+      "id": "s44a0389426f90d68",
+      "fetched_at": "2026-12-29T16:29:03.067Z",
+      "content_hash": "d69784264eca1924effd284e920e93981825d4550db513a5e3ac837faf03410f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许利",
+          "xuli"
+        ],
+        "disciplines": [
+          "大气科学"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfe1981943819a01a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "t45defd8de67a784f",
+  "name": "卢柯",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "卢柯"
+        ],
+        "units": [
+          "中国科学院金属研究所"
+        ],
+        "disciplines": [
+          "080502 材料学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜中国科学院金属研究所｜0805材料科学与工程｜080502 材料学"
+        ],
+        "ids": [
+          "dslx:1736"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（卢柯）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1736"
+        }
+      ],
+      "id": "s5a88a75e6d2c401c",
+      "fetched_at": "2026-12-29T16:10:56.927Z",
+      "content_hash": "048bfc50676c89a2f94b0813c57d492af89b3c3652f64cbba2071d9eb86fd6bd",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1736"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "卢柯"
+        ],
+        "units": [
+          "材料科学与工程学院（金属研究所）"
+        ],
+        "disciplines": [
+          "080502 材料学"
+        ],
+        "directions": [
+          "1、纳米金属",
+          "2、材料素化"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜169 材料科学与工程学院（金属研究所）｜080502 材料学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1736"
+        ]
+      },
+      "id": "s03c869233914ea4b",
+      "fetched_at": "2026-12-29T16:10:56.963Z",
+      "content_hash": "81558d7c8f8fb8b0b670a32d3a2dcc2ae7c08ace2312d89f97c8cbb719069488",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1736"
+      ]
+    }
+  ]
+}

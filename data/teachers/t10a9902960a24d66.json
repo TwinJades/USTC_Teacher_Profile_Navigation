@@ -1,0 +1,55 @@
+{
+  "id": "t10a9902960a24d66",
+  "name": "金成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "金成"
+        ],
+        "units": [
+          "科研部"
+        ],
+        "ids": [
+          "faculty:6239"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jincheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s02d9c77d9da981fc",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "1440375e74aafc3cf4ba7ae0b04332d8db79dbfb6025e85862a079887eb1670c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jincheng/zh_CN",
+        "faculty:6239"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jincheng/zh_CN/index.htm",
+      "id": "s0fed6c3b77659579",
+      "fetched_at": "2026-12-29T16:29:02.454Z",
+      "content_hash": "ba479691fb577d7626b925874eb90c1ebfb835866c42093975967b1b9b330fb5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "金成"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t10a9902960a24d66"
+      ]
+    }
+  ]
+}

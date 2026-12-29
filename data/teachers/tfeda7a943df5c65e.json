@@ -1,0 +1,56 @@
+{
+  "id": "tfeda7a943df5c65e",
+  "name": "江申龙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "江申龙"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:7151"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangshenlong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf5ce450d39e74f63",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "06520f08a555182ba7874c1167510490fcff735bb813390d80a26c01b61beca2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangshenlong/zh_CN",
+        "faculty:7151"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangshenlong/zh_CN/index.htm",
+      "id": "s7100ffb498d75c95",
+      "fetched_at": "2026-12-29T16:29:03.228Z",
+      "content_hash": "a195229b05dfc622f86c2baea9cb9c2a41a8ad1b39635aad6fe98bdf33611cd2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "江申龙"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfeda7a943df5c65e"
+      ]
+    }
+  ]
+}

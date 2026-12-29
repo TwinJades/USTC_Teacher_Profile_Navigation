@@ -1,0 +1,124 @@
+{
+  "id": "t4d0ee71231188e5e",
+  "name": "杨立中",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "杨立中"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:4370"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sade2b8960097d127",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "f08165b251030c118d4fafdf933b4c41cf6aa58662eb0db0ca8e11a3ea7804ae",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yanglizhong/zh_CN",
+        "faculty:4370"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/index.htm",
+      "id": "sf71dc1485f24009e",
+      "fetched_at": "2026-12-29T16:38:59.206Z",
+      "content_hash": "6b5d2ed173a07fdf9a401e433eab8f9b04e5b2383bd039415fa132d25b6a2523",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨立中"
+        ],
+        "directions": [
+          "紧急条件下人员疏散规律",
+          "建筑火灾动力学",
+          "特殊环境和条件下火灾动力学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 南京理工大学含能材料专业博士(1996)",
+          "南京理工大学含能材料专业博士(1996)",
+          "中国科学技术大学博士后(1996-1998)"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 中国科学技术大学博士后(1996-1998)",
+          "2021.9 -- 2021.9 中国科学技术大学副教授(1997-2003)",
+          "2021.9 -- 2021.9 中国科学技术大学研究员(2004至今)",
+          "2021.9 -- 2021.9 日本东京大学访问学者（1998）",
+          "2021.9 -- 2021.9 日本国立消防研究所访问学者(2002)",
+          "2021.9 -- 2021.9 获科技部973计划先进个人(2004)",
+          "2021.9 -- 2021.9 入选教育部新世纪优秀人才计划(2005)",
+          "2021.9 -- 2021.9 获安徽青年科技奖(2012",
+          "中国科学技术大学副教授(1997-2003)",
+          "中国科学技术大学研究员(2004至今)",
+          "日本东京大学访问学者（1998）",
+          "日本国立消防研究所访问学者(2002)"
+        ],
+        "honors": [
+          "入选教育部新世纪优秀人才计划(2005)",
+          "获安徽青年科技奖(2012)"
+        ],
+        "groups": [
+          "火灾与爆炸安全防护重庆市重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/zhym/108816/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/jxzy/108817/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/skxx/108818/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/jxcg/108819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/hjxx/108820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yanglizhong/zh_CN/zsxx/108821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4d0ee71231188e5e"
+      ]
+    }
+  ]
+}

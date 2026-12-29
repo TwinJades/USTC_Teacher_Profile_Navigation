@@ -1,0 +1,64 @@
+{
+  "id": "t0271e07c2ee88c20",
+  "name": "朱霞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "朱霞"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1828"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuxia/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8040377858cde935",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "6b20393e1b5d84330c40ef8e2d9d1e58331e00d0d65651cb051c20eb50df6f64",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuxia/zh_CN",
+        "faculty:1828"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuxia/zh_CN/index.htm",
+      "id": "s2d354d778125c1a7",
+      "fetched_at": "2026-12-29T16:40:59.610Z",
+      "content_hash": "0d26aae491bf87f35c630f3fef87e0a59f1e8dcea0d70ded326b8d0559f67a93",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱霞"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t0271e07c2ee88c20"
+      ]
+    }
+  ]
+}

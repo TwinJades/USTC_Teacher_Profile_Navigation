@@ -1,0 +1,146 @@
+{
+  "id": "t5da1b9b288a714dd",
+  "name": "赵明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "赵明",
+          "Ming Zhao"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:7578"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s14bc27038a4f5e70",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "a82e278fbf253a1deae3c6cb07777750ffffd6da830f67cdb087b965a68a22cb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoming/zh_CN",
+        "faculty:7578"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list6.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "赵明"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "通信与信息系统"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "赵明 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190458/page.htm"
+        }
+      ],
+      "id": "s0946ea5010a12496",
+      "fetched_at": "2026-12-29T16:45:56.387Z",
+      "content_hash": "45541f687636b4c62e1b0488ec9aff76b3f9731dc81e8067a5b41f8a2b95616a",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190458/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoming/zh_CN/index.htm",
+      "id": "s1aac58eee600f1cf",
+      "fetched_at": "2026-12-29T16:29:01.112Z",
+      "content_hash": "4efb1dc64f4ee579e828da0bfb91e4bef6fd30ad8486a4245692be521d728dc0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵明"
+        ],
+        "directions": [
+          "无线通信网络与技术",
+          "包括大规模多用户接入技术、大规模MIMO、基于AI的6G通信技术、自组织网络技术"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "emails": [
+          "zhaoming@ustc.edu.cn"
+        ],
+        "education": [
+          "2010.9 -- 2018.6 中国科学技术大学 信息与通信工程 研究生(博士)毕业 博士",
+          "1999.9 -- 2002.7 中国科学技术大学 通信与信息系统 研究生 硕士",
+          "1994.9 -- 1999.6 中国科学技术大学 电子工程与信息科学 本科 学士"
+        ],
+        "experience": [
+          "2015.4 -- 2016.4 康涅狄格大学 电子工程与计算机科学系 访问学者",
+          "2002.7 -- 至今 中国科学技术大学 信息科学技术学院电子工程与信息科学系 副教授"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 赵明 ( 副教授 ) 的个人主页 http://faculty.ustc.edu.cn/zhaoming/zh_CN/index.htm 副教授 硕士生导师 电子邮箱： 职务：副教授 学历：研究生 联系方式：zhaoming@ustc.edu.cn 学位：博士 毕业院校：中国科学技术大学",
+          "本组2026年度（2027年入学）保研名额已满。",
+          "欢迎您的访问"
+        ],
+        "ids": [
+          "email:zhaoming@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhaoming/zh_CN/zdylm/988848/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaoming/zh_CN/zdylm/988849/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaoming/zh_CN/zdylm/988850/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5da1b9b288a714dd",
+        "email:zhaoming@ustc.edu.cn"
+      ]
+    }
+  ]
+}

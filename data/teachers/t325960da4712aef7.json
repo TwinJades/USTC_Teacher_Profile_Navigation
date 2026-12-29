@@ -1,0 +1,43 @@
+{
+  "id": "t325960da4712aef7",
+  "name": "方芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "方芳"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9331"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://fanglab.ustc.edu.cn/main.htm"
+        }
+      ],
+      "id": "s87b2d22c7d23ec26",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "66a1d228bc4d5fd04ed986c5dd7015a53f770fb4833c50e124e169ff75498032",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:9331"
+      ]
+    }
+  ]
+}

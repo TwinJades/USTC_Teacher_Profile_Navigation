@@ -1,0 +1,229 @@
+{
+  "id": "t934fa11785a314b2",
+  "name": "王毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3889"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfc1855895dc9d605",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "092af47042fbbd33c87cb809709c5c9eab3f07e4ec751f2d5abf1a00156698de",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyi/zh_CN",
+        "faculty:3889"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学",
+          "070104 应用数学",
+          "070120 生物数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070104 应用数学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070120 生物数学"
+        ],
+        "ids": [
+          "dslx:1467"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王毅）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1467"
+        }
+      ],
+      "id": "s9b20ac26f95d2fb2",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "292d9bec9da2a03b6f2044d036e3d4cd951116101ea9002c475f72863fd26e4b",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1467"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、微分方程与动力系统",
+          "2、生物数学"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1467"
+        ]
+      },
+      "id": "s3103f239fd5f2689",
+      "fetched_at": "2026-12-29T16:10:56.975Z",
+      "content_hash": "5ac0d8ed2b18dcba7bcd04157f01eff7c4ffa805eb387eb839a97e31fe2b2207",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1467"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "应用数学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "wangyi@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600209"
+        ],
+        "offices": [
+          "1307"
+        ]
+      },
+      "id": "s8ac4a77e10d599f3",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "2bcfc19ccbd9ca082b78d93151fab67d92560eec4c4763167ca5f54fe4542f10",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:王毅:wangyi@ustc.edu.cn",
+        "email:wangyi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyi/zh_CN/index.htm",
+      "id": "s6bf23ba88f32e04f",
+      "fetched_at": "2026-12-29T16:29:02.286Z",
+      "content_hash": "cf12edba7e899c95adf72e58950e3a1a3de78f3df9a96f684ba5ad3fc262e9c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王毅"
+        ],
+        "directions": [
+          "Differential Equations & Dynamical Systems",
+          "Mathematical Biology",
+          "Applied Mathematics"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "东区科研管理楼1307"
+        ],
+        "education": [
+          "Ph.D., May, 2002, University of Science and Technology of China, P. R. China",
+          "Bachelor of Science, July, 1997, Anhui Normal University, P. R. China"
+        ],
+        "experience": [
+          "2010.6-Present: Professor, Department of Mathematics, University of Science and Technology of China | Professional Position",
+          "2008.9-2010.6: Senior Research Fellow, Department of Mathematics, University of Helsinki, Finland | Professional Position",
+          "2005.2-2010.6: Associate Professor, Department of Mathematics, University of Science and Technology of China | Professional Position",
+          "2002.9-2005.12: Posdoc, Department of mathematics, University of Turku & Helsinki, Finland | Professional Position",
+          "2012.9-2012.12: Long-Time Visitor, IMA Annual Thematic Program, University of Minnesota, USA. | Long-Time Visiting Positions",
+          "2007.8-2008.5: Visiting Associate Professor, School of Mathematics, Georgia Institute of Technology, USA. | Long-Time Visiting Positions"
+        ],
+        "honors": [
+          "2007年入选教育部新世纪优秀人才支持计划",
+          "2018年获国家杰出青年科学基金"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi/zh_CN/zdylm/1021169/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi/zh_CN/zdylm/1021170/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangyi/zh_CN/zdylm/1021171/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t934fa11785a314b2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "t434da8ab75d45f02",
+  "name": "李慧芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "李慧芳"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8368"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8d34c338ba1d22cf",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "f8c266392b997e51b31f1bfae3ea26f8e20b8ff06a20f1bbaf9eaf0a3f8719e7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/LI1/zh_CN",
+        "faculty:8368"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/index.htm",
+      "id": "s587b6d9c3ab7771b",
+      "fetched_at": "2026-12-29T16:29:02.569Z",
+      "content_hash": "e10b6e246494415e12afa0ecd87730dbf3b0a547260859bf50a73920a904408b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李慧芳"
+        ],
+        "directions": [
+          "会计"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "中国科学技术大学 学士学位 博士学位"
+        ],
+        "experience": [
+          "香港城市大学 商学院资讯系统系 2012.06-2013.08 研究助理",
+          "香港城市大学 商学院资讯系统系 2015.03-2015.12 研究助理",
+          "香港城市大学 商学院资讯系统系 2015.12-2018.12 讲师、博士后"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/zhym/236752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/jxzy/236753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/skxx/236754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/jxcg/236755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/hjxx/236756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/LI1/zh_CN/zsxx/236757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t434da8ab75d45f02"
+      ]
+    }
+  ]
+}

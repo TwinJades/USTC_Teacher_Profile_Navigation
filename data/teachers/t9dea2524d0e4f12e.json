@@ -1,0 +1,193 @@
+{
+  "id": "t9dea2524d0e4f12e",
+  "name": "司廷",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "司廷",
+          "Sting Si"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5817"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/index.htm"
+        }
+      ],
+      "id": "seaa793078b7a7af6",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "9e14541302960dd06a2a0bf56488029fe65b4de4a4615b0b97e3696435bb282d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tsi/zh_CN",
+        "faculty:5817"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "司廷",
+          "Sting Si"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5817"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf4fc0adc5d02b492",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "556a4489148079f17973dcb26b3c8788b3346fbd7bee1258faec175e3a437d43",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tsi/zh_CN",
+        "faculty:5817"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4590/list3.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "司廷"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "司廷 个人页面",
+          "url": "https://mech.ustc.edu.cn/2013/0709/c4590a42275/page.htm"
+        }
+      ],
+      "id": "sec2f86cd36237cce",
+      "fetched_at": "2026-12-29T16:45:54.724Z",
+      "content_hash": "48ca463c7216622f60b496b9d697778d2b7ceb7fca395dce50888262544db850",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2013/0709/c4590a42275/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/index.htm",
+      "id": "se8c75ec89e60d635",
+      "fetched_at": "2026-12-29T16:42:22.374Z",
+      "content_hash": "1f2d1c44e8830e316d2a345b0ac4fd3fc20d57c2bf01247c4070d4132165d866",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "司廷"
+        ],
+        "directions": [
+          "实验流体力学、微纳尺度流动、高速界面流动"
+        ],
+        "titles": [
+          "教授",
+          "特聘教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科大西区，力学五楼603室"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 2000.9~2004.7中国科学技术大学近代力学系，理论与应用力学学士",
+          "2021.9 -- 2021.9 2004.9~2009.6中国科学技术大学近代力学系，流体力学 博士"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2009.6~2012.2中国科学技术大学，博士后",
+          "2021.9 -- 2021.9 2012.3~2012.8美国The Ohio State University，访问学者",
+          "2021.9 -- 2021.9 2014.8~2016.4美国The Ohio State University，访问教授",
+          "2021.9 -- 2021.9 2012.2~至今 中国科学技术大学近代力学系，副教授、教授"
+        ],
+        "honors": [
+          "国家重大人才工程特聘教授入选者",
+          "荣获首届钱学森杰出青年奖、中国力学学会青年科技奖、全国徐芝纶力学优秀教师奖、省级教坛新秀、教育部自然科学奖二等奖等荣誉奖励"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 同专业博导 同专业硕导 司廷 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/tsi/zh_CN/index.htm 教授 博士生导师 硕士生导师 电子邮箱： 学历：博士研究生毕业 办公地点：中国科大西区，力学五楼603室 联系方式：安徽省合肥市蜀山区中国科大西区近代力学系，230027 学位：博士 毕业院校：中国科学技术大学 学科： 力学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ],
+        "groups": [
+          "表界面流体物理实验室",
+          "SIPF实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/zdylm/988752/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/zdylm/988753/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tsi/zh_CN/zdylm/988754/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9dea2524d0e4f12e"
+      ]
+    }
+  ]
+}

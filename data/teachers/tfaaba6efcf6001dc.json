@@ -1,0 +1,125 @@
+{
+  "id": "tfaaba6efcf6001dc",
+  "name": "孙经纬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "孙经纬"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8405"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunjingwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5ba85773d1204d76",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b194fb58fee25b6cf6bff31eda8aecc0a8448d6b5801564dacbd07db5f8b1402",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunjingwei/zh_CN",
+        "faculty:8405"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "孙经纬"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "高性能计算",
+          "性能评测与建模",
+          "高效深度学习推理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "sunjw@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "孙经纬 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0113/c23239a579719/page.htm"
+        }
+      ],
+      "id": "s69b403fea3b4c14b",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "98a5a804cc175f983cb4c377f3a107960a1c346a75309905b8a142dc49e961b6",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0113/c23239a579719/page.htm",
+        "email:sunjw@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunjingwei/zh_CN/index.htm",
+      "id": "s6c785f56702f68a2",
+      "fetched_at": "2026-12-29T16:29:00.517Z",
+      "content_hash": "19fa74749d6286bd6b777c4a5623d5a0910824a9843082944fb5a3080e33ea50",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙经纬"
+        ],
+        "directions": [
+          "高性能计算",
+          "性能建模与仿真",
+          "高效AI推理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "中国科学技术大学 计算机软件与理论 博士 2014年9月~2020年7月 中国科学技术大学 计算机科学与技术 本科 2010年9月~2014年6月"
+        ],
+        "experience": [
+          "2026年4月~ 中国科学技术大学 副教授 2022年8月~2026年3月 中国科学技术大学 特任副研究员 2020年8月~2022年7月 中国科学技术大学 博士后研究员 访问经历 2021年12月~2022年3月 微软亚洲研究院 系统与网络组 2018年3月~2018年9月 苏黎世联邦理工学院 Scalable Parallel Computing Laboratory"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学",
+          "url": "https://faculty.ustc.edu.cn/sunjingwei/zh_CN/zdylm/989710/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生",
+          "url": "https://faculty.ustc.edu.cn/sunjingwei/zh_CN/zdylm/989712/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfaaba6efcf6001dc"
+      ]
+    }
+  ]
+}

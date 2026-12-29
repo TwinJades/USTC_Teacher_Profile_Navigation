@@ -1,0 +1,80 @@
+{
+  "id": "t0ee5e6d2625d2490",
+  "name": "叶磊",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "叶磊"
+        ],
+        "units": [
+          "合肥物质研究院"
+        ],
+        "disciplines": [
+          "070204 等离子体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥物质研究院｜0702物理学｜070204 等离子体物理"
+        ],
+        "ids": [
+          "dslx:6571896"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（叶磊）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6571896"
+        }
+      ],
+      "id": "s643de3af0c726e19",
+      "fetched_at": "2026-12-29T16:10:56.926Z",
+      "content_hash": "16d370ffc5fe8b609d1c688ffe9df80f25a31eb2cd9f7f410be52e3f1e60bdfb",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571896"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "叶磊"
+        ],
+        "units": [
+          "研究生院科学岛分院（合肥物质院）"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、主要从事磁约束等离子体输运理论与大规模回旋动理学数值模拟研究，研究方向包括湍流输运、高能粒子物理、电磁回旋动理学模拟方法、高性能并行计算及聚变等离子体第一性原理模拟。长期致力于国内自主版权回旋动理学程序 NLT 的研发、维护及其在 EAST 物理实验分析中的应用，同时参与国际回旋动理学粒子模拟程序 GEM 的相关研究与开发。近年来发表 SCI 论文二十余篇，主持国家磁约束聚变能专项课题、中科院先导 B 专项课题、国家自然科学基金及中科院合肥大科学中心相关项目，多次在国内外学术会议作邀请报告。 **代表性研究成果** 1. Zhao, Pengfei; Ye, Lei*; Xiao, Xiaotao. Hybrid spectral semi-Lagrangian method for electromagnetic gyrokinetic simulations of Tokamak plasma. *Computer Physics Communications*, 2026, 320(3). 2. Liao, Dandan; Ye, Lei*; Zhao, Pengfei; Ren, Qilong; Xiang, Nong. Semi-implicit scheme for multi-species collision operators in Tokamak plasma simulations. *Computer Physics Communications*, 2026, 320(2). 3. Yang, Yuheng; Ye, Lei*; Chen, Yang; Xiang, Nong; Sun, Youwen. Gyrokinetic simulation of the interplay between ion temperature gradient turbulence and reversed shear Alfvén eigenmodes. *Nuclear Fusion*, 2025, 65(1). 4. Hu, Y. C.; Ye, Lei*; Gong, X. Z.; Garofalo, A. M.; Qian, J. P.; Huang, J.; Zhang, B.; Zhao, P. F.; Hu, Y. J.; Ren, Q. L.; et al. Gyrokinetic simulations of core turbulence and thermal transport in the high-(\beta_p) discharge on EAST. *Plasma Physics and Controlled Fusion*, 2023, 65(5):055023. 5. Ye, Lei; Chen, Yang; Fu, Guoyong. Nonlinear saturation of reverse shear Alfvén eigenmodes induced by kinetic electrons. *Nuclear Fusion*, 2022, 63(2):026004. 6. Ye, Lei; Xu, Yingfeng; Xiao, Xiaotao; Dai, Zongliang; Wang, Shaojie. A gyrokinetic continuum code based on the numerical Lie transform method. *Journal of Computational Physics*, 2016, 316:180–192. 更多研究成果详见 ORCID 学术主页：https://orcid.org/0000-0002-6505-6625"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜168 研究生院科学岛分院（合肥物质院）｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6571896"
+        ]
+      },
+      "id": "sfaacc54dfda48565",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "8a99f783b2491cb439ecc009a405dec0f85ece988c182379072dacf6f38565f2",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6571896"
+      ]
+    }
+  ]
+}

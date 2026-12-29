@@ -1,0 +1,128 @@
+{
+  "id": "t2ce7b97b668d3bfb",
+  "name": "侯文韬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "侯文韬"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6044"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7860c44d2c41f518",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "403a9d2f3809de87b572ad07248fd36ec08537f89bb0cca7526c348d650b8a93",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/houwentao/zh_CN",
+        "faculty:6044"
+      ]
+    },
+    {
+      "url": "https://biomed.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "生命科学与医学部 · 生命科学与医学部",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "侯文韬"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "侯文韬 个人页面",
+          "url": "http://biomed.ustc.edu.cn/2023/1012/c41923a735613/page.htm"
+        }
+      ],
+      "id": "sf7c59b374049c93d",
+      "fetched_at": "2026-12-29T16:45:56.909Z",
+      "content_hash": "af9a8d762cd6b7dadf00eb5a0fcf8efaea41513f4de57f6ee68c33762e4a9819",
+      "collector": "colleges",
+      "anchors": [
+        "biomed.ustc.edu.cn/2023/1012/c41923a735613/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/index.htm",
+      "id": "s927ed155d6d182c5",
+      "fetched_at": "2026-12-29T16:41:21.254Z",
+      "content_hash": "921493b25d3ce09bc79778f89df79667efa7c32614ea3035b8509b7a7954fa6a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "侯文韬"
+        ],
+        "emails": [
+          "todvince@mail.ustc.edu.cn"
+        ],
+        "ids": [
+          "email:todvince@mail.ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/zhym/162384/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/jxzy/162385/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/skxx/162386/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/jxcg/162387/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/hjxx/162388/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/houwentao/zh_CN/zsxx/162389/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2ce7b97b668d3bfb",
+        "email:todvince@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

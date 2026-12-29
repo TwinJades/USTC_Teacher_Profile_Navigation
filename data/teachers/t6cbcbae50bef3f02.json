@@ -1,0 +1,110 @@
+{
+  "id": "t6cbcbae50bef3f02",
+  "name": "郑泽敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "郑泽敏"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7658"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s32c6fb8f51008c8f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "745f8916563622b409c32e4312911f5e792a2c606e777944598e2bfc043f97ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengzemin/zh_CN",
+        "faculty:7658"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/index.htm",
+      "id": "s288133af133b30ad",
+      "fetched_at": "2026-12-29T16:37:18.045Z",
+      "content_hash": "c3cdd23f9326ff0d875ab04eed2e7499794f9bbac94cee666495339805dfa081",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑泽敏"
+        ],
+        "directions": [
+          "高维统计推断",
+          "变量选择",
+          "分类及相关的大数据问题"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "offices": [
+          "Room 1021, The School of Management"
+        ],
+        "education": [
+          "2010年 - 2015年，美国南加州大学，应用数学专业，博士",
+          "2006年 - 2010年，中国科学技术大学，数学与应用数学专业，学士"
+        ],
+        "experience": [
+          "2017年 --- 至今，中国科学技术大学，管理学院统计与金融系，教授",
+          "2015年 - 2017年，中国科学技术大学，管理学院统计与金融系，副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/zhym/214032/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/jxzy/214033/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/skxx/214034/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/jxcg/214035/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/hjxx/214036/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzemin/zh_CN/zsxx/214037/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6cbcbae50bef3f02"
+      ]
+    }
+  ]
+}

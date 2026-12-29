@@ -1,0 +1,109 @@
+{
+  "id": "t452b3e871b856ea5",
+  "name": "张寒",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张寒"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "ids": [
+          "faculty:26512"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghan12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s33f383c2ecf05c39",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d12336e2df5f8395a1613c9491ba1417aeac7c9fea64707da7f8ca799cf72dd1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghan12/zh_CN",
+        "faculty:26512"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghan12/zh_CN/index.htm",
+      "id": "sd909632407890eb8",
+      "fetched_at": "2026-12-29T16:29:03.179Z",
+      "content_hash": "08be846f2c6d99151b8eea928c7ff3aecb7a583b55d7f88053070f3a07a4bea7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张寒"
+        ],
+        "directions": [
+          "人工智能驱动的计算流体力学与计算风工程",
+          "复杂风环境数字孪生模型",
+          "新能源结构空气动力效应智能优化设计",
+          "工业软件"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "emails": [
+          "han.zhang@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学苏州高等研究院思贤楼216"
+        ],
+        "education": [
+          "2019年本科毕业于东南大学",
+          "后本科直博留校继续攻读博士学位",
+          "2023年博士毕业",
+          "2022年至2023年受国家公派留学资助赴新加坡国立大学淡马锡实验室开展联合培养博士生项目",
+          "2024年至2025年在香港理工大学开展博士后研究"
+        ],
+        "experience": [
+          "2025年加入中国科学技术大学苏州高等研究院。",
+          "2023年至2024年在南方科技大学担任访问研究学者，2024年至2025年在香港理工大学开展博士后研究。"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "23年受国家公派留学资助赴新加坡国立大学淡马锡实验室"
+        ],
+        "ids": [
+          "email:han.zhang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghan12/zh_CN/zdylm/1002059/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghan12/zh_CN/zdylm/1002060/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghan12/zh_CN/zdylm/1002061/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t452b3e871b856ea5",
+        "email:han.zhang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

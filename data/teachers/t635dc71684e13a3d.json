@@ -1,0 +1,91 @@
+{
+  "id": "t635dc71684e13a3d",
+  "name": "丁浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "丁浩"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:3971"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc0596223dcb8b526",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1823ef42826db07a027c2c4256642af7fc21dc1967e5ad33e023f5cf6c3dddce",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dinghao/zh_CN",
+        "faculty:3971"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/index.htm",
+      "id": "s88142a18f061cf91",
+      "fetched_at": "2026-12-29T16:35:33.242Z",
+      "content_hash": "6c80fac855e6b827735646c05f369567b50d848006a3480e2ade450c86f8c7d8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁浩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/zhym/96048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/jxzy/96049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/skxx/96050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/jxcg/96051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/hjxx/96052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dinghao/zh_CN/zsxx/96053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t635dc71684e13a3d"
+      ]
+    }
+  ]
+}

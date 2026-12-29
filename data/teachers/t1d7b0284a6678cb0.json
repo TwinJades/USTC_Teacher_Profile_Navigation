@@ -1,0 +1,217 @@
+{
+  "id": "t1d7b0284a6678cb0",
+  "name": "陈杨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "陈杨"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4877"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f749b74113a1a20",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "c0d1430a544549456a40102cebb0c1ae925144d91b9cf67c80f53e9a2dd21c0c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyang/zh_CN",
+        "faculty:4877"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4962&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：仪器科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈杨"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:4877"
+        ],
+        "disciplines": [
+          "仪器科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa6616994d3925aac",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "42a4b8bed6f68f2a289bc670bacdcaecdbc0b36236d3a65130c004eb1e64eaee",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenyang/zh_CN",
+        "faculty:4877"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈杨"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "微纳光学",
+          "微纳光电器件",
+          "超材料与超表面"
+        ],
+        "titles": [
+          "特任教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈杨 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2022/0415/c19780a552008/page.htm"
+        }
+      ],
+      "id": "s684d30dce5e25b2c",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "d51bf9dba372bbbef6ef53fcd947ffd64e4ddca15ddaaec6543a4d1386821265",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2022/0415/c19780a552008/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/index.htm",
+      "id": "s24a6293ef7097314",
+      "fetched_at": "2026-12-29T16:29:01.166Z",
+      "content_hash": "7975492f15767de82b6ebad4a2f3ab73f394203be5343837b5e6e71be69858ed",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈杨"
+        ],
+        "directions": [
+          "光学超表面和超材料",
+          "微纳光子学"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "cyang_phys@ustc.edu.cn"
+        ],
+        "education": [
+          "2010.9 -- 2016.6 中国科学技术大学 精密仪器及机械 研究生(博士)毕业 博士",
+          "2006.9 -- 2010.6 中国科学技术大学 物理学 本科 学士"
+        ],
+        "experience": [
+          "2019.3 -- 2021.9 National University of Singapore ECE Research Fellow 合作导师：Prof. Chengwei Qiu",
+          "2017.2 -- 2018.12 Missouri University of Science and Technology Department of Mechanical and Aerospace Engineering Post-doctoral Fellow 合作导师：Prof. Xiaodong Yang",
+          "2016.7 -- 2017.1 中国科学技术大学 精密仪器与机械 博士后 合作导师：褚家如教授"
+        ],
+        "honors": [
+          "获得中国科学技术大学杰出研究校长奖、首届中国光学工程学会PhotoniX Prize奖、首届中国激光青云奖和《麻省理工科技评论》亚太区35岁以下科技创新35人（MIT TR 35）"
+        ],
+        "recruitment": [
+          "我们研究组正处于快速发展期，经费充足，科研氛围浓厚，热忱欢迎对光物理，光学器件，微纳光电器件等领域感兴趣的同学加入我们团队，进行本科科研，攻读硕士和博士学位。",
+          "同时，我们也长期招聘博士后和副研究员，待遇从优。"
+        ],
+        "groups": [
+          "纳米光子器件与系统研究组",
+          "我们研究组",
+          "系和实验室",
+          "中国科学技术大学微纳米工程实验室",
+          "我们团队"
+        ],
+        "ids": [
+          "email:cyang_phys@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/zhym/20057/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/jxzy/20065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/skxx/20067/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/jxcg/20070/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/hjxx/20059/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenyang/zh_CN/zsxx/20060/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1d7b0284a6678cb0",
+        "email:cyang_phys@ustc.edu.cn"
+      ]
+    }
+  ]
+}

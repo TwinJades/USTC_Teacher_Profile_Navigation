@@ -1,0 +1,35 @@
+{
+  "id": "t25c5eaafa314581d",
+  "name": "蔡冉冉",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "蔡冉冉"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "cairanran@ustc.edu.cn"
+        ]
+      },
+      "id": "s04dfd5db864ac4b5",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "4cb9d03f965010ba49e573b805f8301ec27374f1c8c8c8ac136416a7fef27ef8",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:蔡冉冉:cairanran@ustc.edu.cn",
+        "email:cairanran@ustc.edu.cn"
+      ]
+    }
+  ]
+}

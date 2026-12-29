@@ -1,0 +1,80 @@
+{
+  "id": "ta2783fa1a7a4fa16",
+  "name": "邓家俊",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "邓家俊"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081002 信号与信息处理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜信息科学技术学院｜0810信息与通信工程｜081002 信号与信息处理"
+        ],
+        "ids": [
+          "dslx:6573363"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（邓家俊）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573363"
+        }
+      ],
+      "id": "s2372b0b0fa1a1cf9",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "cc336d2c8783140f316eb91de2c88f07ab0faa3bda4806d957f0fe594695f124",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573363"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "邓家俊"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "disciplines": [
+          "081000 信息与通信工程"
+        ],
+        "directions": [
+          "1、计算机视觉、多模态大模型、自动驾驶、具身智能"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜210 信息科学技术学院｜081000 信息与通信工程｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573363"
+        ]
+      },
+      "id": "s1f2e5dfb9378bb33",
+      "fetched_at": "2026-12-29T16:10:56.948Z",
+      "content_hash": "d95364378a06b7c2566f46d154b1ba99824c57841ef950bf03327dbf1cfa434f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573363"
+      ]
+    }
+  ]
+}

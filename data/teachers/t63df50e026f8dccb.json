@@ -1,0 +1,90 @@
+{
+  "id": "t63df50e026f8dccb",
+  "name": "张林鹤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "张林鹤"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:4462"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf3aa2d2f959a9a9d",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "9da2247118a80a1ecb39b8e8a27948e0fe1677ad79a1a430e8ee27a781938941",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanglinhe/zh_CN",
+        "faculty:4462"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/index.htm",
+      "id": "s7f8b37e4c6b583a6",
+      "fetched_at": "2026-12-29T16:38:51.933Z",
+      "content_hash": "2140714c08d4b831a5e5af59b95733e3e26b518cb07c4e9765c34cfe80c2903d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张林鹤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/zhym/111760/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/jxzy/111761/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/skxx/111762/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/jxcg/111763/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/hjxx/111764/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglinhe/zh_CN/zsxx/111765/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t63df50e026f8dccb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ta2b2547419792325",
+  "name": "阿里",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "阿里",
+          "Altyeb Ali Abaker Omer"
+        ],
+        "units": [
+          "Department of Optics",
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24112"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ali12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9504e501bfabcf5b",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "91740d0d6a53d175a0b201f1683597a078d7a4be288a6879afcf23407fbc94f2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ali12/zh_CN",
+        "faculty:24112"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ali12/zh_CN/index.htm",
+      "id": "se1ad7a09e696a975",
+      "fetched_at": "2026-12-29T16:35:18.601Z",
+      "content_hash": "16ee70855711170e184bef9f34b1a4e0ca6b7dce46f3b250077643434cf6404e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "阿里",
+          "Altyeb Ali Abaker Omer"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "Agrivoltaic technologies",
+          "materials",
+          "fabrication",
+          "and application development. And 2. Greenhouse management",
+          "focusing on optimizing crop production and minimizing energy consumption."
+        ],
+        "education": [
+          "2019——2023 University of Science and Technology of China > Optical Engineering > 工学博士学位 > 研究生(博士)毕业",
+          "2016——2019 Kunming University of Science and Technology > 工程硕士专业学位 > 专科毕业",
+          "2008——2014 University of Sinnar > B.Sc. Mechanical Engineering > 工学学士学位 > 大学本科结业"
+        ],
+        "experience": [
+          "2023-至今 University of Science and Technology of China > Post-doctoral I am a postdoctoral researcher, and my research interests cover a range of areas, including the development of agrivoltaic technologies, materials, and application development. I am also interested in greenhouse management.",
+          "2014-2015 Ministry of Defense > Engineering Workshop for Car Maintenance and Rehabilitation > Maintenance Engineer"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta2b2547419792325"
+      ]
+    }
+  ]
+}

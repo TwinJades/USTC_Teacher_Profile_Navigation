@@ -1,0 +1,112 @@
+{
+  "id": "t2e259fbb68de0f2c",
+  "name": "杨振业",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "杨振业"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4943"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangzhenye/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc9a75f031e10522c",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b948f4ec2551b105c9793d77bd651282134918fa07feca90eaa1fdddaf4b19de",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangzhenye/zh_CN",
+        "faculty:4943"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杨振业"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4943"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangzhenye/zh_CN/index.htm"
+        }
+      ],
+      "id": "s898998c02be848b0",
+      "fetched_at": "2026-12-29T16:16:51.929Z",
+      "content_hash": "70fe65447e6f2f58e7080a954ca859699dffeac90540f210b3791db9e248d971",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangzhenye/zh_CN",
+        "faculty:4943"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangzhenye/zh_CN/index.htm",
+      "id": "s58004223acb7fe45",
+      "fetched_at": "2026-12-29T16:29:01.471Z",
+      "content_hash": "e5966ce47453ba7eca85727df1dbf088ec74bd9bb9d68e88a60a7621a7ebc9fc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨振业"
+        ],
+        "directions": [
+          "非整倍肿瘤细胞分裂及其免疫和代谢调控",
+          "抗肿瘤药物机理及新联合免疫治疗策略",
+          "细胞分裂调控与恶性肿瘤发生、发展的关系;"
+        ],
+        "education": [
+          "1999年9月~2005年6月， 中国科学院上海生命科学研究院，生物化学与细胞生物学研究所 ，细胞生物学 ，研究生(博士)毕业 ，博士",
+          "1995年9月~1999年6月， 上海交通大学 ，细胞生物学 ，本科 ，学士"
+        ],
+        "experience": [
+          "2012年3月~至今， 中国科学技术大学",
+          "2010年12月~2012年2月， 美国国立癌症研究所",
+          "2005年12月~2010年11月， 纽约州立奥尔巴尼分校，Wadsworth研究中心"
+        ],
+        "groups": [
+          "中国科大-长春卓谊联合实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2e259fbb68de0f2c"
+      ]
+    }
+  ]
+}

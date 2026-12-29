@@ -1,0 +1,73 @@
+{
+  "id": "t233bc484c12dc653",
+  "name": "尹民",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "尹民"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 稀土发光02 纳米发光材料"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "yinmin@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63606912"
+        ]
+      },
+      "id": "se0efb7c4db1b3b13",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "3d00a8b70b4e5a75ac44ee2b5ade3d3fb5972dea57387179493f7e31b782a0a1",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:尹民:yinmin@ustc.edu.cn",
+        "email:yinmin@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "尹民"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "yinmin@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606912"
+        ]
+      },
+      "id": "sd4b3c16475fa741c",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "94300e0d3eb9e04abf367d073f43981702941952547aa42e631c57ff612087f7",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:尹民:yinmin@ustc.edu.cn",
+        "email:yinmin@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "t9278e091b68581dd",
+  "name": "申屠钧超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "申屠钧超"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2753"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbe7133e67856a0dd",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "ca961751bbc61f32d9d6f630aef57fa78e2e98009d00446577696118ca9d9170",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shentujunchao/zh_CN",
+        "faculty:2753"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "申屠钧超"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "stjc@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼514"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "申屠钧超 教师主页",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbacec43d2e00f8b8",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "da86cc6611b8ede778940627cdbf3bb692a92b87973f9cd755a08fdd5f311777",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/shentujunchao/zh_CN",
+        "email:stjc@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/index.htm",
+      "id": "sf998616fd8d0800d",
+      "fetched_at": "2026-12-29T16:29:02.694Z",
+      "content_hash": "e50d93a02467c67440bb2d224e65cde193792f4187306a729b1f9badcd5a1b46",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "申屠钧超"
+        ],
+        "directions": [
+          "代数"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/zhym/57072/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/jxzy/57073/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/skxx/57074/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/jxcg/57075/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/hjxx/57076/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shentujunchao/zh_CN/zsxx/57077/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9278e091b68581dd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "t10592707b1bd08e4",
+  "name": "李炎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "李炎",
+          "Li Yan"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24104"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liyannn/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2a848c4c659df23d",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "c30d63a628acbeacd97cf2179ed6b9dfca04e12a89dd681c7735db8156b3c52a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liyannn/zh_CN",
+        "faculty:24104"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liyannn/zh_CN/index.htm",
+      "id": "s6f3fb24add4f804e",
+      "fetched_at": "2026-12-29T16:29:00.990Z",
+      "content_hash": "dca74af4c706740e43130088691020c8e3b0091cba2eb1fff94030a2df7d14c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李炎",
+          "Li Yan"
+        ],
+        "directions": [
+          "精准合成化学",
+          "金属酶/生物催化",
+          "自由基/偶联反应"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "education": [
+          "获应用化学理学学士学位",
+          "2018年保送至中国科学技术大学合肥微尺度物质科学国家研究中心攻读博士学位",
+          "2023年获有机化学理学博士学位",
+          "2023年至2025年在该中心从事博士后研究",
+          "曾获中国科学院优秀博士学位论文奖、中科院院长特别奖、安徽省优秀毕业生等多项荣誉",
+          "入选2023年博士后创新人才支持计划"
+        ],
+        "experience": [
+          "2023年至2025年在该中心从事博士后研究，现为精准智能化学全国重点实验室特任副研究员。"
+        ],
+        "honors": [
+          "入选2023年博士后创新人才支持计划"
+        ],
+        "groups": [
+          "现为精准智能化学全国重点实验室"
+        ],
+        "birth_year": 1995
+      },
+      "collector": "detail",
+      "anchors": [
+        "t10592707b1bd08e4"
+      ]
+    }
+  ]
+}

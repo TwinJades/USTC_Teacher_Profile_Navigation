@@ -1,0 +1,40 @@
+{
+  "id": "td1fcc346865bcbe7",
+  "name": "曹梦月",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "曹梦月"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "图论组合"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "caomengyue@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼609"
+        ]
+      },
+      "id": "s2792b1ae6cbc5798",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "313dae220ae81d8ed341e09193a29ac21eebf884031355b5e4739d4a54ae92ee",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:曹梦月:caomengyue@ustc.edu.cn",
+        "email:caomengyue@ustc.edu.cn"
+      ]
+    }
+  ]
+}

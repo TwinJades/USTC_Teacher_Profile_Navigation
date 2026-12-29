@@ -1,0 +1,97 @@
+{
+  "id": "tef41af9489cc6b49",
+  "name": "杨俊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "杨俊"
+        ],
+        "units": [
+          "烟草与健康研究中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:6990"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf5497741a1ae065c",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "d44937463b5430bee6b410ff3060af0bf52e28032fa3226c5034a72705a3c0a3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangjun/zh_CN",
+        "faculty:6990"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/index.htm",
+      "id": "sd2ad95fdfe3ff931",
+      "fetched_at": "2026-12-29T16:43:23.753Z",
+      "content_hash": "1a500c05c787af61afcff43a5663e96b723faf9f9cea2276fe284682a59a3e6d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨俊"
+        ],
+        "roles": [
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/zhym/192656/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/jxzy/192657/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/skxx/192658/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/jxcg/192659/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/hjxx/192660/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangjun/zh_CN/zsxx/192661/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tef41af9489cc6b49"
+      ]
+    }
+  ]
+}

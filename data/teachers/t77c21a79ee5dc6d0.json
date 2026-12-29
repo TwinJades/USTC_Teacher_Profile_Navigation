@@ -1,0 +1,84 @@
+{
+  "id": "t77c21a79ee5dc6d0",
+  "name": "张强",
+  "sources": [
+    {
+      "url": "https://saids.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "人工智能与数据科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张强"
+        ],
+        "units": [
+          "人工智能与数据科学学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张强 个人页面",
+          "url": "https://saids.ustc.edu.cn/2026/0910/c36363a752888/page.htm"
+        }
+      ],
+      "id": "s228225f5faa75987",
+      "fetched_at": "2026-12-29T16:45:55.155Z",
+      "content_hash": "910ab4859b3dba2c36ff30818ecb19eacb24276bfce5adb7aef49f8c92233715",
+      "collector": "colleges",
+      "anchors": [
+        "saids.ustc.edu.cn/2026/0910/c36363a752888/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://saids.ustc.edu.cn/2026/0910/c36363a752888/page.htm",
+      "title": "张强 · 学院主页",
+      "id": "s514932ae20090bbb",
+      "fetched_at": "2026-12-29T17:13:38.088Z",
+      "content_hash": "97d1a184ff7ba456f727321802737ffbfea3318bd28203e7fc8932282faa53d8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张强"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "directions": [
+          "具身智能",
+          "人形机器人"
+        ],
+        "emails": [
+          "jonyzhang@ustc.edu.cn"
+        ],
+        "experience": [
+          "在博士期间，他曾任北京人形机器人创新中心（国家地方共建具身智能机器人创新中心）首席研究员、学术委员会主任，带领“天工”相关团队开展前沿研究。"
+        ],
+        "groups": [
+          "相关团队"
+        ],
+        "ids": [
+          "github:jonyzhang2023",
+          "email:jonyzhang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://jonyzhang2023.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t77c21a79ee5dc6d0",
+        "email:jonyzhang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

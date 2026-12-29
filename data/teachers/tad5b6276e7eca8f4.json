@@ -1,0 +1,83 @@
+{
+  "id": "tad5b6276e7eca8f4",
+  "name": "王青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "王青"
+        ],
+        "units": [
+          "语言科学交叉研究中心",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:5219"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangqing12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdab9bac541d2da8b",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "60295e5007f51b3c4704a0d9977126891c4c9f7990a71107f4f9558c671fa5f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangqing12/zh_CN",
+        "faculty:5219"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangqing12/zh_CN/index.htm",
+      "id": "s2fb78936094e119c",
+      "fetched_at": "2026-12-29T16:29:01.978Z",
+      "content_hash": "df7d8cefd28015eeef6bec194c742f095f2fc07bd6cc518adb80e06b22089f8d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王青"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangqing12/zh_CN/zdylm/997208/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangqing12/zh_CN/zdylm/997209/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangqing12/zh_CN/zdylm/997210/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tad5b6276e7eca8f4"
+      ]
+    }
+  ]
+}

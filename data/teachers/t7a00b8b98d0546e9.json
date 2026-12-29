@@ -1,0 +1,131 @@
+{
+  "id": "t7a00b8b98d0546e9",
+  "name": "斯骏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "斯骏"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:5543"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9fa76b41287f34b1",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d44b5f9ac1d89a2fabc7b28e0bdf59382b9d64aac58e9c83b5729eea47421d6d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sijun/zh_CN",
+        "faculty:5543"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "斯骏"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "juns@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "斯骏 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602584/page.htm"
+        }
+      ],
+      "id": "sb3d81921d0913e39",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "aeccd2c02a6f04f17b4a019ae14ad3afae74b3821ec41ffbcda1051508c99473",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602584/page.htm",
+        "email:juns@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/index.htm",
+      "id": "s6328de9332761976",
+      "fetched_at": "2026-12-29T16:29:02.406Z",
+      "content_hash": "dec8488eda7e8fc31aeb97b9a500885567a01d85c073ad14b160c3b7f14cd13f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "斯骏"
+        ],
+        "education": [
+          "1987.9-1991.6，安徽师范大学英语专业本科",
+          "1997.9-2000.6，中国科技大学外语系语言学及应用语言学硕士"
+        ],
+        "experience": [
+          "1991.7-1997.8，马鞍山商业高等专科学校(现安徽工业大学）英语教师",
+          "2000.7-至今，中国科学技术大学外语系教师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/zhym/146352/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/jxzy/146353/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/skxx/146354/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/jxcg/146355/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/hjxx/146356/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sijun/zh_CN/zsxx/146357/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7a00b8b98d0546e9"
+      ]
+    }
+  ]
+}

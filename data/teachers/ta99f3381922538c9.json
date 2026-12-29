@@ -1,0 +1,143 @@
+{
+  "id": "ta99f3381922538c9",
+  "name": "梁樑",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "梁樑"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2286"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s57a90dea047fc07f",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bb08d21b6865e98b76816a061e4f7c762297d182f0178d0ba25a49c78758038e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liangliang/zh_CN",
+        "faculty:2286"
+      ]
+    },
+    {
+      "url": "https://bs.ustc.edu.cn/chinese/teachers.php?type=cl",
+      "kind": "college",
+      "title": "科技商学院、管理学院 · 国家级人才项目 | 中国科学技术大学科技商学院、管理学院",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "梁樑"
+        ],
+        "units": [
+          "科技商学院、管理学院"
+        ],
+        "directions": [
+          "运筹"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "梁樑 个人页面",
+          "url": "https://bs.ustc.edu.cn/chinese/profile-108.html"
+        }
+      ],
+      "id": "se13c02cea97ef829",
+      "fetched_at": "2026-12-29T16:45:56.868Z",
+      "content_hash": "3b31a246db331cf7ccdb49431e45fecc93acefb2b18bc0910917c0ed24d5a474",
+      "collector": "colleges",
+      "anchors": [
+        "bs.ustc.edu.cn/chinese/profile-108.html"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/index.htm",
+      "id": "s39aacb165383155a",
+      "fetched_at": "2026-12-29T16:29:02.744Z",
+      "content_hash": "b5b77cccbee036ecb9d7b79b81d874c7ea296f9ea09d274f698109e9ff96a52a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "梁樑"
+        ],
+        "directions": [
+          "运筹"
+        ],
+        "titles": [
+          "中国科学技术大学管理学院教授",
+          "教授"
+        ],
+        "roles": [],
+        "education": [
+          "东南大学系统工程专业博士"
+        ],
+        "honors": [
+          "教育部长江学者特聘教授",
+          "曾获得国家杰出青年科学基金资助和入选新世纪百千万人才工程国家级人选",
+          "2012年获得复旦管理学杰出贡献奖",
+          "一人获得教育部博士新人奖",
+          "三人获得中国科学院院长奖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/zhym/42128/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/jxzy/42129/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/skxx/42130/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/jxcg/42131/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/hjxx/42132/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liangliang/zh_CN/zsxx/42133/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta99f3381922538c9"
+      ]
+    }
+  ]
+}

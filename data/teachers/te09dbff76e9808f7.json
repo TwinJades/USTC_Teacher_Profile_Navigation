@@ -1,0 +1,40 @@
+{
+  "id": "te09dbff76e9808f7",
+  "name": "蔡逸",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "蔡逸"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算数学"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "caiyi0210@ustc.edu.cn"
+        ],
+        "offices": [
+          "1502"
+        ]
+      },
+      "id": "sfbc408486b60f84b",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b3dc5575aee1d5ab1c982384565ed3a99ba2772f9052f30936460eae0165d6de",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:蔡逸:caiyi0210@ustc.edu.cn",
+        "email:caiyi0210@ustc.edu.cn"
+      ]
+    }
+  ]
+}

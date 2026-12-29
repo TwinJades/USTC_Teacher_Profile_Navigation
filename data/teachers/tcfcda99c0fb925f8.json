@@ -1,0 +1,236 @@
+{
+  "id": "tcfcda99c0fb925f8",
+  "name": "王怿璞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "王怿璞"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1998"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyipu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s46da2e9d005d7b5b",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "fbddb08913c6eeb1d18a939bff694b3868060155c6602c19f81bef61fca628cd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyipu/zh_CN",
+        "faculty:1998"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王怿璞"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070802 空间物理学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0708地球物理学｜070802 空间物理学"
+        ],
+        "ids": [
+          "dslx:6572627"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王怿璞）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572627"
+        }
+      ],
+      "id": "s50c1c8f48b19ff0f",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "f12b7d9cad639f752704d5c65f33c4903be651971b411d25b23d7ed2c4455b04",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572627"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王怿璞"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070800 地球物理学"
+        ],
+        "directions": [
+          "1、利用地球陆面和深空对地观测，围绕植被-大气相互作用中的碳水过程，致力于利用多源卫星遥感观测（被动微波、可见光和近红外），发展先进的植被关键参量物理反演算法，并用于植被-大气相互作用碳水循环研究。",
+          "2、协同利用地球深空卫星、近地轨道卫星协同探测，发展地球能量收支平衡反演方法，并用于太阳活动对地球能量平衡的影响研究。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070800 地球物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572627"
+        ]
+      },
+      "id": "sf4aac2e14a590e35",
+      "fetched_at": "2026-12-29T16:10:56.975Z",
+      "content_hash": "08a2876ced6f88e6170b5449e98b61ec53be9dc96c3e742ef2ff93f7a51b48d6",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572627"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyipu/zh_CN/index.htm",
+      "id": "s17085ad37a55e70f",
+      "fetched_at": "2026-12-29T16:29:00.729Z",
+      "content_hash": "3a87f91a68af6cb23390c0cefb5614749ceee3e0aab4eb4066bea648c9170e82",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王怿璞"
+        ],
+        "directions": [
+          "风云卫星多源协同观测的陆面蒸散发、植被总初级生产力物理反演算法",
+          "利用星-地协同观测和动态植被模型研究植被-云-大气相互作用",
+          "深度学习在卫星遥感植被碳水通量中的应用",
+          "利用行星地球深空探测研究地球能量平衡 招生要求（满足其一）：",
+          "了解植被-大气相互作用的物理过程",
+          "具有陆面模式",
+          "动态植被模式（CESM2",
+          "IBIS等）经验的同学优先考虑（面向大气",
+          "水文等学科背景）",
+          "熟悉时空深度学习前沿算法，能够自主搭建模型研究植被碳水参量（面向遥感、地理、生态等学科背景）",
+          "对上述1和2无背景但充满兴趣、有自己独立想法且愿意为之付出努力的同学，可特别考虑 研究项目：",
+          "中国科学技术大学人才启动经费，2025-2028，主持",
+          "国家自然科学基金面上项目: “协同风云卫星和地面通量多源观测研究全球陆面蒸散发对云变化响应，2025-2028，主持",
+          "双一流经费专项资金: “利用中国风云卫星多源测全天候反演森林碳水通量关键参数”，2024-2026，主持",
+          "双一流经费专项资金: “基于地球深空观测的XXX深度学习反演算法研究”，2026-2027，主持",
+          "国家自然科学基金青年项目C: “融合卫星微波和光学遥感观测的全天空地表蒸散发降尺度研究”，2021-2023，主持",
+          "基本科研业务费，2019-2021，主持",
+          "国家自然科学基金重点项目: “风云卫星遥感高分辨率陆气碳水通量技术和方法研究”，231万元，2024-2028，参与",
+          "国家自然科学基金重点项目: “基于星载双频测雨雷达反演中国雨季降水潜热垂直结构”，299万元，2019-2023，参与",
+          "安徽省自然科学基金联合基金，80万元，2023-2025，参与",
+          "国家重点研发计划课题：“对流云不同生命期中气溶胶影响云和降水的机理及反馈研究”",
+          "万元",
+          "-2021",
+          "参与 科研论文（十篇一作代表作）:",
+          "Wang, Y., Liu, Q., Li, R*., Hu, J., Zhang, P., Song, B.",
+          "(遥感领域Top 1 期刊)",
+          "Wang",
+          "Y.",
+          "Li",
+          "R.",
+          "Min",
+          "Q.",
+          "Fu",
+          "Zhong",
+          "L.",
+          "& Fu",
+          "Wang, Y., Li, R., Hu, J., Fu, Y., Duan, J., & Cheng, Y.",
+          "Hu",
+          "J.",
+          "X.",
+          "Kabeja",
+          "C.",
+          "& Wang",
+          "Wang, Y., Hu, J., Li, R., Zhang P, Song, B., Liu Q",
+          "Song",
+          "B.",
+          "Hailemariam",
+          "M.",
+          "& Duan",
+          "reanalysis and land surface models over East Asia. Geophysical Research Letters",
+          ", e2022GL102706. (Nature Index 期刊)",
+          "Wang, Y., Li, R., Song, B., & Hu, J.",
+          ", e2023JD039246. (Nature Index 期刊)",
+          "Wang, Y., Hu, J., Li, R., Song, B., & Hailemariam, M.",
+          "（林学类Top2期刊）",
+          "Duan",
+          "Cheng",
+          "& Song",
+          ", e2021JD035239. (Nature Index 期刊) 独立/协助指导学生发表的科研论文（本人加粗）:",
+          "Bu",
+          "F.",
+          "Liu",
+          "Zhang",
+          "P.",
+          "Chen",
+          "H.",
+          "Y*.",
+          "& Li",
+          "–462. （独立指导",
+          "本人通讯）",
+          "D.",
+          "... & Li",
+          ", e2024JD041425. （协助指导）",
+          "Liu, Q., Zhang, P., Wang, Y., Hu, J., & Li, R.",
+          ", e2025JD043823.（协助指导）",
+          "Wu",
+          "S.",
+          "Zhang P.",
+          "Hong D.",
+          "and Li"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "2020年博士毕业于中国科学技术大学大气科学专业"
+        ],
+        "experience": [
+          "现任国际气象学与大气科学协会（IAMAS）中国委员会青年工作组成员、国际大气环境遥感学会（AERSS）天气探测工作组邀请专家、国际数字地球学会中国国家委员会水圈专委会青年委员、中国气象局气象探测中心重点创新团队骨干。"
+        ],
+        "groups": [
+          "中国气象局气象探测中心重点创新团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcfcda99c0fb925f8"
+      ]
+    }
+  ]
+}

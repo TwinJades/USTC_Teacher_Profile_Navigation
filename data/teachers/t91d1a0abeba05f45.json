@@ -1,0 +1,222 @@
+{
+  "id": "t91d1a0abeba05f45",
+  "name": "盛东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "盛东"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8225"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se361928bb576d7de",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "3fad79360054797b90776ef66cb4513cfd54feca38c5133290985ba2d13db635",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shengdong/zh_CN",
+        "faculty:8225"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "盛东"
+        ],
+        "units": [
+          "工程科学学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "080401 精密仪器及机械",
+          "070203 原子与分子物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜工程科学学院｜0804仪器科学与技术｜080401 精密仪器及机械",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0804仪器科学与技术｜080401 精密仪器及机械"
+        ],
+        "ids": [
+          "dslx:5684"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（盛东）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=5684"
+        }
+      ],
+      "id": "sead925584d2e6b4e",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "9f9f2aa96925639db2a3a22793580706f9fed12388558718d7e887da843d349b",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5684"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "盛东"
+        ],
+        "units": [
+          "工程科学学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "080400 仪器科学与技术",
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、原子器件",
+          "2、精密测量"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜209 工程科学学院｜080400 仪器科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜080400 仪器科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:5684"
+        ]
+      },
+      "id": "sc68b544394c4ff4f",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "874bc9277f9eac966675d695664c13ec27b4cce3b4d049d53baa1c83d1618fca",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:5684"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "盛东"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "基本物理对称性测量",
+          "原子磁力仪",
+          "共磁力仪"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "盛东 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414017/page.htm"
+        }
+      ],
+      "id": "s5e810bcbad3c97b4",
+      "fetched_at": "2026-12-29T16:45:53.775Z",
+      "content_hash": "2285f9e26b30c9a609de5361a540d2aafe0651219916a9b0709a2cb0ff6d6e77",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0304/c19780a414017/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/index.htm",
+      "id": "sa82190c669e72412",
+      "fetched_at": "2026-12-29T16:42:20.979Z",
+      "content_hash": "b45fa48c709bf4a30d62f21d299fe3c83a1b7fef64fc1abd13db22dbfabd1f2a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "盛东"
+        ],
+        "offices": [
+          "西区科技实验楼东楼115室"
+        ],
+        "groups": [
+          "我们是中国科大原子器件实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/zhym/232176/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/jxzy/232177/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/skxx/232178/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/jxcg/232179/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/hjxx/232180/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/zsxx/232181/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t91d1a0abeba05f45"
+      ]
+    }
+  ]
+}

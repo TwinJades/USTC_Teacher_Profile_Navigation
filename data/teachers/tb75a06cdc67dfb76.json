@@ -1,0 +1,133 @@
+{
+  "id": "tb75a06cdc67dfb76",
+  "name": "李嘉树",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "李嘉树"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:20378"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lijiashu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5c39b3fa91bd0f1b",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "fb361935ca9cf8ae38be8aa285d3263367f2e748a1be9864dd35245db7254884",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lijiashu/zh_CN",
+        "faculty:20378"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李嘉树"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "中共党史，改革开放史"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李嘉树 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597038/page.htm"
+        }
+      ],
+      "id": "s101e0ef63ee47f81",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "015ff71afa48a89be4b318d249de6de68d53edb5a68af274017392bb0028eaae",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0330/c30298a597038/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lijiashu/zh_CN/index.htm",
+      "id": "s42765dea1b70f1e0",
+      "fetched_at": "2026-12-29T16:29:01.378Z",
+      "content_hash": "612feca9ba10f4f3508e3bc405a19c803bcd1e1887002ab8672c05223b54eda2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李嘉树"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "lijiashu@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学（东区）马克思主义学院"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ],
+        "ids": [
+          "email:lijiashu@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/lijiashu/zh_CN/zdylm/943079/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lijiashu/zh_CN/zdylm/943080/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lijiashu/zh_CN/zdylm/943081/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb75a06cdc67dfb76",
+        "email:lijiashu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

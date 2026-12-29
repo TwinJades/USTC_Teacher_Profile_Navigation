@@ -1,0 +1,112 @@
+{
+  "id": "tbcc614e1b67f0f1f",
+  "name": "苏觉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "苏觉"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7888"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sujue/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c7a9c5cdf8d7ad3",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d82c05702452efedc8fe49ca1d91df160413d1e971107e99e32d867d7ce9a733",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sujue/zh_CN",
+        "faculty:7888"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2593/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 讲师及其他",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "苏觉"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "光纤技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "苏觉 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2593a190454/page.htm"
+        }
+      ],
+      "id": "s87370240c1f6f7b3",
+      "fetched_at": "2026-12-29T16:45:56.757Z",
+      "content_hash": "5e606af0bc91d15aed66020a8650684329f350009580a632820c1642f7c88d7c",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2593a190454/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sujue/zh_CN/index.htm",
+      "id": "s879f42163c1c79ea",
+      "fetched_at": "2026-12-29T16:29:02.377Z",
+      "content_hash": "52c82029b72c4a3d6592fcfd01339e9b1d4c78706cf6ee907ba8df7fcd0968b5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苏觉"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 苏觉 的个人主页 http://faculty.ustc.edu.cn/sujue/zh_CN/index.htm 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sujue/zh_CN/zdylm/995778/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sujue/zh_CN/zdylm/995779/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sujue/zh_CN/zdylm/995780/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbcc614e1b67f0f1f"
+      ]
+    }
+  ]
+}

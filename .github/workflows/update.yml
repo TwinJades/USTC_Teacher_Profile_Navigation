@@ -1,0 +1,166 @@
+name: Weekly data update
+
+on:
+  schedule:
+    # 每周一北京时间 09:17（UTC 01:17）
+    - cron: '17 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Update data, test and build
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore data branch snapshot and keep main summaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .task-work
+          remote_data="$(git ls-remote --heads origin data)"
+          if [ -n "$remote_data" ]; then
+            git fetch --no-tags origin data:refs/remotes/origin/data
+            for path in data/teachers data/maintenance.json data/queue.json; do
+              if git cat-file -e "refs/remotes/origin/data:$path" 2>/dev/null; then
+                rm -rf -- "$path"
+                git checkout refs/remotes/origin/data -- "$path"
+              fi
+            done
+          fi
+
+      - name: Fetch sources and check links
+        run: npm run update
+
+      - name: Refresh AI review queue
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -f data/queue.json
+          npm run ai -- queue
+          if [ -f .task-work/ai/queue.json ]; then
+            mkdir -p data
+            cp .task-work/ai/queue.json data/queue.json
+          fi
+          test -f data/queue.json
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build site
+        run: npm run build
+
+      - name: Publish data branch snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          worktree=".task-work/data-branch"
+          rm -rf "$worktree"
+          git worktree add --detach "$worktree"
+          cd "$worktree"
+          if git rev-parse --verify --quiet refs/remotes/origin/data >/dev/null; then
+            git checkout -B data refs/remotes/origin/data
+          else
+            git checkout --orphan data
+            git rm -rf --cached . >/dev/null 2>&1 || true
+            find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fi
+          rm -rf data/teachers data/summaries
+          mkdir -p data/teachers
+          cp -R "$GITHUB_WORKSPACE/data/teachers/." data/teachers/
+          cp "$GITHUB_WORKSPACE/data/maintenance.json" data/maintenance.json
+          cp "$GITHUB_WORKSPACE/data/queue.json" data/queue.json
+          git add -A -- data
+          if git diff --cached --quiet; then
+            echo "data 分支快照没有变化。"
+          else
+            git commit -m "data: snapshot $(date -u +%Y-%m-%d)"
+            git push origin HEAD:data
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  notify:
+    name: Sync source anomaly issues
+    needs: update
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Load maintenance report from data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin data:refs/remotes/origin/data
+          mkdir -p data
+          if git cat-file -e refs/remotes/origin/data:data/maintenance.json 2>/dev/null; then
+            git show refs/remotes/origin/data:data/maintenance.json > data/maintenance.json
+          else
+            echo '{"issues":[],"recovered":[]}' > data/maintenance.json
+            echo "data 分支没有 data/maintenance.json，按空报告处理。"
+          fi
+          test -f data/maintenance.json
+
+      - name: Sync issues by source and type
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/issues.mjs --publish
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: update
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

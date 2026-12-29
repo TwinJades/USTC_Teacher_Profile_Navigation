@@ -1,0 +1,128 @@
+{
+  "id": "t8c3b8b583a714cfc",
+  "name": "陈涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "陈涛"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22584"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s91dead01606409d6",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "5eae2c755a6ce5ad218e7e5f61b7e268dbe91dffa89511332cc3e8adce64aae0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tchen/zh_CN",
+        "faculty:22584"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/index.htm",
+      "id": "sfc4b4d5d18c26958",
+      "fetched_at": "2026-12-29T16:34:24.631Z",
+      "content_hash": "c5da7234bd4b6c7d02ed2f399806c7e23eb0f4a95939703f8dccca731cf58a46",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈涛"
+        ],
+        "units": [
+          "中国科学技术大学",
+          "微电子学院"
+        ],
+        "directions": [
+          "简介"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "tchen@ustc.edu.cn"
+        ],
+        "experience": [
+          "2022年加入中国科学技术大学微电子学院，任特任教授，博士生导师。",
+          "2021年入选国家海外高层次人才计划，曾获荷兰科研机构（NWO）和荷兰企业局（RVO）资助从事衍生企业开发工作。",
+          "2022-至今 中国科学技术大学微电子学院，特任教授，博导",
+          "2016-2020 荷兰特温特大学，博士后",
+          "2015-2016 中科院半导体所，博士后"
+        ],
+        "honors": [
+          "2021年入选国家海外高层次人才计划"
+        ],
+        "recruitment": [
+          "长期欢迎有物理、电子工程、控制工程、人工智能等背景的本科生、研究生加入。",
+          "课题组开放博士后及特任研究员职位，欢迎在人工智能或复杂网络等领域具有研究经验、且内驱力强的博士毕业生来信咨询（tchen@ustc.edu.cn）。"
+        ],
+        "ids": [
+          "email:tchen@ustc.edu.cn"
+        ],
+        "birth_year": 1987,
+        "undergraduate": "长期欢迎有物理、电子工程、控制工程、人工智能等背景的本科生、研究生加入。"
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/zhym/684173/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/jxzy/684174/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/skxx/684175/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/jxcg/684176/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/hjxx/684177/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tchen/zh_CN/zsxx/684178/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8c3b8b583a714cfc",
+        "email:tchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

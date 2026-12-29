@@ -1,0 +1,76 @@
+{
+  "id": "t13e13f5fbf3c4beb",
+  "name": "杜鑫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "杜鑫"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:21660"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa9994673398dd7c5",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "ad894f54b5c17c91ee9207345bb8dc0c4bbc6203d5006ffd1b2bf536486e35ad",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duxin/zh_CN",
+        "faculty:21660"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duxin/zh_CN/index.htm",
+      "id": "s4c0c66c30d7db066",
+      "fetched_at": "2026-12-29T16:29:01.438Z",
+      "content_hash": "da7d2837de5e8767deb3069665eb44e436e81373df63c8728d3d9bcd8d50917f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杜鑫"
+        ],
+        "directions": [
+          "CO2封存模拟算法及封存机制",
+          "多孔介质复杂输运现象以及油藏数值模拟算法开发等方面"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "offices": [
+          "西校区力四楼625"
+        ],
+        "education": [
+          "于2017年获得中国科学技术大学理论与应用力学专业学士学位、2022年获得中国科学技术大学流体力学专业获得博士学位"
+        ],
+        "experience": [
+          "中国科学技术大学特任副研究员，于2017年获得中国科学技术大学理论与应用力学专业学士学位、2022年获得中国科学技术大学流体力学专业获得博士学位，主要从事渗流力学研究，具体研究兴趣包括CO2封存模拟算法及封存机制、多孔介质复杂输运现象以及油藏数值模拟算法开发等方面。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t13e13f5fbf3c4beb"
+      ]
+    }
+  ]
+}

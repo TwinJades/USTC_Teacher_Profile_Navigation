@@ -1,0 +1,62 @@
+{
+  "id": "t209c2b9b71e55024",
+  "name": "傅思成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "傅思成"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4046"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fusicheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2adb1132d9aa711f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "85f79a07e8bf3c6f83491a1627aae6d0ed9dd1f83298f7f09aa05d42f234c586",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fusicheng/zh_CN",
+        "faculty:4046"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fusicheng/zh_CN/index.htm",
+      "id": "s77f9f02d56294352",
+      "fetched_at": "2026-12-29T16:36:10.190Z",
+      "content_hash": "0f904aa6a86bcc6ad057f38204da4726600b16bc3de4c716468a9cb6f064c8da",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "傅思成"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t209c2b9b71e55024"
+      ]
+    }
+  ]
+}

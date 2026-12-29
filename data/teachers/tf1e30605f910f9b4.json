@@ -1,0 +1,105 @@
+{
+  "id": "tf1e30605f910f9b4",
+  "name": "邢凯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "邢凯"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:3337"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c8ce5851de369e0",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "19c5fbb61111e764228aa0d56c253810908c3772db4a23982e8813c2b1e39809",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xingkai/zh_CN",
+        "faculty:3337"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邢凯"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "大数据与云计算",
+          "金融/医学数据挖掘",
+          "操作系统"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "kxing@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "邢凯 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460140/page.htm"
+        }
+      ],
+      "id": "s4388cc0d60d4377e",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "88a8162fad94427515683afae6ede48cf4e027b19f56cf6b7e7ecf87723af13d",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460140/page.htm",
+        "email:kxing@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/index.htm",
+      "id": "s8097f1edbb28050e",
+      "fetched_at": "2026-12-29T16:29:01.442Z",
+      "content_hash": "3f20091d3b785b3b3183a4ee8e97e56a473cc9bc5ddcf1b0e48a47933685c646",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邢凯"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf1e30605f910f9b4"
+      ]
+    }
+  ]
+}

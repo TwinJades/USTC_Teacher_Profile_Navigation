@@ -1,0 +1,255 @@
+{
+  "id": "tdb9da2306f6dba92",
+  "name": "秦胜勇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4789"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44f5094129e43c14",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "d41f4903b86996113435dd6ce91ebf8de59bb08e21ddf8211d39c7ccc1d87ec2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinshengyong/zh_CN",
+        "faculty:4789"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070205 凝聚态物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070205 凝聚态物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070205 凝聚态物理"
+        ],
+        "ids": [
+          "dslx:3899"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（秦胜勇）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3899"
+        }
+      ],
+      "id": "sdd926e4c7a2f9e0f",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "1c348bdb15a059cd896995f813bc88c7a5c654174abc2d274342b37178d67782",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3899"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理学院",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、低维物理与表面物理",
+          "2、超导物理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:3899"
+        ]
+      },
+      "id": "sfe37dd706652ed8d",
+      "fetched_at": "2026-12-29T16:10:56.967Z",
+      "content_hash": "77dea30884124e43a0bddfb4cec215d470b0bd1e40411abdf7c06abbd13c1992",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3899"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 低维凝聚态物理02 表面物理"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "syqin@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600109"
+        ]
+      },
+      "id": "sbaa3a789eb97d8fe",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "67820d12b0747e9bb23c227a22e3f18a83db84d698d8f614e0c0390139ebb1ef",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:秦胜勇:syqin@ustc.edu.cn",
+        "email:syqin@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "syqin@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600109"
+        ]
+      },
+      "id": "s1db9a25c1f0ea379",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "4fae12921495f4f055adeccb83f2e36b64c5d8a9be27bb33733a4695b86efa03",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:秦胜勇:syqin@ustc.edu.cn",
+        "email:syqin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/index.htm",
+      "id": "s3bcd0b776bd150a0",
+      "fetched_at": "2026-12-29T16:39:00.972Z",
+      "content_hash": "ebe840455b074400d328b5c2d2ed207ccf13662da902488a4da62a0d69917a40",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦胜勇"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "directions": [
+          "新型超导材料的原子尺度结构和电子特性",
+          "量子低维系统的生长和表征",
+          "音叉原子力显微镜/光谱学",
+          "表面物理",
+          "新型低维材料"
+        ],
+        "groups": [
+          "S.Y.Qin's Research Group"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/zhym/122224/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/jxzy/122225/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/skxx/122226/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/jxcg/122227/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/hjxx/122228/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qinshengyong/zh_CN/zsxx/122229/list/index.htm"
+        },
+        {
+          "kind": "lab",
+          "title": "Hefei National Laboratory for Physical Sciences at Microscale",
+          "url": "http://www.hfnl.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdb9da2306f6dba92"
+      ]
+    }
+  ]
+}

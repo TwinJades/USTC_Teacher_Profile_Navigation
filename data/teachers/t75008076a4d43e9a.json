@@ -1,0 +1,71 @@
+{
+  "id": "t75008076a4d43e9a",
+  "name": "吴建飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "吴建飞"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:9290"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wujf/zh_CN/index.htm"
+        }
+      ],
+      "id": "s807b3c9da09ec650",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "cb59c2190c574b5d33c8d3d50c24d2ce23b65e84d0a26fb75dc6df4dbdf1b7cd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wujf/zh_CN",
+        "faculty:9290"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wujf/zh_CN/index.htm",
+      "id": "s50ae9e19c166e492",
+      "fetched_at": "2026-12-29T16:29:03.020Z",
+      "content_hash": "cbe3a3b61840938771879e32af98444b2b336dd52326b0ced583d1b0e7f4f368",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴建飞"
+        ],
+        "directions": [
+          "中高层大气"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2016年6月毕业于中国科学技术大学",
+          "在中国科学技术大学地球和空间科学学院进行博士后研究"
+        ],
+        "experience": [
+          "2016年6月至2018年7月，在中国科学技术大学地球和空间科学学院进行博士后研究；"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t75008076a4d43e9a"
+      ]
+    }
+  ]
+}

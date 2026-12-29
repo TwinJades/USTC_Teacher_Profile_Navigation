@@ -1,0 +1,90 @@
+{
+  "id": "t2296a3a5599047e5",
+  "name": "尹超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "尹超",
+          "Chao Yin"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9575"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yinchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdb7658c89fe67f3d",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "7a4954a67e195265255c257aaf9bed993c60fbc9bdbcae228f2a1f9af47bcd56",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yinchao/zh_CN",
+        "faculty:9575"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yinchao/zh_CN/index.htm",
+      "id": "s55ddd8d9b8f853df",
+      "fetched_at": "2026-12-29T16:29:02.181Z",
+      "content_hash": "d9063161be9e89fd62dddff9e3a05b539c68b19c4cfcd78492349ec055cccb96",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尹超",
+          "Chao Yin"
+        ],
+        "directions": [
+          "中子辐照诱导退火现象模拟",
+          "高熵合金/多组元合金的等离子体辐照效应"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "emails": [
+          "chaoyin@ustc.edu.cn"
+        ],
+        "offices": [
+          "西校区科技实验楼东南楼1513"
+        ],
+        "education": [
+          "2017至2021年在比利时攻读博士学位期间",
+          "2021至2024年在中国科学技术大学叶民友教授团队进行博士后研究",
+          "获得2020年比利时核学会青年科学竞赛 (BNS-YG Scientific Contest) 第三名、2020年欧洲核教育网博士生奖 (ENEN PhD Prize) 入围、2020年度中国科学技术大学墨子杰出青年特资津贴项目资助、2021-2022年度核科学技术学院“新奥博士后奖”等"
+        ],
+        "experience": [
+          "2021至2024年在中国科学技术大学叶民友教授团队进行博士后研究。",
+          "获得2020年比利时核学会青年科学竞赛 (BNS-YG Scientific Contest) 第三名、2020年欧洲核教育网博士生奖 (ENEN PhD Prize) 入围、2020年度中国科学技术大学墨子杰出青年特资津贴项目资助、2021-2022年度核科学技术学院“新奥博士后奖”等。"
+        ],
+        "groups": [
+          "021至2024年在中国科学技术大学叶民友教授团队"
+        ],
+        "ids": [
+          "email:chaoyin@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2296a3a5599047e5",
+        "email:chaoyin@ustc.edu.cn"
+      ]
+    }
+  ]
+}

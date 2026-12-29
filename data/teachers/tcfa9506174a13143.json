@@ -1,0 +1,92 @@
+{
+  "id": "tcfa9506174a13143",
+  "name": "陈小林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "陈小林"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1195"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiaolin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0c83af1098e20c16",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "c03606852acf7362603dc48bb0513a9159c19be0d82b9d026380caaf8e57ab0c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenxiaolin/zh_CN",
+        "faculty:1195"
+      ]
+    },
+    {
+      "url": "https://marx.ustc.edu.cn/szgl/list.htm",
+      "kind": "college",
+      "title": "马克思主义学院 · 专任教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈小林"
+        ],
+        "units": [
+          "马克思主义学院"
+        ],
+        "directions": [
+          "马克思主义基本原理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈小林 个人页面",
+          "url": "http://marx.ustc.edu.cn/2023/0329/c30298a596921/page.htm"
+        }
+      ],
+      "id": "s2280b7a5d6c6667e",
+      "fetched_at": "2026-12-29T16:45:57.241Z",
+      "content_hash": "c0a8be4bafbbe43e63c7ec41001f2d354080186284dce3885ddca50318d1edb5",
+      "collector": "colleges",
+      "anchors": [
+        "marx.ustc.edu.cn/2023/0329/c30298a596921/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenxiaolin/zh_CN/index.htm",
+      "id": "s4dea1f2ca268b3d6",
+      "fetched_at": "2026-12-29T16:40:21.028Z",
+      "content_hash": "c54a3789d5b41a9648d91100dfab0cf5836ebe89218dec3373931abf4ffc6aaa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈小林"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcfa9506174a13143"
+      ]
+    }
+  ]
+}

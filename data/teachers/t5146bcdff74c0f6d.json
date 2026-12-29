@@ -1,0 +1,107 @@
+{
+  "id": "t5146bcdff74c0f6d",
+  "name": "陈华平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "陈华平"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8810"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb150ee388b161937",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "05d986d307136fb6fceb814a53bc05b60eb0811f51bff7d2cb250b7a21f4794b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenhuaping/zh_CN",
+        "faculty:8810"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/index.htm",
+      "id": "sda7fc3909ba8c7a1",
+      "fetched_at": "2026-12-29T16:29:02.298Z",
+      "content_hash": "8c694654cc7117fa20abe92461b4c0f2c2b0d244760f72b73a39ae267f2ac036",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈华平"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1987年在中国科学技术大学取得计算机学士学位",
+          "并分别于1990年和1997年在中国科学技术大学取得计算机软件硕士学位和博士学位"
+        ],
+        "experience": [
+          "智能计算与应用实验室负责人",
+          "曾担任计算机学院执行院长",
+          "曾应邀在美国芝加哥大学、香港理工大学、香港城市大学等研究机构进行相关领域的学术访问与研究工作",
+          "现任软件学院院长"
+        ],
+        "groups": [
+          "智能计算与应用实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/zhym/250896/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/jxzy/250897/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/skxx/250898/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/jxcg/250899/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/hjxx/250900/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenhuaping/zh_CN/zsxx/250901/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5146bcdff74c0f6d"
+      ]
+    }
+  ]
+}

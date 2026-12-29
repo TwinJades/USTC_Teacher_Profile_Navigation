@@ -1,0 +1,64 @@
+{
+  "id": "t711084f6a484251c",
+  "name": "张荣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "张荣"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "助理研究员"
+        ],
+        "ids": [
+          "faculty:8133"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangrong12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s39925d7ad04c309b",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "e50cb04318073086b04ce4816a4e1d13683202e9dc27146d7f43482d99cc7dc1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangrong12/zh_CN",
+        "faculty:8133"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangrong12/zh_CN/index.htm",
+      "id": "s38ab08883b2f806c",
+      "fetched_at": "2026-12-29T16:43:27.387Z",
+      "content_hash": "476c483e7174816fc1dba3721b914070face6932a76cdba166c4e0624159d7c9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张荣"
+        ],
+        "units": [
+          "计算机学院"
+        ],
+        "offices": [
+          "中国科大西校区电三楼626室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t711084f6a484251c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "t1a7d41298132215e",
+  "name": "孙明斋",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "孙明斋"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "ids": [
+          "faculty:8229"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s456881f83a9a3142",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "b471563b9e6fa66d2d31b65eaa090228623d17652660b38f394fef3d8ff4391a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunmingzhai/zh_CN",
+        "faculty:8229"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/index.htm",
+      "id": "se7445a16d6a6a863",
+      "fetched_at": "2026-12-29T16:37:15.812Z",
+      "content_hash": "a3c6043d9965cefa0ac6a19c5cc8a8835bb098c2a116ea54304dd0c87aec0ff4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙明斋"
+        ],
+        "directions": [
+          "研发新型超/多光谱眼底成像系统，发展功能性眼底成像，开发糖尿病视网膜病变的早期诊断及预防手段",
+          "基于人工智能的辅助诊断系统，尤其是糖尿病、高血压等慢病防控研究",
+          "基于多模态成像技术的皮肤癌检测系统开发",
+          "开发光学超分辨系统，尤其是组织深度成像的超分辨系统"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "education": [
+          "1996 – 2001 中国科学技术大学 学士 （化学物理）",
+          "2001 - 2002 中国科学技术大学 硕士 （材料物理",
+          "2002 – 2008 University of Missouri 博士 （生物物理）"
+        ],
+        "experience": [
+          "2003 - 2005 University of Missouri 研究生助教",
+          "2005 - 2008 University of Missouri 助理研究员",
+          "2008 - 2012 Princeton University 博士后助理研究员",
+          "2012 - 2015 Ohio State University 研究科学家，原子力测试中心主任",
+          "2016 - 至今 中国科学技术大学 特任研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/zhym/232304/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/jxzy/232305/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/skxx/232306/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/jxcg/232307/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/hjxx/232308/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunmingzhai/zh_CN/zsxx/232309/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://www.mbit.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1a7d41298132215e"
+      ]
+    }
+  ]
+}

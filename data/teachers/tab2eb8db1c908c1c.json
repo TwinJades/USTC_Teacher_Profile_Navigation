@@ -1,0 +1,89 @@
+{
+  "id": "tab2eb8db1c908c1c",
+  "name": "马世嵩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "马世嵩"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8454"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mashisong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa745dfce945ec564",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "85b505cde5f08cf77a32fcdda09bfdede8ab5a4e7b7c17cdb1abdf546274e596",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mashisong/zh_CN",
+        "faculty:8454"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mashisong/zh_CN/index.htm",
+      "id": "s7e93dca04b7bc78f",
+      "fetched_at": "2026-12-29T16:35:42.884Z",
+      "content_hash": "af537f5404a120e5d2cac87aa5b150a3370481b6612edba4b96c387adb96476a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马世嵩"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "研究成果",
+          "生物大数据的挖掘与应用",
+          "基因网络的构建与应用",
+          "作物抗逆及养分高效利用基因模块的发掘与功能研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2001/8——2007/4 伊利诺伊大学香槟分校 > 生物学 > 博士 > 研究生(博士)毕业",
+          "1997/9——2001/7 北京大学 > 生物学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2016/5——至今 中国科学技术大学 > > 教授",
+          "2010/2——2016/4 加州大学戴维斯分校 > > 博士后/助理项目科学家",
+          "2007/5——2010/1 耶鲁大学 > > 博士后"
+        ],
+        "groups": [
+          "植物系统生物学团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tab2eb8db1c908c1c"
+      ]
+    }
+  ]
+}

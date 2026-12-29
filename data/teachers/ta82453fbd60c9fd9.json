@@ -1,0 +1,90 @@
+{
+  "id": "ta82453fbd60c9fd9",
+  "name": "陈锴",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "陈锴"
+        ],
+        "units": [
+          "先进技术研究院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:6494"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sda9c22f3976ce98d",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "def9f63684d752fa098651078bdef0fb82a3ab999e7365bbb923b4467e54ab14",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenkai12/zh_CN",
+        "faculty:6494"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/index.htm",
+      "id": "sd20883ac23b06ea1",
+      "fetched_at": "2026-12-29T16:29:02.338Z",
+      "content_hash": "2a8d23f5666cdc4b211494d59d711d456ebcfb0aac131562f36d486e7839ccdb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈锴"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/zhym/176784/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/jxzy/176785/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/skxx/176786/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/jxcg/176787/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/hjxx/176788/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenkai12/zh_CN/zsxx/176789/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta82453fbd60c9fd9"
+      ]
+    }
+  ]
+}

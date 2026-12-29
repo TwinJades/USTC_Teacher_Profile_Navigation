@@ -1,0 +1,90 @@
+{
+  "id": "t1706d210d250c386",
+  "name": "王永",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王永"
+        ],
+        "units": [
+          "体育教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4302"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyong123/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6bf9ef4d3fc5ae51",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "4dd9550e9773394099ee1a3684c072a6f13698cd7f54bb164c9527d49d2484f1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyong123/zh_CN",
+        "faculty:4302"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/1451/list.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王永"
+        ],
+        "units": [
+          "体育教学中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王永 个人页面",
+          "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6215/page.htm"
+        }
+      ],
+      "id": "s7ad75a8d462bc3e4",
+      "fetched_at": "2026-12-29T16:45:58.081Z",
+      "content_hash": "f3105b36141564a8f97d20b7c54cb5af53a1314b07a9498e7e86a63f7e2e9f54",
+      "collector": "colleges",
+      "anchors": [
+        "www.tj.ustc.edu.cn/2010/0529/c1451a6215/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyong123/zh_CN/index.htm",
+      "id": "s555d2320ff535fc2",
+      "fetched_at": "2026-12-29T16:38:56.117Z",
+      "content_hash": "eb61ae0af16904a561b86d4b3ef40b130840bc0c1f1c8e12650d3b7abf12fce6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王永"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1706d210d250c386"
+      ]
+    }
+  ]
+}

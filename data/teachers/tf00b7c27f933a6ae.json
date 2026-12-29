@@ -1,0 +1,80 @@
+{
+  "id": "tf00b7c27f933a6ae",
+  "name": "康一",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "康一"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8451"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kangyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f1e067edc8e822d",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "7962e1b43d420b30207127558d4932809e5990c21c8af76a87e3acf09625c975",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/kangyi/zh_CN",
+        "faculty:8451"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/kangyi/zh_CN/index.htm",
+      "id": "s6bcbb7cdfa8bdfde",
+      "fetched_at": "2026-12-29T16:29:02.429Z",
+      "content_hash": "62654abb4df531220229d41b3de2d8f0067c5c33aa920cd7eb8704a8c7bc211d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "康一"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 康一 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/kangyi/zh_CN/index.htm 教授 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/kangyi/zh_CN/zdylm/999718/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/kangyi/zh_CN/zdylm/999719/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/kangyi/zh_CN/zdylm/999720/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf00b7c27f933a6ae"
+      ]
+    }
+  ]
+}

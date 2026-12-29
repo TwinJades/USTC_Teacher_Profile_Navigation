@@ -1,0 +1,187 @@
+{
+  "id": "tb349fde245cac0fa",
+  "name": "薛永泉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "薛永泉"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8887"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xueyongquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2cd21a90f5b0946d",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "e3e7dc6e9239b2ffa156ab2db1053ab14e0d9286320f6b3788464f4b9f0e0482",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xueyongquan/zh_CN",
+        "faculty:8887"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "薛永泉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:3781"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（薛永泉）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3781"
+        }
+      ],
+      "id": "sae72fbae42ecec99",
+      "fetched_at": "2026-12-29T16:10:56.911Z",
+      "content_hash": "4713d71e443f47c65d8b3f44723f28150267352102039c63da06a2189773b178",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3781"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "薛永泉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070400 天文学"
+        ],
+        "directions": [
+          "1、活动星系核",
+          "2、X射线高能天体物理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070400 天文学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:3781"
+        ]
+      },
+      "id": "s85ce9cdf0f88c3d5",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "9576c8bc5ffbfd98e6222675de19135830b5250124edaf6af8394e2d6bca0a49",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:3781"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "薛永泉"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "薛永泉 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c15007a259651/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "薛永泉 个人页面",
+          "url": "https://astro.ustc.edu.cn/2016/0113/c14965a259651/page.htm"
+        }
+      ],
+      "id": "sbc6b97d9e7e98290",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "ed17f7c53905b182731059fafe462ce8165ae0998ef24d4910064c3c006b8727",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2016/0113/c15007a259651/page.htm",
+        "astro.ustc.edu.cn/2016/0113/c14965a259651/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xueyongquan/zh_CN/index.htm",
+      "id": "sa2bda13f210bc910",
+      "fetched_at": "2026-12-29T16:29:01.161Z",
+      "content_hash": "e95430160deafec9b6259c484c330c6de6bd476014bc970563665bd2e270e90b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "薛永泉"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://baike.baidu.com/item/%E8%96%9B%E6%B0%B8%E6%B3%89/20247592?fr=aladdin"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://ui.adsabs.harvard.edu/public-libraries/Im2-CNhPQgOms3-L-634-w"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb349fde245cac0fa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "td1a16e542fa0029d",
+  "name": "陈小平",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈小平"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "智能体形式化建模",
+          "多机器人系统关键技术"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xpchen@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈小平 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460075/page.htm"
+        }
+      ],
+      "id": "s7f6600a83af6ef18",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "3112e7ef35e5110929cf6ffd6e65987a36a271654816827ff1b1b828f04a619f",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460075/page.htm",
+        "email:xpchen@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460075/page.htm",
+      "title": "陈小平 · 学院主页",
+      "id": "s09d8d7e4bf1c1ad9",
+      "fetched_at": "2026-12-29T17:13:47.554Z",
+      "content_hash": "46a8babc3daaf27a4a127070397e4b369fd6eaf9f11b9dd6da006461322488b6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈小平"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "智能体形式化建模和多机器人系统关键技术"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "xpchen@ustc.edu.cn"
+        ],
+        "experience": [
+          "陈小平，现任计算机学院教授，机器人技术标准创新基地主任。",
+          "曾任2015世界人工智能联合大会机器人领域主席、2015和2008RoboCup机器人世界杯及学术大会主席。"
+        ],
+        "honors": [
+          "先后获得世界人工智能联合大会最佳自主机器人奖、通用机器人技能奖和助老机器人比赛第一名，机器人世界杯12项世界冠军/第一名等团体奖。"
+        ],
+        "ids": [
+          "email:xpchen@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "lab",
+          "title": "课题组主页",
+          "url": "http://ai.ustc.edu.cn/"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://www.wrighteagle.org/en/people/xpchen.php"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td1a16e542fa0029d",
+        "email:xpchen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

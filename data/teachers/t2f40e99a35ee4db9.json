@@ -1,0 +1,145 @@
+{
+  "id": "t2f40e99a35ee4db9",
+  "name": "王俊贤",
+  "sources": [
+    {
+      "url": "https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm",
+      "kind": "college",
+      "title": "物理学院 · 物理学院2027年研究生招生博导信息",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "天体物理"
+        ],
+        "directions": [
+          "活动星系核，星系"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "jxw@ustc.edu.cn"
+        ],
+        "offices": [
+          "理化大楼18-003"
+        ],
+        "recruitment": [
+          "2027年招生：1人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "王俊贤 个人主页",
+          "url": "http://staff.ustc.edu.cn/~jxw/"
+        }
+      ],
+      "id": "s9c96dce82304d2cb",
+      "fetched_at": "2026-12-29T16:45:52.768Z",
+      "content_hash": "94e4b539c2bfa6b8b5a1e11921e4b0f01d1b5615e5950f4afe18e26325b09637",
+      "collector": "colleges",
+      "anchors": [
+        "staff.ustc.edu.cn/~jxw",
+        "email:jxw@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/274/",
+      "kind": "icourse",
+      "title": "王俊贤 - USTC评课社区",
+      "id": "sed225335c7ecfdca",
+      "fetched_at": "2026-12-29T17:13:24.184Z",
+      "content_hash": "b2f341b8c29b91172422dd5475fe50c4d9a21d78bd2812c514c1df92f68dfa4c",
+      "facts": {
+        "names": [
+          "王俊贤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~jxw/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "活动星系核",
+          "code": "ASTR7001P01",
+          "url": "https://icourse.club/course/4015/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ]
+        },
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A09",
+          "url": "https://icourse.club/course/20200/",
+          "terms": [
+            "2021春"
+          ]
+        },
+        {
+          "name": "活动星系核",
+          "code": "ASTR7001P01",
+          "url": "https://icourse.club/course/24126/",
+          "terms": [
+            "2024春"
+          ]
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100198",
+          "url": "https://icourse.club/course/20876/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ]
+        },
+        {
+          "name": "天体物理前沿系列讲座",
+          "code": "02201001",
+          "url": "https://icourse.club/course/1976/",
+          "terms": [
+            "2005春"
+          ]
+        },
+        {
+          "name": "天体物理前沿系列讲座",
+          "code": "02201001",
+          "url": "https://icourse.club/course/1977/",
+          "terms": [
+            "2014秋"
+          ]
+        },
+        {
+          "name": "活动星系核",
+          "code": "ASTR7001P01",
+          "url": "https://icourse.club/course/22796/",
+          "terms": [
+            "2023春"
+          ]
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/274",
+        "t2f40e99a35ee4db9"
+      ]
+    }
+  ]
+}

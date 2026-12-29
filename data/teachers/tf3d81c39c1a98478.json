@@ -1,0 +1,93 @@
+{
+  "id": "tf3d81c39c1a98478",
+  "name": "杨冬冬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "杨冬冬"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:6193"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2b3cf40c1fd13620",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "6748745b11c309ef18f4d13ae82f6ea5025d00418030fed815084c6ec91b5888",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangdongdong/zh_CN",
+        "faculty:6193"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/index.htm",
+      "id": "s0d07eadcb77c3f46",
+      "fetched_at": "2026-12-29T16:41:12.493Z",
+      "content_hash": "66b3788b59ae69235004dd027d4397a2f11cf67750e605b3970e3e1b27c5748d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨冬冬"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/zhym/167152/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/jxzy/167153/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/skxx/167154/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/jxcg/167155/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/hjxx/167156/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangdongdong/zh_CN/zsxx/167157/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf3d81c39c1a98478"
+      ]
+    }
+  ]
+}

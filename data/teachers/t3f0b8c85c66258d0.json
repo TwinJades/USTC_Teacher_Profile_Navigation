@@ -1,0 +1,110 @@
+{
+  "id": "t3f0b8c85c66258d0",
+  "name": "龚天军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "龚天军"
+        ],
+        "units": [
+          "应用化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:8030"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongtianjun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9e2c6cbfe01bc124",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "e05e7c527640791a63e354073df1811c57cdbd78ca2904140ebf40b0a0857453",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongtianjun/zh_CN",
+        "faculty:8030"
+      ]
+    },
+    {
+      "url": "https://applchem.ustc.edu.cn/15350/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "龚天军"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "应用化学系"
+        ],
+        "directions": [
+          "可再生清洁能源",
+          "有机化学"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "emails": [
+          "gongtj@ustc.edu.cn"
+        ]
+      },
+      "id": "s0e28abf65488d362",
+      "fetched_at": "2026-12-29T16:45:53.453Z",
+      "content_hash": "c0edf998328d444c902da2fae6a73b1bebf91d975853fca5d837b6a4c7ed1342",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:龚天军:gongtj@ustc.edu.cn",
+        "email:gongtj@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongtianjun/zh_CN/index.htm",
+      "id": "secdf2c9d83ef5ca5",
+      "fetched_at": "2026-12-29T16:28:59.522Z",
+      "content_hash": "da34b236f3024c1c55f35071edb226029c0cd4c19cb108b3d8a3a02d1a294e8e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "龚天军"
+        ],
+        "directions": [
+          "生物质催化转化研究",
+          "生物质呋喃基单体/材料",
+          "可持续航空燃料合成"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "2009.9 - 2014.5 中国科学技术大学 有机化学 博士 研究生",
+          "2005.9 - 2009.6 安徽大学 应用化学 学士 本科"
+        ],
+        "experience": [
+          "2026.12 - 至今 中国科学技术大学 化学与材料科学学院 特任教授",
+          "2024.1 - 2026.11 中国科学技术大学 化学与材料科学学院 副研究员",
+          "2018.6 - 2023.12 中国科学技术大学 化学与材料科学学院 特聘副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3f0b8c85c66258d0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "t9ef5d9fd92abb8b8",
+  "name": "杨睿智",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "杨睿智"
+        ],
+        "units": [
+          "天文学系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8270"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd372ae92e08eaff4",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "d5b01149a451f02b520873d81152e2bed6745a1257fbdc5c3fb3353f056e48f7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangruizhi1/zh_CN",
+        "faculty:8270"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "杨睿智"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070401 天体物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0704天文学｜070401 天体物理"
+        ],
+        "ids": [
+          "dslx:100707"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（杨睿智）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=100707"
+        }
+      ],
+      "id": "s4da80ddcf8efe4f9",
+      "fetched_at": "2026-12-29T16:10:56.912Z",
+      "content_hash": "77059d46ae79a785906d37488ca40addcc7d59f4fe65a30194b186a825b58401",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100707"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "杨睿智"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070400 天文学"
+        ],
+        "directions": [
+          "1、伽马射线天文",
+          "2、宇宙线物理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070400 天文学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:100707"
+        ]
+      },
+      "id": "saf1234a09af56800",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "d8345608593c36336f644b3315ab93b12f2bafeab8792e0b26ffbfbeb6cd4afd",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100707"
+      ]
+    },
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨睿智"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "杨睿智 个人页面",
+          "url": "https://astro.ustc.edu.cn/2019/0910/c14965a391003/page.htm"
+        }
+      ],
+      "id": "s37c957cf1edac047",
+      "fetched_at": "2026-12-29T16:45:53.070Z",
+      "content_hash": "5510fcd78dcac2715288683e0d5333b1bb113b67954e63fc995ee59e3c56c960",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2019/0910/c14965a391003/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/index.htm",
+      "id": "sea198a28f91887ee",
+      "fetched_at": "2026-12-29T16:37:08.832Z",
+      "content_hash": "802a05c5f2d257524b33960c4cffa80f22379e1bbccb3c16ab6c2100bf15cf05",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨睿智"
+        ],
+        "directions": [
+          "暗物质间接观测",
+          "银河系中心的高能天体物理现象",
+          "宇宙线尤其是河内宇宙线的分布与起源",
+          "高能天体物理和伽马射线天文"
+        ],
+        "education": [
+          "2021.9 -- 2021.9 2013年在中国科学院紫金山天文台获得天体物理博士学位",
+          "2021.9 -- 2021.9 2007年毕业于中国科技大学近代物理系"
+        ],
+        "experience": [
+          "2021.9 -- 2021.9 2019年8月起任中国科学技术大学天文系特任教授",
+          "2021.9 -- 2021.9 在德国马克思普朗克核物理研究所从事博士后研究"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/zhym/233616/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/jxzy/233617/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/skxx/233618/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/jxcg/233619/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/hjxx/233620/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangruizhi1/zh_CN/zsxx/233621/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9ef5d9fd92abb8b8"
+      ]
+    }
+  ]
+}

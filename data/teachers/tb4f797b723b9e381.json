@@ -1,0 +1,32 @@
+{
+  "id": "tb4f797b723b9e381",
+  "name": "张强",
+  "sources": [
+    {
+      "url": "https://mphy.ustc.edu.cn/2844/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 原子分子物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张强"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "sd1a440bef14f5208",
+      "fetched_at": "2026-12-29T16:45:52.946Z",
+      "content_hash": "16368bbba75de7c58618637e6e17895b467490b7188a54669062d4bb694a6679",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:张强"
+      ]
+    }
+  ]
+}

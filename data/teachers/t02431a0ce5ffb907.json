@@ -1,0 +1,91 @@
+{
+  "id": "t02431a0ce5ffb907",
+  "name": "李辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "李辉"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:2591"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s981ca5ebc634f938",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "7683f1c1404e1d028a302fbbac6ab1b54eba9817f16559900bb2c75b7abe6d76",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lihui1/zh_CN",
+        "faculty:2591"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/index.htm",
+      "id": "s2a25dff3d0e48e87",
+      "fetched_at": "2026-12-29T16:29:02.732Z",
+      "content_hash": "2ac90a44e645d1652fc83186eff6e9f5b41257e10d4740a32e5c87f6df71f6d7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李辉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/zhym/51888/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/jxzy/51889/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/skxx/51890/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/jxcg/51891/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/hjxx/51892/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lihui1/zh_CN/zsxx/51893/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t02431a0ce5ffb907"
+      ]
+    }
+  ]
+}

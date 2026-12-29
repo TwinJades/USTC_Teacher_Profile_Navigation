@@ -1,0 +1,90 @@
+{
+  "id": "t758db32693ddfbbd",
+  "name": "刘北明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "刘北明"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2369"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/index.htm"
+        }
+      ],
+      "id": "s82c2d01aa6f6722a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "c8d3f5f41342e11f57b26ad6edae6cbc0058ed623ab8351bc8753394db9b14f0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liubeiming/zh_CN",
+        "faculty:2369"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/index.htm",
+      "id": "s6a9eebcf75af8b1c",
+      "fetched_at": "2026-12-29T16:29:02.740Z",
+      "content_hash": "612d898250d175c708bfa2f819f8a8160a2674fdf05bc5593c24f0b8a26cc5dd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘北明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/zhym/44784/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/jxzy/44785/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/skxx/44786/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/jxcg/44787/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/hjxx/44788/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liubeiming/zh_CN/zsxx/44789/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t758db32693ddfbbd"
+      ]
+    }
+  ]
+}

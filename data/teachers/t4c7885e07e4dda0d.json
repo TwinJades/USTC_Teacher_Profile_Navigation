@@ -1,0 +1,106 @@
+{
+  "id": "t4c7885e07e4dda0d",
+  "name": "Jing Peng (彭静)",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "Jing Peng (彭静)"
+        ],
+        "units": [
+          "公共事务学院",
+          "公共管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:24961"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/pengjing1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3601be554f2767d5",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "a64369bbffe9df368c2cc64ed1a0a76233aa7f9652d38afe283a679fb7ebe365",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/pengjing1/zh_CN",
+        "faculty:24961"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/pengjing1/zh_CN/index.htm",
+      "id": "s9c42c83fa7081453",
+      "fetched_at": "2026-12-29T16:29:00.287Z",
+      "content_hash": "3aae894dc05b6b773eb7293724b4022efae06b78b2228086068bbfc0ce75fbde",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "Jing Peng (彭静)"
+        ],
+        "education": [
+          "000. (中国博士后科学基金面上项目"
+        ],
+        "experience": [
+          "China Postdoctoral Science Foundation, General Program (2021M691912), 2021—2023, Principal Investigator, CNY 50,000. (中国博士后科学基金面上项目，主持人)"
+        ],
+        "honors": [
+          "I was a postdoctoral fellow at Rotman",
+          "Fellowships and Awards",
+          "2025 (中国科大墨子杰出青年特殊津贴)"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "ids": [
+          "github:chq2024"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/pengjing1/zh_CN/zdylm/922449/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/pengjing1/zh_CN/zdylm/922450/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/pengjing1/zh_CN/zdylm/922451/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "Chen, H.",
+          "url": "https://chq2024.github.io/"
+        },
+        {
+          "kind": "personal",
+          "title": "Wang R",
+          "url": "https://sites.google.com/view/ruxianwang"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4c7885e07e4dda0d"
+      ]
+    }
+  ]
+}

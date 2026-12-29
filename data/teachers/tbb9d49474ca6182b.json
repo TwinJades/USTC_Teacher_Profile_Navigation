@@ -1,0 +1,147 @@
+{
+  "id": "tbb9d49474ca6182b",
+  "name": "戴旭初",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "戴旭初"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4357"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s33eef4e5a36144c3",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "3d54720e70d60d14fc35a536cb929176b1bba4bff363b7f1e96da30c06430ec8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/daixuchu/zh_CN",
+        "faculty:4357"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2648/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "戴旭初"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "通信信号处理",
+          "信道估计"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "戴旭初 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2014/1101/c2648a20100/page.htm"
+        }
+      ],
+      "id": "s3f43c0bf51e2013d",
+      "fetched_at": "2026-12-29T16:45:55.475Z",
+      "content_hash": "7b287c3cd92821ad763abb2b93542da9b641940ad99e6ef89460d4f03b860204",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2014/1101/c2648a20100/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/index.htm",
+      "id": "s9f6e5c085c001724",
+      "fetched_at": "2026-12-29T16:39:04.419Z",
+      "content_hash": "1754e87c762fe276b0b77408d00e7e5fc815f1bc16cc1f2976f3dd473878bb53",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "戴旭初"
+        ],
+        "directions": [
+          "宽带无线通信系统及关键技术",
+          "盲自适应信号处理"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "1980.09~1984.07，空军工程大学导弹学院信号处理专业本科生，获工学学士学位。",
+          "1988.09~1991.07，中国科学技术大学电子工程与信息科学系通信与电子系统专业硕士研究生，获工学硕士学位。",
+          "1995.09~1998.07，中国科学技术大学电子工程与信息科学系通信与信息系统专业博士研究生，获工学博士学位。",
+          "2000.08~2002.08，香港科技大学电子与计算机工程系，博士后。"
+        ],
+        "experience": [
+          "1984年8月～1988年8月，1991年8月～1993年8月，空军工程大学导弹学院教师。",
+          "1993年9月至今，中国科学技术大学信息科学技术学院电子工程与信息科学系教师。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/zhym/108400/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/jxzy/108401/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/skxx/108402/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/jxcg/108403/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/hjxx/108404/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/daixuchu/zh_CN/zsxx/108405/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbb9d49474ca6182b"
+      ]
+    }
+  ]
+}

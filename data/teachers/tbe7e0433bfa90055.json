@@ -1,0 +1,91 @@
+{
+  "id": "tbe7e0433bfa90055",
+  "name": "涂涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "涂涛"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8706"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0fa8026bbf392a8c",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "9e51c634573b28f26c5899c3de7f4b0c9ab10d3974a5e8cd8f759e0d7422da02",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tutao/zh_CN",
+        "faculty:8706"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/index.htm",
+      "id": "s136b38ae3fd80a04",
+      "fetched_at": "2026-12-29T16:36:33.125Z",
+      "content_hash": "54c8b47269bf7eed3005dfacb45afc0b82d31e71f7a448d2cfb2d27b917e65ba",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "涂涛"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/zhym/247568/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/jxzy/247569/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/skxx/247570/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/jxcg/247571/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/hjxx/247572/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tutao/zh_CN/zsxx/247573/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbe7e0433bfa90055"
+      ]
+    }
+  ]
+}

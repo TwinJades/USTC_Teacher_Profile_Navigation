@@ -1,0 +1,97 @@
+{
+  "id": "t8c75f4af4bcf5851",
+  "name": "周烽",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "周烽"
+        ],
+        "units": [
+          "自动化系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:6523"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s46a30ec06e9732ef",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "fd18cc548fd796e2f6eb3387bb8e2a5ac4eae0fb507d1f3c1d44098e8b682a43",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoufeng/zh_CN",
+        "faculty:6523"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/index.htm",
+      "id": "sf57b33add3d6a657",
+      "fetched_at": "2026-12-29T16:29:02.529Z",
+      "content_hash": "e6073a146ecf034464334ddd88699355d32cc1ffdc90b9d2b90a71aad7f4dac7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周烽"
+        ],
+        "units": [
+          "信息科学技术学院"
+        ],
+        "directions": [
+          "嵌入式应用、机器人控制"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/zhym/177712/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/jxzy/177713/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/skxx/177714/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/jxcg/177715/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/hjxx/177716/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoufeng/zh_CN/zsxx/177717/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8c75f4af4bcf5851"
+      ]
+    }
+  ]
+}

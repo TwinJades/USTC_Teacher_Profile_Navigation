@@ -1,0 +1,237 @@
+{
+  "id": "t47a92a59ff3835c0",
+  "name": "杨金榜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "杨金榜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8336"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8710c5b3fe54a48c",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "40a71581064eaf9273e674517e7d1a11d49db4e83063abb0fb2ac671980c2dea",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangjinbang/zh_CN",
+        "faculty:8336"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "杨金榜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:6566343"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（杨金榜）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566343"
+        }
+      ],
+      "id": "sb76258927e387421",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "8264208e29b386497f0e370abc34e71ce8f7395a45825adc809bdb10489b5aba",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566343"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "杨金榜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、数论",
+          "2、算术几何"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6566343"
+        ]
+      },
+      "id": "s227aa8458ab2fde7",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "93cab056342d50b0f9cd71e82153b39a51f7990ec7718d1642f939f537bd6626",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566343"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨金榜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "yjb@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼610"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "杨金榜 教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4c769a73bc506dde",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "b9f304ce7ed1e3d07f71a99d20324a95a4cc6b4062ffa92f8cd365f8b235c940",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangjinbang/zh_CN",
+        "email:yjb@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/index.htm",
+      "id": "seb614bab9809826a",
+      "fetched_at": "2026-12-29T16:29:01.714Z",
+      "content_hash": "ce297092068eca32d9a832b90b53450f1fa584d9bacbb65ac58d9effdd439e1a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨金榜"
+        ],
+        "directions": [
+          "数论与算术几何",
+          "重点从事 p-进 Hodge 理论相关研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "offices": [
+          "数院新楼610"
+        ],
+        "education": [
+          "2009.9 -- 2015.11 中国科学技术大学 基础数学 研究生 博士",
+          "2005.9 -- 2009.7 济南大学 数学与应用数学 本科 学士"
+        ],
+        "experience": [
+          "2026.3 -- 至今 中国科学技术大学 数学科学学院 副教授",
+          "2021.3 -- 2026.2 中国科学技术大学 特任研究员",
+          "2016.3 -- 2021.2 美因茨大学 博士后 博士后"
+        ],
+        "ids": [
+          "github:jbyang1987"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/zhym/235728/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/jxzy/235729/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/skxx/235730/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/jxcg/235731/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/hjxx/235732/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangjinbang/zh_CN/zsxx/235733/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "持续更新的个人主页",
+          "url": "https://jbyang1987.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t47a92a59ff3835c0"
+      ]
+    }
+  ]
+}

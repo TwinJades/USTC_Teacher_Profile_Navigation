@@ -1,0 +1,43 @@
+{
+  "id": "t3f952dea769e8b2a",
+  "name": "张四海",
+  "sources": [
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list6.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张四海"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "无线网络",
+          "无线大数据",
+          "机器学习和智能算法"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "张四海 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190429/page.htm"
+        }
+      ],
+      "id": "s6ccd668d1535454a",
+      "fetched_at": "2026-12-29T16:45:56.387Z",
+      "content_hash": "7c9809c55a464db4a546306680821ba80cd33c0e8ca2e35d9f814028c2f0a442",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190429/page.htm"
+      ]
+    }
+  ]
+}

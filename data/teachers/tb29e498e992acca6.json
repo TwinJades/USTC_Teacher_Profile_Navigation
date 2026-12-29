@@ -1,0 +1,120 @@
+{
+  "id": "tb29e498e992acca6",
+  "name": "廖结楼",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "廖结楼"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:9187"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/index.htm"
+        }
+      ],
+      "id": "s65c87c3095a46c76",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "b7a1ce9b69a40ebab6a3e0c4edc182316c3fb46cc191f7b429ba63e60bc9fe79",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liaojielou/zh_CN",
+        "faculty:9187"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "廖结楼"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "liaojl@ustc.edu.cn"
+        ]
+      },
+      "id": "s9c9b71c990ecaac5",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "45b3627a5946b061b9c13c49db3b41238082277d549947bb358557c32f4f6ba1",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:廖结楼:liaojl@ustc.edu.cn",
+        "email:liaojl@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/index.htm",
+      "id": "sb02a78f2a52fbf87",
+      "fetched_at": "2026-12-29T16:29:02.468Z",
+      "content_hash": "503e5d224850115de9a0a49dd2744bbe2dcf56bb7709f0e6ed2a2db10e3a1719",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "廖结楼"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/zhym/262960/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/jxzy/262961/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/skxx/262962/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/jxcg/262963/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/hjxx/262964/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liaojielou/zh_CN/zsxx/262965/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb29e498e992acca6"
+      ]
+    }
+  ]
+}

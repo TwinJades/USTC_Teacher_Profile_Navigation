@@ -1,0 +1,80 @@
+{
+  "id": "t5b4ea8875b4d9178",
+  "name": "张百成",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "张百成"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27686"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zbc/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7fcca4d224db7018",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b12e87d3be1d9366a1852508c89eb72e290545a21bac4617d0148e722d69081a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zbc/zh_CN",
+        "faculty:27686"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zbc/zh_CN/index.htm",
+      "id": "s6980d728d67b1314",
+      "fetched_at": "2026-12-29T16:29:01.097Z",
+      "content_hash": "1eafc7df36042f932ea2856a8e53aca8144559c66ccebea8a7378aebd9617a41",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张百成",
+          "Baicheng Zhang"
+        ],
+        "recruitment": [
+          "登录 张百成 博士后研究员 教师英文名称：Baicheng Zhang 电子邮箱： 学位：博士",
+          "博士后研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zbc/zh_CN/zdylm/1013822/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zbc/zh_CN/zdylm/1013823/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zbc/zh_CN/zdylm/1013824/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5b4ea8875b4d9178"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "t6df749926860289b",
+  "name": "张岸",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "张岸"
+        ],
+        "units": [
+          "人工智能与数据科学学",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:26315"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangan12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4aa541c47536fbdb",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "ee5a1ec72f8c0ea99806a7655018ca1cf3224722f243bfd63ecc6b05545e1808",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangan12/zh_CN",
+        "faculty:26315"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangan12/zh_CN/index.htm",
+      "id": "s153885fb4cdd198b",
+      "fetched_at": "2026-12-29T16:40:46.614Z",
+      "content_hash": "e8b77100ae2fe7c291eb59c33916c6d4c9511ff97c929d9d06c7e7afb9e2e2ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张岸"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "education": [
+          "2016.8-2021.4 新加坡国立大学 | 统计学 | 博士 | 研究生(博士)毕业"
+        ],
+        "experience": [
+          "2021.4-2024.12 新加坡国立大学 | NExT Research Centre | 博士后研究员"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangan12/zh_CN/zdylm/999930/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangan12/zh_CN/zdylm/999931/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangan12/zh_CN/zdylm/999932/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6df749926860289b"
+      ]
+    }
+  ]
+}

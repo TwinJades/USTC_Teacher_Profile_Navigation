@@ -1,0 +1,35 @@
+{
+  "id": "t2cc5becafa689a5d",
+  "name": "李恒",
+  "sources": [
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李恒"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "emails": [
+          "wingon@ustc.edu.cn"
+        ],
+        "phones": [
+          "63601122"
+        ]
+      },
+      "id": "s40fee3ed9fa283c6",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "a14dbe43dfa6749f80ae8c69944d5c7642eb2ef1a8c861556dffc6db3a033133",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:李恒:wingon@ustc.edu.cn",
+        "email:wingon@ustc.edu.cn"
+      ]
+    }
+  ]
+}

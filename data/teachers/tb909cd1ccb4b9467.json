@@ -1,0 +1,80 @@
+{
+  "id": "tb909cd1ccb4b9467",
+  "name": "段金桥",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "段金桥"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070104 应用数学"
+        ],
+        "roles": [
+          "招生导师（校外）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校外）｜数学科学学院｜0701数学｜070104 应用数学"
+        ],
+        "ids": [
+          "dslx:6573594"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（段金桥）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573594"
+        }
+      ],
+      "id": "s1fb67a148e785bf8",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "d283260d4cd6c9966bec44d1fea2ef8d4394b1fac08892828193b38866ccb05f",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573594"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "段金桥"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、研究领域涵盖随机动力系统、随机偏微分方程及非平衡统计力学，并致力于结合人工智能与机器学习方法，研究生物系统、脑神经系统及地球动力系统中临界迁移现象的预警与干预机制。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6573594"
+        ]
+      },
+      "id": "sf4fb9efe3317da60",
+      "fetched_at": "2026-12-29T16:10:56.949Z",
+      "content_hash": "f718f82723882c23ff91ac8726545cdd656db5bedda0a8b659119c14071b01c5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6573594"
+      ]
+    }
+  ]
+}

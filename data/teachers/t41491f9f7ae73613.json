@@ -1,0 +1,62 @@
+{
+  "id": "t41491f9f7ae73613",
+  "name": "史烨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "史烨"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2914"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiye/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6c5bb6744b53bd55",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8fa12efbad5a3f48e603d6baac47a3e96490b07a6ed12e7b9074bcfacd1dfb19",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiye/zh_CN",
+        "faculty:2914"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shiye/zh_CN/index.htm",
+      "id": "s47828649e6a7a3b9",
+      "fetched_at": "2026-12-29T16:29:02.713Z",
+      "content_hash": "fbf7816112d9403f61bbb8cb06d2d2bd2b02f6cb7f2fca021ef74475cb6a7b70",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "史烨"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t41491f9f7ae73613"
+      ]
+    }
+  ]
+}

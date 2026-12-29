@@ -1,0 +1,129 @@
+{
+  "id": "t5b5c365e35c164d0",
+  "name": "焦淑红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "焦淑红"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2879"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Jiaoshuhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc75b632fd0e126d8",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "3a2f0d4269c1d7d25ef751dc974f7bb78d0c60e75378988e6171a0b1924be266",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Jiaoshuhong/zh_CN",
+        "faculty:2879"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4966&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：材料科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "焦淑红"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:2879"
+        ],
+        "disciplines": [
+          "材料科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Jiaoshuhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s18a828db1a5d9496",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "c55fff6114acb2c0c0134f7920d0eee8ba6e409b35edd900aecf9bdc8375398f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Jiaoshuhong/zh_CN",
+        "faculty:2879"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Jiaoshuhong/zh_CN/index.htm",
+      "id": "s8bf140be738edeaf",
+      "fetched_at": "2026-12-29T16:40:52.946Z",
+      "content_hash": "3a3aab9606a04c599669db4c1feaa216979dcaede74cbea44103669f213cbf64",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "焦淑红"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "disciplines": [
+          "材料科学与工程"
+        ],
+        "directions": [
+          "高比能二次电池",
+          "能源材料界面调控及机理研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "University of Science and Technology of China, East campus"
+        ],
+        "education": [
+          "2007——2011 北京大学 > 物理化学 > 博士 > 研究生"
+        ],
+        "experience": [
+          "2011-2013 北京大学 > 化学与分子工程学院 > 博士后"
+        ],
+        "honors": [
+          "英国皇家化学会会士",
+          "国家杰出青年基金获得者"
+        ],
+        "groups": [
+          "随后在北京大学和美国西北太平洋国家实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5b5c365e35c164d0"
+      ]
+    }
+  ]
+}

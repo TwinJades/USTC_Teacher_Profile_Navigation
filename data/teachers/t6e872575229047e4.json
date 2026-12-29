@@ -1,0 +1,209 @@
+{
+  "id": "t6e872575229047e4",
+  "name": "黄金水",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "黄金水"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4299"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s65f9dbbf725a5c7f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "0986e8159f95cca2484315d0c4c677449711aca45ce072eedd6ef8f4fbbcab62",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangjinshui/zh_CN",
+        "faculty:4299"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "黄金水"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070801 固体地球物理学",
+          "085703 地质工程"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0708地球物理学｜070801 固体地球物理学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0857资源与环境(专业学位)｜085703 地质工程"
+        ],
+        "ids": [
+          "dslx:989"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（黄金水）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=989"
+        }
+      ],
+      "id": "s1b6b07f00c02e139",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "dc69557c5f62d7b021304775792a19caaa8d2c29a99fc4ca4d231622c0ec5547",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:989"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "黄金水"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070800 地球物理学",
+          "085700 资源与环境"
+        ],
+        "directions": [
+          "1、行星与地球重力场及其反演，地球重力场的表示理论与逼近方法，行星与地球重力场的时空特征与地球物理含义",
+          "2、行星与地球构造及其动力学，岩石圈与地幔的物性结构与地幔动力学"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070800 地球物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜085700 资源与环境｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:989"
+        ]
+      },
+      "id": "s4716bcf61b86e3d4",
+      "fetched_at": "2026-12-29T16:10:56.954Z",
+      "content_hash": "973dde1279363caa0874fea727eccdf0acc552d897041b5521358fea60c785e6",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:989"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/index.htm",
+      "id": "sb77dbd1c014ce8d4",
+      "fetched_at": "2026-12-29T16:38:47.604Z",
+      "content_hash": "9bc1b31e0149320d1d6ef880ee788c713573d8bb92ee86710dfac7edbfd709b7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄金水"
+        ],
+        "directions": [
+          "重力场反演与重力勘探",
+          "地球重力场的表示理论与逼近方法",
+          "地球重力场的时空特征与地球物理含义",
+          "大地构造与地球动力学",
+          "岩石圈与地幔的物性结构与地幔动力学",
+          "地球及类地行星的热与化学演化",
+          "流体对流有限元数值模拟与并行计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "jshhuang@ustc.edu.cn"
+        ],
+        "education": [
+          "固体地球物理学理学博士(1996",
+          "1986年毕业于北京大学地球物理学系地球物理学专业",
+          "2004年获博士生导师资格"
+        ],
+        "experience": [
+          "1995.10-2001.07在武汉测绘科技大学地学测量工程学院从事科研与教学工作，先后任助理研究员、副研究员，并于1999年12月被破格聘任为教授；",
+          "2003-2005回国在武汉大学测绘学院任教授，2004年获博士生导师资格；",
+          "2007年4月回国到中国科学技术大学地球与空间科学学院从事教学与科研工作"
+        ],
+        "honors": [
+          "2005年获澳大利亚国立大学Post-doctoral Fellowship"
+        ],
+        "ids": [
+          "email:jshhuang@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/zhym/106544/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/jxzy/106545/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/jxcg/106547/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/hjxx/106548/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/zsxx/106549/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://ess.ustc.edu.cn/user/59/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6e872575229047e4",
+        "email:jshhuang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

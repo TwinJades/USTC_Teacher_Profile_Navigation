@@ -1,0 +1,65 @@
+{
+  "id": "tee04151ce8421baa",
+  "name": "朱平平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "朱平平"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6059"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhupingping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7273f15abed93042",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "243692562c9cb4b5a4f53badc5a65b9793c2577ba0449cc5368dc454530ab50e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhupingping/zh_CN",
+        "faculty:6059"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhupingping/zh_CN/index.htm",
+      "id": "scbf5c95ef73e1a58",
+      "fetched_at": "2026-12-29T16:38:16.099Z",
+      "content_hash": "97e7eb16e029aa595b6416682b4f6acb6a15f21553bc1702e897edeb5a5717a3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱平平"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "experience": [
+          "1988年6月始在中国科学技术大学任教至今"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tee04151ce8421baa"
+      ]
+    }
+  ]
+}

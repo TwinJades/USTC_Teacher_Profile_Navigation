@@ -1,0 +1,95 @@
+{
+  "id": "tc4cea030f542d7e2",
+  "name": "宣科",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "宣科"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1512"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuanke/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc1ac6bd0ac2e2708",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "0a79cb83cc5eeee3bb39ef99d054accf1063ae61c40da2d32b5dffe8f60f1d11",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuanke/zh_CN",
+        "faculty:1512"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuanke/zh_CN/index.htm",
+      "id": "s06f95f9fb4ea317f",
+      "fetched_at": "2026-12-29T16:41:53.857Z",
+      "content_hash": "2f71856cb42ebce1cc09bcf1ae368ac9f534d6361dd5d644d03a1bbbc6d49cc1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宣科"
+        ],
+        "directions": [
+          "加速器控制技术",
+          "加速器上层物理应用"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "国家同步辐射实验室5号楼209-3"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 欢迎具备计算机、自动化、电子科学与技术、物理等方面知识，具有较强动手能力的同学。 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "欢迎具备计算机、自动化、电子科学与技术、物理等方面知识，具有较强动手能力的同学。"
+        ],
+        "groups": [
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuanke/zh_CN/zdylm/993311/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuanke/zh_CN/zdylm/993312/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuanke/zh_CN/zdylm/993313/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc4cea030f542d7e2"
+      ]
+    }
+  ]
+}

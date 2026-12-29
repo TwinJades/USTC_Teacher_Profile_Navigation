@@ -1,0 +1,87 @@
+{
+  "id": "tbe94066513e21abf",
+  "name": "王光祖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "王光祖"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "ids": [
+          "faculty:1974"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7e0d434faccf6902",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "d93d5858572e3f62a35122ee73376b340e9b1f14903c78ba7ef80d23a672349f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangguangzu/zh_CN",
+        "faculty:1974"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/index.htm",
+      "id": "sfd38e0373a44661a",
+      "fetched_at": "2026-12-29T16:29:00.964Z",
+      "content_hash": "e88d8c5b3ab319f07b82a50a61e460dcaf9328438ddbedfed169e2d44db93bdb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王光祖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/zhym/32144/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/jxzy/32145/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/skxx/32146/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/jxcg/32147/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/hjxx/32148/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangguangzu/zh_CN/zsxx/32149/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbe94066513e21abf"
+      ]
+    }
+  ]
+}

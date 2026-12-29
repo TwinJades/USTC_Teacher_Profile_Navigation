@@ -1,0 +1,103 @@
+{
+  "id": "t20725114e53088c6",
+  "name": "周文超",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "周文超"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "ids": [
+          "faculty:9515"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouwenchao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s71363129b8cd8528",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "46c29ab38303bcb82e554fb2f0dc63dacbac49544953d95dc8ec68265bc2875e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouwenchao/zh_CN",
+        "faculty:9515"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouwenchao/zh_CN/index.htm",
+      "id": "s39689e1c26cdd7b2",
+      "fetched_at": "2026-12-29T16:36:28.360Z",
+      "content_hash": "b56ba5392c0ca160ddb05e669ea7a199cad9905a766108cfdbc3b08a04d8f57a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周文超"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "胶质瘤干细胞与肿瘤相关的巨噬细胞相互作用的分子机制",
+          "胶质瘤肿瘤血管周细胞的分化与维持的分子调控机制",
+          "胶质瘤干细胞干性维持相关的信号通路"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "emails": [
+          "wzaz@ustc.edu.cn"
+        ],
+        "education": [
+          "2021/9——2021/9 1997年--2001年，浙江大学生命科学学院，生物化学专业，理学学士",
+          "2021/9——2021/9 l2001年--2009年，中国科学院上海生物化学与细胞生物学研究所，生物化学与分子生物学专业，理学博士",
+          "2021/9——2021/9 l2009年--2011年，美国俄亥俄州立大学医学中心，博士后",
+          "2021/9——2021/9 l2011年--2018年，美国克利夫兰医学中心，博士后"
+        ],
+        "experience": [
+          "2021/9——2021/9 2018年--至今，中国科技大学，生命科学学院与附属第一医院，特任研究员 >"
+        ],
+        "recruitment": [
+          "更多"
+        ],
+        "ids": [
+          "email:wzaz@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhouwenchao/zh_CN/zdylm/1015460/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhouwenchao/zh_CN/zdylm/1015461/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhouwenchao/zh_CN/zdylm/1015462/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t20725114e53088c6",
+        "email:wzaz@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "t036307325adeaa9a",
+  "name": "段亚君",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "段亚君"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22556"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanyajun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad03326efef207e5",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "39874049cea204a4a54267324abfddb73a482437f92d2d13886679e1d03e7727",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanyajun/zh_CN",
+        "faculty:22556"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duanyajun/zh_CN/index.htm",
+      "id": "s28bd389faeeffc35",
+      "fetched_at": "2026-12-29T16:29:02.444Z",
+      "content_hash": "a78a8e4ac783b398259a896f50213a13707cd7134ab718ac3ef464d814cbdf23",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "段亚君"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 段亚君 特任教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/duanyajun/zh_CN/zdylm/997299/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/duanyajun/zh_CN/zdylm/997300/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/duanyajun/zh_CN/zdylm/997301/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t036307325adeaa9a"
+      ]
+    }
+  ]
+}

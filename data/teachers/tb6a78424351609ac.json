@@ -1,0 +1,88 @@
+{
+  "id": "tb6a78424351609ac",
+  "name": "刘璐",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "刘璐"
+        ],
+        "units": [
+          "管理学院",
+          "科技商学院、管理学院"
+        ],
+        "ids": [
+          "faculty:2572"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc19786d54d99daae",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "657bd7b6f55654d8e87b4618e030dc51cfe1792f94b0c9e405005d57ad03d70f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liulu/zh_CN",
+        "faculty:2572"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/index.htm",
+      "id": "s12428b73f6ab48ac",
+      "fetched_at": "2026-12-29T16:43:23.001Z",
+      "content_hash": "a2aac97040ff14a1b60a5444b08db386d11f17b3ef29f9d197ca48787302d638",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘璐"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/zhym/51280/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/jxzy/51281/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/skxx/51282/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/jxcg/51283/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/hjxx/51284/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liulu/zh_CN/zsxx/51285/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb6a78424351609ac"
+      ]
+    }
+  ]
+}

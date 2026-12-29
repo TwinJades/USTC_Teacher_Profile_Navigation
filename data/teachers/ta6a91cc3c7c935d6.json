@@ -1,0 +1,30 @@
+{
+  "id": "ta6a91cc3c7c935d6",
+  "name": "荣星",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "荣星"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sda85fdb795285a30",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "212af06b7fef0011001c83dbe456b280ccc4eb035c3bcfddeac62c5f4173f9a9",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:荣星"
+      ]
+    }
+  ]
+}

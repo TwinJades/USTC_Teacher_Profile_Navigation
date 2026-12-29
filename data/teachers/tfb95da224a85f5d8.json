@@ -1,0 +1,40 @@
+{
+  "id": "tfb95da224a85f5d8",
+  "name": "杨锦",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "杨锦"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "yangjin@ustc.edu.cn"
+        ],
+        "offices": [
+          "1406"
+        ]
+      },
+      "id": "s2e7bd19d5486d6f9",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "97ac30824dfef619a3a918452c98f99cdbc884aa796529d2cb05725cc42d666d",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:杨锦:yangjin@ustc.edu.cn",
+        "email:yangjin@ustc.edu.cn"
+      ]
+    }
+  ]
+}

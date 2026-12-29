@@ -1,0 +1,76 @@
+{
+  "id": "tcdfd3ff035a9f9dd",
+  "name": "徐旵东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "徐旵东"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20757"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuchandong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2b41c3589039dea5",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "46b812bc2adbfdae7adee50ae8bdbd93822a3989274836843944790f91a0f4e6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuchandong/zh_CN",
+        "faculty:20757"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuchandong/zh_CN/index.htm",
+      "id": "sbdd6c7e6b8cb3c10",
+      "fetched_at": "2026-12-29T16:34:44.179Z",
+      "content_hash": "efb43b46227d39a1873e50f86b9055e76de5e4432a2d7d28f0d91c107f9b2a12",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐旵东"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 徐旵东 的个人主页 http://faculty.ustc.edu.cn/xuchandong/zh_CN/index.htm 电子邮箱：",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/xuchandong/zh_CN/zdylm/806828/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xuchandong/zh_CN/zdylm/806829/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xuchandong/zh_CN/zdylm/806830/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tcdfd3ff035a9f9dd"
+      ]
+    }
+  ]
+}

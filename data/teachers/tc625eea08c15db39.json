@@ -1,0 +1,90 @@
+{
+  "id": "tc625eea08c15db39",
+  "name": "赖晓寒",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "赖晓寒"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:6118"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd8d0227086adac86",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "50261a123d315dd6f8d74143b36291d553ca1fe6bb5be39e5d54bc8015b34dbd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/laixiaohan/zh_CN",
+        "faculty:6118"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/index.htm",
+      "id": "seb994bbc90519231",
+      "fetched_at": "2026-12-29T16:29:02.411Z",
+      "content_hash": "f11fffa28307a49812d0ca6d41c764ee03767693d2e4ef3d1ef7c308466511ed",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赖晓寒"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/zhym/164752/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/jxzy/164753/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/skxx/164754/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/jxcg/164755/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/hjxx/164756/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/laixiaohan/zh_CN/zsxx/164757/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc625eea08c15db39"
+      ]
+    }
+  ]
+}

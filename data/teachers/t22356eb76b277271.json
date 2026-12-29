@@ -1,0 +1,125 @@
+{
+  "id": "t22356eb76b277271",
+  "name": "尼古拉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "尼古拉"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:20569"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/index.htm"
+        }
+      ],
+      "id": "s51c29fd533bd355e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "82c91f80b339784fa14f89a8532539dd4fa9b621126d54437c89b82767cb9f20",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nigula/zh_CN",
+        "faculty:20569"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "尼古拉"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:20569"
+        ],
+        "disciplines": [
+          "信息与通信工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfa0592c5190d6c69",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "e04693b02a7cc242f2ef4eab0cc74e3ee21cf72c564b74b59563e73dd97962f6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/nigula/zh_CN",
+        "faculty:20569"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/index.htm",
+      "id": "s0d819aff65f6e965",
+      "fetched_at": "2026-12-29T16:34:39.731Z",
+      "content_hash": "ed0f1be805487caada4897c71815faeda449b385cfef1e46a4c7701bd8ef9e30",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尼古拉"
+        ],
+        "directions": [
+          "新型PET系统设计与成像方法研究（头盔PET、Agri-PET）",
+          "单光子探测芯片中光子响应机制与信号处理方法"
+        ],
+        "honors": [
+          "he was awarded with the National 1000 Young Talent program in 2016"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 尼古拉 ( 教授 ) 的个人主页 http://faculty.ustc.edu.cn/nigula/zh_CN/index.htm 教授 电子邮箱： 学位：博士 学科： 信息与通信工程",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/zdylm/943039/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/zdylm/943040/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/nigula/zh_CN/zdylm/943041/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t22356eb76b277271"
+      ]
+    }
+  ]
+}

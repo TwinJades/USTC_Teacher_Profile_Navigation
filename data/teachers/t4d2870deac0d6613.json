@@ -1,0 +1,56 @@
+{
+  "id": "t4d2870deac0d6613",
+  "name": "温彪彪",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "温彪彪"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "ids": [
+          "faculty:27535"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/andrewen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2eb17e4ed226e734",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "e7c69236ce04f48eb48b2b741b2da0bca67af606f89e899f746271f9cd27cfd6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/andrewen/zh_CN",
+        "faculty:27535"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/andrewen/zh_CN/index.htm",
+      "id": "se1fe1f478db69737",
+      "fetched_at": "2026-12-29T16:29:01.022Z",
+      "content_hash": "2bbaaafc5d9a05109a72cb19a1868e671ffd15d9da70d77e4374fad928ff84f0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "温彪彪"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t4d2870deac0d6613"
+      ]
+    }
+  ]
+}

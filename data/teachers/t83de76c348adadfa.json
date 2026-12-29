@@ -1,0 +1,61 @@
+{
+  "id": "t83de76c348adadfa",
+  "name": "崔胜涛",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "崔胜涛"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:5152"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/CuiShengTao/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb686453668e9d3fa",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "2a11cafd769a8d97de25b270c5f9c69734b1e5c01027bcef5b001c45f71ccab5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/CuiShengTao/zh_CN",
+        "faculty:5152"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/CuiShengTao/zh_CN/index.htm",
+      "id": "s212d4b87a976cf95",
+      "fetched_at": "2026-12-29T16:29:02.494Z",
+      "content_hash": "a02fa590a9b02b66731d772f8696a6edfdc115437c12d64538a8ab7a62d9a1d4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔胜涛"
+        ],
+        "titles": [
+          "高级工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t83de76c348adadfa"
+      ]
+    }
+  ]
+}

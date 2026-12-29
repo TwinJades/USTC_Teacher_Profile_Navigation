@@ -1,0 +1,131 @@
+{
+  "id": "tb8b2f169e966adc6",
+  "name": "刘贵全",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "刘贵全"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6672"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "se32016605709c86f",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "a74d22b9739e39b68d3dc124b3522f5438cb870564b70cc2d2cf7d9c0983bb66",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuguiquan/zh_CN",
+        "faculty:6672"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘贵全"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "机器学习，智能信息处",
+          "理与挖掘，互联网信息",
+          "抽取及深度搜索与挖掘"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "gqliu@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘贵全 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460124/page.htm"
+        }
+      ],
+      "id": "s735a6b04e26a3a30",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "b75b9736c31ceae5f991b1c5bf4756a06a9fa25b4c0415e90177878b982e934a",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460124/page.htm",
+        "email:gqliu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/index.htm",
+      "id": "s06889d5eedc3f98c",
+      "fetched_at": "2026-12-29T16:37:43.968Z",
+      "content_hash": "c2f80fb7ccc0dfaa44276378ae5fdc2af2f62d472944a52fb3d3cf43792a9723",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘贵全"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/zhym/182480/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/jxzy/182481/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/skxx/182482/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/jxcg/182483/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/hjxx/182484/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuguiquan/zh_CN/zsxx/182485/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb8b2f169e966adc6"
+      ]
+    }
+  ]
+}

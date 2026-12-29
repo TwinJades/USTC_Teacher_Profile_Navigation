@@ -1,0 +1,96 @@
+{
+  "id": "tc7a8e4e7772f12fe",
+  "name": "吴遵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "吴遵"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7547"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s11c869315c40110d",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "a1eda903b2d6e32559ac0770d8c7be4d6397797e68557e896bfa7b8d1d42ed3d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wuzun/zh_CN",
+        "faculty:7547"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/index.htm",
+      "id": "sd0976f2f420f5df9",
+      "fetched_at": "2026-12-29T16:37:06.929Z",
+      "content_hash": "87a6d582da2f7f21a1f96bf014cab4c9ea9adf228c85ca5c29dc976d9814583e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴遵"
+        ],
+        "education": [
+          "1996-2000 天津大学 双学士学位",
+          "2001-2004 中国科学技术大学 管理科学与工程 硕士",
+          "2008-2013 中国科学技术大学 管理科学与工程 博士"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/zhym/210480/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/jxzy/210481/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/skxx/210482/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/jxcg/210483/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/hjxx/210484/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wuzun/zh_CN/zsxx/210485/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc7a8e4e7772f12fe"
+      ]
+    }
+  ]
+}

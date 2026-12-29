@@ -1,0 +1,6 @@
+# 来源与口径
+
+- [教师检索](https://faculty.ustc.edu.cn/search.jsp?urltype=tree.TreeTempUrl&wbtreeid=1016) 与[单位列表](https://faculty.ustc.edu.cn/unit_teacherlist.jsp?id=1214&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1003) 在 2026-12-29 调查时分别显示 2510、1916 条（未记录时分）；均为平台记录，非去重全校人数。[教师主动开通](https://faculty.ustc.edu.cn/about.jsp?urltype=tree.TreeTempUrl&wbtreeid=1018)，所以需要[院系官网](https://www.ustc.edu.cn/yxjs.htm)补充。
+- [学科](https://faculty.ustc.edu.cn/discipline.jsp?urltype=tree.TreeTempUrl&wbtreeid=1004)、所在单位、招生专业和研究方向分别保存。[博导目录](https://gradschool.ustc.edu.cn/column/174)按年度表明资格，不代表还有名额；[导师系统](https://dslx.ustc.edu.cn/?menu=expertlist&year=2026)人员号只在本系统内使用。招生单位不自动认定为任职单位。
+- 个人主页、团队与开源入口依据官方直链或其他可验证证据收录。第三方学术索引只提供入口。校内科研实践平台完全排除。禁止导入照片、反向推断年龄、把未提及理解为拒绝进组。
+- [评课社区](https://icourse.club/community-rules/)公开可访问不是批量 AI 使用或转载授权。课程同名不同号分开，缺号不合并。仅在许可范围内处理未撤回的公开人类反馈；不公开镜像。外部 AI 只作独立入口，有明确转载依据时才折叠显示正文，绝不参与本站分析。

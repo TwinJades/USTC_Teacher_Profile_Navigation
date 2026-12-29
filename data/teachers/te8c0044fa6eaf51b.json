@@ -1,0 +1,121 @@
+{
+  "id": "te8c0044fa6eaf51b",
+  "name": "刘欣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘欣"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9223"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s53aae29fab6b0f75",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "a34ea8b999cb2634b4bbebbfc81fc21edc564b5dedb1516e09df13201b269d7d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuxin/zh_CN",
+        "faculty:9223"
+      ]
+    },
+    {
+      "url": "https://biomed.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "生命科学与医学部 · 生命科学与医学部",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘欣"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘欣 个人页面",
+          "url": "http://biomed.ustc.edu.cn/2025/0416/c41923a735621/page.htm"
+        }
+      ],
+      "id": "sb6c97b5c93f62aa3",
+      "fetched_at": "2026-12-29T16:45:56.909Z",
+      "content_hash": "8f726920a60eb2459f0c01803a70d66b56d21713ac2fe519d7aedce0e0a66a3d",
+      "collector": "colleges",
+      "anchors": [
+        "biomed.ustc.edu.cn/2025/0416/c41923a735621/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/index.htm",
+      "id": "s7a93a04ef36f72bd",
+      "fetched_at": "2026-12-29T16:36:39.577Z",
+      "content_hash": "dfd78ace6655a76e238436d264b14efa906e45c0c2cfbfd86d66bdc8cdea6c14",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘欣"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/zhym/264112/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/jxzy/264113/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/skxx/264114/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/jxcg/264115/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/hjxx/264116/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuxin/zh_CN/zsxx/264117/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te8c0044fa6eaf51b"
+      ]
+    }
+  ]
+}

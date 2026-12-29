@@ -1,0 +1,110 @@
+{
+  "id": "tbbae54e73e0a78a8",
+  "name": "朱长飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "朱长飞"
+        ],
+        "units": [
+          "党政办公室、机关党委、网络安全和信息化办公室（合署办公）"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:6497"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s78410252cee42b56",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "d990f4ec98e63649e85e510347947a3c48a4957d883f6c18d9bd3512cb45acdc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuzhangfei/zh_CN",
+        "faculty:6497"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/index.htm",
+      "id": "s23c7cca957a19ee9",
+      "fetched_at": "2026-12-29T16:29:02.482Z",
+      "content_hash": "497957733b62c8c670d586db82821bb61aca32f824674f6ec4e3db5c12c7aaa8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱长飞"
+        ],
+        "directions": [
+          "新型过渡金属氧化物功能材料的制备、物性研究及其在信息和能源领域的应用",
+          "宽带隙半导体材料与新型太阳能电池研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1979年9月 - 1984年7月：中国科学技术大学（本科）",
+          "1984年9月 - 1990年7月：中国科学技术大学（博士）"
+        ],
+        "experience": [
+          "1991年9月 - 1993年：中国科学技术大学内耗与固体缺陷实验室，讲师",
+          "1993年 - 1999年：中国科学技术大学材料系，副研究员",
+          "1999年 - 2001年：香港理工大学，访问学者",
+          "2000年 - 至今 ： 中国科学技术大学材料科学与工程系， 教授"
+        ],
+        "groups": [
+          "中国科学技术大学内耗与固体缺陷实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/zhym/176880/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/jxzy/176881/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/skxx/176882/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/jxcg/176883/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/hjxx/176884/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuzhangfei/zh_CN/zsxx/176885/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbbae54e73e0a78a8"
+      ]
+    }
+  ]
+}

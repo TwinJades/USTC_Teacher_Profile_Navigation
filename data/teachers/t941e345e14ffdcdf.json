@@ -1,0 +1,95 @@
+{
+  "id": "t941e345e14ffdcdf",
+  "name": "缪泓",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "缪泓"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:7710"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mouhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa877653ea7b0f846",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "75c49a0f4b663b121feab27aaf777570fe9009e585738f5b9e05c9706f5b1464",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mouhong/zh_CN",
+        "faculty:7710"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4590/list3.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "缪泓"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "缪泓 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/1126/c4590a42211/page.htm"
+        }
+      ],
+      "id": "sc90c351e2cff5e85",
+      "fetched_at": "2026-12-29T16:45:54.724Z",
+      "content_hash": "e6fd947220ce6af4b5ad615672f09fa3f035e7d7dd6ccd12a58a05685bb66b55",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/1126/c4590a42211/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mouhong/zh_CN/index.htm",
+      "id": "sbeaf25869c12a06e",
+      "fetched_at": "2026-12-29T16:37:06.078Z",
+      "content_hash": "ff2a9197b3323886a9764f712ca7db09162c47e051b6197c5be5a472fdeb14f4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "缪泓"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t941e345e14ffdcdf"
+      ]
+    }
+  ]
+}

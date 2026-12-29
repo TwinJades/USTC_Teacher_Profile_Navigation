@@ -1,0 +1,148 @@
+{
+  "id": "tfec8812089cb391e",
+  "name": "谷永红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "谷永红"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4642"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa8d9ddf4c79541ab",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "19f17777c6dd833bf5ebb09b18552af68b1d8552d65c0d5411eb1964b9d971f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guyonghong/zh_CN",
+        "faculty:4642"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "谷永红"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "ygu01@ustc.edu.cn"
+        ],
+        "phones": [
+          "63602470"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "谷永红 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1023/c2473a17192/page.htm"
+        }
+      ],
+      "id": "se52ed49fc9a3105d",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "6bdd150b3a9a27fcb928913d7d2d19f64394658a8351ff99c5b62d4888d5b2da",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1023/c2473a17192/page.htm",
+        "email:ygu01@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/index.htm",
+      "id": "sb0cc9bf56ac18f1b",
+      "fetched_at": "2026-12-29T16:38:59.378Z",
+      "content_hash": "4f36804bd43d8b1724c3838a2c91523c647fdc059ccc938fc7d048c15e109c65",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谷永红"
+        ],
+        "directions": [
+          "2）有机合成新方法的研究"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1989.09-1993.06 兰州大学化学系, 本科",
+          "1997.09-1999.07 美国University of Massachusetts Dartmouth 化学系，有机化学,硕士",
+          "1999.09-2004.04 美国Brandeis University 化学系，有机化学, 博士"
+        ],
+        "experience": [
+          "2004.04-2005.12 美国Massachusetts College of Pharmacy and Health Sciences，助理研究教授",
+          "2006.01- 中国科学技术大学化学系，副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/zhym/117520/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/jxzy/117521/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/skxx/117522/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/jxcg/117523/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/hjxx/117524/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guyonghong/zh_CN/zsxx/117525/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfec8812089cb391e"
+      ]
+    }
+  ]
+}

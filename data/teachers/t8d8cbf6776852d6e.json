@@ -1,0 +1,76 @@
+{
+  "id": "t8d8cbf6776852d6e",
+  "name": "张警蕾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "张警蕾"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:23964"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangjinglei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s516c2efc994f1ab8",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "093e0fdeaea6b23078152193e6bf75f7840887fcd93fe645b66494d5e17276e1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangjinglei/zh_CN",
+        "faculty:23964"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangjinglei/zh_CN/index.htm",
+      "id": "sd5ec5bc9df6d9350",
+      "fetched_at": "2026-12-29T16:29:03.110Z",
+      "content_hash": "3ec85ed42211aeb8b1f7b5b8777c4c015dde680772cefa5d2ada901d02099021",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张警蕾"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 张警蕾 的个人主页 http://faculty.ustc.edu.cn/zhangjinglei/zh_CN/index.htm",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjinglei/zh_CN/zdylm/789628/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjinglei/zh_CN/zdylm/789629/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangjinglei/zh_CN/zdylm/789630/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8d8cbf6776852d6e"
+      ]
+    }
+  ]
+}

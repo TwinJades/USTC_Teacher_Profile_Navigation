@@ -1,0 +1,79 @@
+{
+  "id": "t7cd964c6e6be2473",
+  "name": "赵帅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵帅"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "特任高级工程师"
+        ],
+        "ids": [
+          "faculty:25700"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s034892999b3318b1",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "cdd399ec21d739feda63d203628099c3a38d25c393da5c8187a1349c1a101309",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaoshuai/zh_CN",
+        "faculty:25700"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/index.htm",
+      "id": "saac35f9050dcf739",
+      "fetched_at": "2026-12-29T16:28:59.642Z",
+      "content_hash": "9f4bbbfb88397a416c60971f0f619613646be2d50c24f5a5cbf3495bd4215398",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵帅"
+        ],
+        "directions": [
+          "超高精度X射线反射镜面形检测",
+          "X射线主动光学",
+          "X射线光学元器件"
+        ],
+        "titles": [
+          "特任高级工程师"
+        ],
+        "education": [
+          "2022.10 - 2023.9 瑞士保罗谢尔研究所（PSI） X射线纳米光学组 联合培养博士生",
+          "2018.10 - 2023.12 中国科学技术大学 仪器科学与技术 博士",
+          "2014.9 - 2018.6 合肥工业大学 仪器科学与技术 学士"
+        ],
+        "experience": [
+          "2026.4 - 至今 国家同步辐射实验 特任高级工程师",
+          "2024.2 - 2026.3 中国科学技术大学 国家同步辐射实验室 博士后研究员（合作导师：王秋平）"
+        ],
+        "groups": [
+          "现工作于中国科学技术大学国家同步辐射实验室",
+          "国家同步辐射实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7cd964c6e6be2473"
+      ]
+    }
+  ]
+}

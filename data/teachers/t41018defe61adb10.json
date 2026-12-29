@@ -1,0 +1,163 @@
+{
+  "id": "t41018defe61adb10",
+  "name": "黄腾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "黄腾"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8197"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s47905ac0785d1e10",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "896ce35df2f8f02d2ede7ef2a7d4df20fa4f270b9345b663921f66fff853abe0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangteng/zh_CN",
+        "faculty:8197"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "黄腾"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:8197"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s44e2a8af65a63464",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "185ab44a51cf5694654a096ffd62eb48ac98259bffdf3305b6bc453d8d6ccd6e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangteng/zh_CN",
+        "faculty:8197"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄腾"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "htmath@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼508"
+        ]
+      },
+      "id": "s53179ca844bd2355",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "bc613d1ede3be086870653333ae7b41edaa8c37043d19e8361fd4bd8ba66e50a",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:黄腾:htmath@ustc.edu.cn",
+        "email:htmath@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/index.htm",
+      "id": "s77529e1f81e7f757",
+      "fetched_at": "2026-12-29T16:29:02.498Z",
+      "content_hash": "1ae9981b86b16afa6fa5c1049e7f25547e868c046bcda89af4c1a1100ed56604",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄腾"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/zhym/231280/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/jxzy/231281/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/skxx/231282/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/jxcg/231283/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/hjxx/231284/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangteng/zh_CN/zsxx/231285/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t41018defe61adb10"
+      ]
+    }
+  ]
+}

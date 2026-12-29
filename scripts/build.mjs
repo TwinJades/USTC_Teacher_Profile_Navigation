@@ -1,0 +1,55 @@
+import {mkdir,readFile,writeFile,copyFile,rename,cp} from 'node:fs/promises';
+import {build} from 'esbuild';
+import {records,pool,read} from './lib/store.mjs';
+import {project,validateSummary} from './lib/views.mjs';
+import {absolute} from './lib/web.mjs';
+import {stale} from './ai/version.mjs';
+import {revisions,exportHistory} from './lib/history.mjs';
+
+const teachers=await records();
+const history=revisions();
+if(!teachers.length) throw Error('无档案，请先 npm run update');
+const dir=`.task-work/build-${Date.now()}`;
+for(const path of ['assets','data/teachers','data/agent/teachers','teacher'])await mkdir(`${dir}/${path}`,{recursive:true});
+const output=(path,data)=>writeFile(`${dir}/${path}`,typeof data==='string'?data:JSON.stringify(data));
+const repo=process.env.GITHUB_REPOSITORY;
+async function template(page,base){
+  const html=await readFile(`site/${page}.html`,'utf8');
+  return html.replace('<head>',`<head>\n    <base href="${base}" />`).replace('name="repo" content=""',`name="repo" content="${/^[\w.-]+\/[\w.-]+$/.test(repo)?'https://github.com/'+repo:''}"`);
+}
+await build({entryPoints:['site/assets/app.mjs','site/assets/teacher.mjs'],bundle:true,format:'esm',outExtension:{'.js':'.mjs'},outdir:`${dir}/assets`,minify:true});
+await copyFile('site/assets/style.css',`${dir}/assets/style.css`);
+await output('index.html',await template('index','./'));
+await output('.nojekyll','');
+const detail=await template('teacher','../../');
+const coverage=new Map((await read('data/units.json',[])).map(unit=>[unit,{records:0,profiles:0,summaries:0}]));
+const rows=await pool(teachers,20,async t=>{
+  const v=project(t);
+  const {id,name,names,units,titles,roles,disciplines,age_group,links}=v;
+  const summary=await read(`data/summaries/${id}.json`);
+  const withdrawn=summary?.sources.some(s=>s.url.includes('#review-')&&!t.sources.some(x=>x.id===s.source_id&&x.content_hash===s.content_hash));
+  if(summary&&!withdrawn){validateSummary(summary);v.summary={...summary,stale:stale(t,summary)};}
+  if(v.summary)v.editions=await exportHistory(dir,t,v.summary,history.get(id));
+  const external=t.sources.flatMap(s=>s.external_summaries??[]);
+  v.external_summaries=external.map(({url,title,text,permission_url,generated_at,fetched_at})=>{
+    if(!absolute(url)||!title||!fetched_at||(text&&!absolute(permission_url)))throw Error(`外部总结缺少许可或来源 ${id}`);
+    return {url,title,text,permission_url,generated_at,fetched_at};
+  });
+  const primary=links.filter(l=>['faculty','college','personal','lab','academic'].includes(l.kind)).sort((a,b)=>['personal','faculty','lab','college','academic'].indexOf(a.kind)-['personal','faculty','lab','college','academic'].indexOf(b.kind));
+  for(const unit of units){
+    if(!coverage.has(unit))coverage.set(unit,{records:0,profiles:0,summaries:0});
+    const entry=coverage.get(unit); entry.records++;if(primary.some(l=>['faculty','personal'].includes(l.kind)))entry.profiles++;if(v.summary)entry.summaries++;
+  }
+  await mkdir(`${dir}/teacher/${id}`);
+  await Promise.all([output(`teacher/${id}/index.html`,detail.replace('<title>教师档案',`<title>${name.replaceAll('&','&amp;').replaceAll('<','&lt;')} · 教师档案`)),output(`data/teachers/${id}.json`,v),output(`data/agent/teachers/${id}.json`,{id,name,units,links:[...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url}))]})]);
+  return {id,name,names,units,titles,roles,disciplines,age_group,birth_year:v.birth_year,undergraduate:v.undergraduate?'欢迎本科生进组':undefined,directions:v.directions.filter(d=>d.length<36).slice(0,3),links:primary.slice(0,5),has_recruitment:!!v.recruitment.length,has_courses:!!v.courses.length,has_summary:!!v.summary};
+});
+const collator=new Intl.Collator('zh-CN');rows.sort((a,b)=>collator.compare(a.name,b.name));
+await output('data/index.json',rows);
+await output('data/agent/index.json',rows.map(({id,name,names,units})=>({id,name,names,units})));
+await output('data/coverage.json',{generated_at:new Date().toISOString(),records:rows.length,units:Object.fromEntries(coverage)});
+await rename('dist',`${dir}-previous`).catch(e=>{if(e.code!=='ENOENT')throw e;});
+await rename(dir,'dist');
+await rename('data/agent',`${dir}-agent-previous`).catch(e=>{if(e.code!=='ENOENT')throw e;});
+await cp('dist/data/agent','data/agent',{recursive:true});
+console.log(`构建 ${rows.length} 份档案，${rows.filter(r=>r.has_courses).length} 份含授课，${rows.filter(r=>r.has_summary).length} 份含总结。覆盖报告 dist/data/coverage.json`);

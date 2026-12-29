@@ -1,0 +1,174 @@
+{
+  "id": "tf52d236eb3655858",
+  "name": "王晓平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "王晓平"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6703"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2b763e588fd76a31",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "59fe8b9972aab67dce39f9ed4029b0c74de15732e6ca78e37f17986523e171df",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxiaoping/zh_CN",
+        "faculty:6703"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王晓平"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 受限电子结构的量子调控02 纳米光电器件的设计与制备03 微纳加工技术和扫描探针显微术04 薄膜与纳米结构的制备及相关问题"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "xpwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607090"
+        ]
+      },
+      "id": "sdb4a3c296ea41cd5",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "334d5d4a6221a38c1315b6f3c37e780882fc00f49c10558670fb6b5103922cdc",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王晓平:xpwang@ustc.edu.cn",
+        "email:xpwang@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王晓平"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "xpwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63607090"
+        ]
+      },
+      "id": "s9c5ce131621dabd2",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "493a7d6770ac3158ef1e425fd2582756444897c3bdc33fbd203ea4e2cc9ebe85",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王晓平:xpwang@ustc.edu.cn",
+        "email:xpwang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/index.htm",
+      "id": "sc481b9d02bc54ba5",
+      "fetched_at": "2026-12-29T16:29:02.395Z",
+      "content_hash": "b46400efef74c01a795c617eb93d2ed31777ec18831a9c5ea3e865eb222f62c8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王晓平"
+        ],
+        "directions": [
+          "纳米结构的制备、物性与器件",
+          "低维受限与异质量子结构的界面设计和调控",
+          "二维材料及其复合结构的可控制备及性能调控",
+          "受限电子结构的量子调控",
+          "纳米光电器件的设计与制备",
+          "微纳加工技术和扫描探针显微术",
+          "薄膜与纳米结构的制备及相关问题"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "groups": [
+          "合肥微尺度物质科学国家实验室",
+          "微尺度物质科学国家实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/zhym/183472/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/jxzy/183473/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/skxx/183474/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/jxcg/183475/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/hjxx/183476/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxiaoping/zh_CN/zsxx/183477/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf52d236eb3655858"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tbfbb6a2652a91975",
+  "name": "张蕾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "张蕾"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:16645"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanglei123456789/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa4e80ae005c4bbfa",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "9ffd5609b6d7abe228b708ae3a9b6e403a25de0ebc8088f1b527a208e32d2a1f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanglei123456789/zh_CN",
+        "faculty:16645"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanglei123456789/zh_CN/index.htm",
+      "id": "s46327f716cdb001b",
+      "fetched_at": "2026-12-29T16:29:03.212Z",
+      "content_hash": "899dd49aeb1d1a15ebd5d4dc71441574b04390965c5208b614e7e7c772c94179",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张蕾"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "recruitment": [
+          "更多"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglei123456789/zh_CN/zdylm/844000/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglei123456789/zh_CN/zdylm/844001/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanglei123456789/zh_CN/zdylm/844002/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tbfbb6a2652a91975"
+      ]
+    }
+  ]
+}

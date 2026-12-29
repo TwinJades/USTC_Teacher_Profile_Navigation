@@ -1,0 +1,111 @@
+{
+  "id": "tf83315b4f98173fa",
+  "name": "孙利国",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "孙利国",
+          "LIGUO SUN"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1110"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunliguo/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf62edb1ea9c284c8",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "946a8ca0e9ec35b8392529ed49db9f3fc540232d12ed4b13e8f1b2b7837295b7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunliguo/zh_CN",
+        "faculty:1110"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunliguo/zh_CN/index.htm",
+      "id": "s4918dca63b27d70e",
+      "fetched_at": "2026-12-29T16:29:02.277Z",
+      "content_hash": "7da391feda5657111b3ffbbb5e060fb58123a682dd4051f33657aaab41b4b5fc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙利国",
+          "LIGUO SUN"
+        ],
+        "directions": [
+          "涉及射频集成、射频和微波技术",
+          "信号完整性和电磁兼容、介质波导",
+          "微波遥感",
+          "毫米波传播"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "1978年2月至1982年，中国科技大学无线电电子学系本科生，获工学学士学位。",
+          "1982年至1985年，电子工业部中国电波传播研究所电磁场与微波专业硕士研究生，获工学硕士学位。",
+          "1988年至1991年，中国科学技术大学电磁场与微波技术专业博士研究生，获工学博士学位。"
+        ],
+        "experience": [
+          "1991年至1995年，中国科学院遥感应用研究所工作，任副研究员，研究室负责人，所学术委员会委员。",
+          "1995年至1997年，美国麻省理工学院（Massachusetts Institute of Technology）和东北大学（Northeast University）任访问学者。",
+          "1997年至2000年，加拿大DSC公司（TACO集团）工作，任高级射频工程师、射频经理。2000年至2009年，美国SYCHIP INC.(MURATA集团)工作，任资深高级射频工程师、项目负责人。",
+          "2009年至今，任教于中国科学技术大学信息学院。"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 孙利国 教授 博士生导师 硕士生导师 教师英文名称：LIGUO SUN 电子邮箱： 学历：研究生(博士)毕业 联系方式：0551-63603045 学位：博士 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业"
+        ],
+        "birth_year": 1960
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/sunliguo/zh_CN/zdylm/998826/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/sunliguo/zh_CN/zdylm/998827/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/sunliguo/zh_CN/zdylm/998828/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf83315b4f98173fa"
+      ]
+    }
+  ]
+}

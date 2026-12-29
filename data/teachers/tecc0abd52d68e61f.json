@@ -1,0 +1,63 @@
+{
+  "id": "tecc0abd52d68e61f",
+  "name": "缪彬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "缪彬"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9173"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/moubin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s663d64f42ae63372",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "123602e0512ced7d59564873234becbfdf5dae1feb4dd2aa9d7399414cf3c3af",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/moubin/zh_CN",
+        "faculty:9173"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/moubin/zh_CN/index.htm",
+      "id": "sbebd10ce88aec1a9",
+      "fetched_at": "2026-12-29T16:42:54.900Z",
+      "content_hash": "5cd4f934d48f28ec3a233ff06539a3fb2c07435edb604bbb9f881424ef6761af",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "缪彬"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tecc0abd52d68e61f"
+      ]
+    }
+  ]
+}

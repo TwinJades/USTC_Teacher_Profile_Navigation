@@ -1,0 +1,114 @@
+{
+  "id": "tf7713f36486113b3",
+  "name": "黄虎",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "黄虎",
+          "Hu Huang"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:27713"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huanghu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s124681e2bc061ebe",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "4bcf4c9deff204d7fc191e9a4729144e1fad574aa59f296aba8bb447a55f2681",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huanghu/zh_CN",
+        "faculty:27713"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄虎"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄虎 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2025/0317/c25039a677146/page.htm"
+        }
+      ],
+      "id": "s620930c3a08716cd",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "b0507c248b7d2c2891e73a1994052731566a2b9f718667d6127b81f08c08c962",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2025/0317/c25039a677146/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huanghu/zh_CN/index.htm",
+      "id": "sbf2ea9e4fa819ff3",
+      "fetched_at": "2026-12-29T16:29:01.895Z",
+      "content_hash": "956e572f0b6c99fbcca30bd6971d7a79e73e2b4df50f7b6a311dfba19062c5ee",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄虎",
+          "Hu Huang"
+        ],
+        "directions": [
+          "网络社会认知计算 立场检测 科技奖励 2025",
+          "中国电子学会科技进步一等奖 2024",
+          "中国指挥与控制学会科技进步二等奖 代表性项目",
+          "中塔同气候区重点农作物智能估产关键技术研究，国家重点研发计划项目，2025-2027。",
+          "针对多元非完备数据异常寄递行为精确识别技术，国家重点研发计划课题，2025-2028。",
+          "居家健康监测数据融合可信共享模型研究，国家重点研发计划课题，2022-2024。",
+          "面向复杂动态社交场景的自适应协作智能体关键技术研究，国家自然科学基金重点项目，2026-2029。",
+          "AI驱动的人类群体复杂行为智能体认知机理研究，广东省重点项目，2025-2028。"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "honors": [
+          "中科大墨子杰出青年特岗津贴获得者",
+          "获得中国电子学会科技进步一等奖等省部级科技奖励2项",
+          "其他国家及省部级社会奖励3次"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf7713f36486113b3"
+      ]
+    }
+  ]
+}

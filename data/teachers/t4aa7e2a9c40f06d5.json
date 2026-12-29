@@ -1,0 +1,30 @@
+{
+  "id": "t4aa7e2a9c40f06d5",
+  "name": "沈镇",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "沈镇"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "副高级"
+        ]
+      },
+      "id": "s1f170ef02c02cba3",
+      "fetched_at": "2026-12-29T16:45:57.840Z",
+      "content_hash": "230aca6a9f0a86b2820f33bc16784984e4103bc6fae70d77483110cae4f5f58a",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:沈镇"
+      ]
+    }
+  ]
+}

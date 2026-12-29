@@ -1,0 +1,123 @@
+{
+  "id": "ta34788a868981f0e",
+  "name": "杨东铮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "杨东铮"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:27322"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangdongzheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8ebb9cd2f0c62163",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "244b9c416b9173f9446cd014a2ba9a76781e17331972683a0515b8a6760b7efe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangdongzheng/zh_CN",
+        "faculty:27322"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "杨东铮"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任研究员"
+        ],
+        "ids": [
+          "faculty:27322"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangdongzheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfdbc65cb70732139",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "9680be79441781543bb5a81000302c796ae0702c48bc98788a1e969fbb6846eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangdongzheng/zh_CN",
+        "faculty:27322"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangdongzheng/zh_CN/index.htm",
+      "id": "s56e19ac34124f54b",
+      "fetched_at": "2026-12-29T16:29:00.894Z",
+      "content_hash": "7fde82525481f8fe73de11ca5d2333aaf1ad0f50b61f5543985d3418afb9e3c0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨东铮"
+        ],
+        "directions": [
+          "量子传能动力学",
+          "分子振动-转动红外光谱",
+          "气-固表界面分子动力学 论文成果更多",
+          "Six-dimensional state-to-state scattering of CO and NO from Au",
+          "Research advances in cold molecular collision dynamics.Scientia Sinica Chimica",
+          "Dynamics of collision-induced energy transfer.Fundamental Research",
+          "曾获荣誉",
+          "第六届中国化学会理论化学优秀博士论文奖,2021-06-01"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2011年9月~2015年6月， 吉林大学 ，化学 ，本科 ，学士",
+          "2015年9月~2020年6月， 南京大学 ，化学 ，博士研究生毕业 ，博士"
+        ],
+        "experience": [
+          "2020年9月~2021年8月， 南京大学 ，科研助理",
+          "2021年8月~2024年8月， 新墨西哥大学 ，博士后",
+          "2025年1月~至今， 中国科学技术大学 ，特任研究员，博士生导师"
+        ],
+        "birth_year": 1993
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta34788a868981f0e"
+      ]
+    }
+  ]
+}

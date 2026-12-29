@@ -1,0 +1,91 @@
+{
+  "id": "t2b1f6f65904078fe",
+  "name": "庄玮玮",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "庄玮玮"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5556"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8c6067d97ea71160",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "e6084711493b226be137cb08da6d9b425c571decd30cdc12fc5b1b08734b89e8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuangweiwei/zh_CN",
+        "faculty:5556"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/index.htm",
+      "id": "s084bddeeac507d82",
+      "fetched_at": "2026-12-29T16:38:27.616Z",
+      "content_hash": "f09ae509c47a5ce6cea029097e55f4afb84c5cdd4681ed87a78d77b90f02e481",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "庄玮玮"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/zhym/146768/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/jxzy/146769/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/skxx/146770/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/jxcg/146771/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/hjxx/146772/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuangweiwei/zh_CN/zsxx/146773/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2b1f6f65904078fe"
+      ]
+    }
+  ]
+}

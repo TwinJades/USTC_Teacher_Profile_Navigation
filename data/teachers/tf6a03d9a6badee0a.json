@@ -1,0 +1,134 @@
+{
+  "id": "tf6a03d9a6badee0a",
+  "name": "董兰芳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "董兰芳"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7823"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb0b1695d7277e48a",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "9de256f7cfddf64f23fb68e267fc4d8dfc272b90620ccf6ca64f5e4dddf6d00d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/donglanfang/zh_CN",
+        "faculty:7823"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "董兰芳"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "图像和视频智能分析",
+          "知识图谱和对话系统",
+          "数值模拟及三维重建"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "lfdong@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "董兰芳 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460116/page.htm"
+        }
+      ],
+      "id": "s8b3bd4552fc994ad",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "213edd0e38de760e895b464eed60c199e970f5c6b5c18979b1c6cad730c2c340",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0906/c23239a460116/page.htm",
+        "email:lfdong@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/index.htm",
+      "id": "s25c3f517686329ae",
+      "fetched_at": "2026-12-29T16:37:04.713Z",
+      "content_hash": "df0fdaf9ec7806d882a4a23a86acc19926a3934c688d19874861672cdd102459",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "董兰芳"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/zhym/219312/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/jxzy/219313/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/skxx/219314/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/jxcg/219315/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/hjxx/219316/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/donglanfang/zh_CN/zsxx/219317/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf6a03d9a6badee0a"
+      ]
+    }
+  ]
+}

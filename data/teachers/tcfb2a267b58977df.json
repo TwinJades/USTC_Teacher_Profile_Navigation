@@ -1,0 +1,92 @@
+{
+  "id": "tcfb2a267b58977df",
+  "name": "顾乃杰",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/js_23235/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "顾乃杰"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "并行算法和并行处理",
+          "并行体系结构",
+          "IP层多播技术的研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "gunj@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "顾乃杰 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460079/page.htm"
+        }
+      ],
+      "id": "sc895e4bf4accb046",
+      "fetched_at": "2026-12-29T16:45:55.093Z",
+      "content_hash": "b20c2376ea439d4c6c34626b019181531270cfe4ad2be4b54407555c00b36558",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0828/c23235a460079/page.htm",
+        "email:gunj@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2020/0828/c23235a460079/page.htm",
+      "title": "顾乃杰 · 学院主页",
+      "id": "s686e90b1d3a3f474",
+      "fetched_at": "2026-12-29T17:13:47.113Z",
+      "content_hash": "508228fc20dbd8978b59a8faeed971603364afaa8db6a3ddd131e8e309ca751f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "顾乃杰"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "并行算法和并行处理",
+          "并行体系结构",
+          "并行和分布式计算中的通信问题研究",
+          "IP层多播技术的研究"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "gunj@ustc.edu.cn"
+        ],
+        "education": [
+          "1983年于中国科学技术大学数学系计算数学专业本科毕业",
+          "1989年于中国科学技术大学计算机系计算机软件专业研究生毕业"
+        ],
+        "honors": [
+          "2000年安徽省教学成果一等奖、中国科学技术大学教学成果一等奖（排名第3） 神经信息处理系统 1996年获安徽省科技进步二等奖（排名第4）"
+        ],
+        "ids": [
+          "email:gunj@ustc.edu.cn"
+        ],
+        "birth_year": 1961
+      },
+      "collector": "detail",
+      "anchors": [
+        "tcfb2a267b58977df",
+        "email:gunj@ustc.edu.cn"
+      ]
+    }
+  ]
+}

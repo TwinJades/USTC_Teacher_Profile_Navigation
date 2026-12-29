@@ -1,0 +1,30 @@
+{
+  "id": "t8c9181474891f3b8",
+  "name": "高阳",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "高阳"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sf834455277efd39f",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "640cd17a07902a288b04c79c399ad736f381e1a34f6c602cdc4b35fe360871dd",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:高阳"
+      ]
+    }
+  ]
+}

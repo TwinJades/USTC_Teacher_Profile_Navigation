@@ -1,0 +1,132 @@
+{
+  "id": "tb67053ce5b5258a7",
+  "name": "马仁蓉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "马仁蓉"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:6705"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s41769690f21f4838",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "dc546531742a8d651414f81a10409c66df4c79bc4b2aaf7643a5b88b4606e291",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/marenrong/zh_CN",
+        "faculty:6705"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "马仁蓉"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "hema@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "马仁蓉 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602588/page.htm"
+        }
+      ],
+      "id": "sfdc84b400b4c3f67",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "ba5c2f32877a7dab732dcf4d0900190bcaee7db03918064a2e0c7772e10adc31",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602588/page.htm",
+        "email:hema@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/index.htm",
+      "id": "s6afdf87d6fa98531",
+      "fetched_at": "2026-12-29T16:29:02.480Z",
+      "content_hash": "58fbefc376d59b55f002c02b59013004aaf128bc31ea480d58ae79cb9d555f8d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马仁蓉"
+        ],
+        "education": [
+          "1995年毕业于安徽大学，获文学学士学位。",
+          "2014年毕业于中国科学技术大学，获翻译硕士学位"
+        ],
+        "experience": [
+          "2004年北京外国语大学访问学者",
+          "2010年获美国哥伦比亚大学-北京外国语大学对外汉语教学资格证书",
+          "1995年至今，中国科学技术大学外语系工"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/zhym/183536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/jxzy/183537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/skxx/183538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/jxcg/183539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/hjxx/183540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/marenrong/zh_CN/zsxx/183541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb67053ce5b5258a7"
+      ]
+    }
+  ]
+}

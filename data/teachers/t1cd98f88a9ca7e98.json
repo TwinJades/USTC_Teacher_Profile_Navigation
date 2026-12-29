@@ -1,0 +1,61 @@
+{
+  "id": "t1cd98f88a9ca7e98",
+  "name": "潘志云",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "潘志云"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5894"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panzhiyun/zh_CN/index.htm"
+        }
+      ],
+      "id": "s79ab7e469a651f4a",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "ac319d09e90687c3892d1ff852a54917071baf3ce7eaa3b9e75876fbc30a70d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panzhiyun/zh_CN",
+        "faculty:5894"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panzhiyun/zh_CN/index.htm",
+      "id": "sf43ee6e3a48c00ab",
+      "fetched_at": "2026-12-29T16:38:00.237Z",
+      "content_hash": "74fda8bf2094a778ea5e2c636e3b769875d2c1e657fa975d1e8e326aecfa3a22",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘志云"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1cd98f88a9ca7e98"
+      ]
+    }
+  ]
+}

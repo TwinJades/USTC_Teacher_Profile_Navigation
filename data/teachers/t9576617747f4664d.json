@@ -1,0 +1,90 @@
+{
+  "id": "t9576617747f4664d",
+  "name": "张运动",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "张运动"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "ids": [
+          "faculty:2456"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb2d43f3f0f46f62d",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "f0891179b2537c059f202c588a6001e863bf5b32b9325b17b674d69477ec7e30",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangyundong/zh_CN",
+        "faculty:2456"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/index.htm",
+      "id": "sc3a402c563449ca4",
+      "fetched_at": "2026-12-29T16:29:00.429Z",
+      "content_hash": "d07a719a0490e9ce5b73e60f5a05a2402138578282084f0d4c23faa764970e7c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张运动"
+        ],
+        "offices": [
+          "安徽省合肥市包河区金寨路96号中国科学技术大学东区新图书馆1楼126室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/zhym/47568/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/jxzy/47569/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/skxx/47570/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/jxcg/47571/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/hjxx/47572/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangyundong/zh_CN/zsxx/47573/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9576617747f4664d"
+      ]
+    }
+  ]
+}

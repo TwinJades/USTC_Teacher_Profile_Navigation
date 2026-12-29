@@ -1,0 +1,160 @@
+{
+  "id": "t3585d9d84a605c6e",
+  "name": "俞建青",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "俞建青"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8181"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0fafc7d0afdebaf3",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "54de64701fc4849d9b6c8eb32436adaff83b94ef39f62df1aab46e9a043a86ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yujianqing/zh_CN",
+        "faculty:8181"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "俞建青"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8181"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7fa20345c4c47f20",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "3c11803efb1beac5622305090838356753abb519bc392e23290747ae76146fd3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yujianqing/zh_CN",
+        "faculty:8181"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "俞建青"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "jianqing@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼424"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "俞建青 教师主页",
+          "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf4c99c8c38f411bf",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "f340b0e049853457af749252583a257137df167d3aebc117ac31ead1d7f371c3",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/yujianqing/zh_CN",
+        "email:jianqing@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm",
+      "id": "sa25303df57d8c94a",
+      "fetched_at": "2026-12-29T16:29:03.085Z",
+      "content_hash": "8a435cb11ae7332be0d322835459dde6ac1aed5f797ea3f376e868ae9915c4b5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "俞建青"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [
+          "微分方程"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "数学科学学院(新楼)424室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3585d9d84a605c6e"
+      ]
+    }
+  ]
+}

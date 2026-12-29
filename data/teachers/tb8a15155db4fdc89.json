@@ -1,0 +1,75 @@
+{
+  "id": "tb8a15155db4fdc89",
+  "name": "邓国庆",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "邓国庆"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20872"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dengguoqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s45aa1b5ffda8390f",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "38586db1536e913249b22e4c1896aa31fa588973cf8326dee73d8596d6b8050d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dengguoqing/zh_CN",
+        "faculty:20872"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dengguoqing/zh_CN/index.htm",
+      "id": "s26c92a13afb0031e",
+      "fetched_at": "2026-12-29T16:29:03.252Z",
+      "content_hash": "5b29c7ba1258a281b45ae3a215193d82a68b80893ea81a8ebdad16be79127292",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邓国庆"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 邓国庆 电子邮箱： 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/dengguoqing/zh_CN/zdylm/806198/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/dengguoqing/zh_CN/zdylm/806199/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/dengguoqing/zh_CN/zdylm/806200/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb8a15155db4fdc89"
+      ]
+    }
+  ]
+}

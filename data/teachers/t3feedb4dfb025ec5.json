@@ -1,0 +1,105 @@
+{
+  "id": "t3feedb4dfb025ec5",
+  "name": "蒋嘉敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "蒋嘉敏"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "ids": [
+          "faculty:27447"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangjiamin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5f77f6166e27b099",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "0a8d994494807466dc881ae867bf85a6008c3536f7d8e417cf6553db1c2cac9c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangjiamin1/zh_CN",
+        "faculty:27447"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5413&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：智能科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "蒋嘉敏"
+        ],
+        "units": [
+          "苏州高等研究院"
+        ],
+        "ids": [
+          "faculty:27447"
+        ],
+        "disciplines": [
+          "智能科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangjiamin1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1c2020c5651442ba",
+      "fetched_at": "2026-12-29T16:16:51.933Z",
+      "content_hash": "1586ddc2d5bdaec61d8be50c9b0a7112ad782a06759d499da95305fd1bec635f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangjiamin1/zh_CN",
+        "faculty:27447"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangjiamin1/zh_CN/index.htm",
+      "id": "s38a50157ce28e228",
+      "fetched_at": "2026-12-29T16:34:41.187Z",
+      "content_hash": "4a204967e09959ae7cd11ee9f0dbfdef2c211651076b9b0216607a786d7ea61f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蒋嘉敏"
+        ],
+        "directions": [
+          "科学工程计算",
+          "机器学习",
+          "工业仿真软件"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "education": [
+          "2013年9月~2017年7月， The University of Tulsa ，工学 ，博士研究生毕业 ，博士"
+        ],
+        "experience": [
+          "2019年6月~2024年4月， 美国雪佛龙公司 ，Chevron Technical Center ，研究科学家",
+          "2017年9月~2019年6月， 美国斯坦福大学 ，博士后研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3feedb4dfb025ec5"
+      ]
+    }
+  ]
+}

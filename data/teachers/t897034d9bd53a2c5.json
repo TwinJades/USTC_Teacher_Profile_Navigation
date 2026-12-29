@@ -1,0 +1,81 @@
+{
+  "id": "t897034d9bd53a2c5",
+  "name": "邵伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "邵伟"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:6616"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s185be270b41a3c72",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "9d2b516f2e8b534c845455db29eff41a4507bff31a594ebc429d20ceedfb1fe8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/weishao/zh_CN",
+        "faculty:6616"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/index.htm",
+      "id": "s121de014f5b02d06",
+      "fetched_at": "2026-12-29T16:29:01.647Z",
+      "content_hash": "d1da417df98a0461b81150a8cd70c5478b6ffb29c44cff7f66296404d16ea071",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邵伟"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/zhym/180688/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/jxzy/180689/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/skxx/180690/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/weishao/zh_CN/jxcg/180691/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t897034d9bd53a2c5"
+      ]
+    }
+  ]
+}

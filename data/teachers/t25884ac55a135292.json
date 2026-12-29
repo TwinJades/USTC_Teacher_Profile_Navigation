@@ -1,0 +1,133 @@
+{
+  "id": "t25884ac55a135292",
+  "name": "刘杰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "刘杰"
+        ],
+        "units": [
+          "管理学院统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5799"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a1e5fac9b12bb69",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "a9ac52c15b754a4f08f13446bda5d4a05a35a51fccea122b99bc74ac85566173",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujie/zh_CN",
+        "faculty:5799"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4945&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：统计学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘杰"
+        ],
+        "units": [
+          "管理学院统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5799"
+        ],
+        "disciplines": [
+          "统计学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liujie/zh_CN/index.htm"
+        }
+      ],
+      "id": "sad3ec60412a8b37e",
+      "fetched_at": "2026-12-29T16:16:51.931Z",
+      "content_hash": "044f2a97029bdf35912692e9b03096fe03888ad6deee08e2c7165bd5776f20c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liujie/zh_CN",
+        "faculty:5799"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liujie/zh_CN/index.htm",
+      "id": "s30211a3a8acd85af",
+      "fetched_at": "2026-12-29T16:29:00.876Z",
+      "content_hash": "b81a8d958aa7e140c404b06060ff06081591f66e847c2c02905a7e5785a57023",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘杰"
+        ],
+        "disciplines": [
+          "统计学"
+        ],
+        "directions": [
+          "随机网络、供应链管理、风险管理",
+          "主持国家自然科学基金面上项目、国家自然科学基金青年科学基金项目、安徽省自然科学基金等国家级省部级科研项目",
+          "出版教材专著5部。主持教育部和安徽省重大/重点教学研究项目多项",
+          "发表教学研究论文8篇",
+          "曾获宝钢优秀教师奖、安徽省线上教学名师、安徽省全省优秀教师、安徽省教坛新秀等荣誉称号",
+          "获全国高校教师教学创新大赛“国赛二等奖”和“省赛一等奖”",
+          "获安徽省教学成果奖“特等奖”和“一等奖”共5项。现任安徽省高等教育学会理事",
+          "入选江淮英才培养计划教育领域高层次人才领军项目。"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "experience": [
+          "现任安徽省高等教育学会理事，入选江淮英才培养计划教育领域高层次人才领军项目。"
+        ],
+        "honors": [
+          "曾获宝钢优秀教师奖、安徽省线上教学名师、安徽省全省优秀教师、安徽省教坛新秀等荣誉称号",
+          "获全国高校教师教学创新大赛“国赛二等奖”和“省赛一等奖”",
+          "获安徽省教学成果奖“特等奖”和“一等奖”共5项",
+          "入选江淮英才培养计划教育领域高层次人才领军项目"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t25884ac55a135292"
+      ]
+    }
+  ]
+}

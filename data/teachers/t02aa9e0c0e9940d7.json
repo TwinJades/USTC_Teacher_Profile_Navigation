@@ -1,0 +1,125 @@
+{
+  "id": "t02aa9e0c0e9940d7",
+  "name": "张娜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "张娜"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "ids": [
+          "faculty:5608"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7aea6da4546e8f9d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "b80b03eb235875b41b5ff89f8f35ebae5adbc718336b38a3b1c07bb7af834a1d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangna/zh_CN",
+        "faculty:5608"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张娜"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "emails": [
+          "nzhang78@ustc.edu.cn"
+        ],
+        "offices": [
+          "1229"
+        ]
+      },
+      "id": "s343603a3e287d93b",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "911cb259aedb62d87e935011dd500d1a51829cbb10bc1f885c1d2ab13c15f40d",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:张娜:nzhang78@ustc.edu.cn",
+        "email:nzhang78@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/index.htm",
+      "id": "s0e9f127095362fe8",
+      "fetched_at": "2026-12-29T16:35:59.332Z",
+      "content_hash": "59f80c69a6f14b7fc00183658614c11198ac1b971449b27707dfa6ffdd8dd060",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张娜"
+        ],
+        "directions": [
+          "概率统计"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/zhym/148432/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/jxzy/148433/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/skxx/148434/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/jxcg/148435/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/hjxx/148436/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangna/zh_CN/zsxx/148437/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t02aa9e0c0e9940d7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "te25f5b2f7c977c25",
+  "name": "刘红",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "刘红"
+        ],
+        "units": [
+          "化学物理系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5495"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s013bdf5c6d3444c5",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "c7e27d189fd3bd446de3fc6eb84aa9996a9ec79b67d3f7f95e447df58304ad55",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuhong/zh_CN",
+        "faculty:5495"
+      ]
+    },
+    {
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 系师资表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘红"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "s7a012142b519526e",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "8b5e80f8a3fd51a5176cf3c03df5d4ff05cb1d9b9284344adde722e1675bb89b",
+      "collector": "colleges",
+      "anchors": [
+        "college:化学与材料科学学院:刘红"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/index.htm",
+      "id": "s2c6f00ba86a68dd1",
+      "fetched_at": "2026-12-29T16:29:02.512Z",
+      "content_hash": "8a84e81d0fb09d15f0257baebb2697a857cfa2f7004522c759edb061084a98cc",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘红"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/zhym/144816/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/jxzy/144817/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/skxx/144818/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/jxcg/144819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/hjxx/144820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuhong/zh_CN/zsxx/144821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te25f5b2f7c977c25"
+      ]
+    }
+  ]
+}

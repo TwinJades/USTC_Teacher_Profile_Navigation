@@ -1,0 +1,149 @@
+{
+  "id": "tb7406d990db4d30c",
+  "name": "王中夏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王中夏"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4330"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4582c3157b847eaf",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "6ad865a5124b5fd047fd7a41bdf2f28234c331abb208ee9f0604cdcdb73148e1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangzhongxia/zh_CN",
+        "faculty:4330"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王中夏"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "zxwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603043"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王中夏 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1023/c2474a17002/page.htm"
+        }
+      ],
+      "id": "s8dd83cbe5a303154",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "a8bbfbb6d8e4b68fc68586370a392c34a5c73458521d792bb599c8819acff0f0",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1023/c2474a17002/page.htm",
+        "email:zxwang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/index.htm",
+      "id": "s158d14629cbf1c67",
+      "fetched_at": "2026-12-29T16:38:49.738Z",
+      "content_hash": "deea21041fbcd09a109087bb3a8bf74879dae524e8c3516a07fa1fe5a7fdbba6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王中夏"
+        ],
+        "directions": [
+          "金属有机化合物的合成和结构"
+        ],
+        "titles": [
+          "讲师",
+          "副教授",
+          "教授"
+        ],
+        "education": [
+          "学士(1983年，南开大学)",
+          "硕士(1986年，南开大学)",
+          "博士(1997年，英国Sussex大学)"
+        ],
+        "experience": [
+          "1986年7月至今历任中国科技大学助教、讲师、副教授、教授。其中1993－1996年在英国Sussex大学读博士学位，1999－2000在香港中文大学任Research Associate。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/zhym/107536/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/jxzy/107537/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/skxx/107538/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/jxcg/107539/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/hjxx/107540/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongxia/zh_CN/zsxx/107541/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb7406d990db4d30c"
+      ]
+    }
+  ]
+}

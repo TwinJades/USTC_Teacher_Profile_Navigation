@@ -1,0 +1,113 @@
+{
+  "id": "teb03655320fcb196",
+  "name": "陈早立",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "陈早立"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:26884"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenzaoli/en/index.htm"
+        }
+      ],
+      "id": "s32e162b7385f4a40",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "90af04d75eb2baffae167ece189c51de680b48af09a324e2ae0c024a6fb4baa4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenzaoli/zh_CN",
+        "faculty:26884"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈早立"
+        ],
+        "units": [
+          "概率统计系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:26884"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenzaoli/en/index.htm"
+        }
+      ],
+      "id": "s4f4ad36fad757550",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "3db254e581e8519a5fcd39ed92d177c224d1328e1688737c8119af6e933046aa",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenzaoli/zh_CN",
+        "faculty:26884"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈早立"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "概率统计"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "zaolichen@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼616"
+        ]
+      },
+      "id": "s0df4e981a9299466",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "bad83eaba48b22ef643aa5a250c9df2875c1b11de8729408a3cfd1bc8e3ce4ef",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:陈早立:zaolichen@ustc.edu.cn",
+        "email:zaolichen@ustc.edu.cn"
+      ]
+    }
+  ]
+}

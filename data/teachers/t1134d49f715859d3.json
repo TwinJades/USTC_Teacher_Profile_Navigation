@@ -1,0 +1,80 @@
+{
+  "id": "t1134d49f715859d3",
+  "name": "刘振邦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "刘振邦"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:4848"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuzhenbang/zh_CN/index.htm"
+        }
+      ],
+      "id": "se482dfedde7609b7",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "516a7fa1eff3ec49aa0af3e5bd581bce988afe281e132d698e3f15ff2c95610d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuzhenbang/zh_CN",
+        "faculty:4848"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuzhenbang/zh_CN/index.htm",
+      "id": "s85a2980fd95ebdb2",
+      "fetched_at": "2026-12-29T16:42:55.526Z",
+      "content_hash": "e6e50dba3fa3e0b79016f626b73439d1bccea7cffe21e2b518a1d24969f494ef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘振邦"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 刘振邦 ( 高级工程师 ) 的个人主页 http://faculty.ustc.edu.cn/liuzhenbang/zh_CN/index.htm 高级工程师 电子邮箱： 学历：研究生(硕士)毕业 学位：硕士",
+          "欢迎您的访问",
+          "学历：研究生(硕士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhenbang/zh_CN/zdylm/997764/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhenbang/zh_CN/zdylm/997765/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuzhenbang/zh_CN/zdylm/997766/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1134d49f715859d3"
+      ]
+    }
+  ]
+}

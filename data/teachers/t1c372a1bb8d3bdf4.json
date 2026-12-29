@@ -1,0 +1,91 @@
+{
+  "id": "t1c372a1bb8d3bdf4",
+  "name": "徐克安",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "徐克安"
+        ],
+        "units": [
+          "管理学院",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7874"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/index.htm"
+        }
+      ],
+      "id": "s7564b46f31f7f4a6",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "3248b14807852328cf9dcb405da8aa4305ef7029557a9214a7bfe664533ad951",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xukean/zh_CN",
+        "faculty:7874"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/index.htm",
+      "id": "sc187843a2bfd3d6f",
+      "fetched_at": "2026-12-29T16:29:02.424Z",
+      "content_hash": "072cb9d657612d02e7050af846d8d4c5131de32e792bd21d5baa9a7f02f9e275",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐克安"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/zhym/220944/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/jxzy/220945/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/skxx/220946/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/jxcg/220947/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/hjxx/220948/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xukean/zh_CN/zsxx/220949/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1c372a1bb8d3bdf4"
+      ]
+    }
+  ]
+}

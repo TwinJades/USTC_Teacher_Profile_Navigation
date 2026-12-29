@@ -1,0 +1,185 @@
+{
+  "id": "t7a61242e46b19850",
+  "name": "王高峰",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "王高峰"
+        ],
+        "units": [
+          "科技哲学系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:9449"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanggaofeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5b68c8894d9285b9",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "2e9cce5c01d05cd9f28aa280dc0e611b81895e218233acb6e19916464b133bd0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wanggaofeng/zh_CN",
+        "faculty:9449"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王高峰"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "disciplines": [
+          "010108 科学技术哲学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人文与社会科学学院｜0101哲学｜010108 科学技术哲学"
+        ],
+        "ids": [
+          "dslx:6620"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王高峰）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6620"
+        }
+      ],
+      "id": "s59fffb7725423a8f",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "b58c5dbecd24bac18ca799583e962ed90a6d17af0256e974f8befe7cdd6acbce",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6620"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王高峰"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "disciplines": [
+          "010100 哲学"
+        ],
+        "directions": [
+          "1、科技伦理与治理",
+          "2、科技政策与管理"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜211 人文与社会科学学院｜010100 哲学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6620"
+        ]
+      },
+      "id": "sa6d6bc9cdecb1bf0",
+      "fetched_at": "2026-12-29T16:10:56.972Z",
+      "content_hash": "b06ea5f756eddb9afbfdfeb02f483163361a2703b8314429c04011400d68be03",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6620"
+      ]
+    },
+    {
+      "url": "https://sts.ustc.edu.cn/fjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王高峰"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技哲学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王高峰 个人页面",
+          "url": "https://sts.ustc.edu.cn/2018/0723/c27967a522944/page.htm"
+        }
+      ],
+      "id": "sd00dd4f45e89d2ea",
+      "fetched_at": "2026-12-29T16:45:57.440Z",
+      "content_hash": "2944a0c0b9e9e9aa8b8bc694bf95fbb90d5cb1efdab29f1813215a23f13f0b30",
+      "collector": "colleges",
+      "anchors": [
+        "sts.ustc.edu.cn/2018/0723/c27967a522944/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wanggaofeng/zh_CN/index.htm",
+      "id": "s31f002c88589689f",
+      "fetched_at": "2026-12-29T16:42:18.082Z",
+      "content_hash": "d52ba170df446ae072893b2eba0307023ab096b3b8298ba4680a8b869351d58e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王高峰"
+        ],
+        "directions": [
+          "科技伦理与治理",
+          "科技政策与科技管理等。以第一/通讯作者在国内外主流学术期刊上发表30多篇学术论文。主持国家社科基金2项",
+          "省部级项目5项。"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "副教授 博士生导师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t7a61242e46b19850"
+      ]
+    }
+  ]
+}

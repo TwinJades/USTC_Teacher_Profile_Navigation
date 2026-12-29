@@ -1,0 +1,96 @@
+{
+  "id": "t59d4084a75abf616",
+  "name": "杨鹏辉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "杨鹏辉"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "特任高级工程师"
+        ],
+        "ids": [
+          "faculty:4140"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/index.htm"
+        }
+      ],
+      "id": "s102b86e4784d6ee8",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "42090324e57cd4f68b9512f36a030e32a5438f2b24b648999b2f0f99bf7b4a3c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangpenghui/zh_CN",
+        "faculty:4140"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/index.htm",
+      "id": "s83a5fd6ffc8d34ba",
+      "fetched_at": "2026-12-29T16:35:28.832Z",
+      "content_hash": "acc4a34c490744a36055dc0aac4469069a0af0899dbf58b6948e4942c178e66d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨鹏辉"
+        ],
+        "directions": [
+          "加速器束流动力学"
+        ],
+        "honors": [
+          "在研课题"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/zhym/101456/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/jxzy/101457/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/skxx/101458/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/jxcg/101459/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/hjxx/101460/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yangpenghui/zh_CN/zsxx/101461/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t59d4084a75abf616"
+      ]
+    }
+  ]
+}

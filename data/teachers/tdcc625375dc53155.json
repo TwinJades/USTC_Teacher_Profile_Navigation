@@ -1,0 +1,160 @@
+{
+  "id": "tdcc625375dc53155",
+  "name": "胡兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "胡兵"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8725"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa124625dfc6b75df",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "fb9972d1ffde6102e10afe4383241cdda4fe2980d270fd268b770e6bf8c73860",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hubing/zh_CN",
+        "faculty:8725"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "胡兵"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8725"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s244eb1cb04f74be2",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "b8155f4f462b90efb37601d02c3ffdd0958469abf790f0e07b9095c974f5f47a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/hubing/zh_CN",
+        "faculty:8725"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/index.htm",
+      "id": "s613ffea8d28a54e1",
+      "fetched_at": "2026-12-29T16:34:50.838Z",
+      "content_hash": "e09f5af34e97d420b287dbc39e62075f196e0183067b784cc16a1c12aa4c9d9c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡兵"
+        ],
+        "disciplines": [
+          "生物学"
+        ],
+        "directions": [
+          "斑马鱼神经元及其髓鞘损伤保护机制与修复对策",
+          "在位实时活体成像技术应用于神经发育与损伤修复细胞分子动力学的研究",
+          "神经单细胞标记和蛋白组学技术"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "1984.9 -- 1989.6 中国科学技术大学 生物物理学 本科 学士",
+          "1989.9 -- 1992.6 中国科学技术大学 神经生物学 硕士研究生毕业 理学硕士学位",
+          "1993.9 -- 1999.1 中国科学院上海生理研究所 神经生物学 博士研究生毕业 理学博士学位 与香港大学医学院联合培养",
+          "2002.1 -- 2004.11 UCLA UC Irvine 神经生物学 研究生(博士后)"
+        ],
+        "experience": [
+          "1992.6 -- 2002.1 中国科学技术大学 生命科学学院",
+          "2004.12 -- 2007.8 香港大学医学院",
+          "2007.3 -- 至今 中国科学技术大学 生命科学学院"
+        ],
+        "honors": [
+          "曾获得1997年中科院自然科学二等奖",
+          "2007-2008年度香港大学最佳研究著作奖",
+          "2009年第三届药明康德生命化学研究奖",
+          "王宽诚育才奖（2000、2013）",
+          "安徽省首届大学生科普创意大赛一等奖指导导师（2010）",
+          "中国科学技术大学第八届”杨亚基金—教育奖”（2015）",
+          "安徽省教学成果一等奖（2018）",
+          "中国科学技术大学公共实验中心突出贡献奖（2023）",
+          "中国生命科学公共平台管理与技术发展研讨会“终身成就奖”（2025）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/zhym/248176/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/jxzy/248177/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/skxx/248178/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/jxcg/248179/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/hjxx/248180/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/hubing/zh_CN/zsxx/248181/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdcc625375dc53155"
+      ]
+    }
+  ]
+}

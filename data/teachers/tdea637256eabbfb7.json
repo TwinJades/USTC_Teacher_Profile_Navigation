@@ -1,0 +1,64 @@
+{
+  "id": "tdea637256eabbfb7",
+  "name": "王姚磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "王姚磊"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2951"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangyaolei/zh_CN/index.htm"
+        }
+      ],
+      "id": "see16558760da9247",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "81ffd985ec1bb3af609fb12f17a72132c4afd7132788741b3aa510b6a5061103",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangyaolei/zh_CN",
+        "faculty:2951"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangyaolei/zh_CN/index.htm",
+      "id": "s3b9345471134cd2c",
+      "fetched_at": "2026-12-29T16:29:00.600Z",
+      "content_hash": "ad558cfd340e57e72b8896162a029655442cbbfca14ad266547a9ff90774323e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王姚磊"
+        ],
+        "directions": [],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tdea637256eabbfb7"
+      ]
+    }
+  ]
+}

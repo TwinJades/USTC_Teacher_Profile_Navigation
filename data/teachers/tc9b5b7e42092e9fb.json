@@ -1,0 +1,30 @@
+{
+  "id": "tc9b5b7e42092e9fb",
+  "name": "张群",
+  "sources": [
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张群"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "sbb2088e10f91384b",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "ee8c21e3ba95a0e796d100323dea3529b94fcf06da71d18b82e82d7d071c871a",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:张群"
+      ]
+    }
+  ]
+}

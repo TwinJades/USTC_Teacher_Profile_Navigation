@@ -1,0 +1,90 @@
+{
+  "id": "t8e32ea045f34ef60",
+  "name": "张倩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "张倩"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:6826"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4ef56bae5dcd026e",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "fc1db926d9109750610f86394a87609824726264be68f403e55c0b860f1f0214",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangqian1/zh_CN",
+        "faculty:6826"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/index.htm",
+      "id": "s6bc970cb3731fe2e",
+      "fetched_at": "2026-12-29T16:29:02.349Z",
+      "content_hash": "a0d3d113e8d1a5c56d5d297a9d27b3f06182be60d1d7f33fba41ef4312fb37b2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张倩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/zhym/187408/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/jxzy/187409/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/skxx/187410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/jxcg/187411/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/hjxx/187412/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangqian1/zh_CN/zsxx/187413/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t8e32ea045f34ef60"
+      ]
+    }
+  ]
+}

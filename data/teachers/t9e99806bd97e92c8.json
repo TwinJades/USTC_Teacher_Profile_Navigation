@@ -1,0 +1,104 @@
+{
+  "id": "t9e99806bd97e92c8",
+  "name": "赵征",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "赵征"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:2370"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa0f588c1c981420e",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "94a218c621fd0c423bce566e8075134233185cf5a8a45946e94a1caf0c146b6d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaozheng/zh_CN",
+        "faculty:2370"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/index.htm",
+      "id": "sceca9fc41725c011",
+      "fetched_at": "2026-12-29T16:39:49.571Z",
+      "content_hash": "8dd6836898c79a09b3ffe0f63d1b4d51f98dedec974b7e1e31173ce3a80e3734",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵征"
+        ],
+        "directions": [
+          "技术创新管理",
+          "基于Telework和e-woek的组织管理创新",
+          "服务外包"
+        ],
+        "education": [
+          "1992年毕业于中国科学技术大学电子工程与信息科学系获学士学位",
+          "2002年毕业于中国科学技术大学管理科学系获硕士学位",
+          "2007年毕业于日本东京工业大学获博士学位。"
+        ],
+        "experience": [
+          "2007年作为优秀人才引进中国科学技术大学工作，现为管理科学系副教授。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/zhym/44816/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/jxzy/44817/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/skxx/44818/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/jxcg/44819/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/hjxx/44820/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/zsxx/44821/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t9e99806bd97e92c8"
+      ]
+    }
+  ]
+}

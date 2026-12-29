@@ -1,0 +1,136 @@
+{
+  "id": "t3fa97375d5a77720",
+  "name": "王嵩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "王嵩"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:17002"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se0d31d583148d21a",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "5eb73548839134c54f9cf0fc9786ab5e6f9837a5badd5f7ddc6ebbddb8d5598b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangsong/zh_CN",
+        "faculty:17002"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "王嵩"
+        ],
+        "units": [
+          "精准智能化学全国重点",
+          "精准智能化学重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:17002"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangsong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9d5a30602becc18d",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "c0daa7e16e3e19746869497f7a9862687525fc4964dccc84f31c2d0ffdb9888e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangsong/zh_CN",
+        "faculty:17002"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangsong/zh_CN/index.htm",
+      "id": "scac5019929c48f6c",
+      "fetched_at": "2026-12-29T16:29:00.490Z",
+      "content_hash": "55a3ba7446ed6f42365a07d084788824210db263905444ede9489b389296ea62",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王嵩",
+          "Song Wang"
+        ],
+        "units": [
+          "精准智能化学重点实验室"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [
+          "面向复杂化学体系的谱学描述符研究"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "emails": [
+          "wsong09@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学（东区）物质科研楼B楼1308房间"
+        ],
+        "education": [
+          "2016——2020 加州大学河滨分校 > 化学 > 博士 > 博士研究生毕业",
+          "2013——2016 中国科学技术大学 > 化学 > 硕士研究生",
+          "2009——2013 中国科学技术大学 > 化学 > 学士 > 本科"
+        ],
+        "experience": [
+          "2025-至今 中国科学技术大学 > 精准智能化学全国重点实验室 > 副教授",
+          "2021-2025 中国科学技术大学 > 化学物理系 > 特任副研究员",
+          "2020-2021 加州大学圣地亚哥分校 > 博士后"
+        ],
+        "groups": [
+          "现为中国科学技术大学精准智能化学全国重点实验室",
+          "精准智能化学重点实验室",
+          "精准智能化学全国重点实验室"
+        ],
+        "ids": [
+          "email:wsong09@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t3fa97375d5a77720",
+        "email:wsong09@ustc.edu.cn"
+      ]
+    }
+  ]
+}

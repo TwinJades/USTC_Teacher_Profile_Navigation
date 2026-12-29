@@ -1,0 +1,78 @@
+{
+  "id": "ta72104c0c5ab134d",
+  "name": "徐桂凤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "徐桂凤"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:22524"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Xu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s64c33f17891d80a1",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d1e8cbbfe6c83a41fb05bbc9e9aa273d477cb834b51c21a4f5f76d0c4626f41c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Xu/zh_CN",
+        "faculty:22524"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Xu/zh_CN/index.htm",
+      "id": "s6a0545dd1858b881",
+      "fetched_at": "2026-12-29T16:29:02.776Z",
+      "content_hash": "594b6f5c0239a7117cce2cee68adf2360e28725d8a7324ac41ef4b1ffbd684e9",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐桂凤"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 徐桂凤 特任教授 电子邮箱： 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/Xu/zh_CN/zdylm/823173/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/Xu/zh_CN/zdylm/823174/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/Xu/zh_CN/zdylm/823175/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "ta72104c0c5ab134d"
+      ]
+    }
+  ]
+}

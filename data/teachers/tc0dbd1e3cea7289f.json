@@ -1,0 +1,65 @@
+{
+  "id": "tc0dbd1e3cea7289f",
+  "name": "阿斯米",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "阿斯米"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8397"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/asimi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9a777a45e0c83331",
+      "fetched_at": "2026-12-29T16:16:51.892Z",
+      "content_hash": "e61e8bc87696525e44534c575835b4d484fc218f59c9f9260079d86c15bfd58a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/asimi/zh_CN",
+        "faculty:8397"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/asimi/zh_CN/index.htm",
+      "id": "se25f783727cf8945",
+      "fetched_at": "2026-12-29T16:42:43.195Z",
+      "content_hash": "5e59f80fe39bfa94ce8efe8a29770bafd95d146c512c3e05367152a6b6a2d66a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "阿斯米"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc0dbd1e3cea7289f"
+      ]
+    }
+  ]
+}

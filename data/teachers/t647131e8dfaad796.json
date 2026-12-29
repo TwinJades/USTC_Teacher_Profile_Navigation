@@ -1,0 +1,105 @@
+{
+  "id": "t647131e8dfaad796",
+  "name": "黄雯",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "黄雯"
+        ],
+        "units": [
+          "科技传播系",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7011"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s77b79eec19505c49",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "2e7f42fb2fefbe95f43272110a967b7c51cf9cb32041521c0e8fbc86408ee72d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangwen/zh_CN",
+        "faculty:7011"
+      ]
+    },
+    {
+      "url": "https://stc.ustc.edu.cn/4503/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 在职教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "黄雯"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "科技传播系"
+        ],
+        "roles": [
+          "副主任"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "黄雯 个人页面",
+          "url": "https://stc.ustc.edu.cn/2023/0313/c4503a594906/page.htm"
+        }
+      ],
+      "id": "sdf56e1d93982c4d8",
+      "fetched_at": "2026-12-29T16:45:57.388Z",
+      "content_hash": "2de06f37801961182f326e63bbafb7282dd96b84f00c1e88225afd8351b77db1",
+      "collector": "colleges",
+      "anchors": [
+        "stc.ustc.edu.cn/2023/0313/c4503a594906/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangwen/zh_CN/index.htm",
+      "id": "s9363dd1cdcf1001b",
+      "fetched_at": "2026-12-29T16:37:49.766Z",
+      "content_hash": "2a1c8194683b79be02ec678d5cccd82a8123f822674c213552f2490cff31a5fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄雯"
+        ],
+        "directions": [
+          "影视传播、科普影视、影视理论与创作等"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "本科、硕士——北京电影学院",
+          "博士——中国科学技术大学",
+          "访问学者——美国纽约州立大学Buffalo分校传播系"
+        ],
+        "honors": [
+          "担任两届中国金鸡百花电影节评委、安徽省“五个一工程”奖评委"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t647131e8dfaad796"
+      ]
+    }
+  ]
+}

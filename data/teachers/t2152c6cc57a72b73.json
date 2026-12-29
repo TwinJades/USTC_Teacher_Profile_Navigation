@@ -1,0 +1,112 @@
+{
+  "id": "t2152c6cc57a72b73",
+  "name": "潘子文",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "潘子文"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:8443"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panziwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9357e89b2fa6fc53",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "0df208f6f511f12885d9e8cdceac2d070fb55ef28195175da8db831e528f1d31",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panziwen/zh_CN",
+        "faculty:8443"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "潘子文"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:8443"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panziwen/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce0d70413081905e",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "df5d80c417a57b39cc06fb49e419ba5af96997197391654e6273fbacd6850b99",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panziwen/zh_CN",
+        "faculty:8443"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panziwen/zh_CN/index.htm",
+      "id": "sf22805e1c383c512",
+      "fetched_at": "2026-12-29T16:29:00.454Z",
+      "content_hash": "285edbef9b604357e9ee144d682a2cf6979cd2e7fb43ca1b4c58b3f77b74243a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘子文"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "与加速器/宇宙线/激光驱动缪子相关的探测技术研发和多学科交叉应用研究"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "experience": [
+          "潘子文，现任中国科学技术大学副研究员，硕士生导师，研究领域主要包括与加速器/宇宙线/激光驱动缪子相关的探测技术研发和多学科交叉应用研究。"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2152c6cc57a72b73"
+      ]
+    }
+  ]
+}

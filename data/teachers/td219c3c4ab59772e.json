@@ -1,0 +1,200 @@
+{
+  "id": "td219c3c4ab59772e",
+  "name": "周经纬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "周经纬",
+          "ZHOU JINGWEI"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:2567"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhoujingwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "s37e59c09a02f51ef",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "b5ff2c2b51f3db6652db6d33f00435b3e8c20d6c47703764d012cee048d9f15b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhoujingwei/zh_CN",
+        "faculty:2567"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "周经纬"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "未来技术学院"
+        ],
+        "disciplines": [
+          "070203 原子与分子物理",
+          "990100 量子科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜0702物理学｜070203 原子与分子物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜合肥微尺度物质科学国家研究中心｜9901量子科学与技术｜990100 量子科学与技术",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜未来技术学院｜9901量子科学与技术｜990100 量子科学与技术"
+        ],
+        "ids": [
+          "dslx:6566318"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（周经纬）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566318"
+        }
+      ],
+      "id": "sa6f5d2adc9cc7aa9",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "d52e14cec65ae3bbc354cd67b78c8936cb3153f5b4f0ca10385a6ef7ddb130f9",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566318"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "周经纬"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心",
+          "未来技术学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "079901 量子科学与技术"
+        ],
+        "directions": [
+          "1、金刚石固态量子器件微纳加工和量子调控实验研究",
+          "2、基于固态量子器件量子精密测量实验研究"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜234 合肥微尺度物质科学国家研究中心｜079901 量子科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜996 未来技术学院｜079901 量子科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6566318"
+        ]
+      },
+      "id": "s131117195f471293",
+      "fetched_at": "2026-12-29T16:10:56.993Z",
+      "content_hash": "bb663a6c0681293de344d145779a3e74947db79e8d9be1432c1321defe6ba0ed",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6566318"
+      ]
+    },
+    {
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "kind": "college",
+      "title": "未来技术学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周经纬"
+        ],
+        "units": [
+          "未来技术学院"
+        ],
+        "roles": [
+          "正高级"
+        ]
+      },
+      "id": "s6b7a96ffdaaa5fef",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "541e0d95906fd75208fcb699f14bcf6fa73188e6c2db12357478e9aa903dc762",
+      "collector": "colleges",
+      "anchors": [
+        "college:未来技术学院:周经纬"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhoujingwei/zh_CN/index.htm",
+      "id": "s285934f0ae06d067",
+      "fetched_at": "2026-12-29T16:29:01.800Z",
+      "content_hash": "7f37cfbfcb4eac03af31b9b5dac5392092272c84974cc05a157e5341adb813bd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周经纬",
+          "ZHOU JINGWEI"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学物质科研楼"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 周经纬 ( 高级工程师 ) 的个人主页 http://faculty.ustc.edu.cn/zhoujingwei/zh_CN/index.htm 高级工程师 博士生导师 硕士生导师 教师英文名称：ZHOU JINGWEI 学历：博士研究生毕业 办公地点：中国科学技术大学物质科研楼 学位：博士 毕业院校：中国科学技术大学",
+          "欢迎您的访问",
+          "学历：博士研究生毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujingwei/zh_CN/zdylm/1027808/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujingwei/zh_CN/zdylm/1027809/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhoujingwei/zh_CN/zdylm/1027810/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td219c3c4ab59772e"
+      ]
+    }
+  ]
+}

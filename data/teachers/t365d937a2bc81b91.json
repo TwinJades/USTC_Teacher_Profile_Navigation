@@ -1,0 +1,167 @@
+{
+  "id": "t365d937a2bc81b91",
+  "name": "尤业字",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "尤业字"
+        ],
+        "units": [
+          "高分子科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5745"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/youyezi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3fbb04f193722819",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "4c013dd4d8f39410f9337b84bf0e6774f50199408a99df76884fd62c07c3f00c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/youyezi/zh_CN",
+        "faculty:5745"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "尤业字"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "精准智能化学全国重点实验室"
+        ],
+        "disciplines": [
+          "070305 高分子化学与物理",
+          "0856 材料与化工"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜化学与材料科学学院｜0703化学｜070305 高分子化学与物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜化学与材料科学学院｜0856材料与化工(专业学位)｜0856 材料与化工",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜精准智能化学全国重点实验室｜0703化学｜070305 高分子化学与物理"
+        ],
+        "ids": [
+          "dslx:1395"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（尤业字）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1395"
+        }
+      ],
+      "id": "s9f90025d593ef71d",
+      "fetched_at": "2026-12-29T16:10:56.914Z",
+      "content_hash": "7ddfedafb378e48dd4416fc9e26a845d7d67191dca28e4cbd02e73a824dd97e7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1395"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "尤业字"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "精准智能化学全国重点实验室"
+        ],
+        "disciplines": [
+          "070300 化学",
+          "085600 材料与化工"
+        ],
+        "directions": [
+          "1、高分子材料合成",
+          "2、功能纳米材料"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜070300 化学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜206 化学与材料科学学院｜085600 材料与化工｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜249 精准智能化学全国重点实验室｜070300 化学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1395"
+        ]
+      },
+      "id": "s4eaa9f347fb6b6da",
+      "fetched_at": "2026-12-29T16:10:56.990Z",
+      "content_hash": "359d80c020d1586aefa48d550efc6b43453b0955e82baaa65acf5665226b9475",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1395"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/youyezi/zh_CN/index.htm",
+      "id": "sad52cd1dfcfdb878",
+      "fetched_at": "2026-12-29T16:38:18.514Z",
+      "content_hash": "8b8cdaaa452278dec1bb61e58c55c489a58ea737d9a9264ceada51cbf499a950",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "尤业字"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "尤业字博士2003年从中国科学技术大学获得理学博士学位并获中国科学院“院长奖”",
+          "美国韦恩州立大学药科学系做博士后"
+        ],
+        "experience": [
+          "尤业字博士2003年从中国科学技术大学获得理学博士学位并获中国科学院“院长奖”，曾在日本东京工业大学资源化学所做访问研究员，美国韦恩州立大学药科学系做博士后。",
+          "2003—2004，日本东京工业大学资源化学研究所，访问学者"
+        ],
+        "honors": [
+          "尤业字博士2003年从中国科学技术大学获得理学博士学位并获中国科学院“院长奖”"
+        ],
+        "groups": [
+          "高分子可控合成与生物医用材料研究团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://home.ustc.edu.cn/~scily/index.html"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t365d937a2bc81b91"
+      ]
+    }
+  ]
+}

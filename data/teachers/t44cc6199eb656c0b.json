@@ -1,0 +1,77 @@
+{
+  "id": "t44cc6199eb656c0b",
+  "name": "吴非同",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "吴非同"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26234"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wufeitong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s555ecd3c8a66b4e3",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "d4e330819f91b7d7ca32a7f215281dfdc98dc97d47c3ecc4b698c513ec04f9b8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wufeitong/zh_CN",
+        "faculty:26234"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wufeitong/zh_CN/index.htm",
+      "id": "scdfb50a2e1ae2b7b",
+      "fetched_at": "2026-12-29T16:42:31.056Z",
+      "content_hash": "53df4892416e60f84465a35763015582bad3166dfdf661ec05374ca59d056f28",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴非同"
+        ],
+        "directions": [
+          "动脉粥样硬化的非传统危险因素、新干预靶点及机制研究",
+          "儿童青少年家族性高胆固醇血症的筛查和最佳干预措施",
+          "儿童青少年血脂异常等动脉粥样硬化高危因素流行病学研究和人群筛查标准",
+          "动脉粥样硬化的全生命周期（特别是生命早期）风险预测和精准预防干预"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "honors": [
+          "澳大利亚新西兰骨骼与矿物质协会青年学者委员会第一届委员",
+          "获国家优秀自费留学生奖学金",
+          "美国骨骼与矿物质研究协会John Haddad 青年学者奖等多项国际学术奖项"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t44cc6199eb656c0b"
+      ]
+    }
+  ]
+}

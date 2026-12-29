@@ -1,0 +1,188 @@
+{
+  "id": "t20b442f011a19bff",
+  "name": "翟晓雅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "翟晓雅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9524"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaoya/zh_CN/index.htm"
+        }
+      ],
+      "id": "sce7ec70edde19465",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "198253635e6e50991af52addc7aca125144da8a498ac8daae1e29285a605979d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaixiaoya/zh_CN",
+        "faculty:9524"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "翟晓雅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:9524"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaixiaoya/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb1e3173aa14088bb",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "ae8275c7cdfa7df72de8bc149c75b7af8ad52dcc8d3f417214bdc17d84bc2921",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaixiaoya/zh_CN",
+        "faculty:9524"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "翟晓雅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "emails": [
+          "xiaoyazhai@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼604"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "翟晓雅 个人主页",
+          "url": "https://xiaoyazhai.github.io/"
+        }
+      ],
+      "id": "s82efa0fb6d997bb1",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "72f33e732b1cb73cabb3eacaea86b31df61bc64263f5266e505770537e0b839f",
+      "collector": "colleges",
+      "anchors": [
+        "xiaoyazhai.github.io",
+        "email:xiaoyazhai@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaixiaoya/zh_CN/index.htm",
+      "id": "sdcbd7833f25f451c",
+      "fetched_at": "2026-12-29T16:29:00.693Z",
+      "content_hash": "5a267e2c4c4cf64967a8fb2e0176ed203752b294b74a7576027b6eb4242db4ad",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "翟晓雅"
+        ],
+        "directions": [
+          "AI4Science",
+          "数据驱动的超材料设计",
+          "面向等几何分析的结构优化",
+          "基于三周期极小曲面的仿生骨结构优化",
+          "可微的微结构设计 曾获荣誉",
+          "中国工业与应用数学学会几何计算专委会（CSIAM GDC）优秀青年学者激励计划,2026-07-03",
+          "中国工业与应用数学学会青年人才托举项目,2025-10-03",
+          "安徽省青年拔尖人才青年学者计划,2024-09-03",
+          "中国科学技术大学仲英青年学者项目,2025-09-03",
+          "中国科学院百篇优秀博士学位论文,2022-10-01",
+          "中国科学技术大学博士论文创优计划,2021-05-01"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2019年9月~2021年3月， 代尔夫特理工大学 ，工业设计 ，联合培养博士研究生",
+          "2015年9月~2021年5月， 中国科学技术大学 ，计算数学 ，博士研究生毕业 ，博士学位",
+          "2011年9月~2015年6月， 东北大学 ，信息与计算科学 ，本科 ，学士"
+        ],
+        "experience": [
+          "2022年9月~2023年10月， 香港中文大学",
+          "2021年7月~至今， 中国科学技术大学 ，计算数学 ，在职"
+        ],
+        "honors": [
+          "入选中国工业与应用数学学会青年人才托举工程项目（合作导师：包刚院士）",
+          "安徽省青年拔尖人才青年学者计划",
+          "仲英青年学者",
+          "华为青年人才",
+          "中科大墨子杰出青年",
+          "师从陈发来教授（国际几何设计最高奖获得者）刘利刚教授（Steve M. Slaby奖）",
+          "她于香港中文大学机械及自动化工程系从事博士后研究工作合作导师为廖维新教授（SPIE终身成就奖和Leonardo Da Vinci 奖）"
+        ],
+        "recruitment": [
+          "- 长期招聘博士后及特别助理研究人员（硕士毕业），加入课题组开展为期半年以上的科研工作；",
+          "- 欢迎数学、计算机、机械、力学、航空航天等专业学生加入课题组，攻读硕士、博士学位！"
+        ],
+        "groups": [
+          "长期招募本科生创新创业及学科竞赛团队",
+          "安徽省图形计算与感知交互重点实验室"
+        ],
+        "ids": [
+          "github:xiaoyazhai"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://xiaoyazhai.github.io/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t20b442f011a19bff"
+      ]
+    }
+  ]
+}

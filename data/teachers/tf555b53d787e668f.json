@@ -1,0 +1,102 @@
+{
+  "id": "tf555b53d787e668f",
+  "name": "包信和",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "包信和"
+        ],
+        "units": [
+          "校领导"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1436"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/index.htm"
+        }
+      ],
+      "id": "s240be34874d58836",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "9e83d1ec3ca1ebaf767ef05ec1e7e2be5c2d2b1c6803c95e68e2accdb57ca0ae",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/baoxinhe/zh_CN",
+        "faculty:1436"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/index.htm",
+      "id": "se66ba593261cc75a",
+      "fetched_at": "2026-12-29T16:29:02.798Z",
+      "content_hash": "fccb3a1e5af216af31e854709035f7e4fe66b8928fe9383b909e24f482d8faae",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "包信和"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "groups": [
+          "中科院大连化物所催化基础国家重点实验室"
+        ],
+        "birth_year": 1959
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/zhym/14928/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/jxzy/14929/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/skxx/14930/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/jxcg/14931/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/hjxx/14932/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/baoxinhe/zh_CN/zsxx/14933/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://fruit.dicp.ac.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf555b53d787e668f"
+      ]
+    }
+  ]
+}

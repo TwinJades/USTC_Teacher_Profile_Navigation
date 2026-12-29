@@ -1,0 +1,93 @@
+{
+  "id": "tdd0285d7617526c4",
+  "name": "马慧",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "马慧"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:3542"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/index.htm"
+        }
+      ],
+      "id": "se3c351064310078d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "da8414c3237769fad4aa7b3ad4b5b53d4971979b85c8ff6a923dfe91c7cac267",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/mahui/zh_CN",
+        "faculty:3542"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/index.htm",
+      "id": "s5b1b9a3f0edeb347",
+      "fetched_at": "2026-12-29T16:29:02.635Z",
+      "content_hash": "3ee5e13f6d5323e76af8380da549bdb9c473bbf3730b4cff0d223a1706d37caa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马慧"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/zhym/82320/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/jxzy/82321/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/skxx/82322/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/jxcg/82323/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/hjxx/82324/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/mahui/zh_CN/zsxx/82325/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tdd0285d7617526c4"
+      ]
+    }
+  ]
+}

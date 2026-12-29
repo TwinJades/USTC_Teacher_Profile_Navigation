@@ -1,0 +1,107 @@
+{
+  "id": "t61d7129f694c5bb5",
+  "name": "李健",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "李健"
+        ],
+        "units": [
+          "网络空间安全学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:9480"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Jian_Li/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf15b62373d55524a",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "52e0d00685e1d5d4e0691ea847bf6776ed92f010f068255a6e4b7ebadcc03941",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/Jian_Li/zh_CN",
+        "faculty:9480"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李健"
+        ],
+        "units": [
+          "网络空间安全学院",
+          "信息与智能学部"
+        ],
+        "roles": [
+          "全职"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李健 个人页面",
+          "url": "https://cybersec.ustc.edu.cn/2023/0419/c25039a599727/page.htm"
+        }
+      ],
+      "id": "s71d8c1ed04809384",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "c970d73160fa0b9442226a96205899626343599927eee7b3052fa79c6164648a",
+      "collector": "colleges",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2023/0419/c25039a599727/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/Jian_Li/zh_CN/index.htm",
+      "id": "s442718b3d40f3ef6",
+      "fetched_at": "2026-12-29T16:29:02.264Z",
+      "content_hash": "34a872acba23b4632a6b2a7f67eb5594f2c1ac504bbe3aa7e148219857afa6f4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李健"
+        ],
+        "experience": [
+          "2020年12月~2021年10月， 中国科学技术大学 ，网络空间安全学院 ，博士后",
+          "2019年11月~2020年11月， 美国佛罗里达大学 ，ECE ，访问学者"
+        ],
+        "groups": [
+          "详情请参见团队"
+        ],
+        "ids": [
+          "github:infonetlijian"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://infonetlijian.github.io/homepage/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t61d7129f694c5bb5"
+      ]
+    }
+  ]
+}

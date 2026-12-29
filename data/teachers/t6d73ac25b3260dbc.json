@@ -1,0 +1,99 @@
+{
+  "id": "t6d73ac25b3260dbc",
+  "name": "张华凤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "张华凤"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4661"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0d8758868174e771",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "9306280c0c8ccbe956ec2f2f958ca01acefee3a98309258b3bf8f2e48d5a1e14",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhanghuafeng/zh_CN",
+        "faculty:4661"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/index.htm",
+      "id": "s2260b55928be1e6a",
+      "fetched_at": "2026-12-29T16:38:58.870Z",
+      "content_hash": "1a0e25858f400f6585e59e7f6be0c0cf7d606b7c99a0fa1ecd744ae10b613af3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张华凤"
+        ],
+        "directions": [
+          "肿瘤微环境与肿瘤代谢",
+          "肿瘤转移的分子机制研究",
+          "表观遗传学与肿瘤发生发展",
+          "新型抗肿瘤药物的筛选和研发"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/zhym/118128/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/jxzy/118129/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/skxx/118130/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/jxcg/118131/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/hjxx/118132/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhanghuafeng/zh_CN/zsxx/118133/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6d73ac25b3260dbc"
+      ]
+    }
+  ]
+}

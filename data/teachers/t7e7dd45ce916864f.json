@@ -1,0 +1,99 @@
+{
+  "id": "t7e7dd45ce916864f",
+  "name": "刘步云",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘步云"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:9651"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liubuyun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa8d779e53ef3832c",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "b42c1f8869030b2c760eada8518532ff836fad312b726429a53092e61dbd14f3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liubuyun/zh_CN",
+        "faculty:9651"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liubuyun/zh_CN/index.htm",
+      "id": "sd59c70cf0bcacbaa",
+      "fetched_at": "2026-12-29T16:36:22.515Z",
+      "content_hash": "d965af27d1d0b1ee8dca4f08aae71636e468e476853f79a7a73532dc63bd9e9a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘步云"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "buyunliu@ustc.edu.cn"
+        ],
+        "experience": [
+          "曾任美国营养学会营养流行病学分会委员、美国儿科和围产期流行病学会年会筹备委员会成员。"
+        ],
+        "honors": [
+          "入选中国科学院百人计划青年人才项目、安徽省海外引才计划项目、全球前2%顶尖科学家榜单",
+          "获得中国妇幼健康科技奖自然科学三等奖（4/12）"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "ids": [
+          "email:buyunliu@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/liubuyun/zh_CN/zdylm/943639/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liubuyun/zh_CN/zdylm/943640/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liubuyun/zh_CN/zdylm/943641/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t7e7dd45ce916864f",
+        "email:buyunliu@ustc.edu.cn"
+      ]
+    }
+  ]
+}

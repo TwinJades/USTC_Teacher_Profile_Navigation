@@ -1,0 +1,90 @@
+{
+  "id": "t1a33cf8f448a40a0",
+  "name": "李力",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "李力"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "ids": [
+          "faculty:3643"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf2a18a6847c4e47f",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "c700a8894c5e10e42d44c33b9b919668c44ca618c859efa0b4db2dbf0a1092f8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lili12/zh_CN",
+        "faculty:3643"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/index.htm",
+      "id": "sd5cc036401e978d2",
+      "fetched_at": "2026-12-29T16:39:14.789Z",
+      "content_hash": "b64a0947c6302ac2453dd0ecede3707fb29588842735ca5484dfee3dc366c64f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李力"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/zhym/85552/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/jxzy/85553/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/skxx/85554/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/jxcg/85555/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/hjxx/85556/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lili12/zh_CN/zsxx/85557/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1a33cf8f448a40a0"
+      ]
+    }
+  ]
+}

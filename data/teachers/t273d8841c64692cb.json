@@ -1,0 +1,107 @@
+{
+  "id": "t273d8841c64692cb",
+  "name": "黄芳胜",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "黄芳胜"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "ids": [
+          "faculty:5275"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f9ec045a7df0790",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "c8d553556ec4963acf35fea2cd8f2debdb1c98a1b4288eaa2c40a8cb44f309ca",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangfangsheng/zh_CN",
+        "faculty:5275"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/index.htm",
+      "id": "s2d8719c2698ca163",
+      "fetched_at": "2026-12-29T16:38:40.253Z",
+      "content_hash": "f28de609aa37cedc047b6fe96f997d69123d90c24e07d9c927215dd52804ae36",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄芳胜"
+        ],
+        "directions": [
+          "先进微流体仪器及设备研发",
+          "复杂形貌微纳载体应用研究",
+          "复杂液滴纤维成型机理研究"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员",
+          "特聘研究员",
+          "研究员"
+        ],
+        "education": [
+          "2014.9 -- 2019.11 中国科学技术大学 仪器科学与技术 博士研究生毕业 博士",
+          "2010.9 -- 2014.7 浙江师范大学 机械设计制造及其自动化 大学本科教育 学士"
+        ],
+        "experience": [
+          "2018.4 -- 2019.4 俄亥俄州立大学 访问学者",
+          "2019.11 -- 2021.11 中国科学技术大学 工程师",
+          "2021.11 -- 至今 中国科学技术大学 特任副研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/zhym/137776/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/jxzy/137777/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/skxx/137778/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/jxcg/137779/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/hjxx/137780/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/huangfangsheng/zh_CN/zsxx/137781/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t273d8841c64692cb"
+      ]
+    }
+  ]
+}

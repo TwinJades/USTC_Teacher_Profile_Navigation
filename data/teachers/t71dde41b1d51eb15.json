@@ -1,0 +1,80 @@
+{
+  "id": "t71dde41b1d51eb15",
+  "name": "王伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "王伟"
+        ],
+        "units": [
+          "环境科学与工程系",
+          "环境学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:24513"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2ed6343310e2f72d",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "69f6098efed7ee5303d873b57392b9ac86ce8e51c20a29fb1928569b1e438054",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN",
+        "faculty:24513"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/index.htm",
+      "id": "s163eccd753e9d068",
+      "fetched_at": "2026-12-29T16:34:25.726Z",
+      "content_hash": "02a970977ff5474c7c27f9cf15d33baf50fa35337a29a61cc3aa12be5837b987",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王伟"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 王伟 ( 特任副研究员 ) 的个人主页 http://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/index.htm 特任副研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/zdylm/940549/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/zdylm/940550/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangwei1234567891011121314151617181920212223242526272829/zh_CN/zdylm/940551/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t71dde41b1d51eb15"
+      ]
+    }
+  ]
+}

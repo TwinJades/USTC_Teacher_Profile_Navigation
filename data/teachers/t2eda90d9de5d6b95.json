@@ -1,0 +1,73 @@
+{
+  "id": "t2eda90d9de5d6b95",
+  "name": "郭新帅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "郭新帅"
+        ],
+        "units": [
+          "统计与金融系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7886"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoxinshuai/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4f39856b3fa27393",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "65a87a8062bb08efac63fd6031f48e8317c520f15e33123be528c414d9cb8576",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guoxinshuai/zh_CN",
+        "faculty:7886"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guoxinshuai/zh_CN/index.htm",
+      "id": "se03774a702b00fb1",
+      "fetched_at": "2026-12-29T16:29:02.504Z",
+      "content_hash": "5c9d8bcd1129ea3e57458e594b9ea97ef898adb83bf2d30e77d5c8078b2be5f6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭新帅"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "offices": [
+          "Roorm 1012,School of Management"
+        ],
+        "education": [
+          "2000年6月获中国科学技术大学经济学学士学位",
+          "2007年12月获中国科学技术大学管理科学与工程博士学位"
+        ],
+        "experience": [
+          "郭新帅，男，2000年6月获中国科学技术大学经济学学士学位，同年留校任教；"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t2eda90d9de5d6b95"
+      ]
+    }
+  ]
+}

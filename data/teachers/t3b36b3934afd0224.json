@@ -1,0 +1,35 @@
+{
+  "id": "t3b36b3934afd0224",
+  "name": "张建华",
+  "sources": [
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "张建华"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "zjh2015@mail.ustc.edu.cn"
+        ]
+      },
+      "id": "sf056abab4bfa595a",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "21b4018eb57e1d3c1eab5031e80d0259d4e603c9d47b219dc7c68e752cff279c",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:张建华:zjh2015@mail.ustc.edu.cn",
+        "email:zjh2015@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "t6b1a7336d1922a4a",
+  "name": "钟天一",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "钟天一"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "zhongty@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "1217"
+        ]
+      },
+      "id": "sd3a56b6892f42a05",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "9011be95cde161661ec777355f721a4a92244136bd14397ed054e6af9ab71508",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:钟天一:zhongty@mail.ustc.edu.cn",
+        "email:zhongty@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

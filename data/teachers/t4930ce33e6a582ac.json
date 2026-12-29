@@ -1,0 +1,177 @@
+{
+  "id": "t4930ce33e6a582ac",
+  "name": "黄方",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "黄方"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6849"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangfang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1ffc9602ddec6cf4",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "e18a12101107ade63f47fbe297d5ad01e06541c2addc6d4c33ded05b077f6fe4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huangfang1/zh_CN",
+        "faculty:6849"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "黄方"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070902 地球化学",
+          "0857 资源与环境",
+          "990200 行星科学与探测技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0709地质学｜070902 地球化学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜0857资源与环境(专业学位)｜0857 资源与环境",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜地球和空间科学学院｜9902行星科学与探测技术｜990200 行星科学与探测技术"
+        ],
+        "ids": [
+          "dslx:1824"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（黄方）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=1824"
+        }
+      ],
+      "id": "s6691e27ae1a5cb3f",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "aef333909c2eed52fddbf83d0d693f1d90a44fb23105fcc43dd6a8524346a8f2",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1824"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "黄方"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "disciplines": [
+          "070900 地质学",
+          "079902 行星科学与探测技术",
+          "085700 资源与环境",
+          "089902 行星科学与探测技术"
+        ],
+        "directions": [
+          "1、实验岩石学",
+          "2、非传统同位素地球化学"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜070900 地质学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜079902 行星科学与探测技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜085700 资源与环境｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜208 地球和空间科学学院｜089902 行星科学与探测技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:1824"
+        ]
+      },
+      "id": "s2edd003af89c335e",
+      "fetched_at": "2026-12-29T16:10:56.954Z",
+      "content_hash": "2442d95fe8f1e81dc141d0e404f1e1bdef11dda7c0687327676445300202754a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:1824"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huangfang1/zh_CN/index.htm",
+      "id": "s5d6d3617315f66a9",
+      "fetched_at": "2026-12-29T16:29:02.336Z",
+      "content_hash": "79f3d60b08cf41fe6080b1cba73d26a747359949f63763901910d5e79819b2d6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "黄方"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "directions": [
+          "金属稳定同位素",
+          "陆壳的风化和环境演化",
+          "铀系不平衡",
+          "地球圈层的相互作用",
+          "实验岩石学和第一性原理计算"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "09.1994-07.1999 中国科学技术大学，地球和空间科学系，地球化学专业，学士",
+          "09.1999-07.2002 中国科学技术大学，地球和空间科学系，地球化学专业，硕士",
+          "08.2002-12.2007 伊利诺伊大学额巴纳－香槟分校(UIUC)，地质系，火成岩岩石学，获得博士学位"
+        ],
+        "experience": [
+          "2007年12月－2008年12月, UIUC地质系博士后",
+          "2009年1月－2011年2月, 瑞士联邦苏黎世理工学院, 地球化学和岩石学研究所 (IGP, ETH), 博士后",
+          "2011年3月－至今，中国科学技术大学，地球和空间科学学院，教授"
+        ],
+        "honors": [
+          "2011年入选国家人才计划",
+          "2013年获得“国家杰出青年基金”资助"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~fhuang"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4930ce33e6a582ac"
+      ]
+    }
+  ]
+}

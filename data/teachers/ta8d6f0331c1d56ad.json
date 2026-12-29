@@ -1,0 +1,70 @@
+{
+  "id": "ta8d6f0331c1d56ad",
+  "name": "朱五林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "朱五林"
+        ],
+        "units": [
+          "工程科学中心"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:1074"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuwulin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4eee59ba4b906d04",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "62b15dd48314b81dfb51cb9b6e8ec865c6a3321af65217bf59587d796d0519ad",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuwulin/zh_CN",
+        "faculty:1074"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuwulin/zh_CN/index.htm",
+      "id": "s9c2add659793fe9a",
+      "fetched_at": "2026-12-29T16:29:02.805Z",
+      "content_hash": "0e4bc471c4de7ef36f06d0343dbc84f2375705325f780f2719a5b33aa4e9937a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱五林"
+        ],
+        "education": [
+          "2009年获安徽大学材料物理与化学硕士学位",
+          "并获安徽省第三届优秀硕士论文"
+        ],
+        "experience": [
+          "2009年开始从事微米尺度结构加工及测试服务，包括紫外光刻工艺相关的微米器件及系统、生物微机电系统、基于压电陶瓷的微系统设计、超快激光微纳米制造技术、扫描探针显微镜测量及其标准化。",
+          "2009年加入中国科学技术大学工程与材料科学实验中心工作，2012年任工程师，2020年任高级工程师，主要负责微系统实验室大型设备的管理与维护，共计16台套，总值2000万。"
+        ],
+        "groups": [
+          "同步辐射国家实验室",
+          "主要负责微系统实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "ta8d6f0331c1d56ad"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "t84e4d15264b1a32d",
+  "name": "葛晶",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "葛晶"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:6144"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s952af7a4f964f566",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "a95288d1b3684f280343a1eff85ac4833abbca298b2e5a1658c4df746ff658eb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gejing/zh_CN",
+        "faculty:6144"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/index.htm",
+      "id": "s49da60c3bf7ddaa9",
+      "fetched_at": "2026-12-29T16:41:20.184Z",
+      "content_hash": "2822a40ea9cb468b9a7402303d371bcd5b9ae56c828c6c5231cddb2adfa087fe",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "葛晶"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/zhym/165584/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/jxzy/165585/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/skxx/165586/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/jxcg/165587/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/hjxx/165588/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/gejing/zh_CN/zsxx/165589/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t84e4d15264b1a32d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "t33f5f7aba2506894",
+  "name": "陈松",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "陈松",
+          "Song Chen"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1872"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s358189f733502074",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "485c8b80049985da892d8df30b78c505649c49a785202632bebf9c625def94ed",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chensong/zh_CN",
+        "faculty:1872"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈松",
+          "Song Chen"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:1872"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/index.htm"
+        }
+      ],
+      "id": "sfec69a822653e060",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "3710140b683f36d17ebe2bdec993cee75527c30e52cd44ffb2c971a891f34951",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chensong/zh_CN",
+        "faculty:1872"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/index.htm",
+      "id": "sd2013e23b0fd94fc",
+      "fetched_at": "2026-12-29T16:34:48.720Z",
+      "content_hash": "2cfdc82c00011a40f8cc797e84053c9bcb370444e72498545867581423c533e2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈松"
+        ],
+        "disciplines": [
+          "计算机科学与技术"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "songch@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:songch@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/zhym/28880/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/jxzy/28881/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/skxx/28882/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/jxcg/28883/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/hjxx/28884/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chensong/zh_CN/zsxx/28885/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t33f5f7aba2506894",
+        "email:songch@ustc.edu.cn"
+      ]
+    }
+  ]
+}

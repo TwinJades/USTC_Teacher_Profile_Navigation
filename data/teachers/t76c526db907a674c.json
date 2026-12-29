@@ -1,0 +1,99 @@
+{
+  "id": "t76c526db907a674c",
+  "name": "唐丽琴",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "唐丽琴"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:17814"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tangliqin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9012c4bde3ec10eb",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "bad2ff46383cc2321115c370326925f9138b729ee7865de61b7815ad26f6eaa2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tangliqin/zh_CN",
+        "faculty:17814"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tangliqin/zh_CN/index.htm",
+      "id": "s59589ed035ecc8f9",
+      "fetched_at": "2026-12-29T16:29:03.014Z",
+      "content_hash": "fef2f7f75df7fadc88529b697f02ce11157dfff583d03fa89586eb2e6d074197",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐丽琴"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "honors": [
+          "获省科技进步三等奖一项、省级教学成果一等奖两项"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 唐丽琴 教授 博士生导师 硕士生导师 电子邮箱： 学历：研究生(博士)毕业 学位：医学博士学位 访问量： 开通时间：.. 最后更新时间：..",
+          "学历：研究生(博士)毕业",
+          "学位：医学博士学位"
+        ],
+        "groups": [
+          "精准药物制剂与临床药学安徽省重点实验室",
+          "研究团队"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/tangliqin/zh_CN/zdylm/857311/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/tangliqin/zh_CN/zdylm/857312/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/tangliqin/zh_CN/zdylm/857313/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t76c526db907a674c"
+      ]
+    }
+  ]
+}

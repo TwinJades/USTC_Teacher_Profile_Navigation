@@ -1,0 +1,60 @@
+{
+  "id": "t27989864b2188c2f",
+  "name": "张万群",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "张万群",
+          "Zhang wanqun"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "正高级实验师"
+        ],
+        "ids": [
+          "faculty:3903"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangwanqun/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf495463df5e62339",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "51b008d5df6136afab6908f0587b1805501c59df6478d68fa22ef00eb72cc689",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangwanqun/zh_CN",
+        "faculty:3903"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangwanqun/zh_CN/index.htm",
+      "id": "s3dab72e048c12477",
+      "fetched_at": "2026-12-29T16:36:17.300Z",
+      "content_hash": "ade6688ec95401604a05eb1514f80e829db0c47ce5f56ca2b9fb3f99e91afeb2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张万群",
+          "Zhang wanqun"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t27989864b2188c2f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "t5f5d4a4a9331850a",
+  "name": "糜相行",
+  "sources": [
+    {
+      "url": "https://cs.ustc.edu.cn/trjs/list.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 特任教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "糜相行"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "物联网安全",
+          "网络安全",
+          "网络空间犯罪"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "emails": [
+          "xmi@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "糜相行 个人页面",
+          "url": "https://cs.ustc.edu.cn/2021/0906/c23236a521767/page.htm"
+        }
+      ],
+      "id": "s674352905502d293",
+      "fetched_at": "2026-12-29T16:45:55.210Z",
+      "content_hash": "f6f1e50421d381a3f0146f9e6e30189f6caa0d3bc0918e2d3b152c56eebe5c35",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2021/0906/c23236a521767/page.htm",
+        "email:xmi@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://cs.ustc.edu.cn/2021/0906/c23236a521767/page.htm",
+      "title": "糜相行 · 学院主页",
+      "id": "s70373effe7a26faf",
+      "fetched_at": "2026-12-29T17:13:35.332Z",
+      "content_hash": "1c66b1807d22920a24b932bdd85f7de54c510d00307cf0447b9686cc73731881",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "糜相行"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "物联网安全 （IoT Security)",
+          "网络安全 (Network Security)",
+          "网络空间犯罪(CyberCrime)"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "emails": [
+          "xmi@ustc.edu.cn"
+        ],
+        "education": [
+          "本科毕业于北京理工大学软件工程专业（2009～2013）",
+          "博士毕业于印第安纳大学计算机科学系（2015～2020）"
+        ],
+        "experience": [
+          "糜相行博士，现任计算机学院特任教授，本科毕业于北京理工大学软件工程专业（2009～2013），博士毕业于印第安纳大学计算机科学系（2015～2020）。",
+          "曾任纽约州立大学布法罗分校助理教授（2020～2021）、脸书公司研究科学家（2019～2020）、以及百度公司研发工程师（2014～2015）等职。",
+          "其中语音助手安全性的工作荣获 2019 年北美安全研究评比最佳论文奖 (CSAW’19)，恶意域名取缔的工作获得了 NDSS’19(安全顶会)杰出论文奖。"
+        ],
+        "honors": [
+          "NDSS 2019 杰出论文奖 CSAW 2019 最佳论文奖 近期代表性论著： NDSS’21, Your Mobile Phone is My Proxy: Understanding and Detecting Mobile Proxy Networks; Xianghang Mi, Siyuan Tang, Zhengyi Li, Xiaojing Liao, Feng Qian, Xiaofeng Wang; Network and Distributed System Security Symposium 2021; Acceptance Rate: 15.2% = 87/573. SP’19, Resident Evil: Understanding Residential IP Proxy as a Dark Service; Xianghang Mi, Xuan Feng, Xiaojing Liao, Baojun Liu, Xiaofeng Wang, Feng Qian, Zhou Li, Sumayah Alrwais, Limin Sun, Ying Liu; IEEE Symposium on Security and Privacy 2019; Acceptance Rate: 12% = 84/679. SP’19, Dangerous Skills: Understanding and Mitigating Security Risks of Voice-Controlled Third-Party Functions on Virtual Personal Assistant Systems; Nan Zhang, Xianghang Mi, Xuan Feng, XiaoFeng Wang, Yuan Tian, Feng Qian; IEEE Symposium on Security and Privacy 2019; Acceptance Rate: 12% = 84/679. IMC’17, An Empirical Characterization of IFTTT: Ecosystem, Usage, and Performance; Xianghang Mi, Feng Qian, Ying Zhang, and Xiaofeng Wang; ACM Internet Measurement Conference 2017; Acceptance Rate: 23.4% = 42/179. CoNEXT’16, SMig: Stream Migration Extension For HTTP/2; Xianghang Mi, Feng Qian, and XiaoFeng Wang; International Conference on Emerging Networking EXperiments and Technologies 2016; Acceptance Rate: 17.6% = 35/199."
+        ],
+        "recruitment": [
+          "欢迎对计算机安全感兴趣的同学与我联系:)"
+        ],
+        "ids": [
+          "email:xmi@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "https://xianghang.me/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5f5d4a4a9331850a",
+        "email:xmi@ustc.edu.cn"
+      ]
+    }
+  ]
+}

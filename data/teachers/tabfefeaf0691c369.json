@@ -1,0 +1,40 @@
+{
+  "id": "tabfefeaf0691c369",
+  "name": "曾长淦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "曾长淦"
+        ],
+        "units": [
+          "物理系",
+          "教务处"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:3522"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "http://ldp.ustc.edu.cn/"
+        }
+      ],
+      "id": "s10548ab26318f61e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1936473381e79cdc7a31add742d2ebdfd19145f3e2b918a68627eddaa96ab348",
+      "collector": "faculty",
+      "anchors": [
+        "faculty:3522"
+      ]
+    }
+  ]
+}

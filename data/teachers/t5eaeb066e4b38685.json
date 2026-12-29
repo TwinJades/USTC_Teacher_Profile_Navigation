@@ -1,0 +1,58 @@
+{
+  "id": "t5eaeb066e4b38685",
+  "name": "杨萍",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "facts": {
+        "names": [
+          "杨萍"
+        ],
+        "units": [
+          "幼儿园"
+        ],
+        "titles": [
+          "小学高级教师"
+        ],
+        "ids": [
+          "faculty:7718"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangping/zh_CN/index.htm"
+        }
+      ],
+      "id": "s123e2730c28d2125",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "6dff06c4de14dbb7f39990720fa1bf1ca166fb298d9922b54b780f19730dcacf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yangping/zh_CN",
+        "faculty:7718"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yangping/zh_CN/index.htm",
+      "id": "s5b420e2b8f93e315",
+      "fetched_at": "2026-12-29T16:37:14.654Z",
+      "content_hash": "ba3e7834486836a8c62117a47912167e132223a45e86a633ca8cf3f7c4d09193",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨萍"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5eaeb066e4b38685"
+      ]
+    }
+  ]
+}

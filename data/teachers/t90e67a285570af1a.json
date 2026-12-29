@@ -1,0 +1,91 @@
+{
+  "id": "t90e67a285570af1a",
+  "name": "李晓周",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "facts": {
+        "names": [
+          "李晓周"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:7050"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/index.htm"
+        }
+      ],
+      "id": "s934490c5e6a9863c",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "8f142f2262ae5e717bdc41402c205ddb947ebe7ee938421d4140aaefa00eab7d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lixiaozhou/zh_CN",
+        "faculty:7050"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/index.htm",
+      "id": "scdd6115eea340847",
+      "fetched_at": "2026-12-29T16:41:28.631Z",
+      "content_hash": "3a3b84fc81358650c2ed7e12b6263110c83c06111c51e102e9cb790c31c46a9b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李晓周"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/zhym/194576/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/jxzy/194577/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/skxx/194578/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/jxcg/194579/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/hjxx/194580/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lixiaozhou/zh_CN/zsxx/194581/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t90e67a285570af1a"
+      ]
+    }
+  ]
+}

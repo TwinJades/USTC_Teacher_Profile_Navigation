@@ -1,0 +1,93 @@
+{
+  "id": "t87c10df3e911cf9f",
+  "name": "陈鹤",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "陈鹤",
+          "Chen He"
+        ],
+        "units": [
+          "School of Informatio",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:22026"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf7a06ab861a5c00c",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "1b95f119c89431290a404a905b8bfb8df19ffa731997650e0bd20b199dbb2829",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ChenHe/zh_CN",
+        "faculty:22026"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/index.htm",
+      "id": "s01f84f37121775e5",
+      "fetched_at": "2026-12-29T16:35:16.857Z",
+      "content_hash": "794753f6ede81322fcf7aa3ab3c11365b4437770656914c6833f2b73ccd74a56",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈鹤",
+          "Chen He"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/zhym/666357/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/jxzy/666358/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/skxx/666359/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/jxcg/666360/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/hjxx/666361/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ChenHe/zh_CN/zsxx/666362/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t87c10df3e911cf9f"
+      ]
+    }
+  ]
+}

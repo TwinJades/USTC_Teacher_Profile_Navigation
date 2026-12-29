@@ -1,0 +1,116 @@
+{
+  "id": "t0309eda2d702742e",
+  "name": "秦熙",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "秦熙"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:5998"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8bd09c524ea80252",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "547bf127b78e52db93e1fc790c0e5293a0a54e8a0d16d53b901fb9d08005fedd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinxi/zh_CN",
+        "faculty:5998"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/lzxxwlx_17993/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 自旋物理学",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦熙"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "id": "sd659ac5c589f8ed6",
+      "fetched_at": "2026-12-29T16:45:53.375Z",
+      "content_hash": "7fef6988de4f5c98f60f0ea9595cfd72ad12e69bbe8212f1ffc581dadffea1d2",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:秦熙"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/index.htm",
+      "id": "s92570e7052eac4a9",
+      "fetched_at": "2026-12-29T16:38:08.834Z",
+      "content_hash": "cf928811cd95ed595049ef77e44097ed56f01ce8597dbbb1dc3c58e503dd6aca",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦熙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/zhym/160912/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/jxzy/160913/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/skxx/160914/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/jxcg/160915/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/hjxx/160916/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qinxi/zh_CN/zsxx/160917/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0309eda2d702742e"
+      ]
+    }
+  ]
+}

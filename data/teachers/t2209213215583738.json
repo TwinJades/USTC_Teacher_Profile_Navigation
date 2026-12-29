@@ -1,0 +1,162 @@
+{
+  "id": "t2209213215583738",
+  "name": "吴明卫",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "吴明卫"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:6534"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc88c2ff4a790ce29",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "d6b187c2fd2f3f98c170e348aa5708e0f0ccb27690aa96ebe83b6d07cd6c160a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wumingwei/zh_CN",
+        "faculty:6534"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 博士生导师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴明卫"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "directions": [
+          "01 自旋电子学理论02 非线性光学理论"
+        ],
+        "titles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "mwwu@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63603524"
+        ]
+      },
+      "id": "s174b981b0ef1e0d3",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "11ca2872f8d730298069c7b481fcc9880e1e70aef9f3b2b3fc5083889a2fb96b",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:吴明卫:mwwu@ustc.edu.cn",
+        "email:mwwu@ustc.edu.cn"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 正高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吴明卫"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "正高级"
+        ],
+        "emails": [
+          "mwwu@ustc.edu.cn"
+        ],
+        "phones": [
+          "63603524"
+        ]
+      },
+      "id": "sb69c91490978971f",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "d3b0e7908b94eaf0a668b515a785b119767755a52914722bb58442aa566f5ed2",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:吴明卫:mwwu@ustc.edu.cn",
+        "email:mwwu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/index.htm",
+      "id": "s5c1eb8b787cebc68",
+      "fetched_at": "2026-12-29T16:37:56.494Z",
+      "content_hash": "128b046f538c82d62b745694c117bfdf628540ecec81f287221de8dc3fe6366f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "吴明卫"
+        ],
+        "directions": [
+          "自旋电子学理论",
+          "凝聚态物理理论"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/zhym/178064/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/jxzy/178065/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/skxx/178066/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/jxcg/178067/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/hjxx/178068/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wumingwei/zh_CN/zsxx/178069/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t2209213215583738"
+      ]
+    }
+  ]
+}

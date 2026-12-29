@@ -1,0 +1,100 @@
+{
+  "id": "tfe0d1abffdf3e76a",
+  "name": "代祺",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "代祺"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1459"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s65e6d1e980d28aba",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "09cebf13eaa12d6ab994017a832baf5d86d901371b4e5c79fd3ba89898e9c0a4",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/daiqi/zh_CN",
+        "faculty:1459"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/index.htm",
+      "id": "s8c375187ec54d20c",
+      "fetched_at": "2026-12-29T16:40:16.804Z",
+      "content_hash": "1c2fc6e68c394bfb4dd9cad1fecff6daa7697bae20859b33227dfb5a302b59bb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "代祺"
+        ],
+        "directions": [
+          "主要研究方向是消费者行为和市场营销等"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "2008年获管理科学与工程博士学位"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/zhym/15664/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/jxzy/15665/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/skxx/15666/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/jxcg/15667/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/hjxx/15668/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/daiqi/zh_CN/zsxx/15669/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfe0d1abffdf3e76a"
+      ]
+    }
+  ]
+}

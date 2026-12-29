@@ -1,0 +1,273 @@
+{
+  "id": "tc656c72ce4a73c79",
+  "name": "欧阳毅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "欧阳毅",
+          "Yi Ouyang"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5180"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sde8a1f6fed9ff8e1",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "193cbba446613489bda41248e2a846050250d70aaabee76040ccfdafb7f7c7d2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ouyangyi/zh_CN",
+        "faculty:5180"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "欧阳毅",
+          "Yi Ouyang"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:5180"
+        ],
+        "disciplines": [
+          "数学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s16ad3becc6431926",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "bf9e3f3c827c9b0ac6f0bf5db0ce11a1ff522cc24227260ff3b3290f4c0e8c71",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/ouyangyi/zh_CN",
+        "faculty:5180"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "欧阳毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学",
+          "070104 应用数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070104 应用数学"
+        ],
+        "ids": [
+          "dslx:979"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（欧阳毅）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=979"
+        }
+      ],
+      "id": "s960110386004c745",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "52a7c3622918b02179633a2b847ccf773f3f7e18aa2916b6e4f4f1024e72d7a7",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:979"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "欧阳毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、算术代数几何/代数数论",
+          "2、数论的应用"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:979"
+        ]
+      },
+      "id": "sae73f4f5a65dcd33",
+      "fetched_at": "2026-12-29T16:10:56.966Z",
+      "content_hash": "17bacf6dffeda264d56796603f390feb19bbdaacd71cbe9725388a69c7917fc3",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:979"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "欧阳毅"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "yiouyang@ustc.edu.cn"
+        ],
+        "offices": [
+          "1327"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "欧阳毅 教师主页",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8404ac2854dda9e4",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "57d1fba2b519b9584635af71dc75c805d35618854d9eaad657ac5e3f78877d2f",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/ouyangyi/zh_CN",
+        "email:yiouyang@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/index.htm",
+      "id": "s18d69f5d292abd31",
+      "fetched_at": "2026-12-29T16:29:02.019Z",
+      "content_hash": "419ebd640a27f6f00179c3a3108efe28573b70a6b994ae5f7f82b772c2a21a6b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "欧阳毅"
+        ],
+        "disciplines": [
+          "数学"
+        ],
+        "directions": [
+          "Number Theory and Its Applications"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "offices": [
+          "管理科研楼1327"
+        ],
+        "education": [
+          "1996.8-2000.5 University of Minnesota | 数学 | 哲学博士学位 | 博士研究生",
+          "1995.6-1996.8 Ohio State University | 数学 博士研究生",
+          "1993.9-1995.5 中国科学技术大学 | 基础数学 | 理学硕士学位 | 硕士研究生",
+          "1989.9-1993.7 中国科学技术大学 | 基础数学 | 理学学士 | 本科"
+        ],
+        "experience": [
+          "2000.7-2003.6 University of Toronto | Department of Mathematics | Postdoctoral Fellow",
+          "2003.7-2007.7 清华大学 | 数学科学系 | 副教授",
+          "2006.12-至今 中国科学技术大学 | 数学系/数学科学学院 | 教授"
+        ],
+        "honors": [
+          "获中国科学院和安徽省多项教育教学成果奖",
+          "并荣获2022年霍英东教育基金会高等院校教育教学奖二等奖、2017年宝钢优秀教师奖、2018年安徽省教学名师、教育部基础学科拔尖学生培养计划2020年优秀导师奖和2021年优秀管理人员奖等荣誉"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/zdylm/1029806/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/zdylm/1029807/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/ouyangyi/zh_CN/zdylm/1029808/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc656c72ce4a73c79"
+      ]
+    }
+  ]
+}

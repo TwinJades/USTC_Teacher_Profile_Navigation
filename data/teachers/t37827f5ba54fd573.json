@@ -1,0 +1,61 @@
+{
+  "id": "t37827f5ba54fd573",
+  "name": "石磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "石磊"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:2464"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shilei1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf7dd1ab35f5b476c",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "dbfd935fbc3590b79a4db267b65decc9b050f38091a541a3c2a94ffc1533d278",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shilei1/zh_CN",
+        "faculty:2464"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shilei1/zh_CN/index.htm",
+      "id": "s9cb3df1310502e9f",
+      "fetched_at": "2026-12-29T16:29:00.918Z",
+      "content_hash": "cc79ad430826f0425f4e91b61e352c78dfb1c85ebeb65d33ac84e618f3354591",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "石磊"
+        ],
+        "titles": [
+          "工程师"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t37827f5ba54fd573"
+      ]
+    }
+  ]
+}

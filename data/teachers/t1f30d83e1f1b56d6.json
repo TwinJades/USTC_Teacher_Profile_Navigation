@@ -1,0 +1,90 @@
+{
+  "id": "t1f30d83e1f1b56d6",
+  "name": "兰宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "兰宇"
+        ],
+        "units": [
+          "网络信息中心"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "ids": [
+          "faculty:3146"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s18a1e21e14d70a56",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "df6c4f2a5e62765031e608c2844f7e3283200f163f303689af6b5a7c449eea64",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lanyu/zh_CN",
+        "faculty:3146"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/index.htm",
+      "id": "sa66f47822ea68c47",
+      "fetched_at": "2026-12-29T16:39:34.781Z",
+      "content_hash": "ac3f2fb9630baf7ddbab18fd01816edf1dbbc453131ac8f64106519549de1dd0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "兰宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/zhym/69648/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/jxzy/69649/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/skxx/69650/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/jxcg/69651/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/hjxx/69652/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lanyu/zh_CN/zsxx/69653/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1f30d83e1f1b56d6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "tf83fd9fecdef5432",
+  "name": "刘颖",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "刘颖"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1485"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s77da22fa77b99f08",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "a4eca85fb23ac56738a4038e4100ada02e568b54c06136a5a6090e803de23f0c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuying/zh_CN",
+        "faculty:1485"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4960&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：光学工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "刘颖"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:1485"
+        ],
+        "disciplines": [
+          "光学工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuying/zh_CN/index.htm"
+        }
+      ],
+      "id": "s8a3510f2335a8994",
+      "fetched_at": "2026-12-29T16:16:51.917Z",
+      "content_hash": "e0d933ea85059a2e72edc5bcf9b90d3cf1c7324864e58b4c385e127978441754",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuying/zh_CN",
+        "faculty:1485"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuying/zh_CN/index.htm",
+      "id": "s169d41632e37aee3",
+      "fetched_at": "2026-12-29T16:43:12.511Z",
+      "content_hash": "533ebff844eb7d6447b4c9b883678ffb9c75d149713263241719f1f3e3049da3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘颖"
+        ],
+        "titles": [
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf83fd9fecdef5432"
+      ]
+    }
+  ]
+}

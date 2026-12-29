@@ -1,0 +1,109 @@
+{
+  "id": "tae4fff88638669fe",
+  "name": "刘贻灿",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "刘贻灿"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:3885"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/index.htm"
+        }
+      ],
+      "id": "s273fcf2b455bbbae",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "4011670d5bc2c36b56ab02f85fe45d1185a77225e4ebe17e6fdd1ce89a1289fe",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyican/zh_CN",
+        "faculty:3885"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/index.htm",
+      "id": "scd68269b5854db3b",
+      "fetched_at": "2026-12-29T16:34:32.365Z",
+      "content_hash": "5c8c0ea4e70605b250231f2d52de3e8ab733dcdfaef1d415a7ee426f93fef714",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘贻灿"
+        ],
+        "directions": [
+          "主要从事变质岩石学、岩石地球化学、同位素年代学、前寒武纪地质学和大地构造学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "education": [
+          "1981.9-1985.8 合肥工业大学 | 地质学 | 学士 | 本科",
+          "1985.9-1988.6 合肥工业大学 | 构造地质学 | 硕士 | 硕士研究生",
+          "1997.9-2000.7 中国科学技术大学 | 地球化学 | 博士 | 研究生(博士)毕业"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/zhym/93296/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/jxzy/93297/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/skxx/93298/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/jxcg/93299/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/hjxx/93300/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyican/zh_CN/zsxx/93301/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tae4fff88638669fe"
+      ]
+    }
+  ]
+}

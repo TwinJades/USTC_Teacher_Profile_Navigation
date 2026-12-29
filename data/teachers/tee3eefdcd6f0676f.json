@@ -1,0 +1,128 @@
+{
+  "id": "tee3eefdcd6f0676f",
+  "name": "马锦秀",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "马锦秀"
+        ],
+        "units": [
+          "工程与应用物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4226"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6a0acc092be400cc",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "77d52020ad67a180d8736ef6155cd915972594f716619926d7a4c5b3775ffed7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/majinxiu/zh_CN",
+        "faculty:4226"
+      ]
+    },
+    {
+      "url": "https://eap.ustc.edu.cn/15069/list2.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资概览",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "马锦秀"
+        ],
+        "units": [
+          "物理学院",
+          "工程与应用物理系"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "马锦秀 个人页面",
+          "url": "https://eap.ustc.edu.cn/2018/0531/c15089a263363/page.htm"
+        }
+      ],
+      "id": "s2e1a32a4e4ad96cf",
+      "fetched_at": "2026-12-29T16:45:53.294Z",
+      "content_hash": "55d1a7a7ee7eeb0909053eab87ac94a1b692c8a5584a52d7ec845b1e5032642a",
+      "collector": "colleges",
+      "anchors": [
+        "eap.ustc.edu.cn/2018/0531/c15089a263363/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/index.htm",
+      "id": "s89a402a7c6bdcfa2",
+      "fetched_at": "2026-12-29T16:38:53.198Z",
+      "content_hash": "3fd3db7f8ed170e07cca5c76ffe7ced709c7649aad73eca15b0ac4e03be5831d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "马锦秀"
+        ],
+        "directions": [
+          "等离子体中的带电尘埃",
+          "等离子体边界层结构",
+          "等离子体中的波和不稳定性"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/zhym/104208/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/jxzy/104209/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/skxx/104210/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/jxcg/104211/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/hjxx/104212/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/majinxiu/zh_CN/zsxx/104213/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tee3eefdcd6f0676f"
+      ]
+    }
+  ]
+}

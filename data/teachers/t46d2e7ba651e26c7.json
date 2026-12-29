@@ -1,0 +1,68 @@
+{
+  "id": "t46d2e7ba651e26c7",
+  "name": "傅斌清",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "傅斌清"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:2633"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fubinqing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1d83c8a5cbe18c97",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "6c4868a36874ae08b4d56af055fbb403894f3ab1eafdf38a245572d4ed9d88d7",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fubinqing/zh_CN",
+        "faculty:2633"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fubinqing/zh_CN/index.htm",
+      "id": "s57cac85985709058",
+      "fetched_at": "2026-12-29T16:39:58.191Z",
+      "content_hash": "cf1abed703cfa49e8a3b938f577863060bfd851296b7d23e294173703c1fae02",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "傅斌清"
+        ],
+        "directions": [
+          "母胎界面免疫细胞，尤其是NK细胞在妊娠过程中的作用及机制",
+          "调控母胎界面免疫细胞发育及功能转化的关键机理",
+          "母胎界面免疫细胞与妊娠疾病及子代出生缺陷的关系",
+          "与此同时，我们还致力于由此衍生出新的针对子宫内膜微环境的临床诊断和治疗方法。"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t46d2e7ba651e26c7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "t82f9a4c14f0f7b31",
+  "name": "王中平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "王中平"
+        ],
+        "units": [
+          "物理学院物理实验教学"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:3753"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangzhongping1/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa831c58c4d345342",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "4d86c47b53a62f8310b16e79e3da4b95d0afa7f3a16529175ef0eab298a57fbb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangzhongping1/zh_CN",
+        "faculty:3753"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangzhongping1/zh_CN/index.htm",
+      "id": "se8061d4c925bd360",
+      "fetched_at": "2026-12-29T16:43:18.465Z",
+      "content_hash": "a04a259e338500c4b35a3dacfe01f8e88acbd6fddf15e1ec3be4cfaf90617993",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王中平"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录| English | 手机版 王中平 的个人主页 http://faculty.ustc.edu.cn/wangzhongping1/zh_CN/index.htm 电子邮箱：",
+          "欢迎您的访问"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongping1/zh_CN/zdylm/999238/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongping1/zh_CN/zdylm/999239/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangzhongping1/zh_CN/zdylm/999240/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t82f9a4c14f0f7b31"
+      ]
+    }
+  ]
+}

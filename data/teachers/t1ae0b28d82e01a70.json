@@ -1,0 +1,192 @@
+{
+  "id": "t1ae0b28d82e01a70",
+  "name": "王文阁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "facts": {
+        "names": [
+          "王文阁"
+        ],
+        "units": [
+          "近代物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1412"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/index.htm"
+        }
+      ],
+      "id": "sde45b4892066430a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "2e2ebbc8f4bcad2009f784f30d360f9a936ac78476ebf33dcfe70dc24dce6e22",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangwenge/zh_CN",
+        "faculty:1412"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王文阁"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070201 理论物理"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜物理学院｜0702物理学｜070201 理论物理"
+        ],
+        "ids": [
+          "dslx:983"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王文阁）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=983"
+        }
+      ],
+      "id": "s64759c6e754d49d4",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "cb8931a57b4abf3bdc37dc0ae1e93978c14c4850a6b6de345f561cce2cd0eb06",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:983"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王文阁"
+        ],
+        "units": [
+          "物理学院"
+        ],
+        "disciplines": [
+          "070200 物理学"
+        ],
+        "directions": [
+          "1、量子热力学，小量子系统的统计性质/退相干",
+          "2、量子混沌"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜203 物理学院｜070200 物理学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:983"
+        ]
+      },
+      "id": "sb6e0fca28e39775f",
+      "fetched_at": "2026-12-29T16:10:56.974Z",
+      "content_hash": "b18dffe4070707a0f75e954a199f39ac6d89861a516a185f6bf1bdd863edddb5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:983"
+      ]
+    },
+    {
+      "url": "https://mphy.ustc.edu.cn/2851/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 理论物理",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王文阁"
+        ],
+        "units": [
+          "物理学院",
+          "近代物理系"
+        ],
+        "titles": [
+          "教授",
+          "博士生导师"
+        ]
+      },
+      "id": "s0336f35621dc203d",
+      "fetched_at": "2026-12-29T16:45:52.785Z",
+      "content_hash": "e2b6aeee29eff01cdcc6bbfe234176bf7ef7ee937ee9608adc31f62e22075715",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:王文阁"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/index.htm",
+      "id": "sf9101d24ebe65759",
+      "fetched_at": "2026-12-29T16:29:02.811Z",
+      "content_hash": "ab9b7f27b377621d35cd8b50aea8e5e636d484399239a64b28bbb7a68e742b55",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王文阁"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/zhym/14160/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/jxzy/14161/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/skxx/14162/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/jxcg/14163/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/hjxx/14164/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/zsxx/14165/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t1ae0b28d82e01a70"
+      ]
+    }
+  ]
+}

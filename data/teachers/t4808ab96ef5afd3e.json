@@ -1,0 +1,258 @@
+{
+  "id": "t4808ab96ef5afd3e",
+  "name": "时银",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "时银"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7417"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1db72f27c3fec0a5",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "204fae2fad0cfc11c6e2620b6519fe4da1856326410fd4fb3e361204b3c25fb8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyin/zh_CN",
+        "faculty:7417"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4876&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "时银"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:7417"
+        ],
+        "disciplines": [
+          "物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s67aa80be5a733c5f",
+      "fetched_at": "2026-12-29T16:16:51.926Z",
+      "content_hash": "df7e7e797e7238a3cc7c5bbd68fad4065d3cfe2b5d96b39908952dc96b7f5922",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shiyin/zh_CN",
+        "faculty:7417"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "时银"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "disciplines": [
+          "070204 等离子体物理",
+          "082701 核能科学与工程",
+          "0858 能源动力"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0702物理学｜070204 等离子体物理",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0827核科学与技术｜082701 核能科学与工程",
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜核科学技术学院｜0858能源动力(专业学位)｜0858 能源动力"
+        ],
+        "ids": [
+          "dslx:101587"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（时银）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=101587"
+        }
+      ],
+      "id": "sba4d47b89496803c",
+      "fetched_at": "2026-12-29T16:10:56.922Z",
+      "content_hash": "1676764f6ecc9a32bcf26c59706092f40bdd0364eb06a9a861dd5df3744e2883",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101587"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "时银"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "disciplines": [
+          "070200 物理学",
+          "082700 核科学与技术",
+          "085800 能源动力"
+        ],
+        "directions": [
+          "1、1 强磁场和高速旋转环境 近年来，大型激光装置上的强磁场带来了许多新的研究机遇，包括高能量密度物理、核聚变物理和实验室天体物理等。以往产生轴向准直强磁场的方法有，逆向法拉第效应、激光驱动线圈、内爆磁场放大等。其中，逆向法拉斯效应有其相对的简单性和易操作性。传统的逆向法拉第效应是基于圆偏振激光光子的吸收。尽管从轨道角动量（Orbital Angular Momentum, OAM）守恒角度较容易理解，但涉及到吸收机制、提高产生磁场强度等问题仍然有待研究。我们将通过理论和PIC（Particle-in-Cell）模拟，利用涡旋光束或多光束环境，寻找更高效的OAM传递机制，从而产生更高的准直自生强磁场，并分析等离子体携带OAM的分布和生成几特斯拉甚至上千特斯拉强度的准直强磁场.。",
+          "2、2 粒子束和光子束 短脉冲（fs~ps）的高功率激光已被证明在加速电子，以及加速重离子、产生高能光子等方面具有显著优势。这个优势的基础是，波长是微米量级的中红外激光脉冲可以聚焦在极小的时空范围内，从而以极高梯度传递能量和动量。基于微波、射频的加速，其波长要大几个量级。更大的加速梯度，也就面临加速物质的毁坏，从而在我们的情况下也就是等离子体状态。激光直接加速产生低能、高电荷量的热电子束，是重离子加速、次级辐射（比如X光）、惯性聚变点火等领域的关键。"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜070200 物理学｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜082700 核科学与技术｜考核方式：申请考核,硕博连读",
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜214 核科学技术学院｜085800 能源动力｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:101587"
+        ]
+      },
+      "id": "sc270145703cfc206",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "13b56fec419e9cd4188b07c835c9475f31d41e0be8138922300541c1381078a8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:101587"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/index.htm",
+      "id": "sbcb156c2cccb4705",
+      "fetched_at": "2026-12-29T16:29:00.353Z",
+      "content_hash": "d6c429f0b3c8d1465c1bb109c17114eda8c537d654fe8d09859bc63246a7f58d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "时银"
+        ],
+        "disciplines": [
+          "物理学"
+        ],
+        "directions": [
+          "激光等离子体物理，强场激光物理，高能量密度物理 （点击可了解详细内容）"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "jiashifeng@mail.ustc.edu.cn",
+          "xuanw@mail.ustc.edu.cn",
+          "hbox@mail.ustc.edu.cn",
+          "wutong20@mail.ustc.edu.cn",
+          "xiangtang@mail.ustc.edu.cn",
+          "haojx@mail.ustc.edu.cn"
+        ],
+        "education": [
+          "2010.9-2015.7 中国科学院上海光学精密机械研究所 | 光学 | 博士学位 | 研究生(博士)毕业 he was awarded the Special Prize of President Scholarship for Postgraduate Students.",
+          "2006.9-2010.9 华中科技大学 | 光电子科学与工程 | 学士 | 本科"
+        ],
+        "experience": [
+          "2024.2-至今 中国科学技术大学 | 核科学技术学院等离子体物理与聚变工程系 | special professor | 特任教授",
+          "2020.11-2024.1 中国科学技术大学 | 核科学技术学院等离子体物理与聚变工程系 | special researcher | 特任研究员",
+          "2018.4-2020.10 美国加州大学圣迭戈分校 | postdoc | 博士后",
+          "2016.4-2018.4 英国伦敦帝国理工学院 | Newton International Visiting Scholar | 访问研究员Royal Society Newton International Fellowship",
+          "2015.7-2016.4 中国科学院上海光学精密机械研究所 | 强场激光物理国家重点实验室 | assistant researcher | 助理研究员"
+        ],
+        "honors": [
+          "国家优青基金获得者",
+          "2015年于中国科学院上海光学精密机械研究所获得光学博士学位（中科院院长特别奖）"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "高功率激光等离子体：加速·融合",
+          "我们团队",
+          "同时与其他团队",
+          "国内外各大高校和实验室",
+          "学院上海光学精密机械研究所强场激光物理国家重点实验室",
+          "A类先导专项和中科院的稳定支持基础研究领域青年团队",
+          "等离子体物理全国重点实验室",
+          "强场激光物理国家重点实验室"
+        ],
+        "ids": [
+          "email:jiashifeng@mail.ustc.edu.cn",
+          "email:xuanw@mail.ustc.edu.cn",
+          "email:hbox@mail.ustc.edu.cn",
+          "email:wutong20@mail.ustc.edu.cn",
+          "email:xiangtang@mail.ustc.edu.cn",
+          "email:haojx@mail.ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/zdylm/991810/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/zdylm/991811/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shiyin/zh_CN/zdylm/991812/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4808ab96ef5afd3e",
+        "email:jiashifeng@mail.ustc.edu.cn",
+        "email:xuanw@mail.ustc.edu.cn",
+        "email:hbox@mail.ustc.edu.cn",
+        "email:wutong20@mail.ustc.edu.cn",
+        "email:xiangtang@mail.ustc.edu.cn",
+        "email:haojx@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

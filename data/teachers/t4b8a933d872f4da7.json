@@ -1,0 +1,40 @@
+{
+  "id": "t4b8a933d872f4da7",
+  "name": "吉泽坤",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "吉泽坤"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "代数"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "zekunji@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼517"
+        ]
+      },
+      "id": "sbe00eaab656ca737",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "50f0688003d89784ba800c9200c7e2243d76f776c1fc5da91019e92fc56f013c",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:吉泽坤:zekunji@ustc.edu.cn",
+        "email:zekunji@ustc.edu.cn"
+      ]
+    }
+  ]
+}

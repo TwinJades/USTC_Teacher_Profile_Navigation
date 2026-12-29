@@ -1,0 +1,79 @@
+{
+  "id": "tfc61b1444a7ab6e0",
+  "name": "冯红艳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "冯红艳"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:7793"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/fenghongyan/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf769698d6425e591",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "2c14196b4ee6a4cd62188c64d6f098e3c8ab215ccc845248f788d6e10fd5b82c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/fenghongyan/zh_CN",
+        "faculty:7793"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/fenghongyan/zh_CN/index.htm",
+      "id": "s903f3e5a8272d591",
+      "fetched_at": "2026-12-29T16:36:13.317Z",
+      "content_hash": "e7a7a3a351bcb85ce2a4479605b6a68a9080fc6d294bb944a5ef197c014ac8a7",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "冯红艳"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/fenghongyan/zh_CN/zdylm/1016574/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/fenghongyan/zh_CN/zdylm/1016575/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/fenghongyan/zh_CN/zdylm/1016576/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tfc61b1444a7ab6e0"
+      ]
+    }
+  ]
+}

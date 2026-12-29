@@ -1,0 +1,40 @@
+{
+  "id": "tbbe33a78eba6b1cf",
+  "name": "周容",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "周容"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "zhourong@mail.ustc.edu.cn"
+        ],
+        "offices": [
+          "1219"
+        ]
+      },
+      "id": "s09e9da900c3c811d",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "5e9fb9f4634d3c6868421312e7a18723f86f0d70cf19aedd227f9d9b446e5cda",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:周容:zhourong@mail.ustc.edu.cn",
+        "email:zhourong@mail.ustc.edu.cn"
+      ]
+    }
+  ]
+}

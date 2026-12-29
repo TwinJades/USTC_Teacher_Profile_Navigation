@@ -1,0 +1,40 @@
+{
+  "id": "t161e4d231083a97c",
+  "name": "叶海伦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "叶海伦"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24203"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yehailun/en/index.htm"
+        }
+      ],
+      "id": "s5b6e54642a7e3f50",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "80fa8932eba4e03061f80a7b2515816aaf56a7aaee3d4e1a50ed41c55bcd7f52",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yehailun/zh_CN",
+        "faculty:24203"
+      ]
+    }
+  ]
+}

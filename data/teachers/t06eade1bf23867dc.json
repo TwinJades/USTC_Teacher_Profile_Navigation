@@ -1,0 +1,67 @@
+{
+  "id": "t06eade1bf23867dc",
+  "name": "周垂日",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "周垂日"
+        ],
+        "units": [
+          "管理科学系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4351"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhouchuiri/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbc1f32dada668463",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "7c9046c00b8943511f1a8b9c845d8c4258d8ff6bf67b616f1bd2f15ce88a07e1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhouchuiri/zh_CN",
+        "faculty:4351"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhouchuiri/zh_CN/index.htm",
+      "id": "s9867475414a7cf28",
+      "fetched_at": "2026-12-29T16:38:57.628Z",
+      "content_hash": "bbf5e955e0adafadead4f132e50d4828ea9866e300b201544e4a3096f18cbf75",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "周垂日"
+        ],
+        "directions": [
+          "供应链管理",
+          "逆向物流",
+          "项目管理"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t06eade1bf23867dc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "td1df1f85ee5d1ddb",
+  "name": "王帅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "王帅"
+        ],
+        "units": [
+          "核科学技术学院"
+        ],
+        "ids": [
+          "faculty:4980"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/index.htm"
+        }
+      ],
+      "id": "sa09ed1b5e1f4fdf3",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "0ab5d391fc8743fdbc3a20fb0a781d801ce82904ae61f20baa6e266825d6decc",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangshuai/zh_CN",
+        "faculty:4980"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/index.htm",
+      "id": "sea7dc3a74bd3c512",
+      "fetched_at": "2026-12-29T16:38:40.634Z",
+      "content_hash": "34e6ec37d9b864034f7bfbe0240133722168d6a1c8e76ede7f6517d9c80417e5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王帅"
+        ],
+        "units": [
+          "核科学技术学院"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/zhym/128336/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/jxzy/128337/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/skxx/128338/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/jxcg/128339/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/hjxx/128340/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangshuai/zh_CN/zsxx/128341/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td1df1f85ee5d1ddb"
+      ]
+    }
+  ]
+}

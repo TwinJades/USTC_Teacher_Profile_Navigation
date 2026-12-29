@@ -1,0 +1,110 @@
+{
+  "id": "t595334dcfbbd12fc",
+  "name": "蒋文君",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "蒋文君"
+        ],
+        "units": [
+          "心理学系(筹)",
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:30221"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5fe8a692c4207e55",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "e2e6a42dec6f3675ac53f8f5c8be59d83df1b0a04522e96f1962fc3d69edf8ec",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiangwenjun12/zh_CN",
+        "faculty:30221"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "蒋文君"
+        ],
+        "units": [
+          "人文与社会科学学院",
+          "心理学系（筹）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "蒋文君 个人页面",
+          "url": "https://psy.ustc.edu.cn/2026/1020/c27895a756509/page.htm"
+        }
+      ],
+      "id": "sf997dc4339036a64",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "1130640c09a48a9b0b52914dd04511c871f81d6eb7884ba334f2fa5ba4f16392",
+      "collector": "colleges",
+      "anchors": [
+        "psy.ustc.edu.cn/2026/1020/c27895a756509/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/index.htm",
+      "id": "s2dbb4ce116a784f4",
+      "fetched_at": "2026-12-29T16:29:00.381Z",
+      "content_hash": "3b183b79e0edfb0e59ff61da6893efa01d695b679514688563bebd8b2b857bca",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "蒋文君"
+        ],
+        "recruitment": [
+          "扫描手机二维码 欢迎您的访问 您是第 位访客 开通时间：.. 最后更新时间：.. 登录 English | 手机版 蒋文君 ( 博士后研究员 ) 的个人主页 http://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/index.htm 博士后研究员 电子邮箱： 学位：博士",
+          "欢迎您的访问",
+          "博士后研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042984/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042985/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042986/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t595334dcfbbd12fc"
+      ]
+    }
+  ]
+}

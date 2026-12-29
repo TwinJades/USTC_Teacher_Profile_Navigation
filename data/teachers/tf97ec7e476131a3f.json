@@ -1,0 +1,91 @@
+{
+  "id": "tf97ec7e476131a3f",
+  "name": "郑重",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "郑重"
+        ],
+        "units": [
+          "国家示范性微电子学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:4644"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s2b84f6a87db1fa3f",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "170c402da70757c55565b55f3bda8417c38d43389f3563ee812b2a2552b7cd3d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhengzhong/zh_CN",
+        "faculty:4644"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/index.htm",
+      "id": "s3042d9b71f5c05c5",
+      "fetched_at": "2026-12-29T16:29:02.462Z",
+      "content_hash": "1c9cb5a57fc2aaca10a3582204fde837cb5311587b9de7c402f51f52f0c86adb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郑重"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/zhym/117584/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/jxzy/117585/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/skxx/117586/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/jxcg/117587/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/hjxx/117588/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhengzhong/zh_CN/zsxx/117589/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf97ec7e476131a3f"
+      ]
+    }
+  ]
+}

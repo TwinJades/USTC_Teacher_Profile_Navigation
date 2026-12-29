@@ -1,0 +1,126 @@
+{
+  "id": "tb08cd15961a87c41",
+  "name": "李上宾",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "李上宾"
+        ],
+        "units": [
+          "信息科学实验中心",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "高级工程师"
+        ],
+        "ids": [
+          "faculty:5962"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sf7d6350844fa1034",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "282f4751b37fed48a812720caebbfae6c9428be1cd44897c418598bbbf742dc2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lishangbin/zh_CN",
+        "faculty:5962"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list2.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李上宾"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "无线光通信"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "李上宾 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2017/0807/c2615a190435/page.htm"
+        }
+      ],
+      "id": "s1cd71f2120dfca7e",
+      "fetched_at": "2026-12-29T16:45:56.275Z",
+      "content_hash": "895b3b99465aaf814a7a05a91b7db3450a7238a83ab74064b698f18da5284f2c",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2017/0807/c2615a190435/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/index.htm",
+      "id": "s799cb5d538b5aae1",
+      "fetched_at": "2026-12-29T16:38:23.860Z",
+      "content_hash": "e7e90bbd07d78edfa9831b98648044397419a335ff561588b77bb172c9c36acf",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李上宾"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/zhym/159760/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/jxzy/159761/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/skxx/159762/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/jxcg/159763/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/hjxx/159764/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/lishangbin/zh_CN/zsxx/159765/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tb08cd15961a87c41"
+      ]
+    }
+  ]
+}

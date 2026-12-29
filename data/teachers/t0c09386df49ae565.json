@@ -1,0 +1,93 @@
+{
+  "id": "t0c09386df49ae565",
+  "name": "陆伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "陆伟"
+        ],
+        "units": [
+          "信息学院实验教学中心"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6441"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s04255de59ac5b459",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "8ab069f5a0d74e00ad7433ef5cd8db5c12937014225d3b7f7d9d83bdc8372aa1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/luwei12/zh_CN",
+        "faculty:6441"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/index.htm",
+      "id": "sae4551f85ebdbf3a",
+      "fetched_at": "2026-12-29T16:29:03.130Z",
+      "content_hash": "5f2e98f1ad2db912f85307a7d47eda8b2ff30689f54ba64f55dfdb06ea8c8261",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陆伟"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/zhym/175088/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/jxzy/175089/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/skxx/175090/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/jxcg/175091/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/hjxx/175092/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/luwei12/zh_CN/zsxx/175093/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0c09386df49ae565"
+      ]
+    }
+  ]
+}

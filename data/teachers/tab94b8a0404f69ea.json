@@ -1,0 +1,78 @@
+{
+  "id": "tab94b8a0404f69ea",
+  "name": "余彬",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "余彬"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:4180"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yubin12/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb8513b8a957213e8",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "c178f7ce976cf84175128c42cb98c0970d73242d533432d017f4fd57317aa947",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/yubin12/zh_CN",
+        "faculty:4180"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/yubin12/zh_CN/index.htm",
+      "id": "s6c80b92641f9477e",
+      "fetched_at": "2026-12-29T16:29:03.079Z",
+      "content_hash": "8879b71532e2ba2dfef9f6e31a2dc2e629daa1fb26edc46dd9b60963e114621e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "余彬"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 余彬 特任教授 电子邮箱： 联系方式：15256909170 学位：博士 访问量： 开通时间：.. 最后更新时间：.. 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/yubin12/zh_CN/zdylm/929519/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/yubin12/zh_CN/zdylm/929520/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/yubin12/zh_CN/zdylm/929521/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tab94b8a0404f69ea"
+      ]
+    }
+  ]
+}

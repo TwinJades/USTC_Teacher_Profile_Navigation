@@ -1,0 +1,37 @@
+{
+  "id": "tb924c52ecfa37c3a",
+  "name": "沈飊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "沈飊"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:21074"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shen%E9%A3%8A/zh_CN/index.htm"
+        }
+      ],
+      "id": "s50996382875e0775",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "54a83dcf9d7a1b73db433f3e0236ae2a72f77a0aa50450d3fcb3e72a95f7ce91",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shen%E9%A3%8A/zh_CN",
+        "faculty:21074"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "t481732b696f00fac",
+  "name": "缪鹏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "缪鹏",
+          "Peng Miao"
+        ],
+        "units": [
+          "南京分院"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:20984"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "sea6436a2a53e42ee",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b12c990cc8e1706ad6d7e0f8ef0ec3b10bf0b5ec3bbcab7daf72976f5f9804c0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/miaopeng/zh_CN",
+        "faculty:20984"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "缪鹏",
+          "Peng Miao"
+        ],
+        "units": [
+          "南京分院"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:20984"
+        ],
+        "disciplines": [
+          "化学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s49638fec3fcd4627",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "8f3112acade67dae0e44d744bbbe35be3f6600b9af51adc9cc1d5d0f48e27009",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/miaopeng/zh_CN",
+        "faculty:20984"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/index.htm",
+      "id": "s174eec6430d7ab53",
+      "fetched_at": "2026-12-29T16:29:00.356Z",
+      "content_hash": "2cffe844216308f3064c2a948db955e98fabd9165d6cb7fade8c3da050485492",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "缪鹏"
+        ],
+        "disciplines": [
+          "化学"
+        ],
+        "directions": [
+          "纳米生物技术",
+          "生物分析化学",
+          "核酸功能材料"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "education": [
+          "2004.9-2008.6 南京大学 | 生物化学与分子生物学 | 学士 | 本科",
+          "2008.9-2011.6 南京大学 | 生物化学与分子生物学 | 硕士 | 研究生(硕士)毕业",
+          "2013.9-2016.7 中国科学院大学 | 生物物理学 | 博士 | 研究生(博士)毕业"
+        ],
+        "experience": [
+          "2018.10-至今 中国科学技术大学 | 生物医学工程学院（苏州）",
+          "2011.7-至今 中国科学院苏州生物医学工程技术研究所 | 中国科学院生物医学检验技术重点实验室"
+        ],
+        "honors": [
+          "国家高层次青年人才",
+          "英国皇家化学会会士(Fellow of RSC)",
+          "曾获江苏省杰出青年基金",
+          "首届博士后创新人才支持计划等"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录"
+        ],
+        "groups": [
+          "中国科学院生物医学检验技术重点实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/zdylm/1044249/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/zdylm/1044250/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/miaopeng/zh_CN/zdylm/1044251/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t481732b696f00fac"
+      ]
+    }
+  ]
+}

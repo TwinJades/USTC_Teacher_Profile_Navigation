@@ -1,0 +1,92 @@
+{
+  "id": "t46412a2da50a69e0",
+  "name": "聂友奇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "聂友奇",
+          "You-Qi Nie"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:6200"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a215ba944142057",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "a621618860c8f1be7484381e51ee91769158b96e2fcf67927c8544832cc893c5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/youqinie/zh_CN",
+        "faculty:6200"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/index.htm",
+      "id": "s736db99d2eed0fc8",
+      "fetched_at": "2026-12-29T16:42:09.004Z",
+      "content_hash": "af02ab903de7ff2f846521f0d4924496b603fd6c4f7f9b689b85b7ae0b78ed0e",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "聂友奇",
+          "You-Qi Nie"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/zhym/167376/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/jxzy/167377/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/skxx/167378/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/jxcg/167379/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/hjxx/167380/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/youqinie/zh_CN/zsxx/167381/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t46412a2da50a69e0"
+      ]
+    }
+  ]
+}

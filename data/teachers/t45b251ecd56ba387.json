@@ -1,0 +1,129 @@
+{
+  "id": "t45b251ecd56ba387",
+  "name": "崔国梁",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "崔国梁"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:25756"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuiguoliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s3dd2afe3949b5c62",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "a2b9536992327461a7bc1b5c7e1c93e2220ff54cf7fee4e0a725ef3baf9c1cc6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuiguoliang/zh_CN",
+        "faculty:25756"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4923&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：生物学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "崔国梁"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:25756"
+        ],
+        "disciplines": [
+          "生物学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuiguoliang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s901c6bd432672e78",
+      "fetched_at": "2026-12-29T16:16:51.930Z",
+      "content_hash": "0b36dfa60d8bd61656473e2b0549829a3b11af8b8d426f0af38acf497d5e9077",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuiguoliang/zh_CN",
+        "faculty:25756"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuiguoliang/zh_CN/index.htm",
+      "id": "sca11ba6a8446b3d0",
+      "fetched_at": "2026-12-29T16:36:18.012Z",
+      "content_hash": "d4bfaae6b68e990bcd3286c02d63cb1561aac1ecdc60c2fa356de9cbff7b68c4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔国梁"
+        ],
+        "directions": [
+          "驱动T细胞亚群分化的代谢机制"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "education": [
+          "2005年9月~2010年7月， 中国科学院上海生科院营养所 ，生物化学与分子生物学 ，博士研究生毕业 ，博士",
+          "2001年9月~2005年7月， 山东大学 ，生物科学 ，本科 ，学士"
+        ],
+        "experience": [
+          "2024年3月~至今， 中国科学技术大学 ，生命科学与医学部 ，教授",
+          "2023年11月~2024年2月， 合肥综合性国家科学中心大健康研究院 ，研究员",
+          "2016年9月~2023年10月， 德国癌症研究中心 ，研究员",
+          "2012年7月~2016年8月， 美国耶鲁大学医学院 ，博士后",
+          "2010年8月~2012年6月， 葛兰素史克上海研发中心 ，实验员"
+        ],
+        "honors": [
+          "国家杰青,2024 曾获荣誉",
+          "欧盟研究委员会颁发的ERC Consolidator奖,2022-01-28",
+          "欧洲分子生物学会EMBO青年研究员计划,2021-01-28",
+          "美国纽约癌症研究所CRI颁发的Lloyd J. Old STAR奖,2021-01-28",
+          "德国免疫学会颁发的Georges-Köhler奖,2020-01-28",
+          "德国亥姆霍兹联合会颁发的Helmholtz青年研究员奖,2016-01-28",
+          "曾获德国亥姆霍兹联合会颁发的Helmholtz青年研究员奖（2016）",
+          "德国免疫学会颁发的Georges-Köhler奖（2020）",
+          "美国纽约癌症研究所CRI颁发的Lloyd J. Old STAR奖（2021）",
+          "欧盟研究委员会颁发的ERC Consolidator奖（2022）",
+          "入选欧洲分子生物学会EMBO青年研究员计划（EMBO YIP"
+        ],
+        "groups": [
+          "免疫应答与免疫治疗全国重点实验室",
+          "建立实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t45b251ecd56ba387"
+      ]
+    }
+  ]
+}

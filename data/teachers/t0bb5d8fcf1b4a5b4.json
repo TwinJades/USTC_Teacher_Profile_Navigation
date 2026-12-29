@@ -1,0 +1,75 @@
+{
+  "id": "t0bb5d8fcf1b4a5b4",
+  "name": "陈文革",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "facts": {
+        "names": [
+          "陈文革"
+        ],
+        "units": [
+          "中科院合肥物质研究院"
+        ],
+        "ids": [
+          "faculty:20948"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenwenge/zh_CN/index.htm"
+        }
+      ],
+      "id": "seb4ce6df81973a5a",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "908122786b059a2661f57c14e9f8e7c1fc8b349c10428f85fc4c089c63ba5d80",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenwenge/zh_CN",
+        "faculty:20948"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenwenge/zh_CN/index.htm",
+      "id": "seccb19309d3e4a2b",
+      "fetched_at": "2026-12-29T16:29:03.180Z",
+      "content_hash": "61823494afb6cae6f7ac328c993d8e050c1f91c704c0d44f26c662c8acc6ee1b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈文革"
+        ],
+        "recruitment": [
+          "登录 陈文革"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenwenge/zh_CN/zdylm/807228/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenwenge/zh_CN/zdylm/807229/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenwenge/zh_CN/zdylm/807230/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0bb5d8fcf1b4a5b4"
+      ]
+    }
+  ]
+}

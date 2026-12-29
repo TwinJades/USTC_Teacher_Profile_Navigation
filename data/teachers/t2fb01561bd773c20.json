@@ -1,0 +1,40 @@
+{
+  "id": "t2fb01561bd773c20",
+  "name": "肖冬",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "肖冬"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "计算几何"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "xiaodong@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼607"
+        ]
+      },
+      "id": "s767064fc45f8edab",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "ec1be006e7ef25ed178c973b8764c528c1cf241053909461525065934fdc1077",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:肖冬:xiaodong@ustc.edu.cn",
+        "email:xiaodong@ustc.edu.cn"
+      ]
+    }
+  ]
+}

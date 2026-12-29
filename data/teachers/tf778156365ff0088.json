@@ -1,0 +1,90 @@
+{
+  "id": "tf778156365ff0088",
+  "name": "钱云阳",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "钱云阳"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:22588"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0ac8fb314eac8175",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "910fe6059ac181c3ab0e5127cdbe12dd5a10f1fd8b5de342bb016dbb6ac8475b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qianyunyang/zh_CN",
+        "faculty:22588"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/index.htm",
+      "id": "s7a35a7dbcd19b57d",
+      "fetched_at": "2026-12-29T16:40:57.158Z",
+      "content_hash": "1d8eb73509f1da68898c048b1d77409c1f7838b37f1a9894c5acb0ea6d5bb65a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "钱云阳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/zhym/684301/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/jxzy/684302/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/skxx/684303/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/jxcg/684304/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/hjxx/684305/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qianyunyang/zh_CN/zsxx/684306/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf778156365ff0088"
+      ]
+    }
+  ]
+}

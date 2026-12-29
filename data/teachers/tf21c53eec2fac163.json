@@ -1,0 +1,99 @@
+{
+  "id": "tf21c53eec2fac163",
+  "name": "王雪娟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "王雪娟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任教授"
+        ],
+        "ids": [
+          "faculty:2576"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s05eec8885541dbca",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "fcda9f8fa56573cd8852218753084d743615fd9bfc2faf09cdb6fb53c696b5a3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangxuejuan/zh_CN",
+        "faculty:2576"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/index.htm",
+      "id": "s2b01c382d2b8f32e",
+      "fetched_at": "2026-12-29T16:39:56.790Z",
+      "content_hash": "a2c037c14fe13d8aab082c64ac5cf99e87515387882c7855d022c343d6f691e8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王雪娟"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "directions": [
+          "利用冷冻电镜解析DNA双链断裂(DSB)早期信号传导和减数分裂联会复合体动态组装的分子机制"
+        ],
+        "honors": [
+          "承担科研项目"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/zhym/51408/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/jxzy/51409/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/skxx/51410/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/jxcg/51411/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/hjxx/51412/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangxuejuan/zh_CN/zsxx/51413/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tf21c53eec2fac163"
+      ]
+    }
+  ]
+}

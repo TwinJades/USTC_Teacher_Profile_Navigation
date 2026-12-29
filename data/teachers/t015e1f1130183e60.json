@@ -1,0 +1,129 @@
+{
+  "id": "t015e1f1130183e60",
+  "name": "邵鹏飞",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "邵鹏飞"
+        ],
+        "units": [
+          "精密机械与精密仪器系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6935"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/index.htm"
+        }
+      ],
+      "id": "scd77482106dd9f6e",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "8fcc6c68604d0c6bc843ba4a8e3233c29a1f24a7cd5bd5ccc3a6af7929151956",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shaopengfei/zh_CN",
+        "faculty:6935"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "邵鹏飞"
+        ],
+        "units": [
+          "工程科学学院",
+          "精密机械与精密仪器系"
+        ],
+        "directions": [
+          "生物医学器械设计",
+          "光机电一体化设计",
+          "CAD/CAE技术应用"
+        ],
+        "titles": [
+          "副教授",
+          "硕士生导师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "邵鹏飞 个人页面",
+          "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414145/page.htm"
+        }
+      ],
+      "id": "s3f3af72495eb6be3",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "c88f01f3d587e1f60a1795a22a9ddde3b38ad6efa959c19ecb98babbb62397f1",
+      "collector": "colleges",
+      "anchors": [
+        "pmpi.ustc.edu.cn/2020/0307/c19781a414145/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/index.htm",
+      "id": "s1e86f3587d82123a",
+      "fetched_at": "2026-12-29T16:37:58.966Z",
+      "content_hash": "06de4694507cdeb4c7d2eed18486135d0f422bc954fe15a64860e7c585d402a1",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "邵鹏飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/zhym/190896/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/jxzy/190897/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/skxx/190898/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/jxcg/190899/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/hjxx/190900/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/zsxx/190901/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t015e1f1130183e60"
+      ]
+    }
+  ]
+}

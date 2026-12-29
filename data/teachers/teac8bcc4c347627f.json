@@ -1,0 +1,216 @@
+{
+  "id": "teac8bcc4c347627f",
+  "name": "宋百林",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "宋百林"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:7231"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s79c9ec64c5181d61",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "48e70549541b102bdcda08100691a77159f66231f6449e7e095fd766ec230d4e",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/songbailin/zh_CN",
+        "faculty:7231"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "宋百林"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:2749"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（宋百林）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=2749"
+        }
+      ],
+      "id": "s4206709ac5e19d3f",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "7abcc9a8405df97482ac29e398425d3c177084ef3263b620caf7d3b63b1a97c8",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2749"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "宋百林"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、顶点算子代数",
+          "2、手性微分算子"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:2749"
+        ]
+      },
+      "id": "sae1e5e43d4e3597d",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "405597d7b05b5a220dadd98f2e5790d735ea074aacc3805a24d3d73714e7bd5d",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:2749"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "宋百林"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "bailinso@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63607297"
+        ],
+        "offices": [
+          "1225"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "宋百林 教师主页",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/index.htm"
+        }
+      ],
+      "id": "se97eeaf57a539a42",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "716022be046e772f20432336dded9e0ee19496b23e13704eed522cd36e2ca7d3",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/songbailin/zh_CN",
+        "email:bailinso@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/index.htm",
+      "id": "s1813bc25e9e2ca55",
+      "fetched_at": "2026-12-29T16:35:55.456Z",
+      "content_hash": "201e6f1a70029b185eada871208a1414c107dd15b62e97ffd0e7ba85a3a92e97",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋百林"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "数学物理"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/zhym/200368/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/jxzy/200369/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/skxx/200370/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/jxcg/200371/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/hjxx/200372/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/songbailin/zh_CN/zsxx/200373/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teac8bcc4c347627f"
+      ]
+    }
+  ]
+}

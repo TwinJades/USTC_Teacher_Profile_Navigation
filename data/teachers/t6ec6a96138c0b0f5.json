@@ -1,0 +1,91 @@
+{
+  "id": "t6ec6a96138c0b0f5",
+  "name": "许立新",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "facts": {
+        "names": [
+          "许立新"
+        ],
+        "units": [
+          "工商管理系",
+          "科技商学院、管理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:4529"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/index.htm"
+        }
+      ],
+      "id": "sd38c9b0c49e75b4b",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7e8ba3570f74220e4e12f90da756178890798b632be94e8eed077bed3fe37dd3",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xulixin/zh_CN",
+        "faculty:4529"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/index.htm",
+      "id": "s6adb727bf10d61cb",
+      "fetched_at": "2026-12-29T16:38:47.867Z",
+      "content_hash": "41d0a6ab6a3ac1b9a97e41e52ba357c8efb9569062dc73ea419531b1b6868942",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许立新"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/zhym/113904/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/jxzy/113905/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/skxx/113906/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/jxcg/113907/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/hjxx/113908/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/xulixin/zh_CN/zsxx/113909/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t6ec6a96138c0b0f5"
+      ]
+    }
+  ]
+}

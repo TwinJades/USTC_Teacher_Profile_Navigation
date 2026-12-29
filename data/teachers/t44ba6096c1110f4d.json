@@ -1,0 +1,104 @@
+{
+  "id": "t44ba6096c1110f4d",
+  "name": "许杨",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "许杨"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:6317"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/index.htm"
+        }
+      ],
+      "id": "s4833f41115446277",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7797350daa50da16bfa34aced80ccbad67c2a929e273590c2a61b0842a6e6ee8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuyang12/zh_CN",
+        "faculty:6317"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许杨"
+        ],
+        "units": [
+          "计算机科学与技术学院",
+          "信息与智能学部"
+        ],
+        "directions": [
+          "物联网",
+          "边缘智能网络",
+          "人工智能",
+          "联邦大模型"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xuyangcs@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许杨 个人页面",
+          "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460143/page.htm"
+        }
+      ],
+      "id": "sb1bc9390761f7a5c",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "6887dfc11d8de08e63b931a74174667529749e642c7eaf37b99ff203ec3ea38a",
+      "collector": "colleges",
+      "anchors": [
+        "cs.ustc.edu.cn/2020/0905/c23239a460143/page.htm",
+        "email:xuyangcs@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/index.htm",
+      "id": "sfbfb5cd7dc560580",
+      "fetched_at": "2026-12-29T16:38:21.522Z",
+      "content_hash": "b215839e325f85d44c6a5238c33ede5054952b56d3aecc64cd0016cfc4623fb3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许杨"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t44ba6096c1110f4d"
+      ]
+    }
+  ]
+}

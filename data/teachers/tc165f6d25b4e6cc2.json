@@ -1,0 +1,90 @@
+{
+  "id": "tc165f6d25b4e6cc2",
+  "name": "管建宇",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "管建宇"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "ids": [
+          "faculty:2816"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc91ca2b57c6370fd",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "d98cd5d108b1ece15adebeda3d418ec31881aec3a64acb6aa9e0511642fa250a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guanjianyu/zh_CN",
+        "faculty:2816"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/index.htm",
+      "id": "s551011c334414369",
+      "fetched_at": "2026-12-29T16:39:51.826Z",
+      "content_hash": "381a64825ea97f6988f2a5552ea7a5e2a70615354f5c8feb0d3d5f71d3f4e156",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "管建宇"
+        ],
+        "units": [
+          "合肥微尺度物质科学国家研究中心"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/zhym/59088/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/jxzy/59089/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/skxx/59090/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/jxcg/59091/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/hjxx/59092/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/guanjianyu/zh_CN/zsxx/59093/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tc165f6d25b4e6cc2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "te12212335f06b89c",
+  "name": "段强领",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=5&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 5 页）",
+      "facts": {
+        "names": [
+          "段强领"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8176"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/index.htm"
+        }
+      ],
+      "id": "se53146c5fbc34cd8",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "db0e1e2894e9a305a09ba9abdfeecb0e643af5aca11abc2edfda4547f70e6037",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanqiangling/zh_CN",
+        "faculty:8176"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5133&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：安全科学与工程教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "段强领"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8176"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb68f4485204fb4c4",
+      "fetched_at": "2026-12-29T16:16:51.922Z",
+      "content_hash": "c84e4419e5543a784fec888a692cb151156e7d4502508ee8098e87f1d1c22f81",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/duanqiangling/zh_CN",
+        "faculty:8176"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/index.htm",
+      "id": "sd18572520bd19580",
+      "fetched_at": "2026-12-29T16:29:00.987Z",
+      "content_hash": "b5254d9b1eebc0b99a43d0ed1bf817c7a1ff5ee897460ff04cec5fd8d6d0f753",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "段强领"
+        ],
+        "disciplines": [
+          "安全科学与工程"
+        ],
+        "directions": [
+          "高比能锂电池热安全理论与消防技术",
+          "锂电池安全与人工智能融合技术",
+          "氢气泄漏火灾爆炸动力学与防控技术"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中科大西校区特种实验楼609B"
+        ],
+        "education": [
+          "中国科学技术大学安全科学与工程博士(2016)",
+          "中国科学技术大学博士后 (2016-2018)"
+        ],
+        "experience": [
+          "中国科学技术大学特任副研究员 (2018-2020)",
+          "中国科学技术大学副教授 (2020至今)"
+        ],
+        "recruitment": [
+          "其他栏目 语种 English 登录 段强领 副教授 硕士生导师 电子邮箱： 学历：研究生 办公地点：中科大西校区特种实验楼609B 联系方式：0551-63606191 学位：博士 学科：安全科学与工程 访问量： 开通时间：.. 最后更新时间：.. 同专业硕导"
+        ]
+      },
+      "links": [
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/zdylm/1016442/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/zdylm/1016441/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/duanqiangling/zh_CN/zdylm/1016443/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te12212335f06b89c"
+      ]
+    }
+  ]
+}

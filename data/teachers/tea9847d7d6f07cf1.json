@@ -1,0 +1,103 @@
+{
+  "id": "tea9847d7d6f07cf1",
+  "name": "张智",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "facts": {
+        "names": [
+          "张智"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:5698"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/index.htm"
+        }
+      ],
+      "id": "se908c0895965c4bf",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "035905643f922661bb651a23ba86ac7c4ef690cac190d6b6f6018c17aef3b1c1",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhangzhi/zh_CN",
+        "faculty:5698"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/index.htm",
+      "id": "s80e6d7e74ac47385",
+      "fetched_at": "2026-12-29T16:38:03.623Z",
+      "content_hash": "9b7a9e6d6a9ec7aa8dd0e94a677b7ec9fb6d6124f76a563bb859a0856f11f2a2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张智"
+        ],
+        "directions": [
+          "疼痛与情绪疾病（抑郁和焦虑等）相互作用的神经机制",
+          "中枢神经系统和外周器官相互作用的神经机制",
+          "调控疼痛和情绪神经环路的物理刺激方式（声、光、电和磁刺激）"
+        ],
+        "honors": [
+          "招生招聘"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/zhym/151312/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/jxzy/151313/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/skxx/151314/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/jxcg/151315/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/hjxx/151316/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生招聘",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/zdylm/277292/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhangzhi/zh_CN/zsxx/151317/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "tea9847d7d6f07cf1"
+      ]
+    }
+  ]
+}

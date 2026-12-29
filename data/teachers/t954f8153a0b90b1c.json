@@ -1,0 +1,73 @@
+{
+  "id": "t954f8153a0b90b1c",
+  "name": "龚钰轩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "龚钰轩"
+        ],
+        "units": [
+          "人文与社会科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:2729"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/gongyuxuan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s619a3b5701c3b261",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "2f7e28d75e56a57a47d766ca421f169340b78d3a7cae9710aa1264069af2990b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/gongyuxuan/zh_CN",
+        "faculty:2729"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/gongyuxuan/zh_CN/index.htm",
+      "id": "sff30741f63aa782e",
+      "fetched_at": "2026-12-29T16:41:16.126Z",
+      "content_hash": "d0971435d3b8ad08e7dceca2be72fdd11538c25c2aa22166c3c9ac882a53b076",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "龚钰轩"
+        ],
+        "directions": [
+          "纺织技术史、纸质文物保护、纺织品文物保护、考古残留物等",
+          "独立出版著作一本",
+          "在国内外学术期刊发表20余篇学术论文"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "experience": [
+          "2016.07－2018.10，中国科学技术大学科技史与科技考古系，博士后研究员"
+        ],
+        "recruitment": [
+          "2016.07－2018.10，中国科学技术大学科技史与科技考古系，博士后研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t954f8153a0b90b1c"
+      ]
+    }
+  ]
+}

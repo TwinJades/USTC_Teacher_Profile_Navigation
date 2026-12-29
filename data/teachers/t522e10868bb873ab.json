@@ -1,0 +1,76 @@
+{
+  "id": "t522e10868bb873ab",
+  "name": "丁昕",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "facts": {
+        "names": [
+          "丁昕"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "ids": [
+          "faculty:2884"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dingxin/zh_CN/index.htm"
+        }
+      ],
+      "id": "se0358b640e3cbe0a",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "2a725a82efc948a76970f33c2647f997b797fc1f74915aea1ee6d442b51ff0ff",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/dingxin/zh_CN",
+        "faculty:2884"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/dingxin/zh_CN/index.htm",
+      "id": "s44a9ccaa11133fc4",
+      "fetched_at": "2026-12-29T16:29:00.500Z",
+      "content_hash": "f946f6b0ec6e8682e74a0a7bc5a2addb02c14e792390a16c427ac1d8472caa26",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "丁昕"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "education": [
+          "2025年硕士毕业生文秋玉贵州安顺市选调生",
+          "2026年硕士毕业生严瑾仪怀柔实验室新疆研究院",
+          "2026年硕士毕业生吴昊拜罗伊特大学Bayerisches Geoinstitut博士在读"
+        ],
+        "experience": [
+          "现任中国科学技术大学副研究员。"
+        ],
+        "groups": [
+          "先后在美国伯克利地质定年中心和劳伦斯伯克利国家实验室",
+          "2026年硕士毕业生严瑾仪怀柔实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t522e10868bb873ab"
+      ]
+    }
+  ]
+}

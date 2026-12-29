@@ -1,0 +1,93 @@
+{
+  "id": "t285cb669299fe34b",
+  "name": "潘月磊",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "潘月磊"
+        ],
+        "units": [
+          "火灾科学国家重点实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:5096"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/index.htm"
+        }
+      ],
+      "id": "saa5b638f806605d3",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "d8576093dba73222ad49f312b8074ac57aa43e9b55614891bfcb690cc17e00dd",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/panyuelei/zh_CN",
+        "faculty:5096"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/index.htm",
+      "id": "s05ff9a8f74987959",
+      "fetched_at": "2026-12-29T16:29:02.587Z",
+      "content_hash": "ff1eb0a27032fe3f3e81bcc1569bf9483c5432d00e295c007aacffdf3eb1cbd0",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "潘月磊"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/zhym/132048/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/jxzy/132049/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/skxx/132050/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/jxcg/132051/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/hjxx/132052/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/panyuelei/zh_CN/zsxx/132053/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t285cb669299fe34b"
+      ]
+    }
+  ]
+}

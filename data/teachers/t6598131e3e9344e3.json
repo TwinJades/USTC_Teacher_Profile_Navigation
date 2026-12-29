@@ -1,0 +1,40 @@
+{
+  "id": "t6598131e3e9344e3",
+  "name": "陈万方",
+  "sources": [
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈万方"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "图论组合"
+        ],
+        "titles": [
+          "博士后"
+        ],
+        "emails": [
+          "chenwanfang@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼509"
+        ]
+      },
+      "id": "scc80b313eb701045",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "39161732a31d168761cd2d4f076f5ad87d4bd4f59ee431c3df30266aee32f943",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:陈万方:chenwanfang@ustc.edu.cn",
+        "email:chenwanfang@ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "t05665f49457bb901",
+  "name": "苏艳华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "facts": {
+        "names": [
+          "苏艳华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:8456"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/suyanhua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s71f6811a92161b9e",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "5b4598a4a4946f6ccda33b92a549d4576bdd1ab4c6c51e282fe3543af42fa0f5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/suyanhua/zh_CN",
+        "faculty:8456"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/suyanhua/zh_CN/index.htm",
+      "id": "s2f7a10e184200d51",
+      "fetched_at": "2026-12-29T16:35:20.707Z",
+      "content_hash": "9badaf1320b19c043eaf405069a9a71b079479e830df65d868ad638d34268375",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "苏艳华"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t05665f49457bb901"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "t39dc0dbc11324899",
+  "name": "李书敏",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "李书敏",
+          "Shumin Li"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:5439"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lishumin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s00208d3fd8ec7ecd",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "9eb3dd0810ca5b0df70baac88f3b920da0b5a32a9659b94292b0a069cc470582",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lishumin/zh_CN",
+        "faculty:5439"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "李书敏"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "应用数学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "shuminli@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63602611"
+        ],
+        "offices": [
+          "1429"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "李书敏 教师主页",
+          "url": "https://faculty.ustc.edu.cn/lishumin/zh_CN/index.htm"
+        }
+      ],
+      "id": "s64819ce041ff5d36",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "4d2b19cd2200d135a091b6e40670f74f1966e1bee2323371756e3ce0500203a0",
+      "collector": "colleges",
+      "anchors": [
+        "faculty.ustc.edu.cn/lishumin/zh_CN",
+        "email:shuminli@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lishumin/zh_CN/index.htm",
+      "id": "sac06c33d649c0097",
+      "fetched_at": "2026-12-29T16:35:50.175Z",
+      "content_hash": "c1a71df03382d1b31eda0e47c2083cb40d6c583a82cc370e3738052e41a25a17",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李书敏",
+          "Shumin Li"
+        ],
+        "directions": [],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "honors": [
+          "The JSPS Postdoctoral Fellowship for Foreign Researcher （PD）"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t39dc0dbc11324899"
+      ]
+    }
+  ]
+}

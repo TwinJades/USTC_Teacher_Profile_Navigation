@@ -1,0 +1,62 @@
+{
+  "id": "t6e319e3389719133",
+  "name": "温泉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "温泉"
+        ],
+        "units": [
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4836"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wenquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s77311495abc2f191",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "7dd0be792fa79dc6919b9bd9f009568a6a8fe76a20240e7c06901a8f94ad6b4c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wenquan/zh_CN",
+        "faculty:4836"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wenquan/zh_CN/index.htm",
+      "id": "s81204bef9298da13",
+      "fetched_at": "2026-12-29T16:29:02.603Z",
+      "content_hash": "2445c026ecdd1465468421953bffb120f979c950fa5612bd295aea36b4145812",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "温泉"
+        ],
+        "directions": [],
+        "titles": [
+          "教授"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6e319e3389719133"
+      ]
+    }
+  ]
+}

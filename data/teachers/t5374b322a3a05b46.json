@@ -1,0 +1,88 @@
+{
+  "id": "t5374b322a3a05b46",
+  "name": "崔金明",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "facts": {
+        "names": [
+          "崔金明"
+        ],
+        "units": [
+          "光学与光学工程系",
+          "物理学院"
+        ],
+        "ids": [
+          "faculty:3906"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0993bc93b91d31d3",
+      "fetched_at": "2026-12-29T16:16:51.890Z",
+      "content_hash": "bb4e70ef9f954b687098562a89427c68c1161ba2aa4aaf438c9430eef7d04551",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/cuijinming1/zh_CN",
+        "faculty:3906"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/index.htm",
+      "id": "seac9ceb7de566244",
+      "fetched_at": "2026-12-29T16:42:14.066Z",
+      "content_hash": "7bca6e12b4db85d7182d0f0790032dffb4feaa5ae29af3cbf33a9fbae2bd0dfb",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "崔金明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/zhym/93968/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/jxzy/93969/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/skxx/93970/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/jxcg/93971/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/hjxx/93972/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/cuijinming1/zh_CN/zsxx/93973/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5374b322a3a05b46"
+      ]
+    }
+  ]
+}

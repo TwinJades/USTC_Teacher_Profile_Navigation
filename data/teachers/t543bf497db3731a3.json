@@ -1,0 +1,139 @@
+{
+  "id": "t543bf497db3731a3",
+  "name": "孙海定",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=10&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 10 页）",
+      "facts": {
+        "names": [
+          "孙海定"
+        ],
+        "units": [
+          "创新创业学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4191"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunhaiding/zh_CN/index.htm"
+        }
+      ],
+      "id": "s75b3076695f936a6",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "81ea70e235c2afda529464d60c45b0949c088fc7a5327fcbee5efde442e6b23b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunhaiding/zh_CN",
+        "faculty:4191"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4991&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：电子科学与技术教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "孙海定"
+        ],
+        "units": [
+          "创新创业学院",
+          "微电子学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:4191"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunhaiding/zh_CN/index.htm"
+        }
+      ],
+      "id": "se2f7ef80fdb66310",
+      "fetched_at": "2026-12-29T16:16:51.919Z",
+      "content_hash": "e14cf23e4e8bda8fafe3a245be0fb9b4220b6e296c1db1b991a67ef3568e2587",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/sunhaiding/zh_CN",
+        "faculty:4191"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/sunhaiding/zh_CN/index.htm",
+      "id": "s9c9a5887bf48e0b8",
+      "fetched_at": "2026-12-29T16:29:02.212Z",
+      "content_hash": "de36721353b357833af29d63733fc0892b77bdc76a8e3c88bf8b365c1db2a79d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "孙海定"
+        ],
+        "units": [
+          "微电子学院"
+        ],
+        "disciplines": [
+          "电子科学与技术"
+        ],
+        "directions": [
+          "宽禁带半导体材料与器件，包括光电集成器件，电子器件，新型光电化学器件等"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "haiding@ustc.edu.cn"
+        ],
+        "education": [
+          "美国波士顿大学 > 电子 > 博士学位 > 博士研究生毕业"
+        ],
+        "experience": [
+          "中国科学技术大学 > 微电子学院 > 教授，博士生导师 > 2018-至今"
+        ],
+        "honors": [
+          "先后入选国家优青",
+          "中科院海外高层次人才计划",
+          "连续5年入选科睿唯安全球前2%顶尖科学家榜单（World's Top 2% Scientists",
+          "2021-2025）并入选爱思唯尔“中国高被引学者”榜单（2024-2025）",
+          "获奖：入选中科院优秀导师称号（连续3次）",
+          "iCAX Young Scientist Award等国际青年科学家奖项",
+          "培养的学生中2位博士生获IEEE旗下光电子领域博士生最高奖IEEE Photonics Society Graduate Student Scholarship奖学金",
+          "近三年培养的学生在全国创新创业竞赛方面获国家奖3项（2024挑战杯国家金奖1项",
+          "2024全国大学生创新创业国家银奖2两项）及十余项省部级一等奖等"
+        ],
+        "groups": [
+          "Laboratory实验室"
+        ],
+        "ids": [
+          "email:haiding@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t543bf497db3731a3",
+        "email:haiding@ustc.edu.cn"
+      ]
+    }
+  ]
+}

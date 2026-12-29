@@ -1,0 +1,173 @@
+{
+  "id": "td37aeca5fa627b4c",
+  "name": "秦丰华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "facts": {
+        "names": [
+          "秦丰华"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8796"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s89c63c19b5ea7eca",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "70a4f45fd54939816e9131776459ce4f88fbd7a6cfb7c99a8a23c03d818c3ef5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinfenghua/zh_CN",
+        "faculty:8796"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "秦丰华"
+        ],
+        "units": [
+          "近代力学系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:8796"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbfc1e6b7b6d28ce4",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "9248a84599ccd9bd12db4c36e8de6ee729df8b9336f38f1a1ed3bdbd6b233e8f",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/qinfenghua/zh_CN",
+        "faculty:8796"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/4588/list.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "秦丰华"
+        ],
+        "units": [
+          "工程科学学院",
+          "近代力学系"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "秦丰华 个人页面",
+          "url": "https://mech.ustc.edu.cn/2010/1126/c4588a42264/page.htm"
+        }
+      ],
+      "id": "s75c1d00e53424199",
+      "fetched_at": "2026-12-29T16:45:55.267Z",
+      "content_hash": "1a043267604296181dd92df89b5cf9829b00148bbd7567f855e43e628dbdceeb",
+      "collector": "colleges",
+      "anchors": [
+        "mech.ustc.edu.cn/2010/1126/c4588a42264/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/index.htm",
+      "id": "s30a2df1ec7b4dc08",
+      "fetched_at": "2026-12-29T16:43:26.349Z",
+      "content_hash": "34d3005045c461bdb30f9772921606d23b6b9c35b7788066f5d17b904698d2bd",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "秦丰华"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "力学五楼612"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/zhym/250448/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/jxzy/250449/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/skxx/250450/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/jxcg/250451/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/hjxx/250452/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/qinfenghua/zh_CN/zsxx/250453/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "td37aeca5fa627b4c"
+      ]
+    }
+  ]
+}

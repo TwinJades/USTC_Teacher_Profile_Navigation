@@ -1,0 +1,168 @@
+{
+  "id": "t70a4f79be3135e0f",
+  "name": "任少卿",
+  "sources": [
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "任少卿"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜人工智能与数据科学学院｜1405智能科学与技术｜140500 智能科学与技术"
+        ],
+        "ids": [
+          "dslx:6572799"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（任少卿）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572799"
+        }
+      ],
+      "id": "s8ae1f10bd459b0f0",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "90a23bc0e532936b3bb3738531f54282f9d3086c0adb5e62acf0a40afb397c3a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572799"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "任少卿"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "disciplines": [
+          "140500 智能科学与技术"
+        ],
+        "directions": [
+          "1、人工智能，计算机视觉",
+          "2、具身智能，人工智能+"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜229 人工智能与数据科学学院｜140500 智能科学与技术｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:6572799"
+        ]
+      },
+      "id": "s58128776dc444db5",
+      "fetched_at": "2026-12-29T16:10:56.967Z",
+      "content_hash": "bf619fd5df4f39672abe72d9b0d50f596a811b863eec0fab94b462fb061be40a",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:6572799"
+      ]
+    },
+    {
+      "url": "https://saids.ustc.edu.cn/zjs/list2.htm",
+      "kind": "college",
+      "title": "人工智能与数据科学学院 · 教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "任少卿"
+        ],
+        "units": [
+          "人工智能与数据科学学院",
+          "信息与智能学部"
+        ],
+        "titles": [
+          "教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "任少卿 个人页面",
+          "url": "https://saids.ustc.edu.cn/2025/1128/c36362a713653/page.htm"
+        }
+      ],
+      "id": "s7c86b512594690d5",
+      "fetched_at": "2026-12-29T16:45:55.039Z",
+      "content_hash": "615b04a847b00645fe40e07d3c2293b58e60b35bcc3448e4862526365f724855",
+      "collector": "colleges",
+      "anchors": [
+        "saids.ustc.edu.cn/2025/1128/c36362a713653/page.htm"
+      ]
+    },
+    {
+      "kind": "college",
+      "url": "https://saids.ustc.edu.cn/2025/1128/c36362a713653/page.htm",
+      "title": "任少卿 · 学院主页",
+      "id": "s4816e94859bf8dab",
+      "fetched_at": "2026-12-29T17:13:37.163Z",
+      "content_hash": "bd3682e269318d7649011bead3e5d33398682e9e97a9a53d9d22c516cb8c5212",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "任少卿"
+        ],
+        "units": [
+          "人工智能与数据科学学院"
+        ],
+        "directions": [
+          "人工智能",
+          "世界模型",
+          "具身智能",
+          "自动驾驶",
+          "计算机视觉",
+          "AIfor Science",
+          "深度学习等。"
+        ],
+        "titles": [
+          "讲席教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "sqren@ustc.edu.cn"
+        ],
+        "education": [
+          "2011年获得中国科学技术大学信息安全专业本科学位",
+          "2016年获得中国科学技术大学-微软亚洲研究院联合培养电子科学与技术专业博士学位"
+        ],
+        "experience": [
+          "2025年9月加入中国科学技术大学。"
+        ],
+        "honors": [
+          "2025 NeurIPS 时间检验奖",
+          "2025 Helmholtz Prize (ICCV 时间检验奖)"
+        ],
+        "ids": [
+          "email:sqren@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t70a4f79be3135e0f",
+        "email:sqren@ustc.edu.cn"
+      ]
+    }
+  ]
+}

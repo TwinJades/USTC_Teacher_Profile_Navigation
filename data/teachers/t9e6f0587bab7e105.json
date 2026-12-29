@@ -1,0 +1,44 @@
+{
+  "id": "t9e6f0587bab7e105",
+  "name": "程福臻",
+  "sources": [
+    {
+      "url": "https://astro.ustc.edu.cn/11388/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "程福臻"
+        ],
+        "units": [
+          "物理学院",
+          "天文学系"
+        ],
+        "roles": [
+          "教授、研究员"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "程福臻 个人页面",
+          "url": "https://astro.ustc.edu.cn/2015/1224/c15008a259658/page.htm"
+        },
+        {
+          "kind": "college",
+          "title": "程福臻 个人页面",
+          "url": "https://astro.ustc.edu.cn/2015/1224/c14965a259658/page.htm"
+        }
+      ],
+      "id": "s138a7be4c6666260",
+      "fetched_at": "2026-12-29T16:45:53.069Z",
+      "content_hash": "606b17a5e6ddb3d32b420b9e65c1ce3fa1dffc4260712ffc62850363511009dd",
+      "collector": "colleges",
+      "anchors": [
+        "astro.ustc.edu.cn/2015/1224/c15008a259658/page.htm",
+        "astro.ustc.edu.cn/2015/1224/c14965a259658/page.htm"
+      ]
+    }
+  ]
+}

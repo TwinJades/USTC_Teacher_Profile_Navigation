@@ -1,0 +1,126 @@
+{
+  "id": "t783053fd7761c332",
+  "name": "朱晓娣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "朱晓娣",
+          "Xiaodi Zhu"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:2941"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9b75e2f401797d7e",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "2a5cda0219563ae0b00a6277f3bd1344fac26b67a49504527a537b615081abc8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhuxiaodi/zh_CN",
+        "faculty:2941"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/index.htm",
+      "id": "sc3207f5098e7ab10",
+      "fetched_at": "2026-12-29T16:28:59.975Z",
+      "content_hash": "cc2715e5f9da2db7437d74a558586f8cb57aec4ba9e65931531f972244031f1c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "朱晓娣",
+          "Xiaodi Zhu"
+        ],
+        "directions": [
+          "能源化学",
+          "红外谱学技术与应用",
+          "同步辐射技术及应用"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "National Synchrotron Radiation Laboratory"
+        ],
+        "education": [
+          "2016.11 -- 2018.4 瑞士洛桑联邦理工学院 化学科学与工程 研究生 国家公派联合培养博士",
+          "2012.9 -- 2018.6 中国科学技术大学 核科学与技术 研究生 博士学位"
+        ],
+        "experience": [
+          "2023.4 -- 至今 中国科学技术大学 国家同步辐射实验室 副教授",
+          "2021.1 -- 2023.3 中国科学技术大学 国家同步辐射实验室 特任副研究员",
+          "2019.1 -- 2020.12 中国科学技术大学 国家同步辐射实验室 博士后"
+        ],
+        "honors": [
+          "获中国科学技术大学“墨子杰出青年特资津贴”一等资助",
+          "入选中国科学技术协会第十届青年人才托举工程项目"
+        ],
+        "groups": [
+          "中国科学技术大学国家同步辐射实验室",
+          "国家同步辐射实验室"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/zhym/987486/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/jxzy/987494/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/skxx/987496/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/jxcg/987499/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/hjxx/987488/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhuxiaodi/zh_CN/zsxx/987489/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t783053fd7761c332"
+      ]
+    }
+  ]
+}

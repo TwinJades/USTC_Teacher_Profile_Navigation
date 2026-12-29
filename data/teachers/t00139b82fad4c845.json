@@ -1,0 +1,90 @@
+{
+  "id": "t00139b82fad4c845",
+  "name": "王伟华",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=11&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 11 页）",
+      "facts": {
+        "names": [
+          "王伟华"
+        ],
+        "units": [
+          "艺术教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "讲师"
+        ],
+        "ids": [
+          "faculty:7760"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangweihua/zh_CN/index.htm"
+        }
+      ],
+      "id": "s5cab6f57003cb3ac",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "3523c3e499291dee2e82310b3498f70d47b1a71a0c8d334efabf8fe390eea698",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangweihua/zh_CN",
+        "faculty:7760"
+      ]
+    },
+    {
+      "url": "https://arts.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "艺术教学中心 · 中国科学技术大学艺术教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王伟华"
+        ],
+        "units": [
+          "艺术教学中心"
+        ],
+        "titles": [
+          "讲师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "王伟华 个人页面",
+          "url": "https://arts.ustc.edu.cn/2022/0617/c31166a559866/page.htm"
+        }
+      ],
+      "id": "s43e479c8c8b4e5e7",
+      "fetched_at": "2026-12-29T16:45:58.010Z",
+      "content_hash": "db2f63b88cfa1d63f78630f1c9e0eee89cb961665581d9a7ee39aed8e1937839",
+      "collector": "colleges",
+      "anchors": [
+        "arts.ustc.edu.cn/2022/0617/c31166a559866/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangweihua/zh_CN/index.htm",
+      "id": "s54e067c974854acf",
+      "fetched_at": "2026-12-29T16:29:02.502Z",
+      "content_hash": "598ce59b8f9ac18c8df117f581dbc190dbd19857e9ebc64e50e143de82731330",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王伟华"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t00139b82fad4c845"
+      ]
+    }
+  ]
+}

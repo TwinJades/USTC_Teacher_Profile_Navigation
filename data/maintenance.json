@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-12-29T17:07:38.228Z",
+  "generation": 3,
+  "sizes": {
+    "colleges/物理学院": 460,
+    "colleges/数学科学学院": 172,
+    "colleges/化学与材料科学学院": 190,
+    "colleges/工程科学学院": 256,
+    "colleges/信息科学技术学院": 193,
+    "colleges/人工智能与数据科学学院": 30,
+    "colleges/网络空间安全学院": 69,
+    "colleges/计算机科学与技术学院": 110,
+    "colleges/地球和空间科学学院": 6,
+    "colleges/软件学院": 11,
+    "colleges/集成电路学院、国家示范性微电子学院": 49,
+    "colleges/生命科学学院": 77,
+    "colleges/临床医学院": 4,
+    "colleges/生物医学工程学院": 15,
+    "colleges/科技商学院、管理学院": 30,
+    "colleges/公共管理学院": 91,
+    "colleges/人文与社会科学学院": 99,
+    "colleges/生命科学与医学部": 158,
+    "colleges/马克思主义学院": 58,
+    "colleges/未来技术学院": 342,
+    "colleges/外语教学中心": 38,
+    "colleges/核科学技术学院": 19,
+    "colleges/艺术教学中心": 6,
+    "colleges/基础医学院": 63,
+    "colleges/体育教学中心": 23,
+    "colleges/环境科学与光电技术学院（科教融合学院）": 2,
+    "colleges/环境学院": 42,
+    "colleges": 2613,
+    "faculty/faculty.ustc.edu.cn": 3251,
+    "faculty": 3251,
+    "admissions/dslx.ustc.edu.cn": 2582,
+    "admissions/xspt.ustc.edu.cn": 2579,
+    "admissions": 5161
+  },
+  "profiles": 2504,
+  "records": 5483,
+  "checked": 15,
+  "issues": [
+    {
+      "source": "faculty",
+      "type": "identity",
+      "message": "需核实 闫锐 https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312"
+    },
+    {
+      "source": "admissions",
+      "type": "identity",
+      "message": "需核实 龚YAN https://xspt.ustc.edu.cn/zsml/bszsml/index/2027"
+    },
+    {
+      "source": "colleges",
+      "type": "identity",
+      "message": "需核实 杨坚 https://auto.ustc.edu.cn/25970/list.htm\n需核实 杨勋 https://eeis.ustc.edu.cn/2648/list6.htm\n需核实 韩文廷 https://cs.ustc.edu.cn/fjs_23239/list.htm"
+    },
+    {
+      "source": "colleges",
+      "type": "missing",
+      "message": "t473b8a91d347738b 张斗国 未出现在本次名录，保留旧记录\ntee265019736264ac 许泽华 未出现在本次名录，保留旧记录"
+    },
+    {
+      "source": "detail",
+      "type": "identity",
+      "message": "需核实 容昱 https://faculty.ustc.edu.cn/rongyu/zh_CN/index.htm\n需核实 苑震生 https://faculty.ustc.edu.cn/yuanzs/zh_CN/index.htm\n需核实 孔爽 https://faculty.ustc.edu.cn/kongshuang/zh_CN/index.htm\n需核实 谈海生 https://saids.ustc.edu.cn/2024/0530/c36362a642531/page.htm\n需核实 周文罡 https://saids.ustc.edu.cn/2026/0522/c36362a741459/page.htm\n需核实 任海骏 https://faculty.ustc.edu.cn/hjren/zh_CN/index.htm\n需核实 何俊峰 https://faculty.ustc.edu.cn/hejunfeng/zh_CN/index.htm\n需核实 苗庆庆 https://faculty.ustc.edu.cn/miaoqingqing/zh_CN/index.htm\n需核实 黄刘生 https://cs.ustc.edu.cn/2020/0828/c23235a460081/page.htm\n需核实 王雷 https://faculty.ustc.edu.cn/WangLei89/zh_CN/index.htm\n需核实 刘淇 https://saids.ustc.edu.cn/2018/0615/c36362a264316/page.htm\n需核实 蔡文奇 https://faculty.ustc.edu.cn/caiwenqi/zh_CN/index.htm\n需核实 金腾川 https://faculty.ustc.edu.cn/jintengchuan/zh_CN/index.htm\n需核实 张燕咏 https://saids.ustc.edu.cn/2021/0322/c36362a477183/page.htm\n需核实 安虹 https://cs.ustc.edu.cn/2020/0426/c23235a460072/page.htm"
+    },
+    {
+      "source": "biomass.ustc.edu.cn",
+      "type": "link",
+      "message": "不可达 http://biomass.ustc.edu.cn/bencandy.php?fid=21&aid=91"
+    }
+  ],
+  "recovered": []
+}

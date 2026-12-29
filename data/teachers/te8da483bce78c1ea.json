@@ -1,0 +1,83 @@
+{
+  "id": "te8da483bce78c1ea",
+  "name": "沈嘉伟",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "沈嘉伟"
+        ],
+        "units": [
+          "生命科学与医学部",
+          "合肥微尺度物质科学国家研究中心"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:24297"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shenjiawei/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdbe7fee68e1a719d",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "3807135b40f0eda61d10792cce47fe3464a256cb945daa873012bdde02464ef5",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shenjiawei/zh_CN",
+        "faculty:24297"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shenjiawei/zh_CN/index.htm",
+      "id": "s00829ada01ea31d8",
+      "fetched_at": "2026-12-29T16:40:53.355Z",
+      "content_hash": "c7d6d0cbaa0f8734924cb09d53308fc0c903a7bc7dfbb7cf4f9107372cdf6ff8",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "沈嘉伟"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录 版权所有 ©2020 中国科学技术大学 地址：安徽省合肥市金寨路 96 号，邮政编码：230026 手机版",
+          "沈嘉伟 (博士后研究员)"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/shenjiawei/zh_CN/zdylm/992180/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/shenjiawei/zh_CN/zdylm/992181/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/shenjiawei/zh_CN/zdylm/992182/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "te8da483bce78c1ea"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "t18aed8a531c1c4a0",
+  "name": "杰米",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "杰米"
+        ],
+        "units": [
+          "热科学和能源工程系",
+          "工程科学学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "ids": [
+          "faculty:27700"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiemi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sbe79044fc7393a64",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "5331b5d0ced4ba27e827a0dca54b5b49de17e79f9623a185f36989e2aa61886a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/jiemi/zh_CN",
+        "faculty:27700"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/jiemi/zh_CN/index.htm",
+      "id": "s4c76bcbd53474c95",
+      "fetched_at": "2026-12-29T16:29:01.348Z",
+      "content_hash": "cb79f092a6c6e0509ee16c9119087b23834f81a0f6081a84cdef02ced18b6cb6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杰米"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t18aed8a531c1c4a0"
+      ]
+    }
+  ]
+}

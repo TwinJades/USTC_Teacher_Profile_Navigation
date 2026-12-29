@@ -1,0 +1,60 @@
+{
+  "id": "t92b5de2ede26401f",
+  "name": "兰泉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "兰泉"
+        ],
+        "units": [
+          "化学实验教学中心",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "高级实验师"
+        ],
+        "ids": [
+          "faculty:1527"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lanquan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s83ade79a5fa7567c",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "d4cd41023495892a659531551508178aeceb13e850bf6af99330c338d9599816",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lanquan/zh_CN",
+        "faculty:1527"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lanquan/zh_CN/index.htm",
+      "id": "s6beba5437ce60962",
+      "fetched_at": "2026-12-29T16:40:16.484Z",
+      "content_hash": "10efd8ae0ef298284bcbea5d4a793921e5bf3903d77bb8e3d8b6922894406483",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "兰泉"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "t92b5de2ede26401f"
+      ]
+    }
+  ]
+}

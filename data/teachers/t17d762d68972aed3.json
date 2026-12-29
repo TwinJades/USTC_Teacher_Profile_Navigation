@@ -1,0 +1,119 @@
+{
+  "id": "t17d762d68972aed3",
+  "name": "田鹏浩",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "田鹏浩",
+          "Penghao Tian"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:28232"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianpenghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s6f87b8f5574f3258",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "6015b5231fa54bc33f7116981647998004cafbc08c8da72d411ed6724db8dfd0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianpenghao/zh_CN",
+        "faculty:28232"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4912&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：地球物理学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "田鹏浩",
+          "Penghao Tian"
+        ],
+        "units": [
+          "地球和空间科学学院"
+        ],
+        "titles": [
+          "博士后研究员"
+        ],
+        "ids": [
+          "faculty:28232"
+        ],
+        "disciplines": [
+          "地球物理学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tianpenghao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0cf11c237035e478",
+      "fetched_at": "2026-12-29T16:16:51.928Z",
+      "content_hash": "bc45f08ff9c58caa2a7f04ba622d6f9cdc663045c94065947591b6901fbb99ca",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/tianpenghao/zh_CN",
+        "faculty:28232"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/tianpenghao/zh_CN/index.htm",
+      "id": "s85d1f73bc572c663",
+      "fetched_at": "2026-12-29T16:29:02.917Z",
+      "content_hash": "da7935d006d2d3a43be326654ef55e84779b0c19aef5ccabc128565a5c1448c6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "田鹏浩",
+          "Penghao Tian"
+        ],
+        "directions": [
+          "临近空间环境数智建模",
+          "中高层大气与电离层"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "emails": [
+          "tph@ustc.edu.cn"
+        ],
+        "education": [
+          "2020.9 - 2025.6 中国科学技术大学 空间物理 博士",
+          "2016.9 - 2020.6 武汉大学 物理 学士 弘毅学堂"
+        ],
+        "experience": [
+          "2025.7 - 至今 中国科学技术大学 地球和空间科学学院 博士后研究员"
+        ],
+        "ids": [
+          "email:tph@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t17d762d68972aed3",
+        "email:tph@ustc.edu.cn"
+      ]
+    }
+  ]
+}

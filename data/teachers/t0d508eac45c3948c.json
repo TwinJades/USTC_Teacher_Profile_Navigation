@@ -1,0 +1,143 @@
+{
+  "id": "t0d508eac45c3948c",
+  "name": "赵婉",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "facts": {
+        "names": [
+          "赵婉"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26769"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s67a1d2c87e4bbd45",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "b7365c1bb5305624614d15026e53b6ec1b002a1c587f345726aa6ac21fbff04c",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaowan/zh_CN",
+        "faculty:26769"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5193&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：临床医学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "赵婉"
+        ],
+        "units": [
+          "中国科学技术大学附属",
+          "生命科学与医学部"
+        ],
+        "titles": [
+          "主任医师"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:26769"
+        ],
+        "disciplines": [
+          "临床医学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9ed1113f687dcc89",
+      "fetched_at": "2026-12-29T16:16:51.932Z",
+      "content_hash": "a0dbefbbf2c5036bcb9ff66c4129ecb05009721e406c0c20b9ee8f48f0be3cb2",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zhaowan/zh_CN",
+        "faculty:26769"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/index.htm",
+      "id": "s531f936472323021",
+      "fetched_at": "2026-12-29T16:29:01.365Z",
+      "content_hash": "50a17c43a2cc66fed15ce7dce83f224abb23e051d42a2c612d6729909eae85f3",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "赵婉"
+        ],
+        "disciplines": [
+          "临床医学"
+        ],
+        "roles": [
+          "博士生导师",
+          "硕士生导师"
+        ],
+        "emails": [
+          "zhaowanet@ustc.edu.cn"
+        ],
+        "offices": [
+          "中国科学技术大学附属第一医院南区"
+        ],
+        "recruitment": [
+          "登录 赵婉 主任医师 博士生导师 硕士生导师 电子邮箱： 职务：科主任助理、教学执行主任 学历：研究生(博士后) 办公地点：中国科学技术大学附属第一医院南区 联系方式：zhaowanet@ustc.edu.cn 学位：博士 毕业院校：首都医科大学 学科：临床医学",
+          "学历：研究生(博士后)"
+        ],
+        "ids": [
+          "email:zhaowanet@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/zdylm/1004632/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/zdylm/1004633/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/zhaowan/zh_CN/zdylm/1004634/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0d508eac45c3948c",
+        "email:zhaowanet@ustc.edu.cn"
+      ]
+    }
+  ]
+}

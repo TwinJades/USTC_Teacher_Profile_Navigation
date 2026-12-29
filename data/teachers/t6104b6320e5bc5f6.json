@@ -1,0 +1,58 @@
+{
+  "id": "t6104b6320e5bc5f6",
+  "name": "盛书荣",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "facts": {
+        "names": [
+          "盛书荣"
+        ],
+        "units": [
+          "工程科学学院"
+        ],
+        "ids": [
+          "faculty:25696"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shengshurong/zh_CN/index.htm"
+        }
+      ],
+      "id": "se0e1351a9595aa0d",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "ee4d71b43f9cfe8b857fe9c51f1ef38c5e6f83d77fc3d91213ca9cb01fad685a",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/shengshurong/zh_CN",
+        "faculty:25696"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/shengshurong/zh_CN/index.htm",
+      "id": "s8c0a28e48f30b012",
+      "fetched_at": "2026-12-29T16:29:02.985Z",
+      "content_hash": "19e5e0e63fd19a744529440fd3d62d90e80ec05ffd3951b584992eb87b543193",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "盛书荣"
+        ],
+        "units": [
+          "工程科学学院"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t6104b6320e5bc5f6"
+      ]
+    }
+  ]
+}

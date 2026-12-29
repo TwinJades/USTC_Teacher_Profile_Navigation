@@ -1,0 +1,123 @@
+{
+  "id": "t0b8ce45aa27e72f9",
+  "name": "罗习刚",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=21&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 21 页）",
+      "facts": {
+        "names": [
+          "罗习刚"
+        ],
+        "units": [
+          "物理系",
+          "物理学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:3457"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/index.htm"
+        }
+      ],
+      "id": "sb052e056fd63e7e9",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "6e79b8e93f324b5c312fc8859d3afd3bc197d8432412c29e292920051d9759ed",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/luoxigang/zh_CN",
+        "faculty:3457"
+      ]
+    },
+    {
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "kind": "college",
+      "title": "物理学院 · 副高级职称",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "罗习刚"
+        ],
+        "units": [
+          "物理学院",
+          "物理系"
+        ],
+        "roles": [
+          "副高级"
+        ],
+        "emails": [
+          "xgluo@ustc.edu.cn"
+        ],
+        "phones": [
+          "63606671"
+        ]
+      },
+      "id": "sf5298b198edce516",
+      "fetched_at": "2026-12-29T16:45:53.084Z",
+      "content_hash": "4d583704e858c250f137d91f4d1a76c92b60d44b76a19f27641d9dc4b2f2cc65",
+      "collector": "colleges",
+      "anchors": [
+        "college:物理学院:罗习刚:xgluo@ustc.edu.cn",
+        "email:xgluo@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/index.htm",
+      "id": "s80daf810ed041135",
+      "fetched_at": "2026-12-29T16:39:17.749Z",
+      "content_hash": "d7c2add9e88c7e5d9a87ce2db2342cf1700ffa8f14b3f23bb5c39e2b2ef2b303",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "罗习刚"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/zhym/79600/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/jxzy/79601/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/skxx/79602/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/jxcg/79603/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/hjxx/79604/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/luoxigang/zh_CN/zsxx/79605/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t0b8ce45aa27e72f9"
+      ]
+    }
+  ]
+}

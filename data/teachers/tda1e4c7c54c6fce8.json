@@ -1,0 +1,59 @@
+{
+  "id": "tda1e4c7c54c6fce8",
+  "name": "卢平",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "facts": {
+        "names": [
+          "卢平"
+        ],
+        "units": [
+          "国家同步辐射实验室"
+        ],
+        "titles": [
+          "工程师"
+        ],
+        "ids": [
+          "faculty:1332"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/lup/zh_CN/index.htm"
+        }
+      ],
+      "id": "sdbe5c06afbbf853c",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "c681acccc2c55c0dc05bc7856e75eaab4ee8e8eb9b08dc2d9b5edff675fd45e0",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/lup/zh_CN",
+        "faculty:1332"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/lup/zh_CN/index.htm",
+      "id": "s50c21ee0f108968e",
+      "fetched_at": "2026-12-29T16:29:01.840Z",
+      "content_hash": "df992980e75405e878e43f047c5b4b08735005e5c639f63415857d591bd2f9be",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "卢平"
+        ],
+        "directions": []
+      },
+      "collector": "detail",
+      "anchors": [
+        "tda1e4c7c54c6fce8"
+      ]
+    }
+  ]
+}

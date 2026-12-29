@@ -1,0 +1,83 @@
+{
+  "id": "tbacbd53144eeaf9a",
+  "name": "胡子琦",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "facts": {
+        "names": [
+          "胡子琦"
+        ],
+        "units": [
+          "材料科学与工程系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:22815"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huziqi/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc2ae091c69ebc05d",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "643ff2262bc26593820b76d2f8286057c7eedf6141bf1bc0fbb7e2db4131fe37",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/huziqi/zh_CN",
+        "faculty:22815"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/huziqi/zh_CN/index.htm",
+      "id": "sb73cbeddf08ea173",
+      "fetched_at": "2026-12-29T16:29:01.517Z",
+      "content_hash": "16ce42f59908fdd157d046af4604c1876e80c93fabffd55b708d1ae146a4e0ef",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡子琦"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "education": [
+          "2013年本科毕业于山东大学",
+          "2018年博士毕业于北京大学",
+          "2018-2023年在西班牙瓦伦西亚大学从事博士后研究"
+        ],
+        "experience": [
+          "2013年本科毕业于山东大学，2018年博士毕业于北京大学，2018-2023年在西班牙瓦伦西亚大学从事博士后研究，2023年加入中国科大材料系杨上峰教授团队，任特任副研究员，2026年晋升为长聘副教授。"
+        ],
+        "honors": [
+          "获得北京大学优秀科研奖、中国科大“墨子”特别津贴等荣誉或奖励",
+          "并入选安徽省海外引才计划青年项目"
+        ],
+        "groups": [
+          "中国科大材料系杨上峰教授团队"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tbacbd53144eeaf9a"
+      ]
+    }
+  ]
+}

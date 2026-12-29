@@ -1,0 +1,242 @@
+{
+  "id": "t59e56af1176b4b8a",
+  "name": "王兵",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "facts": {
+        "names": [
+          "王兵"
+        ],
+        "units": [
+          "数学系",
+          "数学科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:1741"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/index.htm"
+        }
+      ],
+      "id": "s721ffcdea7d89bf0",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "fb6db1517cfcd9936d920dc75b6cb07a74e2fbdc6152f46d7f66c736be2901b6",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangbing/zh_CN",
+        "faculty:1741"
+      ]
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "kind": "admissions",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "facts": {
+        "names": [
+          "王兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070101 基础数学"
+        ],
+        "roles": [
+          "招生导师（校内）"
+        ],
+        "recruitment": [
+          "2027年中国科学技术大学招生导师一览表｜指导教师（校内）｜数学科学学院｜0701数学｜070101 基础数学"
+        ],
+        "ids": [
+          "dslx:100405"
+        ]
+      },
+      "links": [
+        {
+          "kind": "admissions",
+          "title": "2027年招生导师一览表（王兵）",
+          "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=100405"
+        }
+      ],
+      "id": "se42bfa4872899939",
+      "fetched_at": "2026-12-29T16:10:56.908Z",
+      "content_hash": "35eb57d3066fcc7560687799c63d2ddbb3dda81e278dec9151606bd09dd994a5",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100405"
+      ]
+    },
+    {
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "kind": "admissions",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "facts": {
+        "names": [
+          "王兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "disciplines": [
+          "070100 数学"
+        ],
+        "directions": [
+          "1、微分几何",
+          "2、偏微分方程"
+        ],
+        "roles": [
+          "博士招生导师"
+        ],
+        "recruitment": [
+          "中国科学技术大学2027年招收攻读博士学位研究生导师名单（2027年度博士招生资格）｜001 数学科学学院｜070100 数学｜考核方式：申请考核,硕博连读"
+        ],
+        "ids": [
+          "dslx:100405"
+        ]
+      },
+      "id": "sd9c3d1c780463331",
+      "fetched_at": "2026-12-29T16:10:56.972Z",
+      "content_hash": "72ae03d438fee13a6757d26165a88da65fd37387c582f85b144997ce07f4f826",
+      "collector": "admissions",
+      "anchors": [
+        "dslx:100405"
+      ]
+    },
+    {
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "kind": "college",
+      "title": "数学科学学院 · 师资队伍",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "王兵"
+        ],
+        "units": [
+          "数学科学学院"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "topspin@ustc.edu.cn"
+        ],
+        "offices": [
+          "新楼502"
+        ]
+      },
+      "id": "s842673c7629e13b8",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "0eb973650ca7fcc7e6f92049ec8d8ce5e7d0553f912a1c3e0cbeddfa214554d3",
+      "collector": "colleges",
+      "anchors": [
+        "college:数学科学学院:王兵:topspin@ustc.edu.cn",
+        "email:topspin@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/index.htm",
+      "id": "s85d28aa7eba2f6bf",
+      "fetched_at": "2026-12-29T16:36:04.830Z",
+      "content_hash": "749d271da06d743d7a8f1bfafc7b8139144212a669169135f55b867caa16d44a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王兵"
+        ],
+        "directions": [
+          "微分几何"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "offices": [
+          "Room 509, Education Administration Building"
+        ],
+        "education": [
+          "2003-2008, 威斯康星大学麦迪逊分校数学系，博士生",
+          "1998-2003, 中国科学技术大学少年班 ，本科生"
+        ],
+        "experience": [
+          "2018年至今，中国科学技术大学数学科学学院，教授",
+          "2012-2018， 威斯康星大学麦迪逊分校数学系，助理教授，副教授",
+          "2011-2012, 石溪大学西蒙斯几何与物理中心，研究助理教授",
+          "2008-2011, 普林斯顿大学数学系，讲师"
+        ],
+        "recruitment": [
+          "【中国科学技术大学招聘信息】（几何与物理研究中心详见“合肥微尺度物质科学国家研究中心”）"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/zhym/24688/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/jxzy/24689/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/skxx/24690/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/jxcg/24691/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/hjxx/24692/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/zsxx/24693/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学经历",
+          "url": "https://faculty.ustc.edu.cn/wangbing/zh_CN/article/276331/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "Workshop on Geometry and Physics",
+          "url": "http://staff.ustc.edu.cn/~topspin/index-conference.html"
+        },
+        {
+          "kind": "personal",
+          "title": "GAP Seminar",
+          "url": "http://staff.ustc.edu.cn/~xinw09/"
+        },
+        {
+          "kind": "personal",
+          "title": "2021数学暑期学校",
+          "url": "http://staff.ustc.edu.cn/~topspin/index-summer%20school.html"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t59e56af1176b4b8a"
+      ]
+    }
+  ]
+}

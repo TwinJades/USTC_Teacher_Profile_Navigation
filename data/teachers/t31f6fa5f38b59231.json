@@ -1,0 +1,147 @@
+{
+  "id": "t31f6fa5f38b59231",
+  "name": "陈伟东",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "陈伟东",
+          "Weidong Chen"
+        ],
+        "units": [
+          "电子工程与信息科学系",
+          "信息科学技术学院"
+        ],
+        "titles": [
+          "特任副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "ids": [
+          "faculty:22273"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenweidong1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s782405eb13245b3c",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "fb95dd29fcfb16cfd10eea4362a22be5d96d78e3afd08d1f54671ff42190bd5d",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chenweidong1/zh_CN",
+        "faculty:22273"
+      ]
+    },
+    {
+      "url": "https://eeis.ustc.edu.cn/2615/list.htm",
+      "kind": "college",
+      "title": "信息科学技术学院 · 副教授",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈伟东"
+        ],
+        "units": [
+          "信息科学技术学院",
+          "电子工程与信息科学系"
+        ],
+        "directions": [
+          "多媒体",
+          "计算机视觉",
+          "深度学习"
+        ],
+        "titles": [
+          "副教授"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈伟东 个人页面",
+          "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690201/page.htm"
+        }
+      ],
+      "id": "s3475b8327dfb3654",
+      "fetched_at": "2026-12-29T16:45:56.245Z",
+      "content_hash": "872de08169daa49fc0d92b0e47d23adb0cca2177dfbe14edd77df036b5b64d24",
+      "collector": "colleges",
+      "anchors": [
+        "eeis.ustc.edu.cn/2025/0704/c2615a690201/page.htm"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chenweidong1/zh_CN/index.htm",
+      "id": "s51eb73e7d28378e9",
+      "fetched_at": "2026-12-29T16:28:59.833Z",
+      "content_hash": "9c6a4fe523cb8e4b6d04122e75770e2abc8b04db3f64b91ad6dfcdf286936982",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈伟东"
+        ],
+        "directions": [
+          "多模态数据分析",
+          "推理与生成"
+        ],
+        "titles": [
+          "特任副研究员",
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师"
+        ],
+        "offices": [
+          "中国科学技术大学高新校区信智楼A506-2办公室"
+        ],
+        "education": [
+          "2022年6月毕业于中国科学院大学计算机应用技术专业",
+          "获工学博士学位（导师：黄庆明教授）",
+          "从事博士后、副研究员工作（导师：张勇东教授）"
+        ],
+        "experience": [
+          "2022年7月进入中国科学技术大学信息科学技术学院，从事博士后、副研究员工作（导师：张勇东教授）。"
+        ],
+        "honors": [
+          "中国科学技术大学墨子杰出青年（一等）",
+          "3人次获得研究生国家奖学金"
+        ],
+        "recruitment": [
+          "其他栏目 English 登录",
+          "2022年7月进入中国科学技术大学信息科学技术学院，从事博士后、副研究员工作（导师：张勇东教授）。"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong1/zh_CN/zdylm/942589/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong1/zh_CN/zdylm/942590/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chenweidong1/zh_CN/zdylm/942591/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t31f6fa5f38b59231"
+      ]
+    }
+  ]
+}

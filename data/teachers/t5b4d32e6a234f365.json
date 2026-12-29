@@ -1,0 +1,59 @@
+{
+  "id": "t5b4d32e6a234f365",
+  "name": "郭畅",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "facts": {
+        "names": [
+          "郭畅",
+          "Guo Chang"
+        ],
+        "units": [
+          "先进技术研究院"
+        ],
+        "titles": [
+          "研究实习员"
+        ],
+        "ids": [
+          "faculty:28562"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/index.htm"
+        }
+      ],
+      "id": "s786b1aabb3a47c6c",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "a3d39b15848f52b5f7d904e4667269606333af004fef8b746fe83ccadacdb11b",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/guochang1/zh_CN",
+        "faculty:28562"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/index.htm",
+      "id": "s8b00ec59e17031f0",
+      "fetched_at": "2026-12-29T16:29:01.972Z",
+      "content_hash": "c83308814e90cbc6db2942ae426699f62462eea37e832c96ef0b865d7ea110a4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "郭畅"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t5b4d32e6a234f365"
+      ]
+    }
+  ]
+}

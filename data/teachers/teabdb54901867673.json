@@ -1,0 +1,135 @@
+{
+  "id": "teabdb54901867673",
+  "name": "陈澄",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "facts": {
+        "names": [
+          "陈澄"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "ids": [
+          "faculty:3079"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/index.htm"
+        }
+      ],
+      "id": "s9f294b36070e4c61",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "82f7c7ac567772396691346991683cf81536512427255b4a57a772b9e9613d72",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/chencheng/zh_CN",
+        "faculty:3079"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "陈澄"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "echocc@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "陈澄 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602612/page.htm"
+        }
+      ],
+      "id": "sfab337c0179b50ec",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "1f8618fdfdb729b442410aae305916a28ce6cd9e804f8136c667ccea855872b7",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602612/page.htm",
+        "email:echocc@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/index.htm",
+      "id": "sa80336f120c793ef",
+      "fetched_at": "2026-12-29T16:29:00.689Z",
+      "content_hash": "2e2efab9f6504da14ba40183ff0dcd3e3e5ffc05a305bce02af9bbc43173ad9a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "陈澄"
+        ],
+        "directions": [
+          "在法国文化与文学创作（见主要期刊论文）"
+        ],
+        "offices": [
+          "东区图书馆二楼外语教学中心 - 207办公室"
+        ],
+        "education": [
+          "2006.09~2010.06，大连海事大学英语专业本科，学士",
+          "2011.09~2014.01，法国蒙彼利埃三大英国文化与文学专业，硕士"
+        ],
+        "experience": [
+          "2014.06~2015.01，法国巴黎泛欧文化国际文化传媒公司《法国侨报》执行总编",
+          "2015.08-2018.06，任广州华夏学院专任教师",
+          "2018.06至今，任中国科学技术大学外语系教师"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/zhym/67504/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/jxzy/67505/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/skxx/67506/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/jxcg/67507/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/hjxx/67508/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/chencheng/zh_CN/zsxx/67509/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "teabdb54901867673"
+      ]
+    }
+  ]
+}

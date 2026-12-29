@@ -1,0 +1,123 @@
+{
+  "id": "t3993cd31aaf3d1f8",
+  "name": "汪滔",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "汪滔"
+        ],
+        "units": [
+          "外语教学中心",
+          "本科生院（含外语教学中心、体育教学中心、艺术教学中心）"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1047"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/index.htm"
+        }
+      ],
+      "id": "s1a24399d0f07969e",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "f48aab546818c1cc4913c7405e95abb19e1d3a5134abb64881fd42a8531452cb",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/wangtao/zh_CN",
+        "faculty:1047"
+      ]
+    },
+    {
+      "url": "https://le.ustc.edu.cn/qzjs/list.htm",
+      "kind": "college",
+      "title": "外语教学中心 · 中国科学技术大学外语教学中心",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "汪滔"
+        ],
+        "units": [
+          "外语教学中心"
+        ],
+        "emails": [
+          "wtao@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "汪滔 个人页面",
+          "url": "https://le.ustc.edu.cn/2023/0518/c33913a602579/page.htm"
+        }
+      ],
+      "id": "s72378ca980cea089",
+      "fetched_at": "2026-12-29T16:45:57.972Z",
+      "content_hash": "44ba52a17a461fd5bf1914255cf2909603037a03422f9f57ff13e3b11e2302ff",
+      "collector": "colleges",
+      "anchors": [
+        "le.ustc.edu.cn/2023/0518/c33913a602579/page.htm",
+        "email:wtao@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/index.htm",
+      "id": "s0b446fda59262d22",
+      "fetched_at": "2026-12-29T16:40:28.936Z",
+      "content_hash": "83db798d1f6a0a8736bad635b73c7a9706624d842587c9d0c8ecc7d7aae6b78c",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "汪滔"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/zhym/2480/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/jxzy/2481/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/skxx/2482/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/jxcg/2483/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/hjxx/2484/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/wangtao/zh_CN/zsxx/2485/list/index.htm"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t3993cd31aaf3d1f8"
+      ]
+    }
+  ]
+}

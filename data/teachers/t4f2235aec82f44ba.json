@@ -1,0 +1,143 @@
+{
+  "id": "t4f2235aec82f44ba",
+  "name": "刘扬中",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "facts": {
+        "names": [
+          "刘扬中"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "ids": [
+          "faculty:8734"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/index.htm"
+        }
+      ],
+      "id": "s0bf2260940e5ffb5",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "152f403af434339128c65ad34f699d97e1f7597281d1a6fa9b625124e54a11e8",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/liuyangzhong/zh_CN",
+        "faculty:8734"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "刘扬中"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "化学生物学",
+          "无机化学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "liuyz@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600874"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "刘扬中 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1023/c2474a17056/page.htm"
+        }
+      ],
+      "id": "sad89bfe07ece0ffa",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "2d15ce0173a15aad412d9134e5ca0b8a61ca63276fc2a07735d2d4da8a8e8ebb",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1023/c2474a17056/page.htm",
+        "email:liuyz@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/index.htm",
+      "id": "se1e6221cd936722e",
+      "fetched_at": "2026-12-29T16:36:51.727Z",
+      "content_hash": "520f127fa064c92297a29d376b70153c08e19b8ef8e3254b0ac62bb15cc24de6",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "刘扬中"
+        ],
+        "directions": [
+          "Researches in this group focus on the bio-inorganic chemistry",
+          "more specifically"
+        ]
+      },
+      "links": [
+        {
+          "kind": "teaching",
+          "title": "教学研究",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/zhym/248464/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学资源",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/jxzy/248465/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "授课信息",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/skxx/248466/list/index.htm"
+        },
+        {
+          "kind": "teaching",
+          "title": "教学成果",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/jxcg/248467/list/index.htm"
+        },
+        {
+          "kind": "other",
+          "title": "获奖信息",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/hjxx/248468/list/index.htm"
+        },
+        {
+          "kind": "admissions",
+          "title": "招生信息",
+          "url": "https://faculty.ustc.edu.cn/liuyangzhong/zh_CN/zsxx/248469/list/index.htm"
+        },
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~liuyz"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4f2235aec82f44ba"
+      ]
+    }
+  ]
+}

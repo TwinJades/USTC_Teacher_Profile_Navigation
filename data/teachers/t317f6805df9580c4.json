@@ -1,0 +1,123 @@
+{
+  "id": "t317f6805df9580c4",
+  "name": "许毓",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=22&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 22 页）",
+      "facts": {
+        "names": [
+          "许毓"
+        ],
+        "units": [
+          "化学系",
+          "化学与材料科学学院"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "ids": [
+          "faculty:1019"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuyu/zh_CN/index.htm"
+        }
+      ],
+      "id": "sc087c5dac940b853",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "c248bb8e7dd34bdfab16e1d56ac56d2246d71d9b5c94ded85765e0b58b9ee5bf",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/xuyu/zh_CN",
+        "faculty:1019"
+      ]
+    },
+    {
+      "url": "https://chem.ustc.edu.cn/2476/list.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "status": "ok",
+      "facts": {
+        "names": [
+          "许毓"
+        ],
+        "units": [
+          "化学与材料科学学院",
+          "化学系"
+        ],
+        "disciplines": [
+          "有机化学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "xyu@ustc.edu.cn"
+        ],
+        "phones": [
+          "63600659"
+        ]
+      },
+      "links": [
+        {
+          "kind": "college",
+          "title": "许毓 个人页面",
+          "url": "http://chem.ustc.edu.cn/2012/1029/c2473a17129/page.htm"
+        }
+      ],
+      "id": "s19b4eb1875a57caf",
+      "fetched_at": "2026-12-29T16:45:53.367Z",
+      "content_hash": "f4430f709cd7a62b0a2df435e5355514742f87403bf1f18a2bccc422f61a2f93",
+      "collector": "colleges",
+      "anchors": [
+        "chem.ustc.edu.cn/2012/1029/c2473a17129/page.htm",
+        "email:xyu@ustc.edu.cn"
+      ]
+    },
+    {
+      "kind": "faculty",
+      "title": "教师个人主页",
+      "url": "https://faculty.ustc.edu.cn/xuyu/zh_CN/index.htm",
+      "id": "sd6d8c808c33b9bb9",
+      "fetched_at": "2026-12-29T16:40:26.364Z",
+      "content_hash": "c4a48cb971bb58842cd685fc5b22b4e9a4979ae82fe9b7a77dea0c7e4dc28dda",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "许毓"
+        ],
+        "units": [
+          "化学与材料科学学院"
+        ],
+        "directions": [
+          "主要从事有机质谱学、有机分析、有机绿色化学和生物质能源等领域的研究。研究方向包括",
+          "复杂基质中有机物定性和定量分析的质谱研究",
+          "新药的临床药代动力学和生物等效性研究",
+          "过渡金属催化剂催化机理的质谱研究",
+          "生物油的分析分离"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "education": [
+          "1990-1994 安徽师范大学化学系获学士学位",
+          "1994-1997 中国科学技术大学化学物理系有机化学专业获硕士学位",
+          "2001-2004 中国科学技术大学化学系有机化学专业获博士学位"
+        ],
+        "experience": [
+          "1997-2005 中国科学技术大学化学系助教、讲师 >",
+          "2005-至今 中国科学技术大学化学系副教授 >"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t317f6805df9580c4"
+      ]
+    }
+  ]
+}

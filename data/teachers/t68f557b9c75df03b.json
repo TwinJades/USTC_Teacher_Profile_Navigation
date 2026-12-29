@@ -1,0 +1,87 @@
+{
+  "id": "t68f557b9c75df03b",
+  "name": "郑志军",
+  "sources": [
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "facts": {
+        "names": [
+          "郑志军",
+          "Professor Zhijun ZHENG"
+        ],
+        "units": [
+          "工程科学学院近代力学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8050"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zjzheng"
+        }
+      ],
+      "id": "s4c1a9f70a2060b44",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "b0de2ebb74e8f42b8ddd78408e8c21f01a95f74d0b43da95b393a66f421f4642",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zjzheng",
+        "faculty:8050"
+      ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "kind": "faculty",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "facts": {
+        "names": [
+          "郑志军",
+          "Professor Zhijun ZHENG"
+        ],
+        "units": [
+          "工程科学学院近代力学"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "roles": [
+          "硕士生导师",
+          "博士生导师"
+        ],
+        "ids": [
+          "faculty:8050"
+        ],
+        "disciplines": [
+          "力学"
+        ]
+      },
+      "links": [
+        {
+          "kind": "faculty",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zjzheng"
+        }
+      ],
+      "id": "s07bfd0e1b0743444",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "a9dab5cb3b4f0dc48149655ac26e093cb18f0492181ec6bf31375c6f562e5172",
+      "collector": "faculty",
+      "anchors": [
+        "faculty.ustc.edu.cn/zjzheng",
+        "faculty:8050"
+      ]
+    }
+  ]
+}
