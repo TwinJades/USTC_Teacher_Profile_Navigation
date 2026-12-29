@@ -1,0 +1,131 @@
+{
+  "author": "TwinJades",
+  "overview": "肖俊斌是中国科学技术大学信息科学技术学院特任教授，博士生导师、硕士生导师 [1][2][3][4]；个人主页列出的学科为计算机科学与技术、信息与通信工程 [2]。他于2026年3月加入该院，是国家优秀青年科学基金项目（海外）获得者 [2][6]。2011—2015年，他在四川大学读计算机科学与技术本科；2015—2018年保送中国科学院计算技术研究所攻读计算机应用技术硕士；2018—2023年在新加坡国立大学计算机科学系（NExT++实验室）读博，师从蔡达成（Chua Tat-Seng）教授，合作导师为Angela Yao教授。读博期间，他曾在Sea AI Lab实习，由颜水成教授指导；2023年博士毕业后留校做博士后至2026年2月 [2][6]。",
+  "sections": [
+    {
+      "title": "研究问题与方向",
+      "text": "他把自己研究的目标定为开发能够理解物理世界、与人交互沟通协作并提供个性化辅助（“千人千面”）的AI技术，核心任务放在“视频问答”上：一方面以视频问答为任务形式，研究跨模态视频理解（含时序与空间智能）和可信多模态智能；另一方面以视频问答本身为研究对象，关注面向实际具身辅助的第一视角视觉感知、用户意图推理、个性化捕捉，以及流式视觉环境下回答的适时性、高效性、可信赖性和可行性，试图在多模态大模型框架下把视频问答从“离线快照式”的视觉理解推进到“在线伴随式”的具身辅助 [6]。\n\n导师页把他的重点方向列为视频-语言理解、具身交互智能、可信多模态智能，并鼓励有想法、有能力的同学主动探索相关新方向 [6]；个人主页的研究方向标签则为第一视角具身交互、可信多模态智能、跨模态视频理解与分析 [2]。应用方面，他提到智能眼镜等可穿戴或便携式辅助设备、无人机自主智能，以及直播、监控等长视频和流式视频理解 [2]。"
+    },
+    {
+      "title": "代表工作与学术服务",
+      "text": "他的论文列表显示，早期工作集中在视频时序理解与图结构建模。NExT-QA（CVPR 2021，主页标注Strong Accept、被引1000余次）面向解释时序动作的视频问答 [2]；Video Graph Transformer（ECCV 2022）及其TPAMI 2023扩展版用视频图Transformer做问答；把视频表示为条件图层次的多粒度问答工作发表于AAAI 2022，主页标注为Oral [2]。\n\n在答案的视觉依据与推理一致性方面，他参与了Invariant Grounding for Video Question Answering（CVPR 2022，主页标注Best Paper Finalist）；作为第一作者发表Can I Trust Your Answer? Visually Grounded Video Question Answering（CVPR 2024，主页标注Highlight、被引300余次）[2]。列表还包括Discovering Spatio-Temporal Rationales for Video Question Answering（ICCV 2023）、On the Consistency of Video Large Language Models in Temporal Comprehension（CVPR 2025）和VideoQA in the Era of LLMs: An Empirical Study（IJCV 2025）[2]。\n\n近期工作更多涉及第一视角辅助与长流式视频：EgoBlind（NeurIPS 2025）面向盲人的第一视角视觉辅助，EgoTextVQA（CVPR 2025）处理第一视角场景文字感知的视频问答，Visual Intention Grounding for Egocentric Assistants（ICCV 2025）研究第一视角助手的视觉意图定位；MuKV（CVPR 2026）做长流式视频问答的多粒度KV缓存压缩，Keep It in Mind（ICML 2026）研究第一视角视频流中的持续空间智能推理，Ego-grounding（CVPR 2026）讨论第一视角视频中的个性化问答，EgoExo-Con（ECCV 2026）研究视角不变的视频时序理解 [2]。\n\n学术服务方面，个人主页称他受邀担任CVPR 2026/2027、ACL ARR 2026/2027、AAAI 2027的Area Chair或SPC，并长期担任TPAMI、IJCV等期刊和相关会议审稿人 [2]；导师页写明他受邀担任CVPR 2026领域主席 [6]。主页还自述在CVPR、ICCV、ECCV、NeurIPS、ICML、TPAMI、IJCV等会议和期刊发表论文40余篇（一作与通讯作者20余篇），谷歌学术引用4000余次、H指数24；这些属于个人主页自述口径 [2]。"
+    },
+    {
+      "title": "招生资格与培养条件",
+      "text": "2027年招生方面，学校招生导师一览表把他列在信息科学技术学院“0810信息与通信工程”下的081002“信号与信息处理”一栏 [5]；研究生招生平台的2027年博士导师名单查询结果显示，他就职于信息科学技术学院，专业为081000信息与通信工程，招生方式为申请考核、硕博连读 [7]。该名单注明，上榜只代表具备2027年度博士招生资格，考生报考前须先联系招生导师，了解招生方式、招生计划和其他招生要求，经导师同意后方可报考，名单后期也可能根据国家下达计划数、考生报名情况和导师教学科研计划调整 [7]。\n\n关于名额，个人主页写通常每年有1个博士生指标（直博或校内硕博）、3个保研和1个统考硕士指标；导师详情页则写通常每年有3个硕士生加1个博士生指标，具体视学院分配情况而定 [2][6]。两种说法都是常规情况介绍，不能当作2027年实际下达或剩余的名额。\n\n申请要求方面，个人主页写明本科专业为计算机、信息科学、人工智能、自动化、电子信息类专业，成绩靠前（可保研）、英语六级或相当水平、德智体兼修，有科研训练或信息类竞赛经验者优先，最终录取需通过未来媒体计算实验室统一考核 [2]。导师详情页写的基本要求是“知行合一、德/智/体兼修” [6]。培养支持上，导师页列出的内容包括hands-on科研指导（带学生打磨idea、设计方法与实验、修改论文；首篇论文尽量给idea并全程参与指导；实习生自带idea支持发表一作论文）、高性能GPU（A800/A100等）集群资源、与新加坡国立大学和Meta等机构的合作机会，以及推荐至腾讯、阿里、字节、上海AI Lab等企业和顶尖AI实验室实习 [6]。这些是导师页面列出的指导与资源说明，实际安排仍需以入学后的沟通和学院安排为准。"
+    },
+    {
+      "title": "教学与评课社区",
+      "text": "个人主页没有列出具体授课课程，教学信息栏目为“暂无内容” [2]。USTC评课社区有一个署名“肖俊斌”的候选教师页，仅列一门2026秋“科学与社会”研讨课（课程号FS10013A），点评数为0；课程页显示开课单位为信息科学技术学院、课程类别为核心通识、课程层次为通修、教学类型为理论课、学分为1.0，并出现在少年班学院多个培养方案的研讨课程列表中，教师主页一栏为“暂无” [10]。教师页本身没有提供院系、职称、履历或主页链接；课程名称、开课单位等信息虽与他的所在院系和时间线相符，但只能作为身份线索，不能仅凭同名确认归属 [10]。该候选页及其课程页均无学生点评，因此未纳入可核实的学生评价；这不表示无人修读或无人评价过他的课程 [10]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sbee37801a6b561c2",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "a18c6b93c0e734373e78dfb3815a37054241b2aac0ed4282ef0ffb8525568232",
+      "coverage": "structured",
+      "evidence_hash": "dc624c811dcd89d639b6adf4dcc48d98d8aa83015731b8084ecc4aeb2b2faeaa"
+    },
+    {
+      "source_id": "sf594ff108d598245",
+      "url": "https://faculty.ustc.edu.cn/xiaojunbin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.632Z",
+      "content_hash": "70aaad082a780afe127155b0d764cbb5ef6120e296e112b735c7a1bfbdc9f025",
+      "coverage": "full",
+      "evidence_hash": "f7d6acb5a9ce3954415a7c9cb569abdde153bb4dffa10e17d2fe1155703757f7"
+    },
+    {
+      "source_id": "sa832fcef0700da9d",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "44db4d00fb84835006e90c739ea2e2f8aa79536c21a9681c55d93dd85a2a571f",
+      "coverage": "structured",
+      "evidence_hash": "450f9c4b5dedc0b6b503da9ce0f1170017802df4495d2c96b06f2270ff06bdea"
+    },
+    {
+      "source_id": "s06fe62d37cb543a1",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "de02d62519a531d4ec750d751f8d4c4062d46302adfe63cd6c17c6703bcc63b6",
+      "coverage": "structured",
+      "evidence_hash": "31dd23db3a04cce23d739a9e6e0900ff6942ab3819470291c583a4abfe6501f4"
+    },
+    {
+      "source_id": "s6a4578d6cb23e35e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "22e0ff47ebf80cca81256df9558852bb25e763a3f63f3d1845b4484f4bb9ba4b",
+      "coverage": "structured",
+      "evidence_hash": "eb17717c89a59b543c15493a3aad8b701917df1f103d731ba6fa62dec38d1f2b"
+    },
+    {
+      "source_id": "s1f9959707f4e61e5",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6573197",
+      "title": "2027年招生导师一览表（肖俊斌）",
+      "fetched_at": "2026-12-29T17:33:48.208Z",
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage": "full",
+      "evidence_hash": "c77c443899452c84ea3e850b53eaf89488f102aa5ac7b331467c978f613c0c17"
+    },
+    {
+      "source_id": "sbc5b6af27194a979",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.977Z",
+      "content_hash": "0df6e28832427aa7795ee531b1c575cdcda59237a16cdaf390dbb96e22aeb610",
+      "coverage": "structured",
+      "evidence_hash": "fdf5ccf8978474703e70259e41715400b9e468d25ea5a7afa101bc97d495cbae"
+    },
+    {
+      "source_id": "sea9f03ca1ae25f19",
+      "url": "https://ustc.fmclab.cn/home/",
+      "title": "未来媒体计算实验室",
+      "fetched_at": "2026-12-29T17:33:48.490Z",
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage": "full",
+      "evidence_hash": "e75fe3c5348791c27cb234f3b8bc1ca8f01f01d275b8bfb1bf0d2ba60c8b36f9"
+    },
+    {
+      "source_id": "seaeb4ce16dd69283",
+      "url": "https://scholar.google.com/citations?user=3pxbyHYAAAAJ&hl=zh-CN",
+      "title": "谷歌学术主页",
+      "fetched_at": "2026-12-29T17:33:50.065Z",
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverage": "full",
+      "evidence_hash": "fc60af2f61d1db667cdcda786f8fbddcebae8d1b76be016a99db078c7dac42e8"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-29T17:53:39.907Z",
+  "verified_at": "2026-12-29T18:07:38.575Z",
+  "workflow_version": "ai-summary-v1-ee0af7f7ffe25e31",
+  "source_version": "a8e183e10eabbf675f65e771dbe67e5d116d740f60a617bf76979614dda0e664"
+}
