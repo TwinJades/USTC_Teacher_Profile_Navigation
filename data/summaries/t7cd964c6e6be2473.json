@@ -1,38 +1,25 @@
 {
   "author": "TwinJades",
-  "overview": "赵帅是中国科学技术大学国家同步辐射实验室特任高级工程师，也是实验室先进光子工程技术部光束线工程组成员 [1][2][3]。他的研究围绕先进光源的 X 射线光学元件展开，主攻亚纳米级面形检测、工作波长下的波前表征与面形重建，以及 X 射线主动光学 [2][4]。目前他担任“十四五”国家重大科技基础设施“合肥先进光源”（HALF）光学检测任务负责人，负责超精密光学检测平台建设、关键检测装备自主研制和光学元件的检测与验收 [4]。截至 2026 年 12 月底，他的个人主页“教学信息”和“招生信息”栏目均显示“暂无内容” [5][6]；在 USTC 评课社区按“赵帅”检索，没有匹配到课程、教师或点评 [7][8]，关联的导师评价平台 PI Review 也没有匹配条目 [9]，因此本篇未纳入可核实的学生评价。",
+  "overview": "赵帅是中国科学技术大学国家同步辐射实验室特任高级工程师，2026 年 4 月起任现职，此前于 2024 年 2 月至 2026 年 3 月在该实验室做博士后研究员，合作导师为王秋平 [1]。实验室官网的机构设置将他与杜学维、王秋平、王慧云等列在先进光子工程技术部光束线工程组，组长为杜学维 [2]。他的工作围绕先进光源的 X 射线光学元件展开，主要做亚纳米级面形检测、工作波长下的波前表征与面形重建、X 射线主动光学，目前担任“十四五”国家重大科技基础设施“合肥先进光源”（HALF）光学检测任务负责人 [1, 3]。截至 2026 年 12 月 30 日，他的主页没有列出课程或招生条目，USTC 评课社区也查不到可归属到他名下的学生点评，想了解课堂表现的学生目前只能参考他的科研方向和工程任务来判断是否匹配。",
   "sections": [
     {
-      "title": "研究问题与技术路线",
-      "text": "他的研究问题可以概括为三个相互衔接的环节：把反射镜测准、把面形造准，以及在装置运行时保持波前精度 [4]。\n\n在测量环节，面向先进光源所需的长尺寸、大曲率和强非球面 X 射线反射镜，他研究覆盖低、中、高空间频率的表面误差测量与数据融合方法，研制长程面形仪（LTP）、拼接干涉仪和白光轮廓扫描拼接系统等检测装备，并通过参考误差分离、绝对标定和量值溯源，提高反射镜斜率、面形和粗糙度的跨尺度测量能力 [4]。\n\n在制造环节，衍射极限光源要求反射镜把波前高保真地传递下去，主页给出的制造目标是全口径 PV 2 nm、RMS 0.5 nm 量级的面形精度。为此，他研究超精密成形、超光滑加工和跨空间频率误差调控，关注不同空间频率误差的形成、演化与去除规律，发展加工—检测—修正一体化的制造技术 [4]。\n\n在使用环节，他研究基于光栅干涉的工作波长下 X 射线波前检测、波前误差重建和反射镜面形反演；针对热负荷、装夹应力和机械扰动引起的光学性能变化，研究主动 X 射线光学器件的响应函数辨识、自适应调控与迭代校正，目标是保持波前质量和衍射极限聚焦 [4]。"
+      "title": "研究方向与具体问题",
+      "text": "他的研究可以顺着一面 X 射线反射镜的研制和使用过程来理解。第一步是测准：先进光源需要的反射镜往往尺寸长、曲率大或非球面形状复杂，相关研究覆盖低、中、高空间频率的表面误差测量与数据融合，研制长程面形仪（LTP）、拼接干涉仪和白光轮廓扫描拼接系统，并通过参考误差分离、绝对标定与量值溯源来提高斜率、面形和粗糙度的测量可靠性。第二步是造准：面向衍射极限光源，主页给出的制造目标是全口径 PV 2 nm、RMS 0.5 nm 量级的面形精度，为此研究超精密成形、超光滑加工和跨空间频率误差调控，把加工、检测与修正连成一体。第三步是在线稳住：装置运行中的热负荷、装夹应力和机械扰动都会改变镜面状态，他研究基于光栅干涉的工作波长下波前检测、波前误差重建与面形反演，以及主动 X 射线光学器件的响应函数辨识和自适应校正，目标是保持衍射极限聚焦 [3]。\n\n这些测量手段之间如何互相校验，在他 2024 年 6 月于南昌航空大学作的“X 射线干涉成像技术”报告中有具体例子：用 X 射线光栅干涉仪测量波前形状与面形误差后，再用 LTP 交叉检查斜率误差，报道给出的两者差值小于 200 nrad。同一场报告还介绍了高分辨率 X 射线显微镜中的聚光镜与物镜，包括用高精度 X 射线毛细管作聚光镜、用消色差透镜作物镜的思路 [4]。"
     },
     {
-      "title": "代表性论文与专利",
-      "text": "主页论文列表显示，他早期的研究以微焦点 X 射线光栅干涉仪为核心：2020 年发表基于实验室 X 射线微焦点光源的光栅干涉波前表征会议论文（Proceedings of SPIE），2021 年以第一作者在 Optics Express 发表利用该干涉仪进行光学计量与工作波长波前表征的论文，2022 年以第一作者在 Applied Physics Letters 发表引入电磁相位步进的波前传感与面形测量研究，同年在《光学学报》发表相关中文论文 [4]。2025 年，他以通讯作者在 Chinese Optics Letters 发表用微焦点 X 射线光栅干涉仪表征聚合物折射透镜的工作，并以通讯作者在《核技术》发表 X 射线二维波前探测器设计与模拟论文 [4]。\n\n近两年的面形计量研究集中在拼接干涉和长程面形仪校正上：2025 年他以通讯作者在 Review of Scientific Instruments 发表经 LTP 校正的拼接干涉仪实现亚纳米精度测量的工作，同年在 Photonics 发表面向 HALF 的 X 射线镜拼接干涉测量研究；2026 年以通讯作者在 Applied Optics 发表自动化拼接干涉测量方法，并以第一作者在 Photon Science 发表介绍 HALF 的 X 射线光学计量的论文（2026 年 9 月在线发表）[4]。\n\n他也有跨方向合作论文。与 PSI 合作者合作发表了消色差全场透射 X 射线显微镜（Photonics Research，2026）、单片 X 射线消色差透镜（Optics Express，2025）和中子技术用衍射透镜（Scientific Reports，2025）；参与发表了 HALF 的 Kirkpatrick–Baez 镜系统高精度压弯器设计（Review of Scientific Instruments，2026）；另有无人机检测跟踪方向的合作文章，如 Expert Systems with Applications（2026）和 Scientific Reports（2025）上的工作 [4]。\n\n专利方面，主页共列出 7 项中国发明专利申请或授权 [4]。其中他作为第一发明人的两项是“双参考镜相对角度监测与补偿的拼接干涉测量系统和方法”（授权公告号 CN121252688B，2026 年 2 月 3 日授权）和“X 射线金属椭球聚焦镜及其制作方法”（公开号 CN120015392A，2025 年 5 月公开，主页标注为已公开、实质审查）[4]。其余几项涉及二维白光显微拼接干涉测量装置、水平聚焦镜机械压弯调节机构、高精度亚纳米位移台、大尺寸竖直向下偏转镜精密装夹调节机构和光线小角度测量方法等，他在其中列为第三至第六发明人 [4]。个人简介另称，他以第一/通讯作者身份发表学术论文 10 余篇，担任 Optica、Optics Express、Optics Letters 等期刊审稿人 [2]。"
+      "title": "论文与专利里的技术脉络",
+      "text": "主页论文列表显示，他博士阶段及之后一段时间的主线是微焦点 X 射线光栅干涉仪：2020 年在 Proceedings of SPIE 发表实验室微焦点光源下的光栅干涉波前表征工作，2021 年以第一作者在 Optics Express 发表光学计量与工作波长波前表征研究，2022 年以第一作者在 Applied Physics Letters 发表结合电磁相位步进的波前传感与面形测量论文，同年在《光学学报》发表中文论文。2025 年他把这一方法扩展到透镜表征和探测器设计，以通讯作者在 Chinese Optics Letters 发表聚合物折射透镜的光学表征工作，以通讯作者在《核技术》发表 X 射线二维波前探测器设计与模拟论文 [3]。\n\n近两年他的一作或通讯作者论文更集中在拼接干涉与 HALF 计量上：2025 年在 Review of Scientific Instruments 发表经 LTP 校正、达到亚纳米精度的拼接干涉测量研究，并在 Photonics 发表面向 HALF 的 X 射线镜拼接干涉测量；2026 年以通讯作者在 Applied Optics 发表自动化拼接干涉方法，并于 2026 年 9 月 21 日以第一作者身份在 Photon Science 在线发表介绍 HALF 的 X 射线光学计量的论文。他也与 PSI 等机构合作发表消色差全场透射 X 射线显微镜（Photonics Research，2026）、单片 X 射线消色差透镜（Optics Express，2025）和中子技术用衍射透镜（Scientific Reports，2025）等文章，参与 HALF 的 Kirkpatrick–Baez 镜高精度压弯器设计（Review of Scientific Instruments，2026），并与博士导师王克逸团队等合作发表过无人机小目标检测跟踪方向的工作（Expert Systems with Applications 2026、Scientific Reports 2025 中列他为通讯作者）[3]。\n\n专利方面，科学研究页共列出 7 项中国发明专利申请或授权。其中他作为第一发明人的两项，一项是“双参考镜相对角度监测与补偿的拼接干涉测量系统和方法”（授权公告号 CN121252688B，2026 年 2 月 3 日授权），另一项是“X 射线金属椭球聚焦镜及其制作方法”（公开号 CN120015392A，2025 年 5 月公开，主页标注为已公开、实质审查中）。其余专利涉及二维白光显微拼接干涉装置、水平聚焦镜机械压弯调节机构、高精度亚纳米位移台、大尺寸竖直向下偏转镜精密装夹机构和小角度测量方法等，他在这些条目里列为第三至第六发明人 [3]。"
     },
     {
-      "title": "项目、奖励与工程进展",
-      "text": "主页列出的项目中，他作为 HALF 光学检测任务负责人的执行期为 2023 年 6 月至 2028 年 10 月，承担光学检测及配套工程经费 6000 万元（项目总经费 27.8 亿元）[4]。主持的项目包括：国家重点研发计划子课题“超高精度面形测量”（2026—2030 年，150 万元）；国家自然科学基金青年科学基金项目（C 类）“大曲率 X 射线压弯聚焦镜在线面形检测及动态调控技术研究”（2026.01—2028.09，30 万元）；国家同步辐射实验室自主部署项目“纳弧度分辨率角度生成与测量”（2025.08—2027.09，65 万元）；中国科学技术大学青年创新基金项目“面向制造的超精密光学测量技术”（2025.01—2026.12，20 万元）；中国博士后科学基金面上项目“软 X 射线自适应光学技术研究”（2024.09—2026.09，8 万元）[4]。此外，他还作为骨干参与国家重点研发计划“聚焦镜非球面形貌高精度离线与在线检测”（2023—2028 年）和中国科学院科研仪器设备研制项目“光源装置 X 射线光学元件研制”（2024.09—2029.08）[4]。\n\n人才资助与荣誉方面，他入选 2024 年度国家资助博士后研究人员计划（C 档）和 2024 年度中国科学院特别研究助理资助项目，获 2026 年度博士后科研业绩评估考核资助（二档）[4]。获奖信息栏目列出 2026 年国家同步辐射实验室主任奖（技术奖）、2025 年国家同步辐射实验室主任奖（主人翁奖）和 2025 年中国科学院特别研究助理 [10]。实验室官网把他列在先进光子工程技术部光束线工程组，组长为杜学维 [3]。\n\n2026 年 10 月《文汇报》的报道（中国科大新闻网转载）记录了他的一个具体工程应用：团队此前攻克了同步辐射核心反射镜的镜面加工与超高精度检测全套工艺，使这类过去依赖进口、单块价格约 70 万元且交货周期长的镜子实现国产化，性能追平进口产品；赵帅在采访中提到，这类国产部件未来还可服务激光聚变、空间探测等领域 [11]。2024 年 6 月，他在南昌航空大学作了题为“X 射线干涉成像技术”的学术报告，介绍用 X 射线光栅干涉仪测量波前形状并用 LTP 交叉校验斜率误差（差值小于 200 nrad）等工作 [12]。"
+      "title": "工程任务、奖励与团队位置",
+      "text": "对学生来说，他目前最重的担子还是 HALF 的工程任务。主页写明他作为 HALF 光学检测任务负责人的执行期为 2023 年 6 月至 2028 年 10 月，负责超精密光学检测平台建设、关键检测装备自主研制以及光学元件的检测与验收，承担的光学检测及配套工程经费为 6000 万元（项目总经费 27.8 亿元）。同期主持的项目还包括：国家重点研发计划“超高精度面形测量”相关子课题（主页对名称部分作了隐去处理，经费 150 万元，2026—2030 年）；国家自然科学基金青年科学基金项目（C 类）“大曲率 X 射线压弯聚焦镜在线面形检测及动态调控技术研究”（30 万元，2026 年 1 月至 2028 年 9 月）；国家同步辐射实验室自主部署项目“纳弧度分辨率角度生成与测量”（65 万元，2025 年 8 月至 2027 年 9 月）；中国科大青年创新基金项目“面向制造的超精密光学测量技术”（20 万元，2025 年 1 月至 2026 年 12 月）；中国博士后科学基金面上项目“软 X 射线自适应光学技术研究”（8 万元，2024 年 9 月至 2026 年 9 月）。他还作为骨干参与国家重点研发计划“聚焦镜非球面形貌高精度离线与在线检测”，并参与中国科学院科研仪器设备研制项目“光源装置 X 射线光学元件研制” [3]。\n\n资助和获奖方面，科学研究页列出他入选 2024 年度国家资助博士后研究人员计划（C 档）、2024 年度中国科学院特别研究助理资助项目，并获 2026 年度博士后科研业绩评估考核资助（二档）[3]。获奖信息栏目则列出 2026 年国家同步辐射实验室主任奖（技术奖）、2025 年国家同步辐射实验室主任奖（主人翁奖）和 2025 年中国科学院特别研究助理三项 [5]。个人简介还提到他担任 Optica、Optics Express、Optics Letters 等期刊审稿人 [6]。\n\n他的背景偏精密仪器与光学工程交叉：2014 年 9 月至 2018 年 6 月在合肥工业大学读仪器科学与技术本科，2018 年 10 月至 2023 年 12 月在中国科大读仪器科学与技术博士，毕业于精密机械与精密仪器系，导师为王克逸；2022 年 10 月至 2023 年 9 月在瑞士保罗谢尔研究所（PSI）X 射线纳米光学组联合培养，导师为 Christian David [1]。2026 年 10 月《文汇报》关于合肥光源的报道（中国科大新闻网转载）提到，他和叶逸凡等青年科研人员承担了关键光学元件国产化任务：团队攻克了镜面加工与超高精度检测工艺，使过去依赖进口、单块价格约 70 万元且交货周期长的反射镜实现“合肥造”，性能追平进口产品；赵帅在采访中表示，这类国产部件未来还可服务激光聚变、空间探测等领域 [7]。"
     },
     {
-      "title": "教育背景与任职经历",
-      "text": "赵帅 2014 年 9 月至 2018 年 6 月在合肥工业大学读仪器科学与技术专业本科，2018 年 10 月至 2023 年 12 月在中国科学技术大学攻读仪器科学与技术博士学位，2023 年毕业于精密机械与精密仪器系，导师为王克逸 [2][13]。2022 年 10 月至 2023 年 9 月，他在瑞士保罗谢尔研究所（PSI）X 射线纳米光学组联合培养，导师为 Christian David [2]。\n\n工作经历方面，主页列出他 2024 年 2 月至 2026 年 3 月在国家同步辐射实验室任博士后研究员（合作导师王秋平），2026 年 4 月起任国家同步辐射实验室特任高级工程师 [2]。学校教师名录和个人主页基本信息栏登记的职称均为特任高级工程师，所在单位均为国家同步辐射实验室；教师名录中硕士生导师和博士生导师两栏为空，个人主页“招生信息”栏为“暂无内容” [1][5][6]。这些信息只能说明页面尚未列出招生类别和名额，不能据此判断他是否参与研究生指导或当年是否有招生指标。"
-    },
-    {
-      "title": "课程与学生反馈",
-      "text": "他的个人主页“教学信息”栏目目前显示“暂无内容”[5]。在学校公开课程目录网站（catalog.ustc.edu.cn）中按“赵帅”检索没有返回课程，核对 2024 春至 2026 秋各学期的教学班任课教师名单，也没有出现这个名字 [14][15]；国家同步辐射实验室官网公布的硕士生导师和博士生导师名单中同样没有他 [16][17]。在 USTC 评课社区（icourse.club），按教师全名“赵帅”搜索课程与老师返回“没有匹配到任何课程或老师”，搜索点评返回“没有匹配到任何点评”[7][8]；又用“同步辐射”等关键词核对相关课程页，包括《同步辐射应用基础》《同步辐射技术及应用》《同步辐射应用进展》《同步辐射实验方法》等多人合授课程，教师名单和页面正文中均未出现“赵帅”[18][19][20][21]。评课社区上姓名相近的教师（如邵帅）的评价不能归入他的名下。在公开可查的范围内，2024–2026 年及更早学期都未查到可确证归属于这位赵帅的课程条目或公开可读的学生原评。"
+      "title": "课程、招生与学生评价",
+      "text": "如果你想选他的课或找他做导师，目前公开页面上能确认的信息比较有限。截至 2026 年 12 月 30 日，他个人主页的“教学信息”和“招生信息”栏目都显示“暂无内容” [8, 9]。学校教师名录第 1 页收录了他在国家同步辐射实验室、职称为特任高级工程师的条目，其中硕士生导师和博士生导师字段为空 [10]；国家同步辐射实验室官网公布的硕士生导师和博士生导师名单里也没有他的名字 [11, 12]。这些只能说明上述公开名单尚未列出他的导师类别或招生名额，不能据此推断他是否参与组内联合培养，也不能把招生资格直接等同于当年还有指标。\n\n在 USTC 评课社区，按全名“赵帅”搜索课程和教师返回“没有匹配到任何课程或老师”，默认搜索入口也返回“没有匹配到任何点评” [13, 14]。同实验室的《同步辐射应用基础》（课程号 NSTE6005P01）、《同步辐射技术及应用》（课程号 NSTE6007P01，2026 春）和《同步辐射应用进展》（课程号 NSTE7005P02，2025 春、2026 春）等课程页的授课教师中没有他，页面目前均无公开评价 [15, 16, 17]，因此本篇未纳入可核实的学生评价。"
     }
   ],
   "sources": [
-    {
-      "source_id": "s034892999b3318b1",
-      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
-      "title": "中国科学技术大学教师名录（第 1 页）",
-      "fetched_at": "2026-12-29T16:16:51.877Z",
-      "content_hash": "cdd399ec21d739feda63d203628099c3a38d25c393da5c8187a1349c1a101309",
-      "coverage": "structured",
-      "evidence_hash": "209d2e22a7204320fe5cd181ecd72d28dd7a1ff43ee787fa5df1ca953e6b1b6d"
-    },
     {
       "source_id": "saac35f9050dcf739",
       "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/index.htm",
@@ -45,134 +32,130 @@
     {
       "source_id": "s6728d6ab50c4a9ec",
       "url": "https://www.nsrl.ustc.edu.cn/xjgzgcjsb/list.htm",
-      "title": "先进光子工程技术部 - 国家同步辐射实验室",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "国家同步辐射实验室·先进光子工程技术部",
+      "kind": "college",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "se22e1912c36a36ce",
       "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920458/list/index.htm",
-      "title": "中国科学技术大学 赵帅--中文主页--科学研究",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "sd01f9d48ecf0f28b",
-      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920459/list/index.htm",
-      "title": "中国科学技术大学 赵帅--中文主页--教学信息",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "s2fa1135fd46fbb00",
-      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920461/list/index.htm",
-      "title": "中国科学技术大学 赵帅--中文主页--招生信息",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "sc2e6af34a6c4ae8c",
-      "url": "https://icourse.club/search/?noredirect=True&q=%E8%B5%B5%E5%B8%85",
-      "title": "USTC评课社区·搜索“赵帅”（课程与教师）",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "s56e8f319e65202e0",
-      "url": "https://icourse.club/search-reviews/?q=%E8%B5%B5%E5%B8%85",
-      "title": "USTC评课社区·搜索“赵帅”（点评）",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "seeaa05ab24b5bcf9",
-      "url": "https://pi-review.com/search/?select=pi&q=%E8%B5%B5%E5%B8%85",
-      "title": "PI Review·搜索“赵帅”",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "s96f33dfc523c3d41",
-      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920460/list/index.htm",
-      "title": "中国科学技术大学 赵帅--中文主页--获奖信息",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "sadb6683c5bcec3a7",
-      "url": "http://news.ustc.edu.cn/info/1056/96730.htm",
-      "title": "【文汇报】合肥光源：藕塘飞出超级“中国光” - 中国科大新闻网",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "中国科学技术大学 赵帅——中文主页·科学研究",
+      "kind": "personal",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "s6550a3cadaa1cbad",
       "url": "https://www.nchu.edu.cn/xwzx/xsdt/content_169540",
-      "title": "国家同步辐射实验室赵帅副研究员来校讲学 - 南昌航空大学",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "南昌航空大学：国家同步辐射实验室赵帅副研究员来校讲学",
+      "kind": "academic",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
-      "source_id": "sa2870585f2991be4",
-      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/more/920457/jyjlgd/index.htm",
-      "title": "中国科学技术大学 赵帅--中文主页--教育经历",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "source_id": "s96f33dfc523c3d41",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920460/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·获奖信息",
+      "kind": "personal",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
-      "source_id": "s864e168400249b0a",
-      "url": "https://catalog.ustc.edu.cn/api/teach/course/search?keyword=%E8%B5%B5%E5%B8%85",
-      "title": "中国科学技术大学课程目录·课程搜索接口（关键词“赵帅”）",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "source_id": "s3bc2e0092bfc8220",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/more/920457/jsjjgd/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·简介",
+      "kind": "personal",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
-      "source_id": "sffbbffa05746b90c",
-      "url": "https://catalog.ustc.edu.cn/",
-      "title": "中国科学技术大学课程目录",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "source_id": "sadb6683c5bcec3a7",
+      "url": "http://news.ustc.edu.cn/info/1056/96730.htm",
+      "title": "中国科大新闻网：【文汇报】合肥光源：藕塘飞出超级“中国光”（2026-10-29）",
+      "kind": "other",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
+    },
+    {
+      "source_id": "sd01f9d48ecf0f28b",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920459/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·教学信息",
+      "kind": "teaching",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2fa1135fd46fbb00",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920461/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s034892999b3318b1",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "cdd399ec21d739feda63d203628099c3a38d25c393da5c8187a1349c1a101309",
+      "coverage": "structured",
+      "evidence_hash": "209d2e22a7204320fe5cd181ecd72d28dd7a1ff43ee787fa5df1ca953e6b1b6d"
     },
     {
       "source_id": "s4c1a511051993d03",
       "url": "https://www.nsrl.ustc.edu.cn/sssds_41618/list.htm",
       "title": "国家同步辐射实验室·硕士生导师",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "kind": "college",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "s70aae4929f8d4db6",
       "url": "https://www.nsrl.ustc.edu.cn/bssds_41617/list.htm",
       "title": "国家同步辐射实验室·博士生导师",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "kind": "college",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc2e6af34a6c4ae8c",
+      "url": "https://icourse.club/search/?noredirect=True&q=%E8%B5%B5%E5%B8%85",
+      "title": "USTC评课社区·搜索“赵帅”（课程与教师）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see3cf39c35eb644d",
+      "url": "https://icourse.club/search/?q=%E8%B5%B5%E5%B8%85",
+      "title": "USTC评课社区·搜索“赵帅”（点评）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "s8e125db3c4684a8f",
       "url": "https://icourse.club/course/19555/",
-      "title": "USTC评课社区·同步辐射应用基础",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "同步辐射应用基础（NSTE6005P01，罗震林等） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "sce69b0cc1000303c",
       "url": "https://icourse.club/course/26469/",
-      "title": "USTC评课社区·同步辐射技术及应用",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "同步辐射技术及应用（NSTE6007P01，2026春，闫文盛等） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     },
     {
       "source_id": "sff564c1a87e5f3c2",
       "url": "https://icourse.club/course/25385/",
-      "title": "USTC评课社区·同步辐射应用进展",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
-      "coverage": "link"
-    },
-    {
-      "source_id": "sdd7704c4fd105f6b",
-      "url": "https://icourse.club/course/24885/",
-      "title": "USTC评课社区·同步辐射实验方法",
-      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "title": "同步辐射应用进展（NSTE7005P02，2025春/2026春，姚涛、郑旭升） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-29T19:38:55.630Z",
       "coverage": "link"
     }
   ],
@@ -188,17 +171,200 @@
       "role": "verifier"
     }
   ],
-  "generated_at": "2026-12-29T18:28:35.540Z",
-  "verified_at": "2026-12-29T19:04:12.330Z",
-  "workflow_version": "ai-summary-v1-e94f61f4f4d0afe5",
+  "generated_at": "2026-12-29T19:21:01.785Z",
+  "verified_at": "2026-12-29T19:38:55.630Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
   "source_version": "46c63953d7080c756072d29616f9d796d44fe098f80036b3b77994fc280ae3c9",
   "mode": "update",
-  "base_verified_at": "2026-12-29T17:58:28.864Z",
+  "base_verified_at": "2026-12-29T19:04:12.330Z",
+  "audit": "2026-12-30 以 read 逐条打开任务 4 条原始 URL，并扩展核对个人主页各栏目（简介全文、教育经历、教学信息、招生信息、科学研究、获奖信息）、国家同步辐射实验室先进光子工程技术部光束线工程组名单、NSRL 硕士生与博士生导师全量名单、PI Review、课程目录及评课社区相关课程页。USTC 评课社区按全名“赵帅”搜索课程/教师（noredirect=True）与点评均返回无匹配；站点未生成可归属的教师页，也无同名误配，identity 记录为 rejected。相关课程页 19555、26469、25385、24885 均无评价；有评的 24363（1 条，2024春）与 10720（1 条，2024秋，仅“老师甲”）授课名单或内容均不能归属赵帅。2024–2026 年可归属公开学生原评 0 条。catalog.ustc.edu.cn 本次返回 502/403，未作为现状依据，正文已删去旧版课程目录检索断言。NSRL 硕导/博导名单无赵帅；教师名录 JSON 中其硕士生导师、博士生导师字段为空，个人主页教学信息与招生信息均显示“暂无内容”。相对旧版，保留并复核研究、项目、论文专利、奖励及 2026 年 4 月任职、2026 年 10 月国产化报道，补充截至 2026 年 12 月 30 日的说明及空点评课程页范围，删除无当前证据的课程目录断言和旧版调查性表述，尾注按正文首现顺序重排为 [1]–[17]。",
+  "library": [
+    {
+      "id": "sfa0a7b142be32ff7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1a2d55291b5371f3",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.642Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49b999325782ecb4",
+      "url": "https://www.nsrl.ustc.edu.cn/xjgzgcjsb/list.htm",
+      "title": "国家同步辐射实验室·先进光子工程技术部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf12cf747632d737b",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920458/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·科学研究",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf571f65f35b1f797",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920459/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1fc5fa6f8577e9cd",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920461/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s69da8754a360e3ac",
+      "url": "https://pi-review.com/search/?select=pi&q=%E8%B5%B5%E5%B8%85",
+      "title": "PI Review·搜索“赵帅”",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scfc1a051f863fdb1",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/zdylm/920460/list/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·获奖信息",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s632b45e947bddec3",
+      "url": "http://news.ustc.edu.cn/info/1056/96730.htm",
+      "title": "中国科大新闻网：【文汇报】合肥光源：藕塘飞出超级“中国光”（2026-10-29）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea21379dd010ddfb",
+      "url": "https://www.nchu.edu.cn/xwzx/xsdt/content_169540",
+      "title": "南昌航空大学：国家同步辐射实验室赵帅副研究员来校讲学",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s572c79ac420168e2",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/more/920457/jyjlgd/index.htm",
+      "title": "中国科学技术大学 赵帅--中文主页--教育经历",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6ceb4978b62d6e65",
+      "url": "https://catalog.ustc.edu.cn/api/teach/course/search?keyword=%E8%B5%B5%E5%B8%85",
+      "title": "中国科学技术大学课程目录·课程搜索接口（关键词“赵帅”）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6db59179243cc02d",
+      "url": "https://catalog.ustc.edu.cn/",
+      "title": "中国科学技术大学课程目录",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0dcb0e632b7fd8f",
+      "url": "https://www.nsrl.ustc.edu.cn/sssds_41618/list.htm",
+      "title": "国家同步辐射实验室·硕士生导师",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s56c4da117cfb8295",
+      "url": "https://www.nsrl.ustc.edu.cn/bssds_41617/list.htm",
+      "title": "国家同步辐射实验室·博士生导师",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7d259e77d773fd49",
+      "url": "https://icourse.club/course/19555/",
+      "title": "同步辐射应用基础（NSTE6005P01，罗震林等） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8402278418fd6723",
+      "url": "https://icourse.club/course/26469/",
+      "title": "同步辐射技术及应用（NSTE6007P01，2026春，闫文盛等） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc6951d5a91f7810d",
+      "url": "https://icourse.club/course/25385/",
+      "title": "同步辐射应用进展（NSTE7005P02，2025春/2026春，姚涛、郑旭升） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sffb2a92d09428211",
+      "url": "https://icourse.club/course/24885/",
+      "title": "USTC评课社区·同步辐射实验方法",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:04:12.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8a556dc41293c486",
+      "url": "https://faculty.ustc.edu.cn/zhaoshuai/zh_CN/more/920457/jsjjgd/index.htm",
+      "title": "中国科学技术大学 赵帅——中文主页·简介",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-29T19:38:55.630Z",
+      "coverage": "link"
+    }
+  ],
   "identities": [
     {
       "url": "https://icourse.club/search/?noredirect=True&q=%E8%B5%B5%E5%B8%85",
       "status": "rejected",
-      "basis": "评课社区按教师全名“赵帅”检索返回“没有匹配到任何课程或老师”，点评搜索同样无结果，站点没有可归属的评课教师页或课程页，也未发现同名误配。独立证据方面，学校教师名录与个人主页均显示其为我校国家同步辐射实验室特任高级工程师，实验室官网机构设置将其列在先进光子工程技术部光束线工程组；个人主页教学信息、招生信息为空，NSRL 硕导/博导名单、学校课程目录 2024 春至 2026 秋教学班任课教师名单中均无赵帅。"
+      "basis": "按教师全名“赵帅”搜索课程与教师返回“没有匹配到任何课程或老师”，默认搜索入口也返回“没有匹配到任何点评”，站点没有可归属的赵帅教师页、课程页或学生原帖，也无同名误配教师页需要排除（身份判断为 rejected）。人物本体由学校教师名录检索页、个人主页和国家同步辐射实验室先进光子工程技术部光束线工程组名单交叉确认：均为国家同步辐射实验室特任高级工程师，个人主页列 2024.2–2026.3 博士后、2026.4 起现职及 HALF 光学检测任务；教学信息、招生信息均“暂无内容”，教师名录中硕士生导师、博士生导师字段为空，NSRL 硕导与博导全量名单无赵帅。"
     }
   ],
   "courses": []
