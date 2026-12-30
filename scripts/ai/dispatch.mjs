@@ -1,6 +1,7 @@
 import {readdir,open,rename} from 'node:fs/promises';
 import {join} from 'node:path';
 import {read,save} from '../lib/store.mjs';
+import config from '../../config/scheduler.json' with {type:'json'};
 
 // Only the first line is a routing command. Never inspect the editor's reasoning or the article.
 export function decisionLine(line){
@@ -20,7 +21,7 @@ async function route(file){
 }
 
 export async function assignments(items,{flat=false,limit,occupied=0,active=[],dir='.task-work/direct'}={}){
-  const slots=17;
+  const slots=config.slots;
   const busy=new Set(active);
   const used=Number(occupied),cap=Number(limit??slots);
   if(!Number.isSafeInteger(used)||used<0||!Number.isSafeInteger(cap)||cap<0)throw Error('槽位数须为非负整数');
