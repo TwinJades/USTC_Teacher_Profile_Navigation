@@ -1,0 +1,930 @@
+{
+  "author": "TwinJades",
+  "overview": "王建伟是中国科学技术大学数学科学学院数学系副教授，博士 [1, 2, 3]。数学科学学院师资页把他的研究方向列为“代数”，邮箱 wangjw@ustc.edu.cn，办公地点 1322 [2]；他的个人主页也在研究方向处只写了“代数” [1, 4]。主页的公开内容很少：教学研究下的教学资源、授课信息、教学成果都显示暂无内容 [5]，招生信息、科研项目也各是 0 条 [6, 7]；论文成果栏只有一条 2012 年发表于 Economic Theory 的记录，详情页没有列出作者，刊物属经济理论方向，与“代数”标签的关系没有说明，本文不据此判断他的具体研究课题 [8]。学校教师检索数据把他的单位记为数学系、职称记为副教授，硕士生导师和博士生导师两栏为空 [3]。因此，关于他的研究方向、论文和招生资格，公开页面能确认的信息有限。\n\n评课社区里同名教师页收录 16 门课、126 条点评，并把研究方向标为“数论” [9]。这些课全是数学科学学院的本科数学课：近年的主力是数学分析(B1)（MATH100608）和数学分析(B2)（MATH100708），更早还有多变量微积分、单变量微积分、复变函数A/B、数理方程A/B、初等数论、计算数论、线性代数等 [9]。截至 2026 年 12 月 30 日，B1 课程页显示 52 条点评，当前未登录状态能读到全文的为 49 条；B2 页面显示 39 条，能读到全文的为 33 条，两页分别注明有 5 位和 3 位用户删除过点评，其余差额页面未说明 [10, 11]。按学期看，2024 春以来的可读原帖共 37 条：B1 2025 秋 8 条、2024 秋 10 条；B2 2024 春 11 条、2025 春 4 条、2026 春 4 条 [10, 11]。旧课程的评价集中在 2013—2020 年，下面只作简略交代，主体按最近的学期展开。",
+  "sections": [
+    {
+      "title": "数学分析(B1)：2024秋与2025秋",
+      "text": "2025 秋 B1 是少年班学院置课，2024 秋的班里也有大量少年班/少创学生 [12, 13, 14, 15]。学生对课堂方式的描述相当一致：全程手写板书、不用 PPT，声音洪亮，逻辑清楚；课本定理几乎逐个证明，会指出教材中不够严谨或繁复的地方并给出更简洁的讲法，课上补充大量例题和往年题 [15, 16]。2025 秋有学生说他会调整顺序，把可积函数判别放到后面、先讲中值定理，最后再讲微分 [14]。内容密度大、步骤走得快是常见的保留意见，学生建议课前预习、课后整理笔记 [15]；2024 秋有学生直接把“爱拖堂”写进评价 [17]。\n\n作业以课后习题为主，常按奇偶题号或三的倍数布置，多数学生说量适中或偏少 [15, 18]。2024 秋有学生记录：两周内补交按原标准评分，超过两周最高给 9 分（满分 10）[18]。2025 秋多条点评明确说没有考勤、没有小测 [12, 16, 19]；2024 秋也没有小测，只点过不交作业次数多的学生，有学生提到期中发卷时没拿走试卷会被记缺勤 [15, 18]。助教整体评价好，习题课、答疑和改卷被表扬 [12, 17, 20]；也有 2024 秋学生说助教能完成分内任务，但单独问题目不一定能得到解答 [15]。\n\n班级竞争是这两届最常被提起的问题。2025 秋和 2024 秋都有学生说班里少年班/少创学生比例高，期中期末平均分和中位数常在年级前列 [13, 14, 15, 21, 22]。2025 秋有学生说全级按 2:3:5 计分，助教称实际优秀率可能在 50% 上下；老师说优秀率超 40% 会去和教务处争 [12, 13]。也有学生说 94 调 95 没成，原因是满绩率不能再高 [23]。2024 秋的给分说法更分裂：有人说 94 出头被捞到 95、96.8 调到 97 [17, 22]；也有人说按 3:3:4 算出 84 就给 84，或者作业全满、期中满分，期末小崩后只拿到 4.0 [24, 25]。反过来，有学生认为“班没有很卷，考试也不难”，期中 99、期末 91 拿到 4.3 [20]；同一届还有人提醒“苕皮有点多，压力好大” [26]。\n\n身体情况在多条近期点评里出现。2025 秋有学生说他腿脚不便、一只手活动也受影响，期末前因重病住院或做过手术，两三节课由其他老师代上，出院后还回来上了一节复习课 [12, 13, 14]；学生普遍认可这份坚持，也提醒课程连续性会受影响。学生建议课间帮他擦黑板，有学生说坚持擦黑板会被老师记住名字，但不会影响期末评价 [12, 15]。"
+    },
+    {
+      "title": "数学分析(B2)：2024春至2026春",
+      "text": "B2 比 B1 偏计算。2024 春有 11 条可读点评：一位从其他班转来的学生说他讲解定义到位，常指出书上的错误，会给偏计算的 B2 补上严谨证明，讲二重、三重积分时会画图，缺点是讲得稍快 [27]；作业不算多，助教负责，有学生说考试里出现的题型与课上讲过的例题相近 [28, 29]。这一届不点名、不小测，平时分只看作业 [30, 31]。给分上，基础薄弱的学生给出两个具体案例：期中 17、期末 59，最后捞到 60 [32]；另一期中 54、期末 20，按 0.3、0.35、0.35 折算约 57，也捞到 60 [33]，评论区还有学生认为总评 50 以上多数老师都会捞到 60。有学生说 2.7“已经狠狠捞了” [34]，也有学生说卡在档位边缘会被捞一把 [29, 31]。反面意见同样具体：一位期中考砸的学生说“没看出来哪里捞”，按 3:3.5:3.5 直出，最后重修 [35]。也有 2024 春学生总结，老师对低分同学查卷时会大力捞，对头部基本按实算，不会因优秀率限制向下调分 [36]。\n\n2025 春只有 4 条可读点评。这一届按 2:3:5 计分且不调分，有学生说期中期末都在中位数以上只拿到 3.0，“绩点略显惨淡” [37]；另一位说 2025 年 B2 因 2:3:5 和不调分，实际绩点不好看 [38]。老师带病上课被多次提到，这学期还因家人病重请吴天老师代了约两周课 [37, 39]。也有学生说这届期末是近几年最简单的一次，自己期中 85+、期末 95+，总评 95，像是严格按 2:3:5 [39]；另一位说老师班上优秀率常年 50 往上，但班很卷 [40]。点名主要针对两次以上不交作业的学生 [39]。同一年还有一个“数学分析(B2)（王建伟, 吴天）”（MATH100703）的合开页面，暂无点评 [41]。\n\n2026 春的 4 条点评把重点放在进度和考试。有人说这学期 16 周就结课，后面都是助教习题课；书上带星号的章节（9.6 的一部分、9.7、11.6、11.8、12.3〔该生不确定是否讲过〕、13.2）没有讲，期末却考了不少 11.6 的内容，提醒介意覆盖面的同学注意 [42]。同一位学生说期中计算量大但不算难，班级中位数 84；期末年级统一改卷，过程分争议大，自己查卷从 80 改回 88，期中 97，最终总评 95 [42]。另一位说王老师讲课有感染力、吐字和板书清楚，给分也不错：老师会根据期中期末情况调整总评比例，对 89、94 这类分数手动加 1 分，还曾在课上用“思考题”（学生戏称“抢分赛”）给做得又快又准的学生加 1—2 分总评 [43]。一位只去了三分之一课的学生认为他讲得有逻辑、进度比其他班快约一周、助教批作业松、B2 比 B1 简单，但提醒这通常是少年班学院的班，平均分偏高，非少院学生慎选 [44]。另一位说这学期基本没有点名，也没有回答问题环节，课堂以证明定理和讲例题为主，讲得扎实，可以放心选 [45]。"
+    },
+    {
+      "title": "给分、竞争与选课的分歧",
+      "text": "把 2024 春以来的 37 条可读点评放在一起，教学态度上的评价几乎是一边倒的：认真、板书清楚、愿意课后答疑、补充题多 [10, 11]。分歧集中在两件事：给分究竟算不算“好”，以及要不要承担少年班/竞赛生集中带来的竞争。\n\n给分方面，说“超好”“会捞”的案例多集中在两种情形：一是低分学生被拉到及格，如 2024 春的 57 分和期中 17/期末 59 都被捞到 60 [32, 33]；二是卡在 89、94 等档位边缘时手动加 1 分，例如 2024 秋的 94 调到 95、96.8 调到 97，2026 春的 89/94 手动调整和思考题加分 [17, 22, 43]。但“不捞”同样有具体记录：2024 秋有学生说 84 就是 84 [24]，2024 春有学生按 3:3.5:3.5 直出后重修 [35]，2025 春有学生说全年级一分不捞、中位数对应 3.0 [37]。2025 秋还有学生称教务处强制规定不调分、考多少算多少，自己 92 拿到 4.0 [46]。关于教务处的口径，学生转述也不一致：2024 秋、2025 春有学生说学校禁止调分，2025 秋又有学生说老师会为超过 40% 的优秀率去争，2023 秋学生说班级优秀率最后保住了 40% 多 [12, 13, 36, 37]。这些说法对应不同学期，不能简单合并成“他给分很松”或“他给分很严”。\n\n竞争方面，多届学生都提醒：他的班常有少年班学院置课或大量竞赛背景学生，均分和中位数常比普通班高，同一张卷子的分数在别的班可能更高一档 [10, 11]。2023 秋有学生给出期中 92、期末 80、总评 87，说同样的分数在别的班能稳拿 4.0 [10]；2024 秋也有学生用“苕皮有点多，压力好大”形容班级 [26]。但反例也存在：2024 秋有学生说班并不算特别卷、考试也不难，自己 99/91 拿了 4.3 [20]；2025 秋有学生说没有竞赛基础、坚持听课也能拿 3.7 左右 [19]。更稳妥的判断是看当年是否少年班置课、自己的目标是不是绩点，而不是只看往年平均分。"
+    },
+    {
+      "title": "其他课程与招生信息",
+      "text": "更早的课程没有 2024—2026 年的新帖，这里只交代页面存在：单变量微积分（2015—2019 秋，8 条点评）[47]、多变量微积分（2016—2019 春，7 条）[48]、复变函数B（2007 秋、2012 秋、2020 秋，6 条）[49]、复变函数A（2008—2014 秋，4 条）[50]、数理方程A（2014—2017 春，5 条）[51]、2015 春与邓继胜合授的数理方程A（3 条）[52]、数理方程B（2013 春、2011 春，1 条）[53]、初等数论（1 条）[54]。合授的数理方程A页面中，只有明确点名王建伟或“王老师”的反馈才能归到他，未点名的评论不计入 [52]。数学分析(2)（2003 春）[55]、数学分析(3)（2003 秋）[56]、线性代数 [57]、线性代数(B1) [58]、计算数论 [59] 以及 2025 春合开的数学分析(B2) [41] 均无点评。\n\n招生与联系方面，个人主页的招生信息、学生信息、科研项目都没有内容，教师检索数据里的硕士生导师、博士生导师字段为空 [3, 6, 7]；公开页面没有列出研究生招生要求、名额或本科生进组机会。评课社区只显示本科课程，不能据此推断他是否招收研究生。能确认的联系方式是学院师资页上的 wangjw@ustc.edu.cn 和办公地点 1322 [2]；有意报考或联系进组的学生，最好直接向学院或本人确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s76106257c5ea1645",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:36:00.707Z",
+      "content_hash": "60d6274755ba7ee51b81d0ce52386911253c48e2c2daef85c144131540c6666c",
+      "coverage": "full",
+      "evidence_hash": "528cac0dfe4f2a4eb1cda19258b0ed181bfd454c2d17740460084b9be2c33207"
+    },
+    {
+      "source_id": "sbe8abedb00d78455",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "e25acfa51b3440c112018e0cc9523db7989a33a6a9721d2ae87b516f219a040d",
+      "coverage": "structured",
+      "evidence_hash": "c7707f0e37b54b71b95a62c315964e71024e7f9cbc29ed4981fa93c4ce2ef7e1"
+    },
+    {
+      "source_id": "s348d6e592ff4827c",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "2695fa541a6be2a1ac6d5bcfd17d6e73ad9e68d279a9229ae738af9e477cd5b2",
+      "coverage": "structured",
+      "evidence_hash": "b96cf40db57ff3618be789d14aeee2d16ecd38bbac5e99c544b515ca0a3e615f"
+    },
+    {
+      "source_id": "s3b463188c004022c",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/yjfx/70345/content/3060.htm",
+      "title": "中国科学技术大学 王建伟--中文主页-- 代数",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa87861fac5a463c8",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zhym/70352/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--教学研究",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdb15389aebbf325c",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zsxx/70357/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb82c051d33e331c0",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/kyxm/70351/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--科研项目",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9c3428d8f039c88e",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/lwcg/70348/content/1552.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--论文成果详情",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6c4e0923c3804acb",
+      "url": "https://icourse.club/teacher/258/",
+      "title": "王建伟 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s94ed4002b7efb315",
+      "url": "https://icourse.club/course/12834/",
+      "title": "数学分析(B1)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6de987232c1022e2",
+      "url": "https://icourse.club/course/20152/",
+      "title": "数学分析(B2)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d45fce268d1c13e",
+      "url": "https://icourse.club/course/12834/#review-99786",
+      "title": "数学分析(B1)学生点评（2025秋）#review-99786",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf269ffc96d48fc1b",
+      "url": "https://icourse.club/course/12834/#review-99438",
+      "title": "数学分析(B1)学生点评（2025秋）#review-99438",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc4531ac5eef80dc2",
+      "url": "https://icourse.club/course/12834/#review-99652",
+      "title": "数学分析(B1)学生点评（2025秋）#review-99652",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7559db21cbc4961a",
+      "url": "https://icourse.club/course/12834/#review-95263",
+      "title": "数学分析(B1)学生点评（2024秋）#review-95263",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e7d1802c72068b4",
+      "url": "https://icourse.club/course/12834/#review-101303",
+      "title": "数学分析(B1)学生点评（2025秋）#review-101303",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s64b9908ac970a64a",
+      "url": "https://icourse.club/course/12834/#review-90456",
+      "title": "数学分析(B1)学生点评（2024秋）#review-90456",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s05dcf53220ecba36",
+      "url": "https://icourse.club/course/12834/#review-90964",
+      "title": "数学分析(B1)学生点评（2024秋）#review-90964",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6b60b524dd3d7017",
+      "url": "https://icourse.club/course/12834/#review-100981",
+      "title": "数学分析(B1)学生点评（2025秋）#review-100981",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e68540e62e60a86",
+      "url": "https://icourse.club/course/12834/#review-90482",
+      "title": "数学分析(B1)学生点评（2024秋）#review-90482",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92c1e39597cd4b94",
+      "url": "https://icourse.club/course/12834/#review-100417",
+      "title": "数学分析(B1)学生点评（2025秋）#review-100417",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc17339efd1b90c62",
+      "url": "https://icourse.club/course/12834/#review-90488",
+      "title": "数学分析(B1)学生点评（2024秋）#review-90488",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s197d5a9b4088356a",
+      "url": "https://icourse.club/course/12834/#review-100180",
+      "title": "数学分析(B1)学生点评（2025秋）#review-100180",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s53cc8bd29c77e5be",
+      "url": "https://icourse.club/course/12834/#review-96258",
+      "title": "数学分析(B1)学生点评（2024秋）#review-96258",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s07bdea2721f0353b",
+      "url": "https://icourse.club/course/12834/#review-91892",
+      "title": "数学分析(B1)学生点评（2024秋）#review-91892",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sab465e56e6bff385",
+      "url": "https://icourse.club/course/12834/#review-87808",
+      "title": "数学分析(B1)学生点评（2024秋）#review-87808",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc0c28e19709f3f9a",
+      "url": "https://icourse.club/course/20152/#review-86641",
+      "title": "数学分析(B2)学生点评（2024春）#review-86641",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5526cd30708284d3",
+      "url": "https://icourse.club/course/20152/#review-86991",
+      "title": "数学分析(B2)学生点评（2024春）#review-86991",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scb04b3b7f836dc19",
+      "url": "https://icourse.club/course/20152/#review-85999",
+      "title": "数学分析(B2)学生点评（2024春）#review-85999",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s43fea0fea5cf4fcd",
+      "url": "https://icourse.club/course/20152/#review-85690",
+      "title": "数学分析(B2)学生点评（2024春）#review-85690",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7e170634511c5695",
+      "url": "https://icourse.club/course/20152/#review-85971",
+      "title": "数学分析(B2)学生点评（2024春）#review-85971",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8908af99287bda8f",
+      "url": "https://icourse.club/course/20152/#review-86808",
+      "title": "数学分析(B2)学生点评（2024春）#review-86808",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9bef0809da14985e",
+      "url": "https://icourse.club/course/20152/#review-87014",
+      "title": "数学分析(B2)学生点评（2024春）#review-87014",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e5c69185b5eb798",
+      "url": "https://icourse.club/course/20152/#review-87104",
+      "title": "数学分析(B2)学生点评（2024春）#review-87104",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf1143ba6d2ccd6cf",
+      "url": "https://icourse.club/course/20152/#review-85967",
+      "title": "数学分析(B2)学生点评（2024春）#review-85967",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9646634ffbc18e3b",
+      "url": "https://icourse.club/course/20152/#review-87132",
+      "title": "数学分析(B2)学生点评（2024春）#review-87132",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sffdd9ec6f66c5ebd",
+      "url": "https://icourse.club/course/20152/#review-96259",
+      "title": "数学分析(B2)学生点评（2025春）#review-96259",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa1e1fb6dc8aa4a9f",
+      "url": "https://icourse.club/course/20152/#review-95262",
+      "title": "数学分析(B2)学生点评（2025春）#review-95262",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf936e4abd8b373ee",
+      "url": "https://icourse.club/course/20152/#review-96508",
+      "title": "数学分析(B2)学生点评（2025春）#review-96508",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc581dbcc40f13429",
+      "url": "https://icourse.club/course/20152/#review-97025",
+      "title": "数学分析(B2)学生点评（2025春）#review-97025",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1418f99f64888ef3",
+      "url": "https://icourse.club/course/25662/",
+      "title": "数学分析(B2)（王建伟, 吴天） - USTC评课社区（2025春，暂无评价）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s15f17094d25f6ed5",
+      "url": "https://icourse.club/course/20152/#review-103257",
+      "title": "数学分析(B2)学生点评（2026春）#review-103257",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s79e55a015062922e",
+      "url": "https://icourse.club/course/20152/#review-104900",
+      "title": "数学分析(B2)学生点评（2026春）#review-104900",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6fbaf5c4a259bb71",
+      "url": "https://icourse.club/course/20152/#review-104729",
+      "title": "数学分析(B2)学生点评（2026春）#review-104729",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s172fe65d5502e2b0",
+      "url": "https://icourse.club/course/20152/#review-105759",
+      "title": "数学分析(B2)学生点评（2026春）#review-105759",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac611619ec1a1225",
+      "url": "https://icourse.club/course/12834/#review-100622",
+      "title": "数学分析(B1)学生点评（2025秋）#review-100622",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sca19bc68e2206cb4",
+      "url": "https://icourse.club/course/1211/",
+      "title": "单变量微积分（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5021a0f70a6e14cc",
+      "url": "https://icourse.club/course/12377/",
+      "title": "多变量微积分（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s82c3d0aaab7eb676",
+      "url": "https://icourse.club/course/1681/",
+      "title": "复变函数B（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s243c2e1cad194c73",
+      "url": "https://icourse.club/course/1655/",
+      "title": "复变函数A（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s29f972bc2294ad9d",
+      "url": "https://icourse.club/course/2978/",
+      "title": "数理方程A（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7ee888fb4ec056f",
+      "url": "https://icourse.club/course/2979/",
+      "title": "数理方程A（王建伟, 邓继胜） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sab67c8aefc7c99b5",
+      "url": "https://icourse.club/course/2998/",
+      "title": "数理方程B（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e1f12f88d0542f4",
+      "url": "https://icourse.club/course/942/",
+      "title": "初等数论（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfba7cf5fa6131eb0",
+      "url": "https://icourse.club/course/2815/",
+      "title": "数学分析(2)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa8e18b8a8f31ceca",
+      "url": "https://icourse.club/course/2823/",
+      "title": "数学分析(3)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd914731ac83fbdbd",
+      "url": "https://icourse.club/course/5452/",
+      "title": "线性代数（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s179133e0f692dc14",
+      "url": "https://icourse.club/course/5486/",
+      "title": "线性代数(B1)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6fcd16d90243c703",
+      "url": "https://icourse.club/course/6076/",
+      "title": "计算数论（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.071Z",
+  "verified_at": "2026-12-30T02:09:06.984Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "d685586fa35297c35a27e607e0688763aa11bade75d3f6b1f0e31d6f640eb5f0",
+  "audit": "2026-12-30核查。清单[1]–[10]逐条打开：[1]教师检索接口第16/26页含王建伟条目（数学系、数学科学学院、副教授，gtutor/doctorTutor为空）；[2]个人主页标副教授、博士、研究方向代数；[3]数学院师资页列副教授、代数、wangjw@ustc.edu.cn、1322；[4]–[9]教学研究及教学资源/授课/成果/获奖/招生六栏为空或共0条；另读研究领域页（仅代数）、论文成果页与详情（唯一条2012年Economic Theory论文、未列作者，未据此推断研究）。评课社区搜课程两页共16门课，均归教师页258（页面标126条点评、方向数论）；16个课程页全部打开。B1页标52条、未登录可读49条（注5位用户删评）；B2页标39条、可读33条（注3位删评）；删除或未渲染内容未采用。2024春以来可读37条：B1 2025秋8、2024秋10；B2 2024春11、2025春4、2026春4。B2 2025春另有与吴天合开MATH100703页0条点评。合授2979页3条中仅明确点名王建伟/王老师的2条可归个人，未点名评论未归个人。旧课程点评均在2013—2020年（复变B 6条全为2020秋且含2条助教帖），正文仅列页面存在。未使用平台AI总结、评分推测、其他教师点评或受限内容，未披露学生身份。",
+  "library": [
+    {
+      "id": "s7dfe6f7a0fb4979c",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:36:00.707Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5aeb0f9d7754b406",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s86aa06560e558235",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s60a53966125b0838",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/yjfx/70345/content/3060.htm",
+      "title": "中国科学技术大学 王建伟--中文主页-- 代数",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se94aa30a91487c1e",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zhym/70352/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd976a6282a8b343e",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/zsxx/70357/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf17cb72764d3182b",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/kyxm/70351/list/index.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--科研项目",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf3efa319a9144517",
+      "url": "https://faculty.ustc.edu.cn/wangjianwei/zh_CN/lwcg/70348/content/1552.htm",
+      "title": "中国科学技术大学 王建伟--中文主页--论文成果详情",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa338ee97f20c0989",
+      "url": "https://icourse.club/teacher/258/",
+      "title": "王建伟 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s81d788731565f216",
+      "url": "https://icourse.club/course/12834/",
+      "title": "数学分析(B1)学生点评（2025秋）#review-100622",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0f4891507d6fa7a0",
+      "url": "https://icourse.club/course/20152/",
+      "title": "数学分析(B2)学生点评（2026春）#review-105759",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s79629a8a4d754e44",
+      "url": "https://icourse.club/course/25662/",
+      "title": "数学分析(B2)（王建伟, 吴天） - USTC评课社区（2025春，暂无评价）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7e3629404ec09822",
+      "url": "https://icourse.club/course/1211/",
+      "title": "单变量微积分（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0aed3c49b5481e07",
+      "url": "https://icourse.club/course/12377/",
+      "title": "多变量微积分（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa09e971018474cbc",
+      "url": "https://icourse.club/course/1681/",
+      "title": "复变函数B（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb12d1a893088994a",
+      "url": "https://icourse.club/course/1655/",
+      "title": "复变函数A（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sffd54c856839011c",
+      "url": "https://icourse.club/course/2978/",
+      "title": "数理方程A（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb054fac41e2247db",
+      "url": "https://icourse.club/course/2979/",
+      "title": "数理方程A（王建伟, 邓继胜） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s97ff736dac99b8b4",
+      "url": "https://icourse.club/course/2998/",
+      "title": "数理方程B（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8d30b8f1106430c4",
+      "url": "https://icourse.club/course/942/",
+      "title": "初等数论（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s60f83af670f0fd09",
+      "url": "https://icourse.club/course/2815/",
+      "title": "数学分析(2)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s94ca64a3f20f7aa7",
+      "url": "https://icourse.club/course/2823/",
+      "title": "数学分析(3)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a9d970bbe7bd2d",
+      "url": "https://icourse.club/course/5452/",
+      "title": "线性代数（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s45ff43df45371b03",
+      "url": "https://icourse.club/course/5486/",
+      "title": "线性代数(B1)（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2929c97e0d9346c3",
+      "url": "https://icourse.club/course/6076/",
+      "title": "计算数论（王建伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:09:06.984Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/258/",
+      "status": "confirmed",
+      "basis": "教师页名下16门课全部是数学科学学院本科数学课（数分B1/B2、微积分、复变函数、数理方程、初等/计算数论、线性代数），与学院师资页数学系副教授王建伟（方向代数、wangjw@ustc.edu.cn、办公1322）及教师名录唯一匹配；课程页均标开课单位数学科学学院，2025秋/2024秋数分B1为少年班学院置课，点评多次点名王建伟/wjw。教师页未直接给出工号或邮箱，但姓名、院系、课程集合和学期相互吻合，无同名数学教师候选。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "数学分析(B1)",
+      "code": "MATH100608",
+      "terms": [
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12834/"
+    },
+    {
+      "name": "数学分析(B2)",
+      "code": "MATH100708",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20152/"
+    },
+    {
+      "name": "多变量微积分",
+      "code": "00151302",
+      "terms": [
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春"
+      ],
+      "url": "https://icourse.club/course/12377/"
+    },
+    {
+      "name": "复变函数B",
+      "code": "00154807",
+      "terms": [
+        "2020秋",
+        "2012秋",
+        "2007秋"
+      ],
+      "url": "https://icourse.club/course/1681/"
+    },
+    {
+      "name": "单变量微积分",
+      "code": "00151205",
+      "terms": [
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/1211/"
+    },
+    {
+      "name": "数理方程A",
+      "code": "001506",
+      "terms": [
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/2979/"
+    },
+    {
+      "name": "数理方程A",
+      "code": "00150602",
+      "terms": [
+        "2017春",
+        "2015春",
+        "2014春"
+      ],
+      "url": "https://icourse.club/course/2978/"
+    },
+    {
+      "name": "复变函数A",
+      "code": "00150502",
+      "terms": [
+        "2014秋",
+        "2013秋",
+        "2011秋",
+        "2010秋",
+        "2008秋"
+      ],
+      "url": "https://icourse.club/course/1655/"
+    },
+    {
+      "name": "初等数论",
+      "code": "00100501",
+      "terms": [
+        "2011秋",
+        "2010秋",
+        "2009秋",
+        "2008春",
+        "2006春",
+        "2005春",
+        "2004春"
+      ],
+      "url": "https://icourse.club/course/942/"
+    },
+    {
+      "name": "数理方程B",
+      "code": "00154905",
+      "terms": [
+        "2013春",
+        "2011春"
+      ],
+      "url": "https://icourse.club/course/2998/"
+    },
+    {
+      "name": "数学分析(2)",
+      "code": "00100201",
+      "terms": [
+        "2003春"
+      ],
+      "url": "https://icourse.club/course/2815/"
+    },
+    {
+      "name": "数学分析(3)",
+      "code": "00100301",
+      "terms": [
+        "2003秋"
+      ],
+      "url": "https://icourse.club/course/2823/"
+    },
+    {
+      "name": "线性代数",
+      "code": "00151405",
+      "terms": [
+        "2010春",
+        "2005秋",
+        "2004秋",
+        "2002秋"
+      ],
+      "url": "https://icourse.club/course/5452/"
+    },
+    {
+      "name": "线性代数(B1)",
+      "code": "MATH100907",
+      "terms": [
+        "2012春"
+      ],
+      "url": "https://icourse.club/course/5486/"
+    },
+    {
+      "name": "计算数论",
+      "code": "00101901",
+      "terms": [
+        "2007春",
+        "2006秋",
+        "2006春",
+        "2005春",
+        "2004秋",
+        "2004春",
+        "2002秋"
+      ],
+      "url": "https://icourse.club/course/6076/"
+    },
+    {
+      "name": "数学分析(B2)",
+      "code": "MATH100703",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25662/"
+    }
+  ]
+}

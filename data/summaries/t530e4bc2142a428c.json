@@ -1,0 +1,279 @@
+{
+  "author": "TwinJades",
+  "overview": "潘东方是中国科学技术大学国家示范性微电子学院特任教授，博士生导师、硕士生导师 [1, 2]。他毕业于中国科学技术大学，获工学博士学位，研究方向为功率/射频集成电路设计，具体包括全集成隔离电源芯片、硅基射频/毫米波收发芯片、CMOS 功率放大器和高速数字隔离器等 [2]。",
+  "sections": [
+    {
+      "title": "研究与代表性工作",
+      "text": "主页把他的研究概括为提出高效率、高功率密度的电路拓扑和低 EMI 控制技术，方向覆盖隔离电源、射频/毫米波收发、功率放大和数字隔离等 [2]。从“科学研究”栏列出的代表性论文看，隔离电源是他近几年较集中的一条线：2021 年 ISSCC 的封装内变压器隔离 DC-DC 采用玻璃基扇出型晶圆级封装，峰值效率 46.5%、功率密度 50 mW/mm²，页面标注为中科大首篇 ISSCC 论文；2025 年 ISSCC 的 2 W、峰值效率 53.2% 多核隔离 DC-DC 采用嵌入式磁芯变压器，满足 CISPR-32 Class-B 的 EMI 限值，输出纹波低于 5 mV；2026 年 ISSCC 的单变压器多输出隔离 DC-DC 峰值效率 68%，带稳压负轨，论文标注他与他人为共同第一作者；2026 年 JSSC 则讨论用互补边沿对齐和自适应过补偿抑制辐射 EMI [3]。\n\n射频方向列出的代表性论文集中在 76–81 GHz 汽车雷达接收机、77 GHz 功率放大器，以及 W/E/Ka 波段的移相器、四倍频器和相控阵前端等。具体包括 76–81 GHz 四通道数字控制 CMOS 接收机（TCAS-I，2021）、面向多模汽车雷达的 77 GHz 数字功率控制功率放大器（TCAS-II，2023），以及 28 nm CMOS 工艺下的 77 GHz 功率放大器（TMTT，2025）、W 波段有源移相器（MWTL，2024）、E 波段四倍频器（MWTL，2025）和 Ka 波段折叠相控阵收发前端（TCAS-II，2025）等 [3]。\n\n按主页介绍，他在国际期刊和会议发表论文 50 余篇，其中以第一作者在 ISSCC 和 JSSC 发表 9 篇，以第一/通讯作者在 IEEE TMTT、TCAS-I/II、CICC、ESSERC 和 IEEE MWTL 等发表 20 余篇；主持多项国家自然科学基金及企业技术攻关项目，并推动多项成果转化。他是 IEEE 高级会员，担任 IEEE ICTA 技术委员会成员及分会场主席、《微电子学》青年编委 [2]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页的教学信息列出两门课：本科生《模拟集成电路设计》（课程号 21900301）和研究生《射频集成电路设计》（课程号 ELEC6403P02）[4]。截至 2026 年 12 月 30 日，在 USTC 评课社区按“潘东方”检索，只出现这两门课，课程号与主页一致，且都归在同一个教师页下 [5, 6]。\n\n### 模拟集成电路设计（本科，程林、潘东方合授）\n\n评课社区该课程页显示开课单位为微电子学院，3.0 学分，本科计划内专业核心课，学期列有 2026春、2025春和 2023春 [7]。教师页统计他名下有 2 门课、6 条点评 [6]；课程页显示 6 人评价，学期筛选标为 2026春 2 条、2025春 4 条，但截至 2026 年 12 月 30 日公开可读正文的原帖只有 5 条，分别为 2025春 3 条和 2026春 2 条 [7]。评课社区上没有他名下 2024 年的课程记录，2023春 也没有公开点评 [6, 7]。\n\n这些原帖都没有点名具体是哪位老师，因此下面的内容只能看作这门合授课的整体反馈，不能全部算到潘东方个人身上。\n\n**2025春**的 3 条可读原帖都谈到了学习这门课的吃力之处。3 月中旬的一位学生说老师讲得很好，但自己感觉快跟不上了，并把作业量标为“很多” [8]。期末后的一位匿名学生说课程确实很难，认真听也常跟不上，还要课后看书，不过认为平时小测对学习有帮助，让自己期末复习不至于太吃力 [9]。另一位期末后发帖的学生把难度标为“中等”，但觉得 PPT 有些地方看不懂，举的例子是共源共栅中共栅管因断路而噪声电流抵消的解释；他提到假期冲掉太多课，最后两章只是过了一遍，考试对这部分也考得浅。他还说老师水平很高，同学们不太敢提问，并建议把单极放大器一章反复看，因为后续问题大多要依赖小信号模型 [10]。\n\n考试细节主要来自两位期末后发帖的学生。一位匿名学生说简答题占 48 分，大题不算难，其中两道就是作业里的电路图，最后一题是课上讲过的差分放大器共模抑制比，老师上课时还暗示过可能考；考试延长了半小时，他觉得时间还算充裕 [9]。另一位学生说当年是闭卷，题量特别大、确实看不完，简答题很多，例如问沟道调制效应的原因和影响，大题涉及单极放大器、噪声和五管 OTA 的共模抑制比，最后一项老师上课时要求大家自己会推导 [10]。两人的时间感受并不一样：一位认为延长后够用，另一位则觉得题量吃力。\n\n给分细节来自学生转述，课程页没有官方说明。匿名帖提到“据说卷面成绩一半上 60”和“开根号乘 10”的调分方式 [9]；另一位学生说平时分据说是交作业就给满，小测比较难但据老师说也算满分，老师还出过两次特别简单的小测，并写到“具体是 28 开”，原帖没有说明是哪两项的比例 [10]。2025春 三条原帖的评分标签也不完全一致：两条把给分标为“超好”，一条标为“一般”；作业量两条选“中等”，一条选“很多” [8, 9, 10]。\n\n**2026春**的 2 条可读原帖差异更明显。一位学生说老师讲课很好、收获很大，但课程本身难度大、想跟上不容易，作业量标为“中等”，给分标为“超好” [11]。另一位学生把作业量标为“很多”、给分标为“一般”，认为课程内容多、作业题非常难，不过老师上课基本能讲明白，除了定量计算还教了不少培养直觉和定性判断的办法；他说考试比作业和小测仁慈，前面的简答题只要上课认真听，就算不会用公式也能答，只靠 PPT 和作业题则答不出来，后面的大题也比作业简单 [12]。两位都没有说明 2026春 是否闭卷、考试时长多少，因此不能确定考试形式是否与 2025春 相同。\n\n5 条原帖中，4 条把课程难度标为“困难”，1 条标为“中等”；作业量在“中等”和“很多”之间，给分则有“超好”和“一般”两种评价。多数学生提到课程本身难、内容多、跟上不容易，2025春 唯一标“中等”的学生也认为 PPT 有些地方看不懂。样本每学期只有 2—3 条，且是合授课，只能作为个体体验参考，不能据此推断潘东方个人的课堂风格。\n\n### 射频集成电路设计（研究生）\n\n评课社区有《射频集成电路设计》（ELEC6403P02）2026秋 课程页，开课单位为集成电路学院（国家示范性微电子学院），课程类别为研究生课程、层次为硕士，3.5 学分，教学类型为理论实践课；截至 2026 年 12 月 30 日页面暂无评价 [13]。目前没有这门课的学生反馈可供参考。"
+    },
+    {
+      "title": "招生与进组信息",
+      "text": "个人主页的招生信息栏显示“暂无内容”，没有列出招生方向、当年名额、申请方式，也没有课题组规模、学生培养或本科进组的信息 [2, 14]。主页的邮箱栏显示为一段编码字符，页面上没有其他联系方式 [2]。页面标注他是博士生导师、硕士生导师 [1, 2]，但这只是导师资格，不等于现在还有名额。想了解是否招生或进组，需要向学院或本人确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s35fb017590783d5e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "content_hash": "992fac662ff3275689c408fd0b81cf079edb869b9a2f4f48091fb323e206991c",
+      "coverage": "structured",
+      "evidence_hash": "f43cf2f86b06ea794670f7a6d39dc557545ed737e12492b47289fdb8b6f2763e"
+    },
+    {
+      "source_id": "s36daf6899ce21f3b",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:00.637Z",
+      "content_hash": "f16c179d15109b8300934d3cf70c3c6d58fc78615a3752b470d6b2da335040dd",
+      "coverage": "full",
+      "evidence_hash": "bdaedcf81ea82d1e2cb2a603ceabfb7991b333f91d31dc65a23d2ed816d062e9"
+    },
+    {
+      "source_id": "sacfc1399d7afbb1f",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997614/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se6c1743cb8956acc",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997615/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a6f54370d35ebbf",
+      "url": "https://icourse.club/search/?q=%E6%BD%98%E4%B8%9C%E6%96%B9",
+      "title": "搜索课程「潘东方」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9203dd3a797021b9",
+      "url": "https://icourse.club/teacher/18059/",
+      "title": "潘东方 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2cd76c3ca4a50bae",
+      "url": "https://icourse.club/course/23068/",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1c9d940ba9ac609d",
+      "url": "https://icourse.club/course/23068/#review-92339",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-92339）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s00179eb3cfd86b7c",
+      "url": "https://icourse.club/course/23068/#review-95826",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-95826）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9780f56981062521",
+      "url": "https://icourse.club/course/23068/#review-95229",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-95229）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb214bf3a6343e5af",
+      "url": "https://icourse.club/course/23068/#review-104284",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-104284）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seda8f0cf0ef4d0ec",
+      "url": "https://icourse.club/course/23068/#review-103330",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-103330）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s702e830e2bc10e59",
+      "url": "https://icourse.club/course/26993/",
+      "title": "射频集成电路设计（潘东方） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77c030876923e493",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997617/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.111Z",
+  "verified_at": "2026-12-30T02:17:13.331Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "4196ad623e2bdeae45fcb320534c5c28ce68edd3e8a463d34b2bbd36d500755a",
+  "audit": "2026-12-30以read逐条打开任务6条链接及主页子页、英文页和评课社区后续页面。教师名录第4页返回JSON（totalnum 2510、totalpage 26、返回pageindex 3），含潘东方（a=7397，单位国家示范性微电子学院，学院微电子学院，特任教授，硕士生/博士生导师，链接指向pandongfang）；中文主页、科学研究、教学信息、获奖信息、招生信息、研究方向页及英文页均已读。获奖信息、招生信息显示“暂无内容”；英文页的教育背景、任职、研究组、课程等栏显示No content。评课社区按姓名搜课程返回2门（23068、26993），search-reviews返回5条，教师页teacher/18059显示2门课、6个点评、平均分9.67。23068《模拟集成电路设计》为程林、潘东方合授，课程号21900301，列2026春/2025春/2023春，统计6人评价/6条点评；按学期筛选为2026春2条、2025春4条，但公开页面实际可读正文的原帖共5条（2025春3条：#review-92339、#review-95826、#review-95229；2026春2条：#review-104284、#review-103330），缺的1条2025春点评未公开展示，未纳入。26993《射频集成电路设计》为潘东方2026秋，课程号ELEC6403P02，0条评价；2024年无其名下课程记录；另查22484为程林单独2023春同课号页面，0评价，未采用。身份以课程号与主页教学信息一致、教师页归属及开课单位相符确认；合授未分工、原帖未点名个人，正文按合授课整体反馈表述，未使用平台AI、评分推测或其他教师点评。",
+  "library": [
+    {
+      "id": "s23cc272289906350",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=4&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 4 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.879Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saba23dd3149549a5",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:00.637Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s45c730252ec59d62",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997614/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1b91f6a1eb6c8b80",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997615/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scd2c153a86ff6f1f",
+      "url": "https://icourse.club/teacher/18059/",
+      "title": "潘东方 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s37118767604d068f",
+      "url": "https://icourse.club/course/23068/",
+      "title": "模拟集成电路设计（程林, 潘东方） - USTC评课社区（#review-103330）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1a7aca4273dbb445",
+      "url": "https://icourse.club/course/26993/",
+      "title": "射频集成电路设计（潘东方） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb6eb98ea19efb949",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/zdylm/997617/list/index.htm",
+      "title": "中国科学技术大学 潘东方--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:17:13.331Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E6%BD%98%E4%B8%9C%E6%96%B9",
+      "status": "confirmed",
+      "basis": "按姓名检索仅返回2门课程（23068、26993），都指向同一教师页 teacher/18059，没有出现第二个同名候选；课程号 21900301、ELEC6403P02 与个人主页教学信息一致。"
+    },
+    {
+      "url": "https://icourse.club/teacher/18059/",
+      "status": "confirmed",
+      "basis": "教师页列《模拟集成电路设计》（程林, 潘东方；课程号 21900301）和《射频集成电路设计》（潘东方；课程号 ELEC6403P02）；两门课的课程号与个人主页教学信息逐字一致，开课单位（微电子学院、集成电路学院（国家示范性微电子学院））与教师名录及主页院系相符。点评均未点名区分两位合授教师。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "模拟集成电路设计",
+      "code": "21900301",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/23068/"
+    },
+    {
+      "name": "射频集成电路设计",
+      "code": "ELEC6403P02",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26993/"
+    }
+  ]
+}

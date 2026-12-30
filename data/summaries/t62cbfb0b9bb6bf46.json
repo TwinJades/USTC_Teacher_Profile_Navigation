@@ -1,0 +1,573 @@
+{
+  "author": "TwinJades",
+  "overview": "单革是中国科学技术大学生命科学与医学部（基础医学院）的讲席教授、博士生导师，学院教师页介绍他为国家杰出青年基金获得者 [1, 2]。他1995年获兰州大学细胞生物学学士学位，1998年在中国科学院上海细胞生物学研究所获发育生物学硕士学位，后在美国佐治亚州立大学获神经生物学博士学位，并在埃默里大学和耶鲁大学从事博士后研究（耶鲁导师 Sidney Altman 是核酶发现者之一、1989年诺贝尔化学奖得主）；2010年进入中国科学技术大学工作 [1, 2]。他的研究长期围绕基因表达调控和非编码RNA的功能与作用机理展开 [1, 2]。",
+  "sections": [
+    {
+      "title": "研究：非编码RNA怎么生成、怎么降解，在疾病里起什么作用",
+      "text": "主页列出的三个方向是：环境通过非编码RNA调控动物基因表达；环形RNA、反义RNA等非编码RNA在动物细胞中的调控与功能；转录及转录后调控在秀丽线虫和小鼠神经发育中的作用 [1]。实验室网站说明，他们用秀丽线虫、哺乳动物细胞培养和小鼠等模型开展研究，具体工作包括用细胞培养和病理样本研究经典管家RNA与新非编码RNA在正常、异常细胞中的功能，神经干细胞中非编码RNA对增殖和分化的影响，以及线虫中microRNA和环境因素反应 [3, 4]。主页简介称，实验室成立以来发现了 EIciRNA、5S-OT、ASAT siRNA、tiny RNA、针对 p53 点突变的适配体RNA等新类型，并研究其功能、作用机理和相应方法 [1]。\n\n近几年的代表论文集中在环形RNA的生成与降解。2024年《Genome Research》的工作开发了从高通量测序数据鉴定外显子-内含子环形RNA（EIciRNA）的 FEICP 流程，发现这类RNA比普通外显子环形RNA更长、主要定位在细胞核、组织特异性高且在脑中富集；计算分析和全基因组 CRISPR 筛选显示 SRSF1 结合其保留的内含子并抑制多数 EIciRNA 生成，而 EIciLIMK1 能在顺式增强 LIMK1 表达、促进神经元分化 [5]。实验室网站还提供了 EIciRNA 识别流程的下载 [6]。同年《Molecular Cell》用全基因组 CRISPR 敲除筛选找到 RNA 结合蛋白 ZC3H14，它结合外显子-内含子边界和 3′ UTR，通过二聚化及与剪接体结合促进反向剪接；Zc3h14 敲除小鼠精子发生受扰、睾丸内环形RNA水平下降，人类 ZC3H14 表达水平与非梗阻性无精症相关 [7]。2025年《Circulation》报道解旋酶 SUPV3L1 与核酸内切酶 ELAC2 组成的复合物会快速降解线粒体编码环形RNA（mecciRNA），心衰条件下这一降解加快，而在阿霉素和压力超负荷诱导的两种小鼠心衰模型中，给予体外合成的 mecciRNA 显示出明显保护作用 [8]。2026年《Cell Reports》报道 RNAseK 与溶酶体协同降解环形RNA，哺乳动物溶酶体内的 RNase 1 参与其中；在秀丽线虫热休克和内质网应激中，抑制这两条降解途径会妨碍正常的应激反应 [9]。\n\n另一条线是环形RNA与肿瘤、代谢疾病的关系。2026年《PNAS》发现乳腺癌中显著降低的 circRBM39(4,5,6) 能结合 DNA 修复因子 RPA2 并促进其泛素化降解，从而削弱同源重组修复；体外合成的该环形RNA在小鼠乳腺癌模型中抑制肿瘤发生，并增强癌细胞对 PARP 抑制剂的敏感性 [10]。主页代表论文列表还列有 mecciRNR2 稳定 HNRNPA1、抑制 IGFBP3 并促进肝细胞癌进展，以及 mecciATP6 通过 HNRNPA3 调控线粒体稳态等近期工作 [11]。专利页共列 8 项专利，2025—2026 年的申请或授权包括提高环形RNA表达效率和稳定性的序列优化方法、治疗心力衰竭的环形RNA药物、用于肥胖的环形RNA，以及小蛋白 UFD1s 在非酒精性脂肪性肝炎中的应用 [12]。他2025年6月起担任 Non-coding RNA Research 主编，学术荣誉页列有2017年国家杰出青年基金、2018年国家高层次人才特殊支持计划科技创新领军人才和2021年安徽省科学技术奖（自然科学奖一等奖）等 [1, 13]。"
+    },
+    {
+      "title": "授课与评课反馈：2024—2026年无公开原帖，早年只有2条合授课评价",
+      "text": "截至2026年12月30日，USTC评课社区“单革”教师页共列出17门课、2条点评，课程集中在《细胞生物学II》《细胞生物学》《医学遗传学》和《细胞生物学文献阅读与分析》，开课单位为生命科学学院或生命科学与医学部，合授教师包括张华凤、梅一德、郭振、白丽、杨振业、史庆华等 [14]。17门课中15门显示“暂无评价”，仅有的两条点评分别来自2019春和2021春的《细胞生物学II》[15, 16]。课程页列出的最晚开课学期是2021秋 [17]；2022春至2026春的《细胞生物学II》开课名单中已不含单革 [18]。评课社区上2024—2026年没有可归属到他的开课学期或学生原帖，这里未纳入可核实的学生评价；这不等于他近年没有开课或没有学生反馈，只是公开页面中没有相应记录。\n\n两条旧点评都来自多人合授课程，每条只有一位学生评价，只能反映当时的个别体验。**2021春**的《细胞生物学II》（郭振、单革、梅一德、白丽、刘行合授，本研贯通，2学分）中，唯一一条点评说五位老师风格差异大，课程“有一点分裂”；单革负责进化、基因表达、表观遗传三部分，讲课“非常直接”“讲话很不客气”，但这位学生认为不少是实在话，只要不把那些话当成攻击就没什么不能接受。考核上，他说这门课没有作业，期末全是简答题，单革部分的问答题全从PPT最后的习题里抽，题目开放，按自己的理解认真分析即可；他自己有两题没把握，总评仍拿到4.0。他同时写道，“水个成绩可以”，但想真正学到很多知识只有部分老师能满足 [15]。**2019春**的《细胞生物学II》（张华凤、单革、梅一德、白丽、刘丹合授）也只有一条点评，批评课程安排混乱、讲课深度和质量参差不齐、期末大部分考PPT后面的重点，但没有点名任何老师，不能算到单革个人头上 [16]。至于他个人负责模块的课堂细节，公开记录只留下2021春这一名学生的回忆，时间已过去几年，无法据此推断他现在的讲法和考核方式。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "2027年中国科学技术大学招收攻读博士学位研究生导师名单中能查到单革（导师编号1833）：他在生命科学与医学部（910）招071000生物学、086000生物与医药博士生，在合肥微尺度物质科学国家研究中心（234）招071000生物学博士生，研究方向写作“非编码RNA、分子遗传”，招生方式为申请考核、硕博连读 [19]。名单页面注明，这只是相关院系、专业具备2027年度博士招生资格的名单；报考前须先联系导师了解招生方式、招生计划和其他要求，经导师同意后方可报考，后续还可能根据国家下达计划数、考生报名情况等调整，所以不能理解为还有名额 [19]。他的个人主页“招生信息”和“团队成员”栏目前均为“暂无内容” [1, 20]；公开页面也没有单独的本科生进组项目或名额说明。想联系可直接使用基础医学院教师页公布的邮箱 shange@ustc.edu.cn，办公电话 63606274、实验室电话 63600137，实验室网站为 http://staff.ustc.edu.cn/~shange/ [2]。实验室成员页未标注更新日期，列出技术员、副教授、博士后和在读研究生，历届毕业名单中同时有博士和硕士 [21]；这些是页面上的历史与现状，不代表当前仍有相应名额。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1ef8a2f9714b1dc6",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.572Z",
+      "content_hash": "639022f2e96ef648b0e1e9e18cb55544feba173f98e1b13001091edd7d4a2897",
+      "coverage": "full",
+      "evidence_hash": "d4dfeb701455c9737ff417a25889c8f9ab74222d35a3fcf1cc587854f12457dd"
+    },
+    {
+      "source_id": "s2753d1df876fe0f9",
+      "url": "https://jcyx.ustc.edu.cn/2013/1017/c24419a520764/page.htm",
+      "title": "基础医学院·单革",
+      "kind": "college",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3056c583fae5ba0e",
+      "url": "http://staff.ustc.edu.cn/~shange/Introduction-1.html",
+      "title": "Ge Shan Lab·Introduction of the lab",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s07449d1cf4ce047d",
+      "url": "http://staff.ustc.edu.cn/~shange/Research%20areas.html",
+      "title": "Ge Shan Lab·Research areas",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se047cb77299da9fb",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66034.htm",
+      "title": "Systematic identification and characterization of exon-intron circRNAs（Genome Research, 2024）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s52763494134f0647",
+      "url": "http://staff.ustc.edu.cn/~shange/Bioinformatics.html",
+      "title": "Ge Shan Lab·Bioinformatics",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb454f537c0e0f238",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66036.htm",
+      "title": "ZC3H14 facilitates backsplicing by binding to exon-intron boundary and 3' UTR（Molecular Cell, 2024）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d634aedf17e5045",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66037.htm",
+      "title": "Fast Degradation of MecciRNAs by SUPV3L1/ELAC2 Provides a Novel Opportunity to Tackle Heart Failure With Exogenous MecciRNA（Circulation, 2025）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa13d08d0a6772071",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/65930.htm",
+      "title": "Synergistic degradation of circular RNAs by RNAseK and lysosome（Cell Reports, 2026）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9af837e1156d9814",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66207.htm",
+      "title": "Genome stability disrupted by the circRBM39(4,5,6)-RPA2 axis represses breast tumorigenesis（PNAS, 2026）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s06f202861a866864",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--代表论文",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2fec78e64a962cd8",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/zlcg/1043572/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--发明专利",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s502705a2e4d8e082",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/chry/1043575/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--学术荣誉",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfd73fd519c5589e0",
+      "url": "https://icourse.club/teacher/1040/",
+      "title": "单革 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s340fc37f43257081",
+      "url": "https://icourse.club/course/18015/",
+      "title": "细胞生物学II（郭振, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1a74b848d7c8ab0b",
+      "url": "https://icourse.club/course/13751/",
+      "title": "细胞生物学II（张华凤, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s20a2f5963461e46c",
+      "url": "https://icourse.club/course/18437/",
+      "title": "细胞生物学II（郭振, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc9238ea75b9a702d",
+      "url": "https://icourse.club/course/21506/",
+      "title": "细胞生物学II（郭振, 梅一德, 白丽...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd367a09644853d87",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s42e710a2a232308b",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/zdylm/1043460/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--招生信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5531f28f0fd69a5e",
+      "url": "http://staff.ustc.edu.cn/~shange/Members-new11.html",
+      "title": "Ge Shan Lab·Members",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.054Z",
+  "verified_at": "2026-12-30T02:08:13.330Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "cd234112d002e5369dff039fe0c87fbd76cc7aed2015f749f0fa5062e6ed25a5",
+  "audit": "逐一打开清单4条原始URL：全学科教师高级检索返回2510人分26页，第1页仅1个“单革”；生物学学科检索45人共1页，单革居首，均为生命科学与医学部教授、硕博导，主页链接同指向Shange；个人主页全文及研究方向3个子页、科学研究、代表论文3页（31条）、发明专利（8条）、学术荣誉（4条）、招生信息、英文主页与英文教学/招生页均读取。评课搜索“单革”共17门课分2页，教师页teacher/1040（17门课、2点评、均分4.50仅作核对未写入正文），17个课程页全部逐个打开，仅18015（1条，2021春，2021-09-07发布）与13751（1条，2019春，2019-07-24发布）有公开点评，其余15门暂无评价；search-reviews同返2条。18015原帖点名单革负责进化、基因表达、表观遗传；13751原帖只评合授课程整体且未点名，未归个人。17门课最晚学期为2021秋（18437），另查21506（2022春—2026春）教师名单不含单革，2024—2026年可归属公开原帖为0，正文写明未纳入可核实学生评价及样本限制。未使用平台AI总结（21506页AI块未用）、评分推测、受限或撤回内容，未转载点评全文。官网新增核实基础医学院教师页（邮箱、电话、实验室网址）、实验室自建站介绍/方向/成员/生信页、2024—2026年5篇代表论文详情页、2027博士招生导师名单（按页面接口查询到单革3条，dsbh=1833，注明资格不等于名额）并均在正文标注限定；成员页未标更新日期，仅概括团队构成和历届博士/硕士记录。身份判定teacher/1040为confirmed：院系、合授网络、课程内容及原帖所述教学模块均与官方主页吻合，全校与生物学名录无同名第二人。个人简介博士年份2004与教育经历1999—2005不一致，正文未用具体博士年份；全球主页邮箱字段加密，使用学院页明文联系方式。",
+  "library": [
+    {
+      "id": "sb8135f2f4863dd96",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.572Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66e532d7c40c326c",
+      "url": "https://jcyx.ustc.edu.cn/2013/1017/c24419a520764/page.htm",
+      "title": "基础医学院·单革",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s930bba093b25e23d",
+      "url": "http://staff.ustc.edu.cn/~shange/Introduction-1.html",
+      "title": "Ge Shan Lab·Introduction of the lab",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s014aca3c75e4acbd",
+      "url": "http://staff.ustc.edu.cn/~shange/Research%20areas.html",
+      "title": "Ge Shan Lab·Research areas",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s99a50a7d93dbba78",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66034.htm",
+      "title": "Systematic identification and characterization of exon-intron circRNAs（Genome Research, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf191599c1c107444",
+      "url": "http://staff.ustc.edu.cn/~shange/Bioinformatics.html",
+      "title": "Ge Shan Lab·Bioinformatics",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sab127cb6627890bf",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66036.htm",
+      "title": "ZC3H14 facilitates backsplicing by binding to exon-intron boundary and 3' UTR（Molecular Cell, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9e9e34c95bb2d285",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66037.htm",
+      "title": "Fast Degradation of MecciRNAs by SUPV3L1/ELAC2 Provides a Novel Opportunity to Tackle Heart Failure With Exogenous MecciRNA（Circulation, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd5e96fc5538c47bd",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/65930.htm",
+      "title": "Synergistic degradation of circular RNAs by RNAseK and lysosome（Cell Reports, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s81bc255876828cf9",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/content/66207.htm",
+      "title": "Genome stability disrupted by the circRBM39(4,5,6)-RPA2 axis represses breast tumorigenesis（PNAS, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s185ce36a76cf2218",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/lwcg/1043570/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--代表论文",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc1354c27e06a8edc",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/zlcg/1043572/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--发明专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s826744b15cf90d72",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/chry/1043575/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--学术荣誉",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s67fa31990f7d11d2",
+      "url": "https://icourse.club/teacher/1040/",
+      "title": "单革 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd6e2e7c1d47629bb",
+      "url": "https://icourse.club/course/18015/",
+      "title": "细胞生物学II（郭振, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc76a487e1307dd9f",
+      "url": "https://icourse.club/course/13751/",
+      "title": "细胞生物学II（张华凤, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc5e6f625116e4cbb",
+      "url": "https://icourse.club/course/18437/",
+      "title": "细胞生物学II（郭振, 单革, 梅一德...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb087f39cbe2d9c49",
+      "url": "https://icourse.club/course/21506/",
+      "title": "细胞生物学II（郭振, 梅一德, 白丽...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s155e4f188a7af89f",
+      "url": "https://faculty.ustc.edu.cn/Shange/zh_CN/zdylm/1043460/list/index.htm",
+      "title": "中国科学技术大学 单革--中文主页--招生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf5aa05687ad4565b",
+      "url": "http://staff.ustc.edu.cn/~shange/Members-new11.html",
+      "title": "Ge Shan Lab·Members",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:08:13.330Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/1040/",
+      "status": "confirmed",
+      "basis": "评课教师页署名“单革”，17门课的开课单位均为生命科学学院或生命科学与医学部，合授教师张华凤、梅一德、郭振、白丽、杨振业、史庆华等均为校内生命科学教师；课程内容（细胞生物学、医学遗传学、细胞生物学文献阅读与分析）与官方主页所示生命科学与医学部教授、非编码RNA与基因表达调控研究方向一致。教师高级检索的全校2510人与生物学45人名单中“单革”唯一，均指向同一官方主页，无同名第二位或歧义教师页。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "细胞生物学II",
+      "code": "BIOL5041P07",
+      "terms": [
+        "2021春",
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/18015/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "00871202",
+      "terms": [
+        "2019春",
+        "2018秋",
+        "2018春"
+      ],
+      "url": "https://icourse.club/course/13751/"
+    },
+    {
+      "name": "细胞生物学文献阅读与分析",
+      "code": "BI36201A01",
+      "terms": [
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/5564/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "00871202",
+      "terms": [
+        "2015春",
+        "2014秋",
+        "2014春",
+        "2013春"
+      ],
+      "url": "https://icourse.club/course/5555/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BI04101",
+      "terms": [
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/12299/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "00871202",
+      "terms": [
+        "2016春"
+      ],
+      "url": "https://icourse.club/course/12361/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BI04101",
+      "terms": [
+        "2017秋",
+        "2017春",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/13032/"
+    },
+    {
+      "name": "医学遗传学",
+      "code": "91000401",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19044/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BI0410103",
+      "terms": [
+        "2018秋",
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/13802/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "00871202",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/18670/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "00871202",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/21445/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BIOL5041P04",
+      "terms": [
+        "2021秋",
+        "2020秋",
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18437/"
+    },
+    {
+      "name": "细胞生物学",
+      "code": "00850701",
+      "terms": [
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春",
+        "2014春"
+      ],
+      "url": "https://icourse.club/course/5544/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BI04101",
+      "terms": [
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/5551/"
+    },
+    {
+      "name": "细胞生物学II",
+      "code": "BI0410101",
+      "terms": [
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/13557/"
+    },
+    {
+      "name": "医学遗传学",
+      "code": "91000401",
+      "terms": [
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18421/"
+    },
+    {
+      "name": "细胞生物学文献阅读与分析",
+      "code": "BI36201A01",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/18756/"
+    }
+  ]
+}

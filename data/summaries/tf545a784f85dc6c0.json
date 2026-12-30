@@ -1,0 +1,613 @@
+{
+  "author": "TwinJades",
+  "overview": "胡伟是中国科学技术大学教授、博士生导师。2003—2007 年他在中国科大读物理化学本科，同时修读计算机科学与技术双学位；2007—2013 年在本校攻读物理化学博士，2014—2018 年在美国劳伦斯伯克利国家实验室计算研究部做博士后，2018 年起回校任职 [1]。个人主页列出的现职包括化学与材料科学学院化学物理系教授（2023 年起）、人工智能与数据科学学院教授（2022 年起）和合肥微尺度物质科学国家研究中心教授（2025 年起）；学校教师主页检索把他归在精准智能化学全国重点实验室，职称为教授，标注硕士生导师和博士生导师 [1, 2]。",
+  "sections": [
+    {
+      "title": "研究与团队",
+      "text": "他的方向是理论与计算化学，主要处理凝聚相复杂体系的高精度电子结构计算和动力学模拟。具体做法是发展数值算法，降低多中心积分的计算标度、加快自洽场迭代收敛，再通过高性能并行计算在超级计算机上实现；面向国产超级计算机，他开发了 KSSOLV、PWDFT、HONPAS 和 DGDFT 四款第一性原理软件，主页称这些工作实现了百万原子、千万核心并行的计算规模 [1, 3]。\n\n主页对软件和应用的介绍比较具体。DGDFT 利用自适应局域基组形成三对角块稀疏哈密顿量，在新一代神威·海洋之光超级计算机上用 39,936,000 个从核（并行效率 59%）模拟了 250 万原子的锂钠金属合金异质结，尺度超过 100 纳米；相关成果入围 2022 年全球超级计算大会 ACM 戈登·贝尔奖提名。PWDFT 面向数千原子体系的基态杂化泛函和激发态计算，曾用 24,576 个 CPU 核在 3 分钟内完成 4,096 原子周期性硅纳米体系、包含 16,384 个激发态的 LR-TDDFT 计算 [1, 3]。\n\n论文成果栏列出的十篇代表作里，既有插值可分离密度拟合加速分子和固体激发能计算、杂化泛函电子结构计算的方法论文，也有二维铁电 Rashba 半导体的高通量逆向设计、边缘修饰磷烯纳米结构的光催化与太阳能电池等工作 [4]。研究方向栏还列出复杂电子结构方法（Hartree-Fock、TDDFT、GW/BSE、MP2、RPA 等）、强关联计算与量子计算（CCSD、QMC、DMRG、DMET、DMFT 等）、机器学习与材料逆向设计，以及矩阵计算、本征值算法、低秩分解和 CPU/GPU 并行计算 [5]。他所在的团队名为“高性能智能量子计算化学实验室”，主页写明的方向是面向超级计算机和量子计算机发展数值方法、开发第一性原理计算软件 [1]。获奖信息中列有 2022 年戈登·贝尔奖提名、2020 年中国化学会唐敖庆理论化学青年奖等，个人简介还提到 2018 年中国科学院“百人计划”和 2024 年教育部青年长江学者 [1]。"
+    },
+    {
+      "title": "招生信息",
+      "text": "主页招生栏共列出 2026 年的 6 条记录，覆盖三个招生单位：化学与材料科学学院的物理化学硕士和博士记录各列 2 人，研究方向为理论与计算化学、量子化学、量子力学、理论物理 [6, 7, 8]；精准智能化学全国重点实验室的物理化学、凝聚态物理硕士和博士记录各列 2 人，方向相同 [6, 9, 10]；人工智能与数据科学学院的计算机科学与技术、人工智能、大数据、数值算法硕士和博士记录各列 2 人，研究方向为高性能计算、人工智能、云计算、量子计算、数值算法 [6, 11, 12]。这些数字是 2026 年度招生页面登记的计划人数，只说明当年的目录口径，不代表现在还有名额。主页没有说明本科生进组或科研训练的具体要求 [1]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页的授课信息栏目前只登记了两条，都是研究生课程《材料物理》（MSEN6003P.02）：2022-2023 学年春学期选课 130 人 [13, 14]，2023-2024 学年春学期选课 70 人 [13, 15]。教学成果栏列有一项 2022 年研究生教育创新计划核心课程项目《材料物理》，团队成员为季恒星、胡伟、李星星 [16]。\n\n评课社区的“胡伟”教师页（编号 17590）在教师主页一栏挂出了 `faculty.ustc.edu.cn/huwei/`，可以把该页名下的 8 门课对应到这位教授 [17]。这 8 门课都是合授。与张国桢合授的《电子密度泛函理论及应用》（CHEM6432P01，化学物理系研究生理论实验课，3 学分，2023秋至2026秋）页面有 7 条点评记录 [18]；与李星星合授的《材料物理》（MSEN6003P02，材料科学与工程系研究生理论课，4 学分，2022春至2025春）页面有 2 条记录 [19]，2026秋起该课改为李星星、胡伟、李少锋合授，课号 MSEN6003P01，目前暂无评价 [20]；与武晓君、吴红、张文华、吕海峰合授的本科《计算材料学实验》（MSE400001，材料科学与工程系理论实验课，2 学分，2024春至2026春）有 1 条记录 [21]。其余四门暂无公开评价：与吴红合授的微专业课程《密度泛函理论与实践》（WZ00300101，化学物理系，3 学分，2025秋、2026秋）[22]，与胡水明、李微雪合授的本科《量子物理(英)》（003158E01，化学物理系专业基础课，4 学分，2024秋）[23]，与何力新、刘海燕、安虹等合授的研究生课《科学人工智能》（COMP6400P01，计算机科学与技术系，4 学分，2026秋）[24]，以及金邦坤、吴强华、王晓葵等合授的本科《物理化学实验》（00304401，化学物理系专业基础实验课，1.5 学分，2023秋）[25]。\n\n《电子密度泛函理论及应用》的 7 条点评记录中，未登录时能看到正文的只有 3 条，2023秋、2024秋、2025秋各 1 条；其余 4 条只计入统计，页面不显示正文，无法判断内容 [18]。**2023秋**的那条发布于 2024-02-03，发帖学生先说明任课教师中有自己的导师 [26]。他对课程的意见集中在三处：理论部分固体物理讲得很快，后半学期的上机部分对参数设置和调试讲得粗略；后几次作业每次要做三四个小时，交上去后几乎没有反馈；给分一般，他认真完成每次作业后拿到 82 分，并提到有人卡在 84 分，没有软件基础的话绩点可能低于 3.3。他也承认自己多少学到了一些计算材料学软件操作 [26]。\n\n**2024秋**的那条发布于 2025-01-25，对作业和给分的说法与前一条不同：课程不点名，作业按时提交（哪怕空白）都给 75 分以上，助教人不错，最后要用软件计算结果做文献汇报；但他觉得上课实操挺懵，不建议零基础学生选 [27]。**2025秋**的那条发布于 2025-10-20，再次提到前期理论课速度很快、没基础听不懂，并说课程后半段要求自带电脑做计算，上课教室却不是机房，整间教室只有两个插座，笔记本用两三个小时就快没电 [28]。\n\n《材料物理》（MSEN6003P02）页面显示 2 条记录，未登录可读的只有 **2023春**的一条，发布于 2023-06-28，无论按学期还是按发帖时间都在 2024—2026 年之外 [29]。这条帖子说课程分数构成复杂，作业、PPT 汇报和每章小论文都要算分，考试开卷，但前一晚才通知不能带作业和往年题进考场 [29]。该课与李星星合授，原帖没有说明具体是哪位教师的要求；另一条记录不显示正文，2026秋的新课堂也暂无评价 [19, 20]。\n\n《计算材料学实验》只有 1 条公开可读的点评，对应 **2026春**，发布于 2026-07-06 [30]。这名学生整体评价偏正面：课上用 Materials Studio 建模、VASP 计算，班里多数同学和他一样没学过 VASP，遇到问题时老师和助教会耐心地陪着一步步解决；课上完成计算任务即可，几乎没有课下作业；教学一般是先讲知识点再上机，不过他觉得自己多数知识点听得云里雾里；考核是计算大作业汇报，主题可以自己选。他还提醒，班里有计算组背景的同学，人数少又限制了优秀率，没学过计算的学生想拿高分，需要把大作业的工作量适当做大 [30]。这条反馈只有一名学生，且把老师和助教放在一起描述，能参考的是软件实操的答疑方式和考核形式。\n\n按发帖时间算，落在 2024—2026 年的公开可读点评共 4 条 [26, 27, 28, 30]，全部来自合授课程，原帖通常只说“老师”或“助教”，没有点名到胡伟个人。三条《电子密度泛函理论及应用》的反馈在作业量和给分宽严上说法相反，但都提醒理论进度快、上机需要一定基础；《计算材料学实验》的单条反馈则对答疑和课程负担评价较好。2023年的旧帖只能作历史参考，其余课程在评课社区暂无公开评价；这不等于没有学生上过课或没有意见。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s8fa458de31fe2aec",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:02.006Z",
+      "content_hash": "bd9a0544aa0971ac232c1f4c56d337603af3f5188f797ee03b1e0cd8e16b7bb0",
+      "coverage": "full",
+      "evidence_hash": "aea84faae7e1bd060c900b7d232adb13dc62146b86a67c3ce8aec91ef385b9d2"
+    },
+    {
+      "source_id": "s68f3b1fbbf577fe7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "4df6ffb404c6f48862d2340e333a46c1dd95285be753c93ea23b14f6d3dd6b80",
+      "coverage": "structured",
+      "evidence_hash": "f027b325a925785e334202a3b0e9de265ef55675fbc1987ac0f94cc908a7e748"
+    },
+    {
+      "source_id": "s84c175d95b78acd2",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/yjfx/90697/content/6054.htm",
+      "title": "胡伟--中文主页--第一性原理高性能计算软件开发",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc6428c30d76e94ca",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/lwcg/90700/list/index.htm",
+      "title": "胡伟--中文主页--论文成果",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7a4ed6b533442f2",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/yjgk/90699/list/index.htm",
+      "title": "胡伟--中文主页--研究领域",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4bb84e5f199cc91d",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/list/index.htm",
+      "title": "胡伟--中文主页--招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc75479dbfc473bc0",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/2268.htm",
+      "title": "2026年化学与材料科学学院物理化学硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3a4a1037f2e160f0",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/2267.htm",
+      "title": "2026年化学与材料科学学院物理化学博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa46a4172d00df6f9",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1777.htm",
+      "title": "2026年精准智能化学全国重点实验室硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9c7b98a3f5c61903",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1779.htm",
+      "title": "2026年精准智能化学全国重点实验室博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "secea934a83accbf3",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1778.htm",
+      "title": "2026年人工智能与数据科学学院硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s46fc57822dd369ab",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1780.htm",
+      "title": "2026年人工智能与数据科学学院博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd63e06e1b9177e4d",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/list/index.htm",
+      "title": "胡伟--中文主页--授课信息",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e0fb588459df106",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/content/2894.htm",
+      "title": "胡伟--中文主页--材料物理（2022-2023春学期，选课130人）",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s39057974fb281544",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/content/2893.htm",
+      "title": "胡伟--中文主页--材料物理（2023-2024春学期，选课70人）",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb4c6d12baa3598f3",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/jxcg/90707/content/1315.htm",
+      "title": "胡伟--中文主页--2022研究生教育创新计划核心课程项目《材料物理》",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf641bc958a1d871f",
+      "url": "https://icourse.club/teacher/17590/",
+      "title": "胡伟 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb9c5642afe739cf5",
+      "url": "https://icourse.club/course/23885/",
+      "title": "电子密度泛函理论及应用（张国桢, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd08083c244c09a32",
+      "url": "https://icourse.club/course/21619/",
+      "title": "材料物理（李星星, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6678c68bfa0309dd",
+      "url": "https://icourse.club/course/27178/",
+      "title": "材料物理（李星星, 胡伟, 李少锋） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s457d5d03cce3b9cc",
+      "url": "https://icourse.club/course/24352/",
+      "title": "计算材料学实验（武晓君, 吴红, 胡伟...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1a960148a60674fa",
+      "url": "https://icourse.club/course/26590/",
+      "title": "密度泛函理论与实践（吴红, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc255d796b5b143e8",
+      "url": "https://icourse.club/course/25463/",
+      "title": "量子物理(英)（胡水明, 李微雪, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3311dbdb4255b79f",
+      "url": "https://icourse.club/course/26958/",
+      "title": "科学人工智能（何力新, 刘海燕, 安虹...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s48bcd58170c1b126",
+      "url": "https://icourse.club/course/23826/",
+      "title": "物理化学实验（金邦坤, 吴强华, 王晓葵...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e5b65a98b05e891",
+      "url": "https://icourse.club/course/23885/#review-82778",
+      "title": "电子密度泛函理论及应用学生点评（2023秋）#review-82778",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf09eef90c0baee6a",
+      "url": "https://icourse.club/course/23885/#review-91303",
+      "title": "电子密度泛函理论及应用学生点评（2024秋）#review-91303",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s60663838a32ecf7c",
+      "url": "https://icourse.club/course/23885/#review-97305",
+      "title": "电子密度泛函理论及应用学生点评（2025秋）#review-97305",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s62b1221f888bbfbc",
+      "url": "https://icourse.club/course/21619/#review-65680",
+      "title": "材料物理学生点评（2023春）#review-65680",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77c316b722f0bac9",
+      "url": "https://icourse.club/course/24352/#review-103955",
+      "title": "计算材料学实验学生点评（2026春）#review-103955",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.087Z",
+  "verified_at": "2026-12-30T02:16:07.226Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "1a79f8a352a67824f417756eb931ade8b4e07e48d6948dc53dbf6d5d09085569",
+  "audit": "2026-12-30逐一联网打开任务清单7条URL及官方/评课补充页。教师检索5个接口返回JSON，其中a=3804胡伟的unit为“精准智能化学全国重点”、collegeName为“精准智能化学重点实验室”，职称为教授，标注硕导/博导，url为/huwei/；4886页另有同名特任研究员a=6714（/huwei1/），已打开其主页排除混入。评课搜索“胡伟”共2页16门课：17590名下8门（均合授），19074名下2门无主页链接且0点评，18478（神经系统疾病）排除，17254胡伟兆名下5门排除。评课教师页17590明确挂出faculty.ustc.edu.cn/huwei/，据此确认归属；10条点评记录中未登录公开可读5条：23885共7条（2023秋、2024秋、2025秋各公开1条，其余4条仅计数含2026秋1条且不渲染正文）、21619共2条（仅2023春公开1条，2023-06-28）、24352共1条（2026春，2026-07-06）。按发帖时间2024—2026窗口公开可读4条（含2023秋学期帖于2024-02-03发布），全部来自合授课程，原帖未点名胡伟个人。其余5门（物理化学实验、量子物理(英)、密度泛函理论与实践、科学人工智能、2026秋材料物理）页面暂无评价，不推断无人修读。核对课程页：23885为3学分、24352为2学分、21619/27178为4学分、物理化学实验1.5学分、量子物理(英)4学分、科学人工智能4学分、密度泛函理论与实践3学分；Q稿中“计算材料学实验1学分”“物理化学实验十二人合授”等与页面不符已剔除。官方授课信息仅登记2022-2023、2023-2024春《材料物理》选课130/70人，教学成果列2022核心课程项目；招生栏6条均为2026年、每条2人，正文已注明不代表当前名额。未使用平台AI总结、评分推测、其他教师点评，未转载全文或披露用户身份。",
+  "library": [
+    {
+      "id": "s5d329dcd295c1d67",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:02.006Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7a425230fb3ff65",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6ecc16ce5cd99c9c",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/yjfx/90697/content/6054.htm",
+      "title": "胡伟--中文主页--第一性原理高性能计算软件开发",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s366aae681aa8e3df",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/lwcg/90700/list/index.htm",
+      "title": "胡伟--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9dbcda9de08ea5c7",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/yjgk/90699/list/index.htm",
+      "title": "胡伟--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdf7c368054ad53e6",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/list/index.htm",
+      "title": "胡伟--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2b9403afa5dde5fe",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/2268.htm",
+      "title": "2026年化学与材料科学学院物理化学硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48c28e9d2a3800a0",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/2267.htm",
+      "title": "2026年化学与材料科学学院物理化学博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s12ba1d37a7ec6909",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1777.htm",
+      "title": "2026年精准智能化学全国重点实验室硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s24dc5756af07bc75",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1779.htm",
+      "title": "2026年精准智能化学全国重点实验室博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4fe8784572d32b56",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1778.htm",
+      "title": "2026年人工智能与数据科学学院硕士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc41634be72799175",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/zsxx/90709/content/1780.htm",
+      "title": "2026年人工智能与数据科学学院博士研究生招生信息（胡伟）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd7dc4bde3011be75",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/list/index.htm",
+      "title": "胡伟--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd9b65394884b3764",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/content/2894.htm",
+      "title": "胡伟--中文主页--材料物理（2022-2023春学期，选课130人）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4484cc563133bd99",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/skxx/90706/content/2893.htm",
+      "title": "胡伟--中文主页--材料物理（2023-2024春学期，选课70人）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbef4a1d9c874b26a",
+      "url": "https://faculty.ustc.edu.cn/huwei/zh_CN/jxcg/90707/content/1315.htm",
+      "title": "胡伟--中文主页--2022研究生教育创新计划核心课程项目《材料物理》",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd49923a6b9c14397",
+      "url": "https://icourse.club/teacher/17590/",
+      "title": "胡伟 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sec3b21e69bf6ba60",
+      "url": "https://icourse.club/course/23885/",
+      "title": "电子密度泛函理论及应用学生点评（2025秋）#review-97305",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s73c5aa37e1096436",
+      "url": "https://icourse.club/course/21619/",
+      "title": "材料物理学生点评（2023春）#review-65680",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa0251dd2b0053de9",
+      "url": "https://icourse.club/course/27178/",
+      "title": "材料物理（李星星, 胡伟, 李少锋） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9d3c8ab0f2c0b0b6",
+      "url": "https://icourse.club/course/24352/",
+      "title": "计算材料学实验学生点评（2026春）#review-103955",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0c5201c95763c55c",
+      "url": "https://icourse.club/course/26590/",
+      "title": "密度泛函理论与实践（吴红, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s633b6fb5ada057a5",
+      "url": "https://icourse.club/course/25463/",
+      "title": "量子物理(英)（胡水明, 李微雪, 胡伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa03f51e48b0bfe73",
+      "url": "https://icourse.club/course/26958/",
+      "title": "科学人工智能（何力新, 刘海燕, 安虹...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s144df77203bd7aeb",
+      "url": "https://icourse.club/course/23826/",
+      "title": "物理化学实验（金邦坤, 吴强华, 王晓葵...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:16:07.226Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17590/",
+      "status": "confirmed",
+      "basis": "该教师页“教师主页”明确链接 https://faculty.ustc.edu.cn/huwei/，与任务主页及学校教师检索 a=3804 条目一致。官方主页显示其为教授、博士生导师，工作经历含化学物理系、人工智能与数据科学学院等；名下《材料物理》课号 MSEN6003P02 与官方授课信息 MSEN6003P.02 对应，其余课程开课单位也与化学物理系、材料科学与工程系等一致。"
+    },
+    {
+      "url": "https://icourse.club/teacher/19074/",
+      "status": "ambiguous",
+      "basis": "该页无教师主页链接，仅列2026春《量子化学》（与武晓君合授）和2026秋《智能谱学与物质科学研究》，两门均0点评。学校教师检索另有一位同名特任研究员胡伟（huwei1，a=6714，2025年9月起在精准智能化学全国重点实验室，方向为计算化学、分子光谱、人工智能与机器学习），单凭同名与课程名无法确认归属，故未纳入正文与课程表。"
+    },
+    {
+      "url": "https://icourse.club/teacher/18478/",
+      "status": "rejected",
+      "basis": "同名“胡伟”，名下仅2024秋《神经系统疾病》（MED301101，生命科学与医学部临床医学课程组，0点评），与化学物理方向及本人无任何链接或任职证据，排除。"
+    },
+    {
+      "url": "https://icourse.club/teacher/17254/",
+      "status": "rejected",
+      "basis": "姓名为“胡伟兆”，名下为安全工程材料、安全科学原理等5门火灾安全类课程，与目标教师姓名不同，系搜索“胡伟”时命中，排除。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "电子密度泛函理论及应用",
+      "code": "CHEM6432P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23885/"
+    },
+    {
+      "name": "材料物理",
+      "code": "MSEN6003P02",
+      "terms": [
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21619/"
+    },
+    {
+      "name": "材料物理",
+      "code": "MSEN6003P01",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27178/"
+    },
+    {
+      "name": "计算材料学实验",
+      "code": "MSE400001",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24352/"
+    },
+    {
+      "name": "密度泛函理论与实践",
+      "code": "WZ00300101",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26590/"
+    },
+    {
+      "name": "量子物理(英)",
+      "code": "003158E01",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/25463/"
+    },
+    {
+      "name": "科学人工智能",
+      "code": "COMP6400P01",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26958/"
+    },
+    {
+      "name": "物理化学实验",
+      "code": "00304401",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23826/"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "author": "TwinJades",
+  "overview": "高峰是中国科学技术大学合肥微尺度物质科学国家研究中心特任副研究员，博士 [1, 2]。学校教师名录中，他这一条的单位为合肥微尺度物质科学国家研究中心，职称为特任副研究员 [1]。熊宇杰课题组成员页把他列在“Research Faculty Members”一栏，并写明他2021年在中国科大获高分子科学与工程博士学位，2021至2023年在该课题组做博士后，之后任研究序列副研究员 [3]。他的个人主页内容不多：教育经历、工作经历、研究方向和社会兼职均未填写，论文成果只列出一条2018年的美国化学会会议摘要，教学、招生、学生信息等栏目也都是空的 [2, 4]。",
+  "sections": [
+    {
+      "title": "抗菌材料与光疗",
+      "text": "2018年的会议摘要题为《Polymeric mimetics of antimicrobial peptides as anticancer agents》，高峰是第一作者，署名单位为化学与材料科学学院 [4, 5]。摘要从癌细胞的耐药问题写起：癌细胞的多药耐药与细菌对抗生素的耐药有相似之处，抗菌肽及其合成模拟物原本主要针对耐药菌，也可能用来对付耐药癌细胞；难点在于这类分子难以区分癌细胞与正常细胞。他们想设计出能清除耐药癌细胞、又不损伤正常细胞的体系，摘要只给出了设计思路和初步结果 [5]。\n\n2021年2月，他与邵天一共同作为第一作者在 Nature Communications 发表研究，通讯作者为熊宇杰和阳丽华 [6]。这项工作处理活性氧类纳米抗菌材料的通病：活性氧能同时破坏多种细胞成分，不易让细菌产生耐药，却也伤及哺乳动物细胞。他们用银钯合金纳米笼 AgPd0.38 做模型，这种颗粒尺寸约70纳米，细菌吞不进去，只能由颗粒表面的活性氧破坏细菌细胞壁和细胞膜；哺乳动物细胞则会通过网格蛋白介导的内吞把颗粒包进囊泡，把表面活性氧限制在囊泡里。用内吞抑制剂 dynasore 阻断内吞后，原本对巨噬细胞毒性很低的 AgPd0.38 表现出明显细胞毒性，支持了这一解释 [6]。在测试中，它对耐甲氧西林金黄色葡萄球菌的杀菌浓度与敏感菌株接近，连续处理12代未使大肠杆菌和金黄色葡萄球菌的最低抑菌浓度上升，对四种哺乳动物细胞系在100 μg/mL下未见明显毒性；小鼠铜绿假单胞菌伤口模型中，创面菌负荷和炎症因子水平下降 [6]。相关钯银合金纳米颗粒专利由阳丽华、熊宇杰、高峰、邵天一、李明共同申请，2023年7月授权 [7]。\n\n光疗材料方向，2023年他与阳丽华共同担任通讯作者，在《中国科学技术大学学报》（JUSTC）发表论文，第一作者为陈旭 [8]。小分子光敏剂反复照射后容易衰减，他们通过乳液聚合把近红外光敏剂聚合成纳米颗粒，使颗粒在近红外波段保持持续吸收；在重复近红外激光照射下，颗粒的光热和光动力效果更稳定，即使预先照过，仍能清除癌细胞 [8]。2025年他还以第三作者参与了一项水体光催化消毒研究：用壳聚糖包覆 MoS₂/ZnO，减少氧化锌在水中的溶解，同时保持模拟太阳光下的活性氧产量和广谱抗菌活性 [9]。"
+    },
+    {
+      "title": "人工光合细胞",
+      "text": "2023年10月，他与刘光宇共同作为第一作者在 Nature Communications 发表人工光合细胞工作，通讯作者为高超和熊宇杰 [10]。自然光合作用靠类囊体把光能转成 NADPH、NADH 和 ATP，再由酶还原二氧化碳；人工体系往往只能再生其中一两种辅酶，或需要补加电子传递蛋白和电子介体。他们把带正电的 CdTe 量子点吸附在菠菜类囊体表面，光照时量子点把电子注入类囊体的电子传递链。在不加电子介体和电子传递蛋白的条件下，NADPH 再生量约为纯类囊体的4.1倍，生物活性 NADH 的再生明显提高，ATP 生成量约为纯类囊体的1.6倍，核磁结果确认再生的辅酶具有生物活性 [10]。把这种能量模块与酶一起封装进细胞大小的微液滴后，搭配甲酸脱氢酶可产出甲酸，搭配改造的固氮酶可产出甲烷 [10]。\n\n2026年，他以第一作者在 Chemical Society Reviews 发表综述《Artificial photosynthetic cells: bridging chemical energization with biological functionalization》（第55卷第21期，11008–11034页），第一作者署名单位含合肥微尺度物质科学国家研究中心 [11]。文章梳理人工光合细胞的仿生设计原则、核心模块、组装策略、已有进展和当前瓶颈 [11]。"
+    },
+    {
+      "title": "团队与招生",
+      "text": "从署名和作者贡献看，他的工作依托熊宇杰课题组的团队合作。2023年人工光合细胞论文的合著者中有组内博士生参与电化学测量和数据分析，2026年综述的合著者中也有组内博士生和硕士生 [3, 10, 11]。他本人在2023年论文中负责设计和实验并参与写作，在2021年抗菌纳米酶论文中参与实验、数据分析和写作 [6, 10]。\n\n个人主页没有列出招生信息，熊宇杰课题组页面也没有写明他是否独立指导研究生或有多少名额 [2, 3]。公开页面没有说明他是否接收本科生、当前是否有招生名额，想进组需要向课题组确认。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "个人主页的授课信息栏没有内容，未列出课程 [2]。截至2026年12月30日，在 USTC 评课社区检索“高峰”共返回32门课、4页，其中没有可归属到他的课程，也没有学生原帖 [12]。\n\n检索结果中还有两门完全同名的课程：法律硕士教育中心开设的《法律谈判》（2023秋、2022秋，高峰、范斌、高鹏合授），以及附属第一医院开设的《医学细胞生物学》（2026秋，高峰列在合授名单末位，另有王剑、胡青松、方芳）[13, 14]。两门课都显示“暂无评价” [13, 14]。它们分别由法律硕士教育中心和附属第一医院开课，现有公开材料无法把这两门课与微尺度中心的这位高峰对应起来，因此不计入他的课程经历或学生评价。其余检索命中属于姓名不同的王高峰、达高峰所开课程 [12]。\n\n因此本文未纳入可核实的学生评价，课堂节奏、作业量、考试方式、给分和答疑情况都无法从公开页面判断。这不等于他从未开课或无人评价，只是目前公开可读的页面中没有可归属的反馈。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s7de45c2bab18ab03",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "eac400e6d2f165e4190b03cce8f23f8090eeab5874e812fd17c71984121b00ab",
+      "coverage": "structured",
+      "evidence_hash": "31cba6ecc3682b6d737ff3ee04784b7bd0221e8f0148089309fba32befece033"
+    },
+    {
+      "source_id": "sb754107a937666ef",
+      "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:35:31.321Z",
+      "content_hash": "2cbd31e912db807a526072c0104c6c8764e1dc76838abd795a9edb5845f1dff9",
+      "coverage": "full",
+      "evidence_hash": "ac8b329aee0f541112afa43f66fe69e224df5d8f73c5ee9b33af2a64a3a70366"
+    },
+    {
+      "source_id": "s4a809e41e2fabaae",
+      "url": "https://faculty.ustc.edu.cn/xiongyujie/en/zdylm/678421/list/index.htm",
+      "title": "熊宇杰课题组成员页（Xiong Research Group Members）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s310c07bf1bb02c88",
+      "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/lwcg/97260/content/5424.htm",
+      "title": "高峰中文主页·论文成果详情：Polymeric mimetics of antimicrobial peptides as anticancer agents",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2e128147f7544ac",
+      "url": "https://polyacs.org/wp-content/uploads/2021/07/2018-Spring-Graphical-Abstracts.pdf",
+      "title": "ACS 2018 Spring National Meeting Graphical Abstracts（POLY 465，PDF第467页）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf6961d7c0a458dde",
+      "url": "https://www.nature.com/articles/s41467-021-20965-3",
+      "title": "Nature Communications：Surface-bound reactive oxygen species generating nanozymes for selective antibacterial action（2021）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3200e266745274af",
+      "url": "https://faculty.ustc.edu.cn/xiongyujie/zh_CN/zdylm/678414/list/index.htm",
+      "title": "熊宇杰课题组·专利技术（第27项 一种钯银合金纳米颗粒以及其应用和制备方法）",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9834fbb4d878962d",
+      "url": "https://doi.org/10.52396/JUSTC-2023-0056",
+      "title": "JUSTC：Polymerized small molecular dyes providing nanoparticles with stable photosensitivity for eradicating cancer cells（2023, 53(6):0607）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbc9ac79572401694",
+      "url": "https://just.ustc.edu.cn/cn/article/doi/10.52396/JUSTC-2024-0050",
+      "title": "JUSTC：壳聚糖包覆策略抑制MoS₂/ZnO纳米颗粒在水体消毒过程中的溶解（2025）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b147ab42c4dee7c",
+      "url": "https://www.nature.com/articles/s41467-023-42591-x",
+      "title": "Nature Communications：Artificial photosynthetic cells with biotic–abiotic hybrid energy modules for customized CO₂ conversion（2023）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6fadb69965d8c851",
+      "url": "https://api.crossref.org/works/10.1039/d6cs00978f",
+      "title": "Crossref：Artificial photosynthetic cells: bridging chemical energization with biological functionalization（Chemical Society Reviews, 2026, 55(21):11008–11034）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf94626ecabb24985",
+      "url": "https://icourse.club/search/?q=%E9%AB%98%E5%B3%B0",
+      "title": "USTC评课社区·搜索课程「高峰」（第1页，共32门4页）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s31bb12853ad47fad",
+      "url": "https://icourse.club/course/22342/",
+      "title": "USTC评课社区·法律谈判（高峰, 范斌, 高鹏）2023秋/2022秋",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s42222bc16355fcf3",
+      "url": "https://icourse.club/course/26949/",
+      "title": "USTC评课社区·医学细胞生物学（王剑, 胡青松, 方芳...）2026秋",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.079Z",
+  "verified_at": "2026-12-30T02:07:09.098Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "648318fdf2b384713f1c1e44993aa2b63cfcb74fe5be549313b1653afc6f92a5",
+  "audit": "2026-12-30 用 read 逐条打开任务清单链接：教师名录第16页（共26页、2510人）命中高峰 a=4009，单位合肥微尺度物质科学国家研究中心、特任副研究员，主页链接 gaofeng1；个人主页及全部子栏目均打开，教育/工作经历、研究方向、社会兼职为空，论文仅1条（2018 ACS摘要），专利、项目、著作、获奖、招生、学生、授课、教学资源、教学成果均为0条。字母索引 g 另见同名高峰 gaofeng12（生命科学与医学部，PINK1/神经方向），排除。熊宇杰课题组成员页把 Feng Gao 列为 Research Faculty Members（2021年中国科大高分子科学与工程博士，2021–2023博后，现Research Associate Professor）；2021 Nat Commun 共同一作ORCID 0000-0003-0938-5042、2023 JUSTC 通讯邮箱 gf199203、2018 ACS 摘要第一作者邮箱 gf199203 互相吻合，身份链闭环。评课社区搜课程「高峰」第1–4页共32门（本人逐页打开）；搜点评共43条5页（本人核对第1页，三位作者核对全5页），未发现归属原帖；除王高峰、达高峰课程外，仅两门同名课程 22342《法律谈判》（JURI6501P01，法律硕士教育中心，教师17839，0点评，本人打开）与26949《医学细胞生物学》（CLIN6105P01，附属第一医院，教师19173，0点评，本人打开）；开课单位与目标不符，按同名线索排除。论文事实另核对 ACS 2018 摘要 PDF 第467页、2021/2023 Nature Communications 作者贡献与刊期、JUSTC 2023 PDF（双通讯）、JUSTC 2025 页面、Crossref 2026 综述记录。可归属学生原帖0条，无 #review- 锚点；未使用平台AI总结、评分推断、受限内容或他人点评。",
+  "library": [
+    {
+      "id": "s86aa06560e558235",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=16&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 16 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa355b6aef6a06c47",
+      "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:35:31.321Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0a123c0dd61dc396",
+      "url": "https://faculty.ustc.edu.cn/xiongyujie/en/zdylm/678421/list/index.htm",
+      "title": "熊宇杰课题组成员页（Xiong Research Group Members）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0774dceec2d3b0a1",
+      "url": "https://faculty.ustc.edu.cn/gaofeng1/zh_CN/lwcg/97260/content/5424.htm",
+      "title": "高峰中文主页·论文成果详情：Polymeric mimetics of antimicrobial peptides as anticancer agents",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3f039ee6b946b17f",
+      "url": "https://polyacs.org/wp-content/uploads/2021/07/2018-Spring-Graphical-Abstracts.pdf",
+      "title": "ACS 2018 Spring National Meeting Graphical Abstracts（POLY 465，PDF第467页）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa09d693384a2f57c",
+      "url": "https://www.nature.com/articles/s41467-021-20965-3",
+      "title": "Nature Communications：Surface-bound reactive oxygen species generating nanozymes for selective antibacterial action（2021）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s67d36a992596754e",
+      "url": "https://faculty.ustc.edu.cn/xiongyujie/zh_CN/zdylm/678414/list/index.htm",
+      "title": "熊宇杰课题组·专利技术（第27项 一种钯银合金纳米颗粒以及其应用和制备方法）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9dee15725971d4ee",
+      "url": "https://doi.org/10.52396/JUSTC-2023-0056",
+      "title": "JUSTC：Polymerized small molecular dyes providing nanoparticles with stable photosensitivity for eradicating cancer cells（2023, 53(6):0607）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7010a43d0c73246a",
+      "url": "https://just.ustc.edu.cn/cn/article/doi/10.52396/JUSTC-2024-0050",
+      "title": "JUSTC：壳聚糖包覆策略抑制MoS₂/ZnO纳米颗粒在水体消毒过程中的溶解（2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1b236c807710cda2",
+      "url": "https://www.nature.com/articles/s41467-023-42591-x",
+      "title": "Nature Communications：Artificial photosynthetic cells with biotic–abiotic hybrid energy modules for customized CO₂ conversion（2023）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s615b1562627a7f39",
+      "url": "https://api.crossref.org/works/10.1039/d6cs00978f",
+      "title": "Crossref：Artificial photosynthetic cells: bridging chemical energization with biological functionalization（Chemical Society Reviews, 2026, 55(21):11008–11034）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4f5e842dccd39592",
+      "url": "https://icourse.club/course/22342/",
+      "title": "USTC评课社区·法律谈判（高峰, 范斌, 高鹏）2023秋/2022秋",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc9e8abdd438c1a93",
+      "url": "https://icourse.club/course/26949/",
+      "title": "USTC评课社区·医学细胞生物学（王剑, 胡青松, 方芳...）2026秋",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:07:09.098Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17839/",
+      "status": "rejected",
+      "basis": "评课社区同名教师页17839仅关联《法律谈判》（JURI6501P01，2022秋、2023秋），开课单位为法律硕士教育中心，合授人为范斌、高鹏，0点评；开课单位与培养场景均与合肥微尺度物质科学国家研究中心的高分子材料研究者不符，无法建立任何公开关联，不归入本人。"
+    },
+    {
+      "url": "https://icourse.club/teacher/19173/",
+      "status": "rejected",
+      "basis": "评课社区同名教师页19173仅关联《医学细胞生物学》（CLIN6105P01，2026秋），开课单位为附属第一医院，合授人为王剑、胡青松、方芳，0点评；开课单位与医学院场景均与合肥微尺度物质科学国家研究中心不符，无法建立任何公开关联，不归入本人。"
+    }
+  ],
+  "courses": []
+}

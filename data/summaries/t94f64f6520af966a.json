@@ -1,0 +1,307 @@
+{
+  "author": "TwinJades",
+  "overview": "谢超在中国科学技术大学信息科学技术学院名下，中文主页与英文主页都把学位标为硕士，英文页把所在单位写作 School of information Science and Technology；页面没有填写职称、导师资格、个人简介、教育经历或可读的联系方式。[1][2] 学校教师目录中的“谢超”条目同属信息科学技术学院，并指向同一主页。[3] 公开主页没有说明他属于教研系列还是其他岗位。",
+  "sections": [
+    {
+      "title": "主页列出的两项研究",
+      "text": "主页的科学研究栏目里，研究领域、专利、著作成果和科研项目都是空的，只有“论文成果”列出两篇论文，第一作者均署谢超。[4]\n\n第一篇按主页记录发表于 2017 年，题为 *Residual Compression Network for Faster Correlation Tracking*，主页把它归入 *Advances in Multimedia Information Processing, PT I*，标注第一作者和通讯作者，ISTP 收录。[5] 出版社页面显示它是 PCM 2018 会议论文，2018 年 9 月上线，页码 346–356。[6] 文章针对实时相关滤波跟踪器使用 HOG、颜色名等手工特征带来的冗余：在相关滤波层前接入轻量残差网络压缩特征，把 HOG 与颜色名拼接后的 42 维特征降到 16 维，减少 60% 以上的滤波计算；接入 KCF、SAMF、Staple、CSR-DCF 后，在 OTB-2013 和 OTB-2015 上速度和精度都有提升。[6]\n\n第二篇 *Multi-tracker fusion via adaptive outlier detection* 主页记为 2018 年发表、SCI 收录，第一作者为谢超。[7] 出版社页面显示它 2018 年 7 月在线发表，刊于 *Multimedia Tools and Applications* 第 78 卷第 2 期（2019 年），页码 2227–2250。[8] 文章把多个跟踪器当作黑箱，根据输出框的几何一致性和外观相似度评估两两一致性，用离群检测剔除不可靠的跟踪器，再对剩余结果做加权融合，并在 OTB-2013 和 OTB-2015 上验证。[8] 两篇论文的合著者相同，包括 Ning Wang、Wengang Zhou、Weiping Li、Houqiang Li。[6][8]\n\n这些工作集中在视觉目标跟踪，但都是 2017–2018 年的记录。主页没有更新研究领域、项目或团队信息，无法据此判断他目前是否继续这一方向。"
+    },
+    {
+      "title": "教学、招生与课堂反馈",
+      "text": "“教学研究”下的教学资源、授课信息、教学成果均为 0 条，主页未列出他讲授的任何课程；“招生信息”和“学生信息”也为 0 条。[9][10][11][12] 教师目录同样没有标注硕士生导师或博士生导师资格。[3] 想了解是否招生、讲什么课，目前只能通过其他渠道向学院或本人确认，不能从主页推断。\n\n在 USTC 评课社区按姓名检索，没有找到谢超的教师页或由他授课的课程。课程搜索返回的 3 条部分匹配分别是《地球科学概论-地球系统》（谢智、何超）、《皮肤性病学》（王娟、张思平等）和《超大规模集成电路工艺学》（谢家纯），授课教师均不含谢超；点评搜索命中的 2 条分别出现在《科技写作与表达》（王奉超）和《数学分析(B1)》（吴天）的课程页面下，与谢超无关。[13][14] 因此，截至 2026 年 12 月 30 日，2024–2026 年及其更早学期都没有可归属到谢超的公开学生原帖，无法据此判断课堂节奏、作业量、考试方式或给分。本介绍未纳入可核实的学生评价；这表示本次在公开渠道查不到，不等于无人评价，也不能据此判断他不授课。\n\n---\n\n[1] 中国科学技术大学 谢超--中文主页--首页：https://faculty.ustc.edu.cn/xiechao/zh_CN/index.htm\n[2] 中国科学技术大学 xiechao--Home--Home（英文主页）：https://faculty.ustc.edu.cn/xiechao/en/index.htm\n[3] 中国科学技术大学教师主页检索结果（含信息科学技术学院 谢超 条目）：https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312\n[4] 中国科学技术大学 谢超--中文主页--论文成果：https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/list/index.htm\n[5] 中国科学技术大学 谢超--中文主页-- Residual Compression Network for Faster Correlation Tracking：https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/6352.htm\n[6] Residual Compression Network for Faster Correlation Tracking | Springer Nature Link：https://link.springer.com/chapter/10.1007/978-3-030-00776-8_32\n[7] 中国科学技术大学 谢超--中文主页-- Multi-tracker fusion via adaptive outlier detection：https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/2933.htm\n[8] Multi-tracker fusion via adaptive outlier detection | Multimedia Tools and Applications | Springer Nature Link：https://link.springer.com/article/10.1007/s11042-018-6278-9\n[9] 中国科学技术大学 谢超--中文主页--教学研究：https://faculty.ustc.edu.cn/xiechao/zh_CN/zhym/261968/list/index.htm\n[10] 中国科学技术大学 谢超--中文主页--授课信息：https://faculty.ustc.edu.cn/xiechao/zh_CN/skxx/261970/list/index.htm\n[11] 中国科学技术大学 谢超--中文主页--招生信息：https://faculty.ustc.edu.cn/xiechao/zh_CN/zsxx/261973/list/index.htm\n[12] 中国科学技术大学 谢超--中文主页--学生信息：https://faculty.ustc.edu.cn/xiechao/zh_CN/xsxx/261974/list/index.htm\n[13] 搜索课程「谢超」 - USTC评课社区：https://icourse.club/search/?q=%E8%B0%A2%E8%B6%85\n[14] 搜索点评「谢超」 - USTC评课社区：https://icourse.club/search-reviews/?q=%E8%B0%A2%E8%B6%85"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s2d6439d1d3e30c76",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:43:04.332Z",
+      "content_hash": "2e65bbe3464d7fad0a0654db3df2097e5b5e302ab7b244887cf2de7e7682e8a2",
+      "coverage": "full",
+      "evidence_hash": "4167ff6a718abf5503da7a7ab3afeff8961e1a57974f00a7aa35993ec2133bf7"
+    },
+    {
+      "source_id": "s63da1fa1733a6163",
+      "url": "https://faculty.ustc.edu.cn/xiechao/en/index.htm",
+      "title": "中国科学技术大学 xiechao--Home--Home（英文主页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf935e06382795fef",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "content_hash": "f5d3a1a2b19170e4b18d0072969264a39c79cc027793a3be47cf9c660222f15d",
+      "coverage": "structured",
+      "evidence_hash": "01df860ceaef248fc52e930f18b40b342baf397d9b208e9693bcde2fff6d81e0"
+    },
+    {
+      "source_id": "s315b72b5466c1e73",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--论文成果",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d832738b5072fd3",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/6352.htm",
+      "title": "中国科学技术大学 谢超--中文主页-- Residual Compression Network for Faster Correlation Tracking",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4401e8ae9ca30170",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-00776-8_32",
+      "title": "Residual Compression Network for Faster Correlation Tracking | Springer Nature Link",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s75d106da980c2b55",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/2933.htm",
+      "title": "中国科学技术大学 谢超--中文主页-- Multi-tracker fusion via adaptive outlier detection",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0ef67f1b56ddc17f",
+      "url": "https://link.springer.com/article/10.1007/s11042-018-6278-9",
+      "title": "Multi-tracker fusion via adaptive outlier detection | Multimedia Tools and Applications | Springer Nature Link",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s90366d85b50c4fb4",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zhym/261968/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdc85376a0094c654",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/skxx/261970/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc8acc7c3dcaddcbc",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zsxx/261973/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s45b684a45d909b84",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/xsxx/261974/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--学生信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f7f455c2bb649d7",
+      "url": "https://icourse.club/search/?q=%E8%B0%A2%E8%B6%85",
+      "title": "搜索课程「谢超」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa8472c1d93a80ee8",
+      "url": "https://icourse.club/search-reviews/?q=%E8%B0%A2%E8%B6%85",
+      "title": "搜索点评「谢超」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.095Z",
+  "verified_at": "2026-12-30T02:18:03.651Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "0ba83744c84883f607d70bf0ea2f773c2e7a7d2cec78cfe5bd37cbd4d64230bb",
+  "audit": "2026-12-30用read逐条打开任务9条链接及主页子页。教师目录JSON共2510条、26页，第25页含谢超（信息科学技术学院、男、硕士、职称与导师栏为空，主页链接一致）；中英文主页内容很少，无职称、简介、经历、联系方式；研究领域、专利、著作、项目、教学研究、教学资源、授课信息、教学成果、获奖、招生、学生信息均为0条或暂无内容，仅论文成果列2篇。两篇论文详情页已读；另读PCM 2018与MTAP出版社页核实会议/卷期、年份差异及摘要技术内容，两篇合著者一致。评课社区课程搜索无完全匹配，3门部分匹配课程页已逐一打开核对（教师均非谢超）；点评搜索2条均属其他教师课程。2024–2026年及更早学期均无可归属公开学生原帖，未纳入评价；不将“未查到”写成“无人评价”。补充检索见学校新闻网2015年报道称信息学院学工负责人谢超，未写入正文；校党委2015年批复页HTTP 410未采用。",
+  "library": [
+    {
+      "id": "s0a397205802655e0",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:43:04.332Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf626a8c968907450",
+      "url": "https://faculty.ustc.edu.cn/xiechao/en/index.htm",
+      "title": "中国科学技术大学 xiechao--Home--Home（英文主页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07dd46a48b6a069f",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=25&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 25 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.893Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sddba064138c92f7f",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--论文成果",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf4f097ab595868a5",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/6352.htm",
+      "title": "中国科学技术大学 谢超--中文主页-- Residual Compression Network for Faster Correlation Tracking",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2c13b69f15be2010",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-00776-8_32",
+      "title": "Residual Compression Network for Faster Correlation Tracking | Springer Nature Link",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc907ac762a93eeb1",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/lwcg/261964/content/2933.htm",
+      "title": "中国科学技术大学 谢超--中文主页-- Multi-tracker fusion via adaptive outlier detection",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd58775d48e53939",
+      "url": "https://link.springer.com/article/10.1007/s11042-018-6278-9",
+      "title": "Multi-tracker fusion via adaptive outlier detection | Multimedia Tools and Applications | Springer Nature Link",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se8670e2b3402b99d",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zhym/261968/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sba47e9fae14cf691",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/skxx/261970/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa38c84a34319a01c",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/zsxx/261973/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbbe4b25b97381cd0",
+      "url": "https://faculty.ustc.edu.cn/xiechao/zh_CN/xsxx/261974/list/index.htm",
+      "title": "中国科学技术大学 谢超--中文主页--学生信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:18:03.651Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%B0%A2%E8%B6%85",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索无完全匹配，未出现谢超教师页或由其授课的课程；仅返回3门部分匹配课程，逐一核对授课教师均不含谢超。"
+    },
+    {
+      "url": "https://icourse.club/course/24217/",
+      "status": "rejected",
+      "basis": "《地球科学概论-地球系统》2024春，授课教师谢智、何超，开课单位地球和空间科学学院，与信息科学技术学院谢超无关。"
+    },
+    {
+      "url": "https://icourse.club/course/26444/",
+      "status": "rejected",
+      "basis": "《皮肤性病学》2026春，授课教师王娟、张思平、刘金丽等，页面名单含谢佳佳但无谢超，与本人无关。"
+    },
+    {
+      "url": "https://icourse.club/course/6396/",
+      "status": "rejected",
+      "basis": "《超大规模集成电路工艺学》2018秋等学期，授课教师谢家纯，与谢超无关。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E8%B0%A2%E8%B6%85",
+      "status": "rejected",
+      "basis": "点评搜索命中2条，分别位于王奉超《科技写作与表达》和吴天《数学分析(B1)》课程页下，仅因“超哥”“超星”等字面匹配，均非谢超的课程或评价。"
+    }
+  ],
+  "courses": []
+}

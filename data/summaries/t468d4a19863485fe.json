@@ -1,0 +1,667 @@
+{
+  "author": "TwinJades",
+  "overview": "马啸在中国科学技术大学数学科学学院数学系任教，研究方向是动力系统。学校教师名录和中文主页把职称标为特任教授，主页注明学位为博士；数学科学学院师资队伍页把他列在“教授”栏，给出的办公地点为 1422，邮箱是 xiaoma@ustc.edu.cn [1, 2, 3]。他的中文主页内容很少：论文成果、授课信息、获奖信息、招生信息、学生信息等栏目均为空 [2, 4, 5, 6, 7, 8]。学校教师名录的硕士生导师、博士生导师两栏也没有填写 [1]。",
+  "sections": [
+    {
+      "title": "研究与公开记录",
+      "text": "公开材料里能看到的科研线索集中在随机动力系统。主页列出的科研项目只有国家自然科学基金青年基金“随机动力系统的复杂性以及相关问题研究”（批准号 12001515），2021 年 1 月 1 日开始，计划 2023 年 12 月 31 日完成，资助 24 万元，页面状态标为“进行” [9]。\n\n2023 年，他与 Jianhua Zhang 在《Discrete and Continuous Dynamical Systems》发表 Formulae of volume growth for random Anosov diffeomorphisms。随机动力系统的每一步映射带有随机扰动；这篇文章对 C² 随机 Anosov 微分同胚，用测度纤维熵和 Lyapunov 指数给出体积增长的公式，并证明在 C² 纤维双曲系统中拓扑纤维熵与体积增长一致，为此建立了体积引理和随机半径上的变分原理 [10]。\n\n据 ORCID 档案，他 2018 年在拉夫堡大学获博士学位，2018 年 9 月至 2021 年 2 月在中国科大数学科学学院做博士后，2021 年 3 月起在该院任职；ORCID 列出的工作还包括遍历优化、半马蹄与部分双曲系统、周期轨道和拓扑熵等题目 [11]。"
+    },
+    {
+      "title": "授课与评课记录",
+      "text": "截至 2026 年 12 月 30 日，USTC 评课社区的教师页把数学科学学院的马啸列有 6 门课程 [12]。他近年持续开设的是本科《复变函数B》（00154806，2021 秋至 2026 秋，2 学分）[13]，以及与邵松合授的研究生、本研贯通课《遍历理论初步》（MATH5014P01，2024 春至 2026 春，4 学分）[14]。其余四门是 2022 春《线性代数(B1)》（MATH100915）[15]、2020 秋与邵松合授的《复变函数A》（00150503）[16]、2020 秋与郑立奇合授的《遍历理论》（MATH6411P01）[17]和 2019 秋《动力系统选讲II》（MA0611001）[18]；后三门暂无评价。\n\n**复变函数B** 的公开点评按学期分布为：2024 秋 8 条、2025 秋 4 条，2026 秋截至今天有 2 条，但一条是学期中“明日再来补全”的占位，一条是重修学生询问课程群，都没有具体课堂或考试内容 [13, 19, 20]。课程页注明有 6 位用户曾删除点评，这里的数量只算当前公开可见的原帖 [13]。\n\n2024 秋的 8 条里，多名学生确认他上课不点名，有学生提到也不小测；课堂全程板书，不用 PPT，作业不算多（有学生说两周交一次）[21, 22, 23]。对讲课的评价分成两边：有学生认为定理脉络和证明框架基本讲得清楚，补充的课本外内容与最后一节延伸到动力系统的部分精彩 [24, 25]；也有人认为不用 PPT 时例题跟不上，现场推导会卡住或讲错，课本内容还没讲明白就补充别的东西 [22, 26]。考试只有期末，计算量较大、题型比较固定，最后通常有证明题，不少学生靠拍板书和刷往年题自学备考 [21, 22, 24]。\n\n给分上，2024 秋多名学生记录总评按三七开、一分不调，但计算题有过程分、查卷相对宽松：有人卷面 90 总评 93，有人卷面 78 总评 85 [21, 23, 27]；也有人因为不调分和班里竞争强给出差评 [26, 28]。助教答疑不积极、扣分争议也出现在几条反馈里 [21, 22, 26]。\n\n2025 秋的 4 条继续说不点名、全板书、适合自学；一位学生说这年作业一周一次，正课时间会安排助教讲习题课 [29]。考试仍以大量计算为主，考到了往年题，评卷给过程分较松，有学生贴出本班卷面均分 62 [29]。总评口径变为四六开（有学生写作 6:4）、四舍五入、不调分：一位只复习往年考点、后两题共拿 3 分的学生总评 3.0 [30]；另一位拿到 4.3，两人都提到改卷很松 [29, 31]。还有学生认为课“没有太多听的必要”，给高分主要是因为期末卷面分被“捞”得高 [32]。\n\n**遍历理论初步** 由邵松、马啸合授，页面共有 6 条公开点评：2024 春 2 条、2025 春 3 条、2026 春 1 条 [14]。2024 春一位学生写明马啸讲前半学期、邵松讲后半学期，课程内容涵盖保测系统、遍历定理、拓扑动力系统、不变测度、连分数与 Lebesgue 空间同构；平时无作业，考前发 9 道备选题，期末 6 题中 5 道来自备选题，该生总评 95 [33]。另一位 2024 春学生批评马啸部分接近念课本、超纲、自言自语，自己从第二章后段听不进去，邵松接手后才重新听进去，最终总评 4.0；他半开玩笑地说马啸部分只能打 2 分、邵松部分能打 12 分 [34]。\n\n2025 春的 3 条里，一条说无作业、无期中、无点名，期末开卷，是“水学分”的好课 [35]；一条说这学期连点名小测也没有，期末开卷但基本考往年原题和书上课后题，给分不错 [36]；还有一条点名马啸上课有时让人昏昏欲睡，认为课程前半学期花大量时间讲定义、后半学期讲测度空间同构，精彩部分只剩回复定理和谱分解，并提到老师说过以后可能开一学期熵理论 [37]。\n\n2026 春只有 1 条：帖子说今年改为闭卷，考前给 12 道样题，期末 7 题中约 80 分是样题默写或只改数字，另 10 分在保测性样题后加问遍历性、10 分新题的前半段与样题相同；这学期有两次点名和一次小测，该生两次点名没到、总评 97，认为点名缺席大概不倒扣，仍觉得课程内容有趣直观 [38]。2024 春以后，这门课对马啸的负面评价集中在两条明确点名的帖子里；2025 春另外两条和 2026 春一条没有逐段区分两位教师，只能按课程整体理解 [14]。\n\n**线性代数(B1)** 只有 2022 春的 9 条公开点评，是社区里对他批评最集中的一门 [15]。学生普遍说他当时讲课经验不足，推进快、顺序和逻辑不够清楚，出勤迅速下降，多数人靠自学或去别的班听课；作业两周一交，与考试难度有落差 [39, 40, 41]。多名学生说总评按平时、期中、期末 3:3:4 严格计算、不调分；一名学生记录期中均分 74、期末均分 49，并称若两场都在平均分，总评约 2.3 [40, 42]。也有考得好的学生靠往年题和习题解答在期中、期末拿到 98 和 91，总评 96，但仍认为老师经验不足、推进过快、不够细 [43]。这些是 2022 年的情况，和 2024 年以后的复变函数B反馈差别明显，只能作背景参考。\n\n把近两年的反馈放在一起看，他的课有几个稳定特点：不点名、以板书推导为主、作业负担轻，适合愿意自学的学生；讲解清晰度和课堂节奏争议较大，考试偏重计算，给分是否宽松主要看过程分、查卷和当年的总评比例。遍历理论初步的口碑还叠加上与邵松合授以及开卷或样题等安排，不能全部归到他的讲课上。"
+    },
+    {
+      "title": "招生与公开信息边界",
+      "text": "中文主页的招生信息和学生信息栏目均无条目，学校教师名录也未标注硕士生导师或博士生导师 [1, 7, 8]。公开页面看不到他的招生名额、团队构成或本科进组安排；未列出不等于不招生或不指导，有意报考或进组的学生需要向学院或本人确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s4d27c0bd1dd0fe18",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "1b47494bccae41f8c9598afd2d979e876cd5617310ecae29c742f924145f3fd2",
+      "coverage": "structured",
+      "evidence_hash": "6d4994fdf61093003377700cb568db01b747ae474f2c77fed94fd5ccea8724e4"
+    },
+    {
+      "source_id": "s04b646f13ac1e575",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:00.247Z",
+      "content_hash": "d603b3fce28654773a0fb1d4db226177cd5d6b852bef22b3759cc91707f94eb6",
+      "coverage": "full",
+      "evidence_hash": "45b22c1e1142fd52ecf161b2f88448d6b3087c126ce130c9a539c01a686f786e"
+    },
+    {
+      "source_id": "s8dc7ae6f5fb22430",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "85419f932ec5a2254dc863e542e1a8a58fa08c4f00e63b7b7f4a8e1d7183ee39",
+      "coverage": "structured",
+      "evidence_hash": "98224cacfcf0c283a11dde998110769993e838599c2c57a20be8c7d869204710"
+    },
+    {
+      "source_id": "s428becea150e0501",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/lwcg/94508/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb92806328b11bc9c",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/skxx/94514/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scceb2734e59ce700",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/hjxx/94516/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7d172c33f711ef50",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/zsxx/94517/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s36cb7262ffd41cdc",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/xsxx/94518/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2630b9593fa2b004",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/kyxm/94511/content/14589.htm",
+      "title": "中国科学技术大学 马啸--中文主页-- 随机动力系统的复杂性以及相关问题研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3d02bf312eb5d6c1",
+      "url": "https://www.aimsciences.org/article/doi/10.3934/dcds.2023015",
+      "title": "Formulae of volume growth for random Anosov diffeomorphisms - Discrete and Continuous Dynamical Systems",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd01a7677de1dfc31",
+      "url": "https://orcid.org/0000-0002-1083-4063",
+      "title": "Xiao Ma - ORCID 0000-0002-1083-4063",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saf3b1dd5d470f7cd",
+      "url": "https://icourse.club/teacher/17037/",
+      "title": "马啸 - USTC评课社区（教师页，6门课程）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sea340b14435dcf62",
+      "url": "https://icourse.club/course/20626/",
+      "title": "复变函数B（马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sedbd563de5c107ed",
+      "url": "https://icourse.club/course/24276/",
+      "title": "遍历理论初步（邵松, 马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa4927234d11ac4ae",
+      "url": "https://icourse.club/course/21347/",
+      "title": "线性代数(B1)（马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se9b44656f886cc5e",
+      "url": "https://icourse.club/course/18945/",
+      "title": "复变函数A（邵松, 马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb17ebd561bb75502",
+      "url": "https://icourse.club/course/19529/",
+      "title": "遍历理论（马啸, 郑立奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb08a503b62fa00e1",
+      "url": "https://icourse.club/course/18545/",
+      "title": "动力系统选讲II（马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s61378dfb6240875d",
+      "url": "https://icourse.club/course/20626/#review-107073",
+      "title": "复变函数B（马啸）2026秋点评 #review-107073 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd780c298d4c4a778",
+      "url": "https://icourse.club/course/20626/#review-105990",
+      "title": "复变函数B（马啸）2026秋点评 #review-105990 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s405c0563c9635b14",
+      "url": "https://icourse.club/course/20626/#review-88165",
+      "title": "复变函数B（马啸）2024秋点评 #review-88165 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s46f599bf027275b2",
+      "url": "https://icourse.club/course/20626/#review-88209",
+      "title": "复变函数B（马啸）2024秋点评 #review-88209 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdaa70c2ea9abbc2e",
+      "url": "https://icourse.club/course/20626/#review-88250",
+      "title": "复变函数B（马啸）2024秋点评 #review-88250 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s871e859e248e4aa7",
+      "url": "https://icourse.club/course/20626/#review-88602",
+      "title": "复变函数B（马啸）2024秋点评 #review-88602 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1f9675f857cc47b5",
+      "url": "https://icourse.club/course/20626/#review-88256",
+      "title": "复变函数B（马啸）2024秋点评 #review-88256 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s45a8bfc2819376c0",
+      "url": "https://icourse.club/course/20626/#review-88170",
+      "title": "复变函数B（马啸）2024秋点评 #review-88170 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6613469be90b03e9",
+      "url": "https://icourse.club/course/20626/#review-88304",
+      "title": "复变函数B（马啸）2024秋点评 #review-88304 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se42572bc3859bedd",
+      "url": "https://icourse.club/course/20626/#review-88306",
+      "title": "复变函数B（马啸）2024秋点评 #review-88306 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7e1e1f877a6495f",
+      "url": "https://icourse.club/course/20626/#review-97761",
+      "title": "复变函数B（马啸）2025秋点评 #review-97761 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se65e22fde7191735",
+      "url": "https://icourse.club/course/20626/#review-97918",
+      "title": "复变函数B（马啸）2025秋点评 #review-97918 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s65d5bc63d48ce144",
+      "url": "https://icourse.club/course/20626/#review-97833",
+      "title": "复变函数B（马啸）2025秋点评 #review-97833 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5098505e579f1d34",
+      "url": "https://icourse.club/course/20626/#review-97830",
+      "title": "复变函数B（马啸）2025秋点评 #review-97830 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4caf02793003fc04",
+      "url": "https://icourse.club/course/24276/#review-84457",
+      "title": "遍历理论初步（邵松, 马啸）2024春点评 #review-84457 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "safdfeb312f0ab30c",
+      "url": "https://icourse.club/course/24276/#review-84470",
+      "title": "遍历理论初步（邵松, 马啸）2024春点评 #review-84470 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc5881632cc70cc36",
+      "url": "https://icourse.club/course/24276/#review-93438",
+      "title": "遍历理论初步（邵松, 马啸）2025春点评 #review-93438 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s494208a94e03046d",
+      "url": "https://icourse.club/course/24276/#review-95463",
+      "title": "遍历理论初步（邵松, 马啸）2025春点评 #review-95463 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf712717fbed46fd4",
+      "url": "https://icourse.club/course/24276/#review-93669",
+      "title": "遍历理论初步（邵松, 马啸）2025春点评 #review-93669 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7d3115eb08685373",
+      "url": "https://icourse.club/course/24276/#review-103216",
+      "title": "遍历理论初步（邵松, 马啸）2026春点评 #review-103216 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s20634d6e01a9c796",
+      "url": "https://icourse.club/course/21347/#review-53123",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-53123 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s978166791cd6a692",
+      "url": "https://icourse.club/course/21347/#review-50316",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-50316 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sae486ccd8051ccfb",
+      "url": "https://icourse.club/course/21347/#review-50650",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-50650 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s66c8c7fc171a87f9",
+      "url": "https://icourse.club/course/21347/#review-52493",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-52493 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scc110f8798184049",
+      "url": "https://icourse.club/course/21347/#review-50370",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-50370 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.047Z",
+  "verified_at": "2026-12-30T01:58:47.501Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "b49dbfe9df5d12f0350a63bcfff878675757cee5319f90fc1acfbdf399b608f3",
+  "audit": "2026-12-30本人以read逐条打开清单[1]-[10]、主页科研与教学各栏目，并补读科研项目详情、DCDS论文页、ORCID及数学学院师资页。教师名录JSON（全库2510人、26页，URL请求pageindex=3实际返回pageindex=2）中马啸条目为数学系/数学科学学院/特任教授、导师字段空；与中文主页、学院页面（教授栏、动力系统、1422、xiaoma@ustc.edu.cn）互证，职称口径差异并列保留。评课搜索“马啸”共10门、1页：teacher/17037的6门均为数学科学学院（20626、24276、21347、18945、19529、18545），逐门读全；teacher/18566的4门为科技史与科技考古系文物课（26031、25179、25627、26622），对应另一位科技史与科技考古系马啸（faculty/xiaomaustc，团队含贾孟军），全部排除。复变函数B页头标35条并注明6位用户删除点评，公开可见29条，按学期标签为2024秋8、2025秋4、2026秋2（后两条为占位/求群）；学期筛选计数9/7/4含已删除项。遍历理论初步公开6条（2024春2、2025春3、2026春1）；线性代数(B1) 9条（2022春，另有1位删除）。重点窗口2024–2026可归属实质原帖18条，2026秋无实质反馈。DCDS论文与ORCID通过USTC数学学院署名、基金号12001515及论文目录互证归属。全程未使用平台AI总结、评分推测、其他教师点评、删除或受限内容，未披露学生身份；正文与尾注[1]-[43]一一对应。",
+  "library": [
+    {
+      "id": "sbd9f5fb3b2c84a58",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s241729cc527d2a28",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:00.247Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5aeb0f9d7754b406",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7ba5c731960cdabb",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/lwcg/94508/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2754956a2e9be771",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/skxx/94514/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2c9e377a219157cc",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/hjxx/94516/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s40ed06e290be9d05",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/zsxx/94517/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1623a59d7e10a371",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/xsxx/94518/list/index.htm",
+      "title": "中国科学技术大学 马啸--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se843322d64fe9400",
+      "url": "https://faculty.ustc.edu.cn/maxiao/zh_CN/kyxm/94511/content/14589.htm",
+      "title": "中国科学技术大学 马啸--中文主页-- 随机动力系统的复杂性以及相关问题研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49a5137cf96b67ce",
+      "url": "https://www.aimsciences.org/article/doi/10.3934/dcds.2023015",
+      "title": "Formulae of volume growth for random Anosov diffeomorphisms - Discrete and Continuous Dynamical Systems",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s514f2582067ef2bf",
+      "url": "https://orcid.org/0000-0002-1083-4063",
+      "title": "Xiao Ma - ORCID 0000-0002-1083-4063",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9a1df68792f6b304",
+      "url": "https://icourse.club/teacher/17037/",
+      "title": "马啸 - USTC评课社区（教师页，6门课程）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf7f67eb635cdc690",
+      "url": "https://icourse.club/course/20626/",
+      "title": "复变函数B（马啸）2025秋点评 #review-97830 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saec177b0cf90b0fc",
+      "url": "https://icourse.club/course/24276/",
+      "title": "遍历理论初步（邵松, 马啸）2026春点评 #review-103216 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6ecbd21a2a495fce",
+      "url": "https://icourse.club/course/21347/",
+      "title": "线性代数(B1)（马啸）2022春点评 #review-50370 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80623f5445f49e38",
+      "url": "https://icourse.club/course/18945/",
+      "title": "复变函数A（邵松, 马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sda7d93979bfbef6f",
+      "url": "https://icourse.club/course/19529/",
+      "title": "遍历理论（马啸, 郑立奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s77ccef33eebd492a",
+      "url": "https://icourse.club/course/18545/",
+      "title": "动力系统选讲II（马啸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:58:47.501Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17037/",
+      "status": "confirmed",
+      "basis": "教师名录与中文主页均指向数学系/数学科学学院马啸（特任教授、动力系统）；该评课教师页6门课开课单位均为数学科学学院，课号与数学课程对应，合授人邵松、郑立奇均为数学学院教师，另有学生评论把复变函数B教师与遍历论课程相关联。"
+    },
+    {
+      "url": "https://icourse.club/teacher/18566/",
+      "status": "rejected",
+      "basis": "同名另一人：该教师页4门课（文物与科技、文物学基础两班、文物保护前沿）开课单位均为科技史与科技考古系；faculty.ustc.edu.cn/xiaomaustc 为科技史与科技考古系教授马啸（UCLA材料科学与工程博士，研究方向文物保护与科技考古，团队成员含贾孟军），与数学系马啸不是同一人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "复变函数B",
+      "code": "00154806",
+      "terms": [
+        "2021秋",
+        "2022秋",
+        "2023秋",
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/20626/"
+    },
+    {
+      "name": "遍历理论初步",
+      "code": "MATH5014P01",
+      "terms": [
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/24276/"
+    },
+    {
+      "name": "线性代数(B1)",
+      "code": "MATH100915",
+      "terms": [
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21347/"
+    },
+    {
+      "name": "复变函数A",
+      "code": "00150503",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/18945/"
+    },
+    {
+      "name": "遍历理论",
+      "code": "MATH6411P01",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19529/"
+    },
+    {
+      "name": "动力系统选讲II",
+      "code": "MA0611001",
+      "terms": [
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18545/"
+    }
+  ]
+}

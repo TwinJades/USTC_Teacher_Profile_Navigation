@@ -1,0 +1,476 @@
+{
+  "author": "TwinJades",
+  "overview": "肖宇是中国科学技术大学工程科学学院近代力学系特任副研究员，男，博士毕业于中国科学技术大学 [1, 2]。学院网站把他列在近代力学系副教授名单里 [3]，教师主页和2024年4月的实验室活动报道则写作“特任副研究员” [2, 4]，职称是否已更新以学校最新信息为准。他的教师主页内容很少：没有填写个人简介，科学研究、教学信息、获奖信息、招生信息四栏都显示“暂无内容” [2, 5, 6, 7, 8]，英文页同样为空 [9]。主页没有写研究方向，下面的内容依据他署名的论文。",
+  "sections": [
+    {
+      "title": "研究：用同步辐射CT看材料内部变化",
+      "text": "他参与的工作大多署名中国科学技术大学近代力学系和中国科学院材料力学行为和设计重点实验室，合作者包括许峰、胡小方。主线是用同步辐射X射线计算机断层扫描（SR-CT）原位观察材料内部的三维结构演化，同时改进稀疏角度、有限角度下的重建算法。\n\n材料方面，2016年他以第一作者在Metals发表钛粉微波烧结的原位SR-CT实验，在上海光源BL13W1线站记录烧结颈生长与颗粒形貌变化 [10]。2025年《实验力学》的铜—石墨体系研究用傅里叶描述符量化颗粒表面粗糙度，结合数值模拟讨论微波磁场、涡流损耗与表面光滑化的关系 [11]。同年他在Crystals的钴酸锂微波烧结论文中担任通讯作者，观察到孔隙演化具有方向性：竖向连通性降至初态的59%，横向保留72% [12]。另一篇2025年Journal of Materials Science论文（与许峰共同通讯）以37.5 ms的CT间隔追踪钛酸钡—钛酸锶二元陶瓷的微波闪烧，说明颗粒取向会通过表面电场分布影响烧结快慢 [13]。\n\n算法方面，2022年他以第一作者在Journal of Instrumentation提出有限角度CT的LATV方法，用正弦图局部连续性修复缺失投影 [14]；2025年《实验力学》的DTV方法先用卷积网络提取边缘先验，再引导全变分去噪，改善动态原位力学CT的稀疏角度重建 [15]；2024年他还参与把数字体积相关（DVC）得到的三维应变场作为先验来识别微裂纹的工作 [16]。2026年1月在线发表于Nuclear Science and Techniques的HFIC-Net由他与许峰共同通讯，在正弦图域和图像域联合训练并加入高频信息约束，数值实验中用8个角度的投影达到常规FBP 360个投影的重建效果，SSIM为0.9620 [17, 18]。\n\n从这些论文看，课题里常见的工作包括在上海光源做原位CT实验、CT重建和三维图像处理（分割、骨架化、应变场计算），以及用COMSOL做电磁场模拟 [12, 13, 15, 16]。"
+    },
+    {
+      "title": "教学与学生评价",
+      "text": "教学信息栏没有内容 [6]。学校实验教学中心公开的教研项目表里，2023年立项的“基于射线的内部力学三维演化原位表征虚拟仿真实验”（2023xxfxm05，2023.6—2025.12）参与人为许峰、胡小方、缪泓、倪向贵、肖宇 [19]。\n\n截至2026年12月30日，USTC评课社区按“肖宇”检索课程和点评，页面均提示“没有找到完全匹配的结果”，列出的82门课程和179条点评都是读音或写法相近的其他内容 [20, 21]。因此这里未纳入可核实的学生评价，也没有能确认由他开设的课程。这不等于他没有开课或没有学生评价，只是公开平台上查不到可归属的记录。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "招生信息栏暂无内容 [8]，学校教师名录中他的硕导、博导字段为空 [1]，2026年和2027年博士生招生导师一览表里也没有他的名字 [22, 23]。公开材料无法确认他是否招生、招收什么层次以及名额。他与许峰、胡小方合作密切，如果想报考或进组，建议直接发邮件问明指导方式和当年名额；论文通讯邮箱为xiaoyuxy@ustc.edu.cn [13, 18]，校内共享仪器页上高分辨率X射线探测系统列出的联系邮箱也是这个地址 [24]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sbb7e017a37f3a64c",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "2ec1a72d47b857721ab9446970626223030d3cf08290c6b68831410ea588db59",
+      "coverage": "structured",
+      "evidence_hash": "814d30b19ffc91f271d16a085b66e38926342825a0cb91d7510fda82c7862e63"
+    },
+    {
+      "source_id": "s7aa1a4288973ee2e",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.386Z",
+      "content_hash": "fdc500f0de682e6cd33f74be723b057c7785195e25ce6bc479227d714aca833a",
+      "coverage": "full",
+      "evidence_hash": "f81c0663d78aef05b4204d2d6595819b104047da7fcbd05d4fbd95ba5b257a05"
+    },
+    {
+      "source_id": "sf1a183fbe1350751",
+      "url": "https://ses.ustc.edu.cn/_t1596/fjswjdlxxw5xw/list.htm",
+      "title": "副教授 - 近代力学系（5系）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s189e6947c5001ae4",
+      "url": "https://gong.ustc.edu.cn/2024/0424/c21188a639238/page.htm",
+      "title": "龚兴龙教授等参加“实验力学内部测量面临的机遇和挑战”研讨会",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0393f82d5963b2af",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036807/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfe403c92de795400",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036808/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38b64b21f6869fab",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036809/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se57fca3beeb3561f",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036810/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s24cce0da1af151df",
+      "url": "http://faculty.ustc.edu.cn/xiaoyu/en/index.htm",
+      "title": "中国科学技术大学 xiaoyu--Home--Home",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbcc6ebb998c23984",
+      "url": "https://www.mdpi.com/2075-4701/6/1/9",
+      "title": "In situ Investigation of Titanium Powder Microwave Sintering by Synchrotron Radiation Computed Tomography (Metals 2016)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1fd1d254ce276c41",
+      "url": "https://pubs.cstam.org.cn/article/doi/10.7520/1001-4888-23-220",
+      "title": "基于同步辐射原位实验的微观形貌演化参量提取与微波烧结磁场作用机制研究（实验力学 2025, 40(1)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sed7415c03dd33d00",
+      "url": "https://www.mdpi.com/2073-4352/15/4/368",
+      "title": "In Situ Observation of Microwave Sintering-Induced Directional Pores in Lithium Cobalt Oxide for Vertical Microchannel Electrodes (Crystals 2025)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3e667a5379015fcb",
+      "url": "https://link.springer.com/article/10.1007/s10853-025-11117-9",
+      "title": "In situ SR-CT for BaTiO3–SrTiO3 binary dielectric ceramic systems with microwave flash sintering and 4D investigation of the process (Journal of Materials Science 2025)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se7731cf2db8ce57e",
+      "url": "https://iopscience.iop.org/article/10.1088/1748-0221/17/12/P12018",
+      "title": "A new limited-angle CT reconstruction algorithm based on the local anisotropic total variation restoration of continuity (JINST 2022)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9a5c80c5cc0b41cc",
+      "url": "http://sylx.ustc.edu.cn/article/doi/10.7520/1001-4888-24-050",
+      "title": "基于先验边缘结构引导的动态原位力学断层扫描稀疏角度重建方法（实验力学 2025, 40(6)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa7457011d79c59fb",
+      "url": "https://pubs.cstam.org.cn/article/doi/10.7520/1001-4888-23-101",
+      "title": "基于数字体积相关的应变先验损伤识别方法（实验力学 2024, 39(4)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a99cbd653c23f3d",
+      "url": "http://www.nst.sinap.ac.cn/article/doi/10.1007/s41365-025-01860-8",
+      "title": "High-frequency emphasized neural network reconstruction method for in situ synchrotron radiation ultrafast computed tomography characterization (Nuclear Science and Techniques 2026)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se09bcb3a64e9c166",
+      "url": "https://www.chinaxiv.org/abs/202511.00128",
+      "title": "High-frequency emphasized neural network reconstruction method for in situ synchrotron radiation ultrafast computed tomography characterization - ChinaXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3648b79421d769ba",
+      "url": "https://esetc.ustc.edu.cn/11305/list.htm",
+      "title": "教研项目 - 中国科学技术大学工程科学实验教学中心",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b5aff38b15537db",
+      "url": "https://icourse.club/search/?q=%E8%82%96%E5%AE%87",
+      "title": "搜索课程「肖宇」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s145b624fa19b38c2",
+      "url": "https://icourse.club/search-reviews/?q=%E8%82%96%E5%AE%87",
+      "title": "搜索点评「肖宇」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9ded91a13bd153e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf4dd9f3dcd07e3fc",
+      "url": "https://dslx.ustc.edu.cn/test_expert.php",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s75dfa021bcf5ddb2",
+      "url": "http://yqzx.ustc.edu.cn/instrument/view?id=6710",
+      "title": "高分辨率X射线探测系统 - 综合科研仪器共享中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.023Z",
+  "verified_at": "2026-12-30T01:53:49.516Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "5b32df92a01ac6a2faa5ebfdf95ac77e672dde4c4e0021c136e535b2eef310fa",
+  "audit": "2026-12-30 独立终审。三稿由 kimi、qwen4、minimax 各自独立完成（均 high，未互阅），我本人用 read 逐条打开任务6条链接及主页各栏、英文页、学院师资页、实验室新闻、论文与项目页。教师名录第6页 JSON 仅一条肖宇：a=5105、男、近代力学系、工程科学学院、特任副研究员、硕导/博导为空；个人主页仅职称/学历学位/毕业院校，简介、科研、教学、获奖、招生均暂无内容，英文页各栏为空；学院副教授名单列有“肖 宇”但无链接，与主页职称不一致，正文并列说明。身份链：主页邮箱加密，论文公开通讯邮箱 xiaoyuxy@ustc.edu.cn、ChinaXiv 提交者“肖宇”与单位中科院材料力学行为和设计重点实验室/近代力学系、校内仪器页同邮箱互证；2016 Metals 一作及 2022 IOP 一作署名同一重点实验室。评课社区课程检索无完全匹配，82门课程（9页）和179条点评（18页）均为近似名内容，抽查课程教师名单无肖宇，pi-review 亦无；无可归属课程或学生原帖，样本0。教研项目表列其为2023虚拟仿真实验参与人。2026、2027博士招生导师表无其名。受限：SSRN、izaiwen 403，sylx 旧路径404，NSFC项目仅第三方聚合页未采用；2026 Crystals 疲劳论文仅见学院同名署名，未纳入正文。",
+  "library": [
+    {
+      "id": "s7b348d59eb7ce5ec",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s360d81a032a637af",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.386Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6d7bb67d8fd7f3c5",
+      "url": "https://ses.ustc.edu.cn/_t1596/fjswjdlxxw5xw/list.htm",
+      "title": "副教授 - 近代力学系（5系）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4e07d91e3285b275",
+      "url": "https://gong.ustc.edu.cn/2024/0424/c21188a639238/page.htm",
+      "title": "龚兴龙教授等参加“实验力学内部测量面临的机遇和挑战”研讨会",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s86e8103a50fa1df2",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036807/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0f66745f076c8217",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036808/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc0617f9a47563c94",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036809/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s79f3eedc20df07d6",
+      "url": "https://faculty.ustc.edu.cn/xiaoyu/zh_CN/zdylm/1036810/list/index.htm",
+      "title": "中国科学技术大学 肖宇--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7aa432fbca7592e0",
+      "url": "http://faculty.ustc.edu.cn/xiaoyu/en/index.htm",
+      "title": "中国科学技术大学 xiaoyu--Home--Home",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8acf7d51c66cff89",
+      "url": "https://www.mdpi.com/2075-4701/6/1/9",
+      "title": "In situ Investigation of Titanium Powder Microwave Sintering by Synchrotron Radiation Computed Tomography (Metals 2016)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s15f3182008e5f9b1",
+      "url": "https://pubs.cstam.org.cn/article/doi/10.7520/1001-4888-23-220",
+      "title": "基于同步辐射原位实验的微观形貌演化参量提取与微波烧结磁场作用机制研究（实验力学 2025, 40(1)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7c2bcce8bdd3c29b",
+      "url": "https://www.mdpi.com/2073-4352/15/4/368",
+      "title": "In Situ Observation of Microwave Sintering-Induced Directional Pores in Lithium Cobalt Oxide for Vertical Microchannel Electrodes (Crystals 2025)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb14be7be295f9e18",
+      "url": "https://link.springer.com/article/10.1007/s10853-025-11117-9",
+      "title": "In situ SR-CT for BaTiO3–SrTiO3 binary dielectric ceramic systems with microwave flash sintering and 4D investigation of the process (Journal of Materials Science 2025)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa60605391af3ef0c",
+      "url": "https://iopscience.iop.org/article/10.1088/1748-0221/17/12/P12018",
+      "title": "A new limited-angle CT reconstruction algorithm based on the local anisotropic total variation restoration of continuity (JINST 2022)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa19fc715e550ea93",
+      "url": "http://sylx.ustc.edu.cn/article/doi/10.7520/1001-4888-24-050",
+      "title": "基于先验边缘结构引导的动态原位力学断层扫描稀疏角度重建方法（实验力学 2025, 40(6)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb909f47718fb0ad1",
+      "url": "https://pubs.cstam.org.cn/article/doi/10.7520/1001-4888-23-101",
+      "title": "基于数字体积相关的应变先验损伤识别方法（实验力学 2024, 39(4)）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s10193227f4427410",
+      "url": "http://www.nst.sinap.ac.cn/article/doi/10.1007/s41365-025-01860-8",
+      "title": "High-frequency emphasized neural network reconstruction method for in situ synchrotron radiation ultrafast computed tomography characterization (Nuclear Science and Techniques 2026)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s386577dcaedaac59",
+      "url": "https://www.chinaxiv.org/abs/202511.00128",
+      "title": "High-frequency emphasized neural network reconstruction method for in situ synchrotron radiation ultrafast computed tomography characterization - ChinaXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd472161cde427f13",
+      "url": "https://esetc.ustc.edu.cn/11305/list.htm",
+      "title": "教研项目 - 中国科学技术大学工程科学实验教学中心",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a2cdee701de394",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88d4881102671b91",
+      "url": "https://dslx.ustc.edu.cn/test_expert.php",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s86a999113234f58f",
+      "url": "http://yqzx.ustc.edu.cn/instrument/view?id=6710",
+      "title": "高分辨率X射线探测系统 - 综合科研仪器共享中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:53:49.516Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%82%96%E5%AE%87",
+      "status": "rejected",
+      "basis": "按姓名搜索课程提示“没有找到完全匹配的结果”，共82门近似名或近音课程（9页），逐页及抽查课程教师名单均无肖宇，无可归属教师页或课程页。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E8%82%96%E5%AE%87",
+      "status": "rejected",
+      "basis": "点评搜索同样提示无完全匹配，共179条近似内容（18页），均不涉及肖宇或无可归属课程，无学生原帖可引用。"
+    }
+  ],
+  "courses": []
+}
