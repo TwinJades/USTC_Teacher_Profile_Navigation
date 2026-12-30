@@ -1,0 +1,373 @@
+{
+  "author": "TwinJades",
+  "overview": "黎中黎是中国科学技术大学地球和空间科学学院博士后研究员，空间物理专业博士 [1]。学院“空间科学与技术”师资名录把他列在“中级及以下”的博士后一栏，学校教师主页系统的检索条目也显示其职称为博士后研究员，硕士生导师、博士生导师两栏为空 [2, 3]。他 2015 年 9 月至 2019 年 7 月在南京航空航天大学读空间科学与技术本科，2019 年 9 月至 2024 年 6 月在中国科学技术大学攻读空间物理博士 [1]；ORCID 记录显示，他自 2024 年 7 月起在该院从事博士后研究 [4]。个人主页列出的研究方向为热层大气成分变化、中高层大气—电离层耦合机理 [1]。",
+  "sections": [
+    {
+      "title": "研究问题与近期工作",
+      "text": "个人主页的“科学研究”栏目目前显示“暂无内容” [5]，下面的研究内容来自他的公开论文和数据集记录。\n\n2022 年，他在 *Journal of Geophysical Research: Space Physics* 发表第一作者论文，研究热层 O/N₂（原子氧与氮分子的数密度比）随太阳活动的变化 [6]。此前观测已知 O/N₂ 随太阳活动增强而上升，冬夏半球的升幅也不同，但原因尚不清楚。他用热层—电离层电动力学环流模式（TIEGCM）做多组控制模拟，把不同物理和化学过程的贡献分开：全球 O/N₂ 随太阳活动升高主要由化学过程造成，表现为低热层 O 增多、高热层 N₂ 减少；半球差异随太阳活动变大，则与更强的热层环流有关，环流通过直接和间接作用改变 O/N₂ 的垂直平流 [6]。\n\n2024 年，他在同一期刊发表第一作者论文，讨论柱积分 O/N₂（ΣO/N₂）在至日期间的地方时变化 [7]。已有研究多关注 ΣO/N₂ 的太阳周期、季节、纬度和经度差异，地方时变化讨论较少。他分析 2002—2022 年 TIMED/GUVI 卫星观测，发现冬季半球 ΣO/N₂ 在日出后不久就下降，夏季半球则晚得多 [7]。MSIS 经验模式与 TIEGCM 都能重现这一半球差异，TIEGCM 结果指向经向平流：夏季半球清晨的上升风较弱，与经向平流造成的 ΣO/N₂ 增强相抵，转折点约在地方时 11 点；冬季半球两种减弱叠加，转折点约在 7 点；夏季半球靠近磁极的区域峰值出现得也更晚 [7]。\n\n2026 年 7 月，他在 *Geophysical Research Letters* 发表第一作者论文，讨论春秋分期间热层温度和总质量密度的纬度分布为何不一致 [8]。研究结合多源热层观测与 TIEGCM 模拟，发现夜间两者分布一致，均为高纬较高；白天两者相反，密度峰值出现在温度相对较低的中低纬。模拟给出的解释是：向赤道的大尺度经向环流把较轻成分积聚在中低纬，抵消热膨胀；夜间温度纬度梯度大，成分效应只能部分抵消，白天太阳加热削弱温度梯度后，成分效应压过热效应，密度分布随之反转 [8]。\n\n他在 ScienceDB 公开了一套关于热层密度纬度分布的数据集，包含归算到 400 km 高度的 DE2 温度观测、CHAMP 质量密度观测，以及用于对比的 TIEGCM 模拟数据；数据集共 18 个文件、16.77 GB，附 Matlab 读取和绘图程序，采用 CC BY 4.0 许可，2025 年 6 月首发，2026 年 3 月更新到第 2 版 [9]。数据集页面给出的通讯邮箱是 lzhl@mail.ustc.edu.cn [9]。\n\nORCID 共列出 10 条作品记录（其中一条标题重复，去重后 9 篇），除上述 3 篇第一作者论文外，其余 6 篇为合作论文，他在其中均为中间作者 [4]。这些合作论文的主题包括 2024 年 5 月超级磁暴期间亚洲扇区的夜间电离层异常、重力波与扰动电场对电离层异常变化的共同作用、行星际磁场 By 条件下高纬热层密度的响应，以及 2025 年 11 月磁暴期间极向中性风切变对白天电离层密度的增强等 [4, 10, 11, 12, 13]。"
+    },
+    {
+      "title": "项目与招生情况",
+      "text": "2025 年 7 月公布的安徽蒙城地球物理国家野外科学观测研究站科研开放基金立项通知中，黎中黎作为项目负责人承担“中高层大气影响临近空间的机理研究”（项目编号 MENGO-202512），承担单位为中国科学技术大学地球和空间科学学院，经费 10 万元；通知安排这批项目在 2026 年 12 月底组织结题验收 [14]。\n\n他是博士后研究员，个人主页的“招生信息”和“教学信息”栏目均显示“暂无内容”，学校教师主页系统的条目中硕士生导师、博士生导师字段也为空 [2, 15, 16]。公开材料没有给出他独立招收研究生的信息或名额；想了解参与课题、进组或合作培养的机会，可以按数据集页面公开的邮箱联系他本人确认 [9]。对热层大气成分、热层—电离层耦合或卫星数据、数值模拟感兴趣的学生，可以先下载上面那套数据和 Matlab 脚本，自己试着复现 [9]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "截至 2026 年 12 月 30 日，本文未纳入可核实的学生评价。个人主页“教学信息”栏目没有列出课程 [16]；在 USTC 评课社区按姓名搜索，课程检索提示“没有找到完全匹配的结果”，3 页共 21 门课均为读音或写法相近的其他教师课程（如廖昭亮、刘仲林、罗震林），没有一门署名黎中黎 [17]；点评检索同样没有完全匹配，返回的 10 条点评分属其他教师的课程 [18]。公开页面中没有查到他的评课社区教师页或课程页，按姓名检索点评也没有找到可归属到他的学生原帖，因此 2024—2026 年没有可引用的学生反馈。关于他的课堂节奏、作业量、考试和答疑，本次没有找到可核实的公开信息。这不等于没有人评价过他，只说明本次公开检索范围内没有找到。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s93d29c6258a01bd1",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:03.034Z",
+      "content_hash": "1bccdeabd24a1c43ab9573d5c1b510c9c8392cb1ebc9ce8605ff3cedee3bfe20",
+      "coverage": "full",
+      "evidence_hash": "64cbec3c221880ba64fb225f54c2ce1502f646f0ab181fb030e76fa8a936ba4a"
+    },
+    {
+      "source_id": "s36c1ee47ffa8514a",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "0cb2977ded14aed8d28d3e7f0b9e78c60af5e6bcb396dc59e57dce05551eea7c",
+      "coverage": "structured",
+      "evidence_hash": "159a0c92f761022eb4832432f2c2980a39df47be2e296448fd8bd1c789d2a0d1"
+    },
+    {
+      "source_id": "s007ea74f935175ac",
+      "url": "http://ess.ustc.edu.cn/kjkxyjs/list.htm",
+      "title": "中国科学技术大学地球和空间科学学院 师资队伍·空间科学与技术",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s18d165e8239be9a7",
+      "url": "https://orcid.org/0000-0003-3383-8611",
+      "title": "Zhongli Li — ORCID 公开档案（0000-0003-3383-8611）",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s21350742082e2d70",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011611/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sacce13d8afe68ea9",
+      "url": "https://doi.org/10.1029/2022JA030305",
+      "title": "A Simulation Study on the Variation of Thermospheric O/N2 With Solar Activity（Journal of Geophysical Research: Space Physics, 2022）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd1506903e00f1290",
+      "url": "https://doi.org/10.1029/2023JA032045",
+      "title": "An Investigation of the Local Time Behavior of ΣO/N2 During Solstice（Journal of Geophysical Research: Space Physics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd4ce9b5c11846b4c",
+      "url": "https://doi.org/10.1029/2026GL123409",
+      "title": "Latitudinal Discrepancy Between Thermospheric Density and Temperature Associated With Neutral Composition Effect（Geophysical Research Letters, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb31130c479010da3",
+      "url": "https://www.scidb.cn/en/detail?dataSetId=55ae5d6a414d4a7a9759c972a3b3774b",
+      "title": "Dataset for “Latitudinal distribution of thermospheric density: Interplay of thermal expansion and circulation”（Science Data Bank）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf6a6ad92441ed582",
+      "url": "https://doi.org/10.1029/2024JA033350",
+      "title": "Peculiar Nighttime Ionospheric Enhancements Over the Asian Sector During the May 2024 Superstorm（Journal of Geophysical Research: Space Physics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f374af3999856b2",
+      "url": "https://doi.org/10.1029/2024AV001379",
+      "title": "Interplay of Gravity Waves and Disturbance Electric Fields to the Abnormal Ionospheric Variations During the 11 May 2024 Superstorm（AGU Advances, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9223e2dbde90bfc1",
+      "url": "https://doi.org/10.1029/2025JA034113",
+      "title": "A Numerical Study on the Responses of Thermosphere Density to the IMF By Condition at High Latitudes（Journal of Geophysical Research: Space Physics, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38cb557748fd7d67",
+      "url": "https://doi.org/10.1029/2026GL121876",
+      "title": "Daytime Ionospheric Density Enhancement Driven by Poleward Neutral Wind Shear Associated With Gravity Waves During the November 2025 Geomagnetic Storm（Geophysical Research Letters, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sef8d1383a3286970",
+      "url": "https://mcz.ahdzj.gov.cn/News/show/223.html",
+      "title": "关于2025年度安徽蒙城地球物理国家野外科学观测研究站科研开放基金项目立项的通知",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sefc50ee54a1a335e",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011614/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b7f5413f6e9c117",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011612/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2c4303cbdbad0132",
+      "url": "https://icourse.club/search/?q=%E9%BB%8E%E4%B8%AD%E9%BB%8E",
+      "title": "搜索课程「黎中黎」 - USTC评课社区（共3页21门，无完全匹配）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a29bd7574b3cc05",
+      "url": "https://icourse.club/search-reviews/?q=%E9%BB%8E%E4%B8%AD%E9%BB%8E",
+      "title": "搜索点评「黎中黎」 - USTC评课社区（10条，无完全匹配）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.852Z",
+  "verified_at": "2026-12-30T00:42:25.986Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "498fee8841c7f96703eb5f8fc4c141a1bacb3c8f5a1a31b58bd0bc73a21f83c1",
+  "audit": "2026-12-30 以 read 逐条打开任务清单3条原链接，并打开个人主页中文/英文页、科学研究/教学信息/获奖信息/招生信息栏目、学院“空间科学与技术”师资页、ORCID、ScienceDB 数据集、蒙城站立项通知；教师名录第13页（JSON pageindex=12，第27465条）确认黎中黎为地球和空间科学学院博士后研究员、导师字段为空；ORCID 教育日期与主页略有差异（本科 2019-06/主页 2019.7，博士在读状态/主页 2024.6 毕业），正文采用主页日期；论文题录与摘要通过 Crossref API 逐篇核对（Wiley 原页 Cloudflare 403），另用 OpenAlex/Semantic Scholar 交叉核对摘要与作者顺序，Crossref 确认 2026GL123409 为53卷14期；评课社区搜课程3页21门、搜点评10条均无完全匹配，逐页核对为其他教师课程，未发现教师页、课程页或学生原帖，故未纳入学生评价；审核对照 author-k/q/m 三份独立初稿。",
+  "library": [
+    {
+      "id": "s8c3660219bcb72e5",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:03.034Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9eeca988e0900cbf",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88e7e5406e964709",
+      "url": "http://ess.ustc.edu.cn/kjkxyjs/list.htm",
+      "title": "中国科学技术大学地球和空间科学学院 师资队伍·空间科学与技术",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1f2e68a7bfe1691e",
+      "url": "https://orcid.org/0000-0003-3383-8611",
+      "title": "Zhongli Li — ORCID 公开档案（0000-0003-3383-8611）",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd929929950c6ed4d",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011611/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "safd1dd0e38eb5157",
+      "url": "https://doi.org/10.1029/2022JA030305",
+      "title": "A Simulation Study on the Variation of Thermospheric O/N2 With Solar Activity（Journal of Geophysical Research: Space Physics, 2022）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s429aaee255be0f0c",
+      "url": "https://doi.org/10.1029/2023JA032045",
+      "title": "An Investigation of the Local Time Behavior of ΣO/N2 During Solstice（Journal of Geophysical Research: Space Physics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf50d33d41228ad69",
+      "url": "https://doi.org/10.1029/2026GL123409",
+      "title": "Latitudinal Discrepancy Between Thermospheric Density and Temperature Associated With Neutral Composition Effect（Geophysical Research Letters, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6f80fca36ef5e484",
+      "url": "https://www.scidb.cn/en/detail?dataSetId=55ae5d6a414d4a7a9759c972a3b3774b",
+      "title": "Dataset for “Latitudinal distribution of thermospheric density: Interplay of thermal expansion and circulation”（Science Data Bank）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb5a81cefb5d589f1",
+      "url": "https://doi.org/10.1029/2024JA033350",
+      "title": "Peculiar Nighttime Ionospheric Enhancements Over the Asian Sector During the May 2024 Superstorm（Journal of Geophysical Research: Space Physics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sef1342812b7f706c",
+      "url": "https://doi.org/10.1029/2024AV001379",
+      "title": "Interplay of Gravity Waves and Disturbance Electric Fields to the Abnormal Ionospheric Variations During the 11 May 2024 Superstorm（AGU Advances, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9a4f2a020eeb2213",
+      "url": "https://doi.org/10.1029/2025JA034113",
+      "title": "A Numerical Study on the Responses of Thermosphere Density to the IMF By Condition at High Latitudes（Journal of Geophysical Research: Space Physics, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb633c719bfb3b01b",
+      "url": "https://doi.org/10.1029/2026GL121876",
+      "title": "Daytime Ionospheric Density Enhancement Driven by Poleward Neutral Wind Shear Associated With Gravity Waves During the November 2025 Geomagnetic Storm（Geophysical Research Letters, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1754cb0db72497db",
+      "url": "https://mcz.ahdzj.gov.cn/News/show/223.html",
+      "title": "关于2025年度安徽蒙城地球物理国家野外科学观测研究站科研开放基金项目立项的通知",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfa2448bccf664947",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011614/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9ce717f743a48db0",
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/zdylm/1011612/list/index.htm",
+      "title": "中国科学技术大学 黎中黎--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:42:25.986Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E9%BB%8E%E4%B8%AD%E9%BB%8E",
+      "status": "rejected",
+      "basis": "评课社区按“黎中黎”检索课程与点评均提示没有完全匹配；课程搜索3页共21门均为读音或写法相近的其他教师课程（廖昭亮、刘仲林、罗震林等），点评搜索10条也分属其他教师课程，未找到署名黎中黎的教师页、课程页或学生原帖。"
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/lizhongli/zh_CN/index.htm",
+      "status": "confirmed",
+      "basis": "个人主页署名黎中黎，地球和空间科学学院博士后研究员、空间物理专业博士；教育经历（2019.9–2024.6 中国科大空间物理博士，2015.9–2019.7 南京航空航天大学本科）与 ORCID 0000-0003-3383-8611（2024-07 起 USTC 地空学院 Postdoctoral Fellow）一致；学院“空间科学与技术”师资名录将其列在博士后并链接同一主页，学校教师主页系统第13页条目（a=27465）亦为地球和空间科学学院、博士后研究员。"
+    },
+    {
+      "url": "https://orcid.org/0000-0003-3383-8611",
+      "status": "confirmed",
+      "basis": "ORCID 姓名 Zhongli Li，任职记录为 University of Science and Technology of China 地球和空间科学学院 Postdoctoral Fellow（2024-07 至今），作品列表与 Crossref 论文记录及 ScienceDB 数据集（作者挂同一 ORCID）一致。"
+    }
+  ],
+  "courses": []
+}

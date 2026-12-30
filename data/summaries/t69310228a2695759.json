@@ -1,0 +1,366 @@
+{
+  "author": "TwinJades",
+  "overview": "赵博是中国科学技术大学教授、博士生导师，2024年获国家杰出青年科学基金 [1]。学校教师主页目录把他的单位列为合肥微尺度物质科学国家研究中心 [2]，未来技术学院师资队伍的正高名单中也有他的名字 [3]；2027年博士招生导师名单里，他同时出现在物理学院、合肥微尺度物质科学国家研究中心和未来技术学院三个招生单位名下 [4]。他的长期工作是超冷分子的制备与操控，个人主页列出的研究方向为“超冷分子”和“中性原子量子计算” [1]。",
+  "sections": [
+    {
+      "title": "从原子出发合成三原子分子",
+      "text": "分子内部的振动、转动能级很复杂，又缺少激光冷却所需的循环跃迁，直接把分子冷到接近绝对零度很难。可行的路线是先获得超冷原子，再利用激光和电磁场从超冷原子气中合成分子 [5]。双原子分子制备成功之后，下一个问题是合成三原子分子。三原子分子的相互作用极其复杂，理论上无法准确预测其束缚态能量，也难以计算束缚态与散射态之间的耦合强度 [5]。\n\n在转向超冷分子之前，赵博做过原子系综量子存储和量子中继研究，提出过基于原子系综与线性光学的量子中继方案，并演示了首个毫秒量级的原子系综量子存储 [6]。进入超冷分子方向后，实验上的入口是原子-分子 Feshbach 共振：在共振附近，三原子分子束缚态与原子-分子散射态的能量趋于接近，两者之间的耦合被共振增强。2019年，团队首次观测到超低温下钠钾分子与钾原子之间的 Feshbach 共振 [7][8]。\n\n2022年2月，潘建伟、赵博团队与中国科学院化学所白春礼小组合作，在钾原子与钠钾基态分子的混合气中，于 Feshbach 共振附近用射频场将原子和双原子分子相干合成为超冷三原子分子；他们在钠钾分子的射频损失谱上观测到合成信号，并测量了共振附近三原子分子的束缚能，成果发表于《自然》 [7]。同年12月，团队从量子简并的钠钾分子-钾原子混合气出发，在 Feshbach 共振附近缓慢扫描磁场，把钠钾分子-钾原子散射态绝热转移到三原子分子束缚态，用磁缔合制备出高相空间密度的超冷三原子分子系综；再用射频解离把三原子分子解离成自由的钠钾分子和原子，获得解离谱，实现了直接探测。论文报告该三原子分子气的相空间密度比其他方法提高约10个量级 [8]。“实现超冷三原子分子的量子相干合成”因此入选2022年度中国科学十大进展 [9]；同年，这项工作还与哈佛大学 John Doyle 团队的多原子分子冷却工作一起，以“开创超冷化学的新纪元”入选 Physics World 2022年度国际物理学十大突破 [10]。\n\n2024年，团队把合成手段扩展到光缔合，相关工作发表于 Physical Review Letters。他们在高相空间密度的钠钾基态分子-钾原子混合气中，用长波长激光囚禁原子分子混合气以抑制囚禁光造成的背景激发，并在原子-分子 Feshbach 共振附近实施光缔合；改变激光频率后，观测到合成三原子分子导致的共振损失峰。从头算显示，所合成分子的束缚能约 5100 cm⁻¹，处于很高的振动激发态，势阱谷底到所探测分子态之间约有 3600 个振动态，难以用谐振子近似或微扰处理，需要精确求解三体薛定谔方程。这类超冷三原子分子可用于高精度光谱测量，为三体相互作用势能面提供基准，也为量子化学中的电子结构问题提供信息 [5]。\n\n2025年的工作转向费米体系，发表于 Physical Review Letters。团队把钠钾分子和钾原子都制备在绝对基态，在 217 G 附近找到一个宽共振，宽度约 23.1 G，背景散射长度约 −2900 a₀。他们用损失峰标定共振中心，用热化测量弹性散射截面的方法标定共振参数；又通过激发混合气的质心运动研究流体特性，发现分子的质心振荡与原子完全锁定，明显偏离自由分子的振荡频率，说明体系进入了流体动力学区域。费米原子混合气中宽共振非常稀少，此前约二十年只找到一种；这项工作为利用原子-分子混合气研究质量不平衡的费米超流提供了实验基础 [5]。\n\n理论方面，课题组用多极展开方法编写数值程序，计算原子-分子和分子-分子的长程相互作用势，分析电场对这些势能曲线以及光缔合过程的影响；同时发展能量表象下的光缔合动力学数值方法，用来减少离散态数目、节省计算时间，并分析不同能量散射态的贡献 [5]。2026年发表于 Physical Review A 的一篇 Letter 研究了电场对处于非相邻转动态的极性分子之间相互作用的影响：分子间固有的排斥性范德瓦尔斯作用与电场诱导的偶极-偶极吸引相互竞争，可以诱导出长程势阱；在实验可实现的电场强度范围内，势阱中出现弱束缚四原子态，靠近阈值时可用电场调节分子间的弹性碰撞截面，而且这种可调性适用于多种极性分子，为光缔合制备四原子分子提供了理论基础 [5]。"
+    },
+    {
+      "title": "招生与进组信息",
+      "text": "按学校2027年招收攻读博士学位研究生导师名单，赵博（导师编号3791）在物理学院招收物理学、量子科学与技术专业博士生，在合肥微尺度物质科学国家研究中心招收物理学专业博士生，在未来技术学院招收物理学、量子科学与技术专业博士生；各条目的研究方向都写作“冷原子分子物理”和“原子量子模拟和量子计算”，招生方式为申请考核和硕博连读 [4]。名单提醒考生报考前先联系招生导师，了解招生方式、招生计划和其他要求，经导师同意后方可报考，并注明后期可能根据国家下达计划数、考生报名情况等调整 [4]。具备2027年度招生资格不等于现在还有名额。个人主页的招生信息栏暂无内容 [11]；研究部页面公开的邮箱是 bozhao@ustc.edu.cn，地址写在上海浦东秀浦路99号 [6]。\n\n从公开内容看，课题组的工作分为实验和理论两部分：实验围绕超冷原子分子混合气的制备、三原子分子的合成与谱学测量，理论涉及长程相互作用势计算、光缔合动力学和三体薛定谔方程求解 [5]。公开材料没有说明组内分工、本科生进组安排或日常要求。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "赵博个人主页的“教学信息”栏中英文两版都显示“暂无内容”，没有列出课程 [12][13]。截至2026年12月30日，USTC评课社区以“赵博”搜索课程，页面提示“没有找到完全匹配的结果”，只列出两门部分匹配的课程：2025秋《时间和空间》的授课教师是赵文、王博，开课单位为天文学系 [14][15]；2026秋《外科学》是生命科学与医学部的临床医学专业核心课，数十位授课教师中没有赵博 [14][16]。点评搜索同样没有完全匹配，返回的3条点评分别谈的是王新茂的《计算方法》、田涌波的《复变函数A》和陈昱的《时间序列分析》 [17]。在评课社区上没有找到能归属赵博的教师页、课程页或学生原帖；PI Review 上他的导师页显示0条评价 [18]。\n\n因此，本文未纳入可核实的学生评价，无法按课程和学期介绍他的课堂节奏、作业、考试或给分。这只说明公开可核实范围内没有找到归属于他的学生原帖，不能推断他没有开课或没有人评价过他的课。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd32d3c8d1bd53490",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.580Z",
+      "content_hash": "00047a428d760020e9450d6c9bfd847f00ebd301f9224782a1f1f1daa680863f",
+      "coverage": "full",
+      "evidence_hash": "35d5e0e5048b538efc0eb80d03d75f9ab8d201ee57b63158502a6df473f4ed9a"
+    },
+    {
+      "source_id": "sa0680f0af545813a",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "c3a29c635ad8b9cbdbb18f774cf1f37a1e0b13578e4acc62bf11e4c02ee141e9",
+      "coverage": "structured",
+      "evidence_hash": "7273f1c1212db485d497e51c226c7fa9d8753b472294ed2e69d4ca30d14c98e8"
+    },
+    {
+      "source_id": "s8666931a0a2e37fa",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "content_hash": "593a34af79705cc65cccf6aed19bf022a4701ea92c8c3edb405fa2148b8bb498",
+      "coverage": "structured",
+      "evidence_hash": "7b9f647c618a9a06010f1a6ce1d8b58ce54453ef55ab0277944eedcb2e80c8f5"
+    },
+    {
+      "source_id": "s0e0defb2a7f7d948",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "content_hash": "55cbe79d93419060b5c8f71776488e4db876aae65373df185baabe2dde6cd272",
+      "coverage": "structured",
+      "evidence_hash": "3fb71011bdcd9bb948d4f4c427aee305098167ba9234d8bf78945d3f28dcbd30"
+    },
+    {
+      "source_id": "sf467b3b5b5b80b71",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045749/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--科学研究",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb1011286a62287c9",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3791",
+      "title": "Bo Zhao | Division of Quantum Physics and Quantum Information（dslx expertid=3791 跳转页）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s06e2f967644f1f79",
+      "url": "https://quantum.ustc.edu.cn/node/1008",
+      "title": "我国科学家首次在超冷原子分子混合气中实现三原子分子的量子相干合成 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1facf4d3cd195fc6",
+      "url": "https://quantum.ustc.edu.cn/node/1091",
+      "title": "中国科大首次制备高相空间密度的超冷三原子分子系综 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s09bcba3cfd6be8af",
+      "url": "https://quantum.ustc.edu.cn/node/1100",
+      "title": "我校成果入选2022年度中国科学十大进展 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbffbd496a8591e6a",
+      "url": "https://quantum.ustc.edu.cn/node/1094",
+      "title": "中国科大成果入选2022年度国际物理学十大突破 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e64dc2ff3487963",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045752/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--招生信息（暂无内容）",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s49a96a21aa086eeb",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045750/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--教学信息（暂无内容）",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d090bb26203b344",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/en/zdylm/1045755/list/index.htm",
+      "title": "中国科学技术大学 zhaobo--Home--Teaching Research（No content）",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2a9531dd5e780a4",
+      "url": "https://icourse.club/search/?q=%E8%B5%B5%E5%8D%9A",
+      "title": "搜索课程「赵博」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb44fbc7a59a93e3a",
+      "url": "https://icourse.club/course/25790/",
+      "title": "时间和空间（赵文, 王博） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa50e3f0069e630f7",
+      "url": "https://icourse.club/course/27137/",
+      "title": "外科学（朱晨, 刘连新, 孙小杰...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s363133297c53256f",
+      "url": "https://icourse.club/search-reviews/?q=%E8%B5%B5%E5%8D%9A",
+      "title": "搜索点评「赵博」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9c2e943ac730926d",
+      "url": "https://pi-review.com/pis/8950",
+      "title": "赵博 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:37.200Z",
+      "content_hash": "351ed95fc744f5493d9ebd3a71db60ecad8828261c722e0ddabb19e2c55658c7",
+      "coverage": "structured",
+      "evidence_hash": "9df17c7c5d5c25e82db61c882b79d4c239459ad5db409c6127c75e53750c72ec"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.794Z",
+  "verified_at": "2026-12-30T00:20:41.323Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "6fe54ef9a7b659b25aca033f7ce2cd4b9c3dd5dbb03b0b75b361286d2a5ab2af",
+  "audit": "2026-12-30 以 read 逐条打开任务8条URL并核对相关跳转/子页。第1条教师目录JSON第1页（共26页、2510条）含赵博条目（a=7400，合肥微尺度物质科学国家研究中心，教授，博士生导师，硕士生导师字段为空）；第2条个人主页及中英文教学、招生、科研、获奖子页均已读（教学、招生、获奖栏暂无内容；研究方向子页仅标题）；第3条dslx 2027招生导师一览表渲染仅见锚点表，原始HTML含“赵 博”5处及 expertid=3791（其一位于物理学院070203原子与分子物理分类）；第4条expert_paper&expertid=3791 经跳转取到量子物理与量子信息研究部英文个人页（Bo Zhao，教育经历与主页一致），中文node/79亦已读；第5条xspt静态页为空表，按其页面自带POST /zsml/bszsml/displayQuery/2027（dsxm=赵博）返回5行：物理学院(203)070200物理学与079901量子科学与技术、合肥微尺度(234)070200物理学、未来技术学院(996)070200物理学与079901量子科学与技术，方式均申请考核/硕博连读，方向为冷原子分子物理、原子量子模拟和量子计算；第6条未来技术学院师资页正高名单含“赵 博”；第7条PI Review显示Bo Zhao、合肥微尺度物质科学国家研究中心、0条评价，其链接的hfnl detail?id=11432返回404；第8条评课社区按姓名检索课程无完全匹配、共1页2门部分匹配：2025秋《时间和空间》（赵文、王博，天文学系）与2026秋《外科学》（生命科学与医学部临床教师团队，教师名单无赵博），两课程页均已打开；点评检索无完全匹配，3条均属其他教师（王新茂《计算方法》、田涌波《复变函数A》、陈昱《时间序列分析》）；以“潘建伟”检索作阳性对照可返回2门其课程，确认检索有效。补充读取quantum node/1100、1094、1008、1091核实荣誉与2022年两项工作；中英文教学页及招生页均空。失效/异常：dslx直接read两次超时后headless渲染成功；hfnl旧页404；教师主页邮箱字段加密，邮箱取自研究部页面。评课社区未见赵博教师页或可归属课程，2024–2026及更早无公开可读学生原帖，故正文未纳入可核实学生评价，仅说明查证范围与限制；PI Review为导师评价站0条，非课程点评。",
+  "library": [
+    {
+      "id": "sd35a9dd970e44cd3",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.580Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfa0a7b142be32ff7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb6ed7f27afafe4d",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:57.839Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s59c848617c84e00d",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045749/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4c292198eb118130",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3791",
+      "title": "Bo Zhao | Division of Quantum Physics and Quantum Information（dslx expertid=3791 跳转页）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa5aef0e7bf03d04b",
+      "url": "https://quantum.ustc.edu.cn/node/1008",
+      "title": "我国科学家首次在超冷原子分子混合气中实现三原子分子的量子相干合成 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49785f10ec102f1e",
+      "url": "https://quantum.ustc.edu.cn/node/1091",
+      "title": "中国科大首次制备高相空间密度的超冷三原子分子系综 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc462a0e6f6501539",
+      "url": "https://quantum.ustc.edu.cn/node/1100",
+      "title": "我校成果入选2022年度中国科学十大进展 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "see0f32fd2608ddc1",
+      "url": "https://quantum.ustc.edu.cn/node/1094",
+      "title": "中国科大成果入选2022年度国际物理学十大突破 | 量子物理与量子信息研究部",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd731d98d5f64f98",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045752/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--招生信息（暂无内容）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s91f6173131640a82",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/zh_CN/zdylm/1045750/list/index.htm",
+      "title": "中国科学技术大学 赵博--中文主页--教学信息（暂无内容）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf4b3a0a357bfc1e1",
+      "url": "https://faculty.ustc.edu.cn/zhaobo/en/zdylm/1045755/list/index.htm",
+      "title": "中国科学技术大学 zhaobo--Home--Teaching Research（No content）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s766a7a615c518c92",
+      "url": "https://icourse.club/course/25790/",
+      "title": "时间和空间（赵文, 王博） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4aa5961685dbcbda",
+      "url": "https://icourse.club/course/27137/",
+      "title": "外科学（朱晨, 刘连新, 孙小杰...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:20:41.323Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1f63aa001aa199cb",
+      "url": "https://pi-review.com/pis/8950",
+      "title": "赵博 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:37.200Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%B5%B5%E5%8D%9A",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索课程提示无完全匹配，未出现赵博教师页；仅2门部分匹配课程，逐页核对教师名单均不含赵博，无可确认的评课归属。"
+    },
+    {
+      "url": "https://icourse.club/course/25790/",
+      "status": "rejected",
+      "basis": "《时间和空间》（2025秋）授课教师为赵文、王博，开课单位为天文学系，与赵博无关。"
+    },
+    {
+      "url": "https://icourse.club/course/27137/",
+      "status": "rejected",
+      "basis": "《外科学》（2026秋）为生命科学与医学部临床医学专业核心课，数十位授课教师名单无赵博。"
+    },
+    {
+      "url": "https://pi-review.com/pis/8950",
+      "status": "confirmed",
+      "basis": "PI Review 页面署名 Bo Zhao（赵博），院系为合肥微尺度物质科学国家研究中心，所附中心旧链接已404；显示0条评价，属导师评价站而非评课社区教师页。"
+    }
+  ],
+  "courses": []
+}

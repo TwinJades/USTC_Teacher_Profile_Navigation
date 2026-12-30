@@ -1,0 +1,224 @@
+{
+  "author": "TwinJades",
+  "overview": "张文帅是中国科学技术大学网络信息中心的高级工程师，博士 [1, 2]。2010年起从事科学计算软件开发和超算集群技术研发，2015年博士毕业后入职中国科大超算中心；2022年起同时承担中科院科学数据中心中国科大分中心的重建与运行，负责科学数据的构建与治理 [2]。他的工作主要围绕超算与智算集群运行优化、高性能计算和计算物理软件开发、科学数据构建与共享展开 [2]。",
+  "sections": [
+    {
+      "title": "研究：从集群运行到计算软件",
+      "text": "超算上的很多程序有多层并行任务和多个并行参数，加上异构硬件，用户往往要反复调参才能提高运行效率。他从2016年起研究作业运行参数优化，提出一种约化并行效率指标，并据此构造全自动运行优化工具，在计算速度和计算成本之间取平衡。按主页介绍，工具部署后为数千个真实用户的 VASP 作业带来约 1.6–3.2 倍加速，同时节省 15%–35% 计算机时；后来基于这些优化结果搭建了 AI 智能服务 API，向校内外提供优化服务，累计优化过万个真实作业，相关技术获批 2 项发明专利，并进行了多次校企合作与成果转化 [3]。在集群运行方面，他还涉及作业调度优化与时间预测、智算与超算融合、应用容器化和任务热迁移；其中测试验证过 OpenVZ 容器热迁移和 Singularity 持久化 Overlay 镜像，并指导学生验证 Docker 容器在超算集群中热迁移的可行性、完成硕士论文 [3, 4]。\n\n在计算物理软件方面，他自2015年起参与第一性原理软件 ABACUS 的合作开发，负责国家重点研发计划课题中的一项任务，为软件添加高精度新型赝势、优化生成数千个原子基组文件，并通过数万次 DFT 计算验证精度；此外还做过 FFTW 兼容和 FFT3D 模块的 GPU/CUDA 移植验证 [3]。正电子计算是他从2012年起持续投入的方向：基于 QE 软件二次开发，模拟正电子在材料中的量子态；主页称这套软件直接支持他人发表 15 篇 SCI 论文，其中 5 篇 JACS 文章将其计算结果图用作摘要亮点，他本人以第一作者发表 3 篇 SCI 论文。他开发的正电子寿命谱并行解谱程序 PLTMCMC 采用优化的马尔可夫链蒙特卡罗算法，主页记载其在 1008 核并行测试中达到 90% 并行效率 [3]。国产硬件适配方面，他把宇宙学模拟程序 HSPM 移植到国产 DCU 加速卡，用 OpenMP Offload 重新设计数据并行逻辑并消除原版本的负载不均；主页称计算占比 90% 的代码已完成移植，核心计算热点模块平均加速比 105 倍，多卡扩展并行效率 83%，课题获评优秀 [3]。他还为杨金龙—胡伟课题组的 PWDFT 做过 A100-NVLink 平台测试和 CUDA 显存优化补丁，主页称关键模块加速 8–23 倍、程序整体加速 1.4–2.2 倍 [3]。\n\n科学数据方面，除了分中心的重建与运行，他的研究方向还包括科学数据构建、确权与发布共享平台，登记的数据产权中有 ABACUS 原子轨道基组数据 [2, 5]。他同时做高性能区块链系统，思路是用并行验证和交易数据裁剪、复用来缓解链上数据膨胀；该方向申报 2 项专利技术，获得两次技术许可转化 [3]。按主页截至2026年的统计，他获授权发明专利 5 项，其中一项同获美国、日本授权，两项专利技术累计实现 4 次成果转化；发表学术论文 21 篇，累计被引 2000 余次 [2]。"
+    },
+    {
+      "title": "学生参与和招生",
+      "text": "招生信息写明，他依托计算机学院、软件学院、先进技术研究院合作招生各类研究生，工程硕士优先，方向为超算与智算集群运行优化、高性能计算与计算物理软件开发与软件工程 [6]。教师名录中他的职称是高级工程师，未标注硕士生导师或博士生导师类型 [1]。合作招生并不等于目前还有名额，具体报考或进组机会需要向相关学院或本人确认。\n\n主页对学生参与的记载主要有两处：一是在容器技术测试中指导学生验证 Docker 热迁移并完成硕士论文；二是在2019–2022年的中科院先导 A 地球大数据子课题中，帮助学生优化、集成大数据云平台，并和学生一起申报两项软件著作权 [3]。从这些记录看，他带的工程任务大多贴近真实系统和平台开发；是否接收本科生或提供其他进组机会，公开页面没有说明 [3]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页的“教学信息”栏显示“暂无内容”，没有列出他讲授的课程 [7]。截至2026年12月30日，在 USTC 评课社区按“张文帅”检索课程和点评，都没有找到可归属到他的课程页或学生原帖：课程检索没有完全匹配，只返回一门2002秋的《工业控制》（刘维来、周文胜，开课单位精密机械与精密仪器系，暂无评价），点评检索也没有匹配结果 [8, 9, 10]。这门课的开课单位和时间也与网络信息中心的张文帅不符，未计入。\n\n因此，这里未纳入可核实的学生评价，也无法从学生反馈判断他的课堂节奏、作业量、考试方式、给分或答疑情况。这不等于没有人评价过他，只是目前公开可读的评课页面中没有可归属到他的内容。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s9d9d79562b14232b",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "b843d582fe69547388b0b07b432cd9df8a2f94f89758e9f6d9c66201f2cd8810",
+      "coverage": "structured",
+      "evidence_hash": "1248bc2517afc9c4e855c5b6fa1bb3a167b69c278909397d6488377c80008542"
+    },
+    {
+      "source_id": "sca5464738e13054c",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.583Z",
+      "content_hash": "60a373dfe12e71f7b0c62412ab1d7c9a0d7f1deb1cd5bb08e74989c68599dfd9",
+      "coverage": "full",
+      "evidence_hash": "ea72fe9136149dc78232f6e8da96b41ec5e43dbfb95e4d7dad3f4b06256dcd75"
+    },
+    {
+      "source_id": "s0f8ee8814bd60f9b",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987560/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--工程技术",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6405038e71adc14d",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/yjfx/987559/content/7360.htm",
+      "title": "中国科学技术大学 张文帅--中文主页-- 超算与智算集群运行优化",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s032d9b6f7c8b07eb",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/yjfx/987559/content/7824.htm",
+      "title": "中国科学技术大学 张文帅--中文主页-- 科学数据的构建、确权与发布共享",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s03ba0b58bfee22af",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987563/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s187df32b094a05a0",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987561/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa87ef4639e104733",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E6%96%87%E5%B8%85",
+      "title": "搜索课程「张文帅」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s32f2fefb6590950f",
+      "url": "https://icourse.club/search-reviews/?q=%E5%BC%A0%E6%96%87%E5%B8%85",
+      "title": "您的搜索「张文帅」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s07f5c80365eeeb40",
+      "url": "https://icourse.club/course/53/",
+      "title": "▲工业控制（刘维来, 周文胜） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.812Z",
+  "verified_at": "2026-12-30T00:17:16.748Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "902ede6a773234c03f3dd5a85a95bed6208b61eb6f87a5b50f249a242a5bab14",
+  "audit": "2026-12-30以read逐条打开任务4条链接及主页子页：教师名录JSON共2510条，第1页含张文帅（网络信息中心、高级工程师，主页链接一致，导师字段为空）；中文主页及工程技术、教学信息、获奖信息、招生信息、三个研究方向页均已读。评课社区课程检索「张文帅」无完全匹配、仅1页返回相近课程《工业控制》（2002秋，刘维来、周文胜，精密机械与精密仪器系，0评价），点评检索0条；另以“文帅”等复核无归属课程。按开课时间（2002年早于其2015年入职）与院系排除《工业控制》，候选判为rejected，无教师页可确认。Google Scholar（user=HF9nHIQAAAAJ）多次返回HTTP 429/人机验证，未读取，未引用其内容；论文数、被引数仅按中文主页自述。2024–2026年可归属公开学生原帖0条，正文说明未纳入可核实学生评价；未使用平台AI、评分、其他教师点评或受限内容。",
+  "library": [
+    {
+      "id": "sfa0a7b142be32ff7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2d0da3d5436a7a4f",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.583Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb4ee99fb797c15fd",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987560/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--工程技术",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa0d83fe9430117c6",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/yjfx/987559/content/7360.htm",
+      "title": "中国科学技术大学 张文帅--中文主页-- 超算与智算集群运行优化",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5ec2af50d1b7da08",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/yjfx/987559/content/7824.htm",
+      "title": "中国科学技术大学 张文帅--中文主页-- 科学数据的构建、确权与发布共享",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf7867e47b9170134",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987563/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0222bb4653dc045d",
+      "url": "https://faculty.ustc.edu.cn/zhangwenshuai/zh_CN/zdylm/987561/list/index.htm",
+      "title": "中国科学技术大学 张文帅--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc74ef6ab404c1d23",
+      "url": "https://icourse.club/course/53/",
+      "title": "▲工业控制（刘维来, 周文胜） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:17:16.748Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E6%96%87%E5%B8%85",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索无完全匹配的教师页或课程，只返回相近课程《工业控制》；点评检索也无结果，无可确认的教师候选页。"
+    },
+    {
+      "url": "https://icourse.club/course/53/",
+      "status": "rejected",
+      "basis": "《工业控制》为2002秋课程，授课教师刘维来、周文胜，开课单位精密机械与精密仪器系，页面暂无评价；张文帅2015年博士毕业入职中国科大且所在单位为网络信息中心，时间与院系均不符，非本人课程。"
+    }
+  ],
+  "courses": []
+}

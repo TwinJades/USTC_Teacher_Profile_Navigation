@@ -1,0 +1,203 @@
+{
+  "author": "TwinJades",
+  "overview": "黄小水是中国科学技术大学人工智能与数据科学学院的预聘制副教授，具有博士生导师和硕士生导师资格，学科为计算机科学与技术，教师主页登记的办公地点在江苏苏州 [1, 2]。他博士毕业于悉尼科技大学，博士阶段方向是 3D 视觉；2019 年 9 月至 2022 年 3 月在悉尼大学 Image-X Institute 做博士后，2022 年 3 月至 2024 年 6 月在上海人工智能实验室通用视觉部任青年研究员，2024 年 6 月至 2026 年 11 月在上海交通大学公共卫生学院任助理教授 [1]。现在主页列出的研究方向是多模态大模型、多智能体和 AI 医疗健康 [1, 3]。",
+  "sections": [
+    {
+      "title": "研究方向",
+      "text": "科学研究页把三个方向分开说明：多模态大模型研究文本、图像、视频、音频等模态的技术；多智能体关注智能编排、自进化以及和具体领域问题的结合；AI for 医疗健康既研究医疗多模态大模型和多智能体的底层 AI 问题，也研究它们与医疗场景结合的应用 [3]。\n\n这些方向在他自己列出的论文和项目里有具体例子。个人主页的三篇代表作都发表于 2024 年：EPCL（AAAI 2024）把冻结的 CLIP Transformer 用作点云编码器，他是第一作者；PointDif（CVPR 2024）用扩散模型做点云预训练；PanFusion（CVPR 2024）基于 Stable Diffusion 从文本生成 360° 全景图像。后两篇他是共同通讯作者 [4]。医疗方面，他在悉尼大学做博士后时研究过肺癌诊疗指南依从性分析，个人主页把“分析影响肺癌指南依从性的因素”列为项目，并列出了因果发现等方法 [4]。\n\n个人简介称他已发表论文 80 余篇、谷歌学术引用 5200 余次，担任 IEEE TIP 和 IEEE RAL 副主编，主持多项纵向及横向项目，成果应用于航空、汽车、生物医疗等领域；2022 年入选上海市海外高层次人才，也是全球前 2% 顶尖科学家，2024 年获中国图像图形学会科技进步二等奖 [1]。简介没有列出具体项目名称和资助方，想判断组里正在做什么课题，这部分信息仍然有限 [1]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "教师主页的“教学信息”栏显示“暂无内容”，中英文页面都没有列出课程 [5]。在 USTC 评课社区按“黄小水”搜课程，页面提示没有找到完全匹配的结果，给出的 19 门相近课程分两页展示，授课教师全部是黄金水（部分为合授） [6, 7]。黄金水的评课社区教师页链接到他的校内主页 huangjinshui，与黄小水不是同一位教师 [8]，那些地球物理类课程下的学生点评不能算到黄小水名下。\n\n按“黄小水”搜点评，评课社区同样返回零条 [9]。截至 2026 年 12 月 30 日，2024、2025、2026 三个自然年里没有找到可以确认属于黄小水的公开学生原帖，所以这里未纳入可核实的学生评价。这不等于他没有开课或无人评价，只是公开渠道目前没有可供引用的学生记录，课堂节奏、作业量、考试方式和给分情况都无法据此判断 [5-9]。"
+    },
+    {
+      "title": "招生与指导",
+      "text": "招生信息页欢迎对 AI 底层技术有真正热情、又希望把 AI 用在医疗健康方向的学生，写明提供充足的算力资源、专注做研究的学习与科研环境，以及从选题到论文全程的科研指导 [10]。这是导师的招生表述，不是学生反馈；页面没有写当年的名额、招生年份或选拔方式，博导、硕导资格也不等于相应年份一定还有名额 [1, 10]。他的办公地点登记在江苏苏州，打算联系读研或进组的学生，建议直接向本人确认名额和组会安排 [1]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s890dd4a5e70d3ece",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.587Z",
+      "content_hash": "80820119e90c0fe5b23feafe6fd3a336e905d5889c6c43dc909030b8be0c4b42",
+      "coverage": "full",
+      "evidence_hash": "4ea35bdf7cda8a338322f965e4b6268de81fb9ff1043182e6821804c3d1a4435"
+    },
+    {
+      "source_id": "s593fdc8c2222a92c",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "bea361c1d3ba06d873023ea047e5bd553ebfd18f3ab9441ae5e1b6a362181e56",
+      "coverage": "structured",
+      "evidence_hash": "e84eb57831d48791a25574513061b52e7bebd1a3c788e7a1d079f842e26d5f40"
+    },
+    {
+      "source_id": "s12308e68642e76a7",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045244/list/index.htm",
+      "title": "黄小水中文主页：科学研究",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1120bd5618df6180",
+      "url": "https://xiaoshuihuang.github.io/",
+      "title": "Xiaoshui Huang 个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s49587e63119bdb70",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045245/list/index.htm",
+      "title": "黄小水中文主页：教学信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s40103615d9af409c",
+      "url": "https://icourse.club/search/?q=%E9%BB%84%E5%B0%8F%E6%B0%B4",
+      "title": "USTC评课社区：搜索课程“黄小水”（第1页）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s71ef583289c279fe",
+      "url": "https://icourse.club/search/?q=%E9%BB%84%E5%B0%8F%E6%B0%B4&page=2&term=",
+      "title": "USTC评课社区：搜索课程“黄小水”（第2页）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf7bf0db51f252e57",
+      "url": "https://icourse.club/teacher/290/",
+      "title": "USTC评课社区：黄金水教师页",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb93d0aa65f527243",
+      "url": "https://icourse.club/search-reviews/?q=%E9%BB%84%E5%B0%8F%E6%B0%B4",
+      "title": "USTC评课社区：搜索点评“黄小水”",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5110b646866f73f6",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045247/list/index.htm",
+      "title": "黄小水中文主页：招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.802Z",
+  "verified_at": "2026-12-30T00:19:44.161Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "99e791275a10f7178af96bc356d96b9bb9f2e045b7966c7bf9e8c3d76c97f44b",
+  "audit": "2026-12-30 用 read 逐条打开任务7条链接：全校名录（2510人、26页）第1页含黄小水（人工智能与数据科学学院，预聘制副教授，博导/硕导）；计算机学科名录（disciplineid=5008，24人、1页）在列；中文主页、教学信息（暂无内容）、获奖信息（2024 CSIG科技进步二等奖）、招生信息（招生自述）均已读；评课社区搜索“黄小水”无完全匹配，19门相近课程分2页且全部为黄金水，搜点评0条；黄金水教师页（19门课54点评）链接 huangjinshui，确为两人。另读科学研究页、两个研究方向页（仅重复标题）、英文主页（教学栏No content）、个人主页 xiaoshuihuang.github.io（3篇2024代表作与肺癌指南依从性项目）、黄金水校内主页及课程21291核实区分；学院官网名单尚未收录黄小水，与主页经历存在时间差。2024–2026可归属公开学生原帖0条，未纳入可核实学生评价。正文已按 humanizer-zh 审核。",
+  "library": [
+    {
+      "id": "sfb9b3ebc526bf06d",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.587Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc6fef8fc23bdeaf0",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5008&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：计算机科学与技术教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4c93bce62bc508dd",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045244/list/index.htm",
+      "title": "黄小水中文主页：科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa51e1d039f265170",
+      "url": "https://xiaoshuihuang.github.io/",
+      "title": "Xiaoshui Huang 个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s584ee4618c36fdb9",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045245/list/index.htm",
+      "title": "黄小水中文主页：教学信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scfad9836015f0834",
+      "url": "https://icourse.club/teacher/290/",
+      "title": "USTC评课社区：黄金水教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3bce1d70209a7e44",
+      "url": "https://faculty.ustc.edu.cn/huangxiaoshui/zh_CN/zdylm/1045247/list/index.htm",
+      "title": "黄小水中文主页：招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:19:44.161Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/290/",
+      "status": "rejected",
+      "basis": "评课社区按“黄小水”搜课程无完全匹配，仅返回19门署名为黄金水的课程；该教师页链接至校内主页 huangjinshui，属地球和空间科学学院，与人工智能与数据科学学院的黄小水（huangxiaoshui）院系、学科和经历均不一致。"
+    }
+  ],
+  "courses": []
+}

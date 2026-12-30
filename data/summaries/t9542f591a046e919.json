@@ -1,0 +1,373 @@
+{
+  "author": "TwinJades",
+  "overview": "刘磊是中国科学技术大学信息科学技术学院电子工程与信息科学系的特任研究员、博士生导师，在李斌教授负责的计算智能实验室（CILab）工作[1, 2, 3]。他2013年9月至2019年7月在科大信息学院读博，毕业后留校做博士后，2021年8月起任副研究员，2026年3月起任特任研究员；2026年1月起任中国气象学会能源气象专业委员会委员[1]。他的研究方向是人工智能与能源气象，包括风电功率预测、气象预报、神经算子高效求解偏微分方程和多模态信息融合[1]。",
+  "sections": [
+    {
+      "title": "研究：功率预测与电力气象预报",
+      "text": "风电、光伏的出力取决于天气。实验室在介绍“玑衡”电力气象大模型时提到，传统数值天气预报计算耗时长、模式迭代慢，通用气象大模型推理快，但在空间分辨率、电力关键气象要素和极端天气刻画上仍有不足，数据驱动模型还容易出现预报均态化的问题[4]。针对这些问题，2026年6月实验室与中国电力科学研究院、海光信息联合发布了“玑衡”：采用“全球—全国—省域”三级嵌套级联结构，省域模型空间分辨率3×3公里，数据侧用物理神经算子驱动的智能资料同化融合电力与气象观测，训练和推理跑在海光DCU-3G加速卡上。实验室通报称，经算子层优化后，1张DCU卡可在1分钟内完成未来10天全球预报；预报结果接入全国新能源集中预测平台后，测试区域新能源场站的功率预测均方根误差降低0.4至1.1个百分点，最大偏差降低3至7个百分点[4]。这些数字是实验室自己发布的口径，未见第三方评测。此外，实验室与上海AI Lab联合研发了风乌气象预报大模型，并对外提供0.25°全球网格、未来48小时的气象要素预报数据服务[5, 6]。\n\n刘磊的科研页列出了他近几年的主要论文。风电预测方面，Applied Energy（2024）的论文用可解释的特征—时间Transformer做短期风电预测，Renewable Energy（2023）的论文用深度贝叶斯模型处理超短期预测的不确定性，EAAI（2026）的TDFormer用三重解耦Transformer做多步预测；光伏预测有Solar Energy（2026）的多尺度感知解耦网络；极端天气下的风电预测有ICASSP 2026的WindMoE，采用混合专家方法[7, 8]。气象预报方面，热带气旋强度预报占了不少篇幅：AAAI 2025的VQLTI在长期强度预报中加入物理约束，JSTARS（2026）用多源数据学习时空依赖，ICASSP 2026的Phys-Diff采用物理启发的潜扩散模型，AAAI 2027的DeepAM从风暴中心的角动量场学习入手；另一篇AAAI 2027论文设计受控评测协议，检验零样本大语言模型在台风问题上能提供多少可用的科学知识。ICLR 2027还有两篇分别做高效集合天气预报和任意时刻气象预报的论文[7, 8]。这些工作之外，他也做多模态大模型的知识注入与持续学习、KV缓存管理、离线到在线强化学习、锂离子电池健康状态与剩余寿命预测[7, 8]。"
+    },
+    {
+      "title": "团队与招生",
+      "text": "计算智能实验室由李斌教授负责，实验室页面列出的教师有李斌、刘磊、赵宏伟三人，另有11名博士生和32名硕士生（含2026级新生），共40余人[1, 3]。刘磊主页的招生信息列出了2022至2025级博士生10人、硕士生22人[9]。团队每年招生15人左右，其中信息学院6系12人、人工智能学院3人；基本要求是掌握大模型训练和CV，优先招收多模态大模型、神经算子、气象预报、功率预测方向的学生[1]。2027级的推免生已完成录取，主页在2026年12月28日更新称预计招硕转博2名（多模态气象预报大模型方向）、考研学生2人[1]。2027年博士招生名单显示，刘磊在信息科学技术学院信息与通信工程（081000）专业具备招生资格，招生方式为申请考核、硕博连读，研究方向为人工智能与新能源功率预测和人工智能与气象预报[10]；同年招生导师一览表则把他列在081002信号与信息处理下[11]。招生资格不等于还有名额，页面也提醒报考前须先联系导师并经同意，后续计划可能调整[10]。报名邮箱是liulei13@ustc.edu.cn，团队负责人李斌的邮箱是binli@ustc.edu.cn[1]。\n\n从论文署名能看到学生的参与情况。科研页和实验室论文页显示，2024级硕士生刘腾渊、2025级硕士生童一帆分别是两篇ICLR 2027论文的第一作者，2025级博士生郭睿博是ICLR 2026强化学习论文的第一作者，2024级博士生蒋凯林是ICLR 2026和ICML 2026两篇多模态大模型论文的第一作者，2023级博士生吴怡是CVPR 2026图像生成论文的第一作者，刘磊在这些论文中均担任通讯作者[7, 8, 9]。实验室论文页还给Phys-Diff和WindMoE附了GitHub代码链接[8]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页的“教学信息”栏只有“人工智能通识”五个字，没有课程号、学期、学分、大纲或考核方式[12]。截至2026年12月30日，在USTC评课社区按“刘磊”搜索课程，唯一命中的是《矿床地球化学（杨晓勇, 刘磊）》：2017春、2018春开设，课程号GE1521301，开课单位地球和空间科学学院，2学分研究生课程，页面显示暂无评价[13, 14]。它关联的教师页只有这一门课、0个点评[15]。从开课单位、课程内容和时间看（2017至2018年他还在信息学院读博），应属另一位同名教师，不计入。按“刘磊”搜索点评也没有完全匹配的结果，社区列出的两页18条都是读音或写法相近的其他课程点评[16, 17]。\n\n以“人工智能通识”检索，评课社区只有一门2026秋的《动手学AI：人工智能通识与实践》，课程号AI1502M01，通识教育中心开设，1学分，教师栏登记的是“慕课教师”；页面只有一条询问慕课授课形式的留言和两条回复，没有课程评价，也没有出现刘磊的名字[18, 19]。\n\n因此这份介绍未纳入可核实的学生评价。2024至2026年间，公开可读的评课页面里没有能归属到他本人的学生原帖，无法据此判断他的课堂节奏、作业量、考试方式或给分。这不表示没有人评价过他，只是目前查到的范围内没有可确认归属的内容。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s97e7748ae12cd8d7",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.595Z",
+      "content_hash": "5431b29783590305bc456cb56e7bbe9b194fc062f0c7a9dd95e037f3e1ee7d09",
+      "coverage": "full",
+      "evidence_hash": "2f86376cc391d69632ee4aeec486a5a914585c0e61a223dec89384b229a08bbe"
+    },
+    {
+      "source_id": "s79b4782bfbab0536",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "c7e7753648be10a87c78dc897e7bcd88dc565731a9df890efa7bf522ffc7e2c3",
+      "coverage": "structured",
+      "evidence_hash": "34ce151d9a8173a64ef737e4f6e83ab57721fc051fbe6dd1341e14ca70ee038a"
+    },
+    {
+      "source_id": "s92a39f722f71422f",
+      "url": "https://cilab.net.cn/members",
+      "title": "计算智能实验室 - 研究团队",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdac8fde3de30ef75",
+      "url": "https://cilab.net.cn/news/jiheng-power-weather-model-2026",
+      "title": "“玑衡”测天，智护电网（2026-06-11）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9610654b9e608cf",
+      "url": "https://cilab.net.cn/",
+      "title": "计算智能实验室",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s606a68a4f3936d01",
+      "url": "https://cilab.net.cn/data-service",
+      "title": "计算智能实验室 - 数据服务",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s973468c5f1ddf24a",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994374/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ab1d61adef25dea",
+      "url": "https://cilab.net.cn/publications",
+      "title": "计算智能实验室 - 论文发表",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1f5547de4e098ea4",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994377/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0f70332ccb905e7f",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.962Z",
+      "content_hash": "e646402bfc92316625cee05f23c1f0ed83c41831114973bcb1d88eadc98308af",
+      "coverage": "structured",
+      "evidence_hash": "1c1a7049e8784543268e3cec165cca3f507937373a4069bca22c1893a4b76c72"
+    },
+    {
+      "source_id": "s8cf31412325f0162",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "content_hash": "86a1d64cdc04c7f162320525e2821c96c034598a14f21249b1ed858cd852e9bf",
+      "coverage": "structured",
+      "evidence_hash": "e97876691e5f5710ad57e7a1b01d4e98edaddd151c9694e843ad9fba86bf60ac"
+    },
+    {
+      "source_id": "s0d2855cb760f734c",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994375/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6e9cb005b30019ef",
+      "url": "https://icourse.club/search/?q=%E5%88%98%E7%A3%8A",
+      "title": "搜索课程「刘磊」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s681733c5bc51a242",
+      "url": "https://icourse.club/course/13470/",
+      "title": "矿床地球化学（杨晓勇, 刘磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2f83de7485066a3a",
+      "url": "https://icourse.club/teacher/15643/",
+      "title": "刘磊 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbae29f9e8e220c0f",
+      "url": "https://icourse.club/search-reviews/?q=%E5%88%98%E7%A3%8A",
+      "title": "搜索点评「刘磊」（第1页） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s60fbc8664aaeb24f",
+      "url": "https://icourse.club/search-reviews/?page=2&q=%E5%88%98%E7%A3%8A&follow_type=",
+      "title": "搜索点评「刘磊」（第2页） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa67cdc8d4832559b",
+      "url": "https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%80%9A%E8%AF%86",
+      "title": "搜索课程「人工智能通识」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9a32960e95850074",
+      "url": "https://icourse.club/course/26880/",
+      "title": "动手学 AI：人工智能通识与实践（慕课教师） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.821Z",
+  "verified_at": "2026-12-30T00:25:29.988Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "7e60c8307b3cba4a493a6dcf5f3408a589ad21d925a8d223aa5962554885667d",
+  "audit": "2026-12-30审核：逐条以read打开任务[1]–[13]并补充读取相关页面。[1]教师名录JSON共2510人/26页，第1页含刘磊（a=6372，unit=电子工程与信息科学系，collegeName=信息科学技术学院，prorank=特任研究员，url=liulei13，gtutor/doctorTutor字段为空）；[2]主页确认特任研究员、博士生导师、2013.09–2019.07信息学院博士、2019.07–2021.07博士后、2021.08–2026.03副研究员、2026.03起特任研究员、2026.01起中国气象学会能源气象专委委员，并显示报名邮箱、团队每年招生约15人及2027级计划（2026-12-28更新）；另读教学信息（仅“人工智能通识”）、获奖信息（暂无内容）、招生信息（2022–2025级博士10人、硕士22人）、科学研究（2023–2027论文）及5个研究方向页（仅标签）。[3]dslx 2027一览表为单行巨型HTML，read文本模式丢失表内文本，改用直接抓取并定位表格确认刘磊在信息科学技术学院0810信息与通信工程→081002信号与信息处理，expertid=6570352；[4]expert_paper=6570352返回PHP Fatal error（Path cannot be empty），未读取；[5]xspt页面静态无数据，按其内联脚本POST /zsml/bszsml/displayQuery/2027（dsxm=刘磊）取得官方JSON：信息科学技术学院210、081000信息与通信工程、申请考核/硕博连读、方向“人工智能与新能源功率预测；人工智能与气象预报”。[9][12]Google Scholar均HTTP 429跳转google.com/sorry，未取得内容，正文未用其数据（主页自述被引1100余次与实验室成员页700余次、H-index 13矛盾，均未采用）。[6][7]cilab首页/成员页/news/publications/data-service已读：玑衡2026-06-11新闻、风乌合作、0.25°/48h数据服务、论文与代码链接、教师3人+博士11人+硕士32人；新闻性能数字为实验室口径，正文已注明。评课核查：按“刘磊”搜课程仅1门《矿床地球化学》（2017/2018春，GE1521301，地空学院，2学分，0评价），关联教师页teacher/15643共1课0点评，均判同名排除；搜点评提示无完全匹配，2页共18条为读音或写法相近的他人课程；搜“人工智能通识”仅1门2026秋《动手学AI：人工智能通识与实践》（AI1502M01，通识教育中心，慕课教师，0评价、1条形式提问+2回复），非刘磊。可归属学生原帖0条（重点窗口2024–2026亦无），正文写明未纳入可核实学生评价，未使用平台AI、评分推测、撤回/受限内容或其他教师点评。",
+  "library": [
+    {
+      "id": "s3c33a73b311b309b",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.595Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfa0a7b142be32ff7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2d95c74d4b122aa5",
+      "url": "https://cilab.net.cn/members",
+      "title": "计算智能实验室 - 研究团队",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s602a1d7e20b452c3",
+      "url": "https://cilab.net.cn/news/jiheng-power-weather-model-2026",
+      "title": "“玑衡”测天，智护电网（2026-06-11）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf728f953d7e7faef",
+      "url": "https://cilab.net.cn/",
+      "title": "计算智能实验室",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3c211a4a6f6a664b",
+      "url": "https://cilab.net.cn/data-service",
+      "title": "计算智能实验室 - 数据服务",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s25d90caa0017551c",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994374/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc5d01545b606ce7d",
+      "url": "https://cilab.net.cn/publications",
+      "title": "计算智能实验室 - 论文发表",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2a5cf035d5c85f85",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994377/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.962Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.921Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66e760e73ec99473",
+      "url": "https://faculty.ustc.edu.cn/liulei13/zh_CN/zdylm/994375/list/index.htm",
+      "title": "中国科学技术大学 刘磊--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s35cedb7ebc29905b",
+      "url": "https://icourse.club/course/13470/",
+      "title": "矿床地球化学（杨晓勇, 刘磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1118c67e0dcb8319",
+      "url": "https://icourse.club/teacher/15643/",
+      "title": "刘磊 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s94a48597dd5f2303",
+      "url": "https://icourse.club/course/26880/",
+      "title": "动手学 AI：人工智能通识与实践（慕课教师） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:25:29.988Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/15643/",
+      "status": "rejected",
+      "basis": "评课社区同名教师页仅关联2017春、2018春《矿床地球化学》，该课开课单位为地球和空间科学学院；目标刘磊2013–2019年在信息科学技术学院读博、现属电子工程与信息科学系，主页教学信息仅列“人工智能通识”，院系、时间与课程内容均不符，判为同名他人。该页共1门课、0个点评，无个人主页链接。"
+    },
+    {
+      "url": "https://icourse.club/course/13470/",
+      "status": "rejected",
+      "basis": "《矿床地球化学》由杨晓勇、刘磊合授，2017春/2018春开设，课程号GE1521301，地球和空间科学学院研究生课，暂无评价；与信息学院刘磊的研究方向和教学记录无交集，2017–2018年他尚在读博，排除。"
+    },
+    {
+      "url": "https://icourse.club/course/26880/",
+      "status": "rejected",
+      "basis": "《动手学AI：人工智能通识与实践》2026秋由通识教育中心开设，课程号AI1502M01，教师栏登记为“慕课教师”，页面仅1条询问慕课形式的留言及2条回复，未出现刘磊；不能仅凭课程名相近归属本人。"
+    }
+  ],
+  "courses": []
+}
