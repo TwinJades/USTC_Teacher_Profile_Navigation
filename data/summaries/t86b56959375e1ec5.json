@@ -1,0 +1,529 @@
+{
+  "author": "TwinJades",
+  "overview": "赵瑾是中国科学技术大学物理学院物理系教授、博士生导师 [1, 2]，同时是合肥微尺度物质科学国家研究中心教授 [3]。物理系博导名单写的研究方向是“凝聚态物理理论”和“表面电子结构计算”，邮箱 zhaojin@ustc.edu.cn [1]。她1998年本科毕业于中国科大物理系，2003年在中国科大理化科学中心获得博士学位，之后到美国匹兹堡大学做博士后，2010年回校任教；2025年获“科学探索奖”数学物理学奖 [3]。学校新闻介绍她时提到，她曾获国家杰出青年科学基金、中国青年女科学家奖，并当选美国物理学会会士 [3]。学校教师门户的中文主页只标了教授和博士，教学信息、获奖信息、招生信息栏目均为“暂无内容” [4]；有具体内容的是她自己维护的课题组网站。",
+  "sections": [
+    {
+      "title": "研究与课题组",
+      "text": "课题组网站写得很直接：用第一性原理计算研究凝聚态体系的电子结构和激发载流子动力学，理解电子在时间、能量、实空间和动量空间中的行为 [5]。研究页列出的题目从 C60 等空心分子的超原子态和近自由电子态、TiO2 表面的湿电子态与质子耦合电子转移、单分子整流器和分子开关，延伸到 MoS2/WS2 异质结的声子辅助层间电荷转移、卤化物钙钛矿的缺陷容忍，以及动量空间中载流子的实时量子动力学 [6]。支撑这些工作的是组里开发的 Hefei-NAMD，一套基于含时密度泛函理论、GW 加实时 BSE 和 surface hopping 的从头算非绝热分子动力学程序，用来模拟激发载流子的超快动力学及其与其他准粒子的耦合 [5]；源码在 GitHub 公开 [7]。2025年，组里在 Nano Letters 发表二维 In2Se3 中通过铁电开关在皮秒尺度调控谷自由度的研究，第一作者夏兆瑞在成员页列为博士生 [8, 9]。2025年学校新闻还提到，Hefei-NAMD 后来加入了电子—声子、电子—空穴、自旋—轨道耦合等相互作用，并引入光场和机器学习方法 [3]。课题组联系页写明欢迎物理和化学专业背景的学生，没有列出具体硬性要求 [10]；页面也没有说明当前名额或本科生进组的固定流程，想进组的学生需要直接联系确认。\n\n招生方面，2027年博士招生导师名单中，赵瑾同时出现在物理学院、合肥微尺度物质科学国家研究中心、未来技术学院三个单位，专业均为物理学，研究方向为凝聚态物理/计算物理、物理化学，考核方式为申请考核、硕博连读 [11]。另一份2027年招生导师一览表也把她列在凝聚态物理方向 [12]。研招页面提醒，这份名单只是具备招生资格的导师名单，报考前须先联系导师、了解招生方式、计划和要求并征得同意，后期还可能调整 [11]；有招生资格不等于现在还有名额。"
+    },
+    {
+      "title": "课程与评课社区反馈",
+      "text": "评课社区赵瑾教师页挂出的教师主页正是上述课题组网站，名下登记6门课 [13]。其中长期主讲的是本科《固体物理A》（课程号00200104），物理学系开设，4学分，专业核心，春季开课；课程页记录2012春到2026春的开课学期 [14]。课程主页链到课题组教学页，那里按章公开25讲固体物理讲义和一份总结，另有 Kittel 等参考资料 [15]。2024春还有一条《固体物理A（赵瑾, 程光磊）》课程页（00200102），2023春有《固体物理A（赵瑾, 郑奇靖）》（00200104），这两个页面暂无评价 [16, 17]。其余课程是新生“科学与社会”研讨课（2014春至2019春，只有1条2015春的旧点评）、2020秋“科学与社会”研讨课和2018春多人合授的“化学物理进展”，后两者没有评价 [18, 19, 20]。\n\n重点看2024—2026年。《固体物理A（赵瑾）》页面显示21条点评，公开可读的原帖19条，其中2条未打分；页面还提示有1位用户曾删除过点评，未公开的内容无法核实，本文不使用 [14]。2024—2026年可读原帖共6条，都在这个课程页：**2024春** 2条，**2025春** 0条，**2026春** 4条。\n\n**2024春**两条都标了“困难/作业中等/给分超好/收获很多”。一名大二下提前选课的学生说，赵老师给分真的很好，听说3.0以上比例高达70%、优秀率给满；虽然期末考试非常难、考了很多上课没讲的地方，还要在期末考后交小论文，但给分让他觉得“一切值得”。他没学过量子力学，在这门课上投入很大，提醒不打算走凝聚态方向的同学，不如等到大三下选固体物理B [21]。另一名学生的期末卷面57、总评85，小论文是一个下午三小时写出来的，平时作业平均9分左右，还迟交过几次；他也说固体物理A非常难，建议不做这方向的人能选B就选B，据他听说的说法，B比A简单不少 [22]。\n\n**2026春**四条中有两条打分、两条没打分。一名学生称这是“三年以来最绝望的一场期末考试”，卷面分是三年里最低的；他复盘说自己做题少、考场上大题不会做，复习时重物理图像、轻推导，并觉得今年考题风格和流传的往年卷完全不同，考了较多二维内容和马德隆常数，甚至怀疑题目不是赵老师出的。他也说赵老师自己的PPT物理图像清晰、文字解释多，而前两章用的是郑老师的PPT，推导太多、不适合自学。因为没怎么上课、状态不好，他没有打分；7月8日出分后更新了一句“感谢赵老师” [23]。另一条6月24日的短评只有“期末延长半个小时的含金量”一句，给的是困难/中等/一般/一般 [24]；匿名用户6月22日的帖子只贴出一份用AI整理的期末复习指南，评分为中等/中等/一般/一般 [25]。7月9日发帖的学生自称一次课没去、作业快期末才交，提醒后来者：赵老师班上有小测和课程论文，平时分占50%，不按时交作业可能让平时分拖住总评，期末考得好也未必拿高分，但及格不用太担心 [26]。\n\n把6条放在一起看，近两年的公开反馈集中在期末难度和考试风格。2024春两人都强调这门课本身难，但给分“超好”；2026春两条打分的帖子把给分评为“一般”，未打分的长帖也提到考题与往年卷差异大、自己栽在推导和做题上。另一方面，2024春一人卷面57分最后总评85分，明确归因于平时成绩和小论文；2026春那条提醒又把小测、课程论文和50%的平时分标成需要留意的环节，同时说及格不难。这些帖子大多围绕考试、作业、小论文和给分，只有一位2026春学生谈到PPT，两位2026春发帖人明确说自己没去上课；没有帖子直接涉及答疑。样本只有6条、集中在同一门课，适合当选课参考，不宜当作课堂全貌或给分规律的定论。\n\n更早的2023春有一条长评给出更细的评分口径：平时分30、小论文20、期末50；小测提前通知且允许查资料，没有期中，期末五个大题、题量很大并加时半小时，小论文截止在考后一周，发帖人还称老师在群里说调分把优秀率拉满 [27]。这与2026春“平时分占50%”的记法不同，具体构成可能随学期调整，应以开学时公布的评分办法为准。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd0751ea62e87e53f",
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "title": "物理学院 · 博士生导师",
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "content_hash": "bab98c87e864d87c48f242e46934d39416027e50450dee835889cc9ce06cc7aa",
+      "coverage": "structured",
+      "evidence_hash": "f66dc272f138f99e5370f70755a5aecd9e5b76ca85f0e53edb45ab4e2dfd86e5"
+    },
+    {
+      "source_id": "s0faee8217cd8b777",
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "title": "物理学院 · 正高级职称",
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "content_hash": "7ab35b79d1a62f6f9183abe227fd44440690f88459bec2a932944ff1002ed97e",
+      "coverage": "structured",
+      "evidence_hash": "a88376cd250e25e15f1deb0350b931768058e217d3276ee03aba5e8b352dd3d3"
+    },
+    {
+      "source_id": "sceab2bdf914884bc",
+      "url": "https://news.ustc.edu.cn/info/1055/92518.htm",
+      "title": "中国科大5位教授获2025年“科学探索奖”-中国科大新闻网",
+      "kind": "other",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4e1567cb5e633263",
+      "url": "https://faculty.ustc.edu.cn/zhaojin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:37:45.587Z",
+      "content_hash": "06270c3bd89b5de1113985b5b876bc7f5565d5da748fce8aa5843a71863e0f0d",
+      "coverage": "full",
+      "evidence_hash": "869189b4f53269566cb4d02da26744b604ef3c218d2df26193b6aeee1621cda9"
+    },
+    {
+      "source_id": "s1fc319c1d20c6004",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/",
+      "title": "Prof. Jin Zhao's research group",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s91a07ff6706c1c7f",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/research/",
+      "title": "Research | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92ab4c17ca27aa94",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/code/",
+      "title": "Code | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s49b03502aabaa611",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/publication/",
+      "title": "Publications | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s635c6459125d688c",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/people/",
+      "title": "People | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e92874410176f8b",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/contact/",
+      "title": "Contact | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf0401bf2944a64af",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.993Z",
+      "content_hash": "ff37200cf298352fdd10d1a64e5ed19abca9163565bf3f3f4215ccdc0bee5fee",
+      "coverage": "structured",
+      "evidence_hash": "2832ea442896c93e8348f21b69c7526eb16de3644c5eee03a2d229cd2c97f6cd"
+    },
+    {
+      "source_id": "s806047b89700163f",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "51042770f3a45db93a38578bba9438a075323df76189f1fcbc837eee48fe7a2a",
+      "coverage": "structured",
+      "evidence_hash": "8dd431cb819435ec75907e1aee261d609636c01a1421a3f820a341714ff2ff39"
+    },
+    {
+      "source_id": "s13242eba1c928913",
+      "url": "https://icourse.club/teacher/41/",
+      "title": "赵瑾 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se2ce50948832b515",
+      "url": "https://icourse.club/course/1392/",
+      "title": "固体物理A（赵瑾） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7653ceb6bb5d9c8b",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/teaching/",
+      "title": "Teaching | Prof. Jin Zhao's research group",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5b8728738d4dcec0",
+      "url": "https://icourse.club/course/24481/",
+      "title": "固体物理A（赵瑾, 程光磊） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7d076441f53ce1a5",
+      "url": "https://icourse.club/course/23030/",
+      "title": "固体物理A（赵瑾, 郑奇靖） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb38d2bd872df81b9",
+      "url": "https://icourse.club/course/3138/",
+      "title": "新生“科学与社会”研讨课（赵瑾） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f993213f6b9c975",
+      "url": "https://icourse.club/course/19302/",
+      "title": "“科学与社会”研讨课（赵瑾） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf2b3ae88d6a9ed36",
+      "url": "https://icourse.club/course/14249/",
+      "title": "化学物理进展（赵瑾, 李群祥, 陈艳霞...） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9d50360fa443f1d3",
+      "url": "https://icourse.club/course/1392/#review-87033",
+      "title": "固体物理A（赵瑾）2024春学生点评（mty）#review-87033",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3857251a8ec8aff",
+      "url": "https://icourse.club/course/1392/#review-85927",
+      "title": "固体物理A（赵瑾）2024春学生点评（方寺夫）#review-85927",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f2e93d74db2b0e2",
+      "url": "https://icourse.club/course/1392/#review-103193",
+      "title": "固体物理A（赵瑾）2026春学生点评（小满未满）#review-103193",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6a5a1255e1ee6bd0",
+      "url": "https://icourse.club/course/1392/#review-103230",
+      "title": "固体物理A（赵瑾）2026春学生点评（maymay）#review-103230",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9c614c0d66175e6",
+      "url": "https://icourse.club/course/1392/#review-103144",
+      "title": "固体物理A（赵瑾）2026春学生点评（匿名用户）#review-103144",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s82ec394e1c1825ad",
+      "url": "https://icourse.club/course/1392/#review-104147",
+      "title": "固体物理A（赵瑾）2026春学生点评（曲终收拨）#review-104147",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s393a70ba9b46fb57",
+      "url": "https://icourse.club/course/1392/#review-71914",
+      "title": "固体物理A（赵瑾）2023春学生点评（févseau）#review-71914",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.356Z",
+  "verified_at": "2026-12-30T04:09:05.133Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "c5d36396ed5947297872f938f1629e4df8a05e2b5509777a3bbde0437f229621",
+  "audit": "2026-12-30用read逐条打开任务11条链接及课题组子页、评课社区搜索与全部6门课程页、搜索点评3页。教师名录第19页JSON含赵瑾（a=6985，女，教授，物理系/物理学院，主页zhaojin）；faculty个人主页及教学、获奖、招生栏均为空。dslx expert_paper&expertid=1574多次超时，未读到详情；dslx 2027一览表原始HTML中“赵 瑾”出现3处，位于070205凝聚态物理条目，链接expertid=1574。xspt 2027目录为JS壳，用其内嵌displayQuery端点查得3行（dsbh=1574；203/234/996；070200物理学；申请考核、硕博连读；方向凝聚态物理/计算物理、物理化学）。评课搜索命中6门课，teacher/41登记20点评；课程1392页面显示21条点评、公开可读19条（其中2条未打分），提示1位用户删除过点评；按学期计数与默认页渲染有2条差异，未公开内容未用。2024—2026窗口可读原帖6条（2024春2、2025春0、2026春4），逐条核对#review-87033/85927/103193/103230/103144/104147的学期、日期与作者；2023春#71914仅作背景。排除同名：搜索21条中含1条固体物理B（郑奇靖）小说人物“赵瑾”。PI Review的2022年组内评价在范围外，未采用。浏览器仅开1个dslx标签并已关闭，无残留。",
+  "library": [
+    {
+      "id": "s15ecb50f39d24fdb",
+      "url": "https://phys.ustc.edu.cn/17657/list.htm",
+      "title": "物理学院 · 博士生导师",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:52.922Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdbf79eabd0e85e5e",
+      "url": "https://phys.ustc.edu.cn/17658/list.htm",
+      "title": "物理学院 · 正高级职称",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:52.986Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdbc81d1640942cc0",
+      "url": "https://news.ustc.edu.cn/info/1055/92518.htm",
+      "title": "中国科大5位教授获2025年“科学探索奖”-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se7293071380e59db",
+      "url": "https://faculty.ustc.edu.cn/zhaojin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:37:45.587Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07dda3558a23aa67",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/",
+      "title": "Prof. Jin Zhao's research group",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s79a6525fd0a273ac",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/research/",
+      "title": "Research | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s604f18ca84c4fe23",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/code/",
+      "title": "Code | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s38ab92cee2c77fc2",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/publication/",
+      "title": "Publications | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdeca0e28eea8e87f",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/people/",
+      "title": "People | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s31a3a4b00b1220ed",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/contact/",
+      "title": "Contact | Prof. Jin Zhao's research group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.993Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s11daa6ce52445cec",
+      "url": "https://icourse.club/teacher/41/",
+      "title": "赵瑾 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s59ec53758a2ab4c6",
+      "url": "https://icourse.club/course/1392/",
+      "title": "固体物理A（赵瑾）2023春学生点评（févseau）#review-71914",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2f3e81d7a0ad1728",
+      "url": "http://staff.ustc.edu.cn/~zhaojin/teaching/",
+      "title": "Teaching | Prof. Jin Zhao's research group",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7f4a57099756bc11",
+      "url": "https://icourse.club/course/24481/",
+      "title": "固体物理A（赵瑾, 程光磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb253941e12b493bd",
+      "url": "https://icourse.club/course/23030/",
+      "title": "固体物理A（赵瑾, 郑奇靖） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8aa00c4f968259c5",
+      "url": "https://icourse.club/course/3138/",
+      "title": "新生“科学与社会”研讨课（赵瑾） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88f81a2cd19e2955",
+      "url": "https://icourse.club/course/19302/",
+      "title": "“科学与社会”研讨课（赵瑾） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s91e2e1501f41c285",
+      "url": "https://icourse.club/course/14249/",
+      "title": "化学物理进展（赵瑾, 李群祥, 陈艳霞...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:09:05.133Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%B5%B5%E7%91%BE",
+      "status": "confirmed",
+      "basis": "按姓名检索返回6门课程，归入教师页teacher/41；教师页教师主页链向staff.ustc.edu.cn/~zhaojin，与物理系博导/正高名单所列主页一致；课程页“课程主页”同样指向该组Teaching页，确认为物理系教授赵瑾。全文搜点评另有1条《固体物理B（郑奇靖）》下的小说人物“赵瑾”，已排除。"
+    },
+    {
+      "url": "https://icourse.club/teacher/41/",
+      "status": "confirmed",
+      "basis": "教师页登记6门课、20个点评，教师主页链接为staff.ustc.edu.cn/~zhaojin；与院系名单、课题组网站及2027年招生编号1574互相印证，非同名。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "固体物理A（赵瑾）",
+      "code": "00200104",
+      "terms": [
+        "2012春",
+        "2013春",
+        "2014春",
+        "2015春",
+        "2016春",
+        "2017春",
+        "2018春",
+        "2019春",
+        "2020春",
+        "2021春",
+        "2022春",
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/1392/"
+    },
+    {
+      "name": "固体物理A（赵瑾, 程光磊）",
+      "code": "00200102",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24481/"
+    },
+    {
+      "name": "固体物理A（赵瑾, 郑奇靖）",
+      "code": "00200104",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/23030/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课（赵瑾）",
+      "code": "6010112Q",
+      "terms": [
+        "2014春",
+        "2014秋",
+        "2015春",
+        "2015秋",
+        "2016春",
+        "2018秋",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/3138/"
+    },
+    {
+      "name": "“科学与社会”研讨课（赵瑾）",
+      "code": "FS100127",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19302/"
+    },
+    {
+      "name": "化学物理进展（赵瑾, 李群祥, 陈艳霞...）",
+      "code": "00314501",
+      "terms": [
+        "2018春"
+      ],
+      "url": "https://icourse.club/course/14249/"
+    }
+  ]
+}
