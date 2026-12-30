@@ -4,7 +4,10 @@ import {records,pool,read} from './lib/store.mjs';
 import {project,validateSummary} from './lib/views.mjs';
 import {absolute} from './lib/web.mjs';
 import {stale} from './ai/version.mjs';
-import {revisions,exportHistory} from './lib/history.mjs';
+import {revisions,exportHistory,withdrawnReview} from './lib/history.mjs';
+import {integrate} from './lib/library.mjs';
+import {pageKey} from '../site/assets/catalog.mjs';
+import {searchUrl} from './collectors/icourse.mjs';
 
 const teachers=await records();
 const history=revisions();
@@ -27,9 +30,14 @@ const rows=await pool(teachers,20,async t=>{
   const v=project(t);
   const {id,name,names,units,titles,roles,disciplines,age_group,links}=v;
   const summary=await read(`data/summaries/${id}.json`);
-  const withdrawn=summary?.sources.some(s=>s.url.includes('#review-')&&!t.sources.some(x=>x.id===s.source_id&&x.content_hash===s.content_hash));
+  const withdrawn=summary&&withdrawnReview(t,summary);
   if(summary&&!withdrawn){validateSummary(summary);v.summary={...summary,stale:stale(t,summary)};}
   if(v.summary)v.editions=await exportHistory(dir,t,v.summary,history.get(id));
+  v.linkChecks=t.linkChecks;
+  integrate(v);
+  delete v.linkChecks;
+  if(v.summary)delete v.summary.library;
+  if(!links.some(l=>l.kind==='icourse'))links.push({kind:'icourse',url:searchUrl(name),title:'评课社区 · 按姓名搜索（注意同名）'});
   const external=t.sources.flatMap(s=>s.external_summaries??[]);
   v.external_summaries=external.map(({url,title,text,permission_url,generated_at,fetched_at})=>{
     if(!absolute(url)||!title||!fetched_at||(text&&!absolute(permission_url)))throw Error(`外部总结缺少许可或来源 ${id}`);
@@ -41,7 +49,12 @@ const rows=await pool(teachers,20,async t=>{
     const entry=coverage.get(unit); entry.records++;if(primary.some(l=>['faculty','personal'].includes(l.kind)))entry.profiles++;if(v.summary)entry.summaries++;
   }
   await mkdir(`${dir}/teacher/${id}`);
-  await Promise.all([output(`teacher/${id}/index.html`,detail.replace('<title>教师档案',`<title>${name.replaceAll('&','&amp;').replaceAll('<','&lt;')} · 教师档案`)),output(`data/teachers/${id}.json`,v),output(`data/agent/teachers/${id}.json`,{id,name,units,links:[...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url}))]})]);
+  const agentLinks=new Map();
+  for(const l of [...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url})),...v.library??[]]){
+    const key=pageKey(l.url);
+    if(!agentLinks.has(key)&&l.status!=='error')agentLinks.set(key,{kind:l.kind,title:l.title,url:l.url});
+  }
+  await Promise.all([output(`teacher/${id}/index.html`,detail.replace('<title>教师档案',`<title>${name.replaceAll('&','&amp;').replaceAll('<','&lt;')} · 教师档案`)),output(`data/teachers/${id}.json`,v),output(`data/agent/teachers/${id}.json`,{id,name,units,links:[...agentLinks.values()]})]);
   return {id,name,names,units,titles,roles,disciplines,age_group,birth_year:v.birth_year,undergraduate:v.undergraduate?'欢迎本科生进组':undefined,directions:v.directions.filter(d=>d.length<36).slice(0,3),links:primary.slice(0,5),has_recruitment:!!v.recruitment.length,has_courses:!!v.courses.length,has_summary:!!v.summary};
 });
 const collator=new Intl.Collator('zh-CN');rows.sort((a,b)=>collator.compare(a.name,b.name));

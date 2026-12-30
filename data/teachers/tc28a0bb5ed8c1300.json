@@ -141,6 +141,23 @@
       "anchors": [
         "tc28a0bb5ed8c1300"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/8681",
+      "kind": "mentor",
+      "title": "刘刚 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "国家同步辐射实验室"
+      ],
+      "id": "sd16cbff10dc601a0",
+      "fetched_at": "2026-12-29T18:32:41.238Z",
+      "content_hash": "2597717a1c0633473303d078f1aa817bdf39f046170ed27c41b57475b73d4d72",
+      "collector": "mentors",
+      "anchors": [
+        "tc28a0bb5ed8c1300",
+        "pi-review.com/pis/8681"
+      ]
     }
   ]
 }

@@ -131,6 +131,23 @@
       "anchors": [
         "tdb755cffd037eacb"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/13152",
+      "kind": "mentor",
+      "title": "浦实 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "物理学院"
+      ],
+      "id": "s97f85039449ccd8e",
+      "fetched_at": "2026-12-29T18:32:31.420Z",
+      "content_hash": "b7e89b9271378a8a701cc0a20b0884acaa2d3d5e6ce9354bd5bced04d0bf1449",
+      "collector": "mentors",
+      "anchors": [
+        "tdb755cffd037eacb",
+        "pi-review.com/pis/13152"
+      ]
     }
   ]
 }

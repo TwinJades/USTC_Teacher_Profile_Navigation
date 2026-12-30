@@ -147,6 +147,23 @@
       "anchors": [
         "tc04f025e878d2a2d"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/8601",
+      "kind": "mentor",
+      "title": "王克逸 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "精密机械与精密仪器系"
+      ],
+      "id": "s6ce3d1b569a19558",
+      "fetched_at": "2026-12-29T18:32:49.721Z",
+      "content_hash": "244309c82f460b6502ecca576c262a77e075969dcaaebf62851cd0d2cdec8585",
+      "collector": "mentors",
+      "anchors": [
+        "tc04f025e878d2a2d",
+        "pi-review.com/pis/8601"
+      ]
     }
   ]
 }

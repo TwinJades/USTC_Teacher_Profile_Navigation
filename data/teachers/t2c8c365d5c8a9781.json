@@ -546,6 +546,23 @@
         "icourse.club/teacher/1201",
         "t2c8c365d5c8a9781"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/12479",
+      "kind": "mentor",
+      "title": "张昱 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "计算机科学与技术学院"
+      ],
+      "id": "s8c792a30c4117910",
+      "fetched_at": "2026-12-29T18:33:11.147Z",
+      "content_hash": "ca445536d0f482518929c30137bb2aca5ce538800183f06a4eedc514724d97bd",
+      "collector": "mentors",
+      "anchors": [
+        "t2c8c365d5c8a9781",
+        "pi-review.com/pis/12479"
+      ]
     }
   ]
 }

@@ -231,6 +231,23 @@
       "anchors": [
         "tc58899fc0233749c"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/13626",
+      "kind": "mentor",
+      "title": "高阳 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "物理系"
+      ],
+      "id": "s2b1dba161bc73dcf",
+      "fetched_at": "2026-12-29T18:33:08.037Z",
+      "content_hash": "00c14226ea513cb0da64b9837aaec98a2eec5e20eb60cde517eae6bc00fc58e8",
+      "collector": "mentors",
+      "anchors": [
+        "tc58899fc0233749c",
+        "pi-review.com/pis/13626"
+      ]
     }
   ]
 }

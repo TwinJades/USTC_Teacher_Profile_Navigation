@@ -350,6 +350,23 @@
       "anchors": [
         "tbe693689dc399ca0"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/9111",
+      "kind": "mentor",
+      "title": "查正军 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "信息科学技术学院"
+      ],
+      "id": "sb2182626473e9ec0",
+      "fetched_at": "2026-12-29T18:33:13.493Z",
+      "content_hash": "5994683611c639345e5e9618c178de50caafd6af6b16eb27d193385368e7f0be",
+      "collector": "mentors",
+      "anchors": [
+        "tbe693689dc399ca0",
+        "pi-review.com/pis/9111"
+      ]
     }
   ]
 }

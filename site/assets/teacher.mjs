@@ -12,11 +12,11 @@ import {
   copyText,
   stringList,
   kindLabel,
-  statusLabel,
   repoUrl,
-  hashHref,
 } from './common.mjs';
 import { mountShare } from '../share.mjs';
+import {sourceExplorer} from './sources.mjs';
+import {markdown} from './reader.mjs';
 
 const root = document.getElementById('teacher-root');
 const TEACHER_PATH_RE = /\/teacher\/(t[0-9a-f]{16})(?:\/(?:index\.html)?)?$/;
@@ -28,19 +28,15 @@ function teacherIdFromPath() {
   return match ? match[1] : '';
 }
 
-function anchorId(prefix, value) {
-  return `${prefix}-${String(value ?? '').replace(/[^a-zA-Z0-9_-]/g, '')}`;
-}
-
 function badge(text, cls = 'badge-soft', title = '') {
   return h('span', { class: `badge ${cls}`, title: title || undefined }, text);
 }
 
 function sectionCard(id, title, opts = {}, ...children) {
   const { badges = [], className = '' } = opts;
-  if (['sources','courses','external','academic'].includes(id)) {
+  if (['courses','external','academic'].includes(id)) {
     return h('section',{class:'card',id},h('details',{class:'fold'},
-      h('summary',{class:'fold-summary'},h('h2',{class:'section-title'},title),badges,h('span',{class:'fold-chevron','aria-hidden':'true'},'▾')),
+      h('summary',{class:'fold-summary'},h('span',{class:'section-title'},title),badges,h('span',{class:'fold-chevron','aria-hidden':'true'},'▾')),
       h('div',{class:'fold-body'},...children.flat())));
   }
   const head = h(
@@ -269,7 +265,7 @@ function renderRecruitment(teacher) {
 function renderCourses(teacher) {
   const courses = teacher.courses;
   const icourseLinks = teacher.links.filter((link) => link.kind.toLowerCase() === 'icourse');
-  if(!courses.length&&!icourseLinks.length)return null;
+  if(!courses.length)return null;
   const groups=new Map();
   for(const c of courses){
     const key=c.code&&c.name?JSON.stringify([c.code,c.name]):c.url;
@@ -288,44 +284,15 @@ function renderCourses(teacher) {
 
 /* ------------------------------ AI 概览 ------------------------------ */
 
-function parseCitations(text, sourceCount) {
-  const frag = document.createDocumentFragment();
-  const value = String(text ?? '');
-  if (!sourceCount) {
-    frag.appendChild(document.createTextNode(value));
-    return frag;
-  }
-  const re = /\[(\d{1,3})\]/g;
-  let last = 0;
-  let match;
-  while ((match = re.exec(value))) {
-    if (match.index > last) frag.appendChild(document.createTextNode(value.slice(last, match.index)));
-    const n = Number(match[1]);
-    if (n >= 1 && n <= sourceCount) {
-      frag.appendChild(
-        h(
-          'a',
-          { class: 'cite', href: hashHref(`#sum-ref-${n}`), 'aria-label': `引用来源 [${n}]`, title: `引用来源 [${n}]` },
-          `[${n}]`,
-        ),
-      );
-    } else {
-      frag.appendChild(document.createTextNode(match[0]));
-    }
-    last = re.lastIndex;
-  }
-  if (last < value.length) frag.appendChild(document.createTextNode(value.slice(last)));
-  return frag;
-}
-
-function editionPanel(teacher, sources) {
-  if (!teacher.summary || !teacher.editions?.length) return renderSummary(teacher, sources);
+function editionPanel(teacher, explorer) {
+  const current=renderSummary(teacher,explorer.edition(teacher.summary));
+  if (!teacher.summary || !teacher.editions?.length) return current;
   const date = new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short'});
   const list = [{verified_at:teacher.summary.verified_at}, ...teacher.editions];
   const picker=h('select',{'aria-label':'选择介绍版本',style:'min-height:44px;max-width:100%;font:inherit;color:inherit;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:0 10px'},
     list.map((v,i)=>h('option',{value:String(i)},`${i?'历史版':'当前版'} · ${date.format(new Date(v.verified_at))}`)));
   const status=h('span',{role:'status',class:'field-note'});
-  const container=h('div',{},renderSummary(teacher,sources));
+  const container=h('div',{},current);
   let shown=0, pending;
   picker.addEventListener('change',async()=>{
     pending?.abort();
@@ -340,7 +307,7 @@ function editionPanel(teacher, sources) {
         summary=await response.json();
       }
       if(request.signal.aborted)return;
-      container.replaceChildren(renderSummary({...teacher,summary},sources));
+      container.replaceChildren(renderSummary({...teacher,summary},explorer.edition(summary,idx!==0),idx!==0));
       shown=idx;
       status.textContent=idx?'正在阅读历史版本，其他档案信息仍为当前资料。':'已返回当前版';
     }catch(error){
@@ -352,14 +319,14 @@ function editionPanel(teacher, sources) {
   return h('div',{class:'edition-reader'},h('div',{style:'display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px'},picker,status),container);
 }
 
-function renderSummary(teacher, sources) {
+function renderSummary(teacher, {show,locate}, historical=false) {
   const summary = teacher.summary;
   if (!isObj(summary)) return null;
 
   const summarySources = Array.isArray(summary.sources) ? summary.sources.filter(isObj) : [];
   const models = Array.isArray(summary.models) ? summary.models.filter(isObj) : [];
   const sections = Array.isArray(summary.sections) ? summary.sections.filter(isObj) : [];
-  const sourceById = new Map(sources.map((source) => [source.id, source]));
+  const sourceById = new Map(teacher.sources.map((source) => [source.id, source]));
   const stale = summary.stale === true;
   const hasVerified = typeof summary.verified_at === 'string' && summary.verified_at.trim();
 
@@ -367,7 +334,7 @@ function renderSummary(teacher, sources) {
   if (stale) risks.push({ text: '概览已标记为过期，内容可能未随最新来源更新。', cls: 'risk-item risk-warn' });
   let missingCount = 0;
   let changedCount = 0;
-  for (const cited of summarySources) {
+  if(!historical) for (const cited of summarySources) {
     const id = typeof cited.source_id === 'string' ? cited.source_id : '';
     if (!id) continue;
     const current = sourceById.get(id);
@@ -479,26 +446,25 @@ function renderSummary(teacher, sources) {
     : null;
 
   const overviewText = typeof summary.overview === 'string' ? summary.overview.trim() : '';
-  const sourceCount = summarySources.length;
   const overviewNode = h(
     'div',
     { class: 'summary-overview rich-text' },
-    parseCitations(overviewText || '（概览正文为空）', sourceCount),
+    markdown(overviewText,summarySources,locate),
   );
   const sectionNodes = sections.map((section) =>
     h(
       'div',
       { class: 'summary-section' },
-      section.title ? h('h3', { class: 'subhead' }, String(section.title)) : null,
+      section.title ? h('h3', { class: 'subhead' }, markdown(String(section.title),summarySources,locate,true)) : null,
       h(
-        'p',
+        'div',
         { class: 'rich-text' },
-        parseCitations(typeof section.text === 'string' ? section.text : '', sourceCount),
+        markdown(section.text??'',summarySources,locate),
       ),
     ),
   );
 
-  const needsExpand = sectionNodes.length > 0 || overviewText.length > 240;
+  const needsExpand = sectionNodes.length > 0;
   let expandBlock = null;
   if (needsExpand) {
     const sectionsWrap = h('div', { class: 'summary-sections', id: 'summary-sections', hidden: true }, sectionNodes);
@@ -525,55 +491,6 @@ function renderSummary(teacher, sources) {
     expandBlock = h('div', { class: 'summary-expand' }, sectionsWrap, toggleBtn);
   }
 
-  let footnoteBlock = null;
-  if (summarySources.length) {
-    const ol = h('ol', { class: 'footnotes', start: '1', 'aria-label': 'AI 概览引用来源' });
-    summarySources.forEach((cited, index) => {
-      const n = index + 1;
-      const url = safeHttpUrl(cited.url);
-      const title =
-        typeof cited.title === 'string' && cited.title.trim()
-          ? cited.title.trim()
-          : url
-            ? hostOf(url)
-            : `来源 ${n}`;
-      const sid = typeof cited.source_id === 'string' ? cited.source_id : '';
-      const hasSourceEntry = sid && sources.some((source) => source.id === sid);
-      const metaParts = [];
-      if (typeof cited.coverage === 'string' && cited.coverage.trim()) {
-        const note={full:'原始页面',structured:'官方目录',link:'相关链接',partial:'补充来源',failed:'访问失败',excluded:'未纳入'}[cited.coverage];
-        if(note)metaParts.push(h('span',null,note));
-      }
-      if (cited.fetched_at) metaParts.push(h('span', null, '抓取 ', timeNode(cited.fetched_at)));
-      if (hasSourceEntry) {
-        metaParts.push(
-          h('a', { class: 'footnote-src', href: hashHref(`#${anchorId('source', sid)}`) }, '查看来源条目'),
-        );
-      }
-      ol.appendChild(
-        h(
-          'li',
-          { class: 'footnote', id: `sum-ref-${n}` },
-          h('span', { class: 'footnote-num' }, `[${n}]`),
-          h(
-            'span',
-            { class: 'footnote-body' },
-            url
-              ? externalLink(url, title, { className: 'footnote-title' })
-              : h('span', { class: 'footnote-title' }, title),
-            h('span', { class: 'footnote-meta' }, metaParts),
-          ),
-        ),
-      );
-    });
-    footnoteBlock = h(
-      'div',
-      { class: 'footnote-wrap' },
-      h('h3', { class: 'footnotes-title' }, '引用来源'),
-      ol,
-    );
-  }
-
   return sectionCard(
     'summary',
     'AI 概览',
@@ -582,9 +499,12 @@ function renderSummary(teacher, sources) {
     expandBlock,
     h('p',{class:'field-note'},'AI 总结可能失真，请以原始资料为准。',stale?' 来源或工作流已更新，待重新核验。':''),
     h('p',{class:'field-note'},summary.author ? ['作者：',externalLink(`https://github.com/${encodeURIComponent(summary.author)}`,`@${summary.author}`),' · '] : null,timeNode(summary.generated_at)),
-    h('p',{class:'field-note'},models.map(m=>`${m.role==='verifier'?'核验：':''}${m.model.split('/').at(-1)}`).join(' / '),' · 全部 high'),
-    h('details',{class:'summary-facts'},h('summary',{},'生成与核验详情'),metaGrid,modelBlock),
-    footnoteBlock,
+    h('details',{class:'summary-facts'},
+      h('summary',{},
+        h('span',{class:'model-record'},models.map(m=>`${m.role==='verifier'?'核验：':''}${m.model.split('/').at(-1)}`).join(' / '),' · 全部 high'),
+        h('span',{class:'model-disclosure'},'生成与核验详情')),
+      metaGrid,modelBlock,summary.audit?h('p',{class:'field-note'},summary.audit):null),
+    summarySources.length?show:null,
   );
 }
 
@@ -672,7 +592,7 @@ function renderResume(teacher) {
 function renderLinks(teacher, supplemental=false) {
   const seen = new Set();
   const links = teacher.links.filter((link) => {
-    if(link.kind==='icourse'||['academic','teaching','other'].includes(link.kind)!==supplemental)return false;
+    if(['academic','teaching','other'].includes(link.kind)!==supplemental)return false;
     if (seen.has(link.url)) return false;
     seen.add(link.url);
     return true;
@@ -712,72 +632,6 @@ function renderLinks(teacher, supplemental=false) {
         );
       }),
     ),
-  );
-}
-
-/* ------------------------------ 来源与核验 ------------------------------ */
-
-function renderSources(teacher, sources, citedIds) {
-  if (!sources.length) {
-    return sectionCard('sources', '来源与核验', {}, h('p', { class: 'muted' }, '暂未收录来源记录。'));
-  }
-  const items = sources.map((source) => {
-    const url = safeHttpUrl(source.url);
-    const sid = typeof source.id === 'string' ? source.id : '';
-    const title =
-      typeof source.title === 'string' && source.title.trim()
-        ? source.title.trim()
-        : url
-          ? hostOf(url)
-          : '来源';
-    const statusRaw = typeof source.status === 'string' ? source.status.trim().toLowerCase() : '';
-    const statusText = statusLabel(statusRaw);
-    const meta = [h('span', { class: 'source-kind' }, kindLabel(source.kind))];
-    if (statusRaw) {
-      const statusCls =
-        statusRaw === 'ok'
-          ? 'status-ok'
-          : statusRaw === 'missing'
-            ? 'status-missing'
-            : statusRaw === 'error'
-              ? 'status-error'
-              : 'status-unknown';
-      const statusTitle =
-        statusRaw === 'error'
-          ? '上次抓取异常，信息可能未更新'
-          : statusRaw === 'missing'
-            ? '来源内容缺失'
-            : undefined;
-      meta.push(
-        h(
-          'span',
-          { class: `status-pill ${statusCls}`, title: statusTitle },
-          statusText || statusRaw,
-        ),
-      );
-    }
-    if (source.fetched_at) meta.push(h('span', null, '自动采集 ', timeNode(source.fetched_at)));
-    if (source.checked_at) meta.push(h('span', null, '查链 ', timeNode(source.checked_at)));
-    if (source.source_updated_at) meta.push(h('span', null, '来源更新 ', timeNode(source.source_updated_at)));
-    if (source.published_at) meta.push(h('span', null, '发布 ', timeNode(source.published_at)));
-    const cited = sid && citedIds.has(sid);
-    return h(
-      'li',
-      { class: 'source-item', id: sid ? anchorId('source', sid) : undefined },
-      h(
-        'div',
-        { class: 'source-head' },
-        url ? externalLink(url, title, { className: 'source-title' }) : h('span', { class: 'source-title' }, title),
-        cited ? badge('AI 引用', 'badge-ai') : null,
-      ),
-      h('div', { class: 'source-meta' }, meta),
-    );
-  });
-  return sectionCard(
-    'sources',
-    '来源与核验',
-    { badges: [badge(`${sources.length} 条`, 'badge-soft')] },
-    h('ul', { class: 'source-list' }, items),
   );
 }
 
@@ -827,28 +681,24 @@ function renderTeacher(teacher) {
   }
 
   const sources = teacher.sources;
-  const summary = isObj(teacher.summary) ? teacher.summary : null;
-  const citedIds = new Set();
-  if (summary && Array.isArray(summary.sources)) {
-    for (const cited of summary.sources) {
-      if (isObj(cited) && typeof cited.source_id === 'string' && cited.source_id) citedIds.add(cited.source_id);
-    }
-  }
-
+  const explorer=sourceExplorer(teacher);
   const shareHost = h('section', { class: 'card share-section', id: 'share' });
   const mainChildren = [
     renderContact(teacher),
-    editionPanel(teacher, sources),
+    editionPanel(teacher, explorer),
     renderRecruitment(teacher),
     renderResume(teacher),
     renderLinks(teacher,true),
     renderCourses(teacher),
     renderExternal(teacher),
   ].filter(Boolean);
+  const mentors = sources.filter(s => s.kind === 'mentor' && s.status !== 'missing' && s.status !== 'error' && /^https:\/\/pi-review\.com\/pis\/\d+\/?$/.test(s.url));
   const sideChildren = [
-    renderLinks(teacher),
     shareHost,
-    renderSources(teacher, sources, citedIds),
+    renderLinks(teacher),
+    explorer.node,
+    mentors.length === 1 ? h('p', {class:'mentor-review'}, '导师评价',
+      externalLink(mentors[0].url, '去 PI Review 查看或撰写评价')) : null,
     renderCorrection(teacher),
   ].filter(Boolean);
 

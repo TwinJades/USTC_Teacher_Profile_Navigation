@@ -14,10 +14,12 @@
 
 ## 读取和写作
 
-起笔前读 `skills/humanizer-zh/SKILL.md`、`scripts/ai/prompts/common.md`。再按分工读 `lead.md`、`author.md`、`update.md`、`repair.md` 或 `verifier.md`。所有人独立打开链接清单里的全部原网址，教师页、课程页及允许使用的学生原帖逐一查看，不提供抓取正文、摘要或别人笔记。候选链接只核对身份。禁止依据分数和课名猜测学生评价。若已有明确许可，执行 `npm run ai -- authorize-reviews --basis 授权依据 --source 来源ID`。访问失败如实说明，不称已读。只有更新时可参考旧版找变化。
+起笔前读 `skills/humanizer-zh/SKILL.md`、`scripts/ai/prompts/common.md`。再按分工读 `lead.md`、`author.md`、`update.md`、`repair.md` 或 `verifier.md`。所有人独立打开原网址，按姓名查评课社区，核实教师身份后阅读课程原页和分页。按学期概括今年及前两个自然年的公开学生反馈，不搬运原文，不根据评分或课程名推测。批量采集点评仍需明确许可。访问失败如实说明。只有更新时可参考旧版找变化。
+
+审核者另交 `<id>.references.json`，格式见 `scripts/ai/prompts/verifier.md`。按尾注顺序列实际引用的原网址，另存每个候选的身份结论和经核实的课程。搜索入口不算授课证据。程序不检查正文。
 
 ## 审核、续跑与发布
 
-审核者把决定保存在 `.task-work/direct/<id>.result.md`：第一行单独写“通过”或“退修”，后面是可直接阅读的终稿或修订要求。续跑先读取审核决定，退修交回原作者，不得将意见当作终稿。调度者依据真实运行回执保存 `<id>.runs.json` 数组，字段为 `role`、`model`、`effort`。角色按配置顺序使用 author-1、author-2、author-3 和 verifier，更新只使用 author-1 和 verifier。项目只做路由、来源版本与模型记录，不用脚本评判正文或尾注。
+审核者把决定保存在 `.task-work/direct/<id>.result.md`：第一行单独写“通过”或“退修”，也可写“退修 author-2”指定作者；未指定时默认第一位。后面是完整终稿或修订要求。`next --flat` 将该轮意见归档，返回 `previous`、`feedback` 和本轮 `output`。只把修订稿写到新的 `output`，不要覆盖旧稿。重新派发的审核者按 `drafts` 读取最新组合。续跑先读取审核决定，退修交回原作者，不得将意见当作终稿。调度者依据真实运行回执保存 `<id>.runs.json` 数组，字段为 `role`、`model`、`effort`。角色按配置顺序使用 author-1、author-2、author-3 和 verifier，更新只使用 author-1 和 verifier。项目只做路由、来源版本与模型记录，不用脚本评判正文或尾注。
 
 `npm run summarize -- 教师ID --publish` 保存本轮决定，署名由 `gh api user` 获取。`npm run build` 构建页面。每位教师在主分支只保留 `data/summaries/<id>.json`；更新提交到 Git 后按日期切换历史版本。首次无旧版，删除后重新添加的档案不恢复已撤回版本。

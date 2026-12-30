@@ -52,6 +52,23 @@
       "anchors": [
         "college:物理学院:荣星"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/9285",
+      "kind": "mentor",
+      "title": "荣星 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "近代物理系"
+      ],
+      "id": "sb1771e92e72526f2",
+      "fetched_at": "2026-12-29T18:33:06.323Z",
+      "content_hash": "3faaf46ea7bb8636a394936729fb2dcd66413696c5ac6abeb6259c496c203ac9",
+      "collector": "mentors",
+      "anchors": [
+        "tf1e35414be703f90",
+        "pi-review.com/pis/9285"
+      ]
     }
   ]
 }

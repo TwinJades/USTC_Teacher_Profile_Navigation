@@ -19,7 +19,9 @@ if(command==='queue'||command==='next'){
   for(const file of names.filter(f=>f.endsWith('.job.json'))){
     const job=await read(`${dir}/${file}`);
     const current=await read(`data/summaries/${job.id}.json`);
-    console.log(job.id,job.mode,current?.generated_at===job.started?'已发布':names.includes(`${job.id}.result.md`)?'已收到决定':'等待统领');
+    const round=await read(`${dir}/${job.id}.round.json`);
+    const phase=round?`第 ${round.round} 轮 · ${names.includes(round.drafts[round.role])?'等待复审':`等待 ${round.role} 修订`}`:'等待统领';
+    console.log(job.id,job.mode,current?.generated_at===job.started?'已发布':names.includes(`${job.id}.result.md`)?'已收到决定':phase);
   }
 }else if(command==='authorize-reviews')print(authorizeReviews(root,{basis:values.basis,source_ids:values.source}));
 else if(command==='reviews-status')print(readReviewAuthorization(root));

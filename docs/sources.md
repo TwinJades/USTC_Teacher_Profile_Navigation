@@ -4,3 +4,4 @@
 - [学科](https://faculty.ustc.edu.cn/discipline.jsp?urltype=tree.TreeTempUrl&wbtreeid=1004)、所在单位、招生专业和研究方向分别保存。[博导目录](https://gradschool.ustc.edu.cn/column/174)按年度表明资格，不代表还有名额；[导师系统](https://dslx.ustc.edu.cn/?menu=expertlist&year=2026)人员号只在本系统内使用。招生单位不自动认定为任职单位。
 - 个人主页、团队与开源入口依据官方直链或其他可验证证据收录。第三方学术索引只提供入口。校内科研实践平台完全排除。禁止导入照片、反向推断年龄、把未提及理解为拒绝进组。
 - [评课社区](https://icourse.club/community-rules/)公开可访问不是批量 AI 使用或转载授权。课程同名不同号分开，缺号不合并。仅在许可范围内处理未撤回的公开人类反馈；不公开镜像。外部 AI 只作独立入口，有明确转载依据时才折叠显示正文，绝不参与本站分析。
+- [PI Review 中科大目录](https://pi-review.com/universities/257)是评课社区“导师”的跳转目标。每周读取分页目录，仅在姓名和院系唯一对应时链接个人导师页。导师评价不作为课堂反馈。未确认授课教师身份时，提供按姓名搜索的入口，不把同名结果列为本人课程。

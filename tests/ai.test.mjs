@@ -13,6 +13,24 @@ import {collectReviews} from '../scripts/collectors/reviews.mjs';
 import {teachingPages} from '../scripts/collectors/teaching.mjs';
 import {workflowVersion} from '../scripts/ai/version.mjs';
 import {exportHistory} from '../scripts/lib/history.mjs';
+import {catalog,pageKey} from '../site/assets/catalog.mjs';
+import {library,integrate} from '../scripts/lib/library.mjs';
+
+test('原帖定位按页归并，保留学期和精确的历史锚点',()=>{
+ const url='https://icourse.club/course/123/';
+ const refs=[{url:'http://icourse.club/course/123?utm_source=x#review-2',title:'甲'},{url:url+'#review-3',title:'乙'}];
+ const pages=catalog([{url,title:'课程'}],refs);
+ assert.equal(pages.length,1);
+ assert.deepEqual(pages[0].refs.map(r=>r.url),refs.map(r=>r.url));
+ assert.notEqual(pageKey(url+'?term=2025'),pageKey(url+'?term=2026'));
+ assert.equal(catalog([],refs)[0].title,'甲');
+});
+test('审核确认的主页进入导航，论文和原帖不作为主页',()=>{
+ const home={url:'https://example.org/home/',title:'主页',kind:'personal',navigation:true};
+ const view={sources:[],links:[],courses:[],summary:{library:library(null,[home,{url:'https://icourse.club/course/1/#review-2',title:'点评'},{url:'https://example.org/article',title:'论文'}])}};
+ integrate(view);assert.deepEqual(view.links.map(l=>l.url),[home.url]);
+ assert.equal(view.library[1].url,'https://icourse.club/course/1/');
+});
 import {read} from '../scripts/lib/store.mjs';
 
 async function workspace(t){await mkdir('.task-work',{recursive:true});const dir=await mkdtemp('.task-work/ai-test-');t.after(()=>rm(dir,{recursive:true,force:true}));return dir;}
@@ -21,6 +39,27 @@ test('flat scheduling shares ten slots and prioritizes ready reviewers; nested o
  const nested=await assignments(items,{dir});assert.equal(nested.tasks.length,5);assert(nested.tasks.every(x=>x.role==='teacher-lead'));
  for(const file of ['t11.author-1.md','t0.author-1.md','t0.author-2.md'])await writeFile(join(dir,file),'');
  const flat=await assignments(items,{dir,flat:true});assert.equal(flat.tasks.length,10);assert.equal(flat.tasks[0].teacher_id,'t11');assert.equal(flat.tasks[0].role,'verifier');assert.equal(flat.tasks[1].role,'author-3');
+});
+test('flat repair resumes only the requested author and reassembles the latest drafts',async t=>{
+  const dir=await workspace(t),id='teacher',items=[{teacher_id:id}];
+  const next=async()=> (await assignments(items,{dir,flat:true})).tasks;
+  for(const a of await next())await writeFile(join(dir,a.output),'');
+  const [first]=await next();assert.equal(first.role,'verifier');
+  await writeFile(join(dir,first.output),'退修 author-2\n请核实来源');
+  const [repair]=await next();assert.equal(repair.role,'author-2');assert.equal(repair.round,1);
+  assert.deepEqual(await next(),[repair]);
+  await writeFile(join(dir,repair.output),'');
+  const [second]=await next();assert.equal(second.role,'verifier');
+  assert.deepEqual(second.drafts,{...first.drafts,'author-2':repair.output});
+  await writeFile(join(dir,second.output),'退修 author-2');
+  const [again]=await next();assert.equal(again.previous,repair.output);assert.equal(again.round,2);
+  await writeFile(join(dir,again.output),'');
+  await writeFile(join(dir,second.output),'通过');assert.deepEqual(await next(),[]);
+});
+test('one-author update reopens on plain repair',async t=>{
+  const dir=await workspace(t);await writeFile(join(dir,'t.author-1.md'),'');await writeFile(join(dir,'t.result.md'),'退修');
+  const [job]=(await assignments([{teacher_id:'t',summary_exists:true}],{dir,flat:true})).tasks;
+  assert.equal(job.role,'author-1');assert.equal(job.action,'repair');
 });
 test('routing depends solely on explicit reviewer verdict',()=>{
  const assignment={action:'verifier',round:0};

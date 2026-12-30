@@ -6,3 +6,5 @@ Node 24 ESM，UTF-8 JSON。所有路径相对仓库根。data/teachers/<id>.json
 
 采集器返回行 `{name,source:Source,anchors:string[]}`。anchors 仅可信身份依据（如教师专属规范化页面 URL、`dslx:6`），非共享列表/组页。每人可有多行。采集器用 scripts/lib/web.mjs 导出 `await page(url)` 返回 cheerio 的 `$`，`makeSource({url,kind,title,...}, text, key=url)` 同步返回补齐 id、fetched_at、内容校验值 的来源。`clean($)` 同步返回页面正文字符串（变更 DOM，最后调用）。`absolute(href,base)` 返回绝对 HTTP(S) URL 或空串。
 采集器输出的外部总结正文必须附 `permission_url`，没有授权只允许原始入口。没有按教师录入或强制关联的配置文件。
+
+`summary.sources` 保留当版的编号、标题、完整 URL（含原帖锚点）和时间。`summary.audit` 只在核验详情显示。`library` 按页面合并审阅过的链接，比较时忽略协议、跟踪参数、末尾斜杠和普通片段，保留有意义的查询参数。仅经审核确认归属的主页类链接进入导航。查链状态不改写历史引用。原始 `teacher.sources` 仍只包含程序采集的记录。

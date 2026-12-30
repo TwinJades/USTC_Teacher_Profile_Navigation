@@ -246,6 +246,23 @@
       "anchors": [
         "t79d75da6700f3cfe"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/12742",
+      "kind": "mentor",
+      "title": "阚震 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "自动化系"
+      ],
+      "id": "sca673b56148a038a",
+      "fetched_at": "2026-12-29T18:32:49.721Z",
+      "content_hash": "0ae159aefc35ae753a86dfa67e2696f549e7c5598b8510063859bdb83a3ebad8",
+      "collector": "mentors",
+      "anchors": [
+        "t79d75da6700f3cfe",
+        "pi-review.com/pis/12742"
+      ]
     }
   ]
 }

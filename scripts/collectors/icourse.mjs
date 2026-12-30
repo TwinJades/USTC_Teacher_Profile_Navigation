@@ -9,7 +9,7 @@ const DEFAULT_CANDIDATE_FILE = '.task-work/icourse/candidates.json';
 const tidy = value => String(value ?? '').replace(/[\s\u00a0]+/g, ' ').trim();
 const teacherUrl = id => `${SITE}/teacher/${id}/`;
 const courseUrl = id => `${SITE}/course/${id}/`;
-const searchUrl = name => `${SITE}/search/?q=${encodeURIComponent(name)}`;
+export const searchUrl = name => `${SITE}/search/?q=${encodeURIComponent(name)}`;
 
 function cleanName(value) {
   return tidy(value).replace(/(?:\.\.\.|…)$/, '').trim();
@@ -318,11 +318,12 @@ async function collectOne(profile, options, caches) {
   };
 
   const probeCourse = async course => {
-    let ids = caches.courseIds.get(course.url);
+    const key = `${course.url}\0${profile.name}`;
+    let ids = caches.courseIds.get(key);
     if (!ids) {
       const $ = await options.page(course.url);
       ids = parseCourseTeachers($, profile.name, options.absolute);
-      caches.courseIds.set(course.url, ids);
+      caches.courseIds.set(key, ids);
     }
     for (const id of ids) addId(id);
     return ids;
@@ -437,6 +438,10 @@ export async function collect(teachers, options = {}) {
     if (!profile.name) continue;
     try {
       const result = await collectOne(profile, opts, caches);
+      if (options.onDiscovery) {
+        const urls = result.candidates.filter(c => c.evidence.exact_name && c.status !== 'confirmed').map(c => c.url);
+        if (!result.candidates.some(c => c.status === 'error')) options.onDiscovery(raw, urls);
+      }
       rows.push(...result.rows);
       candidates.push(...result.candidates);
     } catch (error) {

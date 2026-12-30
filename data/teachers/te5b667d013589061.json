@@ -100,6 +100,23 @@
       "anchors": [
         "te5b667d013589061"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/8613",
+      "kind": "mentor",
+      "title": "吴刚 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "自动化系"
+      ],
+      "id": "sc861e109c5322d8d",
+      "fetched_at": "2026-12-29T18:32:41.238Z",
+      "content_hash": "ed8f2cd5a06579f98fece691276d8781e32c51ecfed882e56a052c9bf8ee93e2",
+      "collector": "mentors",
+      "anchors": [
+        "te5b667d013589061",
+        "pi-review.com/pis/8613"
+      ]
     }
   ]
 }

@@ -4,6 +4,7 @@ import { load } from 'cheerio';
 import { mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { collect } from '../scripts/collectors/icourse.mjs';
+import { mentors } from '../scripts/collectors/mentors.mjs';
 
 const SITE = 'https://icourse.club';
 const searchUrl = name => `${SITE}/search/?q=${encodeURIComponent(name)}`;
@@ -80,6 +81,28 @@ function mockPage(routes) {
   return { page, calls };
 }
 
+test('co-teachers sharing a course retain separate discovery URLs without a personal homepage',async()=>{
+  await withCandidateFile(async candidateFile=>{
+    const team=[{id:101,name:'李明'},{id:102,name:'杨林'}];
+    const routes={[courseUrl(1)]:courseHtml(team)};
+    for(const {id,name} of team){
+      routes[searchUrl(name)]=searchHtml(name,1,[{id:1,title:'合授课（李明、杨林）'}]);
+      routes[teacherUrl(id)]=teacherHtml({name,courses:[{id:1,name:'合授课'}]});
+    }
+    const found={};
+    const rows=await collect(team,{candidateFile,page:mockPage(routes).page,onDiscovery(t,urls){found[t.name]=urls;}});
+    assert.deepEqual(found,{'李明':[teacherUrl(101)],'杨林':[teacherUrl(102)]});
+    assert.deepEqual(rows,[]);
+  });
+});
+test('mentor directory follows pagination and rejects ambiguous affiliations',async()=>{
+  const roster=['甲院','乙院','乙院'].map((unit,i)=>({name:'李明',id:`t${i}`,sources:[{kind:'college',facts:{units:[unit]}}]}));
+  const rows=await mentors(roster,async url=>{
+    const second=url.endsWith('?page=2');
+    return load(`<a href="/universities/257?page=2">2</a><div class="flex-column"><a class="h4" href="/pis/${second?2:1}">Ming Li (李明)</a><ul><li>${second?'甲院':'乙院'}</li></ul></div>`);
+  });
+  assert.deepEqual(rows.map(r=>r.anchors),[['t0','https://pi-review.com/pis/2']]);
+});
 async function withCandidateFile(fn) {
   const parent = join(process.cwd(), '.task-work');
   await mkdir(parent, { recursive: true });

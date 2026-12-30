@@ -2,6 +2,11 @@ import {execFileSync} from 'node:child_process';
 import {existsSync} from 'node:fs';
 import {mkdir,writeFile} from 'node:fs/promises';
 
+export function withdrawnReview(t,summary){
+  return summary.sources.some(s=>s.url.includes('#review-')&&(t.withdrawnReviews?.includes(s.url)||
+    (s.coverage!=='link'&&!t.sources.some(x=>x.id===s.source_id&&x.content_hash===s.content_hash))));
+}
+
 // Only the current release is tracked. Older versions are built from committed blobs.
 export function revisions(root=process.cwd()){
   const files=new Map();
@@ -31,7 +36,7 @@ export async function exportHistory(dir,t,current,versions){
   for(const load of versions){
     const past=load();
     if(stamps.has(past.verified_at))continue;
-    if(past.sources.some(s=>s.url.includes('#review-')&&!t.sources.some(x=>x.id===s.source_id&&x.content_hash===s.content_hash)))continue;
+    if(withdrawnReview(t,past))continue;
     stamps.add(past.verified_at);
     const url=`data/editions/${t.id}/${Date.parse(past.verified_at)}.json`;
     if(!index.length)await mkdir(`${dir}/data/editions/${t.id}`,{recursive:true});

@@ -1,10 +1,12 @@
-import {mkdir,readFile,writeFile,rename,stat} from 'node:fs/promises';
+import {mkdir,readFile,writeFile,rename,stat,readdir} from 'node:fs/promises';
 import {read,save} from './lib/store.mjs';
 import {githubAuthor} from './ai/author.mjs';
 import {submission} from './ai/body.mjs';
 import {stale,workflowVersion,structuredEvidence,teacherFingerprint} from './ai/version.mjs';
 import {absolute,hash} from './lib/web.mjs';
 import {reviewAuthorizedFor} from './ai/permissions.mjs';
+import {searchUrl} from './collectors/icourse.mjs';
+import {library} from './lib/library.mjs';
 import {parseModelConfig} from './ai/config.mjs';
 
 const base='.task-work/direct';
@@ -33,16 +35,21 @@ export async function prepare(t,old,force=false){
   const prefix=`${base}/${id}`;
   await mkdir(base,{recursive:true});
   const candidates=await read('.task-work/icourse/candidates.json',{candidates:[]});
-  const urls=[...new Set(t.sources.flatMap(s=>[s.url,...[...s.links??[],...s.courses??[]].map(l=>l.url)]).filter(u=>absolute(u)))];
+  const urls=[...new Set([...t.sources.flatMap(s=>[s.url,...[...s.links??[],...s.courses??[]].map(l=>l.url)]),...old?.library?.map(s=>s.url)??[]].filter(u=>absolute(u)))];
   const issued=await read(`${prefix}.job.json`);
   if(issued?.fingerprint===teacherFingerprint(t)&&issued.version===workflowVersion()&&issued.previous===old?.verified_at&&issued.update===update)return {teacher:id,agent:'teacher-lead',mode:issued.mode,task:`${prefix}.md`};
-  const extra=[...new Set((candidates.candidates??[]).filter(c=>c.name===t.name&&c.status!=='confirmed'&&absolute(c.url)&&!urls.includes(c.url)).map(c=>c.url))];
+  if(issued){
+    const archive=`${base}/archive/${id}-${Date.now()}`;
+    await mkdir(archive,{recursive:true});
+    for(const file of await readdir(base))if(file.startsWith(`${id}.`))await rename(`${base}/${file}`,`${archive}/${file}`);
+  }
+  const discovered=t.icourse_candidates??(candidates.candidates??[]).filter(c=>c.name===t.name&&['ambiguous','unconfirmed'].includes(c.status)).map(c=>c.url);
+  const extra=[...new Set([searchUrl(t.name),...discovered,...old?.identities?.map(c=>c.url)??[],...old?.courses?.map(c=>c.url)??[]].filter(u=>absolute(u)&&!urls.includes(u)))];
   const list=[...urls,...extra];
-  const allowed=t.sources.filter(s=>s.review&&reviewAuthorizedFor(process.cwd(),s)).map(s=>s.url);
   const lines=list.map((url,i)=>`[${i+1}] ${extra.includes(url)?'评课候选，需独立核对身份 ':''}${url}`).join('\n');
   const mode=update?'更新，一出一审':'首版，三出一审';
-  const values={name:t.name,unit:[...new Set(t.sources.flatMap(s=>s.facts?.units??[]))].join('、'),mode,agents:update?'author-k':'author-k、author-q、author-m',prompt:update?'scripts/ai/prompts/update.md':'scripts/ai/prompts/author.md',links:`${prefix}.md`,urls:lines,scope:allowed.length?fill(await template('scope-authorized'),{allowed:allowed.join('、')}):await template('scope')};
-  const job={id,mode,update,version:workflowVersion(),fingerprint:teacherFingerprint(t),previous:old?.verified_at,urls,started:new Date().toISOString()};
+  const values={name:t.name,unit:[...new Set(t.sources.flatMap(s=>s.facts?.units??[]))].join('、'),mode,agents:update?'author-k':'author-k、author-q、author-m',prompt:update?'scripts/ai/prompts/update.md':'scripts/ai/prompts/author.md',links:`${prefix}.md`,urls:lines,scope:await template('scope')};
+  const job={id,mode,update,version:workflowVersion(),fingerprint:teacherFingerprint(t),previous:old?.verified_at,urls:list,started:new Date().toISOString()};
   await writeFile(`${prefix}.md`,fill(await template('request'),values));
   await save(`${prefix}.job.json`,job);
   return {teacher:id,agent:'teacher-lead',mode,task:`${prefix}.md`};
@@ -62,12 +69,21 @@ export async function publish(id){
   if(time.mtimeMs<Date.parse(job.started))throw Error('不能使用上轮决定');
   const result=submission(await text(file),{action:'verifier'});
   if(result.verdict!=='pass'){console.log(id,'审核者要求退修，未发布');return;}
-  const sources=job.urls.map(url=>{
+  const refFile=`${prefix}.references.json`;
+  if((await stat(refFile)).mtimeMs<Date.parse(job.started))throw Error('不能复用上轮来源记录');
+  const refs=await read(refFile);
+  const {identities=[],courses=[]}=refs;
+  const sources=refs.sources.map(({url,title,kind,navigation})=>{
+    if(!absolute(url))throw Error('来源网址格式错误');
     const s=t.sources.find(x=>x.url===url);
-    if(!s)return {source_id:'s'+hash(url).slice(0,16),url,title:new URL(url).hostname,fetched_at:job.started,coverage:'link'};
+    if(!s)return {source_id:'s'+hash(url).slice(0,16),url,title:title||new URL(url).hostname,kind,navigation,fetched_at:time.mtime.toISOString(),coverage:'link'};
     return {source_id:s.id,url,title:s.title,fetched_at:s.fetched_at,content_hash:s.content_hash,coverage:s.review&&!reviewAuthorizedFor(process.cwd(),s)?'excluded':s.fulltext?'full':'structured',evidence_hash:structuredEvidence(s)};
   });
   const summary={author:githubAuthor(),overview:result.overview,sections:result.sections,sources,models,generated_at:job.started,verified_at:time.mtime.toISOString(),workflow_version:job.version,source_version:job.fingerprint,...(job.update?{mode:'update',base_verified_at:job.previous}:{})};
+  summary.audit=refs.audit;
+  summary.library=library(old,sources);
+  summary.identities=identities;
+  summary.courses=courses;
   await save(target,summary);
   await rename(file,`${prefix}.published.md`);
   console.log(id,'已保存审核者定稿');

@@ -41,7 +41,7 @@ if(matches.length>1){
   }
   const sources=new Map(t.sources.map(s=>[s.id,s]));
   for(const s of await teachingPages(t))sources.set(s.id,s);
-  for(const row of await collect([t]))sources.set(row.source.id,{...row.source,collector:'icourse',anchors:row.anchors});
+  for(const row of await collect([t],{onDiscovery(teacher,urls){teacher.icourse_candidates=urls;}}))sources.set(row.source.id,{...row.source,collector:'icourse',anchors:row.anchors});
   t.sources=[...sources.values()];
   project(t);
   await save(`data/teachers/${t.id}.json`,t);

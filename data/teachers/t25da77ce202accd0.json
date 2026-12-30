@@ -211,6 +211,23 @@
         "icourse.club/teacher/1262",
         "t25da77ce202accd0"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/8894",
+      "kind": "mentor",
+      "title": "李曦 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "计算机科学与技术学院"
+      ],
+      "id": "sde5b1fc8193506f4",
+      "fetched_at": "2026-12-29T18:32:35.145Z",
+      "content_hash": "a2006eb4bc4d1d75ea84a55d5c56710b2267382cb974726f81405902a8699531",
+      "collector": "mentors",
+      "anchors": [
+        "t25da77ce202accd0",
+        "pi-review.com/pis/8894"
+      ]
     }
   ]
 }

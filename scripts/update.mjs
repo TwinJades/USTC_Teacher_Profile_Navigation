@@ -1,10 +1,12 @@
 import {stage} from './collect.mjs';
+import {readdir} from 'node:fs/promises';
 import {screen,recover} from './lib/maintenance.mjs';
 import {read,records,pool,save} from './lib/store.mjs';
 import {absolute,makeSource,probe} from './lib/web.mjs';
 import {reconcile,guard} from './lib/registry.mjs';
 import {check} from './lib/views.mjs';
 import {collect as courses} from './collectors/icourse.mjs';
+import {mentors} from './collectors/mentors.mjs';
 import {enrich,discover} from './collectors/profile.mjs';
 import {collectReviews} from './collectors/reviews.mjs';
 import {teachingPages} from './collectors/teaching.mjs';
@@ -100,14 +102,23 @@ if(!staged){
     }
   });
 }
-const eligible=people.filter(t=>t.sources.some(s=>s.links?.some(l=>['personal','faculty'].includes(l.kind)))).sort((a,b)=>Number(b.sources.some(s=>s.links?.some(l=>l.kind==='personal')))-Number(a.sources.some(s=>s.links?.some(l=>l.kind==='personal'))));
-const batch=rotate(eligible,50,generation);
-const teaching=staged?await read('.task-work/input/icourse.json',[]):await courses(batch);
+const batch=rotate(people.slice().sort((a,b)=>a.id.localeCompare(b.id)),Math.ceil(people.length/13),generation);
+const teaching=staged?await read('.task-work/input/icourse.json',[]):await courses(batch,{
+  onDiscovery(t,urls){t.icourse_candidates=urls;},
+});
 people=reconcile(people,{icourse:teaching},report);
+try {
+  const rows=staged?await read('.task-work/input/mentors.json',[]):await mentors(people);
+  if(!guard(rows,sizes.mentors??0))throw Error(`导师页匹配数由 ${sizes.mentors??0} 变为 ${rows.length}`);
+  people=reconcile(people,{mentors:rows},report);
+  sizes.mentors=rows.length;
+}catch(e){report('mentors','roster',e.message);}
 for(const t of people){
   if(!t.sources.some(s=>s.kind==='icourse'))continue;
   try {
     const reviews=await collectReviews(t);
+    const removed=t.sources.filter(s=>s.authorization_parent&&!reviews.some(r=>r.url===s.url));
+    if(removed.length)t.withdrawnReviews=[...new Set([...t.withdrawnReviews??[],...removed.map(r=>r.url)])];
     t.sources=t.sources.filter(s=>!s.authorization_parent).concat(reviews);
   }catch(e){report('icourse','reviews',`${t.id} ${e.message}`);}
 }
@@ -117,6 +128,18 @@ for(const t of people)for(const s of t.sources){
   if(!urls.has(s.url))urls.set(s.url,[]);
   urls.get(s.url).push(s);
   for(const link of s.links??[]){if(!urls.has(link.url))urls.set(link.url,[]);urls.get(link.url).push(link);}
+}
+const files=await readdir('data/summaries').catch(e=>{if(e.code==='ENOENT')return [];throw e;});
+for(const file of files.filter(f=>/^t[a-f0-9]{16}\.json$/.test(f))){
+  const person=peopleById.get(file.slice(0,-5));
+  if(!person)continue;
+  const t=await read(`data/summaries/${file}`);
+  for(const p of t.library??[]){
+    if(!absolute(p.url))continue;
+    person.linkChecks??={};
+    if(!urls.has(p.url))urls.set(p.url,[]);
+    urls.get(p.url).push(person.linkChecks[p.id]??={});
+  }
 }
 const checks=rotate([...urls.keys()].sort(),staged?15:500,generation);
 await pool(checks,8,async url=>{

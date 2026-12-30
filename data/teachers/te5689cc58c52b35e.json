@@ -203,6 +203,23 @@
       "anchors": [
         "te5689cc58c52b35e"
       ]
+    },
+    {
+      "url": "https://pi-review.com/pis/8768",
+      "kind": "mentor",
+      "title": "鲍骏 · PI Review 导师页",
+      "directory": "https://pi-review.com/universities/257",
+      "matched_units": [
+        "国家同步辐射实验室"
+      ],
+      "id": "s31b6d72e1c19e895",
+      "fetched_at": "2026-12-29T18:32:48.380Z",
+      "content_hash": "d6dbeda701c9fe5cde5bff014fc1879fb431cbb3772f6c95f4ef2204835288aa",
+      "collector": "mentors",
+      "anchors": [
+        "te5689cc58c52b35e",
+        "pi-review.com/pis/8768"
+      ]
     }
   ]
 }

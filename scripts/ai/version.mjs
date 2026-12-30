@@ -76,7 +76,7 @@ export function workflowVersion(root) {
 // evidence (fetched_at) are intentionally excluded.
 export function teacherFingerprint(teacher) {
   const sources = Array.isArray(teacher?.sources)
-    ? teacher.sources.map((s) => ({
+    ? teacher.sources.filter(s=>s.kind!=='mentor').map((s) => ({
         id: s.id,
         url: s.url,
         kind: s.kind,
@@ -87,7 +87,8 @@ export function teacherFingerprint(teacher) {
         ...(isFulltext(s) || isReviewSource(s) ? {} : { evidence_hash: structuredEvidence(s) }),
       }))
     : [];
-  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources }));
+  const candidates=teacher?.icourse_candidates?.length ? teacher.icourse_candidates.toSorted() : undefined;
+  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources, candidates }));
 }
 
 // Human/model-readable explanation of why a summary is stale. Empty array

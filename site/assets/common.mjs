@@ -21,6 +21,7 @@ export const KIND_LABELS = {
   personal: '个人主页',
   lab: '实验室',
   icourse: '课程平台',
+  mentor: '导师评价',
   academic: '学术页面',
   teaching: '教学页面',
   other: '其他',
