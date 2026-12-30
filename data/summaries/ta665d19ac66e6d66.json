@@ -1,0 +1,520 @@
+{
+  "author": "TwinJades",
+  "overview": "王学钦是中国科学技术大学统计与金融系讲席教授，硕士生、博士生导师，所属院系为科技商学院、管理学院；学校教师名录和中文主页标为教授、硕士生导师、博士生导师，管理学院师资页标为讲席教授，两处院系名称一致 [1, 2, 3]。学院师资页把他的主要研究方向归在概率与统计之下，包括人工智能的统计学理论、方法与计算，最优子集选择，度量空间的统计推断，机理与数据融合的统计建模，统计机器学习，以及精准医疗、医疗政策和风险管理 [1]。",
+  "sections": [
+    {
+      "title": "研究与软件：从最优子集选择到度量空间推断",
+      "text": "最优子集选择是回归分析里的经典问题：候选变量一多，可能的变量组合就会急剧增加，要找出拟合最好的那组变量并不容易。学校新闻介绍，王学钦团队与耶鲁大学 Heping Zhang 合作，2020 年在 PNAS 发表算法，利用排序和剪接的思想结合新的信息准则，使算法在有限步内得到稳定解，并证明在一定条件下它以大概率具有多项式时间复杂度、能够选出最优子集；两人为共同通讯作者，中山大学博士生朱俊贤和中国科大温灿红特任副研究员为共同第一作者 [4]。管理学院主页列出的相关成果还有带基数约束的高维投资组合选择（JASA，2023）、分组最优子集选择的剪接方法（INFORMS Journal on Computing），以及 BeSS、abess、Ball、cdcsis 等 R 或 Python 软件包 [1, 5]。从论文到软件包的这条线，能看出他不只做方法证明，也把算法做成可以直接调用的工具 [1]。\n\n另一条主线是在非欧氏空间和度量空间中做非参数统计推断。学院主页列出的工作包括 Ball Divergence 两样本检验（Annals of Statistics，2018）、Ball Covariance（JASA，2020）和基于度量分布函数的非参数推断（JASA，2024 年在线）；代表性论文页还列有度量空间上张量积再生核希尔伯特空间的方差分析（JASA，2025）与函数型数据的极小极大两样本检验（JASA，2026）[1, 5]。他 2020 年前后也参与疫情传播建模：学校论文页列有 P-SIHR 概率图模型、气象与空气污染因素对新冠病毒传播影响等文章，学院主页另有 2021 年 JASA 上比较严格与宽松防疫干预效果的研究 [1, 6]。\n\n管理学院项目页显示，他主持的项目包括国家重点研发计划课题“海量多源数据的融合分析算法”（2022—2027）、国家自然科学基金重点项目“基于高斯随机场的复杂结构数据分析”（2023—2027）和面上项目“最优子集选择及其应用”（2022—2025）；教学项目方面，他参与国家一流课程《数理统计（线下）》和省级“数理统计教学创新团队”（2024—2026）[7]。这些是团队项目中的角色，不能直接说明他眼下带本科生的方式或名额。"
+    },
+    {
+      "title": "授课与评课社区反馈（2024—2026）",
+      "text": "管理学院“所授课程”页列出他讲授《非参数统计》（01715601）、《概率论与数理统计》（STAT200205）、《数理统计》（01706302）、《统计研究实践》（STAT400201）、《属性数据分析》（STAT6607P）、《数据思维》（STAT200102）、《凸优化》（01716601）等课程 [8]。学校中文主页的“教学研究”和“招生信息”栏目则显示暂无内容，没有公布授课安排或招生名额 [9, 10]。评课社区的王学钦教师页汇总了 14 门课、61 条点评，课程从 2020 秋延伸到 2026 秋 [11]。下面只看 2024 年以来、能明确归到他个人且有具体内容的学生原帖；更早年份的点评不并入。\n\n**概率论与数理统计（2024 秋）**由统计与金融系开设，3 学分专业基础课，王学钦单独开课，页面有 6 条点评、评分 2.7 [12]。这些点评都标 2024 秋，分别发在 2024 年 9 月和 2025 年 1 月、7 月。对课堂的批评很集中：有学生说老师“时间分配很糟糕而且经常吹牛”，有学生“想听也听不懂”，还有人“试图听过他讲课，但完全听不进去”，认为老师科研可能很厉害，但上课不行；另一条说一个学期没怎么学，考前一天花 17 个多小时速通，靠试卷简单拿到靠前的名次。也有不同意见，一条 2025 年 7 月的短评认为“老师罪不致此，相比于管理学院平均水平还是可以的” [12]。\n\n考核方式在几条点评里说法一致：没有要交的作业，但每节课都有小测；小测题号称来自课本，实际会有改动和个别怪题 [12]。有学生认为期末试卷本身不难，一位学生期末考了 95 分、小测全满，但仍在更新里劝“只要你不是特别强，极不推荐来选”；有学生称这门课没有调分，即使名次靠前，总评仍是 4；另一条短评说“很难想象均绩能比这个老师的评分还低” [12]。与对课堂的批评相比，助教得到明确肯定：有学生说助教很负责、知识点讲得很明了，并说“老师1分，助教10分” [12]。\n\n**非参数统计（2026 春）**是统计与金融系 3 学分专业选修课，王学钦单独开课。页面显示 4.9 分、7 人评价，实际可见 6 条点评，页面另提示有 1 位用户曾删除点评；可见点评都标 2026 春，发布时间从 3 月到 7 月 [13]。同一学期的评价分歧很大。3 月到 5 月的几条短评批评居多：一条说“给分奇差”，抱怨“第一个让助教做 ppt 还上着上着课跑了”，并觉得 100 分钟的考试里塞进了太多统计算法内容；一条抱怨“小测还要手写代码，还不让查手机”；5 月的一条只说“你无敌了”。其中提到给分差的那条在 7 月 20 日更新后仍保留原判断 [13]。\n\n4 月 13 日的一条长评则说前面的评分“有一点极端”：小测确实多，但老师第一节课就说作业可以不交，不会在周四早八小测，题目都是作业原题；代码题占比据他了解不高，理论题没有特别阴间的大计算，每周最多三道题，比不少课省时间。他也提到老师有口音，适应后影响不大；当时成绩还没出，老师说给分会比较善良 [13]。7 月 20 日的另一条评论说老师“很有个性”，讲课有看头，作业不用提交但每周从中出小测；关于考试，有学生说没有期末、只有大作业论文且“工程量有点大”，还提到一次突击点名，助教的 PPT 清晰、复习方便，能学到实用的东西，给分感觉善良 [13]。7 月 14 日有一条短评称“出分了，王老师真奶，人狠心善”，但楼下有人追问成绩是否真的公布 [13]。\n\n**统计研究实践（2025 秋，与陈刘军合授）**只有一条点评，说“这课给分也太好了”，给出难度简单、作业很少、给分超好、收获很多的评价；点评没有点名是哪位老师，不能算作对王学钦个人的评价；同一页的 2026 秋也暂无点评 [14]。王学钦单独开的 **统计研究实践（2024 秋）**页面没有 2024 秋的点评，唯一一条是 2023 秋的，不在上述时间范围 [15]。\n\n**数据思维（2024 秋）**由李勇军、王潇、郑权、王学钦四人分模块合授。这个课程页累计显示 29 人评价，2024 秋标签下有 3 条可见文字点评，讨论的是四个模块内容割裂、作业量大和给分难评；其中一条按模块打分，对“统计模块”评价更高，但点评没有写明模块对应哪位老师，课程页也没有对应表 [16]。按合授课程不把未点名的评价归给个人的原则，这里只记作整门课的情况。\n\n2024 年以来的其余课程没有可引用的个人反馈：**属性数据分析（2026 春）**是管理学院硕士课程，页面暂无评价 [17]；**科学、技术与工程导论**的 2024 秋、2025 秋、2026 秋页面也都暂无评价，而且都是多名教师合授 [18, 19]。更早的凸优化（2020 秋）、数理统计（2021 春，与张伟平）、概率论与数理统计（2021 秋、2023 春，与温灿红）等页面有学生点评，因不在 2024—2026 年范围内，这里没有展开 [11]。\n\n把这些反馈放在一起，学生在课堂上遇到的困难主要是讲解听不懂、节奏或时间分配不合适；考核和给分则随课程不同：概率论的小测频繁、期末不算难，但多名学生认为给分偏严；非参数统计以小测和大作业论文为主，给分和作业负担的评价在同一个学期里分成两极。两门课里助教都承担了不少复习和答疑工作，这一点在正面和负面评价中都被提到 [12, 13]。这些都是个位数样本的选课体验，不能代表他所有的课。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s4a55b71acc205a08",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-650.html",
+      "title": "王学钦 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s506e3509e200d206",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:36:25.213Z",
+      "content_hash": "fbed3ef563474dd5bd2e89c26daddef2aa3ee97ed679b2f75a517268ddcc88d7",
+      "coverage": "full",
+      "evidence_hash": "e440429d99b00edec436e9b631daccf8028849fda000ee9e09edb76d3e292a71"
+    },
+    {
+      "source_id": "s287ac0f0ad101d62",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "b66bc263004d767a9032c29e6983069f0e33f7f4126a78bdc3ba11cf3d5e5336",
+      "coverage": "structured",
+      "evidence_hash": "5932ac6047a439ca2c517825e2f33075cafc08be053350fe4536d8073ddb79ca"
+    },
+    {
+      "source_id": "sf06d851fe41c691f",
+      "url": "https://news.ustc.edu.cn/info/1055/73596.htm",
+      "title": "中国科大在最优子集选取的问题研究中取得重要进展-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s103066a73faafe42",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-650.html",
+      "title": "王学钦代表性期刊论文 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec1c1cb0439f6d89",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/lwcg/270604/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6a57f391de43c45f",
+      "url": "http://bs.ustc.edu.cn/chinese/profile-xm-650.html",
+      "title": "王学钦项目信息 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3d2458abba7085e1",
+      "url": "http://bs.ustc.edu.cn/chinese/profile-tc-650.html",
+      "title": "王学钦教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb653f416accccc49",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zhym/270608/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scfb0d799d1575b33",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zsxx/270613/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3460004fd934c7f3",
+      "url": "https://icourse.club/teacher/17105/",
+      "title": "王学钦 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s43cb45cd9c62d52a",
+      "url": "https://icourse.club/course/24933/",
+      "title": "概率论与数理统计（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s03a1553d46f06683",
+      "url": "https://icourse.club/course/26272/",
+      "title": "非参数统计（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9aa482f3e8027e2c",
+      "url": "https://icourse.club/course/25782/",
+      "title": "统计研究实践（王学钦, 陈刘军） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2be5c1dce2cbd815",
+      "url": "https://icourse.club/course/23793/",
+      "title": "统计研究实践（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd23856a814a381bc",
+      "url": "https://icourse.club/course/21826/",
+      "title": "数据思维（李勇军, 王潇, 郑权...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s45209eebf00df129",
+      "url": "https://icourse.club/course/26788/",
+      "title": "属性数据分析（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scf984d2c6205bff8",
+      "url": "https://icourse.club/course/25516/",
+      "title": "科学、技术与工程导论（孙广中, 李震宇, 王作勤...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb0c8385e4a7d4d71",
+      "url": "https://icourse.club/course/26557/",
+      "title": "科学、技术与工程导论（袁业飞, 汪毓明, 武晓君...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.955Z",
+  "verified_at": "2026-12-30T01:21:55.159Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "b7ef719269eda63407ac64181fd98e0ac9c9652f165933e781c547efdfc2ad28",
+  "audit": "2026-12-30以read逐条打开任务9条链接：教师名录（JSON共2510条、26页，第17页请求对应pageindex=16，含王学钦a=9426：统计与金融系、教授、硕导/博导、科技商学院、管理学院）、学校中文主页及教学研究/教学资源/授课信息/教学成果/获奖/招生/学生信息子页（多数0条）、评课社区搜索页（14门课、2页）。另读取管理学院官方师资页（profile-650，讲席教授、邮箱、方向、论文、软件）、代表性论文页、项目页、所授课程页，以及学校新闻网最优子集报道，用于补足学校主页空白。打开全部14个评课课程页及点评搜索6页（55条）；2024—2026可归属的学生文字点评集中在概率论与数理统计2024秋（6条）、非参数统计2026春（页面7人评价/7条提示，实际可见6条，另有1位用户曾删除点评）、统计研究实践2025秋合授（1条，未点名，不归个人）、数据思维2024秋（3条，未点名，不归个人）；属性数据分析2026春、统计研究实践2024秋、科学、技术与工程导论2024秋/2025秋/2026秋均无评价。2024年前课程（凸优化2020秋、数理统计2021春、概率论与数理统计2021秋/2023春、统计研究实践2023秋等）未纳入正文。学院所授课程页的“科学与社会”研讨课代码FS100193与评课社区FS10017V不一致，未引用；学校主页社会兼职“2029-2024”疑为笔误，未采用；项目起止年份两页有差异，正文只引用项目页。未使用平台AI总结、评分推测或他人摘要。",
+  "library": [
+    {
+      "id": "s089c545ece4184de",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-650.html",
+      "title": "王学钦 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s41ddf59c7e009fca",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:36:25.213Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6a27c0ef747dcc07",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se5d2cc3b30aad96b",
+      "url": "https://news.ustc.edu.cn/info/1055/73596.htm",
+      "title": "中国科大在最优子集选取的问题研究中取得重要进展-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf9e28e3845229455",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-650.html",
+      "title": "王学钦代表性期刊论文 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07c85d095940dd1b",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/lwcg/270604/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s47b67de0c6e79818",
+      "url": "http://bs.ustc.edu.cn/chinese/profile-xm-650.html",
+      "title": "王学钦项目信息 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2f5b6ed0a61ee18c",
+      "url": "http://bs.ustc.edu.cn/chinese/profile-tc-650.html",
+      "title": "王学钦教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd1221e665c5efa2e",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zhym/270608/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf11458a420e47ac5",
+      "url": "https://faculty.ustc.edu.cn/wangxueqin/zh_CN/zsxx/270613/list/index.htm",
+      "title": "中国科学技术大学 王学钦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s610f9f5b8516e307",
+      "url": "https://icourse.club/teacher/17105/",
+      "title": "王学钦 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s353240750b53597e",
+      "url": "https://icourse.club/course/24933/",
+      "title": "概率论与数理统计（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf4efc12e50865d00",
+      "url": "https://icourse.club/course/26272/",
+      "title": "非参数统计（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc4872c9a104f0292",
+      "url": "https://icourse.club/course/25782/",
+      "title": "统计研究实践（王学钦, 陈刘军） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se16e3652cabd98cf",
+      "url": "https://icourse.club/course/23793/",
+      "title": "统计研究实践（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5531d6db4286a87b",
+      "url": "https://icourse.club/course/21826/",
+      "title": "数据思维（李勇军, 王潇, 郑权...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8034c5c38506f2f4",
+      "url": "https://icourse.club/course/26788/",
+      "title": "属性数据分析（王学钦） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7913f9e02dc12066",
+      "url": "https://icourse.club/course/25516/",
+      "title": "科学、技术与工程导论（孙广中, 李震宇, 王作勤...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s79190f1f195b4aa2",
+      "url": "https://icourse.club/course/26557/",
+      "title": "科学、技术与工程导论（袁业飞, 汪毓明, 武晓君...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:21:55.159Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17105/",
+      "status": "confirmed",
+      "basis": "教师页姓名王学钦，共14门课、61条点评；课程开课单位多为统计与金融系，研究生课属性数据分析为管理学院硕士课，与学校教师名录（统计与金融系、科技商学院、管理学院，教授，硕导/博导）及学校主页、管理学院师资页（讲席教授、wangxq20@ustc.edu.cn、电话一致）吻合；未见同名第二教师。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E7%8E%8B%E5%AD%A6%E9%92%A6",
+      "status": "confirmed",
+      "basis": "课程检索共14门、2页，与教师页17105的14门完全一致；课程号STAT200205、01715601、STAT400201等与管理学院所授课程页一致，无同名无关课程混入。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "统计研究实践",
+      "code": "STAT400201",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25782/"
+    },
+    {
+      "name": "统计研究实践",
+      "code": "STAT400201",
+      "terms": [
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23793/"
+    },
+    {
+      "name": "数理统计",
+      "code": "01706302",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20008/"
+    },
+    {
+      "name": "概率论与数理统计",
+      "code": "STAT200215",
+      "terms": [
+        "2023春",
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21050/"
+    },
+    {
+      "name": "非参数统计",
+      "code": "01715601",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26272/"
+    },
+    {
+      "name": "凸优化",
+      "code": "01716601",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/18998/"
+    },
+    {
+      "name": "概率论与数理统计",
+      "code": "STAT200205",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24933/"
+    },
+    {
+      "name": "数据思维",
+      "code": "STAT200102",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/21826/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS200102",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26557/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151801",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/25516/"
+    },
+    {
+      "name": "概率论与数理统计",
+      "code": "STAT200219",
+      "terms": [
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21431/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10017V",
+      "terms": [
+        "2023春",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/21959/"
+    },
+    {
+      "name": "科技写作与表达",
+      "code": "HS150109",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22555/"
+    },
+    {
+      "name": "属性数据分析",
+      "code": "STAT6607P01",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26788/"
+    }
+  ]
+}

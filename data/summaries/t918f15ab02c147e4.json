@@ -1,0 +1,610 @@
+{
+  "author": "TwinJades",
+  "overview": "向斌是中国科学技术大学化学与材料科学学院材料科学与工程系教授、硕士生和博士生导师，并在合肥国家实验室任长聘研究员 [1, 2, 3]。他1995年至2000年在南京大学物理系读本科，2000年至2005年在北京大学物理系读博士；2005年博士毕业后，先后在加州大学圣地亚哥分校电子工程系、加州大学伯克利分校材料工程系和美国劳伦斯国家实验室国家电镜中心做博士后，2010年8月至2013年3月在加州大学伯克利分校材料工程系任助理项目科学家，2013年3月起在中国科大任教授、博导 [2, 4]。",
+  "sections": [
+    {
+      "title": "研究：从二维材料到超导约瑟夫森器件",
+      "text": "个人主页把研究方向列为三条：二维材料及其半导体器件物性、强关联电子材料的制备合成与物性、超导集成电路关键功能器件与非互易输运调控技术 [2]。前两条分别关注二维材料的晶体结构、能带与载流子输运，以及强关联电子材料的单晶生长、组分与缺陷调控，和电荷、自旋、轨道耦合下的超导、磁性、输运与量子相变 [5, 6]。第三条写得更具体：围绕方向选择与低功耗功能集成的需求，做自旋极化约瑟夫森器件和超导二极管效应，推进新型超导功能元件的工程化实现与电路验证 [7]。\n\n近几年的论文主要落在后两条上。超导器件方面，主页代表作列出的2024年《Physical Review Applied》论文在台阶状NbSe₂纳米片中用反演对称性破缺实现超导二极管效应；2023年《Nature Communications》论文报道穿过范德华铁磁体的长程约瑟夫森超流；2025年《ACS Nano》论文报道铁磁体Fe₃GeTe₂中的近邻诱导超导和范德华异质结中的约瑟夫森隧穿 [8]。另一组工作通过插层在块体材料中同时引入超导和磁性：2025年《Advanced Materials》论文报道双分子插层TaS₂中Ising超导增强与铁磁性共存，同年《Nano Letters》报道原位生长Sn插层TaSe₂晶体的三维Ising超导 [8]。磁性材料本身也有一条线：2024年《Nature Physics》报道反演对称性破缺的二维磁体中的拓扑克尔效应，2023年《Physical Review Letters》报道电场调控范德华铁磁体的室温磁相变，同年《Nano Letters》报道两种本征范德华磁体的室温以上铁磁性 [8]。\n\n这些工作延续了他更早的二维材料和电子显微学背景。材料科学与工程系网站的旧版介绍把研究兴趣列为新能源材料及其器件应用、纳微器件加工和电子显微镜原位表征，并列出2014—2017年主持的国家自然科学基金项目“原位表征锂离子电池SEI膜形成过程”[4]；2014至2016年的代表作包括单层MoS₂、WS₂等过渡金属硫族化合物的合成、催化与储能研究 [8]。个人主页的科学研究页还列出他以第一作者撰写的两本专著：《半导体器件物理导论》（中国科学技术大学出版社）和《二维过渡金属化合物》（中国原子能出版社）[8]。"
+    },
+    {
+      "title": "授课与近三年学生反馈",
+      "text": "个人主页的教学信息列出本科生课程《材料表征方法》和研究生课程《半导体器件原理》[9]。评课社区上，向斌教师页汇总了16门课、48条点评 [10]。其中《半导体器件原理》是材料科学与工程系的研究生课（MSEN6402P02，2学分），课程页教师栏只有向斌一人 [11]；《材料研究方法》是材料科学与工程系4学分的本科专业选修课（01414301），由阳丽华、向斌、章根强等合授 [12]。个人主页写的本科课名是《材料表征方法》，评课社区上的本科条目叫《材料研究方法》，现有页面没有说明两者是否同一门课。\n\n**半导体器件原理**在2024—2026年能明确归到他个人的点评有3条：2025春1条，2026春2条；2024春没有。2025春的学生说，这门课讲半导体的基本原理和各种器件应用，课堂作业很少，只留了一次可以期末再交，课件上传到BB平台，自己没怎么复习，给分“还行”[13]。2026春的两条都提到上课不点名；一条明确写“无作业”，另一条在作业项标“很少”。两人都提到考前两周才通知闭卷，其中一位说试卷其实简单，但PPT太多、自己没复习到位，提醒“选课前慎思”[14]；另一位说考试不考计算、只考问答题，认为给自己的分较低，随后在7月23日补充说，听说PPT复习到位的同学得分还不错，得分低可能是自己没背够 [15]。\n\n把这3条放在一起，近三年一致的是课堂作业少；2026春两条都提到不点名。分歧集中在2026春的期末：两人都提到闭卷通知在考前两周，复习主要靠PPT，但一人认为试卷本身不难，另一人最初认为给分低、后来补充说明准备充分可以拿分。样本只有3条，不能当成固定规则。更早的2023春有一条点评说向斌讲课热情、器件部分讲得通俗，答疑耐心，没有作业和点名，考试是简单简答题，给分不错 [16]；2023春不在近三年范围内。课程页留言中，2024年5月到2026年1月也不断有学生追问期末是开卷还是闭卷、有没有论文报告或签到、考什么和会不会划重点，回复多是同学之间的猜测，没有任课教师的确认 [11]。\n\n**材料研究方法**是多人合授的本科课。2026春页面显示3人评价，公开可读的文字点评有2条：一条说对14系的培养方案来说，这门课比化工原理容易；另一条说平时没有作业、老师不点名签到（并注明阳老师上课喜欢点人回答问题、有课堂小测），只需交一份结课报告，自己拿了90分 [12, 17, 18]。两条都没有点名向斌，只能算作整门合授课的情况，不能当作对他个人的评价；2025春和2024春没有可见的文字点评 [12]。2021春的同名课程页有4条点评，其中两条提到“向老师”：一条说“讲课是真的快（特指向老师）”，另一条说平时成绩包括章老师的两次小作业和向老师的PPT展示；那学期4条点评整体都在批评背PPT应试和给分低 [19, 20, 21]。这些是2021春的旧点评，不能直接并入近三年的判断。\n\n评课社区教师页还关联了6个《大学物理-基础实验A》《B》课程页，这些页面的合授名单中都有向斌，且各有数十位教师；公开点评谈的是选实验、实验报告、助教和给分，没有一条提到向斌 [10, 22, 23, 24, 25]。他的个人主页教学信息也没有列这门实验课，因此本文不把那些点评算作对他的评价。导师点评平台PI Review上，向斌的条目也显示0条评价 [26]。"
+    },
+    {
+      "title": "招生",
+      "text": "2027年博士招生方面，学校研究生招生网按姓名查询“向斌”返回1条：化学与材料科学学院、080500材料科学与工程，招生方式为申请考核、硕博连读，研究方向写的是“新电子材料及其器件应用的研究”和“纳微器件加工” [27]。2027年博士生招生导师一览表也把他列在化学与材料科学学院0805材料科学与工程下的080501材料物理与化学 [28]。这两处只说明他具备2027年度博士招生资格；招生页面注明报考前须先联系导师、了解招生计划和招生方式，并经导师同意，后期还可能有调整 [27]。个人主页的招生信息栏暂无内容 [29]，公开页面也没有提到硕士名额或本科生进组方式。招生名单里的方向表述与主页现在列出的超导器件、二维磁性和强关联方向不完全一致 [2, 27]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s326dca8673f3248a",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "4d5c35124f3507a5614043fac0a28dabdb6b876c10ffbba7b590801c94db1cc8",
+      "coverage": "structured",
+      "evidence_hash": "b73d55ca911fc90f301ff665ba493f1e1eb395da0d3ba3a3a04f1e1b36890231"
+    },
+    {
+      "source_id": "s9eba3306397f6afb",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.792Z",
+      "content_hash": "f53d1276d3558d5fd3e25daad96393ddafcbd3fdcc076740ace6ab347250ffbc",
+      "coverage": "full",
+      "evidence_hash": "844d7d6fe674a14464a2e4c250493961aa4ccfff42145791f3f65285f721f9b7"
+    },
+    {
+      "source_id": "s4efd048ad696e863",
+      "url": "https://mse.ustc.edu.cn/3333/list2.htm",
+      "title": "化学与材料科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:53.605Z",
+      "content_hash": "fa69b4848be531da7754574e8ac3bf90ede8cbd17a3ba410c80c3c6e2f4f1fb9",
+      "coverage": "structured",
+      "evidence_hash": "6aa0d68463ba2de2fcab595289ececb86aea4a6a86865fcc7b136c7efed1dc76"
+    },
+    {
+      "source_id": "sc9734c32e592be9e",
+      "url": "https://mse.ustc.edu.cn/2012/0912/c3333a29001/page.htm",
+      "title": "向 斌 教授（材料科学与工程系，2012-09-12）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se3f670649c82204f",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8121.htm",
+      "title": "研究方向：二维材料及其半导体器件物性的研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s09fcc5f17bf6c269",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8122.htm",
+      "title": "研究方向：强关联电子材料的制备合成与物性研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s69d2558263d60625",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8030.htm",
+      "title": "研究方向：超导集成电路关键功能器件与非互易输运调控技术",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd6c1c24d5321b80b",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990214/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s304bbe98b529261b",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990215/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc3a12104f92753bb",
+      "url": "https://icourse.club/teacher/14583/",
+      "title": "向斌 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83158424422fe3d6",
+      "url": "https://icourse.club/course/1167/",
+      "title": "半导体器件原理（向斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2fb39faff973af2c",
+      "url": "https://icourse.club/course/18032/",
+      "title": "材料研究方法（阳丽华, 向斌, 章根强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scb0a7815926af7fd",
+      "url": "https://icourse.club/course/1167/#review-93984",
+      "title": "半导体器件原理学生点评（2025春）#review-93984",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s62a77ea816ac2deb",
+      "url": "https://icourse.club/course/1167/#review-104202",
+      "title": "半导体器件原理学生点评（2026春）#review-104202",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s739b81c330a7e589",
+      "url": "https://icourse.club/course/1167/#review-103090",
+      "title": "半导体器件原理学生点评（2026春）#review-103090",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s564c89ef4afdf74b",
+      "url": "https://icourse.club/course/1167/#review-65377",
+      "title": "半导体器件原理学生点评（2023春）#review-65377",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2f3bfd7e3c1cc03c",
+      "url": "https://icourse.club/course/18032/#review-104956",
+      "title": "材料研究方法学生点评（2026春）#review-104956",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbdaf2ce1051206f1",
+      "url": "https://icourse.club/course/18032/#review-103099",
+      "title": "材料研究方法学生点评（2026春）#review-103099",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s400d75cb77f955d7",
+      "url": "https://icourse.club/course/20221/",
+      "title": "材料研究方法（阳丽华, 向斌, 龙冉...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4833ff44e995b364",
+      "url": "https://icourse.club/course/20221/#review-34205",
+      "title": "材料研究方法学生点评（2021春）#review-34205",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s57c8cd52ded09ce9",
+      "url": "https://icourse.club/course/20221/#review-34164",
+      "title": "材料研究方法学生点评（2021春）#review-34164",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2424b84bea169e59",
+      "url": "https://icourse.club/course/25700/",
+      "title": "大学物理-基础实验A（王晓方, 李传锋, 张增明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seffdb8837e625cec",
+      "url": "https://icourse.club/course/25702/",
+      "title": "大学物理-基础实验B（王晓方, 李传锋, 张增明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s230827cf72897636",
+      "url": "https://icourse.club/course/26488/",
+      "title": "大学物理-基础实验A（王晓方, 李传锋, 吴玉椿...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac98a828bdaef35b",
+      "url": "https://icourse.club/course/26490/",
+      "title": "大学物理-基础实验B（王晓方, 李传锋, 吴玉椿...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0c2dbec9ac68d617",
+      "url": "https://pi-review.com/pis/9204",
+      "title": "向斌 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:37.199Z",
+      "content_hash": "32463d78a09e87e27a286a9612bfc88f90ea95493dfd995a41c29ec0dfd93b42",
+      "coverage": "structured",
+      "evidence_hash": "0f0c4f8422e9f088b76aca17a07ce46c6becd3ac856fecf89d82c1bc2a7a5735"
+    },
+    {
+      "source_id": "sd4beb47b675f792c",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.977Z",
+      "content_hash": "f7b63900025c63bd5c945e3b64c20112dcfd8a3d0347c506992cf8da7aea2104",
+      "coverage": "structured",
+      "evidence_hash": "07f0bbec8c03af3f3922d6b7cca8f8454427d0358e65846e762533c6dc9dc63a"
+    },
+    {
+      "source_id": "s2e2061c23a6f58d3",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.915Z",
+      "content_hash": "6e96cddbb7391fe0e831cebb4197cd6e55791a22bcc2418cd1b4d99defb3c1e6",
+      "coverage": "structured",
+      "evidence_hash": "c6e3c2bba8dba4a29abe585d7d4b64206c6d6990e54ed8e44d97e2bfe06efdf5"
+    },
+    {
+      "source_id": "s74a4b8ebbc5ae38d",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990217/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.988Z",
+  "verified_at": "2026-12-30T01:48:43.205Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "92c4f1cc5ebf8b6d91c8638e11c2e35ca69d8983299de962c59ee7464ecc8c09",
+  "audit": "2026-12-30用read逐条打开任务12条链接：[1]返回全学科教师名录JSON（totalnum 2510、第8页参数pageindex=7），含向斌a=5697（材料科学与工程系/化学与材料科学学院，教授、硕导、博导）；[2][6][7][8][9][10]均读完，获奖信息与招生信息为空；[3][28]为单行大表HTML，读原始HTML定位expertid=3710在化学与材料科学学院0805材料科学与工程/080501材料物理与化学；[4]JS跳转MyHomePage.jsp?zgh=06931，再进入同一主页；[5]为查询壳，按页面自带POST /zsml/bszsml/displayQuery/2027查“向斌”得1条（206化学与材料科学学院、080500材料科学与工程、申请考核/硕博连读、新电子材料及其器件应用/纳微器件加工）；[11]为0条评价。评课社区按姓名搜索2页16门课，教师页14583标16门课48点评，逐页打开16个课程页及search-reviews 5页44条。可归个人：1167半导体器件原理4条（2026春104202、103090，2025春93984，2023春65377），2024春无；18032材料研究方法2026春页面标3人评价、公开2条（104956、103099），均未点名向斌（103099点名阳老师），2025/2024无；20221材料研究方法2021春4条，34205与34164点名向老师，属窗口外旧版；6个大物实验页（25700、25702、26488、26490、27343、27344）教师名单30余人含向斌，公开点评无一点名向斌，个人主页教学信息也未列该课，未计入个人评价；其余材料研究方法分页12398/13538/13978/3719/21232/23048/26608均0点评。未使用平台AI总结、总体评分数值或未登录不可见内容。限制：2024年无可归属原帖；18032第3条未公开显示；大物实验与材料系向斌的归属未独立确认；招生信息页为空，公开页面未提及硕士名额或本科进组方式。",
+  "library": [
+    {
+      "id": "s43e9e4628f3b406e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0f5495490d5e44d9",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.792Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s06a4b559fc8baa12",
+      "url": "https://mse.ustc.edu.cn/3333/list2.htm",
+      "title": "化学与材料科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:53.605Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s870ab1ad68306b02",
+      "url": "https://mse.ustc.edu.cn/2012/0912/c3333a29001/page.htm",
+      "title": "向 斌 教授（材料科学与工程系，2012-09-12）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s84ba48c7944f62e2",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8121.htm",
+      "title": "研究方向：二维材料及其半导体器件物性的研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd6051b8c359c3924",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8122.htm",
+      "title": "研究方向：强关联电子材料的制备合成与物性研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0aadc854a99cf4a2",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/yjfx/990213/content/8030.htm",
+      "title": "研究方向：超导集成电路关键功能器件与非互易输运调控技术",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf7e351c8e713fb2f",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990214/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd4f7d7ddc17d8ee1",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990215/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s810954042fd7bd7a",
+      "url": "https://icourse.club/teacher/14583/",
+      "title": "向斌 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07794d8dadd44c42",
+      "url": "https://icourse.club/course/1167/",
+      "title": "半导体器件原理学生点评（2023春）#review-65377",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1671b15fc8feee61",
+      "url": "https://icourse.club/course/18032/",
+      "title": "材料研究方法学生点评（2026春）#review-103099",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3580eac99f510ca2",
+      "url": "https://icourse.club/course/20221/",
+      "title": "材料研究方法学生点评（2021春）#review-34164",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s257086a17cb1e850",
+      "url": "https://icourse.club/course/25700/",
+      "title": "大学物理-基础实验A（王晓方, 李传锋, 张增明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7a05221992f0d814",
+      "url": "https://icourse.club/course/25702/",
+      "title": "大学物理-基础实验B（王晓方, 李传锋, 张增明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s73d4550dc2c419d3",
+      "url": "https://icourse.club/course/26488/",
+      "title": "大学物理-基础实验A（王晓方, 李传锋, 吴玉椿...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s659ad26b6588f25a",
+      "url": "https://icourse.club/course/26490/",
+      "title": "大学物理-基础实验B（王晓方, 李传锋, 吴玉椿...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s44eb2fa7f31ac288",
+      "url": "https://pi-review.com/pis/9204",
+      "title": "向斌 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:37.199Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.977Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.915Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb404335c476fac96",
+      "url": "https://faculty.ustc.edu.cn/xiangbin/zh_CN/zdylm/990217/list/index.htm",
+      "title": "中国科学技术大学 向斌--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:48:43.205Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/14583/",
+      "status": "confirmed",
+      "basis": "教师页列16门课、48条点评；其单独授课的《半导体器件原理》（MSEN6402P02，材料科学与工程系研究生课）与向斌个人主页教学信息中的研究生课程同名同单位；《材料研究方法》合授名单中的阳丽华、章根强与材料系课程对应，2021春点评直接称“向老师”并提到“章老师”；个人主页及教师名录显示材料科学与工程系、化学与材料科学学院、教授、博导。平台另将6个《大学物理-基础实验A/B》页面归入该教师页，但这些页面为数十人合授且无一点名向斌，未用于个人评价。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E5%90%91%E6%96%8C",
+      "status": "confirmed",
+      "basis": "按姓名搜索共2页16门课，与教师页14583完全一致；含向斌单独授课的半导体器件原理和合授的材料研究方法，未见同名第二教师；search-reviews共44条也全部落在这16门课内，无其他课程点名向斌。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "半导体器件原理",
+      "code": "MSEN6402P02",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春",
+        "2019秋",
+        "2018秋",
+        "2017春",
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/1167/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2021春",
+        "2020春",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/18032/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20221/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21232/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/23048/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26608/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "014143",
+      "terms": [
+        "2017春",
+        "2016春"
+      ],
+      "url": "https://icourse.club/course/12398/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "014143",
+      "terms": [
+        "2017春"
+      ],
+      "url": "https://icourse.club/course/13538/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2017春"
+      ],
+      "url": "https://icourse.club/course/13978/"
+    },
+    {
+      "name": "材料研究方法",
+      "code": "01414301",
+      "terms": [
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/3719/"
+    }
+  ]
+}

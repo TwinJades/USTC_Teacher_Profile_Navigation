@@ -1,0 +1,541 @@
+{
+  "author": "TwinJades",
+  "overview": "余虎是中国科学技术大学科技商学院、管理学院管理科学系的特任副研究员，博士 [1, 2]。管理学院官网的教师页写明他本科毕业于武汉理工大学，博士毕业于中国科学技术大学，主要研究方向是智能仓储运作管理和优化算法设计 [3]。学院英文页记载他 2019 年加入中国科大，学科方向标为运营管理 [4]。",
+  "sections": [
+    {
+      "title": "研究：仓储与分拣系统的优化",
+      "text": "他的研究围绕仓库和分拣中心里的调度决策：货物放在什么位置、订单怎么合并、多台机器人或存取车怎样分工才能少等待、不互相阻挡。管理学院项目页列出他主持的三项纵向项目：2025—2028 年的国家自然科学基金面上项目“大规模机器人分拣系统的拥堵机理及其运作与布局优化研究”，2021—2023 年的国家自然科学基金青年项目“模块化智能仓储系统货物拣选算法与货位分配策略优化研究”，以及 2021—2022 年的校青年创新基金项目“基于订单视角的仓储系统存储策略优化研究” [5]。学校教师个人主页给出了青年项目的批准号 72001200、24 万元资助和 2020 年 10 月 12 日立项等字段，校级项目资助 5 万元 [6, 7]。这两个项目在主页上的状态仍写“进行”，而计划完成时间分别是 2023 年底和 2022 年底，页面状态可能未及时更新 [6, 7]。\n\n管理学院官网列出三篇代表性论文 [8]。2022 年发表在 IISE Transactions 的一篇（余虎为第一作者，合作者有余玉刚和 René de Koster）研究拼图式存储系统：允许多个空货位和整排货物同时移动时，作者证明系统内部位置留 4 个空货位、左边界或下边界位置留 5 个，就足够让任一货物沿最短且无阻挡的路径出库，且这个数量不随系统规模变化；论文摘要报告，与只留一个空货位、顺序移动的方式相比，4 或 5 个空货位并行移动可减少约 70%（至少 50%）的取货时间 [9]。\n\n2024 年 Naval Research Logistics 的论文研究自动车辆存取系统（AVS/RS）。仓库同一层里多台可在巷道间穿行的小车容易互相挡路，作者要同时决定入库货物的存放位置、存取请求的执行顺序和交给哪台车，并提出避免车辆相互阻挡的调度方法；摘要称，与实践中常用方法相比，这套方法最多可将完工时间缩短 15% [10]。\n\n2026 年 European Journal of Operational Research 的论文讨论紧凑型 3D 分拣模块中的订单合并：模块内一圈可升降托盘循环运动，把已拣出的商品送到周围可移动货架车上对应的货架，一车订单集齐后整架运去打包、换入空架。作者要决定订单分到哪个货架、同一品项的商品配给哪笔订单，以及考虑托盘被占用造成延迟时如何装载；摘要报告，与基础决策规则相比，精细优化有望带来 50% 及以上的吞吐率提升 [11]。学院论文列表里还有 2025 年发表于 Production and Operations Management 的《Analytics for IoT-Enabled Human–Robot Hybrid Sortation: An Online Optimization Approach》，主题是物联网环境下人机混合分拣的在线优化 [8]。\n\n这些课题也延伸到实际场景。2023 年 7 月，学校新闻网关于智慧物流与平台供应链学术交流会的报道提到，他在青年论坛报告了机器人移动履行系统（RMFS）中基于原始订单数据的存储分配策略研究 [12]。2024 年 7 月，现代物流与供应链安徽省重点实验室的仓储物流研究团队到访安徽合力股份，报道称他在座谈中介绍了实验室近年来在物流仓储领域的研究成果 [13]。"
+    },
+    {
+      "title": "所授课程与评课社区反馈",
+      "text": "管理学院官网的“所授课程”页列出四门课：本科《数字化战略与创新》（MNSC400501）、学术硕士《数据科学基础》（MSAE6108P）、专业硕士《供应链管理》（MBAD6428P）和《物流技术与装备》（MEMA6427P）[14]。学校教师个人主页的“授课信息”栏目前为空 [15]。\n\n在 USTC 评课社区，教师“余虎”的条目下列出四门课 [16]。其中三门与学院所授课程页对得上：《数据科学基础》（**2026春**，课号 MSAE6108P01，管理学院开课，硕士理论课，2 学分）、《物流技术与装备》（**2026春**、**2026秋**，课号 MEMA6427P01，项目管理教育中心开课，硕士理论课，2 学分）和《数字化战略与创新》（**2026秋**，课号 MNSC400501，与黄茜合授，管理科学系开课，本科 2 学分）[17, 18, 19]。这三门课的页面都显示“暂无评价”，没有可引用的学生原帖 [17, 18, 19]。学院列出的《供应链管理》在评课社区教师条目里没有对应的课程页 [14, 16]。\n\n第四门是 **2025秋** 的《随机过程B》（课号 01714402，统计与金融系开课，本科专业基础课，2 学分），评课社区把它标为史烨、余虎合授，页面有 6 条学生点评 [20]。不过，管理学院余虎的所授课程页没有列这门课，史烨的所授课程页则列有 01714402 [14, 21]；6 条点评中有一条明确写“上课都是史烨老师在讲”，其他帖子提到老师时只写“老师”或“老师和助教”，没有区分两位教师 [22]。因此，下面这些内容是这个合授班 2025 秋的整体反馈，不能当作余虎个人的教学风格；截至 2026 年 12 月 30 日，也没有找到单独点名余虎的学生点评 [20]。\n\n6 条点评全部属于 **2025秋**，发布于 2025 年 9 月至 2026 年 1 月之间：1 条发布于 2025 年 9 月 8 日、2026 年 1 月 16 日修改，1 条发布于 2026 年 1 月 16 日，另外 4 条发布于 2026 年 1 月 23 日 [20]。\n\n其中一条以助教身份写的点评说，老师第一次开这门课，准备了详细的讲义和作业答案，两周布置一次作业、每次约 4 题，考试内容与作业高度相似；批卷后老师请两位助教帮忙查分，思路相近的题目能拿大半分，助教查卷时尽量少扣分、帮挂科边缘的同学；另一位助教提到 40% 的优秀率时，老师说原本不打算硬给满，最后心软给满了 [23]。\n\n另一位学生写，教材共 8 章，课上讲了前四章，即引论、泊松过程、马尔可夫和平稳过程，没讲布朗运动及后面的章节；作业两周一次、量不多；期末半开卷，可带一张纸；前置知识只需概率论，数理统计用不上 [22]。\n\n对考试和给分的感受有明显分歧。也有学生称赞老师和助教人好，称这是自己在科大体验最好的数理课，出分后追评“给分也拉满了” [24]。一名学生把课程难度标为“困难”，说期末考得很难、感觉比往年难，最后靠老师给分拿到 82 分，也提到优秀率给满 [25]。另一条 2025 年 9 月发布、2026 年 1 月修改的短帖只有“全都不会，早知道去复习编译了”，难度标“中等”、给分“一般” [26]。还有一条只写“老师和助教人都很好，大家都来选” [27]。整体上，6 条点评的难度标签从“简单”到“困难”都有，作业量多数标“很少”，好评集中在老师与助教的态度、讲义和作业答案、给分宽松，压力主要来自期末试题的感受 [20]。\n\n样本只有这一个学期的 6 条，合授分工又几乎没有被区分，因此这些信息不足以判断余虎独立讲授课程的节奏、作业量和考核方式 [20]。"
+    },
+    {
+      "title": "招生信息",
+      "text": "学校教师个人主页的“招生信息”栏目前为空，教师名录中也没有标注硕士生导师或博士生导师资格 [1, 28]。已查到的公开页面没有提到他是否招收研究生、当年名额或进组要求，不能据此判断 [28]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s7316190d563e8d3f",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "abf68feb6e71a451a27ac503c32e88d236b86855e1411c6af55a5c39b6d52391",
+      "coverage": "structured",
+      "evidence_hash": "14712144f1876d65b9e2dbc6d18ed2c70360b50ac440e6b2a337fd8fa0654d26"
+    },
+    {
+      "source_id": "se90956cd9172b220",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:39:06.582Z",
+      "content_hash": "5984d34b6d845a98fec837b7addcb421d9a53322fbe34b3886dc87c0320fa550",
+      "coverage": "full",
+      "evidence_hash": "e139836b6907d3aaa105691a6a738c567691c769a13e76f722c29d3b6fdc59cb"
+    },
+    {
+      "source_id": "sa2d39a766a3f4492",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-380.html",
+      "title": "余虎 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6c0a453e51d74e41",
+      "url": "https://bs.ustc.edu.cn/english/profile-380.html",
+      "title": "YU Hu | The School of Management",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se65226011cfe4462",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-xm-380.html",
+      "title": "余虎项目信息 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s17679aab4d17161e",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/kyxm/97711/content/14521.htm",
+      "title": "中国科学技术大学 余虎--中文主页--模块化智能仓储系统货物拣选算法与货位分配策略优化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdf630b52b5a9bd3d",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/kyxm/97711/content/3981.htm",
+      "title": "中国科学技术大学 余虎--中文主页--基于订单视角的仓储系统存储策略优化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s65cc37b4f022f982",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-380.html",
+      "title": "余虎代表性期刊论文 | 中国科学技术大学管理学院",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s65b2285a347df660",
+      "url": "https://ideas.repec.org/a/taf/uiiexx/v55y2022i2p156-171.html",
+      "title": "Dense and fast: Achieving shortest unimpeded retrieval with a minimum number of empty cells in puzzle-based storage systems (IISE Transactions, RePEc)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se400da6140069352",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/189185321/Naval_Research_Logistics_-_2023_-_Chen_-_Blockage_free_storage_assignment_and_storage_retrieval_scheduling_in_autonomous.pdf",
+      "title": "Blockage-Free Storage Assignment and Storage/Retrieval Scheduling in Autonomous Vehicle Storage and Retrieval Systems (Naval Research Logistics 2024)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s27790a5357a1d506",
+      "url": "https://ideas.repec.org/a/eee/ejores/v332y2026i2p626-639.html",
+      "title": "Order consolidation in warehouses with compact 3D sorter modules (European Journal of Operational Research, RePEc)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd81e459e7a219f5f",
+      "url": "http://news.ustc.edu.cn/info/1055/84350.htm",
+      "title": "中国科大成功举办2023年智慧物流与平台供应链学术交流会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd18e210d53729a0a",
+      "url": "http://akl-clas.ustc.edu.cn/2024/0711/c26567a647379/page.htm",
+      "title": "现代物流与供应链安徽省重点实验室（智库）与安徽合力股份共谋合作新篇章",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sab64279e47b9d725",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-380.html",
+      "title": "余虎教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa228b4d43f8b880d",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/skxx/97714/list/index.htm",
+      "title": "中国科学技术大学 余虎--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc41a8a4c84cb384b",
+      "url": "https://icourse.club/teacher/18923/",
+      "title": "余虎 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s56374774a7ea3439",
+      "url": "https://icourse.club/course/26751/",
+      "title": "数据科学基础（余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s86c49c21f1c6f7d3",
+      "url": "https://icourse.club/course/26453/",
+      "title": "物流技术与装备（余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6514eacfc9d6c978",
+      "url": "https://icourse.club/course/27145/",
+      "title": "数字化战略与创新（黄茜, 余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4ff6a2869d54e22f",
+      "url": "https://icourse.club/course/25880/",
+      "title": "随机过程B（史烨, 余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9cfb602c401ff187",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-379.html",
+      "title": "史烨教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s400d00d8528acb8f",
+      "url": "https://icourse.club/course/25880/#review-100006",
+      "title": "随机过程B学生点评 #review-100006（2026-01-23）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scef5594bc48c766a",
+      "url": "https://icourse.club/course/25880/#review-99900",
+      "title": "随机过程B学生点评 #review-99900（2026-01-23，助教视角）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdf8f289af819b9d4",
+      "url": "https://icourse.club/course/25880/#review-98768",
+      "title": "随机过程B学生点评 #review-98768（2026-01-16）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d2c07c5ff7b86cb",
+      "url": "https://icourse.club/course/25880/#review-99819",
+      "title": "随机过程B学生点评 #review-99819（2026-01-23）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4f23e8310df963cd",
+      "url": "https://icourse.club/course/25880/#review-96844",
+      "title": "随机过程B学生点评 #review-96844（2025-09-08发布，2026-01-16修改）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sce90771f712fb8da",
+      "url": "https://icourse.club/course/25880/#review-99891",
+      "title": "随机过程B学生点评 #review-99891（2026-01-23）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1ba35b67e294a9b4",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/zsxx/97717/list/index.htm",
+      "title": "中国科学技术大学 余虎--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.997Z",
+  "verified_at": "2026-12-30T01:34:40.364Z",
+  "workflow_version": "ai-summary-v1-64d18253b8375e99",
+  "source_version": "81e4aa60ff1b026815a0df0c2b505b44597491499802b897b175c13424ea895c",
+  "audit": "2026-12-30以read逐条打开任务3条链接：教师名录查询（pageindex=20，服务端返回第20页JSON，2510条中该页仅余虎一条：管理科学系、特任副研究员、科技商学院、管理学院，导师字段为空）、学校个人主页及全部栏目页（科研项目2条，论文/专利/著作/授课/招生/学生等均0条；科研聚合页混入3条化学类项目且详情链接报错，未采用）、评课社区课程搜索与点评搜索（4门课、6条点评，全部在25880）。逐一打开4个课程页、教师页18923、史烨页17858；补充打开管理学院官网余虎简介/论文/项目/所授课程/英文页及史烨所授课程页、3篇论文的RePEc/EUR页面、2条新闻页。身份：名录、学校主页、管院页一致；评课教师页4门课中3门课号与管院所授课程页对应；随机过程B（01714402）余虎管院页未列、史烨页列有，原帖称上课为史烨主讲，故6条点评仅按合授班整体反馈处理并保留限定。样本：截至今日2024—2026年公开可读点评共6条，均为2025秋随机过程B（2025-09至2026-01），其余3门课0条；未使用平台评分、AI总结、登录受限或撤回内容。限制：管院页面未列招生名额与进组方式；管院新闻中职称有“副教授”“副研究员”不同写法，正文按官网现职称；个人主页未更新时间。",
+  "library": [
+    {
+      "id": "s3c1637bb02f4a7c4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s452574a647d9ad5b",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:39:06.582Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se9315ff821df20c3",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-380.html",
+      "title": "余虎 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd33c0420710dcda",
+      "url": "https://bs.ustc.edu.cn/english/profile-380.html",
+      "title": "YU Hu | The School of Management",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1113d0f08d5f5fd7",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-xm-380.html",
+      "title": "余虎项目信息 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8989972f8db140a0",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/kyxm/97711/content/14521.htm",
+      "title": "中国科学技术大学 余虎--中文主页--模块化智能仓储系统货物拣选算法与货位分配策略优化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sad4b2504437b82cb",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/kyxm/97711/content/3981.htm",
+      "title": "中国科学技术大学 余虎--中文主页--基于订单视角的仓储系统存储策略优化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s10b3b65aa3b0a80c",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-380.html",
+      "title": "余虎代表性期刊论文 | 中国科学技术大学管理学院",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd4be7a93ce986dcf",
+      "url": "https://ideas.repec.org/a/taf/uiiexx/v55y2022i2p156-171.html",
+      "title": "Dense and fast: Achieving shortest unimpeded retrieval with a minimum number of empty cells in puzzle-based storage systems (IISE Transactions, RePEc)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s85bef213eacbc781",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/189185321/Naval_Research_Logistics_-_2023_-_Chen_-_Blockage_free_storage_assignment_and_storage_retrieval_scheduling_in_autonomous.pdf",
+      "title": "Blockage-Free Storage Assignment and Storage/Retrieval Scheduling in Autonomous Vehicle Storage and Retrieval Systems (Naval Research Logistics 2024)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd93c173277717e19",
+      "url": "https://ideas.repec.org/a/eee/ejores/v332y2026i2p626-639.html",
+      "title": "Order consolidation in warehouses with compact 3D sorter modules (European Journal of Operational Research, RePEc)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s183b3e0cbeab77d9",
+      "url": "http://news.ustc.edu.cn/info/1055/84350.htm",
+      "title": "中国科大成功举办2023年智慧物流与平台供应链学术交流会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s263c1090c6f13924",
+      "url": "http://akl-clas.ustc.edu.cn/2024/0711/c26567a647379/page.htm",
+      "title": "现代物流与供应链安徽省重点实验室（智库）与安徽合力股份共谋合作新篇章",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6776ea640dd963f5",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-380.html",
+      "title": "余虎教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3decd7fc30a6ff52",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/skxx/97714/list/index.htm",
+      "title": "中国科学技术大学 余虎--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se8cfcf7f2ed4a1d4",
+      "url": "https://icourse.club/teacher/18923/",
+      "title": "余虎 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s39abe6039c1f21aa",
+      "url": "https://icourse.club/course/26751/",
+      "title": "数据科学基础（余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s951064a8f118ed20",
+      "url": "https://icourse.club/course/26453/",
+      "title": "物流技术与装备（余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd3c877fbb262be6c",
+      "url": "https://icourse.club/course/27145/",
+      "title": "数字化战略与创新（黄茜, 余虎） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s45c9efe285f9104f",
+      "url": "https://icourse.club/course/25880/",
+      "title": "随机过程B学生点评 #review-99891（2026-01-23）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s16183de03a5112f4",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-379.html",
+      "title": "史烨教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbfc951f9fc7c8a3b",
+      "url": "https://faculty.ustc.edu.cn/yuhu/zh_CN/zsxx/97717/list/index.htm",
+      "title": "中国科学技术大学 余虎--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:34:40.364Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18923/",
+      "status": "confirmed",
+      "basis": "该教师页名下4门课中，《数据科学基础》(MSAE6108P01)、《数字化战略与创新》(MNSC400501，与黄茜合授)、《物流技术与装备》(MEMA6427P01)的课程名、课号、开课单位与余虎管理学院所授课程页逐项对应；学校教师名录、学校个人主页、管理学院中英文页均显示余虎为管理科学系特任副研究员，学科方向运营管理，未检索到第二位同名教师。教师页附带的《随机过程B》(01714402)未见于余虎管院所授课程页，该课号列在合授人史烨的管院页面，原帖并称上课由史烨主讲，故其6条点评仅按合授班整体处理，不归为余虎个人教学表现。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "随机过程B",
+      "code": "01714402",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25880/"
+    },
+    {
+      "name": "数据科学基础",
+      "code": "MSAE6108P01",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26751/"
+    },
+    {
+      "name": "物流技术与装备",
+      "code": "MEMA6427P01",
+      "terms": [
+        "2026春",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26453/"
+    },
+    {
+      "name": "数字化战略与创新",
+      "code": "MNSC400501",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27145/"
+    }
+  ]
+}

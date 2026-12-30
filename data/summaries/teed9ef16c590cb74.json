@@ -1,0 +1,668 @@
+{
+  "author": "TwinJades",
+  "overview": "郑浩然是中国科学技术大学计算机科学与技术学院副教授，男，1967年生，博士 [1]。学院个人页给出的联系方式是电话 (0551)63600432、邮箱 hrzheng@ustc.edu.cn [1]。他1989年在西安交通大学自动控制专业获学士学位，1992年在该校获模式识别与智能控制专业硕士学位，2000年在中国科学技术大学获信号与信息处理专业博士学位；2000年7月至2002年7月在计算机科学技术系人工智能中心做博士后，出站后留校 [1]。学校教师名录把他的职称列为副教授，硕导、博导字段为空 [2]；学院师资列表则把他的方向概括为人工智能与大数据分析、智慧医疗系统建构应用、计算智能及应用研究 [3]。",
+  "sections": [
+    {
+      "title": "研究：从基因表达数据到生物医学预测",
+      "text": "学院个人页列出的主要研究方向是海量数据挖掘技术、小样本学习技术、计算机建模与仿真、智能计算及应用、生物信息学 [1]。页面列出的十篇代表性论著从2011年排到2020年，多与生物信息学有关，十篇均标注他担任通讯作者，其中两篇同时标注共同第一作者 [1]。\n\n这些工作处理的对象包括基因表达、蛋白质互作、信号通路、代谢和生物医学文本。2011年的两篇工具论文分别介绍评估 microRNA 活性的 mirAct 和代谢途径搜索设计工具 MRSD，同年还有一篇讨论 microRNA 表达水平与其调控活性关系的论文；2012—2013年的工作把时间序列基因表达与蛋白质互作网络整合起来，用于预测药物治疗效果和临床分类；2017年用信息散度识别受扰信号通路、用差异基因表达预测多细胞生物的代谢变化；2018—2020年的题目包括减少蛋白酶数据偏差、用图嵌入和图卷积网络预测基因—疾病关联、用混合深度神经网络抽取生物医学事件 [1]。从这些题目看，他关心的是怎样从高通量生物数据中提取可用于疾病、药物和代谢研究的模式，也会把方法做成在线工具 [1]。\n\n科研项目栏共7项，4项状态为“进行”，包括2020年立项、计划2024年底完成的“蛋白质组和代谢组定量分析软件体系”（战略性先导科技专项B课题，资助100万元），另有“多细胞生物代谢系统变化预测方法研究”等；其余3项标为“完成” [4, 5]。学院页上的获奖记录有2004年王宽诚育才奖二等奖、2008年安徽省优秀硕士学位论文奖（导师）、2010年惠普信息科学青年教师奖 [1]。学院页还列出2011—2013届硕士毕业研究生的首次签约单位，去向包括百度、讯飞和兰亭集势 [1]；这是页面上唯一可见的毕业去向，时间已经比较早。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页的“教学研究”汇总页下，教学资源、授课信息、教学成果均为暂无内容 [6, 7, 8, 9]；招生信息页为0条 [10]。授课信息没有列出任何课程，因此公开材料里的课程信息主要来自评课社区。\n\n评课社区按“郑浩然”搜到8门课，全部挂在教师页 teacher/1197 下 [11, 12]。该页的教师主页链接指向学院个人页，列出的研究方向也与学院页一致，可以确认这些课程属于同一位郑浩然 [1, 12]。8门课里只有《系统与控制导论》和《生物信息学》有学生原帖；其余6门——信号与系统（2003春）、信息论（2002秋至2006春）、信息论基础（2007春至2012春）、数字信号处理基础（2004春）、现代计算机控制理论与技术（2015春至2020春）、系统建模与仿真（2017春至2020春）——都显示暂无评价 [13–18]。PI Review 上同名条目也指向这个学院页，目前0条评价 [19]。\n\n截至2026年12月30日，两门有评价的课页面合计显示15条点评（7条加8条），其中《生物信息学》页面提示有1位用户曾删除过点评，现在能读到的共14条（各7条）[12, 20, 21]。两门课的学期列表都列到2026秋，但还没有2026秋的点评 [20, 21]。\n\n### 《系统与控制导论》\n\n课程号00819401，2学分，开课单位生命科学学院，是本科专业选修理论课，列在生物科学、贝时璋生命科技英才班、生物科学（强基计划）和少年班学院生物科学的培养方案里 [20]。页面从2009春列到2026秋；7条可读点评分布在2022秋1条、2023秋1条、2024秋3条和2025秋2条 [20]。\n\n课堂以手写板书为主，2025秋学生说没有PPT，需要跟着抄或拍照整理笔记；同一学期选课人数只有十几人，没有课程群 [22]。课程把信号与系统和自动控制原理两门课的核心内容放在一起讲，重心在自动控制原理部分 [23]。2022秋的学生说老师专门为生院学生重新准备教案，课表写周三3—5节，实际通常上3—4节，再留10分钟做不计分的科普小介绍 [24]；2023秋的学生说2课时的课会延长约20分钟讲课外内容，想提前走老师也放人 [25]。\n\n作业很少。2022秋前几次课留一道思考题，有考点时布置一两道由例题改编的习题 [24]；2025秋学生说作业只是把课上例题改几个数字，5到30分钟能写完 [22]。期末计算题多来自作业或例题，概念简答题来自课堂讲过的内容 [22, 25]。2025秋一位学生觉得期末题比作业和例题还简单，但前面40分没怎么拿到，卷面不到80分（他按五五开估算总评）[23]；另一位2025秋学生说考试全部出自板书和作业，最后拿到优秀 [22]。2023秋学生提醒，简答题几乎是课堂原话，不跟课、只照书复习会丢分 [25]。\n\n2024秋的3条点评对讲课与给分的评价分歧明显。一位学生认为课程主干清楚、比很多数理课好懂，不懂的地方按目录读参考书也能理解，期末十分简单，但“有错就拿不到四分好绩”，给分朴实无华 [26]。另一位学生把课程评为“困难”“杀手”，认为2学分塞进信号与系统后只剩死记结论，老师不讲为什么、不讲推导，自己经常听不懂，平时作业都写了、考试也大部分写出来，最后拿到3.0 [27]。同一学期另有学生写长评反驳这类批评，说老师反复强调动机和推导：从线性算子引出正交分解、以特征向量解释复指数信号作基、Fourier 和 Laplace 变换把微积分化为乘除、控制系统几种数学刻画方式的来由；他提到老师略去了收敛域与零极点关系、Mason 公式、BIBO 稳定等价性证明、Routh-Hurwitz 判据等推导，但认为这些是繁琐的数学细节。这条长评还提到讲课内容里有 typo，建议课后自己补证，并把课程评为“简单”“超好” [28]。\n\n更早的2022秋和2023秋点评都提到课堂用板书、给分“超好”，其中2023秋一条说板书条理清楚，考试大题来自作业题型和原题 [24, 25]。7条点评里有5条把收获评为“很多”，1条为“一般”，1条为“没有” [20]。从这些帖子看，愿意跟板书、把例题和课堂概念吃透的学生多半觉得轻松且有收获；期待完整推导或主要靠教材自学的人则可能跟不上。\n\n### 《生物信息学》\n\n课程号COMP6213P01，3学分，计算机科学与技术系开设的硕士研究生理论课 [21]。页面从2011秋列到2026秋；显示8人评价、8条点评，其中1条已被用户删除，当前可读7条：2021秋1条、2022秋1条、2023秋2条、2024秋3条；2025秋和2026秋没有可读点评 [21]。2024年和2025年发布的可见点评共5条，对应2023秋和2024秋 [29–33]。\n\n课程定位是概览式讲座，每节一个主题，不安排考试 [34, 35]。2021秋学生说老师讲得幽默风趣，课程负担不重，定位是增长见识，所以不考试 [34]；2022秋一位有过生物竞赛背景的研究生说内容覆盖较全，但知识不前沿、与计算机结合不紧，老师对这门学科有自己的见解，除PPT外会补充不少内容 [35]。2024秋的3条短评都很简短，其中一条说“中规中矩”，一条说“老师讲课一般”，另一条只说事情不算多（但也有）、给分一般 [31, 32, 33]。\n\n考核靠报告和汇报。2021秋学生说，第一次报告是序列分析调研，期末报告不限方向、分两次交，最后做一次 pre 和问答；认真完成80分以上有保证，pre 会看 PPT 是否简洁、讲述是否有逻辑，不要照大段文字念。选课人少没有课程群，作业都在课堂上布置，最后三周有2次签到 [34]。2022秋学生说，书面作业是翻译两篇英文论文，期末自选题写调研并向全班报告 [35]。2023秋一位学生描述得更细：前期一次小报告，老师给两个方向，组内分工调研；后期给十几个题目，小组选一个大方向，每人再选一个小方向，做约6分钟的个人报告，组长整合做10分钟报告，最后交一份至少5篇英文文献、其中两篇译成中文的调研报告，按组内贡献给分 [30]。2024秋一条学生说任务是“一次个人一次小组” [32]。\n\n工作量感受差别较大。2021秋学生说负担不重 [34]；2023秋一位把作业选为“很多”，说两次组队作业都要做PPT、写论文，虽然老师没有为难大家，还是得花时间 [29]；另一位同班学生说看着多，但用工具辅助完成不难，自己拿了87分，并提到后期报告改为线上参会、老师没出现在教室、大部分同学照着 PPT 念 [30]；2024秋两位说事情比较少或不算多，一位说任务不少 [31–33]。给分方面，2021秋学生说80分以上有保证 [34]，2023秋一位把给分评为“超好”、说80+ [29]，另一位自报87分 [30]；2024秋3条则都写“给分一般”，并把收获标为“没有” [31–33]。\n\n出勤和课堂安排上，2022秋学生批评老师随意改上课时间、要求所有人提前5分钟到否则算迟到、课堂人数太少时用纸点名；疫情放开提前回家后，全班仍要听完所有报告，直到小年夜 [35]。2023秋一位学生说没遇到点名、后期基本没去，看到同学说有点名后又怀疑自己错过 [30]；同班另一位说点过1次名，上课提问会加分 [29]。2021秋学生说只有最后三周汇报时签了2次到 [34]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "截至2026年12月30日，公开页面没有给出他目前是否招生、名额、申请方式或本科生进组渠道：个人主页招生信息为0条 [10]，学校教师名录的硕导、博导字段为空 [2]，学院页也没有写招生方向或名额 [1]。学院页列出的硕士毕业去向止于2013届 [1]。页面上留下的联系方法是邮箱 hrzheng@ustc.edu.cn 和电话 (0551)63600432 [1]；是否还有名额、是否接收本科生，需要向学院或本人确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s2250f1f1840fa575",
+      "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460152/page.htm",
+      "title": "郑浩然（计算机科学与技术学院教师页）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s34aaa884ae74c8cb",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "ee1f1597e4161601fabe3e0eed7c89a39be88959c547220cb205fc0a8d70246b",
+      "coverage": "structured",
+      "evidence_hash": "64bf85bebe235215bb0ca3e732d548ed54c07d961ddb314f4b751b5ebec115e7"
+    },
+    {
+      "source_id": "scb53fb4dea9bf1d4",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "bad853b748fe3cda40cfd76ec3e401ad580704aab8f412f7d0358a27ad6170b4",
+      "coverage": "structured",
+      "evidence_hash": "2a6dfb4df3bec4eee1a34a81324ebba81cbc1bafd819477881c4d7d6bea51d3e"
+    },
+    {
+      "source_id": "sb60be41b6e12bc13",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/kyxm/225871/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--科研项目",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s79f863f6ac0cef1d",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/kyxm/225871/content/14284.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--蛋白质组和代谢组定量分析软件体系",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sefa9fa4f4e1cdbc8",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zhym/225872/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s43910b26b91aec55",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxzy/225873/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学资源",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s00d8628bd12e5224",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/skxx/225874/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s93deb5d348dc436f",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxcg/225875/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学成果",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb41e8f5c86d3650e",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zsxx/225877/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2e13aa9b02d95ba",
+      "url": "https://icourse.club/search/?q=%E9%83%91%E6%B5%A9%E7%84%B6",
+      "title": "搜索课程「郑浩然」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ffc05b08f25551c",
+      "url": "https://icourse.club/teacher/1197/",
+      "title": "郑浩然 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9843340522fbb3a4",
+      "url": "https://icourse.club/course/497/",
+      "title": "信号与系统（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9faa551577fa7946",
+      "url": "https://icourse.club/course/587/",
+      "title": "信息论（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s36647ef67c2ab69b",
+      "url": "https://icourse.club/course/600/",
+      "title": "信息论基础（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa6196d3910c39046",
+      "url": "https://icourse.club/course/2733/",
+      "title": "数字信号处理基础（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seb9ea0c0d6ee374b",
+      "url": "https://icourse.club/course/4486/",
+      "title": "现代计算机控制理论与技术（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8875d6225db58de2",
+      "url": "https://icourse.club/course/13534/",
+      "title": "系统建模与仿真（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3ee129a0cb58d12",
+      "url": "https://pi-review.com/pis/12480",
+      "title": "郑浩然 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:43.935Z",
+      "content_hash": "636b711c2f920b3b561c3fc3e3038e07b2f8db07f8d8310ae411b828856beca9",
+      "coverage": "structured",
+      "evidence_hash": "cd2690b8f35ca3e55db7ccb6cf7243a9b62c3d4feee7fbd5d04acab4c6ab7d5b"
+    },
+    {
+      "source_id": "scade8075975b9d04",
+      "url": "https://icourse.club/course/5399/",
+      "title": "系统与控制导论（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7ed0a043130f2814",
+      "url": "https://icourse.club/course/4618/",
+      "title": "生物信息学（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s08f1216286002812",
+      "url": "https://icourse.club/course/5399/#review-101487",
+      "title": "系统与控制导论学生点评（2025秋）#review-101487",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s22257cf7e75a5abc",
+      "url": "https://icourse.club/course/5399/#review-99108",
+      "title": "系统与控制导论学生点评（2025秋）#review-99108",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sef284d6b431f5f13",
+      "url": "https://icourse.club/course/5399/#review-53406",
+      "title": "系统与控制导论学生点评（2022秋）#review-53406",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se905d9aeeeaa9ec3",
+      "url": "https://icourse.club/course/5399/#review-75600",
+      "title": "系统与控制导论学生点评（2023秋）#review-75600",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s84a0f2d75af2b9ea",
+      "url": "https://icourse.club/course/5399/#review-91021",
+      "title": "系统与控制导论学生点评（2024秋）#review-91021",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11d6c59ebc742f0d",
+      "url": "https://icourse.club/course/5399/#review-91087",
+      "title": "系统与控制导论学生点评（2024秋）#review-91087",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s12ebd7bdb38ac3f3",
+      "url": "https://icourse.club/course/5399/#review-88811",
+      "title": "系统与控制导论学生点评（2024秋）#review-88811",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0588a136c7c3084c",
+      "url": "https://icourse.club/course/4618/#review-83167",
+      "title": "生物信息学学生点评（2023秋）#review-83167",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sba5ef2043c1ff34c",
+      "url": "https://icourse.club/course/4618/#review-83168",
+      "title": "生物信息学学生点评（2023秋）#review-83168",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa2ab00be3040c54e",
+      "url": "https://icourse.club/course/4618/#review-91929",
+      "title": "生物信息学学生点评（2024秋）#review-91929",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb428b6512d28c5b9",
+      "url": "https://icourse.club/course/4618/#review-91926",
+      "title": "生物信息学学生点评（2024秋）#review-91926",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdba9d6eb215a0d85",
+      "url": "https://icourse.club/course/4618/#review-91994",
+      "title": "生物信息学学生点评（2024秋）#review-91994",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0388bc5bc92cde2b",
+      "url": "https://icourse.club/course/4618/#review-39692",
+      "title": "生物信息学学生点评（2021秋）#review-39692",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6252fd758d77d38d",
+      "url": "https://icourse.club/course/4618/#review-58236",
+      "title": "生物信息学学生点评（2022秋）#review-58236",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.938Z",
+  "verified_at": "2026-12-30T01:29:57.763Z",
+  "workflow_version": "ai-summary-v1-64d18253b8375e99",
+  "source_version": "38b46f1a50943ac73ed3cfb680b026ff960918b2612f99eb03b23909a76513e5",
+  "audit": "2026-12-30 独立审核。用 read 逐条打开任务12条链接及主页相关子页：教师名录第18页 JSON（totalnum 2510）含唯一“郑浩然”条目，unit=计算机科学与技术学院、prorank=副教授、硕导/博导字段为空，主页链接为 zhenghaoran；中文主页首页仅有职称、学位、院系与加密邮箱，教学研究、教学资源、授课信息、教学成果、获奖信息、招生信息各页均无内容；学院师资列表（副教授第2/2页）与学院个人页核对到邮箱、电话、1967年生、西交学士硕士/2000年科大博士/博士后留校、研究方向、十篇代表作、获奖及2011—2013届硕士去向；另读科研项目7条及“蛋白质组和代谢组定量分析软件体系”详情（2020-01-01立项、计划2024-12-31完成、状态“进行”）。评课社区按姓名搜到8门课，全部归 teacher/1197，教师页教师主页链接指向学院个人页、方向一致；8门课逐页打开：5399与4618有评价，6门（497/587/600/2733/4486/13534）暂无评价；两门有评价课页面合计显示15条点评（7+8），4618提示1位用户删除过点评、当前可读7条，5399可读7条，共14条可读，另用搜点评两页（14条）核对无遗漏；逐条读取全部14条原帖并保留 #review 锚点，未使用平台AI总结、评分推测、已删除内容或其他教师点评。PI Review 同名页指向同一学院页、0条评价。注：任务标题中的“信息与智能学部”未在本次任一公开页面出现，正文按可核实页面只写计算机科学与技术学院；个人主页邮箱为加密串，采用学院页明文邮箱。",
+  "library": [
+    {
+      "id": "s50307c580adb21f6",
+      "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460152/page.htm",
+      "title": "郑浩然（计算机科学与技术学院教师页）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scb14f85fe3f27408",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=18&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 18 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb2e26233e8142a7",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3307391aaca4df6c",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/kyxm/225871/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--科研项目",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s710d4efd9cff4e5d",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/kyxm/225871/content/14284.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--蛋白质组和代谢组定量分析软件体系",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s971f3ee5152723b6",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zhym/225872/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s95f2e509dd7e8c74",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxzy/225873/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学资源",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb873dc50c55df2c1",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/skxx/225874/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s38a38356e76f0ed3",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/jxcg/225875/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--教学成果",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49019a970bb16c4e",
+      "url": "https://faculty.ustc.edu.cn/zhenghaoran/zh_CN/zsxx/225877/list/index.htm",
+      "title": "中国科学技术大学 郑浩然--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2977ea44db5d2609",
+      "url": "https://icourse.club/teacher/1197/",
+      "title": "郑浩然 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s413adbbc49113dc6",
+      "url": "https://icourse.club/course/497/",
+      "title": "信号与系统（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "seb04c8feda8ac10b",
+      "url": "https://icourse.club/course/587/",
+      "title": "信息论（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd9a6180c0ec1eea2",
+      "url": "https://icourse.club/course/600/",
+      "title": "信息论基础（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s26f10bd3e5b924b1",
+      "url": "https://icourse.club/course/2733/",
+      "title": "数字信号处理基础（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0cbec0130fecea9",
+      "url": "https://icourse.club/course/4486/",
+      "title": "现代计算机控制理论与技术（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s94853acb7ed7f440",
+      "url": "https://icourse.club/course/13534/",
+      "title": "系统建模与仿真（郑浩然） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s40608e0a61c13012",
+      "url": "https://pi-review.com/pis/12480",
+      "title": "郑浩然 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:43.935Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd9f41829006596ec",
+      "url": "https://icourse.club/course/5399/",
+      "title": "系统与控制导论学生点评（2024秋）#review-88811",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sad02dbc8fc4fd83b",
+      "url": "https://icourse.club/course/4618/",
+      "title": "生物信息学学生点评（2022秋）#review-58236",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:29:57.763Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E9%83%91%E6%B5%A9%E7%84%B6",
+      "status": "confirmed",
+      "basis": "按姓名检索到8门课程，全部归入教师页 /teacher/1197/，没有其他同名教师页或课程条目。"
+    },
+    {
+      "url": "https://icourse.club/teacher/1197/",
+      "status": "confirmed",
+      "basis": "教师页的教师主页链接直接指向 cs.ustc.edu.cn/2020/0905/c23239a460152/page.htm，列出的研究方向与学院页逐字一致；8门课的院系背景与课程记录相互吻合。"
+    },
+    {
+      "url": "https://pi-review.com/pis/12480",
+      "status": "confirmed",
+      "basis": "同名、计算机科学与技术学院、Website 指向同一学院个人页；页面0条评价，没有反馈可用。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "系统与控制导论",
+      "code": "00819401",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋",
+        "2014秋",
+        "2013春",
+        "2012春",
+        "2011春",
+        "2010春",
+        "2009春"
+      ],
+      "url": "https://icourse.club/course/5399/"
+    },
+    {
+      "name": "生物信息学",
+      "code": "COMP6213P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2019秋",
+        "2017秋",
+        "2015秋",
+        "2011秋"
+      ],
+      "url": "https://icourse.club/course/4618/"
+    },
+    {
+      "name": "信号与系统",
+      "code": "01111701",
+      "terms": [
+        "2003春"
+      ],
+      "url": "https://icourse.club/course/497/"
+    },
+    {
+      "name": "信息论",
+      "code": "01111601",
+      "terms": [
+        "2006春",
+        "2005春",
+        "2003秋",
+        "2002秋"
+      ],
+      "url": "https://icourse.club/course/587/"
+    },
+    {
+      "name": "信息论基础",
+      "code": "01114801",
+      "terms": [
+        "2012春",
+        "2011春",
+        "2010春",
+        "2009春",
+        "2008春",
+        "2007春"
+      ],
+      "url": "https://icourse.club/course/600/"
+    },
+    {
+      "name": "数字信号处理基础",
+      "code": "01113201",
+      "terms": [
+        "2004春"
+      ],
+      "url": "https://icourse.club/course/2733/"
+    },
+    {
+      "name": "现代计算机控制理论与技术",
+      "code": "CS0511801",
+      "terms": [
+        "2020春",
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/4486/"
+    },
+    {
+      "name": "系统建模与仿真",
+      "code": "01116801",
+      "terms": [
+        "2020春",
+        "2019春",
+        "2017春"
+      ],
+      "url": "https://icourse.club/course/13534/"
+    }
+  ]
+}

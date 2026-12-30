@@ -1,0 +1,668 @@
+{
+  "author": "TwinJades",
+  "overview": "盛东是中国科学技术大学工程科学学院精密机械与精密仪器系教授，硕士生和博士生导师 [1, 2, 3]。他2005年在中国科大近代物理系获学士，2011年在马里兰大学物理系获博士，2011至2014年在普林斯顿大学物理系做博士后，2014至2016年在美国国家标准局和科罗拉多大学原子器件组任研究助理，2016年8月起回到中国科大任教授 [1, 2]。他的研究方向写作原子器件与精密测量，所在的原子器件实验室（MagLAB）在激光痕量探测与精密测量实验室的原子器件方向页面上也有介绍 [4, 5, 6]。",
+  "sections": [
+    {
+      "title": "研究：从原子磁力仪到共磁力仪",
+      "text": "实验室把自己的工作概括为提高器件灵敏度与稳定性、实现小型化与标准化制作、为解决相关科学问题提供新方案三点 [6]。小型化原子磁力仪是其中具体的一项：采用单光SERF方案，第一代探头尺寸为20 mm×20 mm×35 mm，气室工作在150 ℃，加热功耗低于1.5 W，10 Hz处磁场灵敏度约25 fT/√Hz，面向100 nT以下的弱磁测量 [6, 7]。实验室提到的应用目标是心磁、脑磁一类微弱磁场，与结构复杂、体积大、费用高的超导量子干涉仪形成对照 [7]。\n\n为了让器件不依赖复杂的光学调节，实验室把Herriott多反射腔做进原子气室，用阳极键合把硅片与腔镜封在一起，再用3D打印把光路和电子学集成到同一结构，并搭建全真空键合系统制作标准化气室 [6, 8]。另一条线是原子共磁力仪：把两种气态自旋放在同一空间，用两者进动频率的比值抵消共同感受到的磁场漂移，再读出与自旋耦合的非磁场相互作用。实验室公开介绍采用Xe同位素与Rb的体系，既做惯性测量，也寻找轴子类暗物质等新物理 [6, 9]。同一页面列出的论文包括2022年在亚毫米尺度搜索单极—偶极相互作用的PRL论文、2023年在地球尺度搜索自旋相关引力相互作用的PRL论文，以及2021年参与GNOME合作组寻找拓扑缺陷暗物质的Nature Physics论文 [6]。\n\n实验室成员页（合影标注2024年6月）写明欢迎研究生、博士后和本科生加入 [10]；实验室的招生页把盛东列为联系人之一，欢迎有物理或化学背景、愿意动手的学生报考研究生，也欢迎本科生在本科期间来参加研究、做毕业论文 [11]。这些是实验室层面的公开说明，不能当成他个人当下一定有本科生名额。"
+    },
+    {
+      "title": "招生与本科生进组",
+      "text": "学校2027年招收攻读博士学位研究生导师名单中，盛东在三个条目下出现：工程科学学院仪器科学与技术，以及合肥微尺度物质科学国家研究中心的物理学和仪器科学与技术；招生方式均为申请考核、硕博连读，方向写的是原子器件、精密测量 [12]。名单页面强调这是具备招生资格的导师名单，报考前需先联系导师、了解招生计划和方式，并经导师同意 [12]；有招生资格不等于还有名额。"
+    },
+    {
+      "title": "教学：近三年学生原帖",
+      "text": "评课社区教师页下共列10门课程，从2017春的《现代制造技术》到2026春的《力学B》《热学B》和《现代原子与分子物理导论》[13]。截至2026年12月30日，2024—2026年有公开可读正文点评的是《力学B》《热学B》以及《现代原子与分子物理导论》的两个课程页；其余6门在这三年没有可读点评，其中《力学B（李毅, 盛东）》和《力学与热学》有2019—2021年的旧点评，另外四门没有公开点评 [13]。\n\n**力学B（PHYS1001B06）** 2024春和2025春各有4条公开点评，课程页把2026春也列入开课学期，但截至查询未见2026春点评 [14]。2024春的4条里，一名学生提到PPT每节课前上传到bb系统，适合课后自学，作业以课后题为主 [15]；有学生说老师讲得快，但逻辑清楚、黑板推导顺畅，还记录老师为了补流体力学把周四上午的课加到了三节 [16]。考核方面，有学生说那年力学、热学改为半开卷统一命题，并因优秀率限制把平时和期末占比从20%/80%改成15%/85%，自己卷面85分、总评3.7 [15]；另一位说班上较卷，期末占85%才把优秀率控制在40%以内，而且查卷加了分、助教习题课资料有帮助 [16]；其余两条里，一条说从成绩看没有卡绩，一条说老师讲得好、优秀率给满，自己拿到3.7 [17, 18]。\n\n2025春的4条更集中地谈跟课难度。一名学生说老师按自己的思路速度推导，没接触过大学物理的人几乎不可能跟上，自学能力弱的不建议选；不过他觉得PPT做得好，课后看PPT、完成作业，再练往年题足以应付第一次闭卷考试，这一年老师还特意把计算题数字改成字母，省了计算器 [19]。他期末97、总评98，并说优秀率拉满、全员及格，但转述室友的观察：已经及格却够不到优秀的学生，老师再往上捞的力度一般；评论区有人补充，作业按时交时期末60分和63分分别对应2.0和2.3，只有优秀率不足和不及格线附近会调整 [19]。同学期另外几条提到，讲得偏概念、漏掉一个知识点导致整道大题失分，助教在学期末不回消息；也有学生称最后一节课会划重点，吃透PPT就够；一条只给出8分，说课程对自己困难，未必是老师的问题 [20, 21, 22]。\n\n**热学B（PHYS1002B06）** 的近三年样本为2024春4条、2025春1条、2026春1条 [23]。2024春的4条中，有3条明确肯定给分，学生分别拿到4.0或4.3；另一条说老师节奏把握较好、PPT简洁，结合课本收获更大。对课程的主要抱怨是六周太短、基本靠速通；也有学生觉得B卷范围可能比A还大、难度不低于A，单靠教材不够，推荐补读刘玉鑫《热学》，他本人卷面86分被调到4.3 [24, 25, 26, 27]。2025春仅有的一条批评上课基本是念PPT、偶尔写点推导，但肯定最后一节课会透露最后两章考什么、作业交了基本能到9.5分以上；这门课总评严格按20%作业、80%考试、不调分，他期末72分、总评78分（3.0），并认为本班均分约73分高于其他班的约60分，不调分让自己吃亏；评论中有人反驳说，不调分是这个班考得好，把卷面数据全部删去反而变相降低了难度 [28]。2026春唯一一条说，自己基本靠自学、到课率约四成，老师不点名，但有到课时讲解不错、提问能及时得到解答；期末83分按15%平时、85%期末得到总评85分，优秀率拉满 [29]。\n\n**现代原子与分子物理导论（PHYS5101P01）** 在评课社区分成两个页面，旧页17997和三人合授页25705。旧页列2024春、2025春等学期，筛选栏2024春标7条、公开可见6条，其中一条只是求课程群号，有实质体验的是5条；2025春公开2条 [30]。这门课由苑震生与盛东合授，苑震生讲绪论和激光冷却，盛东承担其余大部分内容 [31, 32]。2024春的5条中，多条点评提到内容量大、理论推导完整，覆盖跃迁、谱线展宽、精细与超精细结构、塞曼与斯塔克效应、激光冷却等；有人概括考试重点是CG系数、塞曼跃迁和精细/超精细结构，加起来约五六十分，期中之后会发近三年的样卷 [31, 33]。也有学生说PPT不详实、有割裂感，不适合只靠PPT自学 [31]；还有人认为盛东的推导虽然多，但思路清晰、绝大多数时候能讲清楚，只是内容多、复习压力大 [31, 33]。\n\n2024春的考试计算量是突出分歧。有人说那年手算铯133的超精细结构、g因子和塞曼分裂，再加上氦原子直接积分与交换积分，计算量比往年高出一两个数量级，而半开卷仍不允许带计算器 [34]；也有人提到2024春改卷助教对细节扣得很严，自己排名在前十仍对判分不满，并说其中一位改卷助教不是任课助教；不过他认为老师给分很好，自己有录课可回看，卷面70分（满分95）、作业满分，最后总评95，仍推荐这门课 [31]。还有学生确认优秀率在50%以上 [35, 36]。\n\n2025春的2条里，一条说明当年不强制交作业，助教给出答案并开习题讲解，最后两次课分别由金颖滴讲多电子原子与分子计算、单旭讲电子碰撞谱；考试半开卷、涉及CG系数查表，给分好 [32]。另一名学生没有理论力学、电动力学、量子力学和原子物理基础，前两个月补量子力学、最后一个月靠直播回放，卷面57分，因班里不卷而没挂，并提到平时分不按作业直接给满，仍推荐这门课 [37]。对先修基础的要求，学生感受不同：有人认为最好学过量子力学，也有人零基础硬补后仍觉得值得选 [33, 37]。\n\n2026春的点评出现在另一个课程页25705，标题把苑震生、盛东、张进一三人并列；页面显示3人评价，但公开可见的正文只有2条，均为2026春 [38]。这两条点评提到的分工是：盛东只讲精细结构、超精细结构、塞曼效应和斯塔克效应，张进一讲绝大部分内容，苑震生讲绪论和激光冷却 [39, 40]。评价盛东负责的部分时，两人都认可讲解清楚；其中一人特别说他语调有些奇怪，但讲课非常清晰、听感很好，另一人认为数学过程更清晰、逻辑更严密，课上偶尔跟不上但课后能补上 [39, 40]。对整门课，他们提醒PPT细节不足、不适合自学，张进一负责的部分不容易跟上，重视听课质量的人要慎重；任务量不大，考试考了不少往年题，一人说今年优秀率没有超出，另一人最终拿到满绩 [39, 40]。\n\n把这些点评放在一起，近三年最一致的两点是讲课节奏快、课后要靠PPT和往年题消化，以及对给分的评价总体偏正面；但调不调分、优秀率怎么给、中间分数段学生感受如何，随学期和班级变化，单条点评不能当固定规则。更早年份也有公开点评，但课程安排和考核方式已有变化，本文不把那些体验并入近三年的判断。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sa82190c669e72412",
+      "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:42:20.979Z",
+      "content_hash": "b45fa48c709bf4a30d62f21d299fe3c83a1b7fef64fc1abd13db22dbfabd1f2a",
+      "coverage": "full",
+      "evidence_hash": "eeaa721646a3663db3dda8bab3a82bc40b4a23e1247b5e002cceaf00ace39594"
+    },
+    {
+      "source_id": "s32a5cbac30f46943",
+      "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414017/page.htm",
+      "title": "精密机械与精密仪器系·盛东",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se361928bb576d7de",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "content_hash": "3fad79360054797b90776ef66cb4513cfd54feca38c5133290985ba2d13db635",
+      "coverage": "structured",
+      "evidence_hash": "e06df933d57ffeafeed2d209db30ec70b3e25a2b77b0c84499c98b542979170b"
+    },
+    {
+      "source_id": "s786d6d74575b2dd7",
+      "url": "https://atta.ustc.edu.cn/zh-cn/members/faculty/dsheng.html",
+      "title": "激光痕量探测与精密测量实验室·盛东",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf37d26175e7b6fe8",
+      "url": "http://staff.ustc.edu.cn/~dsheng/",
+      "title": "原子器件实验室（MagLAB）·主页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ac8fe25db81b29b",
+      "url": "https://atta.ustc.edu.cn/zh-cn/research/spin.html",
+      "title": "激光痕量探测与精密测量实验室·原子器件",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s207c5c7ba10aa109",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/miniaturization/",
+      "title": "原子器件实验室·小型化原子磁力仪",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0268e37f8d8c3ca4",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/precisionmeasurement/",
+      "title": "原子器件实验室·阳极键合有Herriott多反射腔的复杂原子气室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa97d18d2665e62a",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/spin-massresearch/",
+      "title": "原子器件实验室·用共磁力仪寻找轴子类暗物质",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s430b6f5fcc1041bc",
+      "url": "http://staff.ustc.edu.cn/~dsheng/members/",
+      "title": "原子器件实验室·成员组成",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sea056e406d20dd2d",
+      "url": "https://atta.ustc.edu.cn/zh-cn/joinus/joinus.html",
+      "title": "激光痕量探测与精密测量实验室·人才引进与招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc68b544394c4ff4f",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "content_hash": "874bc9277f9eac966675d695664c13ec27b4cce3b4d049d53baa1c83d1618fca",
+      "coverage": "structured",
+      "evidence_hash": "3d38eebfe5f0a82b476069103a5912b91e57e10a5ae16be9e4a51e7735a4daa6"
+    },
+    {
+      "source_id": "s916613a6b8882748",
+      "url": "https://icourse.club/teacher/16320/",
+      "title": "USTC评课社区·盛东教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92f63d5bb6d46085",
+      "url": "https://icourse.club/course/21381/",
+      "title": "USTC评课社区·力学B（盛东）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s654aa4d5da61bb68",
+      "url": "https://icourse.club/course/21381/#review-84055",
+      "title": "力学B学生点评（2024春）#review-84055",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d94e84d3345c150",
+      "url": "https://icourse.club/course/21381/#review-84172",
+      "title": "力学B学生点评（2024春）#review-84172",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0315994882498fb0",
+      "url": "https://icourse.club/course/21381/#review-84182",
+      "title": "力学B学生点评（2024春）#review-84182",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdeb63d9382dff905",
+      "url": "https://icourse.club/course/21381/#review-84169",
+      "title": "力学B学生点评（2024春）#review-84169",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e7aa6cc417df980",
+      "url": "https://icourse.club/course/21381/#review-92974",
+      "title": "力学B学生点评（2025春）#review-92974",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5ec3f955804e4cb6",
+      "url": "https://icourse.club/course/21381/#review-92995",
+      "title": "力学B学生点评（2025春）#review-92995",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s370df10e9d04f245",
+      "url": "https://icourse.club/course/21381/#review-92982",
+      "title": "力学B学生点评（2025春）#review-92982",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0b6a5281f2ebd503",
+      "url": "https://icourse.club/course/21381/#review-95353",
+      "title": "力学B学生点评（2025春）#review-95353",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s56f27e12dae40711",
+      "url": "https://icourse.club/course/20196/",
+      "title": "USTC评课社区·热学B（盛东）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfbe475208ad84615",
+      "url": "https://icourse.club/course/20196/#review-87060",
+      "title": "热学B学生点评（2024春）#review-87060",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec89aacf4787b838",
+      "url": "https://icourse.club/course/20196/#review-86679",
+      "title": "热学B学生点评（2024春）#review-86679",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf0ab8c923c7a64d6",
+      "url": "https://icourse.club/course/20196/#review-86667",
+      "title": "热学B学生点评（2024春）#review-86667",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7743f148bbbb82f",
+      "url": "https://icourse.club/course/20196/#review-86611",
+      "title": "热学B学生点评（2024春）#review-86611",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5f89d51af3233f24",
+      "url": "https://icourse.club/course/20196/#review-95054",
+      "title": "热学B学生点评（2025春）#review-95054",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0859a4027fd9bc55",
+      "url": "https://icourse.club/course/20196/#review-105442",
+      "title": "热学B学生点评（2026春）#review-105442",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7305288129aa4cf0",
+      "url": "https://icourse.club/course/17997/",
+      "title": "USTC评课社区·现代原子与分子物理导论（苑震生, 盛东）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s051431fa907616dc",
+      "url": "https://icourse.club/course/17997/#review-84535",
+      "title": "现代原子与分子物理导论学生点评（2024春）#review-84535",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa2e85f6d521b6e49",
+      "url": "https://icourse.club/course/17997/#review-96492",
+      "title": "现代原子与分子物理导论学生点评（2025春）#review-96492",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saefc6e36c3a3b7cf",
+      "url": "https://icourse.club/course/17997/#review-86717",
+      "title": "现代原子与分子物理导论学生点评（2024春）#review-86717",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0cebd52dc07170aa",
+      "url": "https://icourse.club/course/17997/#review-84521",
+      "title": "现代原子与分子物理导论学生点评（2024春）#review-84521",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11abbc18a23263a6",
+      "url": "https://icourse.club/course/17997/#review-86761",
+      "title": "现代原子与分子物理导论学生点评（2024春）#review-86761",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se8bc99d2ae4f6c2a",
+      "url": "https://icourse.club/course/17997/#review-84868",
+      "title": "现代原子与分子物理导论学生点评（2024春）#review-84868",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa32aff4cadeb8522",
+      "url": "https://icourse.club/course/17997/#review-93310",
+      "title": "现代原子与分子物理导论学生点评（2025春）#review-93310",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s09d04e62d78d800b",
+      "url": "https://icourse.club/course/25705/",
+      "title": "USTC评课社区·现代原子与分子物理导论（苑震生, 盛东, 张进一）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sef9a2f0712460a4a",
+      "url": "https://icourse.club/course/25705/#review-104187",
+      "title": "现代原子与分子物理导论学生点评（2026春）#review-104187",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6f2f45ea862b8b65",
+      "url": "https://icourse.club/course/25705/#review-103486",
+      "title": "现代原子与分子物理导论学生点评（2026春）#review-103486",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.947Z",
+  "verified_at": "2026-12-30T01:23:12.698Z",
+  "workflow_version": "ai-summary-v1-d59261b39b715167",
+  "source_version": "da049ef6e51a53a09e394742dce4708f89a0491dcaa41b9d3f0646e3e116feb0",
+  "audit": "2026-12-30 用 read 逐条打开任务15条链接。[1]返回全学科教师名录JSON（第24页、totalnum 2510），含盛东（a=8225，工程科学学院/精密机械与精密仪器系，教授、硕导、博导，链接/shengdong）；[2][6][7]及[8]—[13]均读到，教学资源/授课信息/教学成果/获奖/招生信息均为0条；[3]原页为JS渲染，补取同一URL原始HTML确认盛东（expertid=5684）三处；[4]read无正文，原始响应为JS跳转staff.ustc.edu.cn/~dsheng，已读目标站；[5]原页为查询壳，用页面自带POST /zsml/bszsml/displayQuery/2027查“盛东”得3条（工程科学学院080400仪器科学与技术、微尺度070200物理学及080400仪器科学与技术，申请考核/硕博连读，方向原子器件/精密测量）；[14]PI Review为0条评价；[15]icourse搜索共10门课。另读icourse教师页16320（10门课、72条点评）及全部10个课程页，并读完search-reviews“盛东”8页73条；还读atta/staff实验室简介、研究方向、成员和人才引进页。近三年（2024—2026）公开可读正文24条：热学B 6条（2024春4、2025春1、2026春1）；力学B 8条（2024春4、2025春4；2026春列开课但无点评）；17997共8条（2024春5条实质+1条仅求群号、2025春2；页面标称27条、2024筛选标7条，实际可见26个与6个锚点）；25705共2条（2026春；页面标称3人评价，仅见2条正文）。未显示的1+1条及21381注明已删除的点评均未采集。排除20194、21411、12536等他人课程页中顺带提到盛东的内容；未采用平台AI总结、评分或撤回内容。身份依据icourse教师页链接的atta盛东页，与学校中文主页、pmpi系页的姓名、职称、院系、学历和任职经历一致；dslx/xspt编号5684与staff实验室页相互对应。",
+  "library": [
+    {
+      "id": "s237c63f62cba617b",
+      "url": "https://faculty.ustc.edu.cn/shengdong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:42:20.979Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc37f7c9828592175",
+      "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414017/page.htm",
+      "title": "精密机械与精密仪器系·盛东",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s30cd06513193bc27",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=24&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 24 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.891Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scf17b3450a38b02e",
+      "url": "https://atta.ustc.edu.cn/zh-cn/members/faculty/dsheng.html",
+      "title": "激光痕量探测与精密测量实验室·盛东",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbfbf69264ef055bd",
+      "url": "http://staff.ustc.edu.cn/~dsheng/",
+      "title": "原子器件实验室（MagLAB）·主页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5482e059926c855c",
+      "url": "https://atta.ustc.edu.cn/zh-cn/research/spin.html",
+      "title": "激光痕量探测与精密测量实验室·原子器件",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s56553795a4460a70",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/miniaturization/",
+      "title": "原子器件实验室·小型化原子磁力仪",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb67e1c8bfbd2259a",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/precisionmeasurement/",
+      "title": "原子器件实验室·阳极键合有Herriott多反射腔的复杂原子气室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea86a71aea116e6b",
+      "url": "http://staff.ustc.edu.cn/~dsheng/research/spin-massresearch/",
+      "title": "原子器件实验室·用共磁力仪寻找轴子类暗物质",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s921ab3477ddf1d1a",
+      "url": "http://staff.ustc.edu.cn/~dsheng/members/",
+      "title": "原子器件实验室·成员组成",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7c31a72435dc0609",
+      "url": "https://atta.ustc.edu.cn/zh-cn/joinus/joinus.html",
+      "title": "激光痕量探测与精密测量实验室·人才引进与招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.968Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s251d8eabeefb6f79",
+      "url": "https://icourse.club/teacher/16320/",
+      "title": "USTC评课社区·盛东教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf0c8adf00a556c13",
+      "url": "https://icourse.club/course/21381/",
+      "title": "力学B学生点评（2025春）#review-95353",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s083fec2d55b650c0",
+      "url": "https://icourse.club/course/20196/",
+      "title": "热学B学生点评（2026春）#review-105442",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scbdc97b31e390557",
+      "url": "https://icourse.club/course/17997/",
+      "title": "现代原子与分子物理导论学生点评（2025春）#review-93310",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5100139f35da61df",
+      "url": "https://icourse.club/course/25705/",
+      "title": "现代原子与分子物理导论学生点评（2026春）#review-103486",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:23:12.698Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/16320/",
+      "status": "confirmed",
+      "basis": "评课社区盛东教师页列10门课、72条点评，教师主页链接为 atta.ustc.edu.cn/zh-cn/members/faculty/dsheng.html；该实验室页的姓名、教授职称、精密机械与精密仪器系、2005年学士/2011年博士/2016年入职经历与学校中文主页和精密机械系教师页一致，2027年博士招生与导师编号5684亦相互对应。10门课程页均指向该教师页，未见同名第二人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "力学B",
+      "code": "PHYS1001B06",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21381/"
+    },
+    {
+      "name": "力学B",
+      "code": "PHYS1001B11",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20180/"
+    },
+    {
+      "name": "热学B",
+      "code": "PHYS1002B06",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20196/"
+    },
+    {
+      "name": "力学与热学",
+      "code": "02215309",
+      "terms": [
+        "2020春",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/14401/"
+    },
+    {
+      "name": "力学与热学",
+      "code": "02215309",
+      "terms": [
+        "2018春"
+      ],
+      "url": "https://icourse.club/course/14019/"
+    },
+    {
+      "name": "现代原子与分子物理导论",
+      "code": "PHYS5101P01",
+      "terms": [
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春",
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/17997/"
+    },
+    {
+      "name": "现代原子与分子物理导论",
+      "code": "PHYS5101P01",
+      "terms": [
+        "2026春",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25705/"
+    },
+    {
+      "name": "现代制造技术",
+      "code": "00918401",
+      "terms": [
+        "2017春"
+      ],
+      "url": "https://icourse.club/course/13972/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "6010118Y",
+      "terms": [
+        "2020春",
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18165/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10015K",
+      "terms": [
+        "2021春",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19293/"
+    }
+  ]
+}
