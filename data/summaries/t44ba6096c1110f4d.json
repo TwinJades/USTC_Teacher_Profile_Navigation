@@ -1,0 +1,738 @@
+{
+  "author": "TwinJades",
+  "overview": "许杨是中国科学技术大学计算机科学与技术学院副教授、硕士生导师[1]；学校教师名录里也把他列在计算机科学与技术学院、职称为副教授[2]。学院师资页把他的方向写作物联网、边缘智能网络、人工智能与联邦大模型[3]，学院个人页和个人主页则表述为物联网、边缘智能、联邦学习、联邦大模型与AI智能体[1][4]。对准备选课的学生来说，他近三年的公开课堂反馈几乎都围绕春季的《数理逻辑基础》：评课社区上2024春、2025春、2026春三个学期共33条可读原帖，反复讨论开卷、不点名、作业量、直接证明题、给分和助教体验，不同学期之间的落差比想象中大[5][6][7]。",
+  "sections": [
+    {
+      "title": "他研究什么，课题组怎样带学生",
+      "text": "学院个人页写他2014年本科毕业于武汉理工大学、2019年在中国科大计算机学院获博士学位；2019年获中国科大“墨子杰出青年特资津贴”一等资助，并入选中国科学院特别研究助理资助项目[1]。同一页面称他发表论文50余篇，其中CCF A类35篇、2篇入选ESI高被引论文，2016年发表在ACM UbiComp的论文获最佳论文奖[1]。他主持的项目包括国家自然科学基金面上项目、青年项目、江苏省自然青年项目、华为技术咨询项目、北京控制工程研究所横向项目和中国科大青年创新基金各1项[1]；个人主页列出两项国家自然科学基金项目，分别是2025—2028年的端云协同模型并行训练研究和2022—2024年的端边协同人体行走无线感知研究[4]。\n\n从论文题目看，他反复处理的是异构边缘设备上的联邦学习：早期工作包括客户端选择与梯度压缩、自适应本地更新与模型压缩、去中心化和个性化联邦学习、半监督与设备间协作[1]；2024年以来的ParallelSFL（MobiCom 2024）、MergeSFL（ICDE 2024）、PairingFL（ToN 2025）和FedSNN（ToN 2024）等，则围绕模型切分、特征合并、客户端配对和可伸缩网络，试图在数据非独立同分布、设备条件不一的场景下把训练跑起来[1]。个人主页近两年的新闻显示，他的工作延伸到了端侧大模型：面向设备端大模型的后训练结构化剪枝、端云协同的LLM推理框架、拆分联邦学习的自适应流水线并行等成果分别出现在TMC、INFOCOM和JSAC等期刊会议上[4]。更早的Wi-Fi步态识别与行走方向估计也仍列在他的代表性论文中[1]。\n\n他所在的USTC-INT课题组分为云网络组和网络智能组，每组由1—2名青年教师带头，配5—8名博士和10—20名硕士，新成员可按兴趣选择方向；许杨列在课题组科研骨干名单中，方向写物联网、边缘智能、联邦学习、联邦大模型与AI智能体，联系邮箱为xuyangcs@ustc.edu.cn[8][9]。他的个人主页说正在寻找对边缘AI框架、自适应智能体生态和可信联邦学习感兴趣的学生，强调理论训练与动手做系统原型并重[4]。学生参与论文的线索在主页新闻里很直接：2024—2025年他多次祝贺Zuan Xie、Ying Zhu、Zihuai、Yunming、Zhiwei等学生有论文被接收或获得项目资助，其中2024年12月专门祝贺Yunming获得国自然博士生项目[4]；学院页也写明他指导的研究生2024年获国家自然科学基金博士生项目（学院仅2名），并入选中国科协青年人才托举工程博士生专项计划[1]。\n\n想读研或进组的人要注意公开信息的边界：学院页和课题组成员页只写他是硕士生导师[1][9]；学校教师主页里，研究方向、社会兼职、授课信息、招生信息等栏目为空或显示0条[10][11][12]，没有公布名额、申请条件或截止日期。PI Review上的导师页目前0条评价[13]。公开页面只能说明他的研究方向和课题组规模，是否接收学生、还有没有名额，需要直接发邮件或关注学院当年通知。"
+    },
+    {
+      "title": "近三个自然年的课堂反馈",
+      "text": "截至2026年12月30日，评课社区许杨教师页共列出8门课、页面统计42个点评[5]。《数理逻辑基础》是近年唯一有连续多学期长评的课：2026春、2025春、2023春在同一个课程页（课程号CS200202，2学分，计算机科学与技术系本科专业基础课），2024春单独一页并合署许杨、刘建春（课程号相同）[6][7]。2024—2026年公开页面可读的原帖共33条：2024春6条、2025春15条、2026春12条；2023春另有6条旧帖未纳入。2025春15条中，1条只分享Lean4学习资源，另1条标签为2025春却发布于2026年7月、无评分，只抱怨题量大，学期归属存疑，其余13条是具体体验评价[6]。2026春12条中，1条是选课咨询、1条分享往年卷、1条催出分、1条只有一句情绪短评，其余8条谈到课堂、考试或给分（其中1条只有“给分一般般”一句）[6]。2024春6条都谈到了课堂、考试或给分。\n\n### 2024春：给分与速通，附带课堂提示\n\n这一学期6条帖子都把给分标为“超好”。有人后半学期作业压线交、翘课，期末一周极限速通看录课和PPT，直接证明大题几乎没写出来，最后拿到90分（4.0）[14]；一位辅修学生作业抄往年答案，考前两天从零速成拿到3.7，直言很多东西没学明白，但“许老师给分真神”[15]；还有人认为课程简单，考试前一天复习、拟合往年题就够用[16]。不同体验也在：一位学生认为前期内容很水、后期难度陡增，尤其直接证明题没有稳定套路、靠灵感，因此觉得课程难度曲线不合理并扣了一分[17]。关于怎么学，一位每节课都到堂的学生说许杨习惯在黑板上写解题过程，常不把过程放进PPT，到堂听课对掌握题型更有帮助；他提醒考试要重视判断题，自己因过于自信错了两道，平时要重视语义和语法的区别，直接证明可提前积累二级结论的套用[18]。另一位学生说明，课程介绍写着许杨、刘建春两位老师，但最后都是许杨老师上的；据他所说，老师明确表示不点名、上课有回放、作业是可在评课社区找到的“祖传作业”、班级不卷[19]。\n\n### 2025春：作业少，考试题感和助教口碑分化\n\n15条里对负担的说法比较一致：作业约8—9次，前几周难度不大，有学生用GPT应付，直接证明作业则很难；有学生数到8次、每次约一个半小时（直接证明那次除外）[20][21]。讲课方面，有人嫌讲得啰嗦、慢，导致自己和班上很多人没听，但也承认给分好、考前几天看PPT做卷子拿到4.3[22]；另一位认为老师讲得不错、PPT细致，只是内容本身烧脑，自报3.3仍推荐[23]。选课人数上，一位学生说3C202大教室座无虚席[24]。\n\n考试仍为开卷，但评价比2024春分化。有人说考前突击三四天、掌握题型套路即可，只是自己谓词演算没学懂[25]；有学生考完直接爆粗，也有人认为试卷比往年更不知道在考什么、希望改进题型[26][27]。一位学生记下当年只有六道题、没有简答题、谓词演算变成两道，整体比往年难[28]。给分总体仍偏正面：有总评99[29]、4.3[22]、3.3[23]，也有只求及格的学生被捞到61[20]；同时觉得给分一般或对试卷不满的帖子也不少[26][30]。\n\n这学期争议最大的是助教。一条差评说今年助教习题课糊弄、一个人四五分钟，群里问问题回复不及时、讲得也不透彻，原本想给10分只能扣2分[31]；另一位说几个助教在群里没人回复[22]。还有学生7月2日抱怨考完半个月还没出分[20]。\n\n### 2026春：讲课节奏的老问题、助教好评与给分分歧\n\n12条里有8条给出了明确的课程或给分评价，对讲课节奏的批评更集中。有学生只去前面几节，觉得讲得太慢、内容还是数电模电学过的，得知不点名后就不再去了[32]；另一位认为课程知识量撑不起14周×3课时，后面翻来覆去讲谓词演算的语法语义细节，考试却不考，建议只面向考试的话不必到课[33]；还有人提到命题演算、谓词演算的完全性和一致性花了好几节课，考试并没有考[34]。\n\n作业仍被多数人归为少或中等，但难度不均：有人说作业很少、平时用AI随便写[35]；也有人称作业比较少，可几次很难、几道题写半天[32]。考试开卷，判断题和直接证明被反复点名：一位学生说直接证明因为非号在括号外不好证，其他题较常规，未出期末卷面分、总评98[35]；另一位说判断题很多拿不准[32]；也有学生认为吃透习题课重点讲的谓词演算和直接证明就问题不大，开卷只是降低直接证明的难度，想拿高分仍要多学[36]。\n\n这学期助教口碑与2025春相反：多位学生称赞助教提供详尽的期末开卷资料和复习笔记，特别提到xjh助教整理的命题演算语法推导和直接证明资料很有用[35][37][38]。给分则出现分化：8条明确评价里，给分项标“超好”的3条、标“一般”的5条；有人总评98[35]，有人觉得“给分上还是捞了的”[37]，有人明确说被卡绩、遗憾[38]，或说卡绩但课程仍好评[36]，还有一条简短评价认为给分一般[39]。出分慢被多次吐槽：7月16日还有人在催“考完一个月了”，17日陆续有人报分[40][35][37]。\n\n### 其他课程：基本没有可归属的学生反馈\n\n《智能物联网》（2026春，COMP6217P02，研究生课，3学分）的页面只有一条询问这学期是否有签到的帖子，没有学生回答，也谈不上课堂体验[41][42]。《“科学与社会”研讨课》（2026春、2025秋）、《代数结构》（2021春合署吕敏、徐宏力、许杨；另有2022春、2021春与徐宏力合署的页面）、《离散数学》（2022春）和《离散数学及其应用》（2020秋；个人主页记作Fall 2019[4]）的课程页均无公开点评[43][44][45][46][47]。其中2021春《代数结构》唯一一条旧帖发表于2021年7月，说前半学期徐老师、后半学期吕老师，没有提到许杨，也不在统计窗口内，不能当作他的课堂反馈[48]。"
+    },
+    {
+      "title": "选课和进组前值得权衡的几点",
+      "text": "把反馈放回学期看，选《数理逻辑基础》的预期要分两件事。若目标是较稳地拿学分，2024春6条都标给分超好，2025春也有多条认为给分不错；2025春和2026春多人证实开卷，2026春仍有总评98的案例，但也出现卡绩和“给分一般”的反馈，说明“给分好”并非固定规则[14][29][35][36][38][39]。“不点名”“开卷”“有回放”都是学生在对应学期的转述，不是培养方案的统一承诺[19][36]。若希望靠课堂把形式逻辑学扎实，讲课慢、内容重复、解题过程常不放进PPT、后段难度陡增是跨学期反复出现的抱怨[17][18][32][33][34]；几位高分学生的经验是要么到堂听黑板推导，要么考前结合课本、往年题和助教资料抓判断题与直接证明[18][36][37]。助教质量在2025春与2026春评价相反，选课时不要默认某一届的经验会延续[31][38]。\n\n进组方面，他是硕士生导师，所在课题组规模不小、方向偏系统与网络，学生成果里有国自然博士生项目、科协青年人才托举博士生专项和多篇CCF A论文[1][4]。至于哪些方向还有名额、是否接收本科生，公开页面没有说明[11][13]。课程评价只能说明他上《数理逻辑基础》的方式，不能外推到带研究生的风格；PI Review没有评论，教师主页招生栏也没有名额信息，最可靠的办法还是读几篇论文后发邮件问[4][11][13]。"
+    },
+    {
+      "title": "来源",
+      "text": "[1] 中国科学技术大学计算机科学与技术学院：《许 杨》个人页（副教授、硕士生导师、教育经历、研究方向、代表论著、项目与2024年学生获奖），<https://cs.ustc.edu.cn/2020/0905/c23239a460143/page.htm>\n[2] 中国科学技术大学教师名录（第19页，含许杨：计算机科学与技术学院、副教授、主页链接 xuyang12），<https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312>\n[3] 中国科学技术大学计算机科学与技术学院：《副教授》师资名单（许杨条目：物联网、边缘智能网络、人工智能、联邦大模型，邮箱 xuyangcs@ustc.edu.cn），<https://cs.ustc.edu.cn/fjs_23239/list2.htm>\n[4] Yang Xu个人主页（USTC-INT成员、研究方向、News、Selected Publications、Projects、Teaching），<https://y-xu.github.io/>\n[5] USTC评课社区：许杨教师页（teacher/17190，共8门课、42个点评），<https://icourse.club/teacher/17190/>\n[6] USTC评课社区：《数理逻辑基础（许杨）》课程页（CS200202，2026春、2025春、2023春），<https://icourse.club/course/22510/>\n[7] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》课程页（CS200202，2024春），<https://icourse.club/course/24187/>\n[8] 中国科学技术大学智能网络与系统课题组（USTC-INT）：团队主页（研究方向分组、规模、联系邮箱与办公地点），<https://int-ustc.github.io/>\n[9] 中国科学技术大学智能网络与系统课题组（USTC-INT）：团队成员页（许杨：副教授、硕士生导师、方向与邮箱），<https://int-ustc.github.io/member.html>\n[10] 中国科学技术大学 许杨--中文主页--首页（副教授、博士；研究方向、社会兼职等栏显示暂无内容），<https://faculty.ustc.edu.cn/xuyang12/zh_CN/index.htm>\n[11] 中国科学技术大学 许杨--中文主页--招生信息（共0条），<https://faculty.ustc.edu.cn/xuyang12/zh_CN/zsxx/171125/list/index.htm>\n[12] 中国科学技术大学 许杨--中文主页--授课信息（共0条），<https://faculty.ustc.edu.cn/xuyang12/zh_CN/skxx/171122/list/index.htm>\n[13] PI Review：Yang Xu (许杨)（0条评价），<https://pi-review.com/pis/12449>\n[14] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-84399，<https://icourse.club/course/24187/#review-84399>\n[15] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-86176，<https://icourse.club/course/24187/#review-86176>\n[16] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-86178，<https://icourse.club/course/24187/#review-86178>\n[17] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-86197，<https://icourse.club/course/24187/#review-86197>\n[18] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-86327，<https://icourse.club/course/24187/#review-86327>\n[19] USTC评课社区：《数理逻辑基础（许杨, 刘建春）》2024春原帖 #review-86300，<https://icourse.club/course/24187/#review-86300>\n[20] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-94527，<https://icourse.club/course/22510/#review-94527>\n[21] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-95459，<https://icourse.club/course/22510/#review-95459>\n[22] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-96310，<https://icourse.club/course/22510/#review-96310>\n[23] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-96064，<https://icourse.club/course/22510/#review-96064>\n[24] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-92145，<https://icourse.club/course/22510/#review-92145>\n[25] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-95513，<https://icourse.club/course/22510/#review-95513>\n[26] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-93294，<https://icourse.club/course/22510/#review-93294>\n[27] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-93284，<https://icourse.club/course/22510/#review-93284>\n[28] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-93313，<https://icourse.club/course/22510/#review-93313>\n[29] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-98361，<https://icourse.club/course/22510/#review-98361>\n[30] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-93281，<https://icourse.club/course/22510/#review-93281>\n[31] USTC评课社区：《数理逻辑基础（许杨）》2025春原帖 #review-93241，<https://icourse.club/course/22510/#review-93241>\n[32] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104722，<https://icourse.club/course/22510/#review-104722>\n[33] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-105055，<https://icourse.club/course/22510/#review-105055>\n[34] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104540，<https://icourse.club/course/22510/#review-104540>\n[35] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104728，<https://icourse.club/course/22510/#review-104728>\n[36] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104749，<https://icourse.club/course/22510/#review-104749>\n[37] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104726，<https://icourse.club/course/22510/#review-104726>\n[38] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104761，<https://icourse.club/course/22510/#review-104761>\n[39] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104748，<https://icourse.club/course/22510/#review-104748>\n[40] USTC评课社区：《数理逻辑基础（许杨）》2026春原帖 #review-104707，<https://icourse.club/course/22510/#review-104707>\n[41] USTC评课社区：《智能物联网（许杨）》课程页（COMP6217P02，2026春，研究生课程，3学分），<https://icourse.club/course/26333/>\n[42] USTC评课社区：《智能物联网（许杨）》2026春提问帖 #review-102325，<https://icourse.club/course/26333/#review-102325>\n[43] USTC评课社区：《“科学与社会”研讨课（许杨）》课程页（FS10018A，2026春、2025秋，暂无评价），<https://icourse.club/course/25965/>\n[44] USTC评课社区：《代数结构（吕敏, 徐宏力, 许杨）》课程页（01110302，2021春），<https://icourse.club/course/20474/>\n[45] USTC评课社区：《代数结构（徐宏力, 许杨）》课程页（01110302，2022春、2021春，暂无评价），<https://icourse.club/course/19997/>\n[46] USTC评课社区：《离散数学（徐宏力, 许杨）》课程页（22900102，2022春，暂无评价），<https://icourse.club/course/21481/>\n[47] USTC评课社区：《离散数学及其应用（许杨）》课程页（EIEN6001P01，2020秋，暂无评价），<https://icourse.club/course/19856/>\n[48] USTC评课社区：《代数结构（吕敏, 徐宏力, 许杨）》2021春原帖 #review-34800（未提及许杨，仅作排除说明），<https://icourse.club/course/20474/#review-34800>"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s5abad84ed49a0e17",
+      "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460143/page.htm",
+      "title": "中国科学技术大学计算机科学与技术学院：《许 杨》个人页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4833f41115446277",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "7797350daa50da16bfa34aced80ccbad67c2a929e273590c2a61b0842a6e6ee8",
+      "coverage": "structured",
+      "evidence_hash": "7bedbfbab17e1c4e6e4d5ea800237c22066d134323e14f4c5cd0c7df9a6be301"
+    },
+    {
+      "source_id": "sb1bc9390761f7a5c",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "6887dfc11d8de08e63b931a74174667529749e642c7eaf37b99ff203ec3ea38a",
+      "coverage": "structured",
+      "evidence_hash": "7b12a41f1b537f6755ce48f7863d561310a2a48c2c6cac66c0dbcc660837cba3"
+    },
+    {
+      "source_id": "sd0f8bd08ce08efbc",
+      "url": "https://y-xu.github.io/",
+      "title": "Yang Xu个人主页（USTC）",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2c5b608dcb70f648",
+      "url": "https://icourse.club/teacher/17190/",
+      "title": "许杨 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sffba8e7fb4387816",
+      "url": "https://icourse.club/course/22510/",
+      "title": "数理逻辑基础（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s326cedefd585c23f",
+      "url": "https://icourse.club/course/24187/",
+      "title": "数理逻辑基础（许杨, 刘建春） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sabd4d66da5c56580",
+      "url": "https://int-ustc.github.io/",
+      "title": "中国科学技术大学智能网络与系统课题组（USTC-INT）：团队主页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s223432515f683efb",
+      "url": "https://int-ustc.github.io/member.html",
+      "title": "中国科学技术大学智能网络与系统课题组（USTC-INT）：团队成员",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfbfb5cd7dc560580",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:38:21.522Z",
+      "content_hash": "b215839e325f85d44c6a5238c33ede5054952b56d3aecc64cd0016cfc4623fb3",
+      "coverage": "full",
+      "evidence_hash": "c156a06a6d2e303ce4be18c8acf4d0f9a43e3400ae6a65059726f3cf29988b52"
+    },
+    {
+      "source_id": "scb591a792e524b00",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/zsxx/171125/list/index.htm",
+      "title": "中国科学技术大学 许杨--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6b731e082f7a6ba9",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/skxx/171122/list/index.htm",
+      "title": "中国科学技术大学 许杨--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s18fdf73de6a0a016",
+      "url": "https://pi-review.com/pis/12449",
+      "title": "许杨 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:33:08.459Z",
+      "content_hash": "215aea987bf0c06ce18505151446e299b542825e0178c0fc82494c6cf8ca2a28",
+      "coverage": "structured",
+      "evidence_hash": "f67ee843f5d7e4d1e5d86481ae6296803ed2a628e2760c8112d6bed96f94e5ab"
+    },
+    {
+      "source_id": "s0ad8391973a5200c",
+      "url": "https://icourse.club/course/24187/#review-84399",
+      "title": "数理逻辑基础 2024春学生点评（#review-84399） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc422ef362fcb8368",
+      "url": "https://icourse.club/course/24187/#review-86176",
+      "title": "数理逻辑基础 2024春学生点评（#review-86176） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2b7f752ffc508fbb",
+      "url": "https://icourse.club/course/24187/#review-86178",
+      "title": "数理逻辑基础 2024春学生点评（#review-86178） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd4d0c7349673adda",
+      "url": "https://icourse.club/course/24187/#review-86197",
+      "title": "数理逻辑基础 2024春学生点评（#review-86197） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s29249d4676306c00",
+      "url": "https://icourse.club/course/24187/#review-86327",
+      "title": "数理逻辑基础 2024春学生点评（#review-86327） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s32b2b40c2b7bad61",
+      "url": "https://icourse.club/course/24187/#review-86300",
+      "title": "数理逻辑基础 2024春学生点评（#review-86300） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s457f3ce28177d9bb",
+      "url": "https://icourse.club/course/22510/#review-94527",
+      "title": "数理逻辑基础 2025春学生点评（#review-94527） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s938b3dc50722ed3b",
+      "url": "https://icourse.club/course/22510/#review-95459",
+      "title": "数理逻辑基础 2025春学生点评（#review-95459） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s489a33313d94f926",
+      "url": "https://icourse.club/course/22510/#review-96310",
+      "title": "数理逻辑基础 2025春学生点评（#review-96310） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se5348e6bc9fe0e15",
+      "url": "https://icourse.club/course/22510/#review-96064",
+      "title": "数理逻辑基础 2025春学生点评（#review-96064） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s94ee2137a4624dd4",
+      "url": "https://icourse.club/course/22510/#review-92145",
+      "title": "数理逻辑基础 2025春学生点评（#review-92145） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9f9097da3239a22c",
+      "url": "https://icourse.club/course/22510/#review-95513",
+      "title": "数理逻辑基础 2025春学生点评（#review-95513） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see869119e981f505",
+      "url": "https://icourse.club/course/22510/#review-93294",
+      "title": "数理逻辑基础 2025春学生点评（#review-93294） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbea18152c7fd53a4",
+      "url": "https://icourse.club/course/22510/#review-93284",
+      "title": "数理逻辑基础 2025春学生点评（#review-93284） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s664c6fe6f294e8ce",
+      "url": "https://icourse.club/course/22510/#review-93313",
+      "title": "数理逻辑基础 2025春学生点评（#review-93313） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s14e2c538fa0e6289",
+      "url": "https://icourse.club/course/22510/#review-98361",
+      "title": "数理逻辑基础 2025春学生点评（#review-98361） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s25506fc003bac913",
+      "url": "https://icourse.club/course/22510/#review-93281",
+      "title": "数理逻辑基础 2025春学生点评（#review-93281） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s59d274f8b746c22b",
+      "url": "https://icourse.club/course/22510/#review-93241",
+      "title": "数理逻辑基础 2025春学生点评（#review-93241） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s27cddac8b1e8c859",
+      "url": "https://icourse.club/course/22510/#review-104722",
+      "title": "数理逻辑基础 2026春学生点评（#review-104722） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb4bd4cefb29d79b0",
+      "url": "https://icourse.club/course/22510/#review-105055",
+      "title": "数理逻辑基础 2026春学生点评（#review-105055） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b571eebe967c7bd",
+      "url": "https://icourse.club/course/22510/#review-104540",
+      "title": "数理逻辑基础 2026春学生点评（#review-104540） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s63a2ec36b2550c5a",
+      "url": "https://icourse.club/course/22510/#review-104728",
+      "title": "数理逻辑基础 2026春学生点评（#review-104728） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s84a00d70b1e159e9",
+      "url": "https://icourse.club/course/22510/#review-104749",
+      "title": "数理逻辑基础 2026春学生点评（#review-104749） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s47eb916fd6108a44",
+      "url": "https://icourse.club/course/22510/#review-104726",
+      "title": "数理逻辑基础 2026春学生点评（#review-104726） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sba948655d9bbe30f",
+      "url": "https://icourse.club/course/22510/#review-104761",
+      "title": "数理逻辑基础 2026春学生点评（#review-104761） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8441199c8f74357e",
+      "url": "https://icourse.club/course/22510/#review-104748",
+      "title": "数理逻辑基础 2026春学生点评（#review-104748） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38110c618dc965fb",
+      "url": "https://icourse.club/course/22510/#review-104707",
+      "title": "数理逻辑基础 2026春学生点评（#review-104707） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s47c031feaabfd687",
+      "url": "https://icourse.club/course/26333/",
+      "title": "智能物联网（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa49f2ecdd3e3151",
+      "url": "https://icourse.club/course/26333/#review-102325",
+      "title": "智能物联网 2026春提问帖（#review-102325） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s45081664c277cf20",
+      "url": "https://icourse.club/course/25965/",
+      "title": "“科学与社会”研讨课（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa151b26536ce82a9",
+      "url": "https://icourse.club/course/20474/",
+      "title": "代数结构（吕敏, 徐宏力, 许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se23b66fc9ae44944",
+      "url": "https://icourse.club/course/19997/",
+      "title": "代数结构（徐宏力, 许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saca3163ce559d330",
+      "url": "https://icourse.club/course/21481/",
+      "title": "离散数学（徐宏力, 许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s250cd31d1f198b95",
+      "url": "https://icourse.club/course/19856/",
+      "title": "离散数学及其应用（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s578a80a41c7a829e",
+      "url": "https://icourse.club/course/20474/#review-34800",
+      "title": "代数结构 2021春原帖（#review-34800，未提及许杨，仅作排除说明） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.218Z",
+  "verified_at": "2026-12-30T03:07:34.181Z",
+  "workflow_version": "ai-summary-v1-4814252d4c0426bb",
+  "source_version": "e4fc3c7e518d49ce3913f8bddb5d4b3480de5deed9149929ff939429909872c6",
+  "audit": "2026-12-30以read逐条打开任务[1]—[6]：教师名录JSON共2510条、第19页含许杨（a=6317，计算机科学与技术学院，副教授，主页链接一致）；中文主页各栏多为空白或0条；学院副教授名单第2页含许杨与邮箱xuyangcs@ustc.edu.cn；学院个人页与个人主页（y-xu.github.io）互证副教授、硕士生导师、教育经历、方向、代表论文与项目；PI Review为0条评价（其外链c23240a460143已410，正文用有效的c23239a460143）；教学研究/招生信息/授课信息为0条或暂无内容。评课搜索“许杨”共8门课1页，另打开教师页teacher/17190及全部8个课程页；教师页标注的教师主页与学院页一致，确认归属。22510页面标称39条点评（学期下拉16/18/6），但公开HTML实际只有33张顶层点评卡片（2026春12、2025春15、2023春6），差额未展示、不纳入；24187共6条（2024春，合署许杨、刘建春，学生原帖#review-86300说明实际由许杨授课）；2025春1条为Lean4工具帖、另1条标签2025春但发布于2026-07-20且无评分（题量大短评，学期归属存疑）；2026春4条非体验/情绪短帖（#review-101509咨询、#review-104342分享往年卷、#review-104707催出分、#review-104021仅一句情绪），其余8条含课程或给分评价；2024—2026窗口内可读33条（2024春6、2025春15、2026春12），2023春6条未纳入。20474（2021春吕敏/徐宏力/许杨合署）唯一旧帖#review-34800仅提徐、吕，未点名许杨且超窗，排除。26333（智能物联网2026春）仅1条问签到帖；25965、19997、21481、19856均0条点评。个人主页Teaching栏未更新2026春；19856学期两处口径不一（个人主页Fall 2019，评课社区2020秋）。所有引用点评锚点均在公开页HTML核对存在；未使用平台AI总结、评分推测或其他教师点评。",
+  "library": [
+    {
+      "id": "seebad570871ece88",
+      "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460143/page.htm",
+      "title": "中国科学技术大学计算机科学与技术学院：《许 杨》个人页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4503f708ce5578c7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=19&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 19 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb2e26233e8142a7",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s19a7b1569529dc05",
+      "url": "https://y-xu.github.io/",
+      "title": "Yang Xu个人主页（USTC）",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc77f8d122bf3ae69",
+      "url": "https://icourse.club/teacher/17190/",
+      "title": "许杨 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd78ba73c31892ddd",
+      "url": "https://icourse.club/course/22510/",
+      "title": "数理逻辑基础 2026春学生点评（#review-104707） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf02aec066031493c",
+      "url": "https://icourse.club/course/24187/",
+      "title": "数理逻辑基础 2024春学生点评（#review-86300） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf389b006cd77b624",
+      "url": "https://int-ustc.github.io/",
+      "title": "中国科学技术大学智能网络与系统课题组（USTC-INT）：团队主页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9dfd49677cedfb4c",
+      "url": "https://int-ustc.github.io/member.html",
+      "title": "中国科学技术大学智能网络与系统课题组（USTC-INT）：团队成员",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8f76c4e2c8e37cd5",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:38:21.522Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5dca4ea06199df30",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/zsxx/171125/list/index.htm",
+      "title": "中国科学技术大学 许杨--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9d1a3119e12fc114",
+      "url": "https://faculty.ustc.edu.cn/xuyang12/zh_CN/skxx/171122/list/index.htm",
+      "title": "中国科学技术大学 许杨--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s331bcaac293c4dc2",
+      "url": "https://pi-review.com/pis/12449",
+      "title": "许杨 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:33:08.459Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7af6667ae33620e9",
+      "url": "https://icourse.club/course/26333/",
+      "title": "智能物联网 2026春提问帖（#review-102325） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s04ee18f391f819e5",
+      "url": "https://icourse.club/course/25965/",
+      "title": "“科学与社会”研讨课（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5c18a6516f98c53e",
+      "url": "https://icourse.club/course/20474/",
+      "title": "代数结构 2021春原帖（#review-34800，未提及许杨，仅作排除说明） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scef265a8fd6cfbe3",
+      "url": "https://icourse.club/course/19997/",
+      "title": "代数结构（徐宏力, 许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s286a92225a4eae32",
+      "url": "https://icourse.club/course/21481/",
+      "title": "离散数学（徐宏力, 许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8c1124e3ddf8aefa",
+      "url": "https://icourse.club/course/19856/",
+      "title": "离散数学及其应用（许杨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:07:34.181Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17190/",
+      "status": "confirmed",
+      "basis": "评课社区教师页直接标注教师主页 https://y-xu.github.io/，与计算机学院个人页 c23239a460143 所列个人主页互链一致；学院副教授名单与学校教师名录（a=6317）均为计算机科学与技术学院副教授许杨；个人主页 Teaching 栏的课程与合授人（徐宏力）对应评课合授页；2024春合授页学生原帖 #review-86300 说明实际由许杨授课；8门课程页均挂在该教师页且课程号、学期、方向吻合，未发现同名混入。"
+    },
+    {
+      "url": "https://pi-review.com/pis/12449",
+      "status": "confirmed",
+      "basis": "页面为 Yang Xu（许杨），单位中国科学技术大学、院系计算机科学与技术学院，所填学院主页文章号 a460143 与官方个人页一致（旧栏目路径已410，正文未采用）；页面0条导师评价。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "数理逻辑基础",
+      "code": "CS200202",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22510/"
+    },
+    {
+      "name": "数理逻辑基础",
+      "code": "CS200202",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24187/"
+    },
+    {
+      "name": "代数结构",
+      "code": "01110302",
+      "terms": [
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/19997/"
+    },
+    {
+      "name": "代数结构",
+      "code": "01110302",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20474/"
+    },
+    {
+      "name": "离散数学",
+      "code": "22900102",
+      "terms": [
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21481/"
+    },
+    {
+      "name": "离散数学及其应用",
+      "code": "EIEN6001P01",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19856/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10018A",
+      "terms": [
+        "2026春",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25965/"
+    },
+    {
+      "name": "智能物联网",
+      "code": "COMP6217P02",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26333/"
+    }
+  ]
+}

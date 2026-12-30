@@ -1,0 +1,979 @@
+{
+  "author": "TwinJades",
+  "overview": "王大欣是中国科学技术大学信息学院实验教学中心的高级实验师，硕士学位 [1, 2]。教师目录没有标注她为硕士生或博士生导师 [1]。教务处公开记录里，她主持过省级一般教学研究项目“基于罗克韦尔现场总线的过程控制实验系统设计”[3]和校级教学研究项目“实验教学管理系统的研制”[4]，也是2019年安徽省教学成果一等奖“基于‘慧鱼’模型的机器人DIY实践课程”的第一完成人 [5]。她的个人主页内容很少：科学研究栏目只列了一项科研项目，研究领域、论文成果、专利、著作成果均为空 [6]；授课信息、招生信息各为0条 [7, 8]。\n\n个人主页列出的唯一项目是“面向不确定复杂环境的博弈动力学机制与智能模型”：教研室为自动化系，项目来源国家科技部，2019年12月立项，计划2023年12月完成，资助129万元，批准号2018AAA0100801；备注写着“科技创新2030 康宇老师的项目 浙江工业大学的课题”。页面发布于2021年7月，状态栏标“进行”，但计划完成时间已经过去 [9]。主页没有研究方向、论文或招生要求，想找导师或进组的学生无法从公开页面判断她是否招生、带什么方向 [6, 7, 8]。\n\n评课社区收录她21门课程条目、71条点评 [10]；按姓名搜索“王大欣”同样返回21门课，全部挂在同一教师页下 [10, 11]。2024年至2026年（截至2026年12月30日）公开发布且可读的有文字原帖共43条（《机器人DIY》两个课程页之间有一条内容几乎相同、相隔4分钟发布的重复帖，去重后约42条独立声音）；另有4条未展示正文，不计入下面的概括。各课程、各学期的样本都只有个位数到十几条，不同帖子的体验差异很大。",
+  "sections": [
+    {
+      "title": "执行器技术：气液动课件多、课前不发PPT，给分体验有分歧",
+      "text": "《执行器技术》（课程号01019701，3学分，自动化系专业核心理论课）由尚伟伟、王大欣合授 [12]。2020秋一条点名帖写明：尚伟伟负责电动部分，王大欣负责气动液动（非电动）部分 [13]；2024至2026年的帖子多只写“电动”“液动”，没有再点分工，但抱怨集中在液动部分 [12, 13]。\n\n**2025春**（学期筛选标注10条，实际可读8条）的抱怨最集中：多位学生说非电动课件课前不发，有帖估计约800页PPT只考30分 [14]；课表上已没课还补了两次课、布置最后两次作业 [14, 15]；课件不发导致听课效率低、不想去听、复习痛苦 [16, 17]。液动考试与作业的关系也有分歧：有学生听助教说“好好看作业题就差不多”，考后发现题目和背的作业题不一样 [16, 18]；也有帖子认为电动部分计算题多与作业题相似、液动仍需看作业和关键器件 [14, 18]。给分方面，2025春有人抱怨“给分是真的垃圾”“一分儿没调”、大题全做仍没拿到优秀 [19]，有人只写“为什么没有零分” [20]；也有学生出分后觉得调了分、成绩还不错 [14]，或拿到3.7 [21]。\n\n**2024春**可读2条：一条说考试比较简单，电动多为PPT内容和作业原题、液动是PPT里不需要理解的填空，最后拿4.0；另一条说“给分真不咋地” [22, 23]。**2026春**可读5条，出分反馈比2025春缓和：有学生回忆电动计算题基本是作业原题，液动考等百分比流量特性、Kv含义、三位四通中位机能等细节，最后拿到4.0并推荐助教习题课 [24]；另一人自估卷面60到70分却拿到4.0，认为老师调了分 [25]；还有人担心挂科，总评3.3，称老师“简直是奶爸” [26]。对课程用途的质疑仍在：有学生觉得课程对将来没什么用、简答填空即使认真听课也难答 [27]；另有一条只写“我真没时间陪你闹了王大欣” [28]。"
+    },
+    {
+      "title": "机器人创新实践：五周慧鱼搭建，成绩看创新，指导少",
+      "text": "《机器人创新实践》（EE300702，1学分，自动化系专业核心实验课）由王大欣、李隆合授；2024春另有王大欣单独署名的EE300701条目，目前0条点评 [29, 30]。**2025春**、**2026春**各有7条公开原帖。\n\n流程上，学生一致描述为两人一组，用慧鱼积木先按教程完成两个给定模型（塔吊和小车），再自搭一个创新装置；给定模型有现成程序，但要向老师讲解并回答提问，结课后一周交一份实验报告，重点写创新装置 [31]。课程只有五周，使用的RoboPRO软件老旧、整体像拼乐高 [32]；有学生说多数组花3到4周做完前面实验，留给创新只有一两周，零件不够、核心板最多接四个电机，限制了机械结构 [33, 34]。批评集中在指导少、基本靠自学 [35]。\n\n两位老师分两个相同的实验室各自带班 [31, 35]。帖子里的“男老师”被指验收时施压、答疑态度差；最激烈的一帖直接点名李隆，并称已投诉到校长信箱 [35, 36]。教师目录显示王大欣为女性，这些言行不能记到她名下 [1]。涉及“女老师”的反馈是：女老师相对较好（发帖人注明是听别人说的），她带的班每节课签到，名额紧 [35]；也有学生明说自己分在男老师班，“大欣老师不知道是什么情况”[33]。一条长评还记录了2026年6月的课程座谈会：发帖人原本想提议停开，但听到有同学从课中学到东西、并听老师解释选图形化编程是为避免代码报错后分不清软硬件问题，态度有所缓和 [34]。此外，有帖子转述石春在课上对王大欣的评价；14条里没有一条对王大欣本人的授课内容、指导方式给出第一手具体描述 [29, 34]。\n\n成绩明显和创新绑定：做“卷心菜投手”的拿4.0 [34]，搭“抓眼球结构”的拿4.0 [37]，做打印机的拿4.3 [38]；也有人自嘲“找到大爹＝优秀，找不到大爹＝寄”[39]。给分评价两届差别大：2025春多条称“逆天给分”“卡绩”或“不痛不痒” [40, 41, 42]；2026春有拿3.7的学生写长评说整体尚可、身边没遇到不给优秀或太低分的 [31]，也有拿3.7的学生认为课程无用、纯属必修硬吃 [32, 35]；另有一条短帖只写“防止某人因为自己得分高拉高评分”[43]。"
+    },
+    {
+      "title": "机器人DIY：半学分通识课，器材与给分分歧",
+      "text": "《机器人DIY》（EE150401，0.5学分，信息科学技术学院核心通识/通修实验课）有两个课程页：20572为王大欣、李隆合授，12747为王大欣单独署名 [44, 45]。两个页面都有2024春记录；2024年6月18日一段相同的匿名差评先后发在两个页面（相隔4分钟），统计时按同一名学生处理 [46, 47]。**2024春**两个页面共可读7条，去重后6条，分歧集中在器材和给分。\n\n批评者说线材老化、接触不良，问问题时修了半节课也没弄好 [46, 47]；套件结构耦合紧、拼好后难改，接线经常出问题，电脑系统旧（有人说是XP，有人纠正为Win7），周三晚上课接近10点 [48, 49]；有学生说第六周第一次课才通知要写报告、拍视频，想退课已来不及，最后拿3.0 [48]。反驳者说教室里线很多，坏了可以自己挑，螺丝拧紧即可，编程软件自带调试功能能定位故障；课程整体比较划水，靠创新选题拿了4.0 [50, 51]。另有学生说不用花太多时间，只想水通识的话不错 [52]。\n\n**2025春**、**2026春**合授页各只有1条公开原帖，都偏负面：2025春抱怨老师只提醒保管零件、别弄脏桌椅，不教具体内容，零件不够、控制板IO口少，图形化编程像儿童机器人比赛，给分也不满意 [53]；2026春一条把课程说成“拼图课”，认为没学到东西、老师让自学 [54]。这两条都没点名是哪位老师，又是合授课，不能据此认定王大欣本人的教学。"
+    },
+    {
+      "title": "系统与控制实验(1)：报告多、设备看运气",
+      "text": "《系统与控制实验(1)》（课程号01021704，1.5学分，自动化系专业核心实验课）由王大欣、李隆、石春合授 [55]。页面显示6人评价，公开可读5条：**2025秋**3条、**2026秋**2条。\n\n2025秋的3条里，两条说基本每次实验要写一份报告，后期要去西区做，内容用到自动控制原理、传感器原理、执行器技术知识，跟着实验手册照做即可 [56, 57]；另一条主要附了实验讲义PDF [58]。给分集中在84、85分上下，区分度不大，有学生称“经典卡84”但认为优秀率已给满 [56]，另一人估计保底82以上 [57]。\n\n**2026秋**两条都发布于9月，学期尚未结束，没有出分信息：一条吐槽电感传感器实验的示波器波形和读数一直跳、很难记 [59]；另一条说实验箱好坏随缘，好使的很快能走，不好使的就卡住，并点名“好在王大欣比李隆靠谱，不好使还去修修看”[60]。这是近三年帖子中少数直接点名王大欣的正面比较。"
+    },
+    {
+      "title": "其余课程与招生信息",
+      "text": "其余课程——系统与控制实验(2)、系统仿真建模与分析、自动化装置及系统、信息系统基础实验、现代信息技术概览等——近三年没有公开可读的学生点评 [10]。招生上，个人主页没有名额、方向或要求，教师目录也未标注导师资格 [1, 7, 8]；想报考或进组的学生需要另找院系渠道了解。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sf96de88c6591d9d2",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "91a78d0647248bbbcc863f570d50e1beb82efdece7c6c92dc9e1d202995d28e7",
+      "coverage": "structured",
+      "evidence_hash": "aa8044ed61f299131e7ff22e1973b4a5ca612abff6cbc27fb4982ec6178f5cbf"
+    },
+    {
+      "source_id": "sb62b0e4e64b250d2",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:03.159Z",
+      "content_hash": "a2be411526e76d819b97e12cdc3558814ece99b3e76c4a64d4fd414ca519d6ec",
+      "coverage": "full",
+      "evidence_hash": "2f56e0359226fd1cf7d6a406b11c781a3823f2d3c12941d942f8e10f94835984"
+    },
+    {
+      "source_id": "seeb4b8fc1f250406",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/5734.html",
+      "title": "省级教学研究项目 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf1abe7f38bd4530b",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/5749.html",
+      "title": "校级教学研究项目 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0bc4af66f7f71db6",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/11101.html",
+      "title": "我校一批教学工程项目获批2019年高等学校省级质量工程项目和成果 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa010ba8605bceee",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/zhym/72874/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s72c85a23564ceb65",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/skxx/72882/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s132ad0fcbb826f79",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/zsxx/72885/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb2bf0b7a34fa8a51",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/kyxm/72879/content/14671.htm",
+      "title": "中国科学技术大学 王大欣--中文主页-- 面向不确定复杂环境的博弈动力学机制与智能模型",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7fda9263b35b3b1",
+      "url": "https://icourse.club/teacher/922/",
+      "title": "王大欣 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seec820b57022529a",
+      "url": "https://icourse.club/search/?q=%E7%8E%8B%E5%A4%A7%E6%AC%A3",
+      "title": "搜索课程「王大欣」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb4b918dca60ef389",
+      "url": "https://icourse.club/course/12799/",
+      "title": "执行器技术（尚伟伟, 王大欣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s89b1e6a47b100552",
+      "url": "https://icourse.club/course/12799/#review-27286",
+      "title": "执行器技术 2020秋学生点评（#review-27286） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd88807b215a4bbb0",
+      "url": "https://icourse.club/course/12799/#review-92027",
+      "title": "执行器技术 2025春学生点评（#review-92027） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7bdbb3f9a17c568b",
+      "url": "https://icourse.club/course/12799/#review-92901",
+      "title": "执行器技术 2025春学生点评（#review-92901） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s207524503614eb9e",
+      "url": "https://icourse.club/course/12799/#review-93770",
+      "title": "执行器技术 2025春学生点评（#review-93770） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6590e1d5eefdd8a2",
+      "url": "https://icourse.club/course/12799/#review-93778",
+      "title": "执行器技术 2025春学生点评（#review-93778） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9d42db9f8ed81d19",
+      "url": "https://icourse.club/course/12799/#review-93789",
+      "title": "执行器技术 2025春学生点评（#review-93789） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scc50ae9661189ddd",
+      "url": "https://icourse.club/course/12799/#review-94650",
+      "title": "执行器技术 2025春学生点评（#review-94650） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0a0dcedb86336241",
+      "url": "https://icourse.club/course/12799/#review-94640",
+      "title": "执行器技术 2025春学生点评（#review-94640） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f26187f96e94062",
+      "url": "https://icourse.club/course/12799/#review-94938",
+      "title": "执行器技术 2025春学生点评（#review-94938） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s820ec6369324a307",
+      "url": "https://icourse.club/course/12799/#review-84712",
+      "title": "执行器技术 2024春学生点评（#review-84712） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc630ce4909901534",
+      "url": "https://icourse.club/course/12799/#review-84709",
+      "title": "执行器技术 2024春学生点评（#review-84709） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0b914b06874ab501",
+      "url": "https://icourse.club/course/12799/#review-103187",
+      "title": "执行器技术 2026春学生点评（#review-103187） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7c6ce6becb4a342e",
+      "url": "https://icourse.club/course/12799/#review-102950",
+      "title": "执行器技术 2026春学生点评（#review-102950） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa1845b0a945574d1",
+      "url": "https://icourse.club/course/12799/#review-103748",
+      "title": "执行器技术 2026春学生点评（#review-103748） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2a746a2892ff8a9f",
+      "url": "https://icourse.club/course/12799/#review-105097",
+      "title": "执行器技术 2026春学生点评（#review-105097） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s69e2d7d3239277e8",
+      "url": "https://icourse.club/course/12799/#review-102903",
+      "title": "执行器技术 2026春学生点评（#review-102903） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s55326ed09c717433",
+      "url": "https://icourse.club/course/24523/",
+      "title": "机器人创新实践（王大欣, 李隆） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0720c677bc177f39",
+      "url": "https://icourse.club/course/24196/",
+      "title": "机器人创新实践（王大欣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4828969660776392",
+      "url": "https://icourse.club/course/24523/#review-102676",
+      "title": "机器人创新实践 2026春学生点评（#review-102676） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7214cb4ab90802a0",
+      "url": "https://icourse.club/course/24523/#review-102686",
+      "title": "机器人创新实践 2026春学生点评（#review-102686） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3a2a8f944d231d3f",
+      "url": "https://icourse.club/course/24523/#review-105103",
+      "title": "机器人创新实践 2026春学生点评（#review-105103） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9a92dd74c2218a11",
+      "url": "https://icourse.club/course/24523/#review-102685",
+      "title": "机器人创新实践 2026春学生点评（#review-102685） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa8386e929d1bc5d2",
+      "url": "https://icourse.club/course/24523/#review-102706",
+      "title": "机器人创新实践 2026春学生点评（#review-102706） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s19ff967856ca2720",
+      "url": "https://icourse.club/course/24523/#review-102358",
+      "title": "机器人创新实践 2026春学生点评（#review-102358） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2965a74a05fb7319",
+      "url": "https://icourse.club/course/24523/#review-94947",
+      "title": "机器人创新实践 2025春学生点评（#review-94947） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s13488e2315765aa7",
+      "url": "https://icourse.club/course/24523/#review-97168",
+      "title": "机器人创新实践 2025春学生点评（#review-97168） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s25be5374d22679ea",
+      "url": "https://icourse.club/course/24523/#review-94702",
+      "title": "机器人创新实践 2025春学生点评（#review-94702） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b617d5f992e4f71",
+      "url": "https://icourse.club/course/24523/#review-94698",
+      "title": "机器人创新实践 2025春学生点评（#review-94698） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb5cb02060c5e99a1",
+      "url": "https://icourse.club/course/24523/#review-94418",
+      "title": "机器人创新实践 2025春学生点评（#review-94418） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa6233d7e56bc2d46",
+      "url": "https://icourse.club/course/24523/#review-94695",
+      "title": "机器人创新实践 2025春学生点评（#review-94695） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37ced935b1267bea",
+      "url": "https://icourse.club/course/24523/#review-102678",
+      "title": "机器人创新实践 2026春学生点评（#review-102678） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s86b74cb5374f242d",
+      "url": "https://icourse.club/course/20572/",
+      "title": "机器人DIY（王大欣, 李隆） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sff2bc58023e4ffbd",
+      "url": "https://icourse.club/course/12747/",
+      "title": "机器人DIY（王大欣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b80312857abac62",
+      "url": "https://icourse.club/course/12747/#review-84598",
+      "title": "机器人DIY 2024春学生点评（#review-84598） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0db0897f1c57f40d",
+      "url": "https://icourse.club/course/20572/#review-84599",
+      "title": "机器人DIY 2024春学生点评（#review-84599） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s24c425024f7ad00a",
+      "url": "https://icourse.club/course/12747/#review-83674",
+      "title": "机器人DIY 2024春学生点评（#review-83674） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4ee722e7f39d401a",
+      "url": "https://icourse.club/course/12747/#review-84572",
+      "title": "机器人DIY 2024春学生点评（#review-84572） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s120aa6832e862ac3",
+      "url": "https://icourse.club/course/12747/#review-84612",
+      "title": "机器人DIY 2024春学生点评（#review-84612） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0cc96c7d9212f400",
+      "url": "https://icourse.club/course/12747/#review-84606",
+      "title": "机器人DIY 2024春学生点评（#review-84606） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seea71f5affcffc34",
+      "url": "https://icourse.club/course/20572/#review-84663",
+      "title": "机器人DIY 2024春学生点评（#review-84663） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdc6362933a59e5e8",
+      "url": "https://icourse.club/course/20572/#review-94424",
+      "title": "机器人DIY 2025春学生点评（#review-94424） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s13b88eda6a1240a0",
+      "url": "https://icourse.club/course/20572/#review-106338",
+      "title": "机器人DIY 2026春学生点评（#review-106338） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb6057868669ee9c9",
+      "url": "https://icourse.club/course/23440/",
+      "title": "系统与控制实验(1)（王大欣, 李隆, 石春） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s73e1d9e3b1880e81",
+      "url": "https://icourse.club/course/23440/#review-101416",
+      "title": "系统与控制实验(1) 2025秋学生点评（#review-101416） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s33fd7582df15917a",
+      "url": "https://icourse.club/course/23440/#review-97130",
+      "title": "系统与控制实验(1) 2025秋学生点评（#review-97130） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf973c74226341d6b",
+      "url": "https://icourse.club/course/23440/#review-104678",
+      "title": "系统与控制实验(1) 2025秋学生点评（#review-104678） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6bd2c5605de6fc8b",
+      "url": "https://icourse.club/course/23440/#review-106570",
+      "title": "系统与控制实验(1) 2026秋学生点评（#review-106570） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s16c08ee348f2eab7",
+      "url": "https://icourse.club/course/23440/#review-106365",
+      "title": "系统与控制实验(1) 2026秋学生点评（#review-106365） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.168Z",
+  "verified_at": "2026-12-30T02:55:58.661Z",
+  "workflow_version": "ai-summary-v1-4814252d4c0426bb",
+  "source_version": "e3ae1b72fb316d91019c940cb894296b40a278ad35b7346810e58bac29e6279f",
+  "audit": "2026-12-30以read逐一打开任务三条原链接及个人主页全部栏目页；[1]教师名录JSON共2510人/26页，第14页仅一位王大欣（a=3247，信息学院实验教学中心，高级实验师，女，导师栏空，主页链接一致）。[2]主页仅有1个项目，其余栏目为空。[3]搜索“王大欣”3页共21门课全读。评课社区teacher/922显示21门课、71条点评；全部21个课程页均已打开（8个有点评、13个确认空点评），课程页无分页；学期筛选用页面真实term代码逐一核对。教师页71条=公开可见文字帖67条+仅评分无文字4条（12799两条2025春、23440一条2025秋、12747一条2024春）；各页标注与实展差额可由4条纯评分解释，20572学期筛选2024春标3实展2（总评分5、5条文字均在，原因不明，未计入）。2024–2026年有文字原帖43条（去重84598/84599重复后42条），按课程学期逐条读完原帖并保留#review锚点。身份交叉证据：目录唯一、主页项目教研室自动化系与评课课程群一致、教务处5734/5749载其省级/校级教研项目、11101载其2019省级教学成果一等奖第一完成人且共同完成人李隆/石春等与评课合授名单一致、学生原帖106365直接点名。平台AI总结、平均分和评分标签均未作为评价依据，未打开浏览器标签。",
+  "library": [
+    {
+      "id": "s84ad311bead5ff02",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb1d9fb5db3d45a29",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:03.159Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfd94f45e218aeff0",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/5734.html",
+      "title": "省级教学研究项目 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7bda3b38330fa6af",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/5749.html",
+      "title": "校级教学研究项目 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s837e3ca30255b05c",
+      "url": "https://www.teach.ustc.edu.cn/education/edu-achievement/11101.html",
+      "title": "我校一批教学工程项目获批2019年高等学校省级质量工程项目和成果 : 中国科学技术大学教务处",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s22c023ddfdf95cf0",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/zhym/72874/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s31673a487bc7dbe7",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/skxx/72882/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9f08d61356a99a2a",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/zsxx/72885/list/index.htm",
+      "title": "中国科学技术大学 王大欣--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7c0931e19e805150",
+      "url": "https://faculty.ustc.edu.cn/wangdaxin/zh_CN/kyxm/72879/content/14671.htm",
+      "title": "中国科学技术大学 王大欣--中文主页-- 面向不确定复杂环境的博弈动力学机制与智能模型",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6e74de630ac5f1f3",
+      "url": "https://icourse.club/teacher/922/",
+      "title": "王大欣 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s14e438a9072d8d0e",
+      "url": "https://icourse.club/course/12799/",
+      "title": "执行器技术 2026春学生点评（#review-102903） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66dbf038e90c129c",
+      "url": "https://icourse.club/course/24523/",
+      "title": "机器人创新实践 2026春学生点评（#review-102678） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8cd215de062810ea",
+      "url": "https://icourse.club/course/24196/",
+      "title": "机器人创新实践（王大欣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48b61e8c968a24da",
+      "url": "https://icourse.club/course/20572/",
+      "title": "机器人DIY 2026春学生点评（#review-106338） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5e15429ec463a089",
+      "url": "https://icourse.club/course/12747/",
+      "title": "机器人DIY 2024春学生点评（#review-84606） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf00c9c557dca99a9",
+      "url": "https://icourse.club/course/23440/",
+      "title": "系统与控制实验(1) 2026秋学生点评（#review-106365） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:55:58.661Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/922/",
+      "status": "confirmed",
+      "basis": "教师目录2510人中仅一位王大欣（a=3247，信息学院实验教学中心，高级实验师，女，主页链接一致，硕博导师栏为空）；teacher/922名下21门课全部为自动化系或信息学院实验实践课，合授名单中的李隆、石春等与2019年安徽省教学成果一等奖“基于‘慧鱼’模型的机器人DIY实践课程”完成人及教务处教研项目记录一致；学生原帖#review-106365直接点名王大欣，21个课程页的教师链接均指向teacher/922，无同名第二人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "执行器技术",
+      "code": "01019701",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021秋",
+        "2020秋",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12799/"
+    },
+    {
+      "name": "机器人创新实践",
+      "code": "EE300702",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24523/"
+    },
+    {
+      "name": "机器人创新实践",
+      "code": "EE300701",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24196/"
+    },
+    {
+      "name": "机器人DIY",
+      "code": "EE150401",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2021夏"
+      ],
+      "url": "https://icourse.club/course/20572/"
+    },
+    {
+      "name": "机器人DIY",
+      "code": "EE150401",
+      "terms": [
+        "2024春",
+        "2023春",
+        "2022夏",
+        "2022春",
+        "2019夏",
+        "2018夏",
+        "2017夏",
+        "2016夏"
+      ],
+      "url": "https://icourse.club/course/12747/"
+    },
+    {
+      "name": "系统与控制实验(1)",
+      "code": "01021704",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23440/"
+    },
+    {
+      "name": "系统与控制实验(1)",
+      "code": "01021701",
+      "terms": [
+        "2022秋",
+        "2022春",
+        "2021秋",
+        "2021春",
+        "2020秋",
+        "2020春",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12798/"
+    },
+    {
+      "name": "系统与控制实验(1)",
+      "code": "01016101",
+      "terms": [
+        "2011秋",
+        "2010秋",
+        "2009秋",
+        "2008秋",
+        "2006秋"
+      ],
+      "url": "https://icourse.club/course/5386/"
+    },
+    {
+      "name": "系统与控制实验(1)",
+      "code": "01006601",
+      "terms": [
+        "2015秋",
+        "2014秋",
+        "2012秋"
+      ],
+      "url": "https://icourse.club/course/5387/"
+    },
+    {
+      "name": "系统与控制实验（1）",
+      "code": "01021709",
+      "terms": [
+        "2020春",
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18019/"
+    },
+    {
+      "name": "系统与控制实验(2)",
+      "code": "01019004",
+      "terms": [
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/12435/"
+    },
+    {
+      "name": "系统与控制实验(2)",
+      "code": "010190",
+      "terms": [
+        "2015秋",
+        "2014秋",
+        "2014春",
+        "2013春",
+        "2011秋",
+        "2010秋",
+        "2009秋",
+        "2008秋",
+        "2007秋",
+        "2006秋",
+        "2005秋"
+      ],
+      "url": "https://icourse.club/course/5389/"
+    },
+    {
+      "name": "系统与控制实验(4)",
+      "code": "010164",
+      "terms": [
+        "2008秋"
+      ],
+      "url": "https://icourse.club/course/5396/"
+    },
+    {
+      "name": "执行器技术",
+      "code": "01019701",
+      "terms": [
+        "2014秋",
+        "2013秋"
+      ],
+      "url": "https://icourse.club/course/2590/"
+    },
+    {
+      "name": "自动化装置及系统",
+      "code": "CNY532401",
+      "terms": [
+        "2018春",
+        "2017春",
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/5911/"
+    },
+    {
+      "name": "信息系统基础实验",
+      "code": "21051101",
+      "terms": [
+        "2008秋"
+      ],
+      "url": "https://icourse.club/course/577/"
+    },
+    {
+      "name": "系统仿真建模与分析",
+      "code": "CONT6412P01",
+      "terms": [
+        "2022春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/5401/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007102",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/14419/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007103",
+      "terms": [
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/18087/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007102",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/18694/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007105",
+      "terms": [
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/19643/"
+    }
+  ]
+}

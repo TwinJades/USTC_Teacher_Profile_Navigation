@@ -1,0 +1,763 @@
+{
+  "author": "TwinJades",
+  "overview": "邢凯是中国科学技术大学计算机科学与技术学院副教授 [1]。他的中文主页显示职称为副教授、毕业院校为乔治华盛顿大学 [2]。学院教师介绍写他1981年7月生，2003年在中国科大计算机科学与技术系获学士学位后，赴乔治华盛顿大学取得硕士、博士学位，曾于国际货币基金组织从事全球金融资本监控及数据挖掘相关工作 [3]。学院副教授名录列出的邮箱是 kxing@ustc.edu.cn，教师详细页标注他为硕士生导师 [4, 5]。评课社区上他名下有5门课 [6]：春季的《操作系统原理与设计（H）》是计算机科技英才班专业核心课，另外还开《量化金融工程：从理论到实践》和《面向交叉学科的Python程序设计与跨学科实践》两门3学分自由选修；更早还参与合授《计算机导论》，也开过新生“科学与社会”研讨课 [6]。近三年的学生反馈几乎都集中在操作系统课上，另外两门课的评价少得多。",
+  "sections": [
+    {
+      "title": "研究：无线网络、隐私保护感知与金融数据",
+      "text": "学院教师介绍把研究方向分为理论研究和系统研究两部分，涵盖物联网/互联网、大数据与云计算、金融和医学数据挖掘、群智感知，以及无人机、无人车、IC设计和操作系统等 [3]。早期论文里，他关注无线传感器网和移动自组网中的安全与组网问题，例如实时检测传感器网络中的克隆攻击（ICDCS 2008）、把移动自组网中复制节点的检测从时间域转到空间域（INFOCOM 2010）、用叠加码为多射频多信道无线Mesh网络分配信道（Mobicom 2007），还涉及多路径路由恢复和分布式连通支配集 [3, 7]。\n\n参与式感知是他后来的一条主线：用户愿意共同提供数据做建模或聚类，但不想暴露各自的原始数据。他在INFOCOM发表参与式感知中相互隐私保护的回归建模，2017年在IEEE Transactions on Industrial Informatics发表该场景下相互隐私保护的k-means聚类，并担任第一作者和通讯作者 [8, 9]。2019年发表在EURASIP Journal on Wireless Communications and Networking的MRCS工作针对大规模环境物联网：时空数据稀疏且稀疏程度会变化，全量回传太贵，他作为通讯作者用矩阵恢复做压缩采样 [8, 10]。车联网方面，主页项目栏列了三个面向交通安全的车载自组网项目（实时可靠MAC协议、实时信道分配、高度实时可靠通信），状态均为完成；早期主页还展示过道路安全车载通信和基于WiFi的移动视频监控演示 [7, 11]。金融数据方向的经历与他在IMF的工作相连，主页还挂着两项标为“进行”的横向项目：中国公募基金市场数据分析报告（2018年立项，3.3万元）和基于信息港的基础设施级网络引擎服务咨询（2019年立项，计划2024年完成，资助100万元）[11, 12, 13]。\n\n学院教师页列出的代表性论著停在2007–2010年前后，其中称他发表论文80余篇、70多篇被SCI和EI收录、单篇他引最高200余次，2013年获Intel全球青年学者奖励（共22人）[3]。这些是页面当时的口径，不宜直接当作近年的成果数字。"
+    },
+    {
+      "title": "操作系统原理与设计（H）：给分好，压力在大作业",
+      "text": "《操作系统原理与设计（H）》课程号01170501，4学分，是计算机科技英才班专业核心课，春季开课 [14]。2026春课程主页写明讲师为邢凯，考核方式为开卷笔试；实验从实验零到实验四共五次，主题是预备知识、裁剪Linux内核、编写Shell、并发编程和大模型推理系统，要求用C/C++/Rust，不允许用Go，每人有一次延期一周的机会；主页还写了AI使用政策，允许用大模型和agent，但要求关键改动提供测试或基准、运行trace和AI过程日志，实验附加分与这些记录挂钩 [15]。评课社区课程页显示47人评价、48条点评，并注明有4位用户曾删除点评；当前公开可读的45条原帖中，**2024春**5条、**2025春**10条、**2026春**3条 [14]。\n\n课堂评价比较分化。**2025春**有学生说老师讲的内容挺丰富，但语速偏慢、像在念PPT，自己一直没产生听课的欲望，点名似乎也不做记录 [16]。**2026春**有学生认为老师有想法、部分课件立意高，但自己听不懂，还觉得虚拟文件系统等靠后章节的课件有AI生成痕迹 [17]；另一位按兴趣选课的学生说大作业累、其他还好，并留下“邢老师对GPU的了解貌似不是很多”的印象 [18]。也有**2025春**学生持相反看法：自学资料丰富的知识到处都能学，OSH提供完整项目训练的机会更稀缺，虽然它确实不能带人一步步入门操作系统 [19]。\n\n大作业是课程重心。**2025春**一位学生列出的构成是实验20%（5次取最高4次，含选做可到120%）、期末开卷30%、大作业50%、课堂互动附加5%；大作业5–6人一组，开学一两周内组队，中期和期末都要答辩 [19]。选题范围很开，**2024春**有学生整理了当年的题目，包括Ray加大模型分布式部署优化、用Rust改写Harmony LiteOS或FreeRTOS、用Rust重写Linux的bpf_trace模块、受AIOS启发的文件系统等 [20]；**2025春**有辅修学生做的是基于STM32F103和Renode的嵌入式多核多任务操作系统，最后三天赶工，反复提醒后来人“小步快跑” [21]。**2024春**也有人觉得实验多靠往年学长的仓库，和课堂比较脱节，大作业从学期初就要开始，老师会经常催进度 [22]。\n\n学生对大作业的体验很依赖选题和队友。**2025春**有人说给分虽好，但大作业一言难尽，选题不合适会痛苦一学期 [23]；有人说组员整体基础弱时会感到绝望，最大要点是选个能带队的队友 [24]；**2026春**有人承认作业基本靠组长承担、代码由AI生成，答辩时面对提问脑袋空空 [17]。正面的说法则认为，这门课的大作业不像普通作业有标准答案：**2025春**一位学生说它折磨得自己几度想放弃，却也像提前经历科研或工作的日常 [19]；同届另一位认为当年9个组里至少四五组做出了实在的东西，只后悔没有从期中就开始推进 [16]。**2024春**有人强调跟老师沟通选题很有价值，老师很有耐心，下课后会留下来讨论，也能线上咨询 [20]。助教体验也不一致：**2024春**有学生夸丁助教问问题秒回 [25]，**2025春**有人抱怨助教“跟消失了一样” [26]。\n\n考试是开卷笔试，两个半小时，题量大，多位学生说写不完 [16, 19]。**2024春**有学生建议优先做分值大的题，给最后30分的分析设计题留足时间，并说当年题目与往年题有重合 [22]；有学生说老师最后一节课会展示并讲往年题，不少题型一样 [20]。**2025春**有学生提醒当年试卷与前几年差别较大，往年题参考价值有限 [16]；**2026春**有学生则发现多线程/线程池与事件驱动、阻塞与非阻塞I/O等题与前一年几乎一样，建议拍下最后一节课的往年题 [17]；考前还有人发帖说复习不下去，助教回帖安慰开卷别太慌 [27]。给分方面，好评是主流：**2024春**有人说“给分的神”，但特别提醒并不是全体4.3，期末仍有占比 [25]；同年也有人泼冷水说“全给4.3”的传说是假的，并劝后来者大作业别跟风做AIOS [28]。**2025春**多条点评在出分后肯定老师 [16, 26]；也有人最初把给分评为“一般”、出分后自称“邢奴” [29]；**2026春**有人说“奶量非常充足”，另一位说这是自己该学期唯一一门4.3 [17, 18]。以上只统计未登录状态下公开可读的点评，删除的点评未计入。"
+    },
+    {
+      "title": "量化金融工程与 Python 课：近三年样本很少",
+      "text": "《量化金融工程：从理论到实践》课程号CS150401，3学分，素能拓展自由选修，开课单位计算机科学与技术系，2018春至2026春均有开课记录 [30]。课程页显示8人评价、8条点评并注明1位用户曾删除点评；当前可读7条，其中2024春、2025春没有点评，**2026春**只有1条 [30, 31]。这位学生原本想学量化，听完第一节课就判断大概率学不到什么，之后没再去听课；他记得似乎没有点名，期中是找一篇论文写读书报告，期末大作业做了深度学习相关内容，给分很好，最终评价为“给分不错的水课” [31]。只有一位学生反馈，无法据此判断现在的课堂质量。\n\n较早的点评能说明这门课长期的结构，但不能直接代表近三年。2018–2023年的原帖提到，课程以PPT讲金融发展史、证券投资理论、量化交易策略、期权期货等内容，作业通常是期中读一篇量化金融论文写报告、期末做一个编程项目 [32, 33, 34, 35]。多位学生说课件不公开或中英混杂，课上不教Python，完成作业主要靠自学 [32, 33]。分歧在于课堂值不值得听：**2019春**有学生批评讲课像念PPT、知识点杂、期中论文难度被认为过高，但也承认给分良心，成绩拖到第二学期才出 [33]；**2021春**有学生认为3学分相对任务量性价比高，期中调研论文约花12小时，期末移植已有的强化学习代码做股票预测约花8小时，最后拿4.0 [34]；**2023春**有学生说课堂别抱太多期待，但两次作业学到不少东西，给分超好，老师人客气，找金融实习也可以找他 [32]；**2018春**的点评则强调课程需要统计和Python基础，不是水课，认真做给分好 [35]。这些旧帖的共同点是作业驱动、自学比重大、给分口碑较好。\n\n《面向交叉学科的Python程序设计与跨学科实践》课程号CS151401，3学分，素能拓展自由选修，开课单位也是计算机科学与技术系，2021春至2026春有开课记录 [36]。课程页显示16人评价、17条点评并注明2位用户曾删除点评；当前可读16条，**2024春**没有点评，**2025春**只有1条实质反馈，**2026春**只有一条求课程群号的留言 [36, 37, 38]。那条**2025春**的点评发布于2026年3月，说任务量很大、课上全是理论、没有实践环节，自己level 4和level 5做了AI贪吃蛇和“AI科大生活助手”，最后得3.0，并把难度、作业量、给分和收获分别评为困难、很多、杀手和没有 [37]。\n\n更早的反馈集中在**2021春**和**2022春**，那时课程页的评分就已经偏低。作业结构是5个分难度等级的小作业加一个小组大作业。学生抱怨最多的是要求不清楚、过程几乎没有反馈：**2021春**有人连问“作业要求能不能出个pdf说清楚”，说同一level内难度方差很大 [39]；也有人写道要求从来不讲清楚，不同渠道打听可能还不一样，level 4、5要自己下载参考代码跑，跑了二十多个才找到一个不缺包又没有语法错误的，最后拿了4.0 [40]。**2022春**一位学生记录了时间线：五个小作业和小组大作业四月布置、七月初截止，中间没有任何要求或反馈，组队全靠自己；那学期因疫情全程线上，老师待在苏州研究院，课上用PPT配合运行代码讲，前半是Python基础和常用库，后半涉及爬虫 [41]。给分和出分时间也是争议点：多位**2022春**学生说成绩拖到下一学期才出，评分标准不透明，相同工程量的小作业出现3.0、3.3、4.0，有人把网上AI课程的大作业照搬过来拿4.0，按老师推荐列表做的只拿3.3 [42, 43]。也有正面评价：**2021春**有人说认真做能学到东西、老师提问会回复、最后拿4.0 [40]；**2023春**一条2024年1月发布的点评说给分超好，主要得有想法，实现可以在GitHub上找现成内容拼接 [44]。这些是较早学期的反馈，近三年样本太少，不能默认课程做法完全没变。\n\n另外两门课在评课社区没有可引用的学生评价：与蒋凡、唐珂合授的《计算机导论》只列出2012秋，页面显示暂无评价 [45]；《新生“科学与社会”研讨课》列出2018秋至2020春，也没有点评 [46]。合授课的点评即使存在也不归到个人，但这两页本身没有可读内容，无法判断他在其中的教学表现或分工。"
+    },
+    {
+      "title": "招生、学生培养与联系",
+      "text": "教师名录和教师详细页都只标他为硕士生导师，没有博士生导师标记 [1, 5]。个人主页的招生信息栏为空，没有列出招生方向、名额或要求 [47]。公开页面没有说明是否接收本科生进组或当年名额，需要向本人确认；学院页面公布的邮箱是 kxing@ustc.edu.cn [3, 4]。\n\n学院教师页记载了学生培养情况：已毕业本科生均出国深造，去向包括CMU、哈佛、UT Austin、UCLA、香港科技大学等；已毕业研究生5人，其中3人国内就业、2人出国深造；学生中获郭沫若奖学金2人、国家奖学金3人 [3]。该页没有更新年份，这些是发布时的历史记录，不代表现在的名额或去向。导师评价平台PI Review上也有他的页面，显示0条评价，因此没有可核实的导师指导反馈 [48]。本科生接触他研究的主要窗口还是课程项目：OSH的大作业要自己选题、做调研并参加中期和期末答辩 [19, 20]，量化金融课要读论文和做编程项目 [32, 35]；**2018春**和**2023春**的旧点评还提到，他会帮学生推荐金融方向的实习 [32, 35]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s6c8ce5851de369e0",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "19c5fbb61111e764228aa0d56c253810908c3772db4a23982e8813c2b1e39809",
+      "coverage": "structured",
+      "evidence_hash": "a4c724db61fbcdbfdd22c974e23dbc185f8deb757ed9d5af5740ad66267ec32c"
+    },
+    {
+      "source_id": "s8097f1edbb28050e",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.442Z",
+      "content_hash": "3f20091d3b785b3b3183a4ee8e97e56a473cc9bc5ddcf1b0e48a47933685c646",
+      "coverage": "full",
+      "evidence_hash": "e87cba360f35ef8a19ae7dc1ab0ba91e4ff7040cce6d9cf2cb41230b0d19f731"
+    },
+    {
+      "source_id": "s86301794bc38918f",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460140/page.htm",
+      "title": "邢 凯 - 中国科学技术大学计算机科学与技术学院教师介绍",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4388cc0d60d4377e",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "content_hash": "88a8162fad94427515683afae6ede48cf4e027b19f56cf6b7e7ecf87723af13d",
+      "coverage": "structured",
+      "evidence_hash": "0784a83fe1c941a3c0ae76811b6458db69be772d613cae85c36dd00f83bd277e"
+    },
+    {
+      "source_id": "s8577737cd7c031a5",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/jsxx/75753/jsxx/jsxx.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--教师详细",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd34320c163407f30",
+      "url": "https://icourse.club/teacher/1213/",
+      "title": "邢凯 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa72f855758fa4969",
+      "url": "http://staff.ustc.edu.cn/~kxing/",
+      "title": "Kai Xing's Homepage",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11d8fe69b1f95b1f",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s521cbd07efceaf21",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/content/9242.htm",
+      "title": "Mutual Privacy Preserving k-Means Clustering in Social Participatory Sensing - 邢凯中文主页",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6fb2bd42c1338349",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/content/8654.htm",
+      "title": "MRCS: matrix recovery-based communication-efficient compressive sampling on temporal-spatial data of dynamic-scale sparsity in large-scale environmental IoT networks - 邢凯中文主页",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s082c45d307ba16e6",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc9999fec1b3f72aa",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/content/18349.htm",
+      "title": "中国公募基金市场数据分析报告 - 邢凯中文主页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7b73a98740bb593",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/content/18612.htm",
+      "title": "基于信息港的基础设施级网络引擎服务咨询 - 邢凯中文主页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s768bf081842fa4c1",
+      "url": "https://icourse.club/course/2681/",
+      "title": "操作系统原理与设计(H)（邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d82eb290d77a22d",
+      "url": "https://osh-2026.github.io/",
+      "title": "USTC OSH 2026 课程主页",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s291232dafba32db9",
+      "url": "https://icourse.club/course/2681/#review-94377",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-94377 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83aaff5196a72109",
+      "url": "https://icourse.club/course/2681/#review-105000",
+      "title": "操作系统原理与设计(H)（邢凯）2026春点评 #review-105000 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd8f2d2d51e7924cb",
+      "url": "https://icourse.club/course/2681/#review-106544",
+      "title": "操作系统原理与设计(H)（邢凯）2026春点评 #review-106544 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfadf579eee18c977",
+      "url": "https://icourse.club/course/2681/#review-95974",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-95974 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a9452da12c5768f",
+      "url": "https://icourse.club/course/2681/#review-87210",
+      "title": "操作系统原理与设计(H)（邢凯）2024春点评 #review-87210 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd00e9fb2e1f8f080",
+      "url": "https://icourse.club/course/2681/#review-93712",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-93712 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d81d290d45bb545",
+      "url": "https://icourse.club/course/2681/#review-87446",
+      "title": "操作系统原理与设计(H)（邢凯）2024春点评 #review-87446 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3c8f1b0eadcff6cf",
+      "url": "https://icourse.club/course/2681/#review-95978",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-95978 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbc8386aae42e9b6f",
+      "url": "https://icourse.club/course/2681/#review-94120",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-94120 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s53b02de162515456",
+      "url": "https://icourse.club/course/2681/#review-83448",
+      "title": "操作系统原理与设计(H)（邢凯）2024春点评 #review-83448 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s67ceaaf613a27289",
+      "url": "https://icourse.club/course/2681/#review-95975",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-95975 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3c61ae97755a4c46",
+      "url": "https://icourse.club/course/2681/#review-103427",
+      "title": "操作系统原理与设计(H)（邢凯）2026春点评 #review-103427 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saf2fabca9aa98ac0",
+      "url": "https://icourse.club/course/2681/#review-87211",
+      "title": "操作系统原理与设计(H)（邢凯）2024春点评 #review-87211 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec019e63e593b0a1",
+      "url": "https://icourse.club/course/2681/#review-92975",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-92975 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9608c3bf530c73fe",
+      "url": "https://icourse.club/course/13717/",
+      "title": "量化金融工程：从理论到实践（邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1d7b46229c54ab10",
+      "url": "https://icourse.club/course/13717/#review-105002",
+      "title": "量化金融工程：从理论到实践（邢凯）2026春点评 #review-105002 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sad39fbe5e72961ba",
+      "url": "https://icourse.club/course/13717/#review-68896",
+      "title": "量化金融工程：从理论到实践（邢凯）2023春点评 #review-68896 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s154aa4c96b390850",
+      "url": "https://icourse.club/course/13717/#review-15356",
+      "title": "量化金融工程：从理论到实践（邢凯）2019春点评 #review-15356 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s722f9efbb2d34b43",
+      "url": "https://icourse.club/course/13717/#review-36556",
+      "title": "量化金融工程：从理论到实践（邢凯）2021春点评 #review-36556 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfc67124a0f84208a",
+      "url": "https://icourse.club/course/13717/#review-9328",
+      "title": "量化金融工程：从理论到实践（邢凯）2018春点评 #review-9328 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6e36824be1929515",
+      "url": "https://icourse.club/course/20044/",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7a74b8bc94775780",
+      "url": "https://icourse.club/course/20044/#review-101890",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2025春点评 #review-101890 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbde3d1d07aedf194",
+      "url": "https://icourse.club/course/20044/#review-101780",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2026春留言 #review-101780 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc9de8cef0611850f",
+      "url": "https://icourse.club/course/20044/#review-48640",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2021春点评 #review-48640 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s033297e6e0264a18",
+      "url": "https://icourse.club/course/20044/#review-34502",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2021春点评 #review-34502 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b095fefa35bd19c",
+      "url": "https://icourse.club/course/20044/#review-53631",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2022春点评 #review-53631 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbde60b391bc7f898",
+      "url": "https://icourse.club/course/20044/#review-53618",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2022春点评 #review-53618 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0c03c1ca4bd56053",
+      "url": "https://icourse.club/course/20044/#review-53645",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2022春点评 #review-53645 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s50252b78200263ad",
+      "url": "https://icourse.club/course/20044/#review-76176",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2023春点评 #review-76176 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s526b302033631da1",
+      "url": "https://icourse.club/course/6150/",
+      "title": "计算机导论（蒋凡, 唐珂, 邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdef912378075516d",
+      "url": "https://icourse.club/course/18198/",
+      "title": "新生“科学与社会”研讨课（邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d2fd9db81d39045",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/zsxx/75765/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s52e05193617b67a9",
+      "url": "https://pi-review.com/pis/12475",
+      "title": "邢凯 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:49.377Z",
+      "content_hash": "99f3c6aab135d55319ec38b523dee76efa495df587e2546fe820536d814c5c94",
+      "coverage": "structured",
+      "evidence_hash": "c1c537dafc5f16526ff2009643683dc1ec89293926eec129c2e5c05c8cef854f"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.242Z",
+  "verified_at": "2026-12-30T03:16:19.069Z",
+  "workflow_version": "ai-summary-v1-4814252d4c0426bb",
+  "source_version": "cabf8a8f83b8c971131929f1e57ccce6246fbd5c9d65b8171a7f77f4b5997f43",
+  "audit": "2026-12-30以read逐条打开任务6条链接及个人主页子栏目（教师详细、研究领域、论文成果、科研项目、授课信息、招生信息、学生信息、英文主页等），并打开评课社区教师页/teacher/1213、课程检索结果中的5个课程页、搜点评7页；另核对osh-2026课程主页及两条在研项目、两篇论文详情页。身份：教师名录（pageindex=7返回第6页100条中查到邢凯：计算机科学与技术学院、副教授、硕士生导师、无博导标记）、学院副教授名录（邮箱kxing@ustc.edu.cn）、学院教师介绍（1981年生、科大本科、乔治华盛顿大学硕博、IMF经历）、个人主页、教师详细页、PI Review与icourse教师页（链接~kxing）相互印证。评课统计（未登录可见）：教师页5门课、71条点评；2681页标48条点评/47人评价、4位用户曾删除，当前渲染45条（2026春3、2025春10、2024春5）；13717页标8条/8人、1位删除，可见7条（2024、2025春0条，2026春1条）；20044页标17条/16人、2位删除，可见16条（2024春0条，2025春1条发布于2026-03，2026春仅求群号留言）；6150（2012秋，合授蒋凡、唐珂）与18198（2018秋至2020春）均0条点评。未使用平台AI总结、评分推测或删除/受限内容；旧学院页（代表作2007–2010、成果与毕业去向数字未标更新年份）与旧staff主页已按历史口径限定；未转载点评全文、未披露用户名。限制：个人主页招生信息、研究领域、授课信息栏为空，无法核实名额、方向与本科生进组安排；PI Review无评价；课程页提示的已删除点评不可读。",
+  "library": [
+    {
+      "id": "sf9084c8cdbe2f701",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=7&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 7 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s450130f171c9f429",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.442Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa5f4fd97d1f9b466",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460140/page.htm",
+      "title": "邢 凯 - 中国科学技术大学计算机科学与技术学院教师介绍",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb2e26233e8142a7",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list2.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.416Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0987f312f9fb5cad",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/jsxx/75753/jsxx/jsxx.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--教师详细",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0ac4442ffc28fe10",
+      "url": "https://icourse.club/teacher/1213/",
+      "title": "邢凯 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc57ab4714dcff265",
+      "url": "http://staff.ustc.edu.cn/~kxing/",
+      "title": "Kai Xing's Homepage",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s33f120e733f60506",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sebe75bd0aea44242",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/content/9242.htm",
+      "title": "Mutual Privacy Preserving k-Means Clustering in Social Participatory Sensing - 邢凯中文主页",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7dacb844e84ee852",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/lwcg/75756/content/8654.htm",
+      "title": "MRCS: matrix recovery-based communication-efficient compressive sampling on temporal-spatial data of dynamic-scale sparsity in large-scale environmental IoT networks - 邢凯中文主页",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0a22e80af50ab094",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf63abac062ff18fa",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/content/18349.htm",
+      "title": "中国公募基金市场数据分析报告 - 邢凯中文主页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc38b45f6d1bb2eec",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/kyxm/75759/content/18612.htm",
+      "title": "基于信息港的基础设施级网络引擎服务咨询 - 邢凯中文主页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3ec9981792370a2f",
+      "url": "https://icourse.club/course/2681/",
+      "title": "操作系统原理与设计(H)（邢凯）2025春点评 #review-92975 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5018f1b6bbf3f4b5",
+      "url": "https://osh-2026.github.io/",
+      "title": "USTC OSH 2026 课程主页",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb29c060f2f33220",
+      "url": "https://icourse.club/course/13717/",
+      "title": "量化金融工程：从理论到实践（邢凯）2018春点评 #review-9328 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdd63a66aa6002ec2",
+      "url": "https://icourse.club/course/20044/",
+      "title": "面向交叉学科的Python程序设计与跨学科实践（邢凯）2023春点评 #review-76176 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0c2386124e894f4",
+      "url": "https://icourse.club/course/6150/",
+      "title": "计算机导论（蒋凡, 唐珂, 邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sce780f5ca7dd0af1",
+      "url": "https://icourse.club/course/18198/",
+      "title": "新生“科学与社会”研讨课（邢凯） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfe73bdcc44d5e53a",
+      "url": "https://faculty.ustc.edu.cn/xingkai/zh_CN/zsxx/75765/list/index.htm",
+      "title": "中国科学技术大学 邢凯--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:16:19.069Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s268e15f0dfdc4c37",
+      "url": "https://pi-review.com/pis/12475",
+      "title": "邢凯 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:49.377Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E9%82%A2%E5%87%AF",
+      "status": "confirmed",
+      "basis": "按姓名检索得到5门课程（2681、13717、20044、6150、18198），全部挂在同一教师页 /teacher/1213；教师页所列教师主页为 staff.ustc.edu.cn/~kxing，与学院教师介绍及旧主页一致，未出现其他院系同名候选。"
+    },
+    {
+      "url": "https://icourse.club/teacher/1213/",
+      "status": "confirmed",
+      "basis": "教师页标注研究方向与学院教师介绍一致，链接个人主页 staff.ustc.edu.cn/~kxing；5门课程页的教师信息和开课单位（计算机科学与技术系）相互对应；学院副教授名录、教师名录及教师详细页均记为计算机科学与技术学院副教授、硕士生导师。"
+    },
+    {
+      "url": "https://pi-review.com/pis/12475",
+      "status": "confirmed",
+      "basis": "页面为 Kai Xing（邢凯），单位中国科学技术大学、院系计算机科学与技术学院，网站 http://staff.ustc.edu.cn/~kxing/，与学院教师介绍和 icourse 教师页一致；页面显示0条评价。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "操作系统原理与设计(H)",
+      "code": "01170501",
+      "terms": [
+        "2012春",
+        "2013春",
+        "2014春",
+        "2015春",
+        "2016春",
+        "2017春",
+        "2018春",
+        "2019春",
+        "2020春",
+        "2021春",
+        "2022春",
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/2681/"
+    },
+    {
+      "name": "量化金融工程：从理论到实践",
+      "code": "CS150401",
+      "terms": [
+        "2018春",
+        "2019春",
+        "2020春",
+        "2021春",
+        "2022春",
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/13717/"
+    },
+    {
+      "name": "面向交叉学科的Python程序设计与跨学科实践",
+      "code": "CS151401",
+      "terms": [
+        "2021春",
+        "2022春",
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/20044/"
+    },
+    {
+      "name": "计算机导论",
+      "code": "01104401",
+      "terms": [
+        "2012秋"
+      ],
+      "url": "https://icourse.club/course/6150/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "601011BL",
+      "terms": [
+        "2018秋",
+        "2019春",
+        "2019秋",
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/18198/"
+    }
+  ]
+}
