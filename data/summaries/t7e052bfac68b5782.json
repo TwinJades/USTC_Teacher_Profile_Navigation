@@ -1,0 +1,249 @@
+{
+  "author": "TwinJades",
+  "overview": "杨大猷是合肥国家实验室研究员、中国科学技术大学博士生导师，主页另标其任职为中科大未来技术学院教授，学科为物理学 [1]；未来技术学院师资队伍页把他列在正高一栏 [2]。他2012年获清华大学物理学士、2014年获硕士，2019年在奥地利因斯布鲁克大学获物理博士（导师 Peter Zoller），随后在德国乌尔姆大学做博士后（导师 Martin Plenio），2025年5月加入合肥国家实验室（上海分部）任研究员 [1]。",
+  "sections": [
+    {
+      "title": "研究与课题组方向",
+      "text": "他的研究集中在量子光学理论和多体理论的交叉前沿，具体涉及量子多体系统的噪声、测量和调控，离子、超冷原子等平台的量子模拟、计算与精密测量，以及开放量子系统和非平衡态物理 [1]。主页的科学研究栏把问题讲得更具体：未来容错量子计算机在相干演化的同时，会不断与外界交换经典信息，并接受实时反馈控制与纠错，主页把这类系统描述为人造的“交互性量子物质” [3]。围绕这一对象，课题组的研究安排包括设计精确探测和控制人工量子多体器件的手段，发展从连续测量数据中提取关键信息的统计方法，研究测量和反馈下的非平衡物理，并与实验团队合作推进实验实现 [3]。英文科研页列出的具体平台包括囚禁离子、超冷原子气体、金刚石中的氮空位中心和里德堡原子，非平衡动力学部分涉及非马尔可夫动力学、量子热化和 Floquet 耗散系统 [4]。\n\n代表性论文也围绕测量、信息提取与传感展开，包括2022年的临界增强量子传感、2023年连续测量传感中的高效信息提取、2026年含噪连续传感的量子 Cramér–Rao 精度极限，以及2018年冷原子量子扫描显微镜、2020年多体哈密顿量的量子非破坏测量等 [3]。主页简介称，他以第一作者在 Phys. Rev. X、Nat. Commun.、Phys. Rev. Lett. 等期刊发表论文十余篇 [1]。"
+    },
+    {
+      "title": "招生",
+      "text": "主页招生信息栏写，课题组每年招收1—2名理论量子物理、量子光学、多体物理等方向的直博生，并提供博士后岗位 [5]。2027年博士招生导师名单中，他在未来技术学院（996）的070200物理学和079901量子科学与技术两个专业均有招生记录，考试方式为申请考核、硕博连读 [6]。另一份2027年招生导师一览表把他列在未来技术学院070203原子与分子物理和990100量子科学与技术两个专业的校外指导教师栏 [7]。这些只说明2027年招生资格和主页写明的每年招收规模，不等于目前还有名额；招生名单也提示，报考前须先联系导师，了解招生方式和计划，经导师同意后报考 [6]。上述公开页面没有提到本科生进组或硕士招生安排 [5, 6]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "个人主页“教学信息”栏显示“暂无内容”，没有列出他讲授的课程或合授安排 [8]。截至2026年12月30日，在 USTC 评课社区按“杨大猷”检索，课程和教师搜索没有匹配结果 [9]；点评搜索也没有完全匹配，只返回5条读音或写法相近的结果，逐条核对相关课程页和原帖后均未见“杨大猷” [10]。因此这里未纳入可核实的学生评价，也无法从学生反馈判断课堂节奏、作业量、考试方式或答疑情况；这不等于没有人评价过他，只是目前公开可读的评课页面中没有可归属的内容。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s994e3a1c7e2cd3f3",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.909Z",
+      "content_hash": "f1a572c138cb81ea413c6471a6c2e7563e9f920b75a6f54c05512017b79854da",
+      "coverage": "full",
+      "evidence_hash": "6f644f7ecbba4fcf621cec8380475681e7494dd6125194dead8e823983fe8047"
+    },
+    {
+      "source_id": "sc5e16c5d5fc6be84",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:57.838Z",
+      "content_hash": "17a61024ea7fe2c8d3756d130c5a8d5d82a5ced4d36969aa3a635f8ef2be2324",
+      "coverage": "structured",
+      "evidence_hash": "96fa82240d26fb5f477da5e5bdd4a4762cb0e353cd0dc116ee4bb6af977db964"
+    },
+    {
+      "source_id": "s0453ed04b07b7b26",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016493/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdb6c67b325b4b322",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/en/zdylm/1016498/list/index.htm",
+      "title": "中国科学技术大学 Dayou Yang--Home--Scientific Research",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seb76800cc0c46c30",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016496/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa3fc520e8e3e5778",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "a1dc8564c58259e8e185d726fade0daf1bed73342e0c29cfc4c76accca056b7c",
+      "coverage": "structured",
+      "evidence_hash": "005b9d79e46abda067a9cddaa58776c8506d37efe95cb2bbfbeb10388337df9c"
+    },
+    {
+      "source_id": "s93f67715df85c35a",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.925Z",
+      "content_hash": "9ba680b20129bfaa3bd1d3cf180ff0467ce504bcf15dcdf6afcd33b6ba8f8834",
+      "coverage": "structured",
+      "evidence_hash": "a3ba8f73ec366d832eecaf7e7b0ee3ba4b57a73fb784320c562d56ec4aeeacfd"
+    },
+    {
+      "source_id": "s7070fda7a74a82af",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016494/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc691cb0ff3c9e93b",
+      "url": "https://icourse.club/search/?q=%E6%9D%A8%E5%A4%A7%E7%8C%B7&noredirect=True",
+      "title": "您的搜索「杨大猷」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6326cfedbeadb282",
+      "url": "https://icourse.club/search/?q=%E6%9D%A8%E5%A4%A7%E7%8C%B7",
+      "title": "搜索点评「杨大猷」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.274Z",
+  "verified_at": "2026-12-30T03:54:22.567Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "da470454575b61c8b4e3849b51156f8854d7c06ce94d35687a533ba75c9613c9",
+  "audit": "2026-12-30以read逐条打开11条链接，并补读英文研究与招生页、导师遴选详情。教师目录两条JSON均含杨大猷（a=27910，Dayou Yang，未来技术学院，研究员，硕导/博导，链接同一主页）；学院师资页正高名单链接其主页；2027招生导师一览表未来技术学院070203原子与分子物理、990100量子科学与技术的校外栏均链expertid=6572630；2027博士导师名单同源查询返回未来技术学院070200物理学、079901量子科学与技术两条，考试方式申请考核、硕博连读。清单第5条expert_paper仅JS跳转主页。评课社区按姓名检索课程/教师无匹配；点评搜索无完全匹配，仅5条相近结果（26106、24914、21642、23925、21993），逐页核对相关课程与原帖均无杨大猷，且其中量子物理为2022春，早于其2025年5月入职。故无可归属反馈，courses为空。限制：主页教学/获奖栏暂无内容；招生名单仅资格，不代表名额；未登录，未使用平台AI总结或评分。",
+  "library": [
+    {
+      "id": "sb28e5d1c806b0a27",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.909Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb6ed7f27afafe4d",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:57.838Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6457f2097823e997",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016493/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdae8d48837ee3493",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/en/zdylm/1016498/list/index.htm",
+      "title": "中国科学技术大学 Dayou Yang--Home--Scientific Research",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4acfded37a94fe75",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016496/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.925Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s132de86cd3ab3efa",
+      "url": "https://faculty.ustc.edu.cn/dayouyang/zh_CN/zdylm/1016494/list/index.htm",
+      "title": "中国科学技术大学 杨大猷--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:54:22.567Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E6%9D%A8%E5%A4%A7%E7%8C%B7&noredirect=True",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索课程和教师，页面提示没有匹配到任何课程或老师，无可确认的教师页。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E6%9D%A8%E5%A4%A7%E7%8C%B7",
+      "status": "rejected",
+      "basis": "默认进入点评检索，提示没有找到完全匹配的结果，仅返回5条读音或写法相近的点评，均与杨大猷无关。"
+    },
+    {
+      "url": "https://icourse.club/course/26106/",
+      "status": "rejected",
+      "basis": "相近结果之一：《人工智能与机器学习基础（王翔, 张岸）》，2025秋，课程页和原帖均无杨大猷。"
+    },
+    {
+      "url": "https://icourse.club/course/24914/",
+      "status": "rejected",
+      "basis": "相近结果之一：《物理创新能力提升实验I》，2024秋至2026秋多学期，署名教师13人中无杨大猷，原帖讨论课程设置与给分。"
+    },
+    {
+      "url": "https://icourse.club/course/21642/",
+      "status": "rejected",
+      "basis": "相近结果之一：《量子物理》，2022春，课程页仅标匿名“老师甲”等，无杨大猷姓名或链接；开课时间早于其2025年5月入职。"
+    },
+    {
+      "url": "https://icourse.club/course/23925/",
+      "status": "rejected",
+      "basis": "相近结果之一：《大学生心理学（吕心游）》，无杨大猷。"
+    },
+    {
+      "url": "https://icourse.club/course/21993/",
+      "status": "rejected",
+      "basis": "相近结果之一：《机械设计基础I（毛磊）》，无杨大猷。"
+    }
+  ],
+  "courses": []
+}

@@ -1,0 +1,373 @@
+{
+  "author": "TwinJades",
+  "overview": "宋贺伦在中国科学技术大学教师名录里属于微电子学院，名录只给了姓名、学院和性别，职称、导师类别和邮箱都空着[1]。他的个人主页也只有姓名和主页地址，首页[2]、教学信息[3]、获奖信息[4]、招生信息[5]、科学研究[6]各栏都显示“暂无内容”；学院教师列表里同样只列了名字和链接[7]。学院2026年发布的统考硕士招生导师简介[8]已使用“集成电路学院（国家示范性微电子学院）”这一名称，2027年博士生招生导师一览表[9]则把学院栏改称“集成电路学院”。\n\n要了解他的研究工作和招生方向，目前主要得看中国科学院苏州纳米技术与纳米仿生研究所（下称苏州纳米所）的专家页[10]，以及中国科大2026年博士生招生导师一览表[11]、2027年博士生招生导师一览表[9]和2027年招收攻读博士学位研究生导师名单查询页[12]。苏州纳米所页面介绍他为博士、研究员、博士生导师，2008年在中国科学院光电技术研究所获得博士学位（师从姜文汉院士、鲜浩研究员），同年加入苏州纳米所，现任纳米器件研究部副主任（原系统集成与IC设计研究部副主任）[10]。中国科大2026年博士生招生导师一览表把他列在微电子学院080903微电子学与固体电子学下，2027年名单改列在集成电路学院同一专业，苏州纳米所名下也列有他[9,11,12]。",
+  "sections": [
+    {
+      "title": "研究方向：微纳光电器件的驱动、读出与系统集成",
+      "text": "苏州纳米所页面把他的工作分成八个方向，主线是围绕微纳光电器件做电路和系统：为半导体激光器、Micro-LED等显示器件做板级和芯片级驱动与调制；为紫外、可见、红外探测器做CMOS读出集成电路（ROIC）与FPGA控制电路；做像素级图像处理算法及硬件加速；再往上接到光学成像、激光显示拼接、AR显示视觉增强等光场调控，以及射频/微波功率器件的建模、仿真、load-pull测试和散热封装，最后做光/机/电/热/控/算一体化的系统集成[10]。2027年博士招生名单上列的方向更概括：光电探测器及其读出集成电路芯片（名单原文写作“RIOC”）、光学成像系统、电子学驱动控制电路、光电系统设计；MEMS及微纳光学器件、激光雷达光学相控阵芯片、光学技术、仪器科学等[12]。\n\n一个具体例子是2025年3月苏州纳米所报道的日盲紫外探测进展[13]。氧化镓探测器阵列要把微弱紫外信号变成可用图像，需要读出电路配合；报道称宋贺伦团队负责其中电路设计，用低导通电阻开关阵列做像素选通、跨阻放大电路放大nA级信号、高有效位数ADC做低噪声采集、FPGA做高速并行处理，做出的8×8像素阵列成像系统可在自然光下识别3米外2.6 μW/cm²的紫外信号并追踪运动点光源。相关论文发表在《Optics Letters》2025年第50卷第5期，第一作者为中国科学技术大学博士生陈体威，通讯作者为张宝顺和宋贺伦[13]。\n\n苏州纳米所页面称，他累计主持科技部、工信部、国家自然科学基金委、中国科学院、省市及企业等科技项目课题近30项，包括国家重点研发计划项目1项、国家自然科学基金项目2项、中科院战略性先导科技专项课题2项、国家科技重大专项（03专项）子任务1项，并主持华为、中国电子信息产业集团、中国电子科技集团等企业委托项目多项；申请专利近30项（授权15项），在Physical Review Letters、Applied Physics Letters、Science Bulletin等期刊发表论文40余篇，联合编写英文专著1部[10]。这些是苏州纳米所页面的口径。2026年6月30日，中国科大集成电路学院与苏州纳米所举行集成电路科学与工程学科共建交流研讨会，宋贺伦以纳米器件研究部副主任身份介绍部门的前沿方向和成果[14]。"
+    },
+    {
+      "title": "招生：博士名单、硕士渠道和实际地点",
+      "text": "中国科大2026年和2027年的博士生招生导师名单都列有宋贺伦。2027年招收攻读博士学位研究生导师名单查询页显示，他同时列在集成电路学院和纳米技术与纳米仿生学院（苏州纳米所）两个招生单位下：前者专业为电子科学与技术（080900），后者为电子科学与技术（080900）和电子信息（085400）；招考方式均标为“申请考核、硕博连读”[12]。2026年的一览表则把他列在微电子学院080903微电子学与固体电子学下，并在苏州纳米所的080903微电子学与固体电子学和085408光电信息工程下也列有他[11]。2027年一览表用“集成电路学院”替换了“微电子学院”，与前述学院名称一致[8,9]。\n\n硕士招生要看具体渠道。学院2026年4月发布的统考硕士招生导师简介（校内导师和校外兼职导师名单）里没有宋贺伦[8]；但同年的硕士招生简章中，苏州纳米所方向（173纳米技术与纳米仿生学院）在080900电子科学与技术、085400电子信息两个专业的招生导师名单里都列有他，办学地点在苏州；简章还说明，录取研究生取得中国科大学籍，硕士课程学习在中国科大本部完成，论文工作在研究所完成[15]。苏州纳米所研究生教育网站2026年10月发布的2027年硕士招生导师名录，同样在080900电子科学与技术和085400电子信息下把他列为招生导师[16]。所以，报考前要先确认走哪个招生单位、哪个专业，以及课程和论文分别在哪里完成。\n\n招生资格不等于还有名额。2027年博士招生名单页明确提醒，名单只表示具备当年博士招生资格，报考前须先联系导师、了解招生方式和计划并经导师同意，后期还可能根据国家下达计划、报名情况和导师教学科研计划调整[12]。他的中国科大个人主页“招生信息”栏是空的，没有写招生方向、名额或联系方式[5]。苏州纳米所导师页则写明欢迎硕士、博士研究生和博士后加入，招生方向包括半导体材料与器件、微电子与固体电子学、集成电路（IC）设计、电子科学与技术、数模混合电路与系统、电子通信、数字信号处理、微纳光学、光学工程、光机系统设计、数字图像处理、微处理器程序设计与编程、计算机软件、精密仪器及机械/热力学等，报名需把个人简历、成绩单和排名等材料按“姓名-学校及专业-简历”的格式发到hlsong2008@sinano.ac.cn[10]。这里的“欢迎”是研究所页面的表述，不等于现在还有名额。\n\n关于培养情况，苏州纳米所页面称，课题组培养的硕士生和博士生多次获得各类奖项，毕业后分别去华为、中兴、小米、中电、中船、航空、航天、教育机构和科研院所等；这是课题组招生介绍里的自述[10]。公开页面没有提到本科生进组或科研训练安排；他的个人主页教学信息栏为空，教师名录和学院教师列表里也没有教学信息[1,3,7]。"
+    },
+    {
+      "title": "课程与学生评价",
+      "text": "截至2026年12月30日，在USTC评课社区按“宋贺伦”检索点评，没有匹配到任何点评[17]；按课程和老师检索，也没有匹配到任何课程或老师[18]。他的中国科大个人主页“教学信息”栏显示“暂无内容”[3]。因此在本次检索结果里，评课社区没有他的教师页或课程页，2024、2025、2026年以及更早都没有可归属的学生原帖。本文未纳入可核实的学生评价，也没有关于课堂节奏、作业、考试或给分的具体描述；这个结果只说明公开检索没有找到可归属记录，不能改写成“无人评价”或“没有授课”。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s9a3274b9d3ee338d",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e3d221494acc11a2b04baddd437ae271d0fc51d22fa2f90e61f1ce3f5e1443b5",
+      "coverage": "structured",
+      "evidence_hash": "06c1ad33a66956906637f4363708aef0d102e178b47f519c23d5b399b088d574"
+    },
+    {
+      "source_id": "s6736c3ba23b0e970",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:34:47.777Z",
+      "content_hash": "1591ea86e7cd11c6bee66e66d558964a7baa60438c583c18a5ca23a3460b70e0",
+      "coverage": "full",
+      "evidence_hash": "2e14d33787ada8dec15af3f6e0748af948ea3c6ebdc8b8b913725933d584a9b8"
+    },
+    {
+      "source_id": "s067ca9ec51e9d5c6",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808658/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s50ba622b9362b9aa",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808659/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--获奖信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s017f99ee591b8546",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808660/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0aefd26e5159141f",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808657/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02fb14c762158ac7",
+      "url": "https://faculty.ustc.edu.cn/xyjslb.jsp?totalpage=3&PAGENUM=2&urltype=tsites.CollegeTeacherList&wbtreeid=1014&st=0&id=1111&lang=zh_CN",
+      "title": "微电子学院教师列表（第2页）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd051f0168b3f6ecc",
+      "url": "https://sme.ustc.edu.cn/2026/0403/c31027a725560/page.htm",
+      "title": "2026年集成电路学院（国家示范性微电子学院）统考硕士招生导师简介",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scbe92af6bde7f52c",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc07f659dca090945",
+      "url": "https://sinano.cas.cn/sourcedb/zw/zjrck/201608/t20160815_4650795.html",
+      "title": "宋贺伦 - 中国科学院苏州纳米技术与纳米仿生研究所",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9ded91a13bd153e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd367a09644853d87",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s59ba64734c19a6eb",
+      "url": "https://sinano.cas.cn/news/kyjz/202503/t20250312_7552553.html",
+      "title": "苏州纳米所加工平台联合纳米器件研究部在日盲紫外探测领域取得新进展",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se4c7b1314e8e3b30",
+      "url": "https://sinano.cas.cn/news/zhxw/202607/t20260701_8236834.html",
+      "title": "集成电路科学与工程学科共建交流研讨会成功举办",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s47d041477c000b07",
+      "url": "http://yz1.ustc.edu.cn/sszs_2026/index_26.shtml",
+      "title": "中国科学技术大学研究生招生在线—2026年硕士招生简章：173纳米技术与纳米仿生学院（苏州纳米所）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s888da42559c054b9",
+      "url": "http://yjsb.sinano.ac.cn/NoticeAnn/info.aspx?itemid=1684",
+      "title": "中国科学技术大学纳米技术与纳米仿生学院（苏州纳米所）2027年招收攻读硕士学位研究生导师名录",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sea36631c0de1ef61",
+      "url": "https://icourse.club/search/?q=%E5%AE%8B%E8%B4%BA%E4%BC%A6",
+      "title": "USTC评课社区搜索「宋贺伦」",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0bd453d92d1fdafe",
+      "url": "https://icourse.club/search/?q=%E5%AE%8B%E8%B4%BA%E4%BC%A6&noredirect=True",
+      "title": "USTC评课社区搜索「宋贺伦」课程与老师",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.299Z",
+  "verified_at": "2026-12-30T03:39:17.254Z",
+  "workflow_version": "ai-summary-v1-4814252d4c0426bb",
+  "source_version": "076ade80139251caa569d594e96558eadfe3fca2744fc818bee1f1722ca2e02f",
+  "audit": "2026-12-30以read打开任务6条链接并补查：教师名录第15页（每页100条，共26页；宋贺伦条目a=21149，collegeName=微电子学院，prorank/gtutor/doctorTutor/mail为空）、个人主页中文首页及教学808658/获奖808659/招生808660/科学研究808657/英文首页（均空白或“暂无内容”）、微电子学院教师列表第2页（共35人、3页）；另查苏州纳米所专家页、2026与2027年博士生招生导师一览表（dslx）、2027年招收攻读博士学位研究生导师名单查询页（xspt）、2026年统考硕士招生导师简介（校内36人、校外7人，无宋贺伦）、2026年硕士招生简章219微电子学院与173苏州纳米所（173的080900、085400含宋贺伦）、苏州纳米所2027年硕士导师名录（080900、085400含宋贺伦）、2025-03-18日盲紫外新闻与2026-07-01学科共建新闻。身份：教师名录/学院列表指向faculty.ustc.edu.cn/songhelun；2026、2027年博士名单在微电子学院/集成电路学院及苏州纳米所均列宋贺伦；导师遴选系统expert_paper_detail&expertid=5129详情页登记单位苏州纳米所、电话0512-62872619，与苏州纳米所专家页一致；确认同一人，非仅同名。评课社区：任务搜索URL、noredirect与search-reviews对“宋贺伦”均无匹配（分别为“没有匹配到任何点评”“没有匹配到任何课程或老师”），模糊“贺伦”仅得9门无关课程；PI Review按姓名亦无条目；无教师页、课程页、学期分页或可归属原帖，样本0，无空点评课程页可附，未使用平台AI、评分推测、受限/撤回内容或其他教师点评；未查到实际授课信息。正文仅记录研究所与招生名单事实；苏州纳米所项目/论文数字为该页面口径；2025/2026新闻用于说明方向与学生参与；未把同名或第三方导师页写入正文。",
+  "library": [
+    {
+      "id": "s458b29ca16b218f3",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9935c8ffcde6ae02",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:34:47.777Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6f8481ae306a232b",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808658/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb39829ace53a8612",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808659/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--获奖信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbe07bbc937a927c5",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808660/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8bfb15b655aceaaa",
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/zdylm/808657/list/index.htm",
+      "title": "中国科学技术大学 宋贺伦--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf22e58ae894c9c2e",
+      "url": "https://faculty.ustc.edu.cn/xyjslb.jsp?totalpage=3&PAGENUM=2&urltype=tsites.CollegeTeacherList&wbtreeid=1014&st=0&id=1111&lang=zh_CN",
+      "title": "微电子学院教师列表（第2页）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sae1e76ecc1273060",
+      "url": "https://sme.ustc.edu.cn/2026/0403/c31027a725560/page.htm",
+      "title": "2026年集成电路学院（国家示范性微电子学院）统考硕士招生导师简介",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9583e62647d6b398",
+      "url": "https://sinano.cas.cn/sourcedb/zw/zjrck/201608/t20160815_4650795.html",
+      "title": "宋贺伦 - 中国科学院苏州纳米技术与纳米仿生研究所",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a2cdee701de394",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6a2a4e87a965d990",
+      "url": "https://sinano.cas.cn/news/kyjz/202503/t20250312_7552553.html",
+      "title": "苏州纳米所加工平台联合纳米器件研究部在日盲紫外探测领域取得新进展",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8d357f02d0335734",
+      "url": "https://sinano.cas.cn/news/zhxw/202607/t20260701_8236834.html",
+      "title": "集成电路科学与工程学科共建交流研讨会成功举办",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s749c9a1d7cf67555",
+      "url": "http://yz1.ustc.edu.cn/sszs_2026/index_26.shtml",
+      "title": "中国科学技术大学研究生招生在线—2026年硕士招生简章：173纳米技术与纳米仿生学院（苏州纳米所）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0c13bea4a0de2034",
+      "url": "http://yjsb.sinano.ac.cn/NoticeAnn/info.aspx?itemid=1684",
+      "title": "中国科学技术大学纳米技术与纳米仿生学院（苏州纳米所）2027年招收攻读硕士学位研究生导师名录",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T03:39:17.254Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://faculty.ustc.edu.cn/songhelun/zh_CN/index.htm",
+      "status": "confirmed",
+      "basis": "学校教师名录第15页（a=21149）和微电子学院教师列表第2页均指向该主页，主页标题为宋贺伦；2026、2027年博士生招生导师名单及2027年名单查询页均列宋贺伦，导师遴选系统expertid=5129详情页登记单位苏州纳米所、电话0512-62872619，与苏州纳米所官方专家页上的电话一致，确认与苏州纳米所研究员宋贺伦为同一人。"
+    },
+    {
+      "url": "https://sinano.cas.cn/sourcedb/zw/zjrck/201608/t20160815_4650795.html",
+      "status": "confirmed",
+      "basis": "该所专家页姓名宋贺伦、研究员、博导，2008年入所；中国科大2026、2027年博士招生导师名单同时把他列在微电子学院/集成电路学院和苏州纳米所，2027年名单查询页的研究方向（光电探测器与读出电路、MEMS与微纳光学等）与遴选系统详情页及该专家页方向一致。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E5%AE%8B%E8%B4%BA%E4%BC%A6",
+      "status": "rejected",
+      "basis": "按姓名检索点评返回“没有匹配到任何点评”，noredirect=True搜课程/老师返回“没有匹配到任何课程或老师”，search-reviews同样无匹配；未形成可归属的教师页或课程页，不能归属任何点评。"
+    }
+  ],
+  "courses": []
+}

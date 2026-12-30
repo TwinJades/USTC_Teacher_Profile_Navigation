@@ -1,0 +1,640 @@
+{
+  "author": "TwinJades",
+  "overview": "许效华在中国科学技术大学地球和空间科学学院任特任教授 [1]，学校教师名录也把他列在该学院 [2]。他 2008 至 2012 年在科大读地球物理学本科，2012 至 2017 年在加州大学圣地亚哥分校获地球物理学博士，随后在 Scripps 海洋研究所做博士后（2018 至 2021），2021 至 2022 年在德州大学奥斯汀分校地球物理研究所（UTIG）任副研究员，2022 年 11 月起回科大任教 [1]。他的研究集中在空间大地测量和卫星遥感：用卫星雷达干涉（InSAR）和 GNSS 观测地表形变，再反推断层滑动、应变与地震矩累积，以及地震、火山、地下资源开采、冰川和水文活动留下的地表变化 [1][3]。",
+  "sections": [
+    {
+      "title": "研究内容",
+      "text": "主页把研究方向概括为三块：测量地壳应变并分析地震矩累积，比如估算断层滑移速率、区分断层与非断层应变；监测和模拟大中尺度地震的同震、震间形变以及岩浆活动、地下资源攫取、冰面移动、水文活动等相关的地表形变；以及大批量 InSAR 数据处理，包括 GMTSAR 开源软件开发、处理方法和时序分析 [3]。2022 年美国地震学会的人物采访里，他把地震学和大地测量比作互相补足的兄弟：大地测量能对浅部深度提供约束，地震学对下地壳成像更好 [4]。他还在采访中提到，2008 年汶川地震促使他在计算机和地球科学之间选择了后者 [4]。\n\n代表成果沿着这些方向展开。浅部滑动亏损（shallow slip deficit）是一条延续多年的主线：2016 年《Geophysical Journal International》的论文讨论如何修正浅部滑动亏损 [8]；2023 年 Kahramanmaraş 地震双震序列的近断层数据偏差与浅部滑动亏损研究列在主页成果最前，Xu 后标有星号（通讯作者），该条未标年份 [5]。2019 年加州 Ridgecrest 地震序列方面，他以第一作者发表的 2020 年《Science》论文报告了序列附近数百条小地壳裂缝，其中一些形变方向与断层破裂方向相反，作者认为浅部应变的释放以非弹性方式分散在剪切带中 [4][6]；围绕同一序列还有用 Sentinel-1 InSAR 测同震位移与地表破裂、联合 InSAR 与 GNSS 时间序列、以及 2023 年《Geophysical Research Letters》用大地测量约束断层损伤带性质的论文 [5][6][7]。圣安德烈亚斯断层方面，2018 年《Geophysical Research Letters》讨论邻近大地震的应力扰动对南段蠕滑速率的调制 [7]，2021 年《JGR: Solid Earth》整合 Sentinel-1 InSAR 与 GNSS 时间序列 [6]，2024 年《JGR: Solid Earth》用大地测量估计南加州的地震矩累积速率并约束 Kostrov 厚度 [5]。方法上，2019 年《IEEE Transactions on Geoscience and Remote Sensing》处理 InSAR 绝对相位恢复中的固体潮、电离层和相位解缠问题 [7]，2023 年《Remote Sensing》评估共同场景叠加大气校正对非线性形变反演的影响 [5]。其余列出的工作还包括 2021 年青海玛多地震的 InSAR 同震滑动模型、2021 年海地地震的地表形变、2020 年希腊 Samos 地震的多类型数据联合反演与海啸模拟、2018 年《Nature Geoscience》的墨西哥 Tehuantepec 地震、2015 年《Science》的尼泊尔 Gorkha 地震等 [5][6][7][8]。主页论文成果共 37 条，分 4 页列出 [5][6][7][8]。\n\nGMTSAR 是另一条持续投入的线。按 2022 年的采访，他从加州大学圣地亚哥分校读博期间开始参与开发 GMTSAR，把卫星雷达影像转成地表形变图；他认为这既补足了研究里偏工程的那一半，也是对开源用户社区的一种承诺 [4]。GitHub 上的 gmtsar 组织有 7 个公开仓库，主仓库 gmtsar 以 C 语言为主（页面显示 384 星、122 个 fork，2026 年 11 月仍有更新），另有 user-contributions、documentation、UNAVCO 短期课程和 EarthScope 课程资料等仓库 [9]；组织成员里能看到账号 Xiaohua-Eric-Xu，其 GitHub 主页简介写着中国科学技术大学地球物理学教授，仓库中还有大地测量反演 MATLAB 包和国内 InSAR 培训课程资料 [10]。从他的方向说明和论文选题看，这个方向既涉及断层和形变的物理问题，也离不开卫星数据处理和代码工具 [3][9]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "2027 年博士招生方面，学校研究生招生网的博士导师名单按姓名查询可看到：许效华，地球和空间科学学院，专业 070800 地球物理学，招生方式为申请考核、硕博连读，研究方向写“空间大地测量”和“固体地球物理” [11]。dslx 的 2027 年招生导师一览表在 0708 地球物理学下的 070801 固体地球物理学一栏也列有他 [12]。这两份名单说明的是 2027 年度具备招生资格；研究生招生网页的注记写明，报考前须先联系招生导师，了解招生方式、招生计划和其他要求，经导师同意后方可报考，后期还可能根据国家下达计划数、报名情况和导师科研计划调整 [11]。他的主页“招生信息”栏目前是 0 条，没有写名额或申请条件 [13]；“学生信息”栏列出 4 位在读硕士生，未见博士条目 [14]。个人简介末尾欢迎对大地测量、卫星遥感及地球物理感兴趣的学生联系讨论，邮箱是 xiaohua-xu@ustc.edu.cn [1]。"
+    },
+    {
+      "title": "授课与课程",
+      "text": "主页的“教学研究”页把授课信息和教学资源并列，授课信息只登记了两条，均为 2023–2024 学年 [15]：春学期的《空间大地测量》（授课教师许效华、潘路，课程号 GEPH6421P，研究生课程）[16]，秋学期的《地球物理进展》（授课教师许效华、王凯，课程号 GEPH6419P，研究生课程）[17]。教学资源页里这两门课的课件条目标注日期为 2024 年 4 月 29 日，链接指向学校 Blackboard [18]。评课社区教师页下则列了 7 门课、11 条点评记录 [19]；除上面两门外，还有本科的《地球物理程序设计》《地球物理基础实习》《信号分析与数据处理》和通识课《“科学与社会”研讨课》[19]。7 个课程页里当前能读到正文的共 9 条，另有 2 条只有计数、没有公开正文；下面按课程说明，凡涉及合授而未点名具体教师的评价只作课程层面转述。\n\n**空间大地测量（GEPH6421P01，研究生课程，3 学分，硕士）** 在评课社区有两个课程页，各只有 1 条公开正文，学期栏都标注 2024 春。只列许效华的页面上，一名学生说老师“特温柔，对学生非常友好”，作业难度不大、时间充裕，无期末考试，能享受课程的乐趣，还提到老师会带学生出去聚餐 [20]。许效华、潘路合授的页面上，另一名学生（页面标注学期 2024 春，发布于 2026 年 1 月）说课程能学到遥感相关知识和空间测量方法，老师很温柔，其间出去实习一次（他们去了地质博物馆），给分也很好，推荐 [21]。教师主页的授课信息显示 2023–2024 春学期这门课由许效华与潘路合上 [16]；合授页面还列出 2025 春和 2026 春，但这两个学期没有公开正文 [21]。两条反馈都只代表一名学生，且都指向 2024 春，内容偏正面，其中只有一条明确提到无期末考试。\n\n**地球物理学进展（GEPH6419P01，研究生课程，4 学分，硕士，许效华、王凯合授）** 页面可见 2 条正文，学期和体验差别很大 [22, 23]。2024 秋的一位学生把课程结构写得很细（这篇点评大量篇幅是个人叙事，作者声明除课程相关情节外均为虚构）：纯英文前沿讲座，约三分之二由许效华和王凯按专题讲授，约三分之一请外校老师；他列出的讲题里，许效华单独讲“The past 100-ish years of Geodesy Toward Space, InSAR, and so on”，与王凯合讲“Origin of the Shallow Slip Deficit”“The Rise of Tibet Plateau”等。考核是期中加期末两次 15 分钟纯英文汇报，仿 AGU 会议形式：期中由老师给出与选课人数相等的论文供学生挑选，每节课安排两人讲；期末在最后两周汇报自己的研究课题，需提前一周确定主题并提供会议摘要，学生还可报名分会场召集人。他记录的给分构成是出勤 10%、汇报互动 10%（在别人汇报上提问一次加 1 分）、期中汇报 30%、期末汇报 50%，另有 5% 白送附加分和 5% 课程建议附加分；他自述没参与互动、翘了很多课（没见过点名）、也没提课程建议，最后仍拿到 92 分。课上每节课提供免费咖啡；他注意到地球物理专业同学几乎全程抬头听课、记笔记、向老师提问，自己则因从空间物理方向来选课而多数听不懂，主要在玩手机，并说老师告诉他汇报空间物理的课题也没问题 [22]。\n\n同一页面 2026 秋的一条点评发表于 2026 年 12 月 9 日，标注“学期中未出分” [23]。作者在长段个人经历之外提到的课程信息有限：开学第一周的周四上午他去听了第一节课，觉得能听懂，后来每个周四上午都没去；到汇报前一天深夜还没准备，打算把本科毕设翻译成英文来讲。他说老师的要求是讲自己的课题。帖子正文没有给出出分或汇报结果 [23]。两条帖子都指向同一门周四上午的讲座课，日常到课靠自觉，压力集中在期中和期末两次英文汇报；一位觉得课堂里同学的状态很好，另一位则因个人作息和状态几乎没参与。样本只有两人，2026 秋还在学期中。\n\n**地球物理程序设计（GEOP401601，本科专业选修，2 学分，理论实验课，许效华、王凯合授）** 课程页显示 4 人评价，公开可见 3 条正文 [24, 25, 26]。2024 秋一位学生认为这门课应该是首次开课，整体有收获、推荐：没有考试，只要按时交作业分数应该都不错；但任务量偏大，觉得该设为 3 学分。他建议把王凯讲的算法部分（有限元、并行计算等）调到许效华后半段之前，特别是别把并行计算放在最后几节课；他觉得许效华讲的插值方法、互相关原理等比较抽象，希望多给具体应用实例 [24]。\n\n2025 秋的一条长评追述了自己 2024 秋选课后退课、后来重选的经历：2024 秋第二次课后就要交作业，一次五六道题、题与题之间关联少，越写越急便退了课；大四为了补选修学分又选了这门课，仍然写不下去，后期借助 AI 工具补完作业拿到学分，评价“给分真的超好”。他建议内容往更基础、更底层加深，并和大三上的计算方法、信号处理课协调重叠 [25]。另一条 2025 秋的正文只有一句“无需多言，我和ai太厉害了” [26]。评课社区账号 xiaohuaxu 在 2024 秋那条建议下回复会调整顺序、尽量结合实际案例，在 2025 秋那句下面回复“感谢你的评论，这学期给大家上上强度：）” [24, 26]。页面列出 2026 秋学期，但没有 2026 秋的正文。作业负担的分歧很明显：觉得多、碎、抽象的学生主要卡在不熟悉编程或希望先看到应用；能借助 AI 或适应每周多道小题的学生则给出较好的评价。3 条正文样本仍然很小。\n\n**地球物理基础实习（ESS300401，本科专业基础，1 学分，实验课，课程页列许效华、王文忠）** 只有 2024 夏一条长评，2025 夏没有公开正文 [27]。发帖学生写明当年是文健、许效华、王文忠三位老师带队，说文老师经验比较丰富、未列在教师栏里可能是因为工程师身份。路线在四川：四川省地震局和地震台、汶川地震遗址、北川新老县城、最大垂直位错、白鹿中学、汶川震中等，最后到中石油西南物探研究院；他还说 2019 年起就是四川，中间疫情有波折，2021 级起应是四川路线。实习报告要求 3000 字以上、图文并茂，包含自行调研龙门山断裂带和汶川地震资料、全程描述、三件印象最深的事、用自拍照片重建三维模型、讲义后的思考题（其中地震定位题需要数值计算，他用 Python 完成）以及总结建议。他觉得晚上时间充沛，可以提前写过程感想和做模型，但有些野外点位坐车走路很久、只看一眼就往回走，希望考察任务更丰富；也吐槽团餐多红油。报销很快。成绩他写“应该是优秀之下全84？”，是本人不确定的猜测口吻，不能当作给分规律。总体上他认为这是比较成熟的实习项目 [27]。这条反馈没有单独评价许效华个人的带队表现。\n\n**“科学与社会”研讨课（FS10010Q，核心通识，1 学分，2024 秋、2025 春）** 页面显示 1 人评价，但正文区没有公开可读的点评内容，无法概括学生体验 [28]。\n\n**信号分析与数据处理（00727801，本科专业基础，3 学分，2023 秋，查显杰、贾晓峰、许效华合授）** 有 1 条 2023 秋 的点评，说老师讲得一般、PPT 全部来自书本，平时分占比少、基本每节课点名、上课常找人上黑板答题、作业题来自书本、考试题难度应该跟作业差不多、最后应该没有调分，助教很好 [29]。这条点评没有点名是哪位老师，且不在 2024–2026 年的范围内，不能归到许效华个人；页面还提示曾有 2 位用户删除过点评，读不到内容 [29]。\n\n另外，在张海江、李泽峰开的《地球科学概论-地球物理》（ESS200701）2024 春的一条点评里，有学生提到第 15 周许效华来讲空间大地测量，“比数据处理课里狂塞信号处理干货那次听的舒服多了（能听懂）” [30]。这是另一门课里的一节客座讲授，只有一名学生的一句话，只能作为零散参考。"
+    },
+    {
+      "title": "选课时可以留意",
+      "text": "把公开页面放在一起看，有几点信息和样本限度值得记住。他承担的课以合授为主，评课社区里最详细的两门课《地球物理学进展》和《地球物理程序设计》都与王凯合上；《空间大地测量》两条都提到老师温柔、对学生友好，一条说作业难度不大、时间充裕、无期末考试，另一条提到外出实习和给分好 [20][21]；从 2024 秋那条详细点评看，《地球物理学进展》是纯英文讲座加两次英文汇报，选不选取决于能否接受英文汇报和是否愿意主动听讲座 [22]；《地球物理程序设计》的争议集中在每周多道小题的作业量和后半段内容的抽象程度，对编程习惯和 AI 工具使用很敏感 [24, 25, 26]；《地球物理基础实习》是四川野外加一份要求不低的图文报告 [27]。这些点评合计只有 9 条正文，有正文的课程每门 1 至 3 条，来自特定学期，不能外推到所有学期或所有学生；2026 秋开课的课程里，《地球物理学进展》只有一条学期中的个人记录 [23]，《地球物理程序设计》还没有学生正文。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s97534bb862c7be35",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.261Z",
+      "content_hash": "8fd7dde033842064499813a87835589144c2b2dbf3aae6528e4df8b7a9b4aaf1",
+      "coverage": "full",
+      "evidence_hash": "50a7bedeae7c8b22fb0a6ddf988dcd67fa64908f2bcf4e9dc150fe9784b511e8"
+    },
+    {
+      "source_id": "s45fd81e2c871fb8e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "8587d719da85f6850e1ecc5a41201e714edefb1f531dee5cf19cee9259c679cb",
+      "coverage": "structured",
+      "evidence_hash": "574d6ad336d3c2b01667c094d103173882071888c2f627d9caa4eadd3f74bb53"
+    },
+    {
+      "source_id": "s31ade2f18670450c",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/yjgk/988101/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s71ddcaedd0dc7aec",
+      "url": "https://www.seismosoc.org/news/at-work-xiaohua-eric-xu/",
+      "title": "At Work: Xiaohua (Eric) Xu | Seismological Society of America",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37336c7ba22f3de0",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第1页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa5e4d29aeebf2f9",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/2.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb57acd6071e22507",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/3.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第3页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8b92d7014e29b91b",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/4.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第4页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se692d4af5d98a272",
+      "url": "https://github.com/gmtsar",
+      "title": "GMTSAR · GitHub",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se43ff4132f0bfb7d",
+      "url": "https://github.com/Xiaohua-Eric-Xu",
+      "title": "Xiaohua-Eric-Xu (Xiaohua(Eric) Xu) · GitHub",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s15ef56692863c583",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "content_hash": "64bee844bdd894a34b565da264630ce449bf5799eabd91b6ea458838828e0c02",
+      "coverage": "structured",
+      "evidence_hash": "cbab59663e019b0e7f5fd180145c130bde4fba0769c626729920cdeba814b295"
+    },
+    {
+      "source_id": "sb923ee0bdd1a7f87",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "28da2a5b823beff9813a4aeeeed93386aa4da05bfacb6fe0d3650bae6ed6bd76",
+      "coverage": "structured",
+      "evidence_hash": "3751db1bef17829bc8cc950e1cdc7ff42563b34e53b84c5a7a457896036ffaf8"
+    },
+    {
+      "source_id": "s250efbf43441a713",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/zsxx/988105/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd960d3d7ced4460f",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/xsxx/988108/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83cc1d6790c20928",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/zhym/988102/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b03169555798bd0",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3439.htm",
+      "title": "中国科学技术大学 许效华--中文主页--空间大地测量（授课信息）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s71f241f055a026bc",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3438.htm",
+      "title": "中国科学技术大学 许效华--中文主页--地球物理进展（授课信息）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0dcab5a306584deb",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/jxzy/988107/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--教学资源",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa954d6761bca1d60",
+      "url": "https://icourse.club/teacher/18112/",
+      "title": "许效华 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a27fdab8d9e8075",
+      "url": "https://icourse.club/course/24233/#review-92060",
+      "title": "空间大地测量（许效华）2024春学生点评（#review-92060） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s49be815f1463426b",
+      "url": "https://icourse.club/course/24535/#review-99474",
+      "title": "空间大地测量（许效华, 潘路）2024春学生点评（#review-99474） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s094c6de96cdcb3ac",
+      "url": "https://icourse.club/course/23640/#review-90938",
+      "title": "地球物理学进展（许效华, 王凯）2024秋学生点评（#review-90938） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sad976f629aff21df",
+      "url": "https://icourse.club/course/23640/#review-107108",
+      "title": "地球物理学进展（许效华, 王凯）2026秋学生点评（#review-107108） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9114ba32e2cb7977",
+      "url": "https://icourse.club/course/24773/#review-91572",
+      "title": "地球物理程序设计（许效华, 王凯）2024秋学生点评（#review-91572） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2165f7e58286c188",
+      "url": "https://icourse.club/course/24773/#review-87516",
+      "title": "地球物理程序设计（许效华, 王凯）2025秋学生点评（#review-87516） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9caab2e4452c5dc0",
+      "url": "https://icourse.club/course/24773/#review-101620",
+      "title": "地球物理程序设计（许效华, 王凯）2025秋学生点评（#review-101620） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s64a9945014a5dd9d",
+      "url": "https://icourse.club/course/24475/#review-85495",
+      "title": "地球物理基础实习（许效华, 王文忠）2024夏学生点评（#review-85495） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf703e6b73259c3e2",
+      "url": "https://icourse.club/course/24740/",
+      "title": "“科学与社会”研讨课（许效华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s800dfcb7270afdd7",
+      "url": "https://icourse.club/course/23832/#review-79412",
+      "title": "信号分析与数据处理（查显杰, 贾晓峰, 许效华）2023秋学生点评（#review-79412） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc1a6b53f47492831",
+      "url": "https://icourse.club/course/24214/#review-83245",
+      "title": "地球科学概论-地球物理（张海江, 李泽峰）2024春学生点评（#review-83245） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.323Z",
+  "verified_at": "2026-12-30T04:03:13.022Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "172ff7092894bcd37cd7390aceffd21f4ffa3d12f9eb50a03628c32919885e35",
+  "audit": "2026-12-30逐条用read打开任务清单11条链接及全部评课页面：[1]教师检索JSON第6页（接口pageindex=5）含许效华（a=22438，地球和空间科学学院，特任教授，doctorTutor字段为空）；[2]中文主页并补读研究领域、论文成果1—4页（共37条）、教学研究、教学资源、授课信息及明细页3439/3438、招生信息（0条）、学生信息（4位在读硕士）、曾获荣誉；[3]dslx 2027一览表定位到地球和空间科学学院0708地球物理学下070801固体地球物理学行的许效华；[4]expert_paper返回跳转脚本至MyHomePage.jsp?zgh=10877，再落到同一教师主页，无独立内容，未单列引用；[5]xspt 2027为查询页，经页面公开接口displayQuery/2027按姓名查得唯一记录：208地球和空间科学学院、070800地球物理学、申请考核/硕博连读、方向为空间大地测量与固体地球物理；[6]—[9]均已读；[10]gmtsar组织页显示7个仓库、成员含Xiaohua-Eric-Xu；[11]评课社区按姓名搜课程7门、搜点评10条（含24214一条），逐一打开7个课程页、教师页18112与24214课程页。评课课程页均只有1页；页面合计11条点评记录，公开可读正文9条：24740页标1人评价/1条点评但HTML无任何点评块；24773页标4人评价、公开正文3条（学期筛选2025秋3、2024秋1，缺1条计数）；23640提示1位用户曾删除点评、23832提示2位，已删/受限内容未读取未使用；23640平台AI总结未采用。身份核实：教师页7门课的课程号、合授教师、开课单位与教师主页授课信息及地空学院课表一致，账号xiaohuaxu在24773以教师口吻回复，判定confirmed。边界处理：《空间大地测量》24233与24535两个页面点评学期均标2024春，教师主页记2023—2024春与潘路合上，正文已说明两页与2025/2026春无正文；23832点评未点名具体教师且为2023秋，不归个人；24214为张海江、李泽峰课程，仅采用其中明确提及许效华第15周客座讲座的一句；23640的2026秋点评为学期中未出分。另经主页教师博客与组织成员链接补读SSA 2022-09-30英文采访及GitHub个人主页并核实后引用；Blackboard课件链接需登录，未读正文，正文仅写链接指向。全程仅用read/curl，未打开浏览器标签页，无残留；未用脚本评判正文。",
+  "library": [
+    {
+      "id": "s34af59eb522a4d71",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.261Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7b348d59eb7ce5ec",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9fb71cc1b5b5e72d",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/yjgk/988101/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s764e0f681daecf22",
+      "url": "https://www.seismosoc.org/news/at-work-xiaohua-eric-xu/",
+      "title": "At Work: Xiaohua (Eric) Xu | Seismological Society of America",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6b117e924705e731",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第1页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb4a711ddeff38196",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/2.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88be1d0b54b760ff",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/3.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第3页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s096fa717f52d9d78",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/lwcg/988103/list/4.htm",
+      "title": "中国科学技术大学 许效华--中文主页--论文成果（第4页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s202c171fd61b0adc",
+      "url": "https://github.com/gmtsar",
+      "title": "GMTSAR · GitHub",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s900bbcb6dba3b690",
+      "url": "https://github.com/Xiaohua-Eric-Xu",
+      "title": "Xiaohua-Eric-Xu (Xiaohua(Eric) Xu) · GitHub",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.989Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdb0f9ff4ce9fd702",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/zsxx/988105/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa6656024abc94761",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/xsxx/988108/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se01f91645476a01c",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/zhym/988102/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2b7dd8ac9f7acda9",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3439.htm",
+      "title": "中国科学技术大学 许效华--中文主页--空间大地测量（授课信息）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfd2d9bd667190b8c",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3438.htm",
+      "title": "中国科学技术大学 许效华--中文主页--地球物理进展（授课信息）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scf6ef8e8d6fe945b",
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/jxzy/988107/list/index.htm",
+      "title": "中国科学技术大学 许效华--中文主页--教学资源",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5327c977b2499aa9",
+      "url": "https://icourse.club/teacher/18112/",
+      "title": "许效华 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s558315289778aaf2",
+      "url": "https://icourse.club/course/24233/",
+      "title": "空间大地测量（许效华）2024春学生点评（#review-92060） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "seb168a00f0b0404c",
+      "url": "https://icourse.club/course/24535/",
+      "title": "空间大地测量（许效华, 潘路）2024春学生点评（#review-99474） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s653305378599ce11",
+      "url": "https://icourse.club/course/23640/",
+      "title": "地球物理学进展（许效华, 王凯）2026秋学生点评（#review-107108） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1297c0f395c2070d",
+      "url": "https://icourse.club/course/24773/",
+      "title": "地球物理程序设计（许效华, 王凯）2025秋学生点评（#review-101620） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0e76014008367157",
+      "url": "https://icourse.club/course/24475/",
+      "title": "地球物理基础实习（许效华, 王文忠）2024夏学生点评（#review-85495） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8e4d28102afa0e0b",
+      "url": "https://icourse.club/course/24740/",
+      "title": "“科学与社会”研讨课（许效华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb86bde28becf71cd",
+      "url": "https://icourse.club/course/23832/",
+      "title": "信号分析与数据处理（查显杰, 贾晓峰, 许效华）2023秋学生点评（#review-79412） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6d6fc135003088ef",
+      "url": "https://icourse.club/course/24214/",
+      "title": "地球科学概论-地球物理（张海江, 李泽峰）2024春学生点评（#review-83245） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:03:13.022Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18112/",
+      "status": "confirmed",
+      "basis": "评课社区教师页列7门课、11条点评，全部课程的开课单位均为地球和空间科学学院；《空间大地测量》课程号GEPH6421P与授课教师潘路、《地球物理进展/地球物理学进展》课程号GEPH6419P与授课教师王凯，均与许效华中文主页授课信息逐项对应；课程页侧栏均链接至该教师页。账号xiaohuaxu在《地球物理程序设计》学生点评下以授课教师口吻回复调整课程，与主页路径同名。未发现同名他人或不归属的课程。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "空间大地测量",
+      "code": "GEPH6421P01",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24233/"
+    },
+    {
+      "name": "空间大地测量",
+      "code": "GEPH6421P01",
+      "terms": [
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/24535/"
+    },
+    {
+      "name": "地球物理学进展",
+      "code": "GEPH6419P01",
+      "terms": [
+        "2023秋",
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/23640/"
+    },
+    {
+      "name": "地球物理程序设计",
+      "code": "GEOP401601",
+      "terms": [
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/24773/"
+    },
+    {
+      "name": "地球物理基础实习",
+      "code": "ESS300401",
+      "terms": [
+        "2024夏",
+        "2025夏"
+      ],
+      "url": "https://icourse.club/course/24475/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10010Q",
+      "terms": [
+        "2024秋",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/24740/"
+    },
+    {
+      "name": "信号分析与数据处理",
+      "code": "00727801",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23832/"
+    }
+  ]
+}
