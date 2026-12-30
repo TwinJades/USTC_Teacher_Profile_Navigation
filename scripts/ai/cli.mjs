@@ -5,7 +5,7 @@ import {buildQueue,writeQueue} from './queue.mjs';
 import {authorizeReviews,readReviewAuthorization} from './permissions.mjs';
 import {read} from '../lib/store.mjs';
 import {readdir} from 'node:fs/promises';
-const {values,positionals:[command,...ids]}=parseArgs({allowPositionals:true,options:{flat:{type:'boolean'},source:{type:'string',multiple:true},basis:{type:'string'},out:{type:'string'},limit:{type:'string'},'no-write':{type:'boolean'}}});
+const {values,positionals:[command,...ids]}=parseArgs({allowPositionals:true,options:{flat:{type:'boolean'},occupied:{type:'string'},active:{type:'string',multiple:true},source:{type:'string',multiple:true},basis:{type:'string'},out:{type:'string'},limit:{type:'string'},'no-write':{type:'boolean'}}});
 const root=process.cwd();
 const print=x=>console.log(JSON.stringify(x,null,2));
 if(command==='queue'||command==='next'){

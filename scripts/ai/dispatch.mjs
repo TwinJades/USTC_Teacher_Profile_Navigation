@@ -19,17 +19,21 @@ async function route(file){
   }finally{await handle.close();}
 }
 
-export async function assignments(items,{flat=false,limit,dir='.task-work/direct'}={}){
-  const slots=flat?10:5;
-  const count=Math.min(Number(limit??slots),slots);
+export async function assignments(items,{flat=false,limit,occupied=0,active=[],dir='.task-work/direct'}={}){
+  const slots=15;
+  const busy=new Set(active);
+  const used=Number(occupied),cap=Number(limit??slots);
+  if(!Number.isSafeInteger(used)||used<0||!Number.isSafeInteger(cap)||cap<0)throw Error('槽位数须为非负整数');
+  const count=Math.max(0,Math.min(cap,slots-Math.max(used,busy.size)));
   const files=new Set(await readdir(dir).catch(e=>{if(e.code!=='ENOENT')return [];throw e;}));
   const reviewers=[],repairs=[],authors=[];
   for(const {teacher_id:id,name,action,summary_exists,snapshot_hash} of items){
+    if(busy.has(id)||!count)continue;
     const task={teacher_id:id,name,action};
     const result=`${id}.result.md`,stateFile=`${id}.round.json`;
     const job=files.has(`${id}.job.json`)?await read(join(dir,`${id}.job.json`)):null;
     if(job&&(files.has(`${id}.published.md`) || (snapshot_hash && snapshot_hash!==job.fingerprint))){
-      if(!flat)authors.push({...task,role:'teacher-lead'});
+      if(!flat)authors.push({...task,role:'teacher-lead',cost:summary_exists?2:4});
       else for(const role of summary_exists?['author-1']:['author-1','author-2','author-3'])authors.push({...task,role,output:`${id}.${role}.md`});
       continue;
     }
@@ -54,9 +58,18 @@ export async function assignments(items,{flat=false,limit,dir='.task-work/direct
     const common={...task,round:state.round};
     if(state.round&&missing.includes(state.role)){
       repairs.push({...common,role:flat?state.role:'teacher-lead',action:'repair',author:state.role,previous:state.previous,feedback:state.feedback,output:state.drafts[state.role]});
-    }else if(!flat)authors.push({...common,role:'teacher-lead'});
+    }else if(!flat)authors.push({...common,role:'teacher-lead',cost:1+roles.length});
     else if(!missing.length)reviewers.push({...common,role:'verifier',drafts:state.drafts,output:result});
     else for(const role of missing)if(authors.length<count)authors.push({...common,role,output:state.drafts[role]});
   }
-  return {mode:flat?'flat':'nested',slots,tasks:[...reviewers,...repairs,...authors].slice(0,count)};
+  const tasks=[];
+  let remaining=count;
+  for(const task of [...reviewers,...repairs,...authors]){
+    const cost=task.cost??(flat?1:2);
+    if(cost>remaining)continue;
+    tasks.push({...task,cost});
+    remaining-=cost;
+    if(!remaining)break;
+  }
+  return {mode:flat?'flat':'nested',slots,available:count,remaining,tasks};
 }
