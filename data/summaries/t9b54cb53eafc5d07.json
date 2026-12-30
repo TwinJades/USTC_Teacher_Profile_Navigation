@@ -1,0 +1,415 @@
+{
+  "author": "TwinJades",
+  "overview": "刘松德是中国科学技术大学工程科学学院精密机械与精密仪器系的特任副研究员，学科方向为仪器科学与技术 [1, 2]。学校教师名录和系里的特任副研究员名单都列有他 [2, 3]。他 2014 年在本校测控技术与仪器专业获学士学位，2020 年在本校仪器科学与技术专业获博士学位；2020 年底至 2021 年底在本校工程科学学院做博士后，2021 年底至 2023 年 7 月在上海华为技术有限公司 2012 实验室中央硬件工程院任高级工程师，2023 年 8 月起任现职 [1]。他的主页写明合作导师是田超教授，所在实验室是生物医学光学成像实验室，研究方向为生物医学光声/超声成像 [1, 4]。教学方面，他名下可核实的是与田超合授的两门课：本科生《信号与系统B》和研究生《数字图像处理》 [5, 6]。下面关于课堂体验的反馈来自评课社区的合授课程页面，原帖大多不区分是哪位老师，不能全部算到刘松德个人头上。",
+  "sections": [
+    {
+      "title": "研究：围绕光声/超声成像做方法、系统和应用",
+      "text": "研究方向页把工作定位在生物医学工程，称“工程是研究基础，生物医学应用是研究价值体现”：工程一侧做光声和超声断层成像系统的设计、开发、集成、调测与优化，医学一侧用研制出的系统做临床前动物实验和临床人体实验，涉及机械、光学、声学、电子、计算机、生命科学、医学等学科 [4]。主页简介称，他在 *IEEE Trans. Biomed. Eng.*、*Opt. Express*、*Opt. Lett.* 等期刊发表 SCI 论文 24 篇（第一/通讯作者含共同第一 11 篇），会议论文 14 篇，Google 学术累计被引 747 次；主持国家自然科学基金、安徽省自然科学基金等项目 3 项，作为骨干参与多项国家级和省部级项目 [1]。\n\n从公开论文列表能看出他关注的具体问题，集中在成像速度、采样与重建、成像物理限制以及临床可用性上 [7]。2024 年他以第一作者发表基于亚奈奎斯特采样的高频光声计算断层成像，并共同一作发表可见光与第一近红外窗口下光声成像深度极限的 *Optics Express* 论文，同年还有一篇第一作者的 *IEEE Trans. Instrum. Meas.* 论文，研究超声断层成像中声速重建的自适应边缘增强马尔可夫链蒙特卡洛方法 [7]。2025 年他在 *Biomedical Optics Express* 共同一作发表超快滤波反投影光声重建；2026 年在 *BME Frontiers* 标注通讯作者，提出面向稀疏视角和有限视角光声断层成像的时序驱动 Transformer 扩散模型 TT-PADM，并在 *Fundamental Research* 和 *Photoacoustics* 的光声重建、图像复原论文中署名 [7]。更早的 2020 年 *IEEE Trans. Biomed. Eng.* 论文（第一作者）研究用临床批准碳纳米颗粒做活体光声前哨淋巴结成像，主页注明获 EurekAlert、Medical Xpress 等多家媒体报道 [7]。科研项目栏列出他主持国家自然科学基金青年科学基金（C 类）、安徽省自然科学基金青年项目和学校青年创新基金 3 项，另作为骨干成员参与国家自然科学基金重点项目、面上项目和国家重点研发计划 [7]。\n\n工程与转化方面，主页写明授权发明专利 5 项、软件著作权 2 项，其中 4 项知识产权通过中国科大赋权转化孵化高新企业；由田超、刘松德、徐晓嵘完成的“高时空分辨率光声成像仪器”于 2025 年 9 月完成安徽省科学技术厅科技成果登记 [1, 7]。实验室主页介绍，生物医学光学成像实验室成立于 2017 年，隶属工程科学学院，做面向生物医学的光学与超声成像、传感技术及转化 [8]。"
+    },
+    {
+      "title": "教学：两门与田超合授的课",
+      "text": "个人主页“教学信息”列出的记录是：本科生《信号与系统B》（课号 006502.03），**2025春**为“青教培养”、30 学时，**2026春**为“主讲”、20 学时；研究生《数字图像处理》（课号 INST6402P.01），**2024秋**、**2025秋**、**2026秋**各为“主讲”、10 学时 [5]。实验室教学页也把这两门课写成与刘松德合授（joint course with Prof. Songde Liu）[6]。他参与的“面向新工科的《信号与系统》课程改革与实践”获 2025 年中国科学技术大学教学成果奖二等奖，获奖页标注完成人排序 2/6 [9]。主页论文列表里还有两篇 *Computer Applications in Engineering Education* 的教学研究论文，2025 年一篇关于把科研应用做成交互仿真软件用于工程教育，2026 年一篇把超声成像项目用于《信号与系统》的问题式学习，他在这两篇中标注为通讯作者 [7]。\n\n评课社区中，刘松德教师页只关联两门课，均与田超合授 [10]。截至 2026 年 12 月 30 日，两门课页面下公开可读的学生原帖共 12 条：《信号与系统B》11 条（**2026春** 8 条、**2025春** 3 条），《数字图像处理》1 条（**2026秋**）[11, 12]。《数字图像处理》页面虽列有 2024秋、2025秋、2026秋，但 2024秋、2025秋在该页面下没有可读点评 [12]。需要先说明，两门课都是合授，原帖大多只写“老师”或“老师助教”，只有一条 **2025春** 的点评明确提到“田老师”；下面按课程和学期归纳的是合授课程的学生体验，不能把每句话都算到刘松德个人头上 [11, 13]。\n\n### 信号与系统B（2026春、2025春）\n\n课程号 00650203，3 学分，评课社区标注为本科计划内专业基础课、开课单位信息科学技术学院；页面显示 10.0 分、13 人评价，公开可读原帖 11 条 [11]。\n\n**2026春** 的 8 条里，最详细的一条长评介绍了课堂和考核安排 [14]。该生说实际用的是奥本海姆的经典教材，PPT 约九成内容与教材一致、顺序也相近，老师发了一部分教材供两人共用，群里也发了电子版；指定购买的课本基本没用上，自己看教材也可以但书太厚，他更建议听课。点名方面，老师说是不点名，但偶尔有两三次课前会点人回顾上节课的内容 [14]。另一条 **2026春** 点评直接说在这门课上把卷积弄懂了，老师讲得简单易懂 [15]。\n\n作业和考试是 **2026春** 讨论最多的部分。长评说作业和考试三七开、没有小测，作业由老师自己出、以 PDF 发到群里 [14]。多条点评称期末考试基本就是平时作业题或与上课内容紧密相关，提醒复习要面向作业；一条写明“期末速通务必面向作业复习，作业大题一个都不能放过”，其评论区有人回应自己只看了课本、考场上一道题都不会做 [16, 14, 17]。长评作者还提到采样部分占的分值很大而自己没复习到，考前在“我的科大”找的往年题做起来很怪 [14]。有人总结平时认真学应该比较轻松，但想速通有难度、要记的东西不少，重点在作业题 [17]。\n\n给分方面，多名 **2026春** 学生自述卷面不理想但总评被明显拉高：一位记录卷面 59 分、出总评后到 84 分，并在出分后把评分从 9 改到 10 [18]；长评作者说卷面 60 分上下、总评上了优秀 [14]；其余短评多写“给分很好”“给分无敌”“事也不多” [19, 20, 21]。**2025春** 的三条点评同样集中在给分：一条写“老师助教给分超好”，一条写相比很差的卷面分“确实大捞了”，还有一条明确写的是“田老师的给分生平仅见最好” [22, 23, 13]。这些是选课学生各自记录的成绩经历，不代表固定的给分标准 [14, 18]。\n\n**2025春** 的点评很短，内容基本只有给分和评分标签；其中两条把课程难度标为“困难”，一条把作业量标为“很多”，与 **2026春** 多数人标“中等”或“简单”、作业“中等”或“很少”形成差别 [11, 22]。\n\n**2026春** 还有一项课程之外的安排，在长评里被较详细地提到 [14]。该生说，老师因为自己在做的项目需要实验数据，安排学生到先研院实验室采集血管数据，现场是把手放在仪器上用超声采集血管结构；老师说“原则上要求每位同学参加”，从表格看大家基本都去了。该生认为这么要求有点问题：先研院在高新区，离学校远，采集过程很久也枯燥，加上来回要花半天，安排在期末又没有补助，难免让人抱怨；不过老师说明可以乘公交、地铁或校车，实在不便可打车报销，该生说老师主动提出返程打车并报销了车费，现场也承诺数据只作实验室使用、不泄露。最后一节课老师在群里说要点名让大家来，结果没有点名，而是让实验室的几位研究生介绍实验室情况 [14]。这条经历目前只有这 1 条原帖详述，其他短评没有展开。\n\n### 数字图像处理（2026秋）\n\n课程号 INST6402P01，2 学分，硕士理论课，开课单位精密机械与精密仪器系；评课社区显示 8.0 分、1 人评价 [12]。该页面只有 **2026秋** 的 1 条匿名点评，发布于 2026 年 12 月 29 日，状态是“学期中未出分” [24]。\n\n这条反馈说，课程没有签到，内容很多且难度不低，PPT 纯英文，但老师用中文讲，英文 PPT 影响复习效率 [24]。作业一共三次，从参考书上选一些题再加老师的补充题，包含复现图像处理算法的编程题，难度中等 [24]。考试为半开卷，只能带一张 A4 纸，有十几道选择题和计算题；选择题难度略高于计算题，前者侧重知识点理解，后者侧重运算。该生列出的当年考题包括灰度与直方图规定化、两个序列的卷积和离散傅里叶变换、卷积核的传递函数、哈达玛变换、匀速直线运动的退化模型、图像的腐蚀和膨胀。总结是收获很大、课程内容虽难但考试内容较简单，对数字图像处理感兴趣的同学可以选择 [24]。这条帖子没有点名具体教师，发布时也还没出总评，所以既不能把整门课的体验归到刘松德个人，也无法据此判断给分 [12, 24]。"
+    },
+    {
+      "title": "进组与招生",
+      "text": "刘松德个人主页的“招生信息”栏目前显示“暂无内容” [25]；学校教师主页检索中他的“硕士生导师”“博士生导师”字段也为空 [2]。这些只能说明页面没有填写，不能推断他是否具备招生资格或是否还有名额。\n\n实验室层面的公开信息更明确一些。生物医学光学成像实验室主页的招生说明写的是团队口径：团队方向交叉，每年招收机械、测控、光电、超声、人工智能、电子信息、生物材料等相关背景的保研生和考研生，请有意向的同学尽早联系；常年面向校内外招收博士，欢迎本科生到实验室参加大研、毕设 [8]。实验室成员页把刘松德列在教师栏，职衔为 Research Associate Professor [26]。这些说明面向整个实验室，没有写明个人名额，也没有说明进组后由谁直接指导；想跟刘松德做具体课题，还需要通过学院和实验室的正式渠道确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s72ca09166697cc58",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.754Z",
+      "content_hash": "73783a6a37feab973b90e608cc013fc40e84c7398df6c8ff22f98fd2c753f29b",
+      "coverage": "full",
+      "evidence_hash": "1ea2100418eff07aaced62e4ca0d2cfb85a54121da14dea9b87671785105ac6d"
+    },
+    {
+      "source_id": "s36ac08a187d8a617",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4962&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：仪器科学与技术教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "content_hash": "46db958e3a53f2a3a5d135ced50c58503d00fdd5f999b36b01a6501024a8475a",
+      "coverage": "structured",
+      "evidence_hash": "6d531de55e0cdbdc862cd67937800b07ec71e3a8159a9437a612ab46cf726229"
+    },
+    {
+      "source_id": "s5626eaa3dafcb995",
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "content_hash": "00ca004eb7539ddbcd605239e4bb67fae69dc35eecf9d3016e7a2cced321103a",
+      "coverage": "structured",
+      "evidence_hash": "fd3fd3c576f2d575a4c57854ea623e1ad91b965ade942fed43f358151bdf24ca"
+    },
+    {
+      "source_id": "s2cd5daa6dd1c3b7f",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/yjfx/935507/content/7006.htm",
+      "title": "刘松德中文主页·研究方向·生物医学光声/超声成像",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbaad7d4eca3492c7",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935509/list/index.htm",
+      "title": "刘松德中文主页·教学信息",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d622bca8d9c67d6",
+      "url": "http://staff.ustc.edu.cn/~ctian/teaching.html",
+      "title": "Biomedical Optical Imaging Lab·Teaching",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa0db06097468dbbf",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935508/list/index.htm",
+      "title": "刘松德中文主页·科学研究",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s97b01d6612012c01",
+      "url": "http://staff.ustc.edu.cn/~ctian/index.html",
+      "title": "Biomedical Optical Imaging Lab·首页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd24330cd41b75745",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935510/list/index.htm",
+      "title": "刘松德中文主页·获奖信息",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se22d6b29dab6749f",
+      "url": "https://icourse.club/teacher/18515/",
+      "title": "USTC评课社区·刘松德教师页",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s330a2fadb37b70f4",
+      "url": "https://icourse.club/course/25094/",
+      "title": "USTC评课社区·信号与系统B（田超, 刘松德）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf98e0f43d7e639e9",
+      "url": "https://icourse.club/course/25015/",
+      "title": "USTC评课社区·数字图像处理（田超, 刘松德）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scf5c193cdd9b1ac3",
+      "url": "https://icourse.club/course/25094/#review-94443",
+      "title": "信号与系统B学生点评（2025春，提及田超）#review-94443",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ab60c4da1c6752f",
+      "url": "https://icourse.club/course/25094/#review-105580",
+      "title": "信号与系统B学生点评（2026春长评）#review-105580",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s80976bfe631e1964",
+      "url": "https://icourse.club/course/25094/#review-104094",
+      "title": "信号与系统B学生点评（2026春）#review-104094",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83fb9297f5a92bcf",
+      "url": "https://icourse.club/course/25094/#review-103307",
+      "title": "信号与系统B学生点评（2026春）#review-103307",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s021545fe9b7eb7eb",
+      "url": "https://icourse.club/course/25094/#review-104099",
+      "title": "信号与系统B学生点评（2026春）#review-104099",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4352e3a6c02727e4",
+      "url": "https://icourse.club/course/25094/#review-103840",
+      "title": "信号与系统B学生点评（2026春）#review-103840",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8840e888602ac0a",
+      "url": "https://icourse.club/course/25094/#review-104095",
+      "title": "信号与系统B学生点评（2026春）#review-104095",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6381aa6ee11a5d4c",
+      "url": "https://icourse.club/course/25094/#review-104080",
+      "title": "信号与系统B学生点评（2026春）#review-104080",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf943d22b1cc49a07",
+      "url": "https://icourse.club/course/25094/#review-104078",
+      "title": "信号与系统B学生点评（2026春）#review-104078",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4bfc91c3719a0e19",
+      "url": "https://icourse.club/course/25094/#review-95815",
+      "title": "信号与系统B学生点评（2025春）#review-95815",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s58f21bc625065fc6",
+      "url": "https://icourse.club/course/25094/#review-94420",
+      "title": "信号与系统B学生点评（2025春）#review-94420",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2749e15836fc5c5e",
+      "url": "https://icourse.club/course/25015/#review-107396",
+      "title": "数字图像处理学生点评（2026秋）#review-107396",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1c623bdb1f70b4d1",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935511/list/index.htm",
+      "title": "刘松德中文主页·招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d44bffc8ecdc936",
+      "url": "http://staff.ustc.edu.cn/~ctian/members.html",
+      "title": "Biomedical Optical Imaging Lab·Members",
+      "kind": "lab",
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.914Z",
+  "verified_at": "2026-12-30T01:04:51.498Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "4e19396334532cbcec3514eabcdaa2bf032ffd12a0f0b27cc0945d62b1f9c1eb",
+  "audit": "2026-12-30 独立终审。用 read 逐条打开任务10条原链接及补充页面。身份：全学科检索第1页与仪器科学与技术检索（共15条1页）均见唯一刘松德，a=8294，单元精密机械与精密仪器系、学院工程科学学院、职称特任副研究员，硕导/博导字段为空；主页链接同；系特任副研究员名单1页14人含刘松德，系个人页正文空白。主页载2014学士、2020博士、2020-2021博士后、2021-2023华为2012实验室高级工程师、2023.8至今特任副研究员，合作导师田超，方向生物医学光声/超声成像，SCI 24篇（一作/通讯含共同11）、会议14篇、被引747次（Google学术），专利5项、软著2项、4项赋权转化。研究方向页、论文项目专利页、教学信息页、获奖页、招生页（暂无内容）均读全；实验室首页、教学页、成员页、新闻页读全。教学信息：信号与系统B 006502.03 2025春青教培养30学时、2026春主讲20学时；数字图像处理 INST6402P.01 2024/2025/2026秋主讲各10学时；获奖2025校教学成果二等奖排序2/6；实验室教学页将两课标为与刘松德合授（信号与系统列2022-2026春、数字图像处理列2017-2025秋），成员页列Liu, Songde/Research Associate Professor并链向个人主页。评课：按姓名搜索1页2门课；教师页teacher/18515称2门课14点评均分9.86，仅课程25094与25015。25094课程号00650203，2025春2026春，页面显示10.0/13人评价、14条点评，注1位用户删除过点评；实际HTML可读11条（2026春8条：105580/104094/103307/104099/103840/104095/104080/104078；2025春3条：95815/94420/94443），下拉计数2026春11、2025春4、未标注15、5星13、1星1与可见数不一致，按实际可读11条计。25015课程号INST6402P01，2024秋2025秋2026秋，显示8.0/1人评价，仅2026秋1条107396（12/29发布，学期中未出分），2024秋2025秋在该双人页无可读点评。另打开仅列田超的同课号页21213（信号与系统B 2022-2024春）与13796（数字图像处理 2017-2025秋，含2024秋点评），未点名刘松德，按合授未点名不归个人未纳入正文。全部课程页AI总结未使用；未登录、未转载全文、未用评分推测、未披露学生身份。正文样本12条可见原帖，引用26个来源含12个原帖锚点。",
+  "library": [
+    {
+      "id": "sb4c005d7e08782fe",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.754Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s620c3ff993855bf1",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4962&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：仪器科学与技术教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.918Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s96fc538dbd24fa3f",
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sff91e65a0536189e",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/yjfx/935507/content/7006.htm",
+      "title": "刘松德中文主页·研究方向·生物医学光声/超声成像",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb45eeba5361e4ef4",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935509/list/index.htm",
+      "title": "刘松德中文主页·教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0bf12d07f0cb638b",
+      "url": "http://staff.ustc.edu.cn/~ctian/teaching.html",
+      "title": "Biomedical Optical Imaging Lab·Teaching",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7b2b29988bcb7b53",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935508/list/index.htm",
+      "title": "刘松德中文主页·科学研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb95d0f08e1248955",
+      "url": "http://staff.ustc.edu.cn/~ctian/index.html",
+      "title": "Biomedical Optical Imaging Lab·首页",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0291f909135e3c47",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935510/list/index.htm",
+      "title": "刘松德中文主页·获奖信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd6e842c3ba369abe",
+      "url": "https://icourse.club/teacher/18515/",
+      "title": "USTC评课社区·刘松德教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb4cf880a1f553e43",
+      "url": "https://icourse.club/course/25094/",
+      "title": "信号与系统B学生点评（2025春）#review-94420",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9100b6499eed96d2",
+      "url": "https://icourse.club/course/25015/",
+      "title": "数字图像处理学生点评（2026秋）#review-107396",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3fd3792472092da1",
+      "url": "https://faculty.ustc.edu.cn/liusongde/zh_CN/zdylm/935511/list/index.htm",
+      "title": "刘松德中文主页·招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s28ee93fbe2165961",
+      "url": "http://staff.ustc.edu.cn/~ctian/members.html",
+      "title": "Biomedical Optical Imaging Lab·Members",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:04:51.498Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18515/",
+      "status": "confirmed",
+      "basis": "评课社区唯一名为刘松德的教师页，名下两门课均为田超与刘松德合授。课号00650203、INST6402P01及学期（2025春/2026春、2024秋/2025秋/2026秋）与刘松德中文主页教学信息（006502.03、INST6402P.01）逐条吻合；刘松德主页写明合作导师为田超，实验室教学页把两门课标明为与Prof. Songde Liu合授；学校教师名录唯一刘松德条目为精密机械与精密仪器系、工程科学学院特任副研究员（a=8294），系特任副研究员名单列名一致。另有仅列田超的同课号页面21213、13796，其点评未归入刘松德。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "信号与系统B",
+      "code": "00650203",
+      "terms": [
+        "2026春",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25094/"
+    },
+    {
+      "name": "数字图像处理",
+      "code": "INST6402P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/25015/"
+    }
+  ]
+}

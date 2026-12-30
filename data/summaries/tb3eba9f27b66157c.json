@@ -1,0 +1,563 @@
+{
+  "author": "TwinJades",
+  "overview": "李震宇是中国科学技术大学化学物理系教授、博士生导师，精准智能化学全国重点实验室主任；化学物理系师资表把他列为教授（双聘）、杰青 [1][2][3]。他1995年进入科大少年班读物理，1999年起在化学物理系攻读博士，导师是杨金龙；2004—2007年先后在美国马里兰大学和加州大学欧文分校做博士后，2007年回校任教，2012年起任教授，2018年起在化学物理系任教授，2022年成为讲席教授，2009—2014年任少年班学院院长助理，2014—2023年任副院长 [1][3]。2027年博士招生名单里，他的研究方向写作“分子与材料体系模拟的量子算法”和“分子尺度机理与物性研究” [4]。",
+  "sections": [
+    {
+      "title": "研究：从反应机理到量子算法",
+      "text": "课题组主页把当前工作分成三条主线 [5]。第一条针对电子结构计算的“指数墙”：体系变大时计算量指数增长，一方面量子计算天然在指数规模的量子比特空间里运行，另一方面AI被认为可能捕捉高维空间中的电子关联，两条路都被用来发展新的电子结构方法 [5]。李震宇主持的项目包括国家自然科学基金重大项目课题“量子计算赋能的电子结构理论新方法及应用”（2024—2028）和中科院先导专项“面向化学研究新范式的精准智能化学”（2023—2028）[3]。\n\n第二条主线是用理论模拟追踪物理化学过程的微观机理。课题组常用密度泛函理论、神经网络势、分子动力学和动力学蒙特卡洛，研究对象从成核、生长延伸到电化学反应，目标是把微观相互作用和宏观现象连起来 [5]。他主持过的“大气中颗粒物成核与生长的分子机理”“金属表面化学气相沉积法生长石墨烯的机理研究”等项目属于这条线 [3]。\n\n第三条是面向能源和信息技术的材料设计，涉及固态电解质、太阳能电池、光催化剂和自旋电子器件；做法包括缺陷工程、表面钝化、能级匹配和应力调控，再用DFT、非绝热分子动力学和生成模型筛选候选材料 [5]。课题组主页展示的代表工作有2023年《自然》的LaCl₃基锂超离子导体和2025年《自然》用双极膜重水解离在温和条件下制备氘代酸碱的平台 [6]。对学生来说，最直接的接触点是课题组自研的量子化学计算平台Q² Chemistry，它被用在《量子计算化学》的上机作业里 [7]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "课题组教学页列出他历年讲授量子化学（2016—2024）、应用量子化学（2019—2022）、量子计算化学（2025年起）、计算材料学（英文，2008、2009、2018—2025）、科学与社会、科技写作与表达、高等固体物理等 [8]。评课社区教师页收录其名下32门课、40条点评 [9]；一些页面暂无评价，部分课程筛选器显示的点评数又多于未登录时能读到的正文。以下只归纳公开可读的学生原帖，合授课未点名的反馈按课程整体处理。近三年有文字反馈的课主要是2026春《量子计算化学》、2025秋和2024秋《科学、技术与工程导论》、2024秋《量子物理》；《计算材料学（英文）》最近可读的是2023秋与2021秋，《量子化学》只到2023春。\n\n**量子计算化学（2026春，CHEM400701，3学分，化学物理系）** 是他近两年的新课，评课页列出2026春、2025春 [7]。2026春页面显示3人评价，公开可读2条长评；2025春以及与商红慧合授的2026春班次暂无点评 [7][10]。两名学生都把这门课的难度和作业量标为“困难”“很多”：内容从经典计算与复杂性、量子线路、量子算法，讲到量子化学基础和量子计算在化学中的应用，四章书面作业分别约22、24、13、13题，另有使用课题组Q² Chemistry的上机作业；考核还有点名、多次小测、每人20分钟文献汇报和期末笔试 [7]。两人的体验有分歧也有共识：一位认为没学过相关背景不要选，自己“本来以为是水课，结果难哭了”，但给分出乎意料地高；另一位说没接触过相关还想学会的人别选，建议先读《量子计算与量子信息》并同时选应用量子化学，自己最后几周“跟看天书一样”，但考试不为难人，文献汇报能起“捞人”作用，最后拿了84分 [7]。两人都提到全英文PPT过于简略、只能当大纲，主要靠教材；对Q² Chemistry上手也有保留 [7]。\n\n**量子物理（2024秋，00315801，4学分）** 由他与李星星合授，2023秋、2024秋开设，公开可见的2024秋点评只有2条，都是短评：一条称老师人很好，另一条说“作业不会写”“上课基本没人去”“给分猛猛捞”，两条都标难度困难、给分超好 [11]。点评没有区分两位老师，只能算课程整体反馈。\n\n**计算材料学（英文）（MSEN6415P01，研究生2学分）** 从2020秋延续到2026秋 [12]。2024秋以来该页没有可读文字点评；最近可读的是2023秋的两条（2024年1月发布）和2021秋的一条 [12][13]。2023秋学生描述：全英文授课、全英闭卷，14道概念简答（每题5分）加3道大题（每题3小问），另有一道写课程评价的附加题；大题考蒙特卡洛接受/拒绝比、两电子体系反对称乘积波函数与Slater行列式、sc与bcc的布里渊区体积和k点取法 [12]。一人认为平时能听懂考试就不难，写课程论文加考试多写点应该能过；另一人平时听不懂、考前自学太抽象，估计卷面只有30—40分，并说若改成中文授课会强烈推荐，否则只推荐做计算方向的人选、想了解原理最好蹭课 [12]。2021秋长评补充：课程内容覆盖材料计算主要知识，没有作业，只有小论文和期末考，但全英教学和简略PPT让复习困难，建议有计算基础或英语好的人选 [13]。\n\n**科学、技术与工程导论（少年班学院2学分）** 他参与多年。2025秋与王作勤合授（HS200102），页面显示8人评价、7条可读点评 [14]。课程简介写明自2025年起改为五分制，小测由老师出题、下课完成，课时可能延长或缩短 [14]。点评显示课堂由多位老师轮流介绍学科方向，以签到或小测为主，没有大作业或期末考试；多数人认为全勤加认真小测可拿4.3（“似乎全员4.3”“性价比最高的4.3”），但也有全勤且小测一次不落却没拿到4.3、把给分标为“杀手”的学生，另有一人因错过第一次小测拿到4.0 [14]。有学生直言“你真正关心的内容课堂上是不会讲的”，也有人认为对选专业有帮助 [14]。2024秋与孙广中、王作勤合授（HS151801），当时为二分制，页面3人评价、4条可读点评（含1条未评分）：期末交一篇约1500字听课体会，可以翘课，选就完了；有学生特别夸王作勤讲得好，与李震宇无关 [15]。这两门都是多人讲座课，反馈主要针对课程组织，不能都归到李震宇个人。\n\n**量子化学（00315101，2学分）** 的公开点评最新到2023春，共5条 [16]。2023春的分歧集中在内容与给分：有学生称课程重心是群论而非传统计算化学，作业前几周轻松、最后几周耗时（如用HMO算分子轨道），往年小题库出题而2023春突然出大量新题，认真复习者总评95，但老师调分力度不如其他班；另两条则称考得比平行班优秀线高十几分只拿3.3、高分段给得少，直接劝“快逃”“别来lzy班” [16]。更早的2019春、2020春两条认为老师教学认真、对结构化学有独到认识，但也指出课偏群论、连Hartree-Fock都没讲，想学计算化学应选《应用量子化学》 [16]。2024春他与张文华合授，暂无评价 [17]。《应用量子化学(H)》2019春唯一一条点评提到当年期末可选笔试或编程，内容是徐光宪《量子化学·中册》的压缩版 [18]。《科技写作与表达》2021—2024春开设，页面唯一一条点评标注2022春，只说给分差 [19]；《“科学与社会”研讨课》2026秋等暂无评价 [20]。"
+    },
+    {
+      "title": "招生与学生机会",
+      "text": "2027年博士招生名单中，他在化学与材料科学学院（化学）、软件学院（软件工程）、合肥微尺度物质科学国家研究中心（量子科学与技术）、精准智能化学全国重点实验室（物理学）、未来技术学院（量子科学与技术）均有招生资格，考核方式为申请考核、硕博连读 [4]。想进组做量子算法或计算模拟，物理、软件背景也有入口。名单只代表具备2027年度博士招生资格，官方页面说明报考前须先联系导师、经导师同意，后期计划可能调整，不等于目前还有名额 [4]。课题组主页长期列出访问学者、研究助理、博士后、研究生和本科科研助理等机会 [6]；成员页写明欢迎少年班和相关院系本科生来做毕业论文和大学生研究计划，也欢迎计算化学、计算凝聚态物理、计算材料科学方向的学生报考 [21]。组里目前有副教授、多位研究副研究员和博士后，博士生按Quantum、Materials、Droplet、Interface、AI、QMC等课题分组 [21]。至于具体指导风格、组会频率和毕业要求，公开页面没有说明。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sa17e02390e2c5a1e",
+      "url": "https://faculty.ustc.edu.cn/zyli/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:37:37.473Z",
+      "content_hash": "c5345e5c1056fe25c058f300307016cede007cb759201a3077abc6fef4fa965b",
+      "coverage": "full",
+      "evidence_hash": "74f12568c96e117605823a8c29f575d785e25a1272910d98e03f5ca246a19848"
+    },
+    {
+      "source_id": "s38101e773d14db73",
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "479e73c898effaee9049595a7f5f9e3415ced19f7f90f01a2f3b1193e576d5cc",
+      "coverage": "structured",
+      "evidence_hash": "7af8fb6447d7fef3cbebc7f7d3c3911a6c354c84b2c55a768c08b1f09482f903"
+    },
+    {
+      "source_id": "sfd648c71dbe29903",
+      "url": "http://www.q2chemistry.net/resumeChinese.html",
+      "title": "李震宇教授简历",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2dde6aeed2293461",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "content_hash": "d9dccd11c914b1d10b2663157037a312a9a648d9ca9f7280be4a2c5cd69e1586",
+      "coverage": "structured",
+      "evidence_hash": "23a32330bf1f8c6e5b43875a73fe59198ff8fc320956a3e44720bf1d69b04196"
+    },
+    {
+      "source_id": "s121e45d5136c9245",
+      "url": "http://www.q2chemistry.net/research.html",
+      "title": "Researches in Prof Zhenyu Li's Group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s16aa3df8819fff93",
+      "url": "http://www.q2chemistry.net/",
+      "title": "Homepage of Prof. Zhenyu LI",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s34c1d20e22152819",
+      "url": "https://icourse.club/course/25166/",
+      "title": "量子计算化学（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb1c21776c140a8bf",
+      "url": "http://www.q2chemistry.net/teaching.html",
+      "title": "Teaching of Prof. Zhenyu Li",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2dfddbac98842338",
+      "url": "https://icourse.club/teacher/14094/",
+      "title": "李震宇 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s661c4742cc38056f",
+      "url": "https://icourse.club/course/26644/",
+      "title": "量子计算化学（李震宇, 商红慧） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb4e54872bff54d3f",
+      "url": "https://icourse.club/course/23827/",
+      "title": "量子物理（李震宇, 李星星） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d56df276c2a5629",
+      "url": "https://icourse.club/course/23205/",
+      "title": "计算材料学(英文)（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s430dc0954315744c",
+      "url": "https://icourse.club/course/19551/",
+      "title": "计算材料学（英文）（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d11db58570d6539",
+      "url": "https://icourse.club/course/25835/",
+      "title": "科学、技术与工程导论（李震宇, 王作勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5dc1cebd259e8a96",
+      "url": "https://icourse.club/course/24779/",
+      "title": "科学、技术与工程导论（孙广中, 李震宇, 王作勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s47389bbaf3f3ebc1",
+      "url": "https://icourse.club/course/12402/",
+      "title": "量子化学（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s187b718900cdd898",
+      "url": "https://icourse.club/course/24482/",
+      "title": "量子化学（李震宇, 张文华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4a45e2de322df08d",
+      "url": "https://icourse.club/course/14413/",
+      "title": "应用量子化学(H)（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4a492ade32d3ea5f",
+      "url": "https://icourse.club/course/20120/",
+      "title": "科技写作与表达（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s80fd69bf830e68c2",
+      "url": "https://icourse.club/course/19267/",
+      "title": "“科学与社会”研讨课（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3b104e259c1e036c",
+      "url": "http://www.q2chemistry.net/members.html",
+      "title": "Members in Prof. Zhenyu Li's Group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.905Z",
+  "verified_at": "2026-12-30T01:08:30.928Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "443efe2efc7e54291f35eb91f2fc2b5ac5d69e67096d40bcba93c6677fa58a0c",
+  "audit": "逐一读取任务清单18条URL及页面内延伸链接。[1][3][4]为faculty目录JSON（截断内容从本地日志重读）；[5]用页面自带查询接口POST dsxm=李震宇取得5条原始记录；[6]为JS跳转至staff.ustc.edu.cn/~zyli/resume.html；[7]为交互查询页，用同页displayQuery/2027接口核验；[16]仅跳转至q2chemistry.net，已另读其简历、研究、教学、成员、新闻与主要论文页。评课部分读教师页、课程搜索4页、点评搜索4页，并逐页打开32门课程页；身份用开课单位、课程号、合授教师、邮箱电话及主页互链确认，非仅同名。样本限制：量子计算化学2026春3人评价仅2条正文可读；科学、技术与工程导论2025秋8人评价7条可读、2024秋3条评分加1条未评分；计算材料学（英文）5人评价仅2条正文可读；部分空课页与2026秋新开课暂无点评。仅使用公开可读原帖，不使用平台AI总结或评分推测，不转载全文；合授课评价按课程整体处理。",
+  "library": [
+    {
+      "id": "s6e1d9cdbb374c34b",
+      "url": "https://faculty.ustc.edu.cn/zyli/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:37:37.473Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1567d8b6d8809094",
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4e34ae46d5bda196",
+      "url": "http://www.q2chemistry.net/resumeChinese.html",
+      "title": "李震宇教授简历",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s970809965695a91d",
+      "url": "http://www.q2chemistry.net/research.html",
+      "title": "Researches in Prof Zhenyu Li's Group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf47ee4b908dcc4e8",
+      "url": "http://www.q2chemistry.net/",
+      "title": "Homepage of Prof. Zhenyu LI",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb1c0583d09f0f1de",
+      "url": "https://icourse.club/course/25166/",
+      "title": "量子计算化学（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf2464c55fab9b854",
+      "url": "http://www.q2chemistry.net/teaching.html",
+      "title": "Teaching of Prof. Zhenyu Li",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s029b143616030cc4",
+      "url": "https://icourse.club/teacher/14094/",
+      "title": "李震宇 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa8ea36fb9fb47f0b",
+      "url": "https://icourse.club/course/26644/",
+      "title": "量子计算化学（李震宇, 商红慧） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s602ea0fe614762b7",
+      "url": "https://icourse.club/course/23827/",
+      "title": "量子物理（李震宇, 李星星） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s92e3572dbcc1ed38",
+      "url": "https://icourse.club/course/23205/",
+      "title": "计算材料学(英文)（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s791f370b4dcbc62f",
+      "url": "https://icourse.club/course/19551/",
+      "title": "计算材料学（英文）（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s22a96165ad1341ad",
+      "url": "https://icourse.club/course/25835/",
+      "title": "科学、技术与工程导论（李震宇, 王作勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbcbec6028dc39372",
+      "url": "https://icourse.club/course/24779/",
+      "title": "科学、技术与工程导论（孙广中, 李震宇, 王作勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scb86eece7a70fd5f",
+      "url": "https://icourse.club/course/12402/",
+      "title": "量子化学（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc1b1c55fcc341e81",
+      "url": "https://icourse.club/course/24482/",
+      "title": "量子化学（李震宇, 张文华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s695ed76eff4f7d12",
+      "url": "https://icourse.club/course/14413/",
+      "title": "应用量子化学(H)（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0cc3b59a5a2637c7",
+      "url": "https://icourse.club/course/20120/",
+      "title": "科技写作与表达（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s23a0d3a7421ecbda",
+      "url": "https://icourse.club/course/19267/",
+      "title": "“科学与社会”研讨课（李震宇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb44ced43c01704d3",
+      "url": "http://www.q2chemistry.net/members.html",
+      "title": "Members in Prof. Zhenyu Li's Group",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:08:30.928Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/14094/",
+      "status": "confirmed",
+      "basis": "评课教师页所列量子计算化学、量子物理、量子化学、计算材料学（英文）、科学、技术与工程导论等课程，与李震宇教师主页、课题组教学页及化学物理系师资表一致；相关课程开课单位为化学物理系，合授教师李星星、张文华、商红慧可与院系师资表、招生名单交叉核对，王作勤、孙广中为评课页所列少年班学院合授教师；点评提到的Q² Chemistry软件与课题组主页一致。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "量子计算化学",
+      "code": "CHEM400701",
+      "terms": [
+        "2026春",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25166/"
+    },
+    {
+      "name": "量子计算化学",
+      "code": "CHEM400701",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26644/"
+    },
+    {
+      "name": "量子物理",
+      "code": "00315801",
+      "terms": [
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23827/"
+    },
+    {
+      "name": "计算材料学(英文)",
+      "code": "MSEN6415P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/23205/"
+    },
+    {
+      "name": "计算材料学（英文）",
+      "code": "MSEN6415P01",
+      "terms": [
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19551/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS200102",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25835/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151801",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24779/"
+    },
+    {
+      "name": "量子化学",
+      "code": "00315101",
+      "terms": [
+        "2023春",
+        "2022春",
+        "2021春",
+        "2020春",
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春"
+      ],
+      "url": "https://icourse.club/course/12402/"
+    },
+    {
+      "name": "量子化学",
+      "code": "00315101",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24482/"
+    },
+    {
+      "name": "应用量子化学(H)",
+      "code": "20671501",
+      "terms": [
+        "2022春",
+        "2021春",
+        "2020春",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/14413/"
+    },
+    {
+      "name": "科技写作与表达",
+      "code": "HS150108",
+      "terms": [
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20120/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS100142",
+      "terms": [
+        "2026秋",
+        "2024春",
+        "2023秋",
+        "2023春",
+        "2022秋",
+        "2022春",
+        "2021秋",
+        "2021春",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19267/"
+    }
+  ]
+}

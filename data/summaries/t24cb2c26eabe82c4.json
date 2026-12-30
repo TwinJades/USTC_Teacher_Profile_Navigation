@@ -1,0 +1,895 @@
+{
+  "author": "TwinJades",
+  "overview": "俞能海是中国科学技术大学讲席教授、博士生导师，网络空间安全学院教授 [1, 2]。学校教师名录把他列在网络空间安全学院，学院正高名单也把他列为全职教授 [2, 3]；个人主页标注的现职务是信息与智能学部副部长，简介还称他是中国科大网络空间安全学科点负责人、原执行院长 [1]。学院教师简介页（2021年发布）给出的联系方式是 ynh@ustc.edu.cn、0551-63600681，研究方向写的是视频处理与多媒体通信、信息检索、媒体内容安全 [4]。他 1983—1987 年在南京邮电大学通信工程系获工学学士，1989—1992 年在清华大学电子工程系获工学硕士，1998—2004 年在职取得中国科大信息与通信工程博士学位；1992 年 4 月起在中国科大电子工程与信息科学系任教，2005 年 9 月起兼任信息科学技术学院信息安全专业主任，1999 年和 2005 年初分别赴日本东京大学、香港中文大学和香港理工大学短期访问 [1]。个人简介还列有国家网络安全先进个人、国家网络安全优秀教师奖、宝钢优秀教师奖、安徽省教学名师、安徽省教学成果奖特等奖、军队科学技术进步奖一等奖、安徽省自然科学奖一等奖等荣誉 [1]。",
+  "sections": [
+    {
+      "title": "研究：从多媒体与信息隐藏到人工智能安全",
+      "text": "个人主页简介把主要研究领域写成人工智能安全 [1]，同一学院页列出的方向则是视频处理与多媒体通信、信息检索、媒体内容安全 [4]。主页公开的论文、专利和项目把这几个方向连了起来。论文成果栏目前只列到 2016 年，5 篇涉及移动数据聚合中的隐私保护噪声分布、加密 H.264/AVC 视频码流中的可逆信息隐藏、无线视频传输抗误码等 [5]；专利页共 44 项，第一页列出的 2019 年前后专利多与张卫明等合作，集中在隐写编解码、数字水印、防窃录、屏幕拍摄鲁棒水印和 PDF 隐写等方向 [6]。项目栏共 26 项，既有信息隐藏编码、图像视频隐写与隐写分析、可逆信息隐藏、量子密码在未来网络中的应用，也有跨摄像头多行人跟踪、大型人脸图像数据库、网络安全科技馆展项设计 [7, 8, 9]。其中两项直接对应人工智能安全：2020 年立项的国家自然科学基金联合资助项目“针对深度学习模型的攻防分析基础理论与关键技术研究”（批准号 U20B2047，资助 256 万元，计划 2024 年底完成）和“深度学习模型攻防机理与方法研究” [8, 10]。前一个项目的页面状态在查阅时仍标为“进行” [7, 10]，项目列表的更新可能滞后，不能据此判断他近年产出。"
+    },
+    {
+      "title": "授课：评课社区里的几门课",
+      "text": "个人主页教学研究页下的教学资源、授课信息、教学成果均为空 [11]。评课社区教师页汇总了他名下 17 门课 [12]。截至 2026 年 12 月 30 日，2024—2026 学期有公开可读原帖的只有 4 个课程页：《多媒体技术基础》（2026秋、2025秋）、《网络空间安全导论》（2024秋、2025秋、2026秋，分在两个合授条目里）和《多媒体通信》（2024秋），下面按各页当前公开可读的帖子来数。这些课都是多人合授，绝大多数帖子没有说明哪位老师负责哪一部分，所以课堂与考核体验主要是课程层面的，不能一律算到俞能海个人头上。\n\n**《多媒体技术基础》**（课程号 00619601，2.5 学分，电子工程与信息科学系开设的本科专业选修、理论实验课，与陈晓辉合授）的页面从 2013秋列到 2026秋 [13]。**2024秋**没有公开点评；**2025秋**有 5 条，**2026秋**有 5 条，另有 1 条 **2023秋**旧帖 [13]。\n\n**2025秋**的 5 条里，有学生称赞俞能海授课“旁征博引，深入浅出”、陈晓辉治学严谨、讲解细致，作业“精而不繁”、给分宽松，认为适合大四修读 [14]。也有学生写自己每次都到课但没听过，4 次作业用 AI 就能完成，实验做满 20 学时即可，他只选了一个 12 学时的实验、用 AI 把助教给的 C 代码翻成 Python；期末全开卷、可带电子设备，带平板问 AI 很方便，最后拿了 3.7 [15]。另一条详细评价说实验很多是观察性的、交报告即可，但部分实验要用底层 Windows API 和 Visual Studio、Android 实验要开发板，对 Linux 用户不太友好，JPEG 实验最费事 [16]。两名学生把期末形容为考“LLM 响应速率、打字速度和写字速度”，认真复习自己写反而可能写不完 [16, 17]；同一条帖子下面的回复里，作者说 2025秋没有期中，只有实验加期末 [16]。还有学生记下俞能海在课上劝大家尽早定毕业设计方向 [18]。\n\n**2026秋**的 5 条里，4 条表达不满：11 月 1—4 日的三条称课程强制到课、不到五次挂科，并在学期中加了闭卷期中 [19, 20, 21]；12 月 13 日一条说期末全开卷却配闭卷期中和五次点名，“本来就是冲着全开卷选的”，期末可带电子设备但不让拍照，只能手打问 AI [22]。12 月 29 日出分后的复评则强烈推荐：给分超好，作业虽不少但可以用 AI agent 完成；期中虽闭卷，老师考前会复习、考的是基础内容，期末开卷；关于点名，这位学生说陈晓辉在最后一节课解释过，本意是希望更多人到课，对不方便到课的同学没有强制，到结课也没点够 5 次，没有人因此不能考试 [23]。两边放在一起看，期中闭卷和强调到课是多条帖子共同提到的变化；“不到五次直接挂科”是部分学生当时的理解，出分后的说明称并没有执行到那一步，而且这条解释明确归于陈晓辉，不宜算到俞能海个人头上。\n\n更早的 **2023秋**旧帖显示，当年也有闭卷期中、开卷期末，约 7 次作业和 20 学时实验，一名学生拿 3.7、认识的几个同学都是 3.0，认为这门课不太适合水学分 [24]。可见有没有期中、作业多少在不同年份并不稳定：2025秋明确没有期中，2026秋又出现闭卷期中。\n\n**《网络空间安全导论》**（课程号 22100101，1.5 学分，网络空间安全学院开设的本科专业基础、理论课）按合授组合分成两个页面：2023秋、2024秋署名俞能海、吴文涛、左晓栋 [25]。\n\n**2024秋**页面有 7 条公开可读点评，其中 1 条是后来发的求课程群帖，其余 6 条谈课程体验 [25]。有学生把课堂概括为：要么听“俞院长讲故事”，要么请校外专家开讲座，内容偏基础，适合网安同学大一先修；作业约两周一次、以抄教材为主；期末开卷，题型有 10 道不定项选择加填空、简答、论述，整理英文缩写表很有用，这名学生最后拿了 4.3 [26]。另一位学生回忆，老师上课会讲自己作为中科大网安系创始人之一的求学、研究和指导学生经历，PPT 举例多、对教材覆盖有限；考试既有抄专有名词，也有联系实际的论述，不喜欢大量抄写的同学要慎重 [27]。有学生觉得书太深、上课讲得太高级听不懂，从拿学分角度却还可以，考前两三个小时能应付，但每题写太多会导致后面做不完 [28]。也有学生概括课程涵盖密码学、信息系统安全、网络安全、信息内容安全和数据安全，导论为主、“比较水”，适合凑自由选修学分 [29]。给分方面，多位学生说不错，至少三人分别晒出 4.3、4 分、4.3 的总评，也有学生提到老师关心学生前程和就业 [26, 30, 31]。收获评价两极：有人说教材能帮网安学生建立清晰的专业整体概念 [27]，也有人觉得课上能学到的东西很少，或者认为导论课能学到的本来就有限 [28, 31]。关于点名，同一学期的帖子也不一致：有人说线上点名几次、有带签到的强制讲座或小测，也有人说上课不点名 [28, 29, 31]。\n\n**2025秋、2026秋**的页面署名变为俞能海、吴文涛、储琪、吴梦婷 [32]。**2025秋**的 3 条体验帖都反映任务不多，其中两位说给分好，但对期末难度的评价分化 [32]。有学生自评到课率约 80%、听课率约 20%，说一学期两次作业、写了基本满分，期末范围明确只考 PPT 和书本，他把几百页 PPT 全打印并用 AI 加索引，最后拿了 4.3；他补充有些题确实不在书和 PPT 上，但把能找到的原文答出来就能到 3.7+，认识的大一同学也都在 3.7+ [33]。另一位把期末称为“考到现在最折磨的考试”：不定项选择两分一个却要翻四个选项，约三分之一考点隐蔽，翻书很折磨，PPT 一章一百多页；他建议打印学长学姐的英文缩写总结表，并说听说后半学期有扫码签到一两次，评论区有人回复那是给来听讲座的研究生开的、问过助教这学期没有点名 [34]。第三位已经学过密码学等内容，觉得书讲得很入门，作业少、照书就能找到答案，期末提前翻书、让 AI 整理英文缩写表即可，“事少给分好，总体推荐” [35]。**2026秋**目前公开可见的 2 条都是求课程群，没有体验内容 [32]。\n\n标签为 **2023秋** 的旧帖里也有两种声音：一条说“俞老师讲课还是非常不错，深入浅出”，但作业抄得累、考试不列提纲写不完 [36]；另几条说上课多是听院长讲话或过 PPT、有效知识少，给分尚可 [37, 38]。这些是更早学期的印象，不代表 2024—2026 的做法。\n\n**《多媒体通信》**（课程号 INFO6402P01，2.5 学分，电子工程与信息科学系开设的硕士研究生理论实验课，与陈晓辉合授）页面也列到 2026秋，但 **2025秋**、**2026秋** 没有公开点评，**2024秋** 只有 1 条 [39]。这条详细评价说，两位老师每年更新 PPT、增补多媒体前沿知识讲座；课程难度不高但有深度，实验有趣且实用；每节课都有作业，多为简答题、可用生成式工具完成，作业给分多为 10 分（满分 10），他只有一次没拿满分；有期中，约占 25%，有点名但缺勤不倒扣分；还要交专题论文阅读报告并随机抽同学上台讲调研结果，事情偏多；期末可带电脑但禁用生成式 AI，题量大，建议按分值分配时间 [40]。更早的 **2023秋**两条旧评一条称给分“慈善级”、作业和期末都能靠 ChatGPT，另一条总评 84、觉得事情多但难度不大 [41, 42]。\n\n评课社区上还有不少课程没有公开评价。《科技写作与表达》（HS150128，少年班学院核心通识，1 学分，2021—2025春）和《“科学与社会”研讨课》（FS100128，少年班学院核心通识，1 学分，2020秋—2025春）均显示暂无评价 [43, 44]；研究生课《人工智能安全》（CYSC6404P01，网络空间安全学院，硕士，2 学分，2022秋，与周文柏合授）也没有学生原帖 [45]。更早的《信息检索与数据挖掘》（INFO6412P01，与陈晓辉合授）最近学期停在 2023春，只有 2 条旧评，其中一条明确写“这学期只有陈晓辉老师上课”，不能拿来推断俞能海的授课 [46, 47]。《信息隐藏》（2003秋）、2003—2012年的两门《多媒体技术》和2014—2015年的新生“科学与社会”研讨课页面同样暂无评价 [48, 49, 50, 51]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "个人主页的招生信息栏只有 4 条记录，全部是 2021 年、招生学院为电子工程与信息科学系：博士 2 条（一条只写电子工程与信息科学系，一条为 081002 信号与信息处理，方向列“视频处理与多媒体通信、无线通信中的信号处理与分析、信息隐藏与信息安全”），硕士 2 条（081002 信号与信息处理、081020 信息安全）[52, 53, 54, 55, 56]。这些页面没有写名额、考试方式或申请要求，年份也没有更新到 2026/2027；它们只能说明他曾在这些方向招过研究生，不能说明现在是否还有名额、在哪个学院招生。主页称他是博士生导师 [1]，但博导身份不等于每年都有博士名额，招生资格和名额要以学校当年招生目录和学院通知为准。招生信息栏只有研究生条目，没有本科生进组说明；想咨询可发邮件到 ynh@ustc.edu.cn [4, 52]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s70b6494ff8c07650",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:02.866Z",
+      "content_hash": "9127541e5253113c27a7c42ccbad30e71abbee9907d30e5b7e7c7bed058b5120",
+      "coverage": "full",
+      "evidence_hash": "96dea227ef08f0afc037fcf1329f3e226eaf82586918c7efb4922687ceeeaaa0"
+    },
+    {
+      "source_id": "sf1e20214452b0a63",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "f315fc6ae70db3069792c1c929ce9fab93cb45acac11134cc34ff8f1e7c6d23e",
+      "coverage": "structured",
+      "evidence_hash": "e526b21d1c4a41fc99d8fffd366fdb9c7fab45dff07e45a916c5ac4a22bb246b"
+    },
+    {
+      "source_id": "s12d22ed24c8c7cd7",
+      "url": "https://cybersec.ustc.edu.cn/zg/list.htm",
+      "title": "网络空间安全学院 · 正高",
+      "fetched_at": "2026-12-29T16:45:55.653Z",
+      "content_hash": "0f47be81f1906d7ae56a33da5d559dac70f92f790182667506da2997945670d0",
+      "coverage": "structured",
+      "evidence_hash": "dfa927ff4115d08189c81eb44ac0370829e5f621640b64d1bd3e51a858f89539"
+    },
+    {
+      "source_id": "se90184d79962db9f",
+      "url": "https://cybersec.ustc.edu.cn/2021/0312/c25038a476133/page.htm",
+      "title": "网络空间安全学院教师页·俞能海",
+      "kind": "college",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfceb506518820041",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/lwcg/9004/list/index.htm",
+      "title": "俞能海中文主页·论文成果",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8a98a4ba8712577",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zlcg/9005/list/index.htm",
+      "title": "俞能海中文主页·专利",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see5f71c558bf9007",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/index.htm",
+      "title": "俞能海中文主页·科研项目（第1页）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e9b7318c44c83b3",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/2.htm",
+      "title": "俞能海中文主页·科研项目（第2页）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s14df026ead162669",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/3.htm",
+      "title": "俞能海中文主页·科研项目（第3页）",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s891090ce7c7d5eb2",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/content/14930.htm",
+      "title": "科研项目详情·针对深度学习模型的攻防分析基础理论与关键技术研究",
+      "kind": "academic",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37de884ea67ab8f6",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zhym/9008/list/index.htm",
+      "title": "俞能海中文主页·教学研究",
+      "kind": "teaching",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc61dcba7e6335805",
+      "url": "https://icourse.club/teacher/848/",
+      "title": "USTC评课社区·俞能海教师页",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb9addb6a5fb829f6",
+      "url": "https://icourse.club/course/1750/",
+      "title": "USTC评课社区·多媒体技术基础（俞能海, 陈晓辉）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s018ca18196fc6dc4",
+      "url": "https://icourse.club/course/1750/#review-98064",
+      "title": "多媒体技术基础学生点评（2025秋）#review-98064",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s397d2d933818c1e6",
+      "url": "https://icourse.club/course/1750/#review-98627",
+      "title": "多媒体技术基础学生点评（2025秋）#review-98627",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s460303c1d69537c5",
+      "url": "https://icourse.club/course/1750/#review-97789",
+      "title": "多媒体技术基础学生点评（2025秋）#review-97789",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd53b0a5d2c717cd5",
+      "url": "https://icourse.club/course/1750/#review-97768",
+      "title": "多媒体技术基础学生点评（2025秋）#review-97768",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s01bdb3856f4482ca",
+      "url": "https://icourse.club/course/1750/#review-96867",
+      "title": "多媒体技术基础学生点评（2025秋）#review-96867",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4fe9767b4fbb14b1",
+      "url": "https://icourse.club/course/1750/#review-106779",
+      "title": "多媒体技术基础学生点评（2026秋）#review-106779",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf1fba03ac30696d1",
+      "url": "https://icourse.club/course/1750/#review-106744",
+      "title": "多媒体技术基础学生点评（2026秋）#review-106744",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb391c269b09dedb8",
+      "url": "https://icourse.club/course/1750/#review-106746",
+      "title": "多媒体技术基础学生点评（2026秋）#review-106746",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s055131c698ca063e",
+      "url": "https://icourse.club/course/1750/#review-107146",
+      "title": "多媒体技术基础学生点评（2026秋）#review-107146",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfb4e22e81bdf9e6f",
+      "url": "https://icourse.club/course/1750/#review-106106",
+      "title": "多媒体技术基础学生点评（2026秋，已出分）#review-106106",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scc6a0b56a2bb3e0f",
+      "url": "https://icourse.club/course/1750/#review-73855",
+      "title": "多媒体技术基础学生点评（2023秋）#review-73855",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sefe72c57d5af9516",
+      "url": "https://icourse.club/course/23468/",
+      "title": "USTC评课社区·网络空间安全导论（俞能海, 吴文涛, 左晓栋）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s290959cd42019148",
+      "url": "https://icourse.club/course/23468/#review-89820",
+      "title": "网络空间安全导论学生点评（2024秋）#review-89820",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74ab627b5a2cfa27",
+      "url": "https://icourse.club/course/23468/#review-96668",
+      "title": "网络空间安全导论学生点评（2024秋）#review-96668",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1823962d6cadfdef",
+      "url": "https://icourse.club/course/23468/#review-90884",
+      "title": "网络空间安全导论学生点评（2024秋）#review-90884",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac1585795b1e392f",
+      "url": "https://icourse.club/course/23468/#review-96681",
+      "title": "网络空间安全导论学生点评（2024秋）#review-96681",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s449086113f1f2b07",
+      "url": "https://icourse.club/course/23468/#review-91728",
+      "title": "网络空间安全导论学生点评（2024秋）#review-91728",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s53332d67bbc84395",
+      "url": "https://icourse.club/course/23468/#review-101331",
+      "title": "网络空间安全导论学生点评（2024秋）#review-101331",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb35a336c801ab4e2",
+      "url": "https://icourse.club/course/25750/",
+      "title": "USTC评课社区·网络空间安全导论（俞能海, 吴文涛, 储琪...）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd242a797bd4b1139",
+      "url": "https://icourse.club/course/25750/#review-102294",
+      "title": "网络空间安全导论学生点评（2025秋）#review-102294",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6849fe33cf1f76b5",
+      "url": "https://icourse.club/course/25750/#review-99028",
+      "title": "网络空间安全导论学生点评（2025秋）#review-99028",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc75d8d2f4a676147",
+      "url": "https://icourse.club/course/25750/#review-104849",
+      "title": "网络空间安全导论学生点评（2025秋）#review-104849",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdc28e011751f52ad",
+      "url": "https://icourse.club/course/23468/#review-76162",
+      "title": "网络空间安全导论学生点评（2023秋标签）#review-76162",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s62d624540f809e61",
+      "url": "https://icourse.club/course/23468/#review-87225",
+      "title": "网络空间安全导论学生点评（2023秋标签）#review-87225",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s960dc96d71b6bc30",
+      "url": "https://icourse.club/course/23468/#review-80930",
+      "title": "网络空间安全导论学生点评（2023秋标签）#review-80930",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se16c9416ad3c9b7f",
+      "url": "https://icourse.club/course/1752/",
+      "title": "USTC评课社区·多媒体通信（俞能海, 陈晓辉）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se63bd73b43cb4b82",
+      "url": "https://icourse.club/course/1752/#review-88799",
+      "title": "多媒体通信学生点评（2024秋）#review-88799",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seaa6f2add2d9ca76",
+      "url": "https://icourse.club/course/1752/#review-81432",
+      "title": "多媒体通信学生点评（2023秋）#review-81432",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8decc891c4e8e302",
+      "url": "https://icourse.club/course/1752/#review-80902",
+      "title": "多媒体通信学生点评（2023秋）#review-80902",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04363c426247397e",
+      "url": "https://icourse.club/course/20093/",
+      "title": "USTC评课社区·科技写作与表达（俞能海）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd351bcd108b49383",
+      "url": "https://icourse.club/course/19303/",
+      "title": "USTC评课社区·“科学与社会”研讨课（俞能海）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1f8c7626f6722ba0",
+      "url": "https://icourse.club/course/22308/",
+      "title": "USTC评课社区·人工智能安全（俞能海, 周文柏）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se41f63ae8e28b4e4",
+      "url": "https://icourse.club/course/563/",
+      "title": "USTC评课社区·信息检索与数据挖掘（俞能海, 陈晓辉）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc39c67676ea3010d",
+      "url": "https://icourse.club/course/563/#review-69992",
+      "title": "信息检索与数据挖掘学生点评（2023春）#review-69992",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd629585b40010684",
+      "url": "https://icourse.club/course/601/",
+      "title": "USTC评课社区·信息隐藏（俞能海）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7ea4d4b1e0d390a",
+      "url": "https://icourse.club/course/1747/",
+      "title": "USTC评课社区·多媒体技术（俞能海）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s608423b79844efcf",
+      "url": "https://icourse.club/course/1748/",
+      "title": "USTC评课社区·多媒体技术（俞能海, 陈晓辉）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seb2b6ed6aa4b4af1",
+      "url": "https://icourse.club/course/3172/",
+      "title": "USTC评课社区·新生“科学与社会”研讨课（俞能海）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ac88f39696f6e64",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/list/index.htm",
+      "title": "俞能海中文主页·招生信息",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8cb16df104834c6c",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1034.htm",
+      "title": "招生信息·2021年电子工程与信息科学系博士研究生招生",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd8ecb27b936cdc76",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1033.htm",
+      "title": "招生信息·2021年081002信号与信息处理博士研究生招生",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb644c31beaf3686c",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1032.htm",
+      "title": "招生信息·2021年081020信息安全硕士研究生招生",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s60246590aee337e7",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1031.htm",
+      "title": "招生信息·2021年081002信号与信息处理硕士研究生招生",
+      "kind": "admissions",
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.870Z",
+  "verified_at": "2026-12-30T00:57:16.759Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "83682063382d3ddbaa31c886e91b03141436ca8369bc7c7c15bdab8c8c7a8ada",
+  "audit": "2026-12-30 独立审核。用 read 逐条打开任务11条原链接：教师名录第12页（共26页、2510条）JSON含俞能海（网络空间安全学院、教授、男）；个人主页完整读取；学院正高页列其为全职；学院教师页载邮箱 ynh@ustc.edu.cn、电话 0551-63600681、方向视频处理与多媒体通信/信息检索/媒体内容安全；教学研究/教学资源/授课信息/教学成果栏均空，获奖信息页为空，招生栏4条全为2021年电子工程与信息科学系（2博2硕，4条明细已逐一打开）；学生信息页为空。评课按姓名搜索2页共17门课，教师页teacher/848（页面称17门课51点评，逐页可见47条，页头与分期计数含删除/不可见项）；17个课程页全部打开，搜点评5页分页核对无新课程。2024—2026公开可读：1750共11条（2026秋5、2025秋5、2023秋1；页头13条并注明2位用户删除）、1752共4条（2024秋1、2023秋2、2022秋1；页头5条）、23468共13条（2024秋7、2023秋6；页头15条并注1位删除）、25750共5条（2025秋3、2026秋2；页头6条），其中3条仅求课程群，20条为体验或课堂见闻。20093、19303、22308、601、1747、1748、3172无评价；563仅2条2023春旧评且一条明言仅陈晓辉授课。身份：课程单位、合授名单、研究方向与主页履历吻合，点评称“俞院长”“网安系创始人”，确认teacher/848为同一人；任务所列教师名录页未见同名歧义。未用平台AI总结、未以评分判断、未转载全文。",
+  "library": [
+    {
+      "id": "s2e964e669778b9c9",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:02.866Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7d343f5862844cc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6a28a90f439fbb1d",
+      "url": "https://cybersec.ustc.edu.cn/zg/list.htm",
+      "title": "网络空间安全学院 · 正高",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.653Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s61346e53200c6e7e",
+      "url": "https://cybersec.ustc.edu.cn/2021/0312/c25038a476133/page.htm",
+      "title": "网络空间安全学院教师页·俞能海",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sae416a46eb074fca",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/lwcg/9004/list/index.htm",
+      "title": "俞能海中文主页·论文成果",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sec566f1451f7904a",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zlcg/9005/list/index.htm",
+      "title": "俞能海中文主页·专利",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s848b1290f9295650",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/index.htm",
+      "title": "俞能海中文主页·科研项目（第1页）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s563b3dd5f0ed3151",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/2.htm",
+      "title": "俞能海中文主页·科研项目（第2页）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s057190e4424af3ae",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/list/3.htm",
+      "title": "俞能海中文主页·科研项目（第3页）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8cc13163c0cc802d",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/kyxm/9007/content/14930.htm",
+      "title": "科研项目详情·针对深度学习模型的攻防分析基础理论与关键技术研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5681495ada4918e7",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zhym/9008/list/index.htm",
+      "title": "俞能海中文主页·教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd460063e7fc40e5",
+      "url": "https://icourse.club/teacher/848/",
+      "title": "USTC评课社区·俞能海教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf2525b7533ec8d1d",
+      "url": "https://icourse.club/course/1750/",
+      "title": "多媒体技术基础学生点评（2023秋）#review-73855",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s555fd066cbff3951",
+      "url": "https://icourse.club/course/23468/",
+      "title": "网络空间安全导论学生点评（2023秋标签）#review-80930",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49dcf6065f2960c1",
+      "url": "https://icourse.club/course/25750/",
+      "title": "网络空间安全导论学生点评（2025秋）#review-104849",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saaaee254a94c5979",
+      "url": "https://icourse.club/course/1752/",
+      "title": "多媒体通信学生点评（2023秋）#review-80902",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb3dbed9a2700daa3",
+      "url": "https://icourse.club/course/20093/",
+      "title": "USTC评课社区·科技写作与表达（俞能海）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s943ffab22e06b0cd",
+      "url": "https://icourse.club/course/19303/",
+      "title": "USTC评课社区·“科学与社会”研讨课（俞能海）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa46645c3881b4bf3",
+      "url": "https://icourse.club/course/22308/",
+      "title": "USTC评课社区·人工智能安全（俞能海, 周文柏）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0dca148518fd63f8",
+      "url": "https://icourse.club/course/563/",
+      "title": "信息检索与数据挖掘学生点评（2023春）#review-69992",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb432a399f6bc740",
+      "url": "https://icourse.club/course/601/",
+      "title": "USTC评课社区·信息隐藏（俞能海）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8d41a8132b95512e",
+      "url": "https://icourse.club/course/1747/",
+      "title": "USTC评课社区·多媒体技术（俞能海）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s38e64d23cf2f89e5",
+      "url": "https://icourse.club/course/1748/",
+      "title": "USTC评课社区·多媒体技术（俞能海, 陈晓辉）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s214a9f4efc63ee07",
+      "url": "https://icourse.club/course/3172/",
+      "title": "USTC评课社区·新生“科学与社会”研讨课（俞能海）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd4568ce5ee81b44c",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/list/index.htm",
+      "title": "俞能海中文主页·招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s184e9018da9a22de",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1034.htm",
+      "title": "招生信息·2021年电子工程与信息科学系博士研究生招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s83c67e391cd947ca",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1033.htm",
+      "title": "招生信息·2021年081002信号与信息处理博士研究生招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9b2ef97e77771c87",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1032.htm",
+      "title": "招生信息·2021年081020信息安全硕士研究生招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s282d542647c2b642",
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/zsxx/9013/content/1031.htm",
+      "title": "招生信息·2021年081002信号与信息处理硕士研究生招生",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T00:57:16.759Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/848/",
+      "status": "confirmed",
+      "basis": "评课教师页848名下列17门课，与其履历吻合：1992年起在中国科大电子工程与信息科学系任教，2005年起兼任信息科学技术学院信息安全专业主任，现为网络空间安全学院教授、学科点负责人、原执行院长。其《多媒体技术基础》《多媒体通信》均与电子工程与信息科学系陈晓辉合授，《网络空间安全导论》开课单位为网络空间安全学院并与吴文涛、左晓栋、储琪、吴梦婷合授；点评称“俞院长”“网安系创始人之一”；任务所列教师名录第12页仅见该学院一位同名教授，另一2021年学院教师页的邮箱、电话和方向一致。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "多媒体技术基础",
+      "code": "00619601",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/1750/"
+    },
+    {
+      "name": "网络空间安全导论",
+      "code": "22100101",
+      "terms": [
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23468/"
+    },
+    {
+      "name": "网络空间安全导论",
+      "code": "22100101",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25750/"
+    },
+    {
+      "name": "多媒体通信",
+      "code": "INFO6402P01",
+      "terms": [
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/1752/"
+    },
+    {
+      "name": "科技写作与表达",
+      "code": "HS150128",
+      "terms": [
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20093/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS100128",
+      "terms": [
+        "2025春",
+        "2024秋",
+        "2024春",
+        "2023秋",
+        "2023春",
+        "2022秋",
+        "2022春",
+        "2021秋",
+        "2021春",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19303/"
+    },
+    {
+      "name": "人工智能安全",
+      "code": "CYSC6404P01",
+      "terms": [
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22308/"
+    },
+    {
+      "name": "信息检索与数据挖掘",
+      "code": "INFO6412P01",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/563/"
+    },
+    {
+      "name": "信息隐藏",
+      "code": "21001101",
+      "terms": [
+        "2003秋"
+      ],
+      "url": "https://icourse.club/course/601/"
+    },
+    {
+      "name": "多媒体技术",
+      "code": "00615501",
+      "terms": [
+        "2006秋",
+        "2005秋",
+        "2004秋",
+        "2003秋",
+        "2003春"
+      ],
+      "url": "https://icourse.club/course/1747/"
+    },
+    {
+      "name": "多媒体技术",
+      "code": "00618501",
+      "terms": [
+        "2012秋",
+        "2011秋",
+        "2010秋",
+        "2009秋",
+        "2008秋",
+        "2007秋"
+      ],
+      "url": "https://icourse.club/course/1748/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "601011",
+      "terms": [
+        "2015春",
+        "2014秋"
+      ],
+      "url": "https://icourse.club/course/3172/"
+    }
+  ]
+}

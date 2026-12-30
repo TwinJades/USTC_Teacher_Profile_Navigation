@@ -1,0 +1,787 @@
+{
+  "author": "TwinJades",
+  "overview": "杨思奇是中国科学技术大学物理学院近代物理系的特任教授 [1]。他 2010 年本科、2016 年博士都毕业于中国科大，办公室在东区物质科研楼 A502，研究方向是高能粒子物理的实验与理论唯象，具体做质子结构和精确电弱测量 [2, 3]。公开主页列出的本科课程是力学A，评课社区上归到他名下的也都是力学类通修课；学生对课堂的描述，多围绕“用研究者的方式讲力学”展开 [4, 5]。",
+  "sections": [
+    {
+      "title": "质子里的夸克差异与对撞机上的不对称性",
+      "text": "质子由两个 u 夸克和一个 d 夸克组成，但主页列出的未解问题很具体：质子质量远大于三个夸克质量之和，质子内部还能观测到 u、d 以外的夸克，各种夸克的含量比例也缺少解释，例如轻夸克 u、d、s 含量不一致、重夸克相对于轻夸克呈现非微扰成分 [3]。主页把质子结构看作少有的理论计算与实验测量能直接对照的领域：过去几十年，散射、打靶和对撞实验把夸克分布的“叠加性质”测清楚了，而不同夸克分布之间的“相对差异”还研究得少。他提出的路径是用高能强子对撞中的各种不对称性系统研究这些差异，把理论方法、实验测量和质子结构的整体分析连起来；合作平台包括 CERN 的 LHC、费米实验室的 Tevatron 和国际质子结构研究组织 CTEQ-TEA [3]。\n\n论文列表能看出这条路径的两端 [6]。理论唯象方面，他是 2022 年一篇 PRD 论文的第一作者，讨论如何把强子对撞机上的前向-后向不对称性用于同时测量弱混合角和质子结构 [7]；同年还有一篇 EPJC 第一作者论文，用 Drell-Yan 过程的前向-后向不对称性降低 PDF 更新中的电弱关联 [8]，以及一篇讨论双玻色子产生 boost 不对称性的 PRD 论文 [6]。实验方面，他的名字出现在 D0（Tevatron）和 ATLAS（LHC）合作组的论文列表中，包括 D0 的弱混合角测量、ATLAS 的缪子动量刻度、13.6 TeV 质子-质子对撞下矢量玻色子产生截面和轻子味破坏搜寻等 [6, 9]。2023 年有两篇论文他任通讯作者：Mingzhe Xie 为第一作者、从前向-后向电荷不对称性提取质子结构参数的 PRD 论文 [10]，以及 Zhenyu Zhao 为第一作者、讨论 CEPC 上有效弱混合角测量的 Chinese Physics C 论文 [11]。主页共列 16 篇论文和 4 个科研项目，其中“ATLAS实验弱混合角及W/Z玻色子性质精确测量”备注他为子课题负责人 [12, 13]；2020 年立项的校级项目“ATLAS实验上Z玻色子不对称性测量及高精度轻子刻度研究”页面状态仍写“进行”，计划完成时间是 2021 年底 [14]。\n\n主页的招生信息、学生信息、教学资源、教学成果栏都没有条目，教师名录中他的硕士生导师、博士生导师栏也没有填写 [1, 15, 16, 17]。公开页面没有说明他目前是否招研究生、每年有多少名额，或是否接收本科生进组；能看到的学生科研接触主要发生在课堂上，由他把粒子物理研究简化成作业和大作业来完成。"
+    },
+    {
+      "title": "授课：从力学A(L)到力学B",
+      "text": "官方“授课信息”只登记了三个秋学期的《力学A》：2022-2023 学年课程号写作 PHSY1001A，2023-2024 和 2024-2025 学年为 PHYS1001AL，均为本科生课程 [4, 18, 19, 20]。评课社区教师页链接到同一主页，名下还有延伸到 2026 年的课程：2022 秋与刘明辉合授的力学A（PHYS1001A19）、2023 秋和 2024 秋的力学A(L)（PHYS1001AL02）、2025 秋和 2026 秋的力学A（PHYS1001A08）、2026 春的力学B（PHYS1001B05）[5]。截至 2026 年 12 月 30 日，2024—2026 年课程页上公开可读的学生原帖共 18 条：2024 秋力学A(L) 5 条、2025 秋力学A 7 条、2026 春力学B 6 条 [21, 22, 23]。下面按课程和学期说，保留不同意见；更早的 2023 秋和 2022 秋记录放在最后作背景。\n\n**2024秋 力学A(L)**（页面合并 2023秋、2024秋，标注 15 人评价，公开可读 13 条，其中 2024秋 5 条 [21]）。5 条中 4 条明确正面或很正面，1 条明确负面。一位学生在 2026 年 7 月回顾 2024 秋的课：老师虽是 L 班却并不只讲基础内容，洛伦兹变换的思想和最小作用量的思想讲得比较重，流体力学几乎没讲；另用两节课分别讲了现代粒子物理的建立史和学术报告指导；期中由老师自己出题，都是课上讲过的题或变种，当年还是半开卷，粒子物理大题放在不占原考试时间的二试；他形容老师“捞人很狠”，结课后课程群保留两年，可以继续请教 [24]。另外三条都是简短好评：有学生说老师会带大家真正理解自然科学的本质，有学生说讲课特别认真、选他没错，还有一句只表达个人推崇 [25, 26, 27]。同一学期也有一条明确差评，评价为给分不好、学到的知识有限、趣味还不错，并劝“想学物理的最好别选”；这是 5 条里的少数意见，与同页多条好评相反 [28]。\n\n**2025秋 力学A**（页面涵盖 2025秋、2026秋，显示 7 人评价、8 条帖子，其中 7 条有评分的都来自 2025秋 [22]）。最长的一条把课堂概括为“物理学导论”：老师说力学知识点以后用不上，这门课的重点是借牛顿第二定律展示物理学的框架和构建方式；每节课从牛顿第二定律出发推到结论，强调物理追求通解，认为靠巧妙模型解题并非正道，方程的解可以交给计算机；课堂没有梯度、散度、旋度和波动方程，对非竞赛生友好，但与其他课堂相差的知识点和题目需要自学补上；老师给考试知识点大纲，并说考到大纲以外的题都给满分 [29]。这条帖子还提到他不点名、没有小测、以板书上课，听不懂可以当场打断，哪怕只有一个人摇头也会再讲一遍；作业分两种，一种改编自他的粒子物理研究，一种是常规应试题，量不大 [29]。另一篇帖子说作业有时只有一道题，材料却有 3000 字以上，模拟科研过程 [30]；国庆布置的大作业他带着学生做了约三个月，至少分五次引导，分析了约三十万个数据 [29, 31]。期中前卷是应试题，后卷是研究改编题，班级平均分五十多，期末是统考 [29]；多名学生都说给分宽松，这条长帖后来按老师要求补注，让读者忽略其中关于分数和“捞”的内容 [29, 30, 31, 32, 33]。分歧在于课堂内容算不算“学到了物理”：一条帖子说“客观来说，课上能学到的东西不算很多”，但作业难、能提高解决实际问题的能力，给分很好 [32]；另一条说题目很像竞赛题，与前述“非竞赛友好”的说法不同 [33]；其余帖子说讲得比较难但能培养物理思维，或只是简短夸赞 [34, 35]。同页 2026 年 9 月的一条无评分留言只是想找课程群号码，没有课堂评价 [36]。\n\n**2026春 力学B**（页面显示 8 人评价，公开可读 6 条，全部属于 2026春 [23]）。信息量最大的一条来自一名自述属于信智学部、被置课到该班的学生：他给课程打了满分，明确说拿到的分数远超自己水平应得，但上课体验没那么好——理论部分占比超过七成，从牛顿第二定律推出基本公式后用粒子物理例子做例题，没有 PPT，知识缺口让他难以吸收例题；三月到五月末的 13 周里约 9 到 10 周讲理论，四月以后不再留作业，他认为不利于巩固；学期大作业是数据驱动的高能粒子物理开放训练，他花了 20 到 30 小时，觉得从自己专业的视角看收获与付出不成正比。他的结论是：这种风格放在物理学院可能很合适，但与信息、工程学院的整体风格略有不合；只想拿好成绩可以去旁听更应试的班，想一窥物理面容则值得一听，总体仍推荐 [37]。同页 2026 年 7 月的一条短帖只写“真的，千万补药选啊！”，四项评分为难度困难、作业中等、给分杀手、收获没有，没有给出具体理由 [38]。其余 4 条以好评为主：有学生说老师明确不点名但强烈建议来听课，作业很少且都是老师自己出的题，给分分档调得“很猛”；有学生说自己起初不习惯甚至诋毁过这种讲法，后来觉得认真听会有很大收获，大作业还教会了软件使用和思考问题的方法 [39, 40]；另外两条是简短好评 [41, 42]。也就是说，6 条中 2 条对课堂体验有明显保留或明确劝退，4 条偏正面；样本集中在 2026 年 5 月底到 7 月初，且只有一名学生写了详细长评，不能把这些当成全学期的定论 [23, 37]。\n\n**更早的记录。** 2023秋的 8 条旧帖和 2022秋与刘明辉合授的 4 条可见点评不在近三年重点范围内，但能说明这套讲法的连续性。2023秋有学生说，前几周在守恒定律中穿插粒子物理，之后进度很快、不按课本顺序，期中考比其他班早一个月，分常规力学题和粒子物理大题；国庆曾布置四五十道题但很多是重复题型 [43]。一位高中物理常不及格的学生说长作业让他“基本什么都 get 不到”，但长期听下来视角变了，最后拿了 3.3 [44]；也有学生期末考了 98 分后专门修改帖子，提醒不要冲着给分选课，长作业班上基本没人做出来，调分仍建立在真实分数上 [45]；另一位学生一开始没跟上，靠老师整理的复习提纲、课堂例题和助教答疑才度过考试周 [46]；还有学生自述期中 35 分、期末 50 分，最后总评 3.0 [47]。2022秋合授课页署名刘明辉、杨思奇，以下只取明确点名杨思奇的内容 [48]。有学生写到，作业和期中考用的是正宗粒子物理题，甚至接近老师实验室刚做不久的工作，十几页的大作业给了几个月仍几乎没人做出来；期中成绩惨淡后，老师取消了期中在总评中的占比，把权重转给大作业，学生说该学期优秀率给满、无人挂科 [49]。一位重修的大二学生说，前半学期花太多时间在课本外内容上，导致普遍解题能力不足，是期中成绩不好的主要原因，他自己在平均近 80 分的卷子上只考了十几分；大作业是给一个粒子物理过程做探测器定标，需要编程和概率统计，老师有问必答、专门指导，结课后群也不解散；他原本对粒子物理没兴趣，上完课反而产生了兴趣，但也提醒只想拿学分的同学慎选 [50]。另有帖子提到学期有三次大作业，前两次公布答案时用的只是基本的高中力学知识，两位老师看重学习态度，不只盯最后成绩 [51]。"
+    },
+    {
+      "title": "选课时最值得权衡的几点",
+      "text": "把 2024—2026 年的帖子放在一起看，学生描述的共性比较清楚：作业总量少，但粒子物理改编的长材料题和学期大作业很占时间；近两年的帖子多提到不点名、没有小测，课堂靠内容本身维持注意力；课程群活跃，答疑被认为认真，结课后还能与老师交流；给分在多数帖子里被描述为宽松，但 2024秋和 2026春各出现过明确的相反评价 [24, 28, 29, 37, 38]。适合他的往往是愿意自己补常规题型、对物理本身感兴趣的学生；如果主要目标是系统刷题、按教材推进或稳定拿高分，需要把“不按课本、常规例题偏少”计入选择。2026秋力学A目前还没有课堂评价 [22, 36]，招生和进组信息也没有公开更新，这两点都需要直接向物理学院或本人确认 [15, 16]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s6065ec9c342453e4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "14dff5cb9052bd78075fb87167dec957a27d844033e768fb0a2094cdd44c1a36",
+      "coverage": "structured",
+      "evidence_hash": "aa762fd00dfc32580336bdade877406aa61a6fac1a90736d5880ff5018d32f84"
+    },
+    {
+      "source_id": "scf0a9eb5d996a3d7",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.151Z",
+      "content_hash": "4e9aa818bc150be5d9c58ed03efe357c2da22fd0ab3213d7ff6253a4259cfc19",
+      "coverage": "full",
+      "evidence_hash": "246e0e04c47a5f0d76d49e10e6a2e18e44a75bb026748cb652fdbe3f20e70fea"
+    },
+    {
+      "source_id": "saf8a80d0c0e6e86a",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/yjgk/134251/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s85678db2afd79013",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2be068a2b2dfdc05",
+      "url": "https://icourse.club/teacher/17661/",
+      "title": "杨思奇 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2dc25a1fc6f85ff5",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d9d4b98347d0f70",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59124.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Factorization of the forward-backward asymmetry and measurements of the weak mixing angle and proton structure at hadron colliders",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seb73407c7bfb0b51",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59123.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Reduction of the electroweak correlation in the PDF updating by using the forward-backward asymmetry of the Drell-Yan process",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s48b30635557fad70",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/list/2.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--论文成果（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f544c0287768b8d",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59128.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Measurement of the proton structure parameters in the forward-backward charge asymmetry",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ff08115b32fd7f1",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59127.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Measurement of the effective weak mixing angle at the CEPC",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38ebf68b5db6ebf7",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s56c63113beb80809",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/content/23828.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- ATLAS实验弱混合角及W/Z玻色子性质精确测量",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9c082d7cb0b7fff5",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/content/3817.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- ATLAS实验上Z玻色子不对称性测量及高精度轻子刻度研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s73ebe9c2ad9902e9",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zsxx/134261/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s01f34a7e2fa0eef9",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/xsxx/134262/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--学生信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s88dbe90bb4641de2",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zhym/134256/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d9759c3c3d9951f",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3606.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2022-2023秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02c309ec7ce420e0",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3607.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2023-2024秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d9fc2c093ee1233",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3608.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2024-2025秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s765e4ba0bd199834",
+      "url": "https://icourse.club/course/23762/",
+      "title": "力学A(L)（杨思奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7d229e67f9cdb193",
+      "url": "https://icourse.club/course/25824/",
+      "title": "力学A（杨思奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3fd6bf292c0bbdfd",
+      "url": "https://icourse.club/course/26480/",
+      "title": "力学B（杨思奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9bdc97815deaffa5",
+      "url": "https://icourse.club/course/23762/#review-104064",
+      "title": "力学A(L)（杨思奇）学生点评（2024秋）#review-104064",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac09fc4fe9524654",
+      "url": "https://icourse.club/course/23762/#review-89111",
+      "title": "力学A(L)（杨思奇）学生点评（2024秋）#review-89111",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7378cb3ca51e9b0e",
+      "url": "https://icourse.club/course/23762/#review-89118",
+      "title": "力学A(L)（杨思奇）学生点评（2024秋）#review-89118",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa683a51482a77bbf",
+      "url": "https://icourse.club/course/23762/#review-89113",
+      "title": "力学A(L)（杨思奇）学生点评（2024秋）#review-89113",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4e6464f5b3d47245",
+      "url": "https://icourse.club/course/23762/#review-89119",
+      "title": "力学A(L)（杨思奇）学生点评（2024秋）#review-89119",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9f2132ccbbf3c58b",
+      "url": "https://icourse.club/course/25824/#review-98724",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98724",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc1cbaa0b1a267cbe",
+      "url": "https://icourse.club/course/25824/#review-98562",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98562",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2b6bc0c13d2c2f7a",
+      "url": "https://icourse.club/course/25824/#review-98554",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98554",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saf689c2c171b520a",
+      "url": "https://icourse.club/course/25824/#review-98546",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98546",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5180a5782e313132",
+      "url": "https://icourse.club/course/25824/#review-98549",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98549",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e1bc0360dd8afd3",
+      "url": "https://icourse.club/course/25824/#review-98548",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98548",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e14de023ce98778",
+      "url": "https://icourse.club/course/25824/#review-98550",
+      "title": "力学A（杨思奇）学生点评（2025秋）#review-98550",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04ca080da82e3310",
+      "url": "https://icourse.club/course/25824/#review-106402",
+      "title": "力学A（杨思奇）学生留言（2026秋）#review-106402",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s64d657613c10f084",
+      "url": "https://icourse.club/course/26480/#review-102714",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102714",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se7dd6f7c7fef40b9",
+      "url": "https://icourse.club/course/26480/#review-103872",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-103872",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7cd479a15df111b",
+      "url": "https://icourse.club/course/26480/#review-102661",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102661",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5df0248e5835dccd",
+      "url": "https://icourse.club/course/26480/#review-102662",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102662",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s13b45e4d9ad5d90a",
+      "url": "https://icourse.club/course/26480/#review-102660",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102660",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7abd733b455e415e",
+      "url": "https://icourse.club/course/26480/#review-102659",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102659",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7af359c99c60f2e",
+      "url": "https://icourse.club/course/23762/#review-79117",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-79117",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6bc85b632b0b30a8",
+      "url": "https://icourse.club/course/23762/#review-75964",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-75964",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfd7c187e9681fa19",
+      "url": "https://icourse.club/course/23762/#review-75884",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-75884",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfe0d5d43e7407447",
+      "url": "https://icourse.club/course/23762/#review-78783",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-78783",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s978bfbe31c728b4e",
+      "url": "https://icourse.club/course/23762/#review-85803",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-85803",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se8170f29e6c6db00",
+      "url": "https://icourse.club/course/22049/",
+      "title": "力学A（刘明辉, 杨思奇） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s15769a25808b659f",
+      "url": "https://icourse.club/course/22049/#review-60300",
+      "title": "力学A（刘明辉, 杨思奇）学生点评（2022秋）#review-60300",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd988c1126dae62d7",
+      "url": "https://icourse.club/course/22049/#review-66780",
+      "title": "力学A（刘明辉, 杨思奇）学生点评（2022秋）#review-66780",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb5ecc9db9ea7b759",
+      "url": "https://icourse.club/course/22049/#review-58020",
+      "title": "力学A（刘明辉, 杨思奇）学生点评（2022秋）#review-58020",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:00.964Z",
+  "verified_at": "2026-12-30T01:20:49.464Z",
+  "workflow_version": "ai-summary-v1-129fc027030f66c4",
+  "source_version": "042cdd01ae2e75029ef7a201e0964f52eeb189cec12a912ccddbc5a84397a1d3",
+  "audit": "2026-12-30 以 read 逐条打开任务9条链接，并打开主页导航中的研究领域、论文成果2页、科研项目与4个项目详情、3条授课详情、学生信息、教学资源、教学成果、获奖信息等子页；未使用网页副本或平台AI总结。教师名录第6页JSON（a=5165）载杨思奇：近代物理系、物理学院、特任教授，导师栏空；主页载2010本科、2016博士、质子结构与精确电弱测量，与院系一致。评课按姓名搜索1页4门课；教师页17661列4门35个评价，链接官方主页；4个课程页全读并核验原帖锚点：23762可见13条（2024秋5、2023秋8，页注1位删除），25824可见8条（2025秋7条评分帖+2026秋1条无评分求群号帖，页注2位删除），26480可见6条（2026春，页标8人评价），22049可见4条（2022秋合授，页标5人评价）；search-reviews 4页32条，其中1条为荣星课程资料提及，不计入。身份确认依据：教师页链接官方主页，课程号、学期、物理学院开课单位与官方授课信息对应，无同名歧义。官方授课信息只到2024-2025秋，2025秋/2026秋力学A与2026春力学B见评课页。2024—2026可见学生原帖18条：2024秋5、2025秋7、2026春6；2026秋仅1条非评价留言；2023秋8、2022秋4作背景。正文只取点名杨思奇的内容，未用其他教师点评；招生、学生、教学资源、教学成果栏均0条，未推断招生资格或名额。",
+  "library": [
+    {
+      "id": "s7b348d59eb7ce5ec",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saa1eb2b3d821bb24",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.151Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd0238230dce6c9e",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/yjgk/134251/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbea26cb225f1a89c",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0d267daa9ade5198",
+      "url": "https://icourse.club/teacher/17661/",
+      "title": "杨思奇 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc58999a4e00ba3b0",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa6c972a6711d3dde",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59124.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Factorization of the forward-backward asymmetry and measurements of the weak mixing angle and proton structure at hadron colliders",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4c2132228be79c80",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59123.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Reduction of the electroweak correlation in the PDF updating by using the forward-backward asymmetry of the Drell-Yan process",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6add3ab12fe59ba5",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/list/2.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--论文成果（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd9cb40bfbb4e5d29",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59128.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Measurement of the proton structure parameters in the forward-backward charge asymmetry",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8be634050bed385c",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/lwcg/134252/content/59127.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- Measurement of the effective weak mixing angle at the CEPC",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8731d184c03fcae9",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa13cc235ef597332",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/content/23828.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- ATLAS实验弱混合角及W/Z玻色子性质精确测量",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6601c6a07cafa79a",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/kyxm/134255/content/3817.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- ATLAS实验上Z玻色子不对称性测量及高精度轻子刻度研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb1fd640589966f0a",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zsxx/134261/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s64dd51a4f61a99d4",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/xsxx/134262/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--学生信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scb2238ccb5ccff1e",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/zhym/134256/list/index.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s764b67df31f1d2ac",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3606.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2022-2023秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6aad140d5025feb5",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3607.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2023-2024秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd73b865d62da1b73",
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3608.htm",
+      "title": "中国科学技术大学 杨思奇--中文主页-- 力学A（2024-2025秋）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3c47a97e3f2eda0c",
+      "url": "https://icourse.club/course/23762/",
+      "title": "力学A(L)（杨思奇）学生点评（2023秋）#review-85803",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s945f06a63b1d07a1",
+      "url": "https://icourse.club/course/25824/",
+      "title": "力学A（杨思奇）学生留言（2026秋）#review-106402",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd82fac6dcaa2599b",
+      "url": "https://icourse.club/course/26480/",
+      "title": "力学B（杨思奇）学生点评（2026春）#review-102659",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd71d7b861abad9c6",
+      "url": "https://icourse.club/course/22049/",
+      "title": "力学A（刘明辉, 杨思奇）学生点评（2022秋）#review-58020",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T01:20:49.464Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17661/",
+      "status": "confirmed",
+      "basis": "教师页“教师主页”链接指向 faculty.ustc.edu.cn/yangsiqi/zh_CN/index/134249/list/index.htm，与官方中文主页及教师名录条目一致；页内4门课程号、学期与官方授课信息（2022-2023秋PHSY1001A、2023-2024及2024-2025秋PHYS1001AL）及物理学院开课单位对应，无同名第二个教师页。"
+    },
+    {
+      "url": "https://icourse.club/course/23762/",
+      "status": "confirmed",
+      "basis": "标题“力学A(L)（杨思奇）”，课程号PHYS1001AL02，2023秋/2024秋，开课单位物理学院；与教师页17661和官方授课信息2023-2024、2024-2025秋力学A（PHYS1001AL）对应。"
+    },
+    {
+      "url": "https://icourse.club/course/25824/",
+      "status": "confirmed",
+      "basis": "标题“力学A（杨思奇）”，课程号PHYS1001A08，2025秋/2026秋，开课单位物理学院；由教师页17661链接，学生帖描述的粒子物理作业与官方研究方向吻合；官方授课信息尚未更新到2025秋/2026秋。"
+    },
+    {
+      "url": "https://icourse.club/course/26480/",
+      "status": "confirmed",
+      "basis": "标题“力学B（杨思奇）”，课程号PHYS1001B05，2026春，开课单位物理学院；由教师页17661链接，学生帖与主页研究方向吻合；官方授课信息尚未更新到2026春。"
+    },
+    {
+      "url": "https://icourse.club/course/22049/",
+      "status": "confirmed",
+      "basis": "标题“力学A（刘明辉, 杨思奇）”，课程号PHYS1001A19，2022秋；与官方2022-2023秋力学A（主页写作PHSY1001A）学期对应；合授课，正文只取明确点名杨思奇的内容。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "力学A(L)",
+      "code": "PHYS1001AL02",
+      "terms": [
+        "2023秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/23762/"
+    },
+    {
+      "name": "力学A",
+      "code": "PHYS1001A08",
+      "terms": [
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/25824/"
+    },
+    {
+      "name": "力学B",
+      "code": "PHYS1001B05",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26480/"
+    },
+    {
+      "name": "力学A",
+      "code": "PHYS1001A19",
+      "terms": [
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22049/"
+    }
+  ]
+}
