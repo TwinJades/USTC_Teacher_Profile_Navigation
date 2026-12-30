@@ -1,0 +1,586 @@
+{
+  "author": "TwinJades",
+  "overview": "肖石燕是中国科学技术大学高分子科学与工程系特任教授、博士生导师和硕士生导师，2025年起任现职 [1]。学校教师名录把他列在化学与材料科学学院、高分子科学与工程系下 [2, 3]。他的主要研究方向是高分子软物质理论与多尺度分子模拟，研究兴趣包括多尺度模拟方法的发展、DNA 分子机器和反应线路调控、能量景观（energy landscape）方法在生物物理中的应用，以及高分子软物质组装机制和组装动力学路径调控 [1, 4]。主页明确欢迎对课题组方向感兴趣的本科生发邮件联系（xiaosy@ustc.edu.cn），也长期招聘博士后和聘期制科研人员 [1]。",
+  "sections": [
+    {
+      "title": "研究与课题组",
+      "text": "主页 Research 栏介绍，组里的模拟手段从第一性原理（DFT）计算到介观尺度，包括全原子和粗粒化分子动力学；目前列出的具体课题有链替换反应（toehold 介导的 DNA 链置换）的微观物理机制、DNA 反应网络调控的球形核酸组装、膜曲率介导的相互作用，以及聚合物与生物膜的选择性相互作用 [4]。课题组在发展模拟方法的同时一直与实验组合作，涉及红光介导的光氧化还原催化、多肽和聚合物与膜的相互作用等 [4]。\n\n从 Publications 和 News 栏能看出几条研究线的推进方式。DNA 链置换与反应线路方面，他 2015 年以共同通讯作者在 JACS 发表将链置换线路与球形核酸自组装结合的工作；2018 年又在 JACS 发表封面文章，用可扩展的“Junction Substrate”策略构建稳健的 DNA 反应线路；2020 年共同通讯的 PNAS 论文用 DNA 链置换线路编程胶体粒子键合 [5]。能量景观方法方面，他在剑桥大学 D. J. Wales 组访学期间以第一作者研究了 DNA 六聚体双链的能量景观与杂交路径；与汪峰课题组合作在 Nature Synthesis 发表的论文则用能量景观调控超分子共聚物的螺旋性 [5, 6]。与实验组合作的工作包括 2024 年 Science Advances 的抗菌多肽识别细菌磷脂、2026 年 JACS 中黄渝同学关于多肽二级结构调控脂质组装的研究、2026 年 Nature Biomedical Engineering 的 X 射线激活铂配合物增敏放疗研究，以及 2026 年 Nature 的膜溶解多肽诱导肿瘤免疫原性死亡研究 [5, 6]。2025 年，李志刚同学利用 lambda 外切酶制备长单链 DNA 供体、提高 CRISPR 基因敲入精准度的工作发表在 ACS Synthetic Biology，主页称相比当时商业方法精准度提高约 4.7 倍 [6]。据主页介绍，他以第一作者或（共同）通讯作者在 Nat Nanotechnol、Nat Biomed Eng、Nat Synth、Sci Adv、PNAS（2 篇）、J Am Chem Soc（4 篇）、Angew Chem Int Ed（2 篇）、Adv Mater、J Phys Chem Lett（2 篇）、Adv Funct Mater、Macromolecules（2 篇）、J Chem Theory Comput 等期刊发表论文 30 余篇，并受邀为《中国学科发展战略·软凝聚态物理学》撰写《DNA 及 DNA 分子计算》章节 [1, 5]。\n\n他的学历和任职基本在中国科大完成：2007 年在东北师范大学物理学院获物理学学士学位，2012 年在中国科大高分子科学与工程系获化学博士学位（导师梁好均教授），2010—2011 年在美国天普大学联合培养（导师 M. L. Klein 教授），2012—2015 年做博士后，2015—2021 年任特任副研究员，2018—2019 年在剑桥大学化学系访学（合作导师 D. J. Wales 教授），2021—2024 年任副教授，2025 年起任特任教授 [1]。他入选中国科学院青年创新促进会（2022）、仲英青年学者（2023）、光龙学者（2023），2022 年获“张懋森基金”科研奖 [1]。\n\n主页 Students 栏列出在读博士生 2 人（2022、2025 级）、硕士生 6 人（2023—2025 级）和 3 名毕业生。其中李志刚 2017 年 9 月进入梁好均教授课题组，2019 年 6 月转博，后两年由梁好均和肖石燕共同指导，2025 年 3 月博士毕业；周申蓉 2021 年 9 月至 2024 年 7 月攻读硕士，研究方向是微流场中软粒子的输运动力学 [6, 7]。News 栏记录的学生工作还有黄渝的多肽调控脂质组装（2026 年 JACS）和周申蓉关于可变形粒子过几何收缩通道输运的分子模拟（2025 年 ACS Nano，与北航合作）[6]。从这些记录看，组内课题以理论模拟为主，同时有不少与实验组联合的方向；想进组的本科生可以直接写信说明兴趣，具体课题和分工建议在联系时问清。"
+    },
+    {
+      "title": "招生信息",
+      "text": "2027 年招生信息可以在两个官方入口查到，但专业口径不同。研究生招生处的博士导师名单按姓名查询返回 3 条：化学与材料科学学院下的化学（070300）、材料科学与工程（080500），以及精准智能化学全国重点实验室下的化学（070300）；考核方式均为“申请考核、硕博连读”，研究方向写作“大分子理论、计算与模拟”和“软物质理论与模拟” [8]。另一份《2027年中国科学技术大学招生导师一览表》按二级学科列出他的 4 个位置：化学与材料科学学院的高分子化学与物理（070305）、材料加工工程（080503），以及精准智能化学全国重点实验室的物理化学（070304）、高分子化学与物理（070305）；该表中的详情链接（expertid=6134）打开后直接跳转到他的个人主页 [9, 10]。博士导师名单页面注明，名单只说明具备 2027 年度招生资格，报考前须先联系导师并征得同意，后期还可能根据国家计划、报名情况和导师科研教学计划调整 [8]。有招生资格不等于当年一定还有名额，建议按当年招生简章和院系答复确认。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "截至 2026 年 12 月 30 日，USTC 评课社区按“肖石燕”检索到 10 个课程条目，教师页显示 10 门课、3 个点评；按点评正文检索也只返回这 3 条 [11, 12, 13]。它们来自两门课：2025 秋的研究生课《高聚物的力学性能》有 2 条，2025 春的本科合授课《高分子物理》有 1 条；其余 8 门课页面均显示暂无评价 [12]。\n\n**2025 秋 高聚物的力学性能**（CHEM6421P01，硕士层次理论课，2 学分，页面只列肖石燕一位教师，合并了 2022 秋、2024 秋、2025 秋、2026 秋四个学期）[14]。两条点评都标 2025 秋，分别发布于 2026 年 1 月 13 日和 15 日 [15, 16]。两人描述的平时安排一致：没有作业，整个学期只点过一次名，期末不考试，考核为一次汇报展示加一篇小论文；两人都认为给分很好 [15, 16]。具体体验有分歧：一位匿名学生说上课“要求到了就行，听不懂也没关系”，把收获标为“很多”，认为想学力学性能或想轻松修学分都可以选，并提到点名发生在出勤人数很少的那次 [15]；另一位学生（btr）提醒“课程内容对没有物理功底的学生挺难的”，把收获标为“一般”，但写自己没缺课，最后拿到 90 分以上，仍然推荐这门课 [16]。该课程页 2026 秋尚无点评，2024 秋也没有公开可读的点评 [14]。\n\n**2025 春 高分子物理**（02012501，本科专业核心理论课，4 学分，与朱平平合授）只有 1 条点评，发布于 2025 年 7 月 11 日 [17, 18]。这条点评的大部分篇幅在讲朱老师和课程整体安排，包括严谨的板书、一两章布置一次且量多的作业、课上强调过的考试内容、PPT 汇报，以及课程 AI 平台里的资料和早年习题课录像；这些都没有点名肖石燕，不能算到他个人头上 [18]。直接写到他的是中间一段：发帖人觉得肖老师“似乎有点几乎照着课本讲了”，被同学指出错误后的讲解方式像高中文科选择题；但发帖人也说明，错误其实是课本漏了下标，同学指出后老师在黑板上很快推了出来，备课时顺一下应该能发现 [18]。同一条点评末尾还抱怨高物实验前松后紧、最后两周要补做多个实验；2025 春的高分子物理实验（25120）列的是朱平平、周强，名单里没有肖石燕，这段也无法归到他个人 [18, 19]。\n\n其余 8 个条目都没有公开点评：**2024 春 高分子物理**（02012502，与朱平平、杨海洋合授）[20]、**2024 秋 高分子物理实验**（02001501，与朱平平、周强合授）[21]、**高分子物理化学**（CHEM6035P01，4 学分，与何卫东合授，页面合并 2022 春至 2026 春五个学期）[22]、**2026 春 高分子物理实验**（02001501，与周强合授）[23]、**2026 秋 高分子物理实验**（02001501，只列肖石燕）[24]、**2023 春 物理化学B**（00305601，与汪文栋、邵翔合授，开课单位为化学物理系）[25]、**2023 秋 高分子物理实验**（02001501，与朱平平、杨海洋合授）[26] 和 **2023 秋 高聚物的力学性能**（CHEM6421P01，与杨海洋合授）[27]。这些页面均写明“暂无评价”或“还没有评论”。\n\n总体来看，能归到肖石燕名下的公开学生反馈只有 3 条：研究生课的两条集中在 2025 秋，且对课程难度的体感不一；本科合授课的一条对朱平平评价很高，对肖石燕的授课有保留，但样本只有一位学生。2026 年的几门课目前没有点评；想了解最新课堂安排，向开课院系或上过课的同学打听会更可靠。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1de4b9c90f8ecf53",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:28:59.917Z",
+      "content_hash": "617e0fb93b66e27411c312ef524a933967172507eea61a81613b2a39f36ca5e9",
+      "coverage": "full",
+      "evidence_hash": "1f84dff8202fb43497f676adf5c229f5093190ce5cf77615c21e47822864f53d"
+    },
+    {
+      "source_id": "s3e1d2be16398613a",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "content_hash": "9e48c9db618aa60ff28fa109c4178c7c26e2d778a9b2331b601b32bf694b9a8c",
+      "coverage": "structured",
+      "evidence_hash": "9aefd5d34ae3608330fc46de63e492c067165456f2f39a445d9f53a6e11cb899"
+    },
+    {
+      "source_id": "s8351caad586dcdbd",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "content_hash": "09840aeaab9d4abf0c6546f71b83cd0615eebb8b100ef98dc8665c70c449a74b",
+      "coverage": "structured",
+      "evidence_hash": "d760ac7f1d9d28a550fd6b9eb64ee0ab7dcd6be44d54b9cec8899fb38429227b"
+    },
+    {
+      "source_id": "s03a12e91787321bb",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/1031924/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Research",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e2b7e35996371fe",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/1031925/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Publications",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d1feaccc65bba4a",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/995201/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--News",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saff4d24559856ee6",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/989340/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Students",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3ad8c1116211722",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.987Z",
+      "content_hash": "c1e1bc55584554b5a39047ee68503e33aafff6a68f5e4c37a1de44b8eeb30004",
+      "coverage": "structured",
+      "evidence_hash": "ee35f74c75e819031b650b76fdce0c83965c72a12f5ac55be4178b28241d5ec8"
+    },
+    {
+      "source_id": "sc8beab3da74008c6",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.914Z",
+      "content_hash": "bb34737769a6d32ed8ed98a36290caee49800de6e8fbe8417033124d18ed1ff7",
+      "coverage": "structured",
+      "evidence_hash": "20db1a1adb6fda2e54af0318dcbecdcc2960476c282f650f185c2266a9e39a73"
+    },
+    {
+      "source_id": "sc5b85b3bd1ad7e14",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6134",
+      "title": "2027年招生导师一览表·肖石燕（页面跳转至个人主页）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04c1b9ca63903953",
+      "url": "https://icourse.club/search/?q=%E8%82%96%E7%9F%B3%E7%87%95",
+      "title": "搜索课程「肖石燕」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a414f3f898f74fa",
+      "url": "https://icourse.club/teacher/17571/",
+      "title": "肖石燕 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1fec9e6bd0231570",
+      "url": "https://icourse.club/search-reviews/?q=%E8%82%96%E7%9F%B3%E7%87%95",
+      "title": "搜索点评「肖石燕」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd6a745b7b7e9574f",
+      "url": "https://icourse.club/course/22273/",
+      "title": "高聚物的力学性能（肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd7897e1c2534a177",
+      "url": "https://icourse.club/course/22273/#review-98425",
+      "title": "高聚物的力学性能（肖石燕）2025秋匿名学生点评（#review-98425） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2737ad819c62f76b",
+      "url": "https://icourse.club/course/22273/#review-98646",
+      "title": "高聚物的力学性能（肖石燕）2025秋学生点评（#review-98646） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf5cf2b565f6c7520",
+      "url": "https://icourse.club/course/25121/",
+      "title": "高分子物理（朱平平, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5ae2bbe80e9a5857",
+      "url": "https://icourse.club/course/25121/#review-95478",
+      "title": "高分子物理（朱平平, 肖石燕）2025春学生点评（#review-95478） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s81a4247109968921",
+      "url": "https://icourse.club/course/25120/",
+      "title": "高分子物理实验（朱平平, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbe86a77fa211e61b",
+      "url": "https://icourse.club/course/24094/",
+      "title": "高分子物理（朱平平, 杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sde533e07a02384ee",
+      "url": "https://icourse.club/course/24621/",
+      "title": "高分子物理实验（朱平平, 肖石燕, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa72e6363b3b15d5c",
+      "url": "https://icourse.club/course/21525/",
+      "title": "高分子物理化学（何卫东, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc68a1966b0094357",
+      "url": "https://icourse.club/course/26281/",
+      "title": "高分子物理实验（肖石燕, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s52729ca63848c062",
+      "url": "https://icourse.club/course/26849/",
+      "title": "高分子物理实验（肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6e0c8161f5cfd556",
+      "url": "https://icourse.club/course/23031/",
+      "title": "物理化学B（汪文栋, 邵翔, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s641d2e691d89634e",
+      "url": "https://icourse.club/course/23455/",
+      "title": "高分子物理实验（朱平平, 杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9775de71075e7d82",
+      "url": "https://icourse.club/course/23519/",
+      "title": "高聚物的力学性能（杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.380Z",
+  "verified_at": "2026-12-30T04:24:18.230Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "6ec9992cad113678d374d367e24119d0eba1038e31d77a49516315361c32123a",
+  "audit": "2026-12-30以read逐条打开任务[1]—[7]：教师名录JSON共2510人（第2页）与化学学科筛选92人中均仅见一位肖石燕（a=6942，高分子科学与工程系、化学与材料科学学院、特任教授、博导/硕导，url一致；sex字段为男，正文用“他”）；dslx 2027导师一览表在化学院070305高分子化学与物理、080503材料加工工程及精准智能化学全国重点实验室070304物理化学、070305高分子化学与物理下共4处列名（expertid=6134）；expert_paper详情页仅JS跳转至个人主页；xspt为查询壳页，按其自身脚本调用公开接口displayQuery/2027查询dsxm=肖石燕返回3行（化学院070300化学、080500材料科学与工程，重点实验室070300化学；申请考核、硕博连读；方向大分子理论、计算与模拟/软物质理论与模拟）。主页Home、Research、Publications、News、Students及授课信息等隐藏栏目均已读，授课信息0条、招生信息0条。评课社区teacher/17571与课程搜索均显示10门课，点评检索共3条且无第2页；10个课程页逐一打开：2025秋高聚物的力学性能(22273)有2条（#review-98425匿名2026-01-13、#review-98646 btr 2026-01-15；该页学期筛选2024秋标1条但?term=20241显示“还没有评论”，公开不可读，未纳入），2025春高分子物理(25121)有1条（#review-95478青苔糯米饭2025-07-11，主体评价朱平平及课程，仅一段点名肖石燕“照课本讲”并说明是课本漏下标后已在黑板推出；同帖末尾高物实验排期抱怨经查2025春25120为朱平平、周强合授，不归肖石燕），其余8门(24094、24621、21525、26281、26849、23031、23455、23519)均暂无评价。未使用平台AI总结、评分推测、其他教师点评、受限或撤回内容；2024—2026年可引用公开原帖3条，正文已交代样本限制。对照三份独立作者稿（author-k/q/m，均high）核对后合并成稿。",
+  "library": [
+    {
+      "id": "s9d36a7d76cf97561",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:28:59.917Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s15ce821b995118ca",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=2&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 2 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.877Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7a425230fb3ff65",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4886&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：化学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.925Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se0c9d9b754b31a6e",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/1031924/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Research",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa194d746217d5fa4",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/1031925/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Publications",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa3320f533b266ae3",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/995201/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--News",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se795a9a689720d1a",
+      "url": "https://faculty.ustc.edu.cn/xiaoshiyan/zh_CN/zdylm/989340/list/index.htm",
+      "title": "中国科学技术大学 肖石燕--肖石燕个人主页--Students",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.987Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.914Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1e43f32a567c36a4",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6134",
+      "title": "2027年招生导师一览表·肖石燕（页面跳转至个人主页）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd5549327e2e99b5e",
+      "url": "https://icourse.club/teacher/17571/",
+      "title": "肖石燕 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb6b748bea45ec18f",
+      "url": "https://icourse.club/course/22273/",
+      "title": "高聚物的力学性能（肖石燕）2025秋学生点评（#review-98646） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8361274e8c146476",
+      "url": "https://icourse.club/course/25121/",
+      "title": "高分子物理（朱平平, 肖石燕）2025春学生点评（#review-95478） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4d26748abfcaeb24",
+      "url": "https://icourse.club/course/25120/",
+      "title": "高分子物理实验（朱平平, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0fee61143135c4e",
+      "url": "https://icourse.club/course/24094/",
+      "title": "高分子物理（朱平平, 杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc098e02c36122951",
+      "url": "https://icourse.club/course/24621/",
+      "title": "高分子物理实验（朱平平, 肖石燕, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s148dfb9a220ab6a6",
+      "url": "https://icourse.club/course/21525/",
+      "title": "高分子物理化学（何卫东, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sda89a75f182636d6",
+      "url": "https://icourse.club/course/26281/",
+      "title": "高分子物理实验（肖石燕, 周强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s39c4858fe8c1e83c",
+      "url": "https://icourse.club/course/26849/",
+      "title": "高分子物理实验（肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66442995ebb237e6",
+      "url": "https://icourse.club/course/23031/",
+      "title": "物理化学B（汪文栋, 邵翔, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb0f86934f20cf658",
+      "url": "https://icourse.club/course/23455/",
+      "title": "高分子物理实验（朱平平, 杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8ebcffde4318f60d",
+      "url": "https://icourse.club/course/23519/",
+      "title": "高聚物的力学性能（杨海洋, 肖石燕） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:24:18.230Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17571/",
+      "status": "confirmed",
+      "basis": "评课社区 teacher/17571 列 10 门课，全部同时出现在按“肖石燕”的课程搜索中；其中 9 门开课单位为高分子科学与工程系，1 门（物理化学B）为化学物理系，课程均属高分子物理/实验、高分子物理化学、高聚物的力学性能等方向，合授者朱平平、杨海洋、何卫东、周强均为高分子科学与工程系教师。学校教师名录全库 2510 人中仅一位肖石燕（a=6942，高分子科学与工程系、化学与材料科学学院、特任教授、博导/硕导，主页 xiaoshiyan）；2027 招生名单中其导师编号 dsbh/expertid 均为 6134，且 expertid=6134 详情页直接跳转到该个人主页；主页邮箱 xiaosy@ustc.edu.cn、最后更新 2026.12.20。据此确认 teacher/17571 即本人，无同名冲突。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "高聚物的力学性能",
+      "code": "CHEM6421P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22273/"
+    },
+    {
+      "name": "高分子物理",
+      "code": "02012501",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25121/"
+    },
+    {
+      "name": "高分子物理实验",
+      "code": "02001501",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23455/"
+    },
+    {
+      "name": "高分子物理",
+      "code": "02012502",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24094/"
+    },
+    {
+      "name": "高分子物理实验",
+      "code": "02001501",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24621/"
+    },
+    {
+      "name": "高聚物的力学性能",
+      "code": "CHEM6421P01",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23519/"
+    },
+    {
+      "name": "高分子物理化学",
+      "code": "CHEM6035P01",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21525/"
+    },
+    {
+      "name": "物理化学B",
+      "code": "00305601",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/23031/"
+    },
+    {
+      "name": "高分子物理实验",
+      "code": "02001501",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26281/"
+    },
+    {
+      "name": "高分子物理实验",
+      "code": "02001501",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26849/"
+    }
+  ]
+}

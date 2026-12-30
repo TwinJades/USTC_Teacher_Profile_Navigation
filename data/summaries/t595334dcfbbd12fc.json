@@ -1,0 +1,179 @@
+{
+  "author": "TwinJades",
+  "overview": "蒋文君是中国科学技术大学人文与社会科学学院心理学系（筹）的博士后研究员[1, 2]。心理学系教师列表和系内档案都列有她；档案写明她于2024年12月在中山大学计算机科学与技术专业获工学博士学位，所属实验室为睡眠神经科学与脑机接口实验室[3, 4]。学校教师名录中，她的职称是博士后研究员，硕士生导师、博士生导师两栏为空[1]。",
+  "sections": [
+    {
+      "title": "研究方向",
+      "text": "系页把她的主要专业方向写为“复杂网络与网络神经科学”，具体包括复杂网络（complex networks）鲁棒性评估与优化、网络关键结构识别、多层网络（multilayer networks）级联失效与传播动力学，以及基于机器学习的复杂网络分析；页面还写明，她目前的研究兴趣进一步拓展至网络神经科学，关注脑网络拓扑结构、功能连接和脑动力学[4]。\n\n页面列出的论文主要围绕网络受破坏后的鲁棒性、关键边识别与级联失效展开。2024年，她署名第一作者在 Reliability Engineering & System Safety 发表用机器学习评估网络最坏鲁棒性的可扩展快速框架，并在 Chaos, Solitons & Fractals 发表结合卷积神经网络与空间金字塔池化的网络鲁棒性评估分析[4]。2025年，她署名第一作者在 Physics Letters A 用环结构识别复杂网络中的关键边，并以通讯作者身份参与 Chaos, Solitons & Fractals 上基于网络分解的大规模稀疏网络快速最大团算法[4]。此外，页面还列出2020年关于多层网络级联失效深度渗透与范围拓展的研究、同年《物理学报》上的预防与恢复策略综述，以及2021年延迟忆阻神经网络反同步的合著论文；2024年和2025年还有边重要性量化与网络影响阻断优化的两篇会议论文[4]。页面列出的论文没有以脑网络或脑影像为主题的条目[4]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "截至2026年12月30日，个人主页的教学信息栏显示“暂无内容”[5]；在评课社区以“蒋文君”检索，点评搜索与课程、教师搜索均无匹配结果[6, 7]，没有她署名或合授的课程页可核对。因此，这里未纳入可核实的学生评价，无法从公开页面说明她开设过哪些课程、在哪些学期授课，或概括学生对其课堂、作业与考核的具体体验。\n\n个人主页的招生信息栏同样显示“暂无内容”[8]；学校教师名录中，她的硕士生导师、博士生导师两栏为空[1]。这些只说明当前公开网页没有列出相关信息，不能据此判断她是否招生、是否带学生，也不能据此判断她是否承担过教学任务。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s5fe8a692c4207e55",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "content_hash": "e2e6a42dec6f3675ac53f8f5c8be59d83df1b0a04522e96f1962fc3d69edf8ec",
+      "coverage": "structured",
+      "evidence_hash": "80f9b00466fc7a4051d97c5267aaa1dc05a57aa19b4fe340b9ac6c5d61a4d8de"
+    },
+    {
+      "source_id": "s2dbb4ce116a784f4",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:00.381Z",
+      "content_hash": "3b183b79e0edfb0e59ff61da6893efa01d695b679514688563bebd8b2b857bca",
+      "coverage": "full",
+      "evidence_hash": "c70a0c953479d2724d5c76735e99ec846a79a72ca72f7c1829099aff1232a314"
+    },
+    {
+      "source_id": "sf997dc4339036a64",
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "title": "人文与社会科学学院 · 教师",
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "content_hash": "1130640c09a48a9b0b52914dd04511c871f81d6eb7884ba334f2fa5ba4f16392",
+      "coverage": "structured",
+      "evidence_hash": "f91e6b479a8017a94e8bb35abd6aaebdf07ce709b158d290adf874e7c2fc7409"
+    },
+    {
+      "source_id": "s9a411362906ece4f",
+      "url": "https://psy.ustc.edu.cn/2026/1020/c27895a756509/page.htm",
+      "title": "蒋文君 - 中国科学技术大学心理学系",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9268fea3285667b4",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042984/list/index.htm",
+      "title": "中国科学技术大学 蒋文君--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8f58c66e6eeabd9",
+      "url": "https://icourse.club/search/?q=%E8%92%8B%E6%96%87%E5%90%9B",
+      "title": "您的搜索「蒋文君」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7035b4c70e383b77",
+      "url": "https://icourse.club/search/?q=%E8%92%8B%E6%96%87%E5%90%9B&noredirect=True",
+      "title": "您的搜索「蒋文君」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2dc18b0212dbac44",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042986/list/index.htm",
+      "title": "中国科学技术大学 蒋文君--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.411Z",
+  "verified_at": "2026-12-30T04:27:04.109Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "480f29ee2a9c092d5018211d1fe251f3d22495b76dcb91b018da48eec80ea4ca",
+  "audit": "2026-12-30独立联网核对：用 read 逐条读取任务指定8条 URL（学校教师名录、个人主页、心理学系教师列表、系内档案、教学信息页、获奖信息页、招生信息页、评课社区姓名检索），并补读个人主页科学研究栏及评课社区检索变体。学校教师名录请求 pageindex=3，返回 JSON 的 pageindex 字段为 2，其中含蒋文君（编号 30221，心理学系(筹)，人文与社会科学学院，博士后研究员，硕士生导师、博士生导师栏为空）。个人主页仅显示职称与学位，团队成员栏为空；心理学系教师列表共 17 条含蒋文君，链接指向系内档案页；档案载明其2024年12月毕业于中山大学计算机科学与技术专业获工学博士学位、研究方向、9篇论文及睡眠神经科学与脑机接口实验室，页面模板日期2021-06-30与URL归档日期不一致，未采用该时间。教学信息、获奖信息、招生信息栏均显示“暂无内容”。评课社区以“蒋文君”检索点评0条、课程/教师0条，以“Wenjun”“Jiang Wenjun”检索课程/教师亦0条；无候选教师页、无课程页、无学生原帖可核对，2024—2026年样本量为0，未使用平台AI或评分。身份由教师名录、系教师列表、系内档案、个人主页四源互证（同一网址锚点、姓名与职称一致），未发现同名混指。浏览器未开页，无残留标签。",
+  "library": [
+    {
+      "id": "sbd9f5fb3b2c84a58",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=3&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 3 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.878Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s22a07c0e1b96f1f8",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:00.381Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s69e773a5cd020553",
+      "url": "https://psy.ustc.edu.cn/zzjs/list.htm",
+      "title": "人文与社会科学学院 · 教师",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:57.155Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s77835d39ec6b2466",
+      "url": "https://psy.ustc.edu.cn/2026/1020/c27895a756509/page.htm",
+      "title": "蒋文君 - 中国科学技术大学心理学系",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s359f4678220a313b",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042984/list/index.htm",
+      "title": "中国科学技术大学 蒋文君--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s33ee845b4c2ea8ab",
+      "url": "https://faculty.ustc.edu.cn/jiangwenjun12/zh_CN/zdylm/1042986/list/index.htm",
+      "title": "中国科学技术大学 蒋文君--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:27:04.109Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%92%8B%E6%96%87%E5%90%9B",
+      "status": "rejected",
+      "basis": "评课社区以全名“蒋文君”检索：点评0条；课程、教师入口检索亦0条，未出现候选教师页或课程页。个人主页教学信息、招生信息为空，与无课程记录一致；近名检索结果指向自动化系吕文君等无关人员，与本任务教师无关。"
+    }
+  ],
+  "courses": []
+}

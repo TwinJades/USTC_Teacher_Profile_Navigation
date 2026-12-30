@@ -1,0 +1,887 @@
+{
+  "author": "TwinJades",
+  "overview": "张世武是中国科学技术大学工程科学学院精密机械与精密仪器系教授、博士生导师，2018年7月起任工程科学学院副院长 [1, 2]。系里的教授名录把他的方向写为仿生机器人、软体机器人和人形机器人 [3]，个人主页基本信息栏另列智能材料与仿生机械、多模态医疗影像导航技术 [1]。他1997年获中科大精密机械与精密仪器系机械电子专业学士学位，2003年获该系精密仪器及机械专业博士学位，2004—2005年在香港浸会大学计算机科学系做博士后，2012年和2016年分别在美国俄亥俄州立大学生物医学工程系、澳大利亚卧龙岗大学机械、材料与机电工程学院访学 [1, 2]。",
+  "sections": [
+    {
+      "title": "研究方向与团队",
+      "text": "精密机械与精密仪器系个人页把他的研究展开为三条线 [2]。**形状记忆合金（SMA）人工肌肉**：针对SMA不完全相变难以控制的难点，团队提出相变模型线性控制方法；研制出可闭环控制的便携康复手套（Nature Machine Intelligence，2023）和19自由度仿生灵巧假肢手（Nature Communications，2025），下一步目标是提高响应频率。**液态金属柔性驱动与传感**：团队发明可变机电性能弹性体（Science Advances，2023）和液态金属人工肌肉，后者低电压驱动可实现86%大变形（Advanced Materials，2021）；液态金属轮式机器人成果获评中国机器人年度十大科技进展，近期转向液态金属柔性触觉传感和多模态抓取。**机器人灵巧机构及运动控制**：团队研制多代仿生机器鱼、两栖机器人，“撼地者”救援机器人获首届智创杯前沿技术挑战赛世界冠军并实现赋权转化，人形机器人的模型预测控制与学习控制论文获IEEE仿生机器人国际会议Best Paper Finalist。\n\n他入选国家高层次人才特殊支持计划科技创新领军人才，任中国仪器仪表学会精密机械分会副主任委员、安徽省康复具协会副会长、IEEE Trans. Instrum. Measur. 副主编，获安徽省教学成果特等奖、中科院教育教学成果一等奖、中科院优秀导师等 [2]。系页称他在领域顶刊及IEEE汇刊发表论文近200篇；个人主页旧简介里的“近年近百篇、80多篇被SCI/EI检索、8项授权国家专利”是更早的统计口径，两处数字不合并 [1, 2]。团队主页（Robotics Lab）写的是通过仿生机构和不同动物运动机制的组合同步提高机器人在生物研究、资源勘探、灾害救援等环境中的移动与作业能力，研究覆盖水下/陆地/两栖机器人、变刚度机构、软体机器人、足式机器人、液态金属机器人与智能材料，并欢迎有志于机器人研究的学生或博士后加入 [4]。"
+    },
+    {
+      "title": "招生与培养机会",
+      "text": "2027年博士招生中，张世武出现在三个招生单位。2027年中国科学技术大学招生导师一览表按二级学科列出4条：地球和空间科学学院 9902 行星科学与探测技术（990200），工程科学学院 0804 仪器科学与技术（080401 精密仪器及机械）、0854 电子信息（085407 仪器仪表工程），先进技术研究院 0854 电子信息（085406 控制工程）[5]。研究生招生网的导师名单按姓名查询返回5条：地球和空间科学学院 079902、089902 行星科学与探测技术，工程科学学院 080400 仪器科学与技术、085400 电子信息，先进技术研究院 085400 电子信息；研究方向均为“仿生机器人、智能材料”，招生方式为“申请考核、硕博连读” [6]。两个系统的学科代码口径不同，各按原文。\n\n需要分清资格和名额。研究生招生网注明，该名单只是相关院系、专业具备2027年度博士招生资格的导师名单，报考前须先联系导师了解招生方式、招生计划和其他要求，经导师同意后方可报考，后期还可能根据计划数和报名情况调整 [6]。系页的招生信息是对团队的介绍：研究聚焦机器人智能材料、灵巧结构、多模感知、运动控制，希望学生对机器人有好奇心、数理力学基础扎实、动手能力强、愿意挑战未知，具有创新思维和团队合作精神，招收本科背景为机械、仪器、电子、计算机、力学等相关专业的学生 [2]。这条说的是研究生招生，不是本科专业目录；个人主页“招生信息”栏目前为空 [1]，公开页面没有给出硕士名额或本科生进组的固定安排，团队主页只有欢迎学生和博士后加入的表述 [4]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "张世武在USTC评课社区（学生维护的第三方平台）的教师页挂有20门课程 [7]。课程页的开课单位包括精密机械与精密仪器系、工程科学学院和少年班学院，与他所在院系及授课范围吻合，有学生点评称他为“工院副院长”，学校教师检索中他的条目为精密机械与精密仪器系、工程科学学院、教授，主页链接与个人主页一致 [1, 7, 8]。下面概括的是2024—2026年发布或在该时段修改、截至2026年12月30日公开可读的学生原帖；发帖时间和帖子标注的学期并不总是同一年，按原帖区分。几个课程页提示有用户删除过点评，公开可读条数少于页面标注，未公开内容不作推测。\n\n**“科学与社会”研讨课**（FS100129，少年班学院核心通识，1学分，2020秋起开设）页面标注9条点评、8人评价，公开可读8条：2026秋1条、2026春1条、2025春2条、2024秋1条、2024春2条、2023秋1条，另有1位用户曾删除点评 [9]。其中2024春1条自述“不是他班上的”，2024秋1条只有一句“神中神 冲就完了 我说的是gpa完了”，都不构成课堂经历细节。其余反馈集中在项目节奏、联系不上老师和出分时间：2024年9月发布的一条（2024春）说本应5、6月结课，任务4月才布置，答辩一直拖到9月2日，最终3.3；另一条（2023秋）说课后讨论课题和寒假前定题都找不到人，春季4月突然要求做项目，开学后才汇报，赶报告后第二日出分3.3，并称第一学期第一次课“画饼”、第二学期主要催进度，唯一有收获的是课程汇报 [9]。2025春两条都围绕出分：一条从7月发帖更新到12月2日，记录成绩8月、10月仍未出，最后“狂吃两个3.3”，并用反讽说晚出分“保证学期初绩点较高方便评奖学金”；另一条只写“7.24还没出分” [9]。2026年9月28日发布的两条（2026秋、2026春）说任务多、给分差，其中2026秋一条还提到上课迟到、不带PPT、消息不回、时间随机；这条与科技写作与表达下同一用户名的点评文字相同 [9, 10]。\n\n**科技写作与表达**（HS200218，少年班学院一年级春季必修，1学分）公开可读7条，全部为低分：2024春3条、2026春4条，页面另提示1位用户曾删除点评；2025春在学期列表中有开课但没有可见点评 [10]。2024春一条说课堂是拿网上复旦大学的慕课PPT念并穿插自己的例子，引用规范和学术诚信反复讲，自己拿到3.7但不知道为什么；另一条说消息不回、课程通知随机、讨论迟到或缺席，项目要求高（原话“别的科社都是玩泥巴他让我们做大炮”），认为优秀率被严格控制、给分看PPT的美学效果；第三条自述“没上过课” [10]。2026春4条都发布于9月28日至29日，说任务多、给分差、出分慢、“老师很摆”，其中一条把难度、作业量评为简单、很少，其余三条评为困难、很多 [10]。\n\n**工程科学前沿**（20900501，工程科学学院本科计划内课程，1学分、二分制）张世武单独署名的页面标5条点评、5人评价，公开可读4条：2024秋3条、2023秋1条，另有4位用户曾删除点评 [11]。2024秋的3条描述一致：第4周到第15周共上9节，约10次课，每次定位签到签退，偶有简单的选择题小测；讲座内容涉及燃烧技术、柔性离电传感、火灾科学、爆炸力学、微纳米传热、高速飞行、自然工质CO₂热力循环等；2024秋没有大作业或考试，只出勤就能拿学分，有人评价“讲师很用心，老师也很好” [11]。2023秋那条（2024年9月发布）低分只针对教师个人，同时说课程是二等级、甚至不用签到（去过三四次），交小论文就能过 [11]。2025秋这个单独署名页在学期筛选里计1条但正文没有公开可读内容，无法转述；2025秋与公泽合授的班次页面暂无评价 [11, 12]。2022秋与吴恒安合授的页面标6条点评、6人评价，公开可读5条，1位用户曾删除点评 [13]：课程层面说工院大一上必修、周三下午听讲座、签到并做课后题，不想听可以自习；2024年4月修改的一条说只用签到、不用写论文就能拿1学分，但原评曾抱怨13周的课拖到16周、线下签到限地点；2025年7月一条主帖讲的是退掉工图课，顺带说“张世武（好像是他）讲课实在不敢恭维”，作者自己不确定授课者是谁；2024年9月一条说“给张世武送个1星，课缺学分的可以来选” [13]。合授页的点评没有区分两位老师，课程层面的体验不能直接归到个人。\n\n**机械设计基础I**（ME200508，精密机械与精密仪器系，3学分理论实验课，2020秋至2025秋开设）公开可读2条，都标2023秋，分别发布于2024年2月和9月：一条说上课照着PPT念也念不清、给分很差，建议被置课到他班上的换班；另一条说这门课补考的一共三人，两个是他班上的 [14]。页面在2023秋筛选里计3条（含1条未公开的四星），并有1位用户曾删除点评；2024秋、2025秋没有可见点评 [14]。2026秋他与胡奇强合授的班次页面暂无评价 [15]。\n\n**机器人技术**（MEEN6108P01，精密机械与精密仪器系硕士研究生课程，2学分，2015秋至2022秋开设）只有2条点评，均标2022秋：2023年7月一条说是科普性质课程，只有一个大作业，点名很少；2024年9月一条只说“单纯来给张世武送一星” [16]。近年没有新的开课学期或点评。\n\n多师合授的**科学、技术与工程导论**中，2020秋班的两条点评发布于2021和2022年，谈的是课程整体形式、学分认定与考核，没有点名张世武 [17]；2025秋/2026秋班（HS200102，含张世武）暂无评价 [18]。其余历史课程页——精密机械设计、光机电一体化技术及应用、工程设计分析工具软件、时间序列分析与系统建模、机械系统建模与动态分析、新生“科学与社会”研讨课等——均暂无评价 [7]。PI Review上的同人页面也是0条评价 [19]。\n\n读这些点评还要留意样本：上述课程多数公开可读原帖不足10条，2024年9月集中出现的一批1分里，有几条自述“没上过课”、不是他班上的或只是来“送一星”，不能把这些都当作课堂体验；2024年10月《工程科学前沿》下也出现了“讲师很用心，老师也很好”的正面评价 [9, 10, 11, 13]。样本小、时间集中，不足以推算整体课堂风貌或给分规律。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd2606ed93144d676",
+      "url": "https://faculty.ustc.edu.cn/zhangshiwu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:02.699Z",
+      "content_hash": "cfee81e5791af4b5d7241b37c77c88a76f60b8f7fa0b70816f15819b01114bd4",
+      "coverage": "full",
+      "evidence_hash": "39327cc16071e10e6d1440a0566df176bbfbbdecbc971252e47eabd2957e876a"
+    },
+    {
+      "source_id": "s7cbc97eb9661bbcc",
+      "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414024/page.htm",
+      "title": "张世武（精密机械与精密仪器系教授）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se75d1a83d50e5b7b",
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "aa69b3a1ee632b1962383729d31156a4842034d2cef349199c0943b5918e9b32",
+      "coverage": "structured",
+      "evidence_hash": "786ec5a8352edb0e80cc7e44f8d7188733d422265685a9adf75846f07335caf4"
+    },
+    {
+      "source_id": "sbf375142bb480c14",
+      "url": "http://staff.ustc.edu.cn/~swzhang/",
+      "title": "Robotics Lab（张世武实验室主页）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s33204c75f56b2827",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "content_hash": "ce995283d53559c6cb0bbf25d429e274995108b34843c1dea24b3c559ad4303f",
+      "coverage": "structured",
+      "evidence_hash": "a907f6ae98f5f29e52148dafb898bd16afa68d2dfa2f1c2bd5b1e47fcb6691ac"
+    },
+    {
+      "source_id": "s3c20e8cf337d4af5",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "content_hash": "0274eae8553cb7b400097412bc19f18f5fdc9500db4fe8a277213f689fca00ea",
+      "coverage": "structured",
+      "evidence_hash": "1f6faad9947541a05637bf68113262a331826d0559bd75b03d4e12df8e584838"
+    },
+    {
+      "source_id": "s8cd1e75284fb5c2b",
+      "url": "https://icourse.club/teacher/823/",
+      "title": "张世武 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s10cee192d78571a7",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "4c63fe4ec2cc43e77df76c3258f9d40ce6310d982d34e3400ec067b0cf79f549",
+      "coverage": "structured",
+      "evidence_hash": "6233cb1b42b7b175c940928d84b38a4c82c910b1d7fc718eb232127fca452521"
+    },
+    {
+      "source_id": "sb8dfc8c48f0df58d",
+      "url": "https://icourse.club/course/19261/",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s639fa50111e2b0c7",
+      "url": "https://icourse.club/course/19261/#review-87370",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2023秋，#review-87370）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se69c5d0a8b4689a0",
+      "url": "https://icourse.club/course/19261/#review-87371",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2024春，#review-87371）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8dc676d1e90c96b",
+      "url": "https://icourse.club/course/19261/#review-87385",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2024秋，#review-87385）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s13ab173c1448d703",
+      "url": "https://icourse.club/course/19261/#review-87634",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2024春，#review-87634）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa9ce69c31ec03ac2",
+      "url": "https://icourse.club/course/19261/#review-95763",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2025春，#review-95763）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2515169a031e448",
+      "url": "https://icourse.club/course/19261/#review-96324",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2025春，#review-96324）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd68be8d7579cf45e",
+      "url": "https://icourse.club/course/19261/#review-106556",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2026秋，#review-106556）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc62a2db675d1c6ec",
+      "url": "https://icourse.club/course/19261/#review-106558",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2026春，#review-106558）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3d38c20a9375389e",
+      "url": "https://icourse.club/course/20116/",
+      "title": "科技写作与表达（张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scafb388b2fc5081f",
+      "url": "https://icourse.club/course/20116/#review-87374",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2024春，#review-87374）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0797a8c9221fb40f",
+      "url": "https://icourse.club/course/20116/#review-87393",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2024春，#review-87393）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ad5982d4f8d82a9",
+      "url": "https://icourse.club/course/20116/#review-87636",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2024春，#review-87636）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s67a0b593cef9be7d",
+      "url": "https://icourse.club/course/20116/#review-106554",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2026春，#review-106554）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s810943ac82a3baa8",
+      "url": "https://icourse.club/course/20116/#review-106555",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2026春，#review-106555）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s564d3184eb64ec5e",
+      "url": "https://icourse.club/course/20116/#review-106559",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2026春，#review-106559）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbd392b6ee3232b70",
+      "url": "https://icourse.club/course/20116/#review-106567",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2026春，#review-106567）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sad057cea439b2600",
+      "url": "https://icourse.club/course/23463/",
+      "title": "工程科学前沿（张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1bd093bb59e3fb53",
+      "url": "https://icourse.club/course/23463/#review-87554",
+      "title": "工程科学前沿（张世武） - USTC评课社区（2023秋，#review-87554）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se2872e695d94c6e6",
+      "url": "https://icourse.club/course/23463/#review-87727",
+      "title": "工程科学前沿（张世武） - USTC评课社区（2024秋，#review-87727）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd07ba3528c302652",
+      "url": "https://icourse.club/course/23463/#review-87811",
+      "title": "工程科学前沿（张世武） - USTC评课社区（2024秋，#review-87811）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s517a27b5789c4ab0",
+      "url": "https://icourse.club/course/23463/#review-96683",
+      "title": "工程科学前沿（张世武） - USTC评课社区（2024秋，#review-96683）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc5cb20311711b616",
+      "url": "https://icourse.club/course/26521/",
+      "title": "工程科学前沿（张世武, 公泽） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfec85eb868ba23cc",
+      "url": "https://icourse.club/course/22221/",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saa12ff36053f167c",
+      "url": "https://icourse.club/course/22221/#review-54964",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-54964）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ef0bc742f6f3540",
+      "url": "https://icourse.club/course/22221/#review-68899",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-68899）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s891a2e7319672538",
+      "url": "https://icourse.club/course/22221/#review-87631",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-87631）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s75515d8316550ba0",
+      "url": "https://icourse.club/course/22221/#review-94855",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-94855）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s295d22d6d6a05058",
+      "url": "https://icourse.club/course/22221/#review-96684",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-96684）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sffb15b1f079de9ae",
+      "url": "https://icourse.club/course/19025/",
+      "title": "机械设计基础I（张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s650bdcfea1e4d1a3",
+      "url": "https://icourse.club/course/19025/#review-83121",
+      "title": "机械设计基础I（张世武） - USTC评课社区（2023秋，#review-83121）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8b7b5809503e665a",
+      "url": "https://icourse.club/course/19025/#review-87632",
+      "title": "机械设计基础I（张世武） - USTC评课社区（2023秋，#review-87632）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s97da3f9efc35cb84",
+      "url": "https://icourse.club/course/27119/",
+      "title": "机械设计基础I（张世武, 胡奇强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb36cd73a7667946b",
+      "url": "https://icourse.club/course/3544/",
+      "title": "机器人技术（张世武） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s824fc1a722e0d1ec",
+      "url": "https://icourse.club/course/3544/#review-65958",
+      "title": "机器人技术（张世武） - USTC评课社区（2022秋，#review-65958）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s199ea374eeefb6d1",
+      "url": "https://icourse.club/course/3544/#review-87635",
+      "title": "机器人技术（张世武） - USTC评课社区（2022秋，#review-87635）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s063e3fc8c09bfaad",
+      "url": "https://icourse.club/course/19925/",
+      "title": "科学、技术与工程导论（叶邦角, 汪毓明, 胡太忠...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa001f206aa3a799f",
+      "url": "https://icourse.club/course/19925/#review-35625",
+      "title": "科学、技术与工程导论（叶邦角, 汪毓明, 胡太忠...） - USTC评课社区（2020秋，#review-35625）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3172d14bfb848125",
+      "url": "https://icourse.club/course/19925/#review-55076",
+      "title": "科学、技术与工程导论（叶邦角, 汪毓明, 胡太忠...） - USTC评课社区（2020秋，#review-55076）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb0c8385e4a7d4d71",
+      "url": "https://icourse.club/course/26557/",
+      "title": "科学、技术与工程导论（袁业飞, 汪毓明, 武晓君...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s964e2f7a805bf5cf",
+      "url": "https://pi-review.com/pis/8966",
+      "title": "张世武 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:56.977Z",
+      "content_hash": "f0bf94b4a9ba5cff4347b1e1aba35da93237f4e74a1a88e74ab6362655de4bef",
+      "coverage": "structured",
+      "evidence_hash": "3883640fa6dff17dfc8e554680ea372c48e37727b366874a383222bf2230d6a5"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.403Z",
+  "verified_at": "2026-12-30T04:46:12.331Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "87a5f2b29a05104cb850adccee2d9ef01302a80a7d1799e8f6a9afa491899c47",
+  "audit": "2026-12-30以read逐条打开清单9条URL并补读个人主页子页（简介、科学研究、教学信息、招生信息，后三栏为空）、实验室主页staff.ustc.edu.cn/~swzhang（dslx expert_paper=1439的JS跳转目标）、评课教师页teacher/823、课程搜索2页（20门）、点评搜索4页及全部20个课程页与点评原帖。身份：教师名录第12页含张世武（精密机械与精密仪器系/工程科学学院/教授，主页链接一致）；dslx 2027一览表含4条（地球和空间科学学院990200、工程科学学院080401与085407、先进技术研究院085406）；xspt 2027按姓名POST查询得5条（地球079902/089902、工程080400/085400、先研院085400，申请考核/硕博连读，方向仿生机器人、智能材料）；pi-review 8966显示0条点评。评课公开可读原帖30条：19261八条（页面标9条、8人评价，1条未评分，1位删除）、20116七条（全低分，1位删除）、23463四条（页面标5条，4位删除；2025秋筛选计1条但无公开正文）、22221五条（页面标6条，1位删除）、19025两条（2023秋筛选计3条含1条未公开四星）、3544两条、19925两条（多师合授整体评价）；重点采用2024-2026发布或修改原帖，排除自述未上课/非本班内容，不可见与已删除内容不推测。空点评页：26521、27119、26557及历史课程页；历史页均逐一打开确认暂无评价。未使用平台AI总结、评分推测或其他教师点评。正文引用锚点：19261的87370/87371/87385/87634/95763/96324/106556/106558；20116的87374/87393/87636/106554/106555/106559/106567；23463的87554/87727/87811/96683；22221的54964/68899/87631/94855/96684；19025的83121/87632；3544的65958/87635；19925的35625/55076。局限：评课需登录查看的不可见点评与删除内容未读取；dslx与xspt页面为动态查询（已按官方接口取证）；个人主页旧简介仍写“2007年至今副教授”，与基本信息栏及系页现职不一致，正文以基本信息栏和系页为准。未开浏览器标签页。",
+  "library": [
+    {
+      "id": "s94567cbe9e23c51a",
+      "url": "https://faculty.ustc.edu.cn/zhangshiwu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:02.699Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s06d820af9ef3aed7",
+      "url": "https://pmpi.ustc.edu.cn/2020/0304/c19780a414024/page.htm",
+      "title": "张世武（精密机械与精密仪器系教授）",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s06769166d9b297e6",
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "coverage": "link"
+    },
+    {
+      "id": "seefabbfc5ffc7664",
+      "url": "http://staff.ustc.edu.cn/~swzhang/",
+      "title": "Robotics Lab（张世武实验室主页）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.917Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.991Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s77af75f395d54210",
+      "url": "https://icourse.club/teacher/823/",
+      "title": "张世武 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7d343f5862844cc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0058582a1ea1bb45",
+      "url": "https://icourse.club/course/19261/",
+      "title": "“科学与社会”研讨课（张世武） - USTC评课社区（2026春，#review-106558）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s98e9ef7ce7c69208",
+      "url": "https://icourse.club/course/20116/",
+      "title": "科技写作与表达（张世武） - USTC评课社区（2026春，#review-106567）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s160772ca7817b5b3",
+      "url": "https://icourse.club/course/23463/",
+      "title": "工程科学前沿（张世武） - USTC评课社区（2024秋，#review-96683）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se09f0c9d4111eb1a",
+      "url": "https://icourse.club/course/26521/",
+      "title": "工程科学前沿（张世武, 公泽） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sffd5f2cfde278a79",
+      "url": "https://icourse.club/course/22221/",
+      "title": "工程科学前沿（吴恒安, 张世武） - USTC评课社区（2022秋，#review-96684）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4171bcb8628ad8e8",
+      "url": "https://icourse.club/course/19025/",
+      "title": "机械设计基础I（张世武） - USTC评课社区（2023秋，#review-87632）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s883da1ee81f13266",
+      "url": "https://icourse.club/course/27119/",
+      "title": "机械设计基础I（张世武, 胡奇强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s564dc993ec170cab",
+      "url": "https://icourse.club/course/3544/",
+      "title": "机器人技术（张世武） - USTC评课社区（2022秋，#review-87635）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb522521cbe42654a",
+      "url": "https://icourse.club/course/19925/",
+      "title": "科学、技术与工程导论（叶邦角, 汪毓明, 胡太忠...） - USTC评课社区（2020秋，#review-55076）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s79190f1f195b4aa2",
+      "url": "https://icourse.club/course/26557/",
+      "title": "科学、技术与工程导论（袁业飞, 汪毓明, 武晓君...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:46:12.331Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scda92d4395ccd873",
+      "url": "https://pi-review.com/pis/8966",
+      "title": "张世武 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:56.977Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E4%B8%96%E6%AD%A6",
+      "status": "confirmed",
+      "basis": "按姓名检索共20门课（2页），全部归入同一评课教师页teacher/823；学校教师名录第12页中的张世武条目为精密机械与精密仪器系、工程科学学院、教授，主页链接与个人主页一致，未发现同名混淆线索。"
+    },
+    {
+      "url": "https://icourse.club/teacher/823/",
+      "status": "confirmed",
+      "basis": "教师页归集20门课；机械设计基础I、机器人技术为精密机械与精密仪器系课程，工程科学前沿为工程科学学院课程，科技写作与表达、“科学与社会”研讨课为少年班学院课程，均与官网任职及授课范围吻合；点评中“工院副院长”与个人主页职务一致。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151803",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19925/"
+    },
+    {
+      "name": "工程科学前沿",
+      "code": "20900501",
+      "terms": [
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22221/"
+    },
+    {
+      "name": "工程科学前沿",
+      "code": "20900501",
+      "terms": [
+        "2025秋",
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23463/"
+    },
+    {
+      "name": "机器人技术",
+      "code": "MEEN6108P01",
+      "terms": [
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/3544/"
+    },
+    {
+      "name": "机械设计基础I",
+      "code": "ME200508",
+      "terms": [
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19025/"
+    },
+    {
+      "name": "科技写作与表达",
+      "code": "HS200218",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20116/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS100129",
+      "terms": [
+        "2026秋",
+        "2026春",
+        "2025秋",
+        "2025春",
+        "2024秋",
+        "2024春",
+        "2023秋",
+        "2023春",
+        "2022秋",
+        "2022春",
+        "2021秋",
+        "2021春",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19261/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151801",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19924/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151803",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21166/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS151803",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21441/"
+    },
+    {
+      "name": "科学、技术与工程导论",
+      "code": "HS200102",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26557/"
+    },
+    {
+      "name": "工程设计分析工具软件",
+      "code": "00916701",
+      "terms": [
+        "2011秋",
+        "2010秋"
+      ],
+      "url": "https://icourse.club/course/2225/"
+    },
+    {
+      "name": "工程设计分析工具软件",
+      "code": "00916701",
+      "terms": [
+        "2014秋",
+        "2013秋"
+      ],
+      "url": "https://icourse.club/course/2227/"
+    },
+    {
+      "name": "时间序列分析与系统建模",
+      "code": "00913801",
+      "terms": [
+        "2006秋"
+      ],
+      "url": "https://icourse.club/course/3283/"
+    },
+    {
+      "name": "机械系统建模与动态分析",
+      "code": "PM0530201",
+      "terms": [
+        "2020春",
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春",
+        "2011秋"
+      ],
+      "url": "https://icourse.club/course/3645/"
+    },
+    {
+      "name": "精密机械设计",
+      "code": "00913901",
+      "terms": [
+        "2012春",
+        "2011春",
+        "2010春",
+        "2009春",
+        "2008春",
+        "2007春",
+        "2006春",
+        "2005秋"
+      ],
+      "url": "https://icourse.club/course/5357/"
+    },
+    {
+      "name": "光机电一体化技术及应用",
+      "code": "PI0531101",
+      "terms": [
+        "2016夏"
+      ],
+      "url": "https://icourse.club/course/13002/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "6010119D",
+      "terms": [
+        "2020春",
+        "2019秋",
+        "2019春",
+        "2018秋",
+        "2018春",
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/13651/"
+    },
+    {
+      "name": "工程科学前沿",
+      "code": "20900501",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26521/"
+    },
+    {
+      "name": "机械设计基础I",
+      "code": "ME200508",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27119/"
+    }
+  ]
+}

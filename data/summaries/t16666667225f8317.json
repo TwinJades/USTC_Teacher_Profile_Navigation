@@ -1,0 +1,489 @@
+{
+  "author": "TwinJades",
+  "overview": "张如在中国科学技术大学教师名录中归在工程科学学院[1]。她的个人主页列出三段经历：2007 年 9 月至 2011 年 7 月在厦门大学医学院护理系读本科（含涉外护理方向），2009 年上半年在挪威 Vestfold University College 医学院护理系交流，2012 年 9 月至 2019 年 3 月在中国科学技术大学生命科学学院读神经生物学硕博连读，2019 年 3 月起在工程学院精密机械与精密仪器系做博士后[2]。多模态医疗影像实验室（MBIT）的团队详情页补上了更近的情况：她 2019—2023 年在中国科大做博士后，2023 年起转到中国科大苏州高等研究院继续做博士后，团队名单里她的职位是博士后研究员（Postdoctoral Researcher）；实验室页面给出的邮箱 zhangru@ustc.edu.cn 与学校主页显示的邮箱一致[2][3][4]。MBIT 挂靠中国科学技术大学苏州高等研究院智能医疗器械研究中心，负责人是徐晓嵘教授[4]。",
+  "sections": [
+    {
+      "title": "她在研究什么",
+      "text": "学校主页给她的研究方向只有一句“医学类精密仪器的临床应用”；研究领域、论文成果、专利、著作成果、科研项目等栏目也都是 0 条或暂无内容[2][5][6][7][8][9]。MBIT 团队详情页写明，她的研究兴趣是构建血管芯片和搭建 CAM 平台，常用技术包括光学显微成像、细胞培养、神经行为学实验、动物实验和临床试验[3]。实验室把她列在“成像与智能”和“组织血管化”两个方向的参与研究人员中[10][11]。\n\n“成像与智能”方向做多模态光学医学成像和手术导航，涉及荧光成像、光学相干断层扫描、高光谱成像、激光散斑成像、热成像和红外成像，以及用于术中导航的同轴投影成像（CPI）和增强现实（AR）[10]。她参与的论文多与荧光成像和手术导航有关。2021 年发表在 JAAD Case Reports 的病例报告中，她是共同第一作者（文末注明与 Ruijie Yang 贡献相同）：团队用 AR 同轴投影成像系统把吲哚菁绿（ICG）的近红外荧光图像直接投回术区皮肤，医生不用转头看显示器；讨论部分提到，7 例四肢黑色素瘤患者中 6 例（85%）在切皮前定位到前哨淋巴结，作者称其为初步研究（pilot study），认为还需与锝-99m 做随机对照试验[12]。2025 年发表在 Asian Journal of Surgery 的前瞻性研究由她署名第一作者，纳入 20 例下肢恶性黑色素瘤患者：切皮前定位准确率 95%（19/20），切皮后 100%（20/20），20 份 ICG 标记组织共检出 46 枚前哨淋巴结；作为对照，医生凭经验在切皮后识别出的比例为 65%（13/20）。作者认为在无法使用锝-99m 时，该技术可作为前哨淋巴结活检的替代方案[13]。\n\n另一条线是甲状腺手术中的甲状旁腺识别。2023 年发表在 Langenbeck's Archives of Surgery 的论文由 Wei Chen 与张如共同第一作者（Springer 页面注明两人贡献相同）：针对近红外荧光检测探头依赖相对组织阈值、参考组织不足时不可靠的问题，团队改为对切除组织直接做定量自发荧光测量，用 ROC 曲线确定最佳阈值，再比较病理检查与探头对意外切除甲状旁腺的检出率，目标是在送冰冻切片前先给手术台提示[14]。2024 年发表在 Journal of Biophotonics 的论文中她是合作作者之一，团队用拉曼光谱结合改进的支持向量机区分甲状腺与甲状旁腺组织：样本来自 43 人，先用偏最小二乘（PLS）降维，再比较三种优化算法，报告 PLS-GA-SVM 的灵敏度 94.67%、准确率 94.44%[15]。\n\n她更早的博士训练在斑马鱼侧线毛细胞再生。2020 年以第一作者发表在 Biomolecules 的论文用硫酸铜损伤斑马鱼幼鱼侧线毛细胞并诱发炎症，同时施加抗炎药 BRS-28 抑制炎症，结果毛细胞数量和趋流行为（rheotaxis）的恢复反而比单用硫酸铜更慢，说明简单压制炎症会拖慢再生[16]。到苏州高等研究院后，她的研究兴趣转向血管芯片和 CAM 平台；实验室“组织血管化”方向用微流控、再生生物学和 3D/4D 打印构建多尺度血管与血管化组织/器官[11]。近两年她参与的相关论文包括 2025 年用 VC-Net 对体外培养的微血管网络做无荧光标记的连通性评估[17]，以及 2026 年关于用 VEGF 结合水凝胶促进组织血管化的综述[18]。\n\n实验室的仪器清单列有共聚焦显微镜（Zeiss LSM 900、Nikon Ti）、拉曼检测设备、光学相干断层扫描系统、高光谱光源、分光光度计、流式细胞仪、二氧化碳培养箱、2 微米和 10 微米分辨率的 3D 打印机等[19]；招聘页把实验室方向列为生物医学影像导航、微纳包裹与制造、生物三维打印、血管化组织和器官芯片，并写明“源于临床，回归临床”的研究理念[20]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "她的个人主页“授课信息”栏为 0 条[21]。评课社区里没有可归属到她的课程或评价：按姓名搜索课程时，网站提示“没有找到完全匹配的结果”，只列出 63 门部分匹配的课程，分布在 7 页，授课教师是张增明、代如成、白如科、罗如莉、周展如等名字相近或含“张”“如”字的其他教师；逐一打开这 63 门课的页面核对，没有一门列有张如[22]。“搜点评”检索“张如”返回 6 条模糊匹配，都来自其他教师的课程点评，与她无关[23]。因此这里未纳入可核实的学生评价：2024—2026 年以及更早，公开渠道都没有能归到她名下的学生原帖。这不等于她从未带过学生或参与教学，只是公开平台上没有可供引用的记录，课堂节奏、作业量和给分方式也无从谈起。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "她的主页“招生信息”和“学生信息”栏均为 0 条[24][25]。公开材料显示她的岗位是博士后，实验室招聘页面向的是特任副研究员和博士后，不是研究生或本科生招生[3][20]。想联系她或了解医学仪器方向的科研训练，可以用邮箱 zhangru@ustc.edu.cn[3]。MBIT 实验室位于苏州工业园区仁爱路 166 号明德楼，公开电话 0551-63607753，招聘与联系邮箱 xmzzhang@ustc.edu.cn[20]。她的学校主页工作经历仍写在精密机械与精密仪器系，实验室页面则写明 2023 年起在苏州高等研究院，联系前最好问清当前课题在合肥还是苏州、是否接收本科生以及由谁直接指导。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd903434a5fe95e2d",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "1a84d2e9f10a036a742c166853f6551e9ed15970c2a46b1ff55d145708f739f2",
+      "coverage": "structured",
+      "evidence_hash": "5149e5328f4eec3f9b4e84aafd1c81360a27395108cafc5b0323673ea8ec70cc"
+    },
+    {
+      "source_id": "sb57e739d42b6f13c",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:38:37.210Z",
+      "content_hash": "5c54b4b2244edfe414bd41cff33d2e2230de0c34c3b066b90f64df42837ecab4",
+      "coverage": "full",
+      "evidence_hash": "093396da2c4ac0aef13a7f4f0bd7fbaa87b7966fddc02e7599c9749eca6ea65a"
+    },
+    {
+      "source_id": "sb1a6c8c232a74c52",
+      "url": "https://www.mbit.ustc.edu.cn/team/detail/22",
+      "title": "MBIT 团队详情：Dr. Ru Zhang（张如）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77b0e89f76a75af3",
+      "url": "https://www.mbit.ustc.edu.cn/team",
+      "title": "MBIT 实验室 Team Members",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se72224c4d5a9e220",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/yjgk/132843/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sca358b14a5032987",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/lwcg/132844/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8b3d43eaf16ce523",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zlcg/132845/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf3f8b621dbea74b4",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zzcg/132846/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--著作成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8981b9e8a68f90aa",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/kyxm/132847/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdb2d722075285741",
+      "url": "https://www.mbit.ustc.edu.cn/research-areas/imaging",
+      "title": "MBIT Research Areas：Imaging and intelligence",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6f0d329f758ebc31",
+      "url": "https://www.mbit.ustc.edu.cn/research-areas/vascularization",
+      "title": "MBIT Research Areas：Tissue vascularization",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdce2730b74e92bf7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8355834/",
+      "title": "Coaxial projective imaging for sentinel lymph node mapping in melanoma - PMC",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc555cafb50f901a0",
+      "url": "https://www.mbit.ustc.edu.cn/publication/detail/181",
+      "title": "MBIT Publication：Indocyanine green fluorescence imaging with coaxial projective lymphography improves the accuracy of sentinel lymph node detection in lower extremity malignant melanoma",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s500df1e8b39652b0",
+      "url": "https://doi.org/10.1007/s00423-023-02985-3",
+      "title": "Converting a probe-based fluorescence system into an easy-to-use adjunct for the detection of parathyroid glands accidentally resected intraoperatively（Langenbeck's Archives of Surgery, 2023）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s471bc1ee990f43e0",
+      "url": "https://doi.org/10.1002/jbio.202400084",
+      "title": "Raman spectroscopy with an improved support vector machine for discrimination of thyroid and parathyroid tissues（Journal of Biophotonics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s421f69c31fc96ca1",
+      "url": "https://doi.org/10.3390/biom10101451",
+      "title": "Suppression of Inflammation Delays Hair Cell Regeneration and Functional Recovery Following Lateral Line Damage in Zebrafish Larvae（Biomolecules, 2020）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbab422b9002a8d95",
+      "url": "https://doi.org/10.1016/j.cmpb.2025.108953",
+      "title": "Label-free prediction of vascular connectivity in perfused microvascular networks in vitro（Computer Methods and Programs in Biomedicine, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb6a7459d39f82b66",
+      "url": "https://doi.org/10.1039/d6tb01617k",
+      "title": "Advancing vascularization with VEGF-bound hydrogels in tissue engineering（Journal of Materials Chemistry B, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9d22144dea334f66",
+      "url": "https://www.mbit.ustc.edu.cn/facilities",
+      "title": "MBIT Facilities（仪器设备）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6716cf241d16e850",
+      "url": "https://www.mbit.ustc.edu.cn/join-us",
+      "title": "MBIT Join Us（招聘与研究方向）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3b6540724e31502",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/skxx/132850/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s40f4242e5ab4d9b2",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E5%A6%82",
+      "title": "搜索课程「张如」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s383597bcf9fc43f3",
+      "url": "https://icourse.club/search-reviews/?q=%E5%BC%A0%E5%A6%82",
+      "title": "搜索点评「张如」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s50bd34fbffeb3fdd",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zsxx/132853/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3a63ee7082e76f8",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/xsxx/132854/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--学生信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.430Z",
+  "verified_at": "2026-12-30T04:44:32.246Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "75407cf4a38af9ee5a9d216c2a1ec07af0075f2b649c7925447a6dd418acc82a",
+  "audit": "2026-12-30独立联网核对：清单[1]高级检索URL（pageindex=20）返回JSON的pageindex=19、totalnum=2510、totalpage=26、每页100条，内含唯一“张如”条目（a=5121，女，工程科学学院，prorank/gtutor/doctorTutor为空，主页zhangru）；教师主页站内按姓名检索，完全同名仅此1条，其余为代如成、褚家如、周展如等部分匹配。逐页读取个人主页中文/英文首页及研究领域、论文成果、专利、著作成果、科研项目、研究方向内容页、教学研究、教学资源、授课信息、教学成果、获奖、招生、学生信息、博客、相册：本科为2007.09—2011.07厦门大学医学院护理系（含涉外护理方向），2009.02—06在挪威Vestfold University College交流；2012.09—2019.03中科大生命科学学院神经生物学硕博连读；2019.03至今工程学院精密机械与精密仪器系博士后；研究方向仅“医学类精密仪器的临床应用”一条；除教学研究页“暂无内容”外，其余科研与教学栏目均“共0条/暂无内容”；主页邮箱为站点加密字段，按页面自带 tsitesencrypt.jsp 接口解码为 zhangru@ustc.edu.cn。另核对精仪系网站博士后（7人）、特任副研究员名单及教师主页平台精仪系教师列表（47条4页），均不含张如。检索并读取多模态医疗影像实验室（MBIT，中国科大苏州高等研究院智能医疗器械研究中心）团队页、团队详情页22、About、Join Us、Facilities、Publications及成像与智能、组织血管化方向页：团队页Research Staff列Dr. Ru Zhang（张如）Postdoctoral Researcher；详情页学历年份与学校主页一致，邮箱同为zhangru@ustc.edu.cn，写明2019—2023中科大博士后、2023至今苏州高等研究院博士后，研究兴趣为血管芯片与CAM平台，技术领域含光学显微成像、细胞培养、神经行为学实验、动物实验、临床试验，列5篇代表作、NSFC项目号及2项奖励；两研究方向页均列她为参与研究人员。逐篇核对论文原文/摘要：JAAD Case Rep 2021（PMC8355834，张如与Ruijie Yang共同第一作者，本文为1例病例报告，讨论称7例四肢黑色素瘤中6例切皮前定位成功即85%，pilot study，需与锝-99m做随机对照）；Asian J Surg 2025（MBIT publication/detail/181，Ru Zhang第一作者，20例下肢恶性黑色素瘤前瞻研究，切皮前95%(19/20)、切皮后100%(20/20)、46枚SLN，医生经验65%(13/20)）；Langenbecks Arch Surg 2023（Springer作者注Wei Chen与Ru Zhang贡献相同，43例患者定量自发荧光，ROC定阈值，两阶段前瞻研究）；J Biophotonics 2024（张如为合作作者，43人样本，PLS-GA-SVM灵敏度94.67%、准确率94.44%）；Biomolecules 2020（张如第一作者，CuSO4损伤+BRS-28抗炎，毛细胞与趋流恢复更慢）；Comput Methods Programs Biomed 2025（VC-Net无标记评估微血管网络连通性，张如为作者之一）；J Mater Chem B 2026（VEGF结合水凝胶促进组织血管化综述，张如为作者之一）。评课社区：清单[3]第1—7页63门部分匹配课程逐页核对，逐一抓取63门课程页均无张如；点评搜索6条均为其他课程文字匹配；PI Review按姓名检索无结果。故无张如的课程页、教师页及2024—2026年（或更早）可归属学生原帖，正文未纳入可核实的学生评价，无#review锚点，未使用平台AI总结、评分或其他教师点评。三位独立作者（kimi、qwen4、minimax，均high）同批交稿；审核对照原页合并定稿，补入经邮箱、学历与博士后经历交叉确认归属的MBIT实验室来源，将个别稿件中“7例试验”等表述修正为病例报告及讨论所载7例中的6例，并删去无直接来源或与MBIT页面（2023年起苏州高等研究院）不符的推断。",
+  "library": [
+    {
+      "id": "s3c1637bb02f4a7c4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s89704c64fc04c19f",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:38:37.210Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6b286877cc780bc5",
+      "url": "https://www.mbit.ustc.edu.cn/team/detail/22",
+      "title": "MBIT 团队详情：Dr. Ru Zhang（张如）",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb429c8a5d8d37194",
+      "url": "https://www.mbit.ustc.edu.cn/team",
+      "title": "MBIT 实验室 Team Members",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5416287d21b450b0",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/yjgk/132843/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s884549989e3b9288",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/lwcg/132844/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7fe1ae747d619ae",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zlcg/132845/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sce29fb08d80b514f",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zzcg/132846/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--著作成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s966e91e0f0d16d61",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/kyxm/132847/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s702d695266edefcd",
+      "url": "https://www.mbit.ustc.edu.cn/research-areas/imaging",
+      "title": "MBIT Research Areas：Imaging and intelligence",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s315cc8966ef5c416",
+      "url": "https://www.mbit.ustc.edu.cn/research-areas/vascularization",
+      "title": "MBIT Research Areas：Tissue vascularization",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5af60c55bb05e03d",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8355834/",
+      "title": "Coaxial projective imaging for sentinel lymph node mapping in melanoma - PMC",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s38df4b9f232d5343",
+      "url": "https://www.mbit.ustc.edu.cn/publication/detail/181",
+      "title": "MBIT Publication：Indocyanine green fluorescence imaging with coaxial projective lymphography improves the accuracy of sentinel lymph node detection in lower extremity malignant melanoma",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc3bb460170e73922",
+      "url": "https://doi.org/10.1007/s00423-023-02985-3",
+      "title": "Converting a probe-based fluorescence system into an easy-to-use adjunct for the detection of parathyroid glands accidentally resected intraoperatively（Langenbeck's Archives of Surgery, 2023）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4689320d5ed64311",
+      "url": "https://doi.org/10.1002/jbio.202400084",
+      "title": "Raman spectroscopy with an improved support vector machine for discrimination of thyroid and parathyroid tissues（Journal of Biophotonics, 2024）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s24e21153cbe492fa",
+      "url": "https://doi.org/10.3390/biom10101451",
+      "title": "Suppression of Inflammation Delays Hair Cell Regeneration and Functional Recovery Following Lateral Line Damage in Zebrafish Larvae（Biomolecules, 2020）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb2bd96af353b0377",
+      "url": "https://doi.org/10.1016/j.cmpb.2025.108953",
+      "title": "Label-free prediction of vascular connectivity in perfused microvascular networks in vitro（Computer Methods and Programs in Biomedicine, 2025）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf124a602677d20af",
+      "url": "https://doi.org/10.1039/d6tb01617k",
+      "title": "Advancing vascularization with VEGF-bound hydrogels in tissue engineering（Journal of Materials Chemistry B, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s925cebdec2a52577",
+      "url": "https://www.mbit.ustc.edu.cn/facilities",
+      "title": "MBIT Facilities（仪器设备）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfbafacba8cd933a7",
+      "url": "https://www.mbit.ustc.edu.cn/join-us",
+      "title": "MBIT Join Us（招聘与研究方向）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s12901a5398b65a19",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/skxx/132850/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s579a45c3d8cffcd8",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/zsxx/132853/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd4022c727cf15895",
+      "url": "https://faculty.ustc.edu.cn/zhangru/zh_CN/xsxx/132854/list/index.htm",
+      "title": "中国科学技术大学 张如--中文主页--学生信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:44:32.246Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E5%A6%82",
+      "status": "rejected",
+      "basis": "评课社区按姓名搜索课程提示“没有找到完全匹配的结果”，无张如的教师页或课程页；共63门部分匹配课程（7页）均为张增明、代如成、白如科、罗如莉、周展如等名字相近的其他教师课程。逐页抓取全部63门课程详情页，页面中均不含“张如”，教师链接也无张如；对照检索“王晓方”可精确命中36门，说明站内教师姓名检索有效。点评搜索返回6条模糊匹配，均为其他课程点评中的文字巧合，与张如无关。"
+    }
+  ],
+  "courses": []
+}

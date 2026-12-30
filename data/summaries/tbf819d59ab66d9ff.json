@@ -1,0 +1,265 @@
+{
+  "author": "TwinJades",
+  "overview": "张远航是中国科学技术大学人工智能与数据科学学院的特任教授，2026 年秋季入职并组建课题组。他 2019 年在科大少年班学院获得物理学学士学位，辅修计算机科学；2024 年在加州大学圣地亚哥分校取得物理学博士学位，导师是 Massimiliano Di Ventra，之后在该校做了两年博士后，合作导师为 Ivan Schuller 和 Di Ventra。[1, 2, 3]",
+  "sections": [
+    {
+      "title": "三条研究主线",
+      "text": "他的研究横跨物理、机器学习与自主科研系统，目前分为三条可以交叉的主线：自主科研、Physics for AI 和 AI for physics。[1, 3, 4]\n\n投入最多的是**自主科研**。他想让大语言模型驱动的智能体端到端完成科研流程：自己提出假设、设计并运行实验、撰写结果；实验以确定性的容器化方式运行，失败的尝试也保留为证据，而不是只留下成功的叙事。在他的设想里，假设写成结构化的提案，论文写成其他智能体也能直接读取和扩展的形式，评价标准从声望转向可追溯性。[4] 这条线目前公开的起步工作，是与 C. Sipling、M. Di Ventra 合作的预印本《Scientific discovery as meta-optimization: a combinatorial optimization case study》（arXiv:2606.26728）。文章把科学发现建模为元优化，让评价目标随候选解一起演化，并提出“共识目标聚合”，将多个大语言模型生成的目标函数按相关性加权投票组合；案例是基于数字忆阻计算的 planted 3-SAT 算法发现。[5] 他在主页上把这项工作列为自主科研计划的第一块砖。[4]\n\n第二条线是**把非线性系统的集体动力学当作计算资源**，用于高效、低能耗的类脑计算。他博士期间研究过数字忆阻计算中的定向渗流、自平均性质，以及记忆与长程有序的关系；后来与 Ivan Schuller 组合作，用二氧化钒振荡器通过热耦合构成网络，在实验上观察到理论预言的集体动力学。相关成果包括 2024 年《Nature Communications》关于热 neuristor 网络中集体动力学与长程有序的工作、2024 年《Advanced Materials》关于可重构级联热 neuristor 的工作，以及 2026 年关于记忆诱导长程有序和忆阻计算相空间工程的论文。[4, 6]\n\n第三条线是**为量子多体问题和动力学系统建立通用机器学习模型**。他 2023 年与 Di Ventra 提出 Transformer Quantum State（发表于 Physical Review B），用一个基于 Transformer 的变分波函数处理一族不同的哈密顿量；更早在 2020 年，他用强化学习自动搜索非阿贝尔任意子的编织序列来编译拓扑量子门（Physical Review Letters），所得保真度可与人工设计的序列竞争。他也在推进跨体系、跨几何结构和相互作用学习量子态的“大量子模型”，并参与撰写了 2026 年《Nature Reviews Physics》关于用人工智能表征与刻画量子系统的综述。Transformer Quantum State 和拓扑量子编译的代码均已公开。[4, 6]"
+    },
+    {
+      "title": "招生与进组",
+      "text": "招生资格和当前名额需要分开看。学校 2027 年招生导师一览表把张远航列在人工智能与数据科学学院、140500 智能科学与技术下，为校内指导教师；2027 年博士招生导师名单中也有他的条目，考核方式包括申请考核和硕博连读。[7, 8] 博士招生名单注明，名单只表示具备 2027 年度博士招生资格，报考前须先联系招生导师并征得同意，具体计划后续可能调整。[8]\n\n个人主页的 Join 页给出了更直接的现状：本周期硕士和博士名额已满，预计明年开放新名额，具体数量、时间线和正式申请步骤待确定后公布；本科生科研和博士后全年欢迎。准备申请硕博的人可以先发邮件说明对下一轮名额的兴趣，邮件附简短兴趣说明、简历和一个代表性成果链接（代码、论文或项目均可），成绩单可选。[9] 他欢迎物理、应用数学、计算机、机器学习等背景，认为编程能力和对开放问题的兴趣比特定履历更重要；他说自己会读来信，但当前来信量大，不保证每封都回复，沉默不代表拒绝。[9] 联系邮箱是 yuanhangzhang@ustc.edu.cn，在校学生也可以到高新校区 1 号学科楼 B-523 找他。[9] 组内项目可以跨主线组合，例如让智能体驱动忆阻计算实验，或把量子态模型放进自主科研循环中训练。[9]"
+    },
+    {
+      "title": "课堂与学生评价",
+      "text": "公开简历中唯一的教学记录是 2020 年在加州大学圣地亚哥分校担任电磁学实验课助教。[2] 至于在科大的授课，截至 2026 年 12 月 30 日，USTC 评课社区按“张远航”检索没有找到完全匹配的课程；返回的 22 门近似课程分 3 页，授课教师均为周英华、张韵华等其他老师，没有出现他的名字。按姓名检索点评结果为 0 条。[10, 11, 12, 13] 他 2026 年秋季才入职，公开可读范围内目前没有可归属的学生原帖，因此未纳入可核实的学生评价，无法据此判断他的授课节奏、作业量或考试方式。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s1f1ee595cf82743f",
+      "url": "https://saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm",
+      "title": "张远航 · 学院主页",
+      "fetched_at": "2026-12-29T17:13:44.429Z",
+      "content_hash": "b7c2d8863e7fcf0c6915b342a31ecee662ba0c86581102107bdfdd707aa522ab",
+      "coverage": "full",
+      "evidence_hash": "75fce243144a6c7bb4945a7bdd52911d4122974389c6cc61753951e23d3cdcbf"
+    },
+    {
+      "source_id": "s5c2f3bb56d76d53b",
+      "url": "https://yuanhangzhang98.github.io/cv/",
+      "title": "CV — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s90ca4823d97d8842",
+      "url": "https://yuanhangzhang98.github.io/",
+      "title": "Yuanhang Zhang — physics, AI, autonomous research",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf31af6d8a130d57d",
+      "url": "https://yuanhangzhang98.github.io/research/",
+      "title": "Research — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e0bb575e6f14b81",
+      "url": "https://arxiv.org/abs/2606.26728",
+      "title": "Scientific discovery as meta-optimization: a combinatorial optimization case study",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d5613118af6602a",
+      "url": "https://yuanhangzhang98.github.io/papers/",
+      "title": "Publications — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s17692aa8398e0df9",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "8b2a13062478e43c558f743c0b3d2d17d3d716027006f5bde7459c67f7bbe1ee",
+      "coverage": "structured",
+      "evidence_hash": "1bc99400bec8af613775f3b71c4c8d933ee0bd38ecb3ddd475358e7992fd6564"
+    },
+    {
+      "source_id": "s4e05d98953ea42de",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "content_hash": "513e4868a300a21f164cb117c878002fb588097e7f1f3355977a0d507c67ec50",
+      "coverage": "structured",
+      "evidence_hash": "bdcf6277b6abfe01496e7d3b7a39e1c1005605c85cff4ca4235040dda0d01218"
+    },
+    {
+      "source_id": "s40db0ba6155d647d",
+      "url": "https://yuanhangzhang98.github.io/join/",
+      "title": "Join — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s370007073899c157",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E8%BF%9C%E8%88%AA",
+      "title": "搜索课程「张远航」 - USTC评课社区（第1页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8449cf5722a97a6b",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E8%BF%9C%E8%88%AA&page=2&term=",
+      "title": "搜索课程「张远航」 - USTC评课社区（第2页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se4afd2aee7e78180",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E8%BF%9C%E8%88%AA&page=3&term=",
+      "title": "搜索课程「张远航」 - USTC评课社区（第3页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbc3a9e2be8680fd3",
+      "url": "https://icourse.club/search-reviews/?q=%E5%BC%A0%E8%BF%9C%E8%88%AA",
+      "title": "您的搜索「张远航」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.396Z",
+  "verified_at": "2026-12-30T04:26:47.761Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "31048390c6f6621b98f0b7aa4049fa4cfe6ee0bee3c4af8453306442fe262d5e",
+  "audit": "2026-12-30 用 read 逐条打开任务 7 条链接：[1] 2027 招生导师一览表在人工智能与数据科学学院 140500 智能科学与技术行列出张远航（expertid=6573483，校内指导教师）；[2] 导师详情页 read 多次超时，curl 证实其返回 JS 跳转至 faculty.ustc.edu.cn 的 MyHomePage.jsp?zgh=11554，再跳至未开通主页（提示“你访问的主页没有开通”），无正文可读，未引用；[3] xspt 名单为前端检索壳，经其自带 POST /zsml/bszsml/displayQuery/2027 按“张远航”查得 dsbh=6573483、229 人工智能与数据科学学院、140500 智能科学与技术、申请考核/硕博连读，三条研究方向与学院页一致，2026 年同接口查询为空；[4] 教授列表第 2 页列出张远航并链至学院页；[5] 学院页载特任教授、2019 年少年班学院物理学学士、2024 年 UCSD 物理学博士、研究方向与代表论著；[6] 个人主页及 CV、Research、Papers、Join 子页载 2026 秋入职、博士后经历、三条研究主线、论文与招生口径；另读 arXiv:2606.26728 核对预印本。身份用学院列表、学院页、CV、个人主页的邮箱和任职信息互证确认。[7] 评课搜索“张远航”无完全匹配，22 门近似课程分 3 页，逐页读并抓取全部 22 个课程页均未出现其名，搜点评 0 条；无可归属学生原帖，故正文写“未纳入可核实的学生评价”。",
+  "library": [
+    {
+      "id": "s0a1d8df083bb1184",
+      "url": "https://saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm",
+      "title": "张远航 · 学院主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T17:13:44.429Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9468cb3742b8a2cd",
+      "url": "https://yuanhangzhang98.github.io/cv/",
+      "title": "CV — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "seca6617b0a29e3f9",
+      "url": "https://yuanhangzhang98.github.io/",
+      "title": "Yuanhang Zhang — physics, AI, autonomous research",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sddec039fbc5b5fd4",
+      "url": "https://yuanhangzhang98.github.io/research/",
+      "title": "Research — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s381ca9ddf223d9f1",
+      "url": "https://arxiv.org/abs/2606.26728",
+      "title": "Scientific discovery as meta-optimization: a combinatorial optimization case study",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5ac8cb2068998afa",
+      "url": "https://yuanhangzhang98.github.io/papers/",
+      "title": "Publications — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5559503a4bb30088",
+      "url": "https://yuanhangzhang98.github.io/join/",
+      "title": "Join — Yuanhang Zhang",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:26:47.761Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://saids.ustc.edu.cn/2026/0525/c36362a741702/page.htm",
+      "status": "confirmed",
+      "basis": "人工智能与数据科学学院教授列表第2页（2026-05-25）链接至此，所属单位为人工智能与数据科学学院；邮箱 yuanhangzhang@ustc.edu.cn、个人主页 yuanhangzhang98.github.io 与个人主页、CV 一致；2019 年少年班学院物理学学士、2024 年 UCSD 物理学博士及特任教授与 CV 一致。"
+    },
+    {
+      "url": "https://yuanhangzhang98.github.io/",
+      "status": "confirmed",
+      "basis": "个人主页自述为 USTC 人工智能与数据科学学院 Professor（特任教授），邮箱与学院页一致，ORCID 0000-0002-5415-3307；2026 年秋季入职、三条研究主线及论文列表与学院页和 CV 互证。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E8%BF%9C%E8%88%AA",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索课程无完全匹配，返回的 22 门近似课程分 3 页；逐页核对并抓取全部 22 个课程页，授课教师为周英华、张韵华、石磊等其他教师，均未出现张远航；按姓名检索点评为 0 条，无可归属的课程页或教师页。"
+    }
+  ],
+  "courses": []
+}

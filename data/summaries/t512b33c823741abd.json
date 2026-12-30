@@ -1,0 +1,496 @@
+{
+  "author": "TwinJades",
+  "overview": "万振华是中国科学技术大学工程科学学院近代力学系的特任教授、博士生导师，国家优青 [1]。学校教师名录（力学学科）把他列在近代力学系、工程科学学院，职称为特任教授，并标注硕士生导师、博士生导师 [2]。近代力学系官网的教授名录也收录了他，个人页标注特任教授，并把详细信息指向他的主页 [3][4]。他 2008 年 7 月获西北工业大学航空学院学士学位，2013 年 11 月获中国科学技术大学流体力学博士学位；2013 年底起留校做博士后、特任副研究员，2017 年 1 月至 2018 年 1 月在荷兰 Twente 大学 Physics of Fluids 组访问研究，2020 年 4 月任副教授，2023 年 12 月起任特任教授 [1]。联系邮箱为 wanzh@ustc.edu.cn [4]。",
+  "sections": [
+    {
+      "title": "他研究什么",
+      "text": "万振华主页把研究主线概括为湍流结构与湍流噪声的模拟与理论 [5]。研究领域页把工作分成五块：气动噪声的高效预测、声源机理与控制；可压缩流稳定性与湍流结构的生成演化；流体力学中的数据科学与机器学习；封闭系统热湍流的结构动力学；以及多相湍流的建模 [5]。气动噪声这块用湍流模拟加声比拟（acoustic analogy）预测复杂外形、高雷诺数湍流的声辐射，再把声学理论和模拟数据放在一起找主要声源，据此设计主动或被动降噪方案，页面举了喷流噪声、方腔噪声的多孔材料控制和机翼噪声控制的例子 [5]。可压缩流这块用线性、非线性稳定性理论配合高精度数值模拟，看高速边界层中旋涡和压力结构的生成与演化，页面写明目标是为飞行器的结构分析和气动设计服务 [5]。数据与机器学习这块从模拟产生的流场大数据里提取关键结构信息，用于流动分析、低维建模和控制，例子是能处理非稳态湍流的降阶变分模态分解 [5]。热湍流和多相湍流则分别用直接数值模拟看浮力驱动下大尺度环流的自组织和热输运，以及用 Euler–Lagrange 方法模拟气固两相流和气泡流 [5]。\n\n英文主页列出的近期论文进一步说明了这些方向对应的具体问题。2026 年的 Journal of Fluid Mechanics 论文包括尾缘噪声的声源导向粗粒度贝叶斯优化主动控制、用 Kutta 条件解释 NACA-0012 翼型流向递减阻抗尾缘的降噪、超声速边界层中尖缘粗糙度诱导转捩的机理与控制，以及用重构自相似性改进逆压梯度下的壁面摩阻预测 [6]。同一年还有其他论文发表在 Physics of Fluids、AIAA Journal、JASA 等刊物，涉及壁面压力脉动谱、曲壁湍流边界层、激波与湍流边界层干扰、高超声速边界层转捩延迟控制和高速升力体边界层 [6]。英文主页列出的国家自然科学基金项目里，优青项目“Turbulent structure and noise”为 2024—2026 年，面上项目为 2022—2025 年，重点项目方向是高动压高速湍流边界层的声载荷机理与预测建模，时间为 2027—2031 年，负责人一栏均标为他本人 [6]。中文主页简介的口径是已主持国家自然科学基金项目 5 项，含重点项目 1 项、优青项目 1 项，发表论文 100 余篇，其中 JFM 30 余篇，并获“2021 年度中国力学学会优秀博士学位论文导师”和“2024 Outstanding Reviewer for JFM” [1]。\n\n英文主页的“研究生指导”栏写明研究生与孙德军教授联合指导，并列了 16 名在读研究生和 28 名已毕业学生的学位论文题目，题目涉及喷流、方腔和翼型噪声、超声速与高超声速边界层转捩控制、GPU 加速高阶格式、热对流、聚合物湍流等 [6]。中文主页写“本课题组年均招收流体力学方向研究生 4 名左右，长期招收高速流动方向博士后和特任副研究员。欢迎邮件咨询！”[1]。这些都是主页的说法，不等于每年实际下达的名额。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "评课社区的教师页（17152）把万振华名下列为 6 门课、3 条点评，课程的开课单位都写近代力学系 [7]。校主页的授课信息只列了两门：本科《工程计算方法》（ME2012，40 学时）和研究生《流动稳定性与湍流》（MECH6109P，80 学时，教材及参考书是 Drazin 与 Reid 的《Hydrodynamic Stability》和 Pope 的《Turbulent Flows》）[8][9]。评课社区上独授的《工程计算方法》（ME201205）和《流动稳定性和湍流》（MECH6109P01）与这两个课程号对得上，合授课程的搭档也都是近代力学系教师，因此这些课程可以归到他名下 [7][8][9]。\n\n《工程计算方法》（ME201205，本科计划内专业基础课，2 学分）页面合并列出了 2026 春、2025 春、2023 春三个学期，目前有 2 条学生点评，分别来自 2025 春和 2023 春；2026 春暂无点评 [10]。\n\n**2025 春**的点评只有一位学生写。他说万老师讲课清楚详细，但课上主要讲证明、例题很少，考试却主要考按计算器，所以大家似乎很难打起精神听课；他自己是期末复习时把整本书的算法详细梳理了一遍，觉得很有收获。考勤方面，前几次课有点名，期中之后似乎就没有了，他说至少自己去的几次没有点名。每次作业不算多，鼓励用 MATLAB 完成，让他想吐槽的是结课后突然一次性布置十几道 MATLAB 编程题并要求提交报告。给分方面，当年助教批改作业偏严，总评像“盲盒”一样直接给出，所幸没有卡绩。他给这门课的标签是难度简单、作业中等、给分一般、收获很多 [10]。\n\n**2023 春**的点评也只有一位学生。他觉得老师和助教人都很好，上课和习题课的课件都赏心悦目；这门课大体是记公式、按计算器，给分还行，感觉调了分但优秀率没满，并提到 Casio 991 计算器的自动迭代功能很好用。他给的标签是难度简单、作业很少、给分一般、收获一般。评论区里有人“据我所知”说期末 85 分对应总评 90（前提是作业没扣分、大作业满分），原帖学生回复说，自己的作业分没扣、大作业满分时，期末约 80 分、总评 85 分；这些是网友的个人说法，不是官方规则 [10]。\n\n两条反馈都认为课本身难度不大、考试偏重计算器操作，但对作业量和收获的判断不同：2023 春说作业很少、收获一般，2025 春说作业中等、收获很多；2025 春的学生对“课上证明多、例题少”和结课集中布置编程题更在意，2023 春的学生对课件、老师和助教的印象更好。样本只有 2 人、跨两个学期，不能据此概括他所有年份的讲法或给分 [10]。\n\n其他课程在评课社区没有可归属的学生反馈。研究生《流动稳定性和湍流》（MECH6109P01，硕士层次理论课，4 学分）合并列出 2021 春至 2026 春六个学期，全部暂无评价 [11]。另一条《工程计算方法》（ME201204，2023 春，与刘罗勤合授）暂无评价 [12]。《高等流体力学》（MECH6102P01，研究生 4 学分）有两条记录，2020 秋与孙德军合授、2021 秋与高鹏合授，也都是暂无评价 [13][14]。《流体力学基础》（00500702，2021 秋，与孙德军合授，本科专业核心课，4 学分）有 1 条评分 10.0 的点评，但通篇讲的是孙德军的板书推导、BB 系统讲义、考前复习课以及作业和考试，没有提到万振华；合授课未点名，不能算作对他的评价 [15]。\n\n另一个平台 PI Review 上有 1 条 2024 年 9 月 24 日发布的匿名点评，页面带有 AFFILIATED EMAIL 字样，说“万老师讲课挺不错的，课题组也是能安安心心做东西的”，并投了推荐 [16]。这条没有写课程和学期，也没区分课堂体验和课题组体验，样本只有一人。\n\n总体看，2024 至 2026 年间能明确归到万振华个人的评课社区原帖只有 2025 春《工程计算方法》的 1 条，另有 PI Review 2024 年的 1 条匿名评价；2023 春的 1 条是较早的补充样本。如果打算选他的课，这些反馈只能提供很有限的参考，不能据此推断他没开点评的几门课的情况 [10][16]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "2027 年中国科学技术大学招生导师一览表把他列在工程科学学院 0801 力学下的 080103 流体力学（指导教师·校内）[17]。学校 2027 年招收攻读博士学位研究生导师名单页面需要按姓名等条件查询，按姓名“万振华”查询返回一条记录：导师编号 5644，院系工程科学学院，专业 080100 力学，招考方式为“申请考核、硕博连读”，研究方向为：气动噪声的预测、声源机制与噪声控制；可压缩流稳定性与湍流结构生成演化；流体力学中的数据科学与机器学习 [18][19]。该页面注明名单只说明相关院系和导师具备 2027 年度博士招生资格，报考前须先联系招生导师了解招生方式、计划和要求，经导师同意后方可报考，后期还可能根据国家计划、报名情况等调整 [18]。\n\n个人主页的招生信息栏只有两条 2024 年的记录：工程科学学院流体力学博士研究生 1 人（2023 年 12 月发布）和硕士研究生 2 人（2022 年 7 月发布）[20][21]。主页简介另写课题组年均招收流体力学方向研究生 4 名左右，长期招收高速流动方向博士后和特任副研究员，欢迎邮件咨询 [1]。这些是主页和往年条目里的数字，不等于 2027 年还有对应的名额；有兴趣的学生可以按 wanzh@ustc.edu.cn 联系，问当年名额、课题方向以及是否与孙德军教授联合指导 [4][6]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s2582bb851ca6037e",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:00.401Z",
+      "content_hash": "fba6dfe14724fc003d8dd19bdeb14fb2b89a1ffdc5e6f38511e9b5b83944d9e2",
+      "coverage": "full",
+      "evidence_hash": "7006f7af92194edf04a0dce2056a077eb6e148a9b095f3966757c175db0bca37"
+    },
+    {
+      "source_id": "s611940031e9434dc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "content_hash": "dc809d6db3d51edbbc7ff22bc4b7d9537646a1a6680b33318de449445c3d6332",
+      "coverage": "structured",
+      "evidence_hash": "a97b36e529daf142507d42b4518bbf161f731b37e66e771bd59928a9186f6462"
+    },
+    {
+      "source_id": "s65f0544b4d7e77d0",
+      "url": "https://mech.ustc.edu.cn/4590/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:54.678Z",
+      "content_hash": "f9bfb9a9d3e2a052f998bcb9b8f4a352cf2705f85fcda813045aae5db9c5b8e8",
+      "coverage": "structured",
+      "evidence_hash": "62601db33ff4e683235151c8ef8bab37fb22ab8a7d41341886c054da59ab708c"
+    },
+    {
+      "source_id": "sfee61d2bb4c138ea",
+      "url": "https://mech.ustc.edu.cn/2020/0620/c4590a429673/page.htm",
+      "title": "万振华 - 中国科学技术大学近代力学系",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se8de7109ee2fe9fa",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/yjgk/986247/list/index.htm",
+      "title": "中国科学技术大学 万振华--WanZH--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sff77a7ffdc30e027",
+      "url": "http://staff.ustc.edu.cn/~wanzh/",
+      "title": "Homepage of Zhenhua Wan",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8540a13057c35884",
+      "url": "https://icourse.club/teacher/17152/",
+      "title": "万振华 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2aa84e857ec4092a",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/skxx/986256/content/3245.htm",
+      "title": "中国科学技术大学 万振华--WanZH--工程计算方法",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s993d68ab7dbfce56",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/skxx/986256/content/2043.htm",
+      "title": "中国科学技术大学 万振华--WanZH--流动稳定性与湍流",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sae03bd2bcc968349",
+      "url": "https://icourse.club/course/22596/",
+      "title": "工程计算方法（万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbae7680bfcc3528c",
+      "url": "https://icourse.club/course/20378/",
+      "title": "流动稳定性和湍流（万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2f3df3e9ac896bdd",
+      "url": "https://icourse.club/course/23120/",
+      "title": "工程计算方法（万振华, 刘罗勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scbac0ed1b736ef20",
+      "url": "https://icourse.club/course/19533/",
+      "title": "高等流体力学（孙德军, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1dd1d829be6c0c88",
+      "url": "https://icourse.club/course/20966/",
+      "title": "高等流体力学（高鹏, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5f91d57c8282c680",
+      "url": "https://icourse.club/course/20640/",
+      "title": "流体力学基础（孙德军, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1ac2d8175376c5ba",
+      "url": "https://pi-review.com/pis/13464",
+      "title": "万振华 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:35.454Z",
+      "content_hash": "4df8d5ba3dc9ba55787796928b6e26d876cc68cdba73449ba0ef2df938415b64",
+      "coverage": "structured",
+      "evidence_hash": "bf80f701d8f032db1710170850161e0bba254f55ec010e0b98632252560f234e"
+    },
+    {
+      "source_id": "s55eb35bf1a4251d1",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.918Z",
+      "content_hash": "0eb83beb30c27fb27e9485ede7b41efe62c245ceb627662f6107fdba488ea0f4",
+      "coverage": "structured",
+      "evidence_hash": "7e7ca276a9e194493cd0937bcf1ad862762b3e26554770208a78e4581197fba9"
+    },
+    {
+      "source_id": "s1743c77e88d5b30c",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.971Z",
+      "content_hash": "c0a763e008c88e3f9327b3465e735e9eb2bcfdc5001f7393428875b66a233bbf",
+      "coverage": "structured",
+      "evidence_hash": "7aeba23bb7a375f37d3cdddc27e803bddf4ca10ce994bc47d0cb94f6b90e40d6"
+    },
+    {
+      "source_id": "sb816fe4afc6dc67e",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E4%B8%87%E6%8C%AF%E5%8D%8E",
+      "title": "中国科学技术大学2027年博士招生导师名单查询结果（万振华）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6751b92a4ef6b876",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/zsxx/986249/content/1967.htm",
+      "title": "中国科学技术大学 万振华--WanZH--招生信息（2024 博士）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7b95368cacf5c78f",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/zsxx/986249/content/1517.htm",
+      "title": "中国科学技术大学 万振华--WanZH--招生信息（2024 硕士）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.388Z",
+  "verified_at": "2026-12-30T04:40:33.883Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "5aaff719116d5953d4329d391e43f77adf80fea6d201f483bc0f03fda961e5af",
+  "audit": "用 read 逐一打开清单 11 条 URL，并延伸读取：个人主页各栏目（研究领域、论文成果前 3 页、科研项目 2 条详情、授课信息 2 条详情、招生信息 2 条详情，以及学生信息、获奖、专利、著作均 0 条）、近代力学系教授名录与个人页、教师名录 JSON（disciplineid=4948 共 37 人；全校第 3 页含万振华 a=9153）、PI Review 所链英文主页 staff.ustc.edu.cn/~wanzh/、评课社区教师页 17152、名下全部 6 门课程页与“搜点评”结果页。清单第 4 条 dslx 2027 一览表首次超时、重试后由渲染页读取，在工程科学学院 0801 力学→080103 流体力学→指导教师（校内）行定位万振华（expertid=5644）；清单第 5 条 dslx expert_paper&expertid=5644 只返回跳转脚本 location.href='https://faculty.ustc.edu.cn/wanzh/zh_CN/index.htm'；清单第 6 条 xspt 2027 名单默认需查询，页面自带 displayQuery 接口按姓名返回 1 条记录（dsbh=5644，工程科学学院，080100 力学，申请考核、硕博连读，三个研究方向）；清单第 9 条 ResearchGate 因 HTTP 403/防爬未能读取，未引用其内容。评课核对：教师页 6 门课、3 条点评；搜点评 1 页 3 条，无分页。可归属万振华个人的原帖仅《工程计算方法》ME201205 的两条：2025 春 #review-95162（2025-07-08，1 人，含考勤、作业、结课 MATLAB 编程题和给分反馈）与 2023 春 #review-71760（2023-09-01，1 人，含评论区 2 条分数讨论）；2026 春该课 0 条；2021 秋《流体力学基础》#review-41595（1 人，10.0）全篇只讲孙德军，合授未点名，未归个人；其余《流动稳定性和湍流》（2021 春—2026 春）、《高等流体力学》两条（2020 秋、2021 秋）、《工程计算方法》ME201204（2023 春）均 0 条。重点年份 2024—2026 年可归属评课原帖 1 条（2025 春），另有 PI Review 1 条匿名评价（2024-09-24，#review-502，无课程和学期信息）。未使用平台 AI 总结、评分推断或其他教师点评。身份核实依据为院系名录、个人主页、课程号对应、合授名单与英文主页一致，未仅凭同名归档。",
+  "library": [
+    {
+      "id": "s228164e6bccd1629",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:00.401Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88d0ac4c964d7609",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4948&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：力学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.916Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8e0fe2fb80ff02a4",
+      "url": "https://mech.ustc.edu.cn/4590/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.678Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sad8cda8765fd7fb8",
+      "url": "https://mech.ustc.edu.cn/2020/0620/c4590a429673/page.htm",
+      "title": "万振华 - 中国科学技术大学近代力学系",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s92d863a82b5468c5",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/yjgk/986247/list/index.htm",
+      "title": "中国科学技术大学 万振华--WanZH--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6040039ab3ab87ec",
+      "url": "http://staff.ustc.edu.cn/~wanzh/",
+      "title": "Homepage of Zhenhua Wan",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s538e4fe7276c7b51",
+      "url": "https://icourse.club/teacher/17152/",
+      "title": "万振华 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9ba489b436ae0ef5",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/skxx/986256/content/3245.htm",
+      "title": "中国科学技术大学 万振华--WanZH--工程计算方法",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s488fe0fd29a921d9",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/skxx/986256/content/2043.htm",
+      "title": "中国科学技术大学 万振华--WanZH--流动稳定性与湍流",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sae823378e0ae3ec4",
+      "url": "https://icourse.club/course/22596/",
+      "title": "工程计算方法（万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6ddc10e10079dcfd",
+      "url": "https://icourse.club/course/20378/",
+      "title": "流动稳定性和湍流（万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd20435d3bff8bd7b",
+      "url": "https://icourse.club/course/23120/",
+      "title": "工程计算方法（万振华, 刘罗勤） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s87c17697538adf35",
+      "url": "https://icourse.club/course/19533/",
+      "title": "高等流体力学（孙德军, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s58792c9585c01956",
+      "url": "https://icourse.club/course/20966/",
+      "title": "高等流体力学（高鹏, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s82d00f584f6230dc",
+      "url": "https://icourse.club/course/20640/",
+      "title": "流体力学基础（孙德军, 万振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa0a5f48673874c15",
+      "url": "https://pi-review.com/pis/13464",
+      "title": "万振华 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:35.454Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.918Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.971Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s632bc14ad5c59c42",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E4%B8%87%E6%8C%AF%E5%8D%8E",
+      "title": "中国科学技术大学2027年博士招生导师名单查询结果（万振华）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa36a091a55890555",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/zsxx/986249/content/1967.htm",
+      "title": "中国科学技术大学 万振华--WanZH--招生信息（2024 博士）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66776b29c9a5ab6e",
+      "url": "https://faculty.ustc.edu.cn/wanzh/zh_CN/zsxx/986249/content/1517.htm",
+      "title": "中国科学技术大学 万振华--WanZH--招生信息（2024 硕士）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T04:40:33.883Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17152/",
+      "status": "confirmed",
+      "basis": "按姓名搜索评课社区只返回教师页 17152 及其名下 6 门课；6 门课开课单位均为近代力学系，独授课号 ME201205（工程计算方法）、MECH6109P01（流动稳定性和湍流）与个人主页授课信息 ME2012、MECH6109P 对应，合授者孙德军、刘罗勤、高鹏均为近代力学系教师，且英文主页写明与孙德军联合指导研究生；课程页列出的课程号与教师页一致，未见同名或混入他人课程。"
+    },
+    {
+      "url": "https://pi-review.com/pis/13464",
+      "status": "confirmed",
+      "basis": "页面标题为 Zhenhua Wan（万振华），单位为 University of Science and Technology of China - 近代力学系，Website 字段指向 http://staff.ustc.edu.cn/~wanzh/；该英文主页经独立打开核实，姓名、邮箱 wanzh@ustc.edu.cn、教育与工作经历与学校个人主页一致。该站仅有 1 条 2024-09-24 匿名评价，未写课程和学期。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "工程计算方法",
+      "code": "ME201205",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22596/"
+    },
+    {
+      "name": "流体力学基础",
+      "code": "00500702",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/20640/"
+    },
+    {
+      "name": "流动稳定性和湍流",
+      "code": "MECH6109P01",
+      "terms": [
+        "2021春",
+        "2022春",
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/20378/"
+    },
+    {
+      "name": "高等流体力学",
+      "code": "MECH6102P01",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19533/"
+    },
+    {
+      "name": "高等流体力学",
+      "code": "MECH6102P01",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/20966/"
+    },
+    {
+      "name": "工程计算方法",
+      "code": "ME201204",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/23120/"
+    }
+  ]
+}
