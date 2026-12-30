@@ -1,0 +1,641 @@
+{
+  "author": "TwinJades",
+  "overview": "李金龙是中国科学技术大学计算机科学与技术学院副教授，1975年生，学院页给出的邮箱是 jlli@ustc.edu.cn，主要研究方向写的是演化计算理论、网络、无线通信 [1]。学院副教授名录和学校教师名录都把列在计算机科学与技术学院、副教授名下 [2, 3]；学校教师主页除姓名、职称等信息外，科学研究、教学信息、获奖和招生栏均显示“暂无内容” [4]。",
+  "sections": [
+    {
+      "title": "研究：早年主页留下的线索",
+      "text": "公开材料里更具体的研究介绍来自他的个人主页。中文页把所属机构写为自然计算实验室、中国科大—伯明翰大学智能计算联合研究所，办公室在西区科技实验楼 601 [5]。英文页（2011 年更新）称他毕业于中国科大，2010 年 6 月至 2011 年 5 月在 Cercia 做访问学者，当时是 NICAL 实验室成员 [6]。\n\n中文页列的研究大致有三块。第一块是智能算法与优化：对优化问题做解空间建模和适应度地形（landscape）分析，据此调整进化算法参数，并用于软件工程中的 UIO、NRP、测试等问题，参与过 Sebase 项目；页面称这类研究已发表 50 多篇论文，主持一项国家自然科学基金面上项目 [5]。第二块是网络与通信：无线通信中的信道感知、参数配置优化曾获国家自然科学基金资助（页面标注已结题）；云计算方向关注分布式存储拓扑、P2P 内容管理和大规模多人在线游戏系统，页面称发表 10 多篇论文、获 4 项发明专利，来自与华为的合作项目 [5]。第三块是数据挖掘、机器学习、深度学习，以及用机器学习/深度学习做多人分组对抗网络游戏中的智能决策、群体智能决策，页面称获国家科技支撑计划项目资助 [5]；英文页列出的早期论文也围绕进化算法参数调整、认知无线电信道分配、P2P 与内容分发网络 [6]。这些内容停在 2011—2015 年的页面状态，不能当作 2026 年的在研项目或经费情况 [5, 6]。\n\n个人主页中文页写明“招收研究生”，欢迎每年 7—9 月通过推免考核、对网络游戏开发或人工智能有兴趣的同学加入 [5]；英文页写的是招收硕士生 [6]。页面更新时间较早，学校教师主页的招生栏也为空 [4]，PI Review 上只有条目、没有评价 [7]，所以这些信息只能说明他曾公开招揽学生，不能判断眼下是否还有名额。"
+    },
+    {
+      "title": "授课：2024—2026 年的评课社区",
+      "text": "评课社区教师页（teacher/17697）收录 23 门课、120 条点评，所填教师主页与研究方向同学院页、个人主页一致 [8]。截至 2026 年 12 月 30 日，2024—2026 年公开可读的学生点评集中在本科《数据结构》《数据结构A》和研究生《高级人工智能》；《数据仓库与数据挖掘》虽然学期列到 2026 秋，近年没有新的公开点评。以下只依据未登录状态能读到的原帖，不采用平台 AI 总结，也不把合授课程的评价直接归到个人。\n\n### 《数据结构》（01112702）2024秋\n\n课程页累计 51 人评价、页面显示 52 条点评，未登录可读 47 条，学期列表止于 **2024秋** [9]。2024秋 4 条公开帖子里，3 条谈课堂体验，1 条是询问“为什么今年学弟学妹从李老师班跑掉了”的帖子 [9]。\n\n一条长评写得很具体：老师讲课水平高、内容有趣，PPT 详实，一学期有两三次小测；每周课后可以找老师面对面交流；作业约一周两次，来自严蔚敏《数据结构（C 语言版）》教材和配套题集；8 次实验多数给框架，第 2 个高精度数运算没有框架、难度最高；给分按作业:实验:期末约 1:1:8，几乎没调分 [10]。另一条说考试非常简单，多看 PPT 即可，实验有一两个比较难；老师人很好，自己找老师聊了一个多小时，收获很大，但期末卷面 85、总评 89，觉得卡了绩点 [11]。点赞最高的一条只有一句考后感叹：“代码考试一日不机考，科大计科就永无翻身之日” [12]。同一学期既有对讲课、交流和实验框架的肯定，也有对高精度实验和手写代码考试的不满。\n\n### 《数据结构A》（CS2502A02）2025秋、2026秋\n\n**2025秋**单独开课的《数据结构A》页面显示 6 人评价、6 条点评，未登录可读 4 条，页面提示有 1 位用户删除过点评，另有仅登录可见的点评读不到 [13]。4 条公开评价中，一条给分标签选“超好”，主要不满安排：第一节课上完直接换班走了一半人；期末查卷被安排在下学期开学第一天（周一）下午 1:00—3:30 于高新校区，不支持线上，周一下午有课的学生无法到场 [14]。一名自学过 UCB CS 61B 的学生认为本课教法偏平庸，缺少工程架构和单元测试训练，第一节课后就没再去，作业和实验看心情做，考试成了“计算&&数字母大赛” [15]。另一条说作业不多，常常周一上午靠作业学一周、下午两点前提交；老师上课基本讲满、喜欢扯闲篇，点过一次名；考前说写伪代码可能扣分，题目标注的却是可以写伪代码 [16]。还有一条说自己一学期没来几次课，靠 latex 平台上的 PPT PDF 写作业基本能看懂，难度低于物院的理论力学和光学；每周要交一次笔记，交了五六周后听说占分低就没再交；实验参考代码质量不太好；期末手写代码且不能用 STL，作业和实验中却默许使用 [17]。\n\n**2026秋**，同一课程号下另有李金龙、王志强合授的《数据结构A》页面（该页学期也列有 2025秋）。页面显示“4条点评”的计数，但公开页面没有可读正文，也暂无评分，无法纳入具体体验 [18]。选课时需留意自己所在班次是同课程号下的哪个条目。\n\n### 《高级人工智能》（COMP6109P01）\n\n这门研究生课页面累计 60 人评价、平均分 5.5，点评计数 62 条，未登录可读 47 条 [19]。下面按学期整理 2024—2026 年能读到的公开帖子，2025秋 8 条中有 1 条只有一句感慨，2026秋 3 条中有 1 条只问成绩与作业占比。\n\n**2024春**唯一一条公开评价说，这门课没有平时作业，主要靠课堂小测点名；考试一部分考 PPT，很大一部分考课堂小测，老师常分享课外内容，适合水学分 [20]。\n\n**2024秋**有 10 条公开评价。有人考后说期末大部分考小测内容、想 75+ 不难，给分超出预期，期末也简单，不过讲课主要停留在传统机器学习、走马观花，“改名叫人工智能导论更合适” [21]。也有学生认为老师看得出用心，但东西太多、讲得太浅，授课方式难以适应，真学还得看 PPT 自学；他其他人工智能/机器学习课没下过 85，这门课拿了 75 [22]。第三条说小测每 45 分钟一次，“课是可以不讲的，PPT 是用来自己看的” [23]。一位微电子专业跨选生满勤、基本每次小测都交，认为小测不算难、可借助 GPT 和 DeepSeek，认真复习后总评 92；他把当年差评较多归因于每周两次早八和每堂小测签到 [24]。也有学生说课堂作业直接用 AI 做更省事、分还高，自己做反而被当堂批评，给分比较迷 [25]；另一名全勤、按时交作业、期末写满的学生却给分很低，质疑评分标准不透明 [26]。还有人抱怨当堂作业次数太频繁，考试只考其中简单部分，12 月中旬考试到次年 2 月才出分 [27]；有人觉得课堂内容停留在 PPT 概念、靠死记硬背，对老师分不清学生作业和 GPT 生成内容不满 [28]。有人全勤、做了小测、考前复习仍没上 90，认为给分烂 [29]；也有人开学一周后因内容停留在历史、对着 PPT 发散，9 月就退课 [30]。\n\n**2025春**只有 2 条公开评价，态度都较正面：一条说每节课有两三个小作业、可以用 AI，难度不大，知识连贯、比西瓜书通俗，研一就能选，给分还可以 [31]；另一条说难度不高，上课答完题、考前再看一遍即可，填空来自 PPT、简答来自课堂作业，认真提交再准时考试能拿到不错成绩 [32]。\n\n**2025秋**有 8 条公开评价，其中 7 条有具体内容。一名学生记录每节课都有课堂作业，题目甚至口述，9:25 下课、9:30 截止提交，老师说完就走；小测时间不固定、不用 AI 很难写完，考前说考试内容大多来自小测，实际关系不大，不过 3 月出分时小测几次没写仍拿到 95 [33]。另一条说每周两节早八，每节一到两个限时小测，平时 30 分钟、有次 7:50 开始只给 10 分钟；考前说 70%—80% 是小测原题，实际只有 20—30 分 [34]。也有人认为小测占考试比重不到三成、没真题，得靠课外知识，最后给分很好 [35]；相反的声音说上了一学期早八最后给分超低 [36]。出分后，有人卷面不到 40 被捞到 85 [37]，有人预估卷面最多 60 但总分不错 [38]，有人给分 90+ 并推荐给有 AI 基础的同学 [39]。\n\n**2026秋**开课后有 3 条公开评价（其中 1 条只问考核占比）。9 月一条长评不认同老师在课堂上对大模型能力的判断，并贴出课程作业：要求围绕“当前大模型 Agent 是否属于真正的人工智能”等问题作答，每题不超过 150 字，同时提交与大模型交互的 Markdown 记录作为“自主学习”证据；评论区有人觉得批评过头，也有人嫌进度慢、大半时间还在讲发展历史 [40]。另一条 12 月修改的长评批评口述小测、要求 10 分钟提交、6 分钟后才把题目传到系统、要手写拍照但系统传不了 JPG，还称考试到最后 5 分钟才发现卷子背面有一道 14 分大题；同一帖称赞助教“人美心善”，并因此上调两分 [41]。截至 12 月 30 日，还有学生只问考试分数和作业占比，出分情况未见公开更新 [42]。\n\n### 《数据仓库与数据挖掘》\n\n《数据仓库与数据挖掘》（EIEN7008P01，页面标开课单位为软件学院合肥、博士层次）学期列表排到 **2026秋**，但课程页只有 1 条 2022秋 的点评，2024—2026 年没有新的公开帖子 [43]。这条旧评不拿来代表近年的课堂。\n\n把近三年的反馈放在一起：本科《数据结构》2024秋的公开评价仍以认可讲课、课后交流和实验框架为主，争议集中在手写代码考试、实验评测和给分；2025秋《数据结构A》的 4 条公开评价里出现换班、查卷安排和工程训练不足等更尖锐的意见，但样本只有 4 条。研究生《高级人工智能》的问题集中在每周两次早八加限时小测、内容广而浅、期末范围与给分不稳定；同一学期既有 90+ 和被捞到 85 的反馈，也有“给分超低”的抱怨，评价时要把这些相反经历都算进去。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sbc7d74440e1f93bb",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460122/page.htm",
+      "title": "李金龙 - 中国科学技术大学计算机科学与技术学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb90f5076ad489ba2",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "content_hash": "de4cd35cd79b5e67b62b98bb0944e69a3de7a728107071e6c2dac5aa42f0ab18",
+      "coverage": "structured",
+      "evidence_hash": "66020ac63e4812e2f815d1e4084505407cdc233cb26db23585d9e435814874af"
+    },
+    {
+      "source_id": "s58c0a75455017d64",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "2c9fa9994a636506006ea3c91f2cd9ac83fb76982341da1b6eff4c53c86acf11",
+      "coverage": "structured",
+      "evidence_hash": "fff1a6b39c3de4035bc64cd7da4a9b47670690ce7d5ec859b76cb2d5658d58fb"
+    },
+    {
+      "source_id": "s60ee64d39c7bb6be",
+      "url": "https://faculty.ustc.edu.cn/lijinlong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:39:06.274Z",
+      "content_hash": "14de04b2ab59c41f204268423ec1ccb5222e1c6ff8a826df70affec64d96a69f",
+      "coverage": "full",
+      "evidence_hash": "b926cde12d24be4e2e7756015bdcd21cdd7d4b3ac7c8b8a0f7f51685d3913d33"
+    },
+    {
+      "source_id": "sbd8d8438e5bb7694",
+      "url": "http://staff.ustc.edu.cn/~jlli/",
+      "title": "欢迎访问李金龙的个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s82df896cc7ad16d2",
+      "url": "http://staff.ustc.edu.cn/~jlli/index_en.html",
+      "title": "Welcome to Jinlong Li's Homepage",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbf7f165680ab9eb8",
+      "url": "https://pi-review.com/pis/12462",
+      "title": "李金龙 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:48.056Z",
+      "content_hash": "be1d76d9d2ca7edc03051b3a5783d4af9f79fe586df62a0e85665b5d4f7cf2d1",
+      "coverage": "structured",
+      "evidence_hash": "2ff97e3799d15f8f6dd1ca7e0deb58d6971d8b222e962bf7f9b9190c67dc0c22"
+    },
+    {
+      "source_id": "sd996a4ebd44e6fb2",
+      "url": "https://icourse.club/teacher/17697/",
+      "title": "李金龙 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3d4aa8223a27e9a7",
+      "url": "https://icourse.club/course/2915/",
+      "title": "数据结构（李金龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s026e0bbd621fb85c",
+      "url": "https://icourse.club/course/2915/#review-87754",
+      "title": "数据结构学生点评（2024秋）#review-87754",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se2c3330bdd1d5504",
+      "url": "https://icourse.club/course/2915/#review-91851",
+      "title": "数据结构学生点评（2024秋）#review-91851",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s12cd03e851bf0621",
+      "url": "https://icourse.club/course/2915/#review-90039",
+      "title": "数据结构学生点评（2024秋）#review-90039",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se7dd385ed1196f71",
+      "url": "https://icourse.club/course/25971/",
+      "title": "数据结构A（李金龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7f3b6baa6564164f",
+      "url": "https://icourse.club/course/25971/#review-101897",
+      "title": "数据结构A学生点评（2025秋）#review-101897",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f187e4058742714",
+      "url": "https://icourse.club/course/25971/#review-99694",
+      "title": "数据结构A学生点评（2025秋）#review-99694",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac280f259b27f58f",
+      "url": "https://icourse.club/course/25971/#review-101669",
+      "title": "数据结构A学生点评（2025秋）#review-101669",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s69aa71225823e25e",
+      "url": "https://icourse.club/course/25971/#review-97841",
+      "title": "数据结构A学生点评（2025秋）#review-97841",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbdb373506f846fd0",
+      "url": "https://icourse.club/course/26530/",
+      "title": "数据结构A（李金龙, 王志强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sac3a8f190ffb9b60",
+      "url": "https://icourse.club/course/7010/",
+      "title": "高级人工智能（李金龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seafb5dc64981e492",
+      "url": "https://icourse.club/course/7010/#review-87179",
+      "title": "高级人工智能学生点评（2024春）#review-87179",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s302e3261824b0760",
+      "url": "https://icourse.club/course/7010/#review-88379",
+      "title": "高级人工智能学生点评（2024秋）#review-88379",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8af246ff033d678",
+      "url": "https://icourse.club/course/7010/#review-91749",
+      "title": "高级人工智能学生点评（2024秋）#review-91749",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s353acb2c80e381ee",
+      "url": "https://icourse.club/course/7010/#review-87887",
+      "title": "高级人工智能学生点评（2024秋）#review-87887",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7290ca6bf89ffe50",
+      "url": "https://icourse.club/course/7010/#review-94166",
+      "title": "高级人工智能学生点评（2024秋）#review-94166",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s95e5a4274b7a7c8e",
+      "url": "https://icourse.club/course/7010/#review-91654",
+      "title": "高级人工智能学生点评（2024秋）#review-91654",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s91aebdd0c8815fd1",
+      "url": "https://icourse.club/course/7010/#review-91645",
+      "title": "高级人工智能学生点评（2024秋）#review-91645",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d4e8ba0a92784fc",
+      "url": "https://icourse.club/course/7010/#review-91633",
+      "title": "高级人工智能学生点评（2024秋）#review-91633",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6db921e428b41ba0",
+      "url": "https://icourse.club/course/7010/#review-91631",
+      "title": "高级人工智能学生点评（2024秋）#review-91631",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc7ace107e1bca9a5",
+      "url": "https://icourse.club/course/7010/#review-91644",
+      "title": "高级人工智能学生点评（2024秋）#review-91644",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see4cebd47960cc09",
+      "url": "https://icourse.club/course/7010/#review-87498",
+      "title": "高级人工智能学生点评（2024秋）#review-87498",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s45671cf3526a76c9",
+      "url": "https://icourse.club/course/7010/#review-94696",
+      "title": "高级人工智能学生点评（2025春）#review-94696",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s086fb5d7026ceaa6",
+      "url": "https://icourse.club/course/7010/#review-94730",
+      "title": "高级人工智能学生点评（2025春）#review-94730",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scb54ec7d7a24560e",
+      "url": "https://icourse.club/course/7010/#review-97048",
+      "title": "高级人工智能学生点评（2025秋）#review-97048",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf259698fe58d35a4",
+      "url": "https://icourse.club/course/7010/#review-98039",
+      "title": "高级人工智能学生点评（2025秋）#review-98039",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s446273c33957c432",
+      "url": "https://icourse.club/course/7010/#review-98046",
+      "title": "高级人工智能学生点评（2025秋）#review-98046",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s78a807321137f3b9",
+      "url": "https://icourse.club/course/7010/#review-101931",
+      "title": "高级人工智能学生点评（2025秋）#review-101931",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se1fbd98160378b81",
+      "url": "https://icourse.club/course/7010/#review-101937",
+      "title": "高级人工智能学生点评（2025秋）#review-101937",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8af5d2be97caf38",
+      "url": "https://icourse.club/course/7010/#review-101929",
+      "title": "高级人工智能学生点评（2025秋）#review-101929",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfcf1ee33c4af1087",
+      "url": "https://icourse.club/course/7010/#review-101938",
+      "title": "高级人工智能学生点评（2025秋）#review-101938",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa1b4473675883418",
+      "url": "https://icourse.club/course/7010/#review-106314",
+      "title": "高级人工智能学生点评（2026秋）#review-106314",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s33bb7f6aee1da125",
+      "url": "https://icourse.club/course/7010/#review-106412",
+      "title": "高级人工智能学生点评（2026秋）#review-106412",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d0dbef51e004832",
+      "url": "https://icourse.club/course/7010/#review-107263",
+      "title": "高级人工智能学生点评（2026秋）#review-107263",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sef00bf50f63039a3",
+      "url": "https://icourse.club/course/18608/",
+      "title": "数据仓库与数据挖掘（李金龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.119Z",
+  "verified_at": "2026-12-30T02:23:51.985Z",
+  "workflow_version": "ai-summary-v1-5140b791f0980295",
+  "source_version": "badc961c87861adb629587353b45ec87ecb3d621b02369b71d053660144886cd",
+  "audit": "2026-12-30用read逐条打开任务6条链接及教师主页全部可点子栏：教师名录JSON（第20页）唯一匹配李金龙（a=3713，计算机科学与技术学院，副教授）；学院副教授列表及个人页确认1975年生、邮箱jlli@ustc.edu.cn、方向“演化计算理论，网络，无线通信”及个人主页链接；faculty中文主页除职称外科研、教学、获奖、招生栏均为“暂无内容”；个人主页中英文页确认自然计算实验室、中科大—伯明翰智能计算联合研究所、Cercia访问、NICAL、研究清单、论文专利与旧的招生表述（中文页更新2015-7-21、英文页2011-09-14）；PI Review为0条评价。评课按姓名搜索共33门课4页全读，发现另一位马院李金龙（teacher/17753，主页marx.ustc.edu.cn，9门思政课）与研究生院同名教师（teacher/19137，仅X射线衍射），均排除；teacher/17697主页、研究方向与学院页及jlli主页一致，确认为本人。课程页逐学期核对：2915显示51人评价、52条点评，未登录可读47条（2024秋4条，其中3条体验、1条询问换班；另有删除/仅登录可见未用）；25971显示6人评价/6条点评，公开可读4条（1位曾删帖，另1条仅登录可见，如被评论提及的#review-96924未读）；26530显示4条计数但无公开正文、暂无评分；7010显示60人评价/62条点评，公开可读47条，其中2024春1、2024秋10、2025春2、2025秋8（含1条仅一句感慨）、2026秋3（含1条只问考核占比）；18608仅1条2022秋旧评，2024—2026无新帖。全文未采用平台AI总结或总分推断，未披露学生身份；2026秋106314中针对教师科研产出的攻击性说法未经核实，未写入正文；合授课程不归个人。",
+  "library": [
+    {
+      "id": "s2915f4974a88a9d1",
+      "url": "https://cs.ustc.edu.cn/2020/0906/c23239a460122/page.htm",
+      "title": "李金龙 - 中国科学技术大学计算机科学与技术学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa03bd0f7d48ab34f",
+      "url": "https://cs.ustc.edu.cn/fjs_23239/list.htm",
+      "title": "计算机科学与技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.367Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3c1637bb02f4a7c4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea91259f967d40e8",
+      "url": "https://faculty.ustc.edu.cn/lijinlong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:39:06.274Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd12cce6dcaa78a4d",
+      "url": "http://staff.ustc.edu.cn/~jlli/",
+      "title": "欢迎访问李金龙的个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s74c46ba063e59172",
+      "url": "http://staff.ustc.edu.cn/~jlli/index_en.html",
+      "title": "Welcome to Jinlong Li's Homepage",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb250dd689282e552",
+      "url": "https://pi-review.com/pis/12462",
+      "title": "李金龙 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:48.056Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9329b7a904838018",
+      "url": "https://icourse.club/teacher/17697/",
+      "title": "李金龙 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se8ff854a1e13ea43",
+      "url": "https://icourse.club/course/2915/",
+      "title": "数据结构学生点评（2024秋）#review-90039",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s072466744e9a8c2c",
+      "url": "https://icourse.club/course/25971/",
+      "title": "数据结构A学生点评（2025秋）#review-97841",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3b88e8b4fd60aedd",
+      "url": "https://icourse.club/course/26530/",
+      "title": "数据结构A（李金龙, 王志强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3eda6ccf595d7502",
+      "url": "https://icourse.club/course/7010/",
+      "title": "高级人工智能学生点评（2026秋）#review-107263",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb5ed94d727090a2e",
+      "url": "https://icourse.club/course/18608/",
+      "title": "数据仓库与数据挖掘（李金龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:23:51.985Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17697/",
+      "status": "confirmed",
+      "basis": "教师页所填主页 http://staff.ustc.edu.cn/~jlli/ 与研究方向“演化计算理论，网络，无线通信”均与计算机学院李金龙个人页一致；名下数据结构（01112702）、数据结构A（CS2502A02，与王志强合授页）、高级人工智能（COMP6109P01）、数据仓库与数据挖掘（EIEN7008P01）的开课单位均为计算机系/软件学院合肥，且评课中多次出现“本科上 ljl 数据结构”等交叉指认，可确认为同一人。"
+    },
+    {
+      "url": "https://icourse.club/teacher/17753/",
+      "status": "rejected",
+      "basis": "教师页主页指向 https://marx.ustc.edu.cn/2023/0330/c30298a597058/page.htm，研究方向为马克思主义中国化、高等教育研究，名下9门课均为中国马克思主义与当代、新时代中国特色社会主义理论与实践、学术道德与学术写作规范等思政/通识课，与本教师无关。"
+    },
+    {
+      "url": "https://icourse.club/teacher/19137/",
+      "status": "rejected",
+      "basis": "教师页单位标为研究生院，仅一门 X射线衍射（CHEM6900P04，2022秋）且0条点评，无个人主页，与计算机学院李金龙的课程、主页和方向没有交叉证据，不归入本人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "数据结构",
+      "code": "01112702",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2020春",
+        "2019秋",
+        "2018春",
+        "2016春",
+        "2013春"
+      ],
+      "url": "https://icourse.club/course/2915/"
+    },
+    {
+      "name": "数据结构A（李金龙）",
+      "code": "CS2502A02",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25971/"
+    },
+    {
+      "name": "数据结构A（李金龙, 王志强）",
+      "code": "CS2502A02",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26530/"
+    },
+    {
+      "name": "高级人工智能",
+      "code": "COMP6109P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2025春",
+        "2024秋",
+        "2024春",
+        "2023秋",
+        "2023春",
+        "2022秋",
+        "2022春",
+        "2021秋",
+        "2021春",
+        "2020春",
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015春"
+      ],
+      "url": "https://icourse.club/course/7010/"
+    },
+    {
+      "name": "数据仓库与数据挖掘",
+      "code": "EIEN7008P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18608/"
+    }
+  ]
+}

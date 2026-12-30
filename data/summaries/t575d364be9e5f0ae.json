@@ -1,0 +1,386 @@
+{
+  "author": "TwinJades",
+  "overview": "井方铭目前是中国科学技术大学的博士后研究人员（个人主页职务标注为 Postdoctoral researcher，学位为博士），学校教师主页名录中归属院系为苏州高等研究院；该名录未标注他的职称，也未标注硕士生导师或博士生导师资格。[1, 2] 他的公开研究集中在半导体量子点器件：围绕双层石墨烯可调门控量子点，研究电子在其中的输运、能级与自旋性质如何受电场调控，近几年尤其关注自旋轨道耦合和自旋填充顺序。[3]",
+  "sections": [
+    {
+      "title": "研究问题与近期工作",
+      "text": "ORCID 公开学术档案记录显示，井方铭 2012 年进入中国科学技术大学本科项目（Special Class for the Gifted Young），2016 年 6 月本科毕业，2016 年 9 月起在本校攻读物理学博士，博士阶段记录截至 2024 年 12 月。档案自填的研究关键词为量子点、半导体量子计算、量子输运和二维材料，并链接到硅基半导体量子计算研究室网站。[3] 他 2024 年的博士学位论文题目为《双层石墨烯可调门控量子点中自旋轨道耦合劈裂的研究》。[4]\n\n双层石墨烯的自旋轨道耦合较弱，这有利于保持自旋量子比特的相干性，但也让实验中提取由此打开的小能隙变得困难；已有报道的数值差异较大，而六方氮化硼（h-BN）包覆和垂直电场还可能引入额外机制、改变能隙。井方铭作为共同第一作者（与 Zhen-Xiong Shen 标注为同等贡献），在 2025 年 4 月的 *Physical Review Applied* 论文中研究了这一问题。他们在门控单量子点器件上用平均方法提取自旋轨道耦合能隙，在 0.57–0.90 V/nm 的垂直电位移场下，从两个器件得到约 53.4–61.8 μeV；结合较低电场区间的已有数值和第一性原理计算，作者支持该能隙不随垂直电场变化。计算还表明，这一结论在不同 h-BN/双层石墨烯/h-BN 堆垛构型下都成立，且 h-BN 的近邻效应较弱，因此作者认为其中的自旋轨道耦合主要由本征 Kane–Mele 机制主导。论文作者单位包括中国科学院量子信息重点实验室和中国科大苏州高等研究院，通讯作者为宋骧骧（Xiang-Xiang Song）。[5]\n\n2023 至 2025 年的几项工作延续了“用电场调节双层石墨烯量子点中的势垒与自旋”这条线。2025 年 1 月发表于 *Physical Review Letters* 的论文中，他为第二作者；团队利用门电压调控三角翘曲（trigonal warping）效应，实现了量子点电子壳层填充顺序的电学切换：较小垂直电场下，最低 s 壳层依次填入两个自旋向上和两个自旋向下的电子，来自相反谷；增大电场后出现额外的三重小谷简并，使 s 壳层可以填入 12 个电子，且前 6 个与后 6 个电子分别具有相同的自旋极化。[6, 7] 2023 年发表于 *Applied Physics Letters*（123 卷，184001）的工作由他任第一作者：团队利用双层石墨烯的电场可调带隙与双极性，以天然 p–n 结作为隧穿势垒，在双层石墨烯中静电限定单量子点；在少电子区间，电子隧穿速率随门电压单调可调，并可用 p–n 结势垒的调控来解释，为少电子量子比特器件的势垒控制提供了依据。[8, 9]\n\n更早的工作涉及硅基量子器件。2019 年，他作为合作作者参与硅金属氧化物半导体（MOS）量子器件的退火工艺研究，比较高真空与氮气环境下的激活退火对迁移率的改善；也参与了硅量子点中自旋弛豫与自旋–谷混合各向异性的研究。[10, 11] 2022 年，他以第一作者发表二维材料门控量子点综述，梳理刻蚀法与门电极限定量子点在石墨烯及过渡金属硫族化合物等体系中的进展，并讨论器件设计、微纳制备与调控手段上的难点。[12]\n\n对想做实验的学生，这类研究围绕门控量子点器件展开，实验环节涉及微纳加工与门电极制备，以及低温和强磁场下的电输运测量。ORCID 档案所链接的硅基半导体量子计算研究室主页介绍，团队具备最低温度 10 mK、最高磁场 16 T 的低温强磁场实验平台和弱信号测量系统。[13] 不过，井方铭本人的教师主页没有填写个人简介、研究方向、教育或工作经历；英文主页对应栏目均显示“No content”，中文主页的“科学研究”“招生信息”栏目都显示“暂无内容”。[1, 14, 15, 16] 他的身份是博士后研究人员，教师主页和教师名录均未标注其具备导师资格；是否有学生参与机会、具体在合肥还是苏州开展实验、由谁担任正式指导老师，公开页面都没有给出明确说明，需要向本人或所在课题组直接核实。[1, 2] 课题组的招生宣传也不等同于他个人的招生名额。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "截至 2026 年 12 月 30 日，**未纳入可核实的学生评价**，也没有查找到可归属于井方铭的评课社区课程页面或学生原帖。\n\n具体核查范围如下：\n\n- 井方铭中文教师主页的“教学信息”栏目显示“暂无内容”，未列出主讲或参与讲授的课程名称、课程号或开课学期。[17]\n- 在 USTC 评课社区按姓名“井方铭”搜索，默认的点评检索返回“没有匹配到任何点评”，切换为课程与老师检索后同样显示“没有匹配到任何课程或老师”，因此没有可逐一打开核对的课程页或分页。[18, 19]\n- 为排除漏字或收录差异，另以单姓“井”检索评课社区课程，仅返回 3 门授课教师为“井思聪”的《量子场论》相关课程（2002 秋、2005 秋、2008 秋，页面均显示“暂无评价”），授课教师与井方铭不符，不予采用。[20]\n\n因此，目前没有公开可引用的学生原帖能说明他在 2024、2025 或 2026 年课程中的节奏、作业、考试或答疑体验，也不存在可呈现的学生分歧。上述结论仅限于评课社区公开检索结果和其本人教师主页，不排除存在未被评课社区收录的校内课程、讨论班或研究生协助指导工作；如需确认他是否参与带教，建议直接向所在课题组询问在读学生。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s9dbdfefc1151495a",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:34:33.494Z",
+      "content_hash": "f3c881a4a3f057db867870cfb4fd39bc00ab594ae369fc21061e6545b05b3715",
+      "coverage": "full",
+      "evidence_hash": "8c3344e4f986c8658d693f043d784556ec09c0a0756c6e16714f3579c0e7a6e8"
+    },
+    {
+      "source_id": "s3cbda57588040f12",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "26c23cb2083deb829907ee456e1d9357163ce52235b9b9bd234fceb4aa951c07",
+      "coverage": "structured",
+      "evidence_hash": "d2978df447af31ce09f5671829fe8e951b67319ef8cf347057e130d5aef01547"
+    },
+    {
+      "source_id": "scf4b52ddc83073dd",
+      "url": "https://orcid.org/0000-0002-5441-356X",
+      "title": "Fang-ming Jing - ORCID 0000-0002-5441-356X",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s63be228f04ade8a7",
+      "url": "https://www.cjos.ac.cn/cn/article/pdf/preview/10.3724/cjos.2025.045.pdf",
+      "title": "电子束曝光技术的应用与展望（参考文献 [99] 收录其2024年博士学位论文）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa3cca547339935b4",
+      "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.23.044053",
+      "title": "Electric-field-independent spin-orbit-coupling gap in h-BN-encapsulated bilayer graphene - Physical Review Applied",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s97483bc795e6d093",
+      "url": "https://arxiv.org/abs/2501.07107",
+      "title": "Switching spin filling sequence in a bilayer graphene quantum dot through trigonal warping - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd8ddec43accb3e24",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.036301",
+      "title": "Switching Spin Filling Sequence in a Bilayer Graphene Quantum Dot through Trigonal Warping - Physical Review Letters",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s52329d137308918d",
+      "url": "https://arxiv.org/abs/2311.00250",
+      "title": "Tunable p-n junction barriers in few-electron bilayer graphene quantum dots - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb72d1986d0ea07da",
+      "url": "https://api.crossref.org/works/10.1063/5.0165593",
+      "title": "Crossref metadata: Tunable p–n junction barriers in few-electron bilayer graphene quantum dots (10.1063/5.0165593)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8dd3700fe6754671",
+      "url": "https://arxiv.org/abs/1905.01581",
+      "title": "Improving mobility of silicon metal-oxide-semiconductor devices for quantum dots by high vacuum activation annealing - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s670386839b737ac1",
+      "url": "https://arxiv.org/abs/1912.08365",
+      "title": "Giant anisotropy of spin relaxation and spin-valley mixing in a silicon quantum dot - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2b89e556a7cde77d",
+      "url": "https://arxiv.org/abs/2204.07401",
+      "title": "Gate-Controlled Quantum Dots Based on Two-Dimensional Materials - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s91e1d8f3ffe3f121",
+      "url": "http://lqcc.ustc.edu.cn/qt/",
+      "title": "Silicon Based Semiconductor Quantum Computing Lab",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5422d1b246d597cc",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/en/index.htm",
+      "title": "中国科学技术大学 Fangming Jing--Home--Home",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa6a8b4f2841f81d5",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999535/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6eb4a3acf0afa306",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999538/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s24e4a128328f29c2",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999536/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se1515bb7ea8cdf4b",
+      "url": "https://icourse.club/search/?q=%E4%BA%95%E6%96%B9%E9%93%AD",
+      "title": "您的搜索「井方铭」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s164aaed8c89871b2",
+      "url": "https://icourse.club/search/?q=%E4%BA%95%E6%96%B9%E9%93%AD&noredirect=True",
+      "title": "您的搜索「井方铭」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9abb6f3ce8a7bee4",
+      "url": "https://icourse.club/search/?q=%E4%BA%95&noredirect=True",
+      "title": "搜索课程「井」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.177Z",
+  "verified_at": "2026-12-30T02:44:32.058Z",
+  "workflow_version": "ai-summary-v1-4814252d4c0426bb",
+  "source_version": "dc05f5b9cde55590abff75f3d0c07486f2b4ff161d7c6dac272e7ebeb07d2739",
+  "audit": "2026-12-30逐一打开任务清单[1][2][3]，并核对主页中英文各栏目、苏州高等研究院教师列表、ORCID、APS/arXiv/Crossref论文记录及课题组主页。教师高级检索第14页（JSON内部pageindex=13）含唯一井方铭条目（a=26310，苏州高等研究院，Fangming Jing，prorank、gtutor、doctorTutor均为空），其URL与中文主页链接及照片一致；中文主页职务Postdoctoral researcher、学位博士，科学研究/教学信息/获奖信息/招生信息均“暂无内容”，英文主页个人信息、教育经历、工作经历、研究方向、研究组均No content。评课社区全名搜索的点评向与课程/教师向均0匹配，无分页、无教师页、无课程页、无2024—2026年可归属学生原帖；单姓“井”仅3门井思聪《量子场论》课程且暂无评价，故正文写未纳入可核实学生评价。研究信息经ORCID（0000-0002-5441-356X；本科2012-08至2016-06，博士2016-09至2024-12；关键词及课题组链接）与PRA 23,044053（共同一作，单位为中科院量子信息重点实验室与苏州高等研究院）、PRL 134,036301（第二作者）、APL 123,184001（第一作者）、arXiv 1905.01581/1912.08365/2204.07401及2024年博士论文引文核对；另查苏州高研院官网师资页无其名，未采信LinkedIn等线索。",
+  "library": [
+    {
+      "id": "s928f424555c9780e",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:34:33.494Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s84ad311bead5ff02",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s59e787a68dd7c2c3",
+      "url": "https://orcid.org/0000-0002-5441-356X",
+      "title": "Fang-ming Jing - ORCID 0000-0002-5441-356X",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s16e6bd7510978224",
+      "url": "https://www.cjos.ac.cn/cn/article/pdf/preview/10.3724/cjos.2025.045.pdf",
+      "title": "电子束曝光技术的应用与展望（参考文献 [99] 收录其2024年博士学位论文）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc4659a82b678d627",
+      "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.23.044053",
+      "title": "Electric-field-independent spin-orbit-coupling gap in h-BN-encapsulated bilayer graphene - Physical Review Applied",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s257e92f9aafefe8a",
+      "url": "https://arxiv.org/abs/2501.07107",
+      "title": "Switching spin filling sequence in a bilayer graphene quantum dot through trigonal warping - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9730691817d2b7e0",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.036301",
+      "title": "Switching Spin Filling Sequence in a Bilayer Graphene Quantum Dot through Trigonal Warping - Physical Review Letters",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s13dff03c6425abe1",
+      "url": "https://arxiv.org/abs/2311.00250",
+      "title": "Tunable p-n junction barriers in few-electron bilayer graphene quantum dots - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s364d46b63f15eea6",
+      "url": "https://api.crossref.org/works/10.1063/5.0165593",
+      "title": "Crossref metadata: Tunable p–n junction barriers in few-electron bilayer graphene quantum dots (10.1063/5.0165593)",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s61afd3c28c8e0eb3",
+      "url": "https://arxiv.org/abs/1905.01581",
+      "title": "Improving mobility of silicon metal-oxide-semiconductor devices for quantum dots by high vacuum activation annealing - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3bccd6db7668c21a",
+      "url": "https://arxiv.org/abs/1912.08365",
+      "title": "Giant anisotropy of spin relaxation and spin-valley mixing in a silicon quantum dot - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3aedb16081cdf3e8",
+      "url": "https://arxiv.org/abs/2204.07401",
+      "title": "Gate-Controlled Quantum Dots Based on Two-Dimensional Materials - arXiv",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5acd762c362bb724",
+      "url": "http://lqcc.ustc.edu.cn/qt/",
+      "title": "Silicon Based Semiconductor Quantum Computing Lab",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd1fd5bbf3bfcbb44",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/en/index.htm",
+      "title": "中国科学技术大学 Fangming Jing--Home--Home",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s23198a50e912b4d2",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999535/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s49d44327a392ee40",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999538/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s641001b7e035256c",
+      "url": "https://faculty.ustc.edu.cn/jingfangming/zh_CN/zdylm/999536/list/index.htm",
+      "title": "中国科学技术大学 井方铭--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T02:44:32.058Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E4%BA%95%E6%96%B9%E9%93%AD",
+      "status": "rejected",
+      "basis": "按姓名“井方铭”检索评课社区：点评搜索无匹配，课程与教师搜索也无匹配；单姓“井”仅返回井思聪讲授的3门《量子场论》旧课（2002秋、2005秋、2008秋，均暂无评价），与本人身份不符。评课社区不存在可归属井方铭的教师页或课程页。"
+    }
+  ],
+  "courses": []
+}
