@@ -34,13 +34,13 @@ test('审核确认的主页进入导航，论文和原帖不作为主页',()=>{
 import {read} from '../scripts/lib/store.mjs';
 
 async function workspace(t){await mkdir('.task-work',{recursive:true});const dir=await mkdtemp('.task-work/ai-test-');t.after(()=>rm(dir,{recursive:true,force:true}));return dir;}
-test('15 shared slots include each lead and its authors, or individual flat roles',async t=>{
+test('17 shared slots include each lead and its authors, or individual flat roles',async t=>{
  const dir=await workspace(t);const items=Array.from({length:12},(_,i)=>({teacher_id:'t'+i,summary_exists:i===11}));
- const nested=await assignments(items,{dir});assert.deepEqual(nested.tasks.map(x=>x.cost),[4,4,4,2]);assert.equal(nested.remaining,1);
- const partial=await assignments(items,{dir,occupied:11,active:['t0']});assert.deepEqual(partial.tasks.map(x=>x.teacher_id),['t1']);
- assert.equal((await assignments(items,{dir,occupied:15})).tasks.length,0);
+ const nested=await assignments(items,{dir});assert.deepEqual(nested.tasks.map(x=>x.cost),[4,4,4,4]);assert.equal(nested.remaining,1);
+ const partial=await assignments(items,{dir,occupied:13,active:['t0']});assert.deepEqual(partial.tasks.map(x=>x.teacher_id),['t1']);
+ assert.equal((await assignments(items,{dir,occupied:17})).tasks.length,0);
  for(const file of ['t11.author-1.md','t0.author-1.md','t0.author-2.md'])await writeFile(join(dir,file),'');
- const flat=await assignments(items,{dir,flat:true});assert.equal(flat.tasks.length,15);assert.equal(flat.tasks[0].teacher_id,'t11');assert.equal(flat.tasks[0].role,'verifier');assert.equal(flat.tasks[1].role,'author-3');
+ const flat=await assignments(items,{dir,flat:true});assert.equal(flat.tasks.length,17);assert.equal(flat.tasks[0].teacher_id,'t11');assert.equal(flat.tasks[0].role,'verifier');assert.equal(flat.tasks[1].role,'author-3');
 });
 test('flat repair resumes only the requested author and reassembles the latest drafts',async t=>{
   const dir=await workspace(t),id='teacher',items=[{teacher_id:id}];

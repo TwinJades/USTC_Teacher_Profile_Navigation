@@ -20,7 +20,7 @@ async function route(file){
 }
 
 export async function assignments(items,{flat=false,limit,occupied=0,active=[],dir='.task-work/direct'}={}){
-  const slots=15;
+  const slots=17;
   const busy=new Set(active);
   const used=Number(occupied),cap=Number(limit??slots);
   if(!Number.isSafeInteger(used)||used<0||!Number.isSafeInteger(cap)||cap<0)throw Error('槽位数须为非负整数');

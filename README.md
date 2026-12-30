@@ -34,7 +34,7 @@ npm run build
 
 使用能联网并显示代理调用的客户端、已登录的 GitHub CLI（`gh auth login`，用于署名）及 [模型配置](config/teacher-models.json) 对应的访问权限。遇到重名，按提示改用教师 ID。命令只准备任务，不会私下启动另一个客户端。
 
-推荐同时运行 15 个 Subagent，审核者和作者合计，主对话不计。支持嵌套时由审核者派作者，否则由主对话直接委派。新稿三人独写、一人终审；更新一人补写、一人审核。所有人亲自打开原链接。学生评价只依据核实过、允许使用的原帖。审核后执行 `npm run summarize -- 教师ID --publish`，再构建网站。
+推荐同时运行 17 个 Subagent，审核者和作者合计，主对话不计。支持嵌套时由审核者派作者，否则由主对话直接委派。新稿三人独写、一人终审；更新一人补写、一人审核。所有人亲自打开原链接。学生评价只依据核实过、允许使用的原帖。审核后执行 `npm run summarize -- 教师ID --publish`，再构建网站。
 
 [通用提示词与分工](scripts/ai/prompts/) · [中文写作规则](skills/humanizer-zh/SKILL.md) · [研究 Skill](skills/teacher-research/SKILL.md) · [审核 Skill](skills/summary-verification/SKILL.md)。仓库每位老师只保存一份当前介绍。更新并提交到 Git 后，页面可以按日期查看历史版本。
 
