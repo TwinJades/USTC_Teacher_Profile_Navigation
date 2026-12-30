@@ -1,0 +1,723 @@
+{
+  "author": "TwinJades",
+  "overview": "吴枫是中国科学技术大学电子工程与信息科学系教授、博士生导师、IEEE Fellow；学校教师名录把他列在“校领导”一栏，个人主页显示的兼任职务是科技成果转化院院长 [1, 2]。信息科学技术学院2025年12月的院士介绍页记载，他于2025年当选中国工程院院士，曾任信息科学技术学院执行院长、校长助理，该页发布时称其为校党委常委、副校长 [3]。他的研究方向包括视频编码与通信、多媒体内容分析、计算机视觉；1999年至2014年初在微软亚洲研究院历任研究员、主任研究员、首席研究员，2014年2月起任中国科大教授、博士生导师 [2]。",
+  "sections": [
+    {
+      "title": "研究与近期工作",
+      "text": "主页简介把他在视频编码标准上的工作放在核心位置：先后有15项技术提案被 MPEG-4、H.264、H.265 等视频编码国际标准采纳；2002—2004年任中国AVS视频编码组组长，完成AVS视频编码标准1.0的技术制定，该标准2006年被批准为中国国家标准；因对国家视频编码标准的技术贡献获2006年国家技术发明二等奖；在视频、图像和数据编码方面获授权美国发明专利77项 [4]。学院院士介绍页还列出他累计获国家技术发明奖二等奖2项、国家自然科学奖二等奖1项，以及何梁何利科学与技术进步奖、IEEE CAS Mac Van Valkenburg奖等 [3]。论文方面，主页简介列出IEEE TCSVT、IEEE TIP等IEEE会刊论文44篇，MOBICOM、CVPR等中国计算机学会认定的A类国际会议论文12篇，以及IEEE TCSVT 2009最佳期刊论文奖、PCM 2008和VCIP 2007国际会议最佳论文奖；他担任IEEE TCSVT、IEEE TMM编委，IEEE MMSP 2011、IEEE VCIP 2010和PCM 2009程序委员会主席，是IEEE Fellow（2013年起）和中国计算机学会理事（2011年起）[4, 5]。获奖信息栏另列2012年安徽省科学技术奖一等奖（自然科学类，“大规模图像数据处理的理论方法”）和2004年北京市科学技术奖一等奖 [6]。\n\n主页“科研项目”栏列了18项，状态都标“进行”，列表页没有给出起止时间 [7, 8]。题目既包括延续视频编码的“移动高清视频编码适配关键技术”“数据、图像和视频高效编码”，也包括“基于机器学习的下一代视频压缩编码技术研究”“深度学习增强混合架构视频压缩编码技术研究”“短视频分析”“多媒体智能计算”“类脑视觉计算理论与方法”“CMOS存算一体神经网络芯片研制及应用”“深海超高清三维/全景视频实时低损压缩存储系统”，以及“共建中国科大-京东AI联合实验室”等 [7, 8]。这些题目显示课题组的工作覆盖视频压缩、内容分析以及类脑和存算硬件，但列表页没有标出起止年份，不能据此判断2026年实际在做的课题或是否缺人。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "USTC评课社区的“吴枫”教师页列出15门课、40个点评，未登录可读的公开原帖为39条（站内点评搜索也显示39条）[9, 10]。按发帖或修改时间算，2024年以来公开可读的学生原帖共20条，其中12条属于2024秋、2025秋、2026秋学期，另有8条挂在2023秋、2023春学期下但也是2024年以后发的；它们集中在两门多人合授的课上，没有一条点名评价吴枫本人。其余有公开点评的课程，最新点评停在2022年1月及以前，另有6门课程页显示“暂无评价”[9]。\n\n**《现代信息技术概览》（EE400201，2学分，信息科学技术学院开课）** 是讲座式导论课。2022秋—2024秋的课程页标15人评价，未登录可读14条（2023秋7条、2024秋7条）；2025秋—2026秋的课程页有4条（2025秋3条、2026秋1条），并提示有2位用户曾删除过点评。这些页面上未展示或已删除的内容不在统计内 [11, 12]。\n\n2023秋和2024秋的点评对课程形式的描述很一致：13次课，每次换一位老师介绍信智学部或信院的一个方向，二等级制；常见过关条件是13次课签到不少于8次，再交一篇1500字以上、查重率低于10%的小论文，不过也有学生说没听到“查重率10%”的要求，不清楚老师是否真查 [13, 14, 15, 16]。签到多在课前、课间或课后线上扫码；2023秋、2024秋的多条点评说可以代签、签完就走，有人甚至写“签到个一两次也差不多了” [14, 16, 17]。\n\n对收获和课程作用的评价分成几类。一类看重它介绍专业方向的作用：有2023秋学生认为这门课最重要的功能是让信院大一学生看清不同专业方向，方便以后选专业 [18]；2024秋也有学生说认真听能了解一些专业知识，把它当水课也可以在课上写别的作业，自由度很高 [15]。另一类把它当作轻松的学分课：2024秋一条称它为“神课”，说学生甚至可以“一次不去获得学分” [19]，另一条说“只需要课前签到+期末论文，就能爽拿2个学分” [20]，还有人直说“水课，建议想水学分的来” [16]。抱怨集中在课件旧和内容重复：有人说课件就在群里，形容是“100年都没变过的清朝老ppt” [17]；2023秋一条说不同老师讲的内容会重复 [13]；也有人直言“老东西一般没什么收获”，理由是内容偏科普 [14]。另有一条挂在2024秋下的点评却在2026年2月追问“25年下半年的课，为啥还没出分”，学期标签与正文对不上，只能说明个别学生对出分进度有疑问，样本仅1条 [21]。\n\n**2025秋**有3条点评，都发表于2026年2月。一位学生写，通过要求是13次课签到8次，扫码填问卷并有定位要求，一般在第二、三节课课间，另选一个课上主题写1000字以上论文；他把课程概括为“请信智部的各个老师过来做讲座，每节课一个人，主题几乎覆盖所有电子信息主流专业”，收获填“很多”[22]。另一位说，少院科工导改为五分制后，这门课成了“当前版本下唯一一个二分制导论课”，自己“对于计算机基本一窍不通……完全没太听懂老师在讲什么”，主要在课上看电影，但认真听“主要靠老师的良心和你自己的水平”，最后到课次数加小论文即可及格 [23]。第三条只有一句“神课无需多言”[24]。\n\n**2026秋**目前只有1条（2026年11月17日，学期尚未结束）：课前签到要拍照加定位，课后签退也要拍照加定位并答题，发帖人形容“机制卡得特别死”，还说每周二下午要去本部坐3小时；给分填“一般”，收获填“没有”[25]。这和2023秋、2024秋多条点评描述的“扫码签到、可代签、签完就走”差别明显，但只有一位学生，不能当成普遍情况。\n\n这些评价都针对十几位老师合授的整门课，没有一条点名吴枫；可以确认他列在任课教师名单里，但无法从点评判断他讲哪一讲、讲课如何 [11, 12]。\n\n**《信号建模与算法实践》（00620501，3.5学分，电子工程与信息科学系开课，专业核心，理论实验课）** 的评课页列陈雪锦、杜俊、吴枫三位教师，列出2020秋至2024秋六个学期，共5条点评 [26]。2024年以来公开可读的只有2条：2024秋1条（2025年1月9日发布）和2023春1条（2024年1月发帖，只写“有没有一起选这么课的，人少优秀率不限呀”，后有同学回复“大家都选了就限了”）[27, 28]。\n\n2024秋那位学生本来冲着不用考试选课，结果发现“任务量巨多，几乎每周都要做实验，写实验报告”，上课还有几次小测，多在早八；选课时显示第13周结课，后来改到第17周，大作业答辩排得很晚，大四所有考试结束后还要答辩。他发帖时还没出总评，结论是不推荐想轻松拿学分的大四同学选 [27]。2021秋的3条点评发在2022年，不在近三年范围内，可以说明这门课早先的样子：有学生写六次实验加一次大实验答辩、实验报告要查重、答辩被追问创新点 [29]；另一位写做完这些超出能力的实验后，对深度学习相关的知识“眼熟了”，对算法使用方式有了初步了解，最后得86分 [30]；讲课程分工的那条说杜老师讲语音传统算法（GMM、EM、k-means），陈老师讲图像处理和CNN等基本概念，没有提到吴枫负责哪一部分 [31]。2025秋的《信号建模与算法实践》另有一个课程页，教师只列陈雪锦、杜俊，没有吴枫，也没有点评 [32]。"
+    },
+    {
+      "title": "直接点名与早年课程",
+      "text": "在全部公开点评里，正文直接写到“吴枫老师”的只有一条：2020春《技术，财富与文明变迁》（HS152501，2学分，核心通识，信息科学技术学院开课）的教师名单为陈雪锦、吴枫、查正军、张天柱，一名学生写上网课期间“吴枫老师没上过，其余三个老师都上课的”，并说几位老师进度没统一、内容有时重复；这门课期末交2000字以上论文，他写了6000多字，得4.3 [33, 34]。这是2020年的情况，不能推断2024—2026年他是否实际授课，也不能据此评价他的个人教学。\n\n更早的2018秋《现代信息技术概览》（21007101，2学分，信息科学技术学院开课）教师名单只列吴枫一人，4条点评均发布于2019年2月，是他单独署名课程中唯一有公开点评的一门 [35]。主要意见是占课表：每周一、周五下午的八、九节全占，公选课很难选；实验是拼积木和画流程图，理论课由各系老师讲各自方向。有学生觉得听各系方向介绍对以后选方向有帮助，也有学生认为内容“很水”、收获小 [36, 37]。时隔八年，只能作为背景，不能代表现在。"
+    },
+    {
+      "title": "关于招生与联系",
+      "text": "个人主页的招生信息、学生信息和授课信息栏都显示“共0条”[38, 39, 40]。主页只确认他是教授、博士生导师，没有公布是否招生、名额多少、在读学生或近期开课；想报考或进组的学生，需要直接联系院系或课题组确认 [2, 38, 39]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s406ba589a7bb6fbf",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "content_hash": "434a611ab141f891b8db5e728bba634c08aa56eab2db54fd2f3325a5021785f3",
+      "coverage": "structured",
+      "evidence_hash": "0d3ce831aa9614f8cacbd3e655412e5aa33c2d44b2dc5191c84c9a3f6ff923d4"
+    },
+    {
+      "source_id": "sd1d778f621ec0acc",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:38:54.731Z",
+      "content_hash": "a0de201d09dff3b8b6b92b042bdb62cba664188701de73bd89c90c9e973a8277",
+      "coverage": "full",
+      "evidence_hash": "b8bce7da596dec9495af470bfdaf89e0d2c08c8d1bb75b42041c599b83e11651"
+    },
+    {
+      "source_id": "saf52fe6e903ab839",
+      "url": "https://sist.ustc.edu.cn/2025/1203/c5139a714624/page.htm",
+      "title": "吴枫 - 信息科学技术学院院士介绍",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sda91e47db30f3c37",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/more/124137/jsjjgd/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--个人简介",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b7ce705b7d1bdb9",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/more/124137/shjzgd/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--社会兼职",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1f730badd965a0b4",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/hjxx/124148/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s54f4d142b14f41c1",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/kyxm/124143/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--科研项目（第1页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5ec09c794adc3c38",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/kyxm/124143/list/2.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--科研项目（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s71bf2ff2e4def4b3",
+      "url": "https://icourse.club/teacher/15218/",
+      "title": "吴枫 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11262a124b8bc33d",
+      "url": "https://icourse.club/search-reviews/?q=%E5%90%B4%E6%9E%AB",
+      "title": "搜索点评「吴枫」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s600f23ab367609c3",
+      "url": "https://icourse.club/course/21844/",
+      "title": "现代信息技术概览（康宇, 李骜, 朱旗...）2022秋—2024秋 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb269c4881dc56c1b",
+      "url": "https://icourse.club/course/25744/",
+      "title": "现代信息技术概览（康宇, 陈金雯, 李骜...）2025秋—2026秋 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9172ad898ce57c4c",
+      "url": "https://icourse.club/course/21844/#review-80559",
+      "title": "现代信息技术概览 2023秋学生点评（#review-80559） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a47b04edfb7e97a",
+      "url": "https://icourse.club/course/21844/#review-79786",
+      "title": "现代信息技术概览 2023秋学生点评（#review-79786） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0258f896222eaec7",
+      "url": "https://icourse.club/course/21844/#review-88808",
+      "title": "现代信息技术概览 2024秋学生点评（#review-88808） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e2a5f2bf3853c42",
+      "url": "https://icourse.club/course/21844/#review-90944",
+      "title": "现代信息技术概览 2024秋学生点评（#review-90944） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb72329ee7015643e",
+      "url": "https://icourse.club/course/21844/#review-95781",
+      "title": "现代信息技术概览 2024秋学生点评（#review-95781） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf50f96581b011454",
+      "url": "https://icourse.club/course/21844/#review-86241",
+      "title": "现代信息技术概览 2023秋学生点评（#review-86241） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2d93283853014cd",
+      "url": "https://icourse.club/course/21844/#review-91161",
+      "title": "现代信息技术概览 2024秋学生点评（#review-91161） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2a78c9bda0eb66ad",
+      "url": "https://icourse.club/course/21844/#review-94706",
+      "title": "现代信息技术概览 2024秋学生点评（#review-94706） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7ef2b08252e07318",
+      "url": "https://icourse.club/course/21844/#review-101377",
+      "title": "现代信息技术概览 2024秋学生点评（#review-101377） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a2521a813fb4376",
+      "url": "https://icourse.club/course/25744/#review-101527",
+      "title": "现代信息技术概览 2025秋学生点评（#review-101527） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sba1d4cad319e77d5",
+      "url": "https://icourse.club/course/25744/#review-101298",
+      "title": "现代信息技术概览 2025秋学生点评（#review-101298） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf0708271fd559098",
+      "url": "https://icourse.club/course/25744/#review-101505",
+      "title": "现代信息技术概览 2025秋学生点评（#review-101505） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa429e68a7d3bfeb0",
+      "url": "https://icourse.club/course/25744/#review-106850",
+      "title": "现代信息技术概览 2026秋学生点评（#review-106850） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7af45bed309a77ea",
+      "url": "https://icourse.club/course/18966/",
+      "title": "信号建模与算法实践（陈雪锦, 杜俊, 吴枫） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3d05e513633c0aad",
+      "url": "https://icourse.club/course/18966/#review-89163",
+      "title": "信号建模与算法实践 2024秋学生点评（#review-89163） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ad45793fdffff76",
+      "url": "https://icourse.club/course/18966/#review-75089",
+      "title": "信号建模与算法实践 2023春学生点评（#review-75089） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s03e9667ca679170c",
+      "url": "https://icourse.club/course/18966/#review-43421",
+      "title": "信号建模与算法实践 2021秋学生点评（#review-43421） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbadd3b25a5dfd1c6",
+      "url": "https://icourse.club/course/18966/#review-43428",
+      "title": "信号建模与算法实践 2021秋学生点评（#review-43428） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc7994eb4cdb702f1",
+      "url": "https://icourse.club/course/18966/#review-43602",
+      "title": "信号建模与算法实践 2021秋学生点评（#review-43602） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0f75860619fc4b69",
+      "url": "https://icourse.club/course/21841/",
+      "title": "信号建模与算法实践（陈雪锦, 杜俊）2025秋 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0cfe5740acc678a1",
+      "url": "https://icourse.club/course/14469/",
+      "title": "技术，财富与文明变迁（陈雪锦, 吴枫, 查正军...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d315835ca3c0879",
+      "url": "https://icourse.club/course/14469/#review-21593",
+      "title": "技术，财富与文明变迁 2020春学生点评（#review-21593） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sccbf0e0571e80263",
+      "url": "https://icourse.club/course/14069/",
+      "title": "现代信息技术概览（吴枫）2018秋 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s548efc945cf761fe",
+      "url": "https://icourse.club/course/14069/#review-11508",
+      "title": "现代信息技术概览 2018秋学生点评（#review-11508） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7f944e6a80072ec",
+      "url": "https://icourse.club/course/14069/#review-11723",
+      "title": "现代信息技术概览 2018秋学生点评（#review-11723） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa409bce642fe3ddc",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/zsxx/124149/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa11e2ac5f3c48a8a",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/xsxx/124150/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s61e3e5da9254f802",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/skxx/124146/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T00:12:01.481Z",
+  "verified_at": "2026-12-30T05:05:38.162Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "e467de0feceac80adaf0cba0d5fc82e1c5ee201da21dfe0249865561d6b0d33b",
+  "audit": "2026-12-30以read逐条打开任务[1]—[3]及派生页：[1]教师名录JSON共2510条（返回pageindex=19），仅一条吴枫（a=4849，校领导、教授，主页指向wufeng1）；[2]个人主页及简介、社会兼职、获奖、科研项目两页、招生/学生/授课等子页均已读；[3]评课搜索2页共15门课。院系身份证据另读信院2025-12-03院士介绍页（2025年当选中国工程院院士，发布时称校党委常委、副校长）；2026-01新闻仍称副校长，但当前学校“现任领导”页未列其名，故正文只按院系页面写“该页发布时”的职务。评课教师页teacher/15218标15门课、40个点评；点评搜索39条；逐页读完15门课程页、点评搜索4页：21844页面标15人评价、公开可读14条（2023秋7、2024秋7），25744四条（2025秋3、2026秋1，页面提示2位用户删除过点评），18966五条（2021秋3、2023春1、2024秋1），14469三条（仅2020春#review-21593正文提到“吴枫老师没上过”），14069四条（2018秋，单独署名课程），其余6门课暂无评价；2025秋信号建模另页21841只列陈雪锦、杜俊且无点评。按发帖/修改时间统计2024-01至2026-11公开可读20条（2024秋7、2025秋3、2026秋1、2023秋7、2023春1），无一条点名吴枫；21844标注2024秋的#review-101377正文却问“25年下半年”出分，已在正文注明；2026秋考勤严格化仅1条样本，与2024/2025秋可代签/扫码定位体验并列。未采用平台AI总结、评分推测、受限或删除内容。三条指定链接均用read打开；三位作者页签回执均为未开页，审核者全程只用read、未开浏览器页签，无残留ID。",
+  "library": [
+    {
+      "id": "s3c1637bb02f4a7c4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.888Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s44bfb359da203466",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:38:54.731Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9048c1f85c7c1a54",
+      "url": "https://sist.ustc.edu.cn/2025/1203/c5139a714624/page.htm",
+      "title": "吴枫 - 信息科学技术学院院士介绍",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se08e72f0367cbe2d",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/more/124137/jsjjgd/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--个人简介",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2cd1526d278e0b19",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/more/124137/shjzgd/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--社会兼职",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8c831bf34322f1cf",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/hjxx/124148/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s46133842c8401792",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/kyxm/124143/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--科研项目（第1页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se209e52a26ccd435",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/kyxm/124143/list/2.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--科研项目（第2页）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s328812917360de94",
+      "url": "https://icourse.club/teacher/15218/",
+      "title": "吴枫 - USTC评课社区（教师页）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb8076e116b4e412",
+      "url": "https://icourse.club/course/21844/",
+      "title": "现代信息技术概览 2024秋学生点评（#review-101377） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s00b3864687ca7137",
+      "url": "https://icourse.club/course/25744/",
+      "title": "现代信息技术概览 2026秋学生点评（#review-106850） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s68e0a9fc1de3e5bc",
+      "url": "https://icourse.club/course/18966/",
+      "title": "信号建模与算法实践 2021秋学生点评（#review-43602） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se5d6ad2b015c013e",
+      "url": "https://icourse.club/course/21841/",
+      "title": "信号建模与算法实践（陈雪锦, 杜俊）2025秋 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9c56e414c684a49e",
+      "url": "https://icourse.club/course/14469/",
+      "title": "技术，财富与文明变迁 2020春学生点评（#review-21593） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5c2255cfcf387601",
+      "url": "https://icourse.club/course/14069/",
+      "title": "现代信息技术概览 2018秋学生点评（#review-11723） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se24f4f3b297fe055",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/zsxx/124149/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd40cd4ca20dc4b0c",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/xsxx/124150/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd073216aa551ea28",
+      "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/skxx/124146/list/index.htm",
+      "title": "中国科学技术大学 吴枫--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T05:05:38.162Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/15218/",
+      "status": "confirmed",
+      "basis": "评课社区教师页未挂个人主页链接，但名下15门课均能与学校主页吴枫对应：《信号建模与算法实践》（00620501）开课单位为电子工程与信息科学系、合授陈雪锦和杜俊；《现代信息技术概览》（EE400201等）与《技术，财富与文明变迁》（HS152501）均为信息科学技术学院课程；2018秋《现代信息技术概览》（21007101）教师名单仅列吴枫；教师名录[1]同页只有一名吴枫（校领导、教授，主页指向wufeng1）；未发现同名教师混入或其他课程归属。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "现代信息技术概览",
+      "code": "EE400201",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/21844/"
+    },
+    {
+      "name": "技术，财富与文明变迁",
+      "code": "HS152501",
+      "terms": [
+        "2020春",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/14469/"
+    },
+    {
+      "name": "技术，财富与文明变迁",
+      "code": "HS152503",
+      "terms": [
+        "2017秋",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12909/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "EE400201",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25744/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007102",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/14419/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "EE151101",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/20784/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007101",
+      "terms": [
+        "2018秋"
+      ],
+      "url": "https://icourse.club/course/14069/"
+    },
+    {
+      "name": "信号建模与算法实践",
+      "code": "00620501",
+      "terms": [
+        "2024秋",
+        "2024春",
+        "2023春",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/18966/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007103",
+      "terms": [
+        "2020春"
+      ],
+      "url": "https://icourse.club/course/18087/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007102",
+      "terms": [
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/18694/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "21007107",
+      "terms": [
+        "2021春",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19829/"
+    },
+    {
+      "name": "现代信息技术概览",
+      "code": "EE400201",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21123/"
+    },
+    {
+      "name": "技术，财富与文明变迁",
+      "code": "210X0201",
+      "terms": [
+        "2019春",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12841/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "6010110L",
+      "terms": [
+        "2019春",
+        "2018秋",
+        "2018春",
+        "2017秋",
+        "2017春",
+        "2016秋",
+        "2016春",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/12457/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS100129",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19304/"
+    }
+  ]
+}
