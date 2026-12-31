@@ -17,6 +17,10 @@ export function ageGroup(year, now=new Date().getUTCFullYear()) {
 export function check(t) {
   const fail=why=>{throw Error(`${t.id} ${t.name}: ${why}`);};
   if(!/^t[a-f0-9]{16}$/.test(t.id)||!t.name?.trim()||!t.sources?.length)fail('无有效身份或来源');
+  for(const item of t.evidence??[]){
+    if(!item.type||!item.text?.trim()||!item.sources?.length)fail('事实缺少内容或来源');
+    for(const s of item.sources)if(!absolute(s.url)||!s.title||!Number.isFinite(Date.parse(s.fetched_at)))fail('事实来源无效');
+  }
   const seen=new Set();
   for(const s of t.sources){
     if(seen.has(s.id)||!/^s[a-f0-9]{16}$/.test(s.id)||!s.title||!s.kind||!Number.isFinite(Date.parse(s.fetched_at))||!/^[a-f0-9]{64}$/.test(s.content_hash))fail(`来源格式错误 ${s.id}`);
@@ -31,10 +35,14 @@ export function check(t) {
 export function project(t) {
   check(t);
   const result={id:t.id,name:t.name,sources:t.sources};
+  if(t.evidence?.length)result.evidence=t.evidence;
   const sorted=t.sources.toSorted((a,b)=>Number(a.kind==='admissions')-Number(b.kind==='admissions'));
   for(const k of arrays)result[k]=[...new Set(sorted.flatMap(s=>s.facts?.[k]??[]).filter(Boolean))];
   result.units=[...new Set(result.units.map(u=>aliases.get(u)??u).filter(u=>!/[（(][^）)]*$/.test(u)&&!(u.length===10&&!/(系|院|所|室|中心|处|校|部|站|局|台|馆|公司|）)$/.test(u))))];
   result.disciplines=result.disciplines.filter(d=>!/^\d{6}\s/.test(d));
+  for(const e of t.evidence??[]){
+    if(e.text.startsWith('职称：')&&!result.titles.length)result.titles.push(e.text.slice(3));
+  }
   const years=new Set(sorted.map(s=>s.facts?.birth_year).filter(Boolean));
   if(years.size===1)result.birth_year=[...years][0];
   result.age_group=ageGroup(result.birth_year);

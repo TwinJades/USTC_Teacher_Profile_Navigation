@@ -88,7 +88,8 @@ export function teacherFingerprint(teacher) {
       }))
     : [];
   const candidates=teacher?.icourse_candidates?.length ? teacher.icourse_candidates.toSorted() : undefined;
-  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources, candidates }));
+  const evidence=teacher?.evidence?.length?teacher.evidence.map(e=>[e.type,e.text,e.sources.map(s=>s.url)]):undefined;
+  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources, candidates, evidence }));
 }
 
 // Human/model-readable explanation of why a summary is stale. Empty array

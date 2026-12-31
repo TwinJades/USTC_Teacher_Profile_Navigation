@@ -8,6 +8,8 @@
   "scripts": {
     "scheduler": "node scripts/scheduler/cli.mjs",
     "build": "node scripts/build.mjs",
+    "evidence": "node scripts/evidence.mjs",
+    "score": "node scripts/score.mjs",
     "test": "node --test tests/*.test.mjs",
     "update": "node scripts/update.mjs",
     "ai": "node scripts/ai/cli.mjs",

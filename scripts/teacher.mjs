@@ -6,6 +6,7 @@ import {enrich} from './collectors/profile.mjs';
 import {teachingPages} from './collectors/teaching.mjs';
 import {collect} from './collectors/icourse.mjs';
 import {spawnSync} from 'node:child_process';
+import {collectEvidence} from './collectors/evidence.mjs';
 
 const args=process.argv.slice(2);
 const [query]=args;
@@ -43,6 +44,8 @@ if(matches.length>1){
   for(const s of await teachingPages(t))sources.set(s.id,s);
   for(const row of await collect([t],{onDiscovery(teacher,urls){teacher.icourse_candidates=urls;}}))sources.set(row.source.id,{...row.source,collector:'icourse',anchors:row.anchors});
   t.sources=[...sources.values()];
+  const result=await collectEvidence(t);
+  if(result.evidence.length||t.evidence)t.evidence=result.evidence;
   project(t);
   await save(`data/teachers/${t.id}.json`,t);
   console.log(t.name,t.id,'来源数',t.sources.length);

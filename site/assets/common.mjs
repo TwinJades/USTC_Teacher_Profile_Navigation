@@ -240,9 +240,31 @@ export function initTheme() {
   }
 }
 
+function showUsageNotice() {
+  const key = 'ustc-teacher-nav.notice.v1';
+  try { if (sessionStorage.getItem(key)) return; } catch { /* Storage is optional. */ }
+  const notice = h('dialog', {
+    class: 'usage-notice', 'aria-labelledby': 'notice-title', 'aria-describedby': 'notice-copy',
+  },
+    h('h2', {id:'notice-title'}, '关于本站信息与 AI 测评'),
+    h('div', {id:'notice-copy'},
+      h('p', null, '本站仅从公开网络收集信息。'),
+      h('p', null, h('strong', null, '所有 AI 测评、分数和卡片稀有度均纯属娱乐，'),
+        '不具备任何实际参考意义，不构成对教师的价值评判，也不代表学校立场。')),
+    h('form', {method:'dialog'}, h('button', {type:'submit', autofocus:true}, '我知道了')),
+  );
+  notice.addEventListener('close', () => {
+    try { sessionStorage.setItem(key, '1'); } catch { /* Show again on the next page. */ }
+    notice.remove();
+  }, {once:true});
+  document.body.append(notice);
+  notice.showModal();
+}
+
 export function initChrome() {
   initTheme();
   initRepoLinks();
+  showUsageNotice();
   const back=document.querySelector('.back-link');
   if(back){
     try{

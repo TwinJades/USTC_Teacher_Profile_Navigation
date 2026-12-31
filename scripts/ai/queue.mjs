@@ -51,7 +51,7 @@ export function usableSources(teacher) {
 }
 
 export function hasEnoughMaterials(teacher) {
-  return usableSources(teacher).length > 0;
+  return !!teacher?.evidence?.length || usableSources(teacher).length > 0;
 }
 
 export function buildQueue(root, options = {}) {

@@ -10,6 +10,7 @@ import {revisions,exportHistory,withdrawnReview} from './lib/history.mjs';
 import {integrate} from './lib/library.mjs';
 import {pageKey} from '../site/assets/catalog.mjs';
 import {searchUrl} from './collectors/icourse.mjs';
+import {prepareCard,evaluateCard,cardRarity,reviewPlan,rarityVersion} from './lib/card.mjs';
 
 const teachers=await records();
 const history=revisions();
@@ -37,6 +38,16 @@ const rows=await pool(teachers,20,async t=>{
   const withdrawn=summary&&withdrawnReview(t,summary);
   if(summary&&!withdrawn){validateSummary(summary);v.summary={...summary,stale:stale(t,summary)};}
   if(v.summary)v.editions=await exportHistory(dir,t,v.summary,history.get(id));
+  const receipt=await read(`data/card-scores/${id}.json`);
+  if(receipt?.id===id){
+    const input=prepareCard(t,v.summary,new Date().getUTCFullYear());
+    if(input.version===receipt.version){
+      const rarity=receipt.rarity?.version===rarityVersion(input)?receipt.rarity:null;
+      const pending=reviewPlan(input,receipt.runs,rarity?.runs??[]);
+      const {grade}=cardRarity(id,input,rarity);
+      if(!pending.axes.length&&!pending.rarity)v.cardScore={...evaluateCard(input,receipt.runs),grade};
+    }
+  }
   v.linkChecks=t.linkChecks;
   integrate(v);
   delete v.linkChecks;
@@ -54,7 +65,8 @@ const rows=await pool(teachers,20,async t=>{
   }
   await mkdir(`${dir}/teacher/${id}`);
   const agentLinks=new Map();
-  for(const l of [...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url})),...v.library??[]]){
+  const evidenceLinks=v.evidence?.flatMap(e=>e.sources.map(s=>({...s,kind:'other'})))??[];
+  for(const l of [...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url})),...v.library??[],...evidenceLinks]){
     const key=pageKey(l.url);
     if(!agentLinks.has(key)&&l.status!=='error')agentLinks.set(key,{kind:l.kind,title:l.title,url:l.url});
   }

@@ -10,6 +10,7 @@ import {mentors} from './collectors/mentors.mjs';
 import {enrich,discover} from './collectors/profile.mjs';
 import {collectReviews} from './collectors/reviews.mjs';
 import {teachingPages} from './collectors/teaching.mjs';
+import {collectEvidence} from './collectors/evidence.mjs';
 
 const staged=process.argv.includes('--staged');
 const prev=await read('data/maintenance.json',{issues:[],sizes:{}});
@@ -121,6 +122,13 @@ for(const t of people){
     if(removed.length)t.withdrawnReviews=[...new Set([...t.withdrawnReviews??[],...removed.map(r=>r.url)])];
     t.sources=t.sources.filter(s=>!s.authorization_parent).concat(reviews);
   }catch(e){report('icourse','reviews',`${t.id} ${e.message}`);}
+}
+if(!staged){
+  const profiles=people.filter(t=>t.sources.some(s=>['college','faculty'].includes(s.kind))).sort((a,b)=>a.id.localeCompare(b.id));
+  await pool(rotate(profiles,40,generation),3,async t=>{
+    const result=await collectEvidence(t,{report:message=>report('evidence','fetch',message)});
+    if(result.evidence.length||t.evidence)t.evidence=result.evidence;
+  });
 }
 const urls=new Map();
 for(const t of people)for(const s of t.sources){

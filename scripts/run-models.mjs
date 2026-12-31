@@ -35,7 +35,8 @@ export async function prepare(t,old,force=false){
   const prefix=`${base}/${id}`;
   await mkdir(base,{recursive:true});
   const candidates=await read('.task-work/icourse/candidates.json',{candidates:[]});
-  const urls=[...new Set([...t.sources.flatMap(s=>[s.url,...[...s.links??[],...s.courses??[]].map(l=>l.url)]),...old?.library?.map(s=>s.url)??[]].filter(u=>absolute(u)))];
+  const evidenceUrls=t.evidence?.flatMap(e=>e.sources.map(s=>s.url))??[];
+  const urls=[...new Set([...t.sources.flatMap(s=>[s.url,...[...s.links??[],...s.courses??[]].map(l=>l.url)]),...evidenceUrls,...old?.library?.map(s=>s.url)??[]].filter(u=>absolute(u)))];
   const issued=await read(`${prefix}.job.json`);
   if(issued?.fingerprint===teacherFingerprint(t)&&issued.version===workflowVersion()&&issued.previous===old?.verified_at&&issued.update===update)return {teacher:id,agent:'teacher-lead',mode:issued.mode,task:`${prefix}.md`};
   if(issued){

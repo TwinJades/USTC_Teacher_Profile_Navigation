@@ -1,14 +1,114 @@
 import {h,externalLink,timeNode,hostOf,statusLabel} from './common.mjs';
-import {catalog,pageKey} from './catalog.mjs';
+import {pageKey,httpUrl,isSearchEntry,profileCatalog} from './catalog.mjs';
+
+export function evidenceList(teacher,allowedKeys=null){
+  const out=[];
+  for(const item of Array.isArray(teacher?.evidence)?teacher.evidence:[]){
+    if(!item||typeof item!=='object')continue;
+    const text=typeof item.text==='string'?item.text.trim():'';
+    if(!text)continue;
+    const type=typeof item.type==='string'&&item.type.trim()?item.type.trim():'事实';
+    const sources=[];
+    const seen=new Set();
+    for(const source of Array.isArray(item.sources)?item.sources:[]){
+      if(!source||typeof source!=='object')continue;
+      const url=httpUrl(source.url);
+      if(!url||isSearchEntry(url))continue;
+      let key;
+      try{key=pageKey(url);}catch{continue;}
+      if(allowedKeys&&!allowedKeys.has(key))continue;
+      if(seen.has(key))continue;
+      seen.add(key);
+      sources.push({
+        url,
+        title:typeof source.title==='string'&&source.title.trim()?source.title.trim():(hostOf(url)||url),
+        fetched_at:typeof source.fetched_at==='string'?source.fetched_at.trim():'',
+      });
+    }
+    out.push({type,text,sources});
+  }
+  return out;
+}
+
+export function scoreBasisList(score){
+  const out=[];
+  for(const axis of Array.isArray(score?.axes)?score.axes:[]){
+    if(!axis||typeof axis!=='object'||axis.unstable===true)continue;
+    if(typeof axis.value!=='number'||!Number.isFinite(axis.value))continue;
+    const basis=axis.basis&&typeof axis.basis==='object'?axis.basis:null;
+    const text=basis&&typeof basis.text==='string'?basis.text.trim():'';
+    const url=basis?httpUrl(basis.url):'';
+    if(!text&&!url)continue;
+    out.push({
+      label:typeof axis.label==='string'&&axis.label.trim()?axis.label.trim():'维度',
+      value:axis.value,
+      level:typeof axis.level==='string'?axis.level.trim():'',
+      text,
+      url,
+    });
+  }
+  return out;
+}
+
+function renderEvidence(teacher,allowedKeys){
+  const items=evidenceList(teacher,allowedKeys);
+  if(!items.length)return null;
+  const rows=items.map((item,index)=>{
+    const sources=item.sources.length
+      ? h('ul',{class:'evidence-sources'},item.sources.map(source=>{
+          const meta=source.fetched_at?timeNode(source.fetched_at,{dateOnly:true}):null;
+          return h('li',{class:'evidence-source'},
+            externalLink(source.url,source.title,{title:source.url}),
+            meta?h('span',{class:'evidence-source-meta'},' · ',meta):null);
+        }))
+      : null;
+    return h('details',{class:'evidence-item',open:index===0},
+      h('summary',{class:'evidence-summary'},
+        h('span',{class:'evidence-type'},item.type),
+        h('span',{class:'evidence-preview'},item.text),
+        h('span',{class:'evidence-chevron','aria-hidden':'true'},'▾')),
+      h('div',{class:'evidence-body'},
+        h('p',{class:'evidence-text'},item.text),
+        sources));
+  });
+  return h('div',{class:'evidence-block'},
+    h('div',{class:'evidence-head'},
+      h('h3',{class:'fact-label'},'事实与出处'),
+      h('span',{class:'evidence-count'},`${items.length} 条`)),
+    h('div',{class:'evidence-list'},rows));
+}
+
+function renderScoreBasis(teacher){
+  const axes=scoreBasisList(teacher.cardScore);
+  if(!axes.length)return null;
+  const rows=axes.map(axis=>h('div',{class:'score-basis-item'},
+    h('div',{class:'score-basis-head'},
+      h('span',{class:'score-basis-label'},axis.label),
+      h('span',{class:'score-basis-value'},`${axis.value} 分`),
+      axis.level?h('span',{class:'score-basis-level'},axis.level):null),
+    axis.text?h('p',{class:'score-basis-text'},axis.text):null,
+    axis.url?h('p',{class:'score-basis-source'},'出处 ',externalLink(axis.url,hostOf(axis.url)||axis.url,{className:'score-basis-link',title:axis.url})):null));
+  return h('details',{class:'score-basis',open:true},
+    h('summary',{class:'score-basis-summary'},
+      h('span',{class:'score-basis-title'},'AI 试评依据'),
+      h('span',{class:'score-basis-count'},`${axes.length} 个维度`),
+      h('span',{class:'fold-chevron','aria-hidden':'true'},'▾')),
+    h('p',{class:'field-note'},'试评仅依据有记录的证据，不代表学校评价。'),
+    h('div',{class:'score-basis-list'},rows));
+}
 
 export function sourceExplorer(teacher){
   const body=h('div',{class:'fold-body'});
   const count=h('span',{class:'badge badge-soft'});
-  const fold=h('details',{class:'fold',open:true},h('summary',{class:'fold-summary'},h('span',{class:'section-title'},'来源与核验'),count,h('span',{class:'fold-chevron','aria-hidden':true},'▾')),body);
+  const fold=h('details',{class:'fold',open:true},h('summary',{class:'fold-summary'},h('span',{class:'section-title'},'来源与核验'),count,h('span',{class:'fold-chevron','aria-hidden':'true'},'▾')),body);
   const node=h('section',{class:'card',id:'sources'},fold);
+  const currentPages=profileCatalog(teacher);
+  const allowedKeys=new Set(currentPages.map(page=>page.key));
+  const extraParts=[renderEvidence(teacher,allowedKeys),renderScoreBasis(teacher)].filter(Boolean);
+  const extra=extraParts.length?h('div',{class:'source-extra'},extraParts):null;
   function edition(summary,history=false){
-    const refs=summary?.sources??[];
-    const pages=catalog(history?[]:[...teacher.sources,...teacher.library??[]],refs);
+    const refs=Array.isArray(summary?.sources)?summary.sources:[];
+    const pages=history?profileCatalog(teacher,{summary,historical:true}):currentPages;
     const cited=pages.filter(p=>p.refs.length);
     count.textContent=`${pages.length} 页`;
     const tabs=h('div',{class:'source-tabs'});
@@ -19,6 +119,7 @@ export function sourceExplorer(teacher){
     if(history)tabs.append('历史版引用 · 仅显示当时的来源');
     else if(refs.length)tabs.append(all,used);
     function display(only){
+      if(extra)extra.hidden=history||only;
       all.setAttribute('aria-pressed',String(!only));used.setAttribute('aria-pressed',String(only));
       targets.clear();groups.replaceChildren();
       const subset=only?cited:pages;
@@ -45,12 +146,16 @@ export function sourceExplorer(teacher){
       }
     }
     all.onclick=()=>display(false);used.onclick=()=>display(true);
-    body.replaceChildren(tabs,groups);display(history);
+    body.replaceChildren(...(extra?[extra]:[]),tabs,groups);display(history);
     const show=h('button',{type:'button',class:'show-references'},`查看本篇引用的 ${cited.length} 个来源`);
     show.onclick=()=>{fold.open=true;display(true);(history?fold.firstElementChild:used).focus();node.scrollIntoView({block:'start'});};
     function locate(ref){
-      const {group,item}=targets.get(pageKey(ref.url));
-      fold.open=true;group.open=true;item.focus({preventScroll:true});item.scrollIntoView({block:'center'});
+      let key='';
+      try{key=pageKey(ref?.url);}catch{return false;}
+      const target=targets.get(key);
+      if(!target)return false;
+      fold.open=true;target.group.open=true;target.item.focus({preventScroll:true});target.item.scrollIntoView({block:'center'});
+      return true;
     }
     return {show,locate};
   }

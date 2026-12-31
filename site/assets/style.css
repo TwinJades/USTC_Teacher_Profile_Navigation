@@ -1,5 +1,24 @@
 /* 中科大教师导航 · 界面样式（紧凑精致、无照片、明暗双主题） */
 
+.usage-notice {
+  margin: auto;
+  width: min(430px, calc(100vw - 36px));
+  max-height: 90dvh;
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  padding: clamp(20px, 5vw, 30px);
+  box-shadow: 0 18px 70px #08192c33;
+}
+.usage-notice::backdrop { background: rgb(9 25 34 / 55%); }
+.usage-notice h2 { font-size: 20px; line-height: 1.45; margin: 0 0 16px; }
+.usage-notice p { margin: 8px 0; font-size: 16px; line-height: 1.75; color: var(--text-secondary); }
+.usage-notice strong { color: var(--text); }
+.usage-notice button { margin-top: 16px; width: 100%; min-height: 46px; border: none; border-radius: 9px; background: var(--accent); color: var(--accent-text); font-size: 16px; font-weight: 600; cursor: pointer; }
+.usage-notice button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+html:has(.usage-notice:modal) { overflow: hidden; }
+
 :root {
   color-scheme: light;
 
@@ -1763,6 +1782,43 @@ a.course-name:hover {
 .source-group .source-item:focus {outline:2px solid var(--focus);outline-offset:3px;}
 .source-head a {color:var(--accent);font-size:.8125rem;}
 #sources {scroll-margin-top:80px;}
+.source-extra {display:grid;gap:10px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--border);}
+.evidence-block {display:grid;gap:6px;}
+.evidence-head {display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.evidence-head .fact-label {margin:0;}
+.evidence-count,.score-basis-count {font-size:11px;color:var(--text-muted);}
+.evidence-list {display:grid;gap:5px;max-height:340px;overflow:auto;padding-right:2px;}
+.evidence-item {border:1px solid var(--border);border-radius:6px;background:var(--surface-subtle);}
+.evidence-summary {display:flex;align-items:flex-start;gap:6px;padding:7px 8px;font-size:12px;line-height:1.5;cursor:pointer;list-style:none;}
+.evidence-summary::-webkit-details-marker {display:none;}
+.evidence-type {flex:0 0 auto;padding:0 5px;border-radius:4px;background:var(--blue-bg);color:var(--blue);font-size:10.5px;font-weight:600;line-height:1.8;white-space:nowrap;}
+.evidence-preview {flex:1 1 auto;min-width:0;color:var(--text-secondary);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;}
+.evidence-item[open] .evidence-preview {display:none;}
+.evidence-chevron {flex:0 0 auto;color:var(--text-muted);font-size:11px;line-height:1.8;transition:transform .15s ease;}
+.evidence-item[open] .evidence-chevron {transform:rotate(180deg);}
+.evidence-body {display:grid;gap:6px;padding:0 8px 8px;}
+.evidence-text {margin:0;font-size:12.5px;line-height:1.65;color:var(--text);white-space:pre-line;overflow-wrap:anywhere;}
+.evidence-sources {list-style:none;display:grid;gap:3px;margin:0;padding:0;font-size:11.5px;line-height:1.5;}
+.evidence-source {display:flex;flex-wrap:wrap;gap:0 5px;align-items:baseline;overflow-wrap:anywhere;}
+.evidence-source a {color:var(--accent);text-underline-offset:2px;overflow-wrap:anywhere;}
+.evidence-source a:hover {text-decoration:underline;}
+.evidence-source-meta {color:var(--text-muted);font-size:10.5px;white-space:nowrap;}
+.score-basis {border:1px solid var(--border);border-radius:6px;background:var(--surface-subtle);padding:0 8px;}
+.score-basis-summary {display:flex;align-items:center;gap:6px;padding:7px 0;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;list-style:none;}
+.score-basis-summary::-webkit-details-marker {display:none;}
+.score-basis-title {flex:0 0 auto;}
+.score-basis-count {flex:1 1 auto;font-weight:400;}
+.score-basis[open] .fold-chevron {transform:rotate(180deg);}
+.score-basis-list {display:grid;gap:8px;padding:2px 0 9px;max-height:320px;overflow:auto;padding-right:2px;}
+.score-basis-item {display:grid;gap:3px;padding-top:8px;border-top:1px solid var(--border);}
+.score-basis-head {display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;font-size:12px;}
+.score-basis-label {font-weight:600;color:var(--text);}
+.score-basis-value {color:var(--blue);font-weight:600;font-variant-numeric:tabular-nums;}
+.score-basis-level {font-size:11px;color:var(--text-muted);}
+.score-basis-text {margin:0;font-size:12px;line-height:1.6;color:var(--text-secondary);overflow-wrap:anywhere;}
+.score-basis-source {margin:0;font-size:11px;color:var(--text-muted);}
+.score-basis-link {color:var(--accent);font-size:11.5px;text-underline-offset:2px;overflow-wrap:anywhere;}
+.score-basis-link:hover {text-decoration:underline;}
 .hash {
   font-family: var(--font-mono);
   font-size: 10.5px;

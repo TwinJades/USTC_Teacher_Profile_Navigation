@@ -1,9 +1,10 @@
 import QRCode from 'qrcode';
+import {drawCampus} from './assets/campus.mjs';
+import {attributes,foil,illustrationGlints} from './assets/card-art.mjs';
 
 const STYLE_ID = 'teacher-share-styles';
 const SITE_NAME = '中科大教师导航';
 const SITE_FEATURES = '按姓名查找教师档案 · 招生与进组 · 课程 · 可追溯来源';
-const CARD_NOTE = '信息整理自公开来源，完整内容与出处见详情页。';
 
 const SANS =
   '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", "Helvetica Neue", Arial, sans-serif';
@@ -11,21 +12,13 @@ const MONO =
   '"SFMono-Regular", "Cascadia Mono", Consolas, "Liberation Mono", Menlo, ui-monospace, monospace';
 
 const CARD_W = 720;
-const CARD_PAD = 48;
+const CARD_PAD = 44;
 const CARD_SCALE = 2;
 
-const PAPER = '#fbfaf7';
-const INK = '#152131';
-const INK_SOFT = '#445262';
-const MUTED = '#526378';
-const RULE = '#e5e0d7';
-const ACCENT = '#24557f';
-const ACCENT_DEEP = '#17324d';
-const ACCENT_SOFT = '#eef4fa';
-const ACCENT_LINE = '#cbdbea';
-const TAG_BG = '#f0f3f6';
-const TAG_LINE = '#d8e0e8';
-const TAG_INK = '#1f3a56';
+const PAPER = '#fffaf0';
+const INK = '#213d36';
+const MUTED = '#516b60';
+const RULE = '#b9c6b2';
 const QR_DARK = '#142132';
 
 const styleText = `
@@ -287,11 +280,33 @@ function stringList(value) {
   return out;
 }
 
-/** Only the fields allowed on the share card: name, units, titles, roles, <=3 directions, undergraduate. */
+function axesDescription(axes) {
+  return axes.map(a=>a.label+'：'+(a.value??'?')).join('，');
+}
+
+function normalizeScore(score) {
+  if (!score || typeof score !== 'object' || !Array.isArray(score.axes)) return null;
+  const axes = [];
+  for (const axis of score.axes) {
+    if (!axis || typeof axis !== 'object') continue;
+    const label = cleanText(axis.label);
+    if (!label) continue;
+    const numeric = typeof axis.value === 'number' && Number.isFinite(axis.value);
+    const value = numeric ? Math.max(0, Math.min(100, Math.round(axis.value))) : null;
+    const item = {label, value};
+    if (axis.unstable === true) item.unstable = true;
+    axes.push(item);
+  }
+  if (axes.length !== 6) return null;
+  return {axes, grade: cleanText(score.grade)};
+}
+
 function extractProfile(teacher) {
   const t = teacher && typeof teacher === 'object' ? teacher : {};
   return {
     name: cleanText(t.name) || '未命名教师',
+    id: t.id,
+    score: normalizeScore(t.cardScore),
     units: stringList(t.units),
     titles: stringList(t.titles),
     roles: stringList(t.roles),
@@ -351,9 +366,6 @@ function setFont(ctx, weight, size, family = SANS) {
   ctx.font = canvasFont(weight, size, family);
 }
 
-function setLetterSpacing(ctx, value) {
-  if ('letterSpacing' in ctx) ctx.letterSpacing = value;
-}
 
 function roundedRect(ctx, x, y, w, h, r) {
   const rr = Math.max(0, Math.min(r, w / 2, h / 2));
@@ -420,16 +432,6 @@ function wrapLines(ctx, text, maxWidth, maxLines) {
   return lines;
 }
 
-function ellipsize(ctx, text, maxWidth) {
-  if (ctx.measureText(text).width <= maxWidth) return text;
-  let out = text;
-  while (out.length > 1 && ctx.measureText(`${out}…`).width > maxWidth) {
-    out = out.slice(0, -1);
-    if (/[\uD800-\uDBFF]$/.test(out)) out = out.slice(0, -1);
-  }
-  return `${out.trimEnd()}…`;
-}
-
 function drawQrTile(ctx, qr, x, y, size) {
   roundedRect(ctx, x, y, size, size, 16);
   ctx.fillStyle = '#ffffff';
@@ -462,323 +464,101 @@ function drawQrTile(ctx, qr, x, y, size) {
   }
 }
 
-function drawEmblem(ctx, profile, serial, y) {
-  const seed = parseInt(serial, 16) || 0;
-  const unit = profile.units.join(' ');
-  const petals = /物理|天文/.test(unit) ? 3 : /数学/.test(unit) ? 8 : /化学|材料/.test(unit) ? 6 : 4 + seed % 4;
-  const hue = 168 + seed % 85;
-  const foil = ctx.createLinearGradient(40, y, CARD_W - 40, y + 264);
-  foil.addColorStop(0, `hsl(${hue}, 95%, 72%)`);
-  foil.addColorStop(.52, '#fff2ba');
-  foil.addColorStop(1, '#bc9bff');
-  ctx.fillStyle = '#101e38';
-  ctx.fillRect(0, 0, CARD_W, y + 266);
-  ctx.fillStyle = foil;
-  ctx.fillRect(0, y + 262, CARD_W, 4);
-  ctx.textBaseline = 'middle';
-  setFont(ctx, 600, 20);
-  ctx.fillText(SITE_NAME, CARD_PAD, y);
-  ctx.textAlign = 'right';
-  ctx.fillText('稀有度 · 暂未评级', CARD_W - CARD_PAD, y);
-  setFont(ctx, 500, 16, MONO);
-  ctx.fillText('NO. ' + serial, CARD_W - CARD_PAD, y + 230);
-  ctx.textAlign = 'left';
-  ctx.fillText('USTC / FACULTY', CARD_PAD, y + 230);
-  ctx.translate(CARD_W / 2, y + 122);
-  ctx.strokeStyle = foil;
-  ctx.lineWidth = 1.5;
-  ctx.setLineDash([2, 6]);
-  ctx.beginPath();
-  ctx.arc(0, 0, 117, 0, 2 * Math.PI);
-  ctx.stroke();
-  ctx.setLineDash([]);
-  ctx.rotate(seed % 180 * Math.PI / 180);
-  for (let i = 0; i < petals; i++) {
-    ctx.rotate(Math.PI / petals);
-    for (let j = 0; j < 6; j++) {
-      ctx.globalAlpha = 1 - j * .15;
-      ctx.beginPath();
-      ctx.ellipse(0, 0, 106 - j * 4, 21 + seed % 16 + j * 3, j * .04, 0, Math.PI * 2);
-      ctx.stroke();
-    }
-    ctx.globalAlpha = 1;
-    ctx.beginPath();
-    ctx.arc(106, 0, 4, 0, 2 * Math.PI);
-    ctx.fill();
-  }
-}
-
 function buildCardCanvas(profile, url) {
-  const mctx = document.createElement('canvas').getContext('2d');
-  if (!mctx) throw new Error('Canvas 2D is unavailable');
-
-  const W = CARD_W;
-  const PAD = CARD_PAD;
-  const CW = W - PAD * 2;
-  const qr = QRCode.create(url, { errorCorrectionLevel: 'M' });
-
-  const blocks = [];
-  const add = (height, gapBefore, draw) => {
-    blocks.push({ height, gapBefore, draw });
-  };
-
-  const serial = new URL(url).pathname.split('/').filter(Boolean).at(-1).slice(-8).toUpperCase();
-  add(266, 0, (ctx, y) => drawEmblem(ctx, profile, serial, y));
-
-  // 2. Name (shrinks first, then wraps up to 2 lines)
-  let nameSize = 54;
-  const nameWeight = 700;
-  mctx.font = canvasFont(nameWeight, nameSize, SANS);
-  while (nameSize > 34 && mctx.measureText(profile.name).width > CW) {
-    nameSize -= 2;
-    mctx.font = canvasFont(nameWeight, nameSize, SANS);
-  }
-  let nameLines;
-  if (mctx.measureText(profile.name).width <= CW) {
-    nameLines = [profile.name];
-  } else {
-    nameSize = 34;
-    mctx.font = canvasFont(nameWeight, nameSize, SANS);
-    nameLines = wrapLines(mctx, profile.name, CW, 2);
-  }
-  const nameLineHeight = Math.round(nameSize * 1.24);
-  const nameHeight = nameLines.length * nameLineHeight + 20;
-  add(nameHeight, 36, (ctx, y) => {
-    ctx.save();
-    ctx.fillStyle = INK;
-    setFont(ctx, nameWeight, nameSize, SANS);
-    ctx.textBaseline = 'top';
-    nameLines.forEach((line, index) => {
-      ctx.fillText(line, PAD, y + index * nameLineHeight);
-    });
-    ctx.fillStyle = ACCENT;
-    roundedRect(ctx, PAD, y + nameLines.length * nameLineHeight + 10, 38, 3, 1.5);
-    ctx.fill();
-    ctx.restore();
-  });
-
-  // 3. Text rows: 院系 / 职称 / 导师
-  const labelW = 86;
-  const valueX = PAD + labelW;
-  const valueW = CW - labelW;
-  const rows = [
-    ['院系', profile.units.join(' · '), 3],
-    ['职称', profile.titles.join('、'), 2],
-    ['导师', profile.roles.join('、'), 2],
-  ].filter(([, value]) => value);
-  const rowFontSize = 21;
-  const rowLineHeight = 33;
-  let rowCount = 0;
-  for (const [label, value, maxLines] of rows) {
-    setFont(mctx, 500, rowFontSize, SANS);
-    const lines = wrapLines(mctx, value, valueW, maxLines);
-    add(lines.length * rowLineHeight, rowCount === 0 ? 24 : 8, (ctx, y) => {
-      ctx.save();
-      ctx.textBaseline = 'top';
-      ctx.fillStyle = MUTED;
-      setFont(ctx, 600, 13.5, SANS);
-      setLetterSpacing(ctx, '1.5px');
-      ctx.fillText(label, PAD, y + 8);
-      setLetterSpacing(ctx, '0px');
-      ctx.fillStyle = INK;
-      setFont(ctx, 500, rowFontSize, SANS);
-      lines.forEach((line, index) => {
-        ctx.fillText(line, valueX, y + index * rowLineHeight);
-      });
-      ctx.restore();
-    });
-    rowCount += 1;
-  }
-
-  // 4. Research directions: at most 3 tags
-  if (profile.directions.length) {
-    const tagFontSize = 17.5;
-    const tagPadX = 13;
-    const tagH = 38;
-    const tagGapX = 8;
-    const tagGapY = 8;
-    const measured = [];
-    setFont(mctx, 500, tagFontSize, SANS);
-    for (const direction of profile.directions) {
-      const text = ellipsize(mctx, direction, valueW - tagPadX * 2);
-      const width = Math.min(valueW, Math.ceil(mctx.measureText(text).width) + tagPadX * 2);
-      measured.push({ text, width });
-    }
-    const positions = [];
-    let cursorX = 0;
-    let rowIndex = 0;
-    for (const tag of measured) {
-      if (cursorX > 0 && cursorX + tag.width > valueW) {
-        rowIndex += 1;
-        cursorX = 0;
-      }
-      positions.push({ ...tag, x: valueX + cursorX, row: rowIndex });
-      cursorX += tag.width + tagGapX;
-    }
-    const tagBlockH = (rowIndex + 1) * tagH + rowIndex * tagGapY;
-    add(tagBlockH, rows.length ? 8 : 24, (ctx, y) => {
-      ctx.save();
-      ctx.fillStyle = MUTED;
-      setFont(ctx, 600, 13.5, SANS);
-      setLetterSpacing(ctx, '1.5px');
-      ctx.textBaseline = 'top';
-      ctx.fillText('研究方向', PAD, y + 10);
-      setLetterSpacing(ctx, '0px');
-      setFont(ctx, 500, tagFontSize, SANS);
-      for (const tag of positions) {
-        const ty = y + tag.row * (tagH + tagGapY);
-        roundedRect(ctx, tag.x, ty, tag.width, tagH, 11);
-        ctx.fillStyle = TAG_BG;
-        ctx.fill();
-        ctx.lineWidth = 1;
-        ctx.strokeStyle = TAG_LINE;
-        roundedRect(ctx, tag.x + 0.5, ty + 0.5, tag.width - 1, tagH - 1, 10.5);
-        ctx.stroke();
-        ctx.fillStyle = TAG_INK;
-        ctx.textBaseline = 'middle';
-        ctx.fillText(tag.text, tag.x + tagPadX, ty + tagH / 2 + 0.5);
-      }
-      ctx.restore();
-    });
-  }
-
-  // 5. Explicit undergraduate recruitment, original wording
-  if (profile.undergraduate) {
-    const boxPadTop = 17;
-    const boxPadBottom = 18;
-    const boxPadX = 20;
-    const labelH = 18;
-    const labelGap = 7;
-    const textFontSize = 20;
-    const textLineHeight = 31;
-    const contentW = CW - boxPadX * 2;
-    setFont(mctx, 500, textFontSize, SANS);
-    const lines = wrapLines(mctx, profile.undergraduate, contentW, 5);
-    const boxH = boxPadTop + labelH + labelGap + lines.length * textLineHeight + boxPadBottom;
-    add(boxH, 24, (ctx, y) => {
-      ctx.save();
-      roundedRect(ctx, PAD, y, CW, boxH, 14);
-      ctx.fillStyle = ACCENT_SOFT;
-      ctx.fill();
-      ctx.lineWidth = 1;
-      ctx.strokeStyle = ACCENT_LINE;
-      roundedRect(ctx, PAD + 0.5, y + 0.5, CW - 1, boxH - 1, 13.5);
-      ctx.stroke();
-      ctx.fillStyle = ACCENT;
-      roundedRect(ctx, PAD, y + 14, 4, boxH - 28, 2);
-      ctx.fill();
-
-      ctx.fillStyle = ACCENT;
-      setFont(ctx, 700, 13, SANS);
-      setLetterSpacing(ctx, '1.6px');
-      ctx.textBaseline = 'top';
-      ctx.fillText('本科进组', PAD + boxPadX, y + boxPadTop);
-
-      setLetterSpacing(ctx, '0px');
-      ctx.fillStyle = ACCENT_DEEP;
-      setFont(ctx, 500, textFontSize, SANS);
-      const textTop = y + boxPadTop + labelH + labelGap;
-      lines.forEach((line, index) => {
-        ctx.fillText(line, PAD + boxPadX, textTop + index * textLineHeight);
-      });
-      ctx.restore();
-    });
-  }
-
-  // 6. Divider
-  add(1, 28, (ctx, y) => {
-    ctx.fillStyle = RULE;
-    ctx.fillRect(PAD, y, CW, 1);
-  });
-
-  // 7. Footer: readable URL + site features + QR tile
-  const qrSize = 152;
-  const qrX = PAD + CW - qrSize;
-  const leftW = CW - qrSize - 28;
-  const captionH = 17;
-  const urlLineHeight = 23;
-  const featLineHeight = 23;
-  const noteLineHeight = 19;
-
-  setFont(mctx, 600, 15, MONO);
-  const urlLines = wrapLines(mctx, url, leftW, 4);
-  setFont(mctx, 500, 15, SANS);
-  const featureLines = wrapLines(mctx, SITE_FEATURES, leftW, 3);
-  setFont(mctx, 500, 12.5, SANS);
-  const noteLines = wrapLines(mctx, CARD_NOTE, leftW, 2);
-
-  const cap1Y = 0;
-  const urlY = cap1Y + captionH + 7;
-  const cap2Y = urlY + urlLines.length * urlLineHeight + 15;
-  const featY = cap2Y + captionH + 6;
-  const noteY = featY + featureLines.length * featLineHeight + 9;
-  const leftH = noteY + noteLines.length * noteLineHeight;
-  const footerH = Math.max(qrSize, leftH);
-
-  add(footerH, 26, (ctx, y) => {
-    ctx.save();
-    ctx.textBaseline = 'top';
-    ctx.textAlign = 'left';
-
-    ctx.fillStyle = MUTED;
-    setFont(ctx, 600, 12.5, SANS);
-    setLetterSpacing(ctx, '1.4px');
-    ctx.fillText('扫码访问详情页', PAD, y + cap1Y);
-
-    setLetterSpacing(ctx, '0px');
-    ctx.fillStyle = INK;
-    setFont(ctx, 600, 15, MONO);
-    urlLines.forEach((line, index) => {
-      ctx.fillText(line, PAD, y + urlY + index * urlLineHeight);
-    });
-
-    ctx.fillStyle = MUTED;
-    setFont(ctx, 600, 12.5, SANS);
-    setLetterSpacing(ctx, '1.4px');
-    ctx.fillText('本站功能', PAD, y + cap2Y);
-
-    setLetterSpacing(ctx, '0px');
-    ctx.fillStyle = INK_SOFT;
-    setFont(ctx, 500, 15, SANS);
-    featureLines.forEach((line, index) => {
-      ctx.fillText(line, PAD, y + featY + index * featLineHeight);
-    });
-
-    ctx.fillStyle = MUTED;
-    setFont(ctx, 500, 12.5, SANS);
-    noteLines.forEach((line, index) => {
-      ctx.fillText(line, PAD, y + noteY + index * noteLineHeight);
-    });
-
-    drawQrTile(ctx, qr, qrX, y, qrSize);
-    ctx.restore();
-  });
-
-  let cursorY = 46;
-  for (const block of blocks) {
-    cursorY += block.gapBefore;
-    cursorY += block.height;
-  }
-  const height = Math.ceil(cursorY + 46);
-
   const canvas = document.createElement('canvas');
-  canvas.width = W * CARD_SCALE;
-  canvas.height = height * CARD_SCALE;
-  const ctx = canvas.getContext('2d');
+  const ctx = canvas.getContext('2d', {willReadFrequently:true});
   if (!ctx) throw new Error('Canvas 2D is unavailable');
-  ctx.scale(CARD_SCALE, CARD_SCALE);
-
-  ctx.fillStyle = PAPER;
-  ctx.fillRect(0, 0, W, height);
-
-  let y = 46;
-  for (const block of blocks) {
-    y += block.gapBefore;
-    ctx.save();
-    block.draw(ctx, y);
-    ctx.restore();
-    y += block.height;
+  const pad = CARD_PAD;
+  const width = CARD_W - 2 * pad;
+  const right = CARD_W - pad;
+  const serial = profile.id.slice(-8).toUpperCase();
+  const rows = [];
+  function row(label, value, maxLines) {
+    if (!value) return;
+    setFont(ctx, 500, 24);
+    rows.push({label,lines:wrapLines(ctx, value, width - 122, maxLines)});
   }
+  const titles = profile.titles.filter(title => !profile.titles.includes(`特任${title}`));
+  const roles = profile.roles.filter(role => role.includes('导师'));
+  row('职称', titles.join(' · '), 2);
+  row('导师', roles.join(' · '), 2);
+  const directions = profile.directions.map(s => s.split(/\s+基本情况(?:\s|$)/)[0]);
+  row('研究方向', directions.join('  /  '), 4);
+  row('本科进组', profile.undergraduate, 5);
+  let size = 62;
+  setFont(ctx, 700, size);
+  while (size > 36 && ctx.measureText(profile.name).width > width) setFont(ctx, 700, size -= 2);
+  const names = wrapLines(ctx, profile.name, width, 2);
+  setFont(ctx, 600, 26);
+  const units = wrapLines(ctx, profile.units.join(' · '), width, 3);
+  const axes = profile.score?.axes ?? [];
+  const hasScore = axes.length === 6;
+  const scoreBlockHeight = hasScore ? 310 : 0;
+  const height = 460 + names.length * (size + 12) + units.length * 40 +
+    rows.reduce((h, r) => h + r.lines.length * 36 + 14, 0) +
+    scoreBlockHeight + (hasScore ? 277 : 205);
+  canvas.width = CARD_W * CARD_SCALE;
+  canvas.height = height * CARD_SCALE;
+  ctx.scale(CARD_SCALE, CARD_SCALE);
+  if (profile.score?.grade) {
+    foil(ctx, CARD_W, height, serial, profile.score.grade);
+  } else {
+    ctx.fillStyle = PAPER;
+    ctx.fillRect(0, 0, CARD_W, height);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3;
+    ctx.strokeRect(15, 15, CARD_W - 30, height - 30);
+  }
+  ctx.textBaseline = 'middle';
+  function text(value, x, y, pixels, weight = 500, color = INK, family = SANS, align = 'left') {
+    setFont(ctx, weight, pixels, family);
+    ctx.fillStyle = color;
+    ctx.textAlign = align;
+    ctx.fillText(value, x, y);
+  }
+  function line(y) {
+    ctx.fillStyle = RULE;
+    ctx.fillRect(pad, y, width, 2);
+  }
+  text('USTC', pad, 55, 30, 800, INK, MONO);
+  text('教师图鉴', pad + 92, 55, 21, 700);
+  text('NO. ' + serial, hasScore ? 420 : right, 55, 19, 600, MUTED, MONO, 'right');
+  drawCampus(ctx, pad, 90, profile.id);
+  illustrationGlints(ctx, serial, profile.score?.grade);
+  if (hasScore && !profile.score.grade) text('?', right, 55, 36, 800, MUTED, MONO, 'right');
+  let y = 444;
+  for (const name of names) {
+    text(name, pad, y + size / 2, size, 700);
+    y += size + 12;
+  }
+  for (const unit of units) {
+    text(unit, pad, y + 18, 26, 600, MUTED);
+    y += 40;
+  }
+  if (rows.length) line(y + 12);
+  y += 29;
+  for (const {label,lines} of rows) {
+    text(label, pad, y + 18, 21, 600, MUTED);
+    for (const value of lines) {
+      text(value, pad + 122, y + 18, 24);
+      y += 36;
+    }
+    y += 14;
+  }
+  if (hasScore) {
+    line(y);
+    attributes(ctx, axes, y + 14, SANS, MONO);
+  }
+  const foot = height - (hasScore ? 252 : 180);
+  line(foot);
+  text(SITE_NAME, pad, foot + 60, 28, 700);
+  text('扫码查看完整档案与公开来源', pad, foot + 105, 21, 500, MUTED);
+  if (hasScore) {
+    line(foot + 160);
+    text('六维评分由中国科大大模型公共服务平台 d3-turbo 辅助生成，非校方评价。', CARD_W/2, foot+181, 17, 500, MUTED, SANS, 'center');
+    text('评分与稀有度纯属娱乐，不具备任何实际参考意义。', CARD_W/2, foot+208, 18, 600, INK, SANS, 'center');
+  }
+  drawQrTile(ctx, QRCode.create(url, {errorCorrectionLevel:'M'}), right - 142, foot + 10, 142);
   return canvas;
 }
 
@@ -926,7 +706,7 @@ export function mountShare(container, teacher) {
   });
   const preview = makeEl('img', {
     class: 't-share__preview',
-    alt: `${profile.name}教师收藏卡，稀有度暂未评级，扫码查看档案`,
+    alt: `${profile.name}教师分享图片，扫码查看档案。${profile.score ? `稀有度 ${profile.score.grade??'?'}，${axesDescription(profile.score.axes)}。AI 测评纯属娱乐，不具备实际参考意义。` : ''}`,
     decoding: 'async',
   });
   const imageHint = makeEl(
@@ -951,7 +731,7 @@ export function mountShare(container, teacher) {
     '重试复制',
   );
   const collection = makeEl('details', { class: 't-share__collection' });
-  const cardTitle = makeEl('summary', {}, '预览教师收藏卡');
+  const cardTitle = makeEl('summary', {}, '预览分享图片');
   collection.append(cardTitle, preview, downloadPng);
   imageFallback.append(imageHint, imageRow);
   imageRow.append(retryBtn);
@@ -1045,7 +825,7 @@ export function mountShare(container, teacher) {
       downloadPng.href = card.url;
     } catch {
       collection.open = false;
-      setStatus('收藏卡生成失败，请重试或复制 Markdown。', 'error');
+      setStatus('分享图片生成失败，请重试或复制 Markdown。', 'error');
     }
   });
 
