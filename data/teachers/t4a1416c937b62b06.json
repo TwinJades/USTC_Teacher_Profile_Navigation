@@ -41,11 +41,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/wangmozhen/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/wangmozhen/zh_CN/index.htm",
       "id": "s6390bd3196ffc2e4",
-      "fetched_at": "2026-12-29T16:29:04.074Z",
+      "fetched_at": "2026-12-30T11:41:48.265Z",
       "content_hash": "7f9fb21f63e79b8780eb21065ba4140abec2dc059c40cb7491fd9a4ba32239f6",
       "fulltext": true,
       "facts": {
@@ -72,8 +72,8 @@
       },
       "links": [
         {
-          "kind": "personal",
-          "title": "个人主页",
+          "kind": "lab",
+          "title": "课题组主页",
           "url": "http://staff.ustc.edu.cn/~pstwmz/"
         }
       ],

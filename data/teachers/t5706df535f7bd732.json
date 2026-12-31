@@ -123,11 +123,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/zengfanping/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/zengfanping/zh_CN/index.htm",
       "id": "s313b56d400c05446",
-      "fetched_at": "2026-12-29T16:29:00.407Z",
+      "fetched_at": "2026-12-30T11:41:24.162Z",
       "content_hash": "65158c17fba7a439c1fc82768fa682a2142b88cbb0f2491bfe93e39e6c0a3f8f",
       "fulltext": true,
       "facts": {
@@ -172,6 +172,64 @@
       "anchors": [
         "t5706df535f7bd732",
         "pi-review.com/pis/12478"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/2020/0905/c23239a460145/page.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "id": "see3e3b6ad62eee25",
+      "fetched_at": "2026-12-30T11:41:21.794Z",
+      "content_hash": "39a07f5636f03cf79f3b2e25593fed80730ed4acce71afadfeea9e70b36f552d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "曾凡平"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "网络(物联网)与系统安全",
+          "云边端资源协同优化",
+          "安全测试与评估等"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "billzeng@ustc.edu.cn"
+        ],
+        "education": [
+          "本科毕业于哈尔滨工业大学",
+          "2009年获得中国科学技术大学博士学位"
+        ],
+        "experience": [
+          "自2001年起，面向国家高科技方面的重大需求，主要从事软件分析、软件测试、网络与系统安全方面的研究工作，作为课题负责人或主要技术骨干，参加并完成了10余项包括国家自然科学基金、国家863计划和国家科技部重点专项在内的国家级科研项目。"
+        ],
+        "honors": [
+          "2004年获得中国科大惠普信息科技奖，2016年获得中国科大优秀教材二等奖。"
+        ],
+        "ids": [
+          "email:billzeng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~billzeng/"
+        },
+        {
+          "kind": "lab",
+          "title": "课题组主页",
+          "url": "http://cybersecurity.ustc.edu.cn/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t5706df535f7bd732",
+        "email:billzeng@ustc.edu.cn"
       ]
     }
   ]

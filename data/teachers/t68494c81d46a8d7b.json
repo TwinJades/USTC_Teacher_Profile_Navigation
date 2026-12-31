@@ -70,11 +70,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/Yanghao/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/Yanghao/zh_CN/index.htm",
       "id": "s106c29964261e9c4",
-      "fetched_at": "2026-12-29T16:35:25.950Z",
+      "fetched_at": "2026-12-30T11:41:37.607Z",
       "content_hash": "ed8f3d4ffd6980c48d7ae99df1b136a40a40ea7727e5d75afa9775b382c1fd81",
       "fulltext": true,
       "facts": {
@@ -84,6 +84,24 @@
         "titles": [
           "特任副研究员",
           "副研究员"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t68494c81d46a8d7b"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753572/page.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 特任副研究员",
+      "id": "s86ece4e3665b627d",
+      "fetched_at": "2026-12-30T11:41:35.955Z",
+      "content_hash": "89496fdcec9d6c590f748cdf9b22065a0f7d458a92eb5db95190d597ad803015",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "杨浩"
         ]
       },
       "collector": "detail",

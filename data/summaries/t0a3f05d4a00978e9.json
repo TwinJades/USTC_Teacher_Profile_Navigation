@@ -1,0 +1,639 @@
+{
+  "author": "TwinJades",
+  "overview": "李斌是中国科学技术大学信息科学技术学院电子工程与信息科学系教授、博士生导师，学科标注为信息与通信工程、智能科学与技术、网络空间安全 [1, 2]。他长期从事人工智能理论与方法研究，主要方向为计算智能理论、算法及其应用，研究领域涉及神经网络、演化计算、优化设计、模式识别和人机交互 [1, 2]。所在团队为计算智能实验室，实验室目前主要面向新能源发电和新型电力系统，研究电力气象预报、新能源发电功率预测、负荷预测以及电力系统中的优化与调度 [1]。",
+  "sections": [
+    {
+      "title": "研究：从优化算法到电力气象与多模态模型",
+      "text": "他在研究生课题说明里列出四个方向：智能优化方法及其应用，重点是机器学习与优化搜索结合，并探索大规模电子系统设计等应用；高维时空数据特征提取与行为分析，研究带随机干扰、随时间变化的数据如何表征；人工智能系统安全性，关注数据驱动模型的内在缺陷、鲁棒性与可控性；智能感知与识别，包括视线跟踪、手势识别和行为识别。该页明确欢迎电子信息类（含自动化）、计算机、数学专业的学生报考 [3]。\n\n近年较有代表性的工作集中在两条线。一条是能源气象与预测：2026年6月，实验室与中国电力科学研究院、海光信息联合发布电力气象大模型“玑衡”，采用“全球—全国—省域”三级嵌套，省域模型空间分辨率做到3×3公里，实验室网站称单张海光DCU卡可在1分钟内完成未来10天全球气象预报，测试区域内新能源场站功率预测均方根误差降低0.4至1.1个百分点 [4]。另一条是强化学习、多模态大模型与视觉生成：实验室论文页列出2026年多篇有他署名的ICLR、ACL、CVPR、ICML论文，涉及离线到在线强化学习的重尾Q值偏差、多模态大模型的知识更新与注入、主体驱动图像生成等 [5]；2025年度吴文俊人工智能科学技术奖评审中，他与任少卿教授及蔚来汽车联合完成的“从视觉理解到世界模型的时空认知关键技术及产业应用”获科技进步一等奖 [6]。系页列出的2024—2025年论文还包括可微整数线性规划、用深度符号发现改进组合优化求解器分支、深度网络后门攻击、短期风电功率预测和热带气旋强度预报等 [2]。\n\n项目与教学方面，他主持过国家自然科学基金青年、面上、联合基金重点等项目、国家科技重大专项课题，以及华为、微软、诺基亚、蔚来等企业委托项目10余项；发表论文30余篇，获教育部自然科学二等奖、吴文俊人工智能科学技术奖一等奖、国家级教学成果二等奖及安徽省教学成果特等奖2项、一等奖2项；培养毕业的博士生中，有1人获中科院院长特别奖、2人获院长优秀奖、1人获朱李月华奖、2人获微软学者奖 [1]。实验室网站列出现有教师3人、博士生11人、硕士生32人，这是联合实验室整体规模，页面未按导师分别列出学生数 [7]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "2027年博士研究生招生导师名单显示，李斌（导师编号1379）在信息科学技术学院（信息与通信工程、电子信息）、集成电路学院（电子科学与技术、电子信息）、网络空间安全学院（网络空间安全、电子信息）和人工智能与数据科学学院（电子信息、智能科学与技术）具备博士招生资格，招生方式为申请考核和硕博连读，研究方向填写为“人工智能，AI4Science”和“智能感知与识别，电子设计自动化” [8]。名单页注明这只表示具备当年度招生资格，报考前须先联系导师确认招生方式、计划和具体要求，计划后期也可能调整 [8]。电子工程与信息科学系的页面另列硕士和博士招生专业为081002信号与信息处理，方向为智能信息处理、模式识别、人机交互 [2]。个人主页的“招生信息”栏目前为空 [9]；联系邮箱为 binli@ustc.edu.cn，英文主页留的办公室是西校区电二楼327，电话 +86-551-63601819 [1, 10]。公开页面没有看到专门的本科生进组招募公告。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "个人主页的“教学信息”栏为“暂无内容” [11]，英文主页 Teaching 一栏列出的本科课程是 Computer Networks 和 Design Innovation [10]。评课社区教师页把16门课挂在李斌名下 [12]；其中《计算机网络》的点评直接对应他个人，《计算机网络B》也在同一教师条目下，并由课程页和点名他的原帖佐证。设计创新系列由他与李卫平、宋怡、陈志波等合授，点评没有点名到他个人。\n\n《计算机网络》（课程号21006001，3.5学分，信息科学技术学院开课）的课程页列出2026秋到2003春多个学期，2026秋学期目前尚无公开点评 [13]。按发帖时间在2024年1月至2026年12月之间统计，这门课有5条公开原帖：2023秋2条（2024年发布）、2024秋2条（2025年1月发布）、2025秋1条（2026年1月发布）[13]。\n\n**2024秋（2条）**：两名学生都提到他上课认真、讲得清楚，一位说声音平稳，另一位说偶尔会讲小故事活跃气氛；但两次课都在早八，到课人数偏少、容易犯困 [14, 15]。平时环节的体感不同：一位说这学期小测3次，自己翘了一次、补交后似乎被扣分；作业按章布置，用 Tanenbaum 第六版，课后题不好搜答案，扣分较多，自己平时分没拿到九成，不过在班里已排前三分之一 [14]。另一位把课堂小测形容为五分钟做一两道概念题、主要起考勤作用，作业量标签选“很少”，并抱怨作业批改后迟迟不发答案 [15]。一名学生嫌 Tanenbaum 第六版内容冗长、翻译一般、例题少，推荐配合王道考研书复习 [14]。\n\n**2025秋（1条）**：这名学生说李老师是“谦谦君子”风格，讲课娓娓道来、不紧不慢，也因此容易睡着；他期中之后没再去课堂，印象里没有点名、小测和期中考，这个印象受缺课影响，只能作参考 [16]。他记得期末是填空、选择、计算和简答，协议缩写基本没考（只在选择题里考了一个 SMTP 的作用），计算题考信道利用率、CRC、IP分段、最小帧长，都是作业和习题课覆盖过的内容；简答题涉及虚电路与电路交换的区别、前缀汇聚和子网划分。实验进度仍超前课堂，他靠B站上的助教视频完成，验收时一位助教耐心，另一位他“不好评价”。他没做附加实验、实验报告9/9.5，最后总评91，认为给分可以 [16]。\n\n**2023秋（2条，2024年发布）**：一位学生说自己是李斌大一研讨课的学生，认为李斌讲课“绝对不算差，但也不是应试型”，问题在考试偏重记忆背诵、每周两节课覆盖的内容偏少、实践环节单薄；他听说优秀率约35%，整体偏卷，复习两个晚上（约8小时）后拿了3.0 [17]。另一位给了87分，说每次上课前想认真听，老师一开口就掏出手机；老师偶尔出题当点名，难度不高；课本废话多、太厚而只考其中一小部分，复习主要靠洪佩琳班的复习PPT [18]。\n\n跨学期看，课堂与统考的错位主要来自一份2024秋的反馈：这名学生说李斌不参与出卷，课堂讲的海明编码别的班PPT里没有，统考常考的路由表、延迟计算等大题在课堂和作业里练得不够；最后一节课会发考纲（红字标重点）和洪佩琳老师的复习PPT，学生估计后者覆盖约七成考点，再配往年题、网安大礼包和B站习题课更对路 [15]。实验要在 Linux 虚拟机（VMware 或 WSL）里做，有公开视频教程，照着一步步做就能完成；2024秋有学生认为实验偏水、收获有限，2023秋也有人觉得实践环节太少 [14, 16, 17]。小测和点名并非每学期一样：2024秋有3次小测，2023秋是偶尔出题点名，2025秋那名学生因后期缺课印象中没有小测和点名 [14, 16, 18]。\n\n给分的文字评价与标签也有落差。2024秋一位标签选“给分一般”、认为调分不多，但自述“捞上优秀”；另一位总评90、标签“给分超好”，同时给“收获一般” [14, 15]。2025秋一名学生估计卷面85左右、总评91，给“给分超好、收获很多” [16]。2023秋两位分别拿到87分和3.0；拿3.0的学生听说优秀率约35%，认为整体偏卷、给分中规中矩 [17, 18]。这些只是这几名学生的自述，不能代表之后学期的给分。\n\n《计算机网络B》（课程号EE200402，2.5学分，课程页标开课单位为自动化系）只有2023春一个学期记录，页面显示4人评价、3条公开正文 [19]。按发帖时间窗口，只有2025年1月的一条短评，内容是“内容太多了，记不住啊蚌埠住了” [20]；其余两条发布于2023年6月，不在本文重点窗口。该课只有平台教师条目和一条点名“李斌老师”的原帖支持归属，个人主页没有单独列出这门课，本文只作补充参考。\n\n他的设计创新类课程为合授：设计创新思维（INEE150501）、设计创新实践 I（INEE150601）与设计创新实践 II（INEE150701）的教师名单均为李卫平、宋怡、陈志波、李斌，设计创新实践 I 另有陈志波、李斌合授的入口（INEE150601）[21, 22, 23, 24]。这些页面在2024—2026年有不少公开点评，但逐条核对后，没有一条点名李斌或“李老师”，谈的都是“老师们”“课程组”或课程整体，因此不能归到他个人，本文不把这些点评算作他的授课评价 [21, 22, 23, 24]。此外，科技写作与表达、科学与社会研讨课、设计创新实践 II（李斌单独条目）等课程页显示暂无评价 [25, 26, 27]；PI Review 上对应他本人（电子工程与信息科学系、staff.ustc.edu.cn/~binli）的导师页也是0条评价 [28]。\n\n这些公开原帖数量很少：2024—2026年发帖且能归到他个人的只有6条，其中2026年1条，只能反映对应学期选课学生的体验，不能据此推断他以后学期的课堂安排、考核方式或给分。想了解最新情况，最好向当学期选课的学生确认；关于研究生组会、指导频率和组内氛围，公开页面没有可核实的学生反馈，本文不作推测。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sf4cbc1dc288f796e",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:44.895Z",
+      "content_hash": "0d1d6736cb0306ef8a602cd8be9e07ad4371066ef340d4dd6fc92cfa7f35a3d7",
+      "coverage": "full",
+      "evidence_hash": "a1f2d56321f2b9aa311bf64ff1cb5e670ce2ba451e0f00735831733425870a21"
+    },
+    {
+      "source_id": "s53013529a1052111",
+      "url": "https://eeis.ustc.edu.cn/2013/0510/c2648a19424/page.htm",
+      "title": "李 斌——电子工程与信息科学系教授页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s537d79d3752a4c2c",
+      "url": "http://staff.ustc.edu.cn/~binli/research-program-for-graduates.htm",
+      "title": "硕士研究生课题方向（李斌个人主页子页）",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdac8fde3de30ef75",
+      "url": "https://cilab.net.cn/news/jiheng-power-weather-model-2026",
+      "title": "“玑衡”测天，智护电网（计算智能实验室，2026-06-11）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ab1d61adef25dea",
+      "url": "https://cilab.net.cn/publications",
+      "title": "论文发表——计算智能实验室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6992640eb78dc296",
+      "url": "https://news.ustc.edu.cn/info/1055/94068.htm",
+      "title": "中国科大教授任少卿、李斌荣获中国人工智能最高奖（中国科大新闻网，2026-02-28）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92a39f722f71422f",
+      "url": "https://cilab.net.cn/members",
+      "title": "研究团队——计算智能实验室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa58eba224ea82226",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.957Z",
+      "content_hash": "143f133f1ede9251a2b4ceb2aa3b3acf7d237f3634b75ea4d573248194b2f45a",
+      "coverage": "structured",
+      "evidence_hash": "91d179cde450bf03482306d9d8260f911ca99aa51c812beb26138f939a184838"
+    },
+    {
+      "source_id": "sf8b4bce433216335",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/zdylm/994600/list/index.htm",
+      "title": "中国科学技术大学 李斌——中文主页——招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa2db8a013d5b1976",
+      "url": "http://staff.ustc.edu.cn/~binli/",
+      "title": "LI Bin's Homepage（李斌英文主页）",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfc4ad3a7451c8f99",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/zdylm/994598/list/index.htm",
+      "title": "中国科学技术大学 李斌——中文主页——教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6c3e6c67c806ffa2",
+      "url": "https://icourse.club/teacher/17712/",
+      "title": "李斌 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7662754e5f7688a2",
+      "url": "https://icourse.club/course/6267/",
+      "title": "计算机网络（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc837633f76422075",
+      "url": "https://icourse.club/course/6267/#review-90222",
+      "title": "计算机网络（李斌）2024秋学生点评（#review-90222） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2bbf709ad45196a8",
+      "url": "https://icourse.club/course/6267/#review-90223",
+      "title": "计算机网络（李斌）2024秋学生点评（#review-90223） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s51c38910529ea4e8",
+      "url": "https://icourse.club/course/6267/#review-100456",
+      "title": "计算机网络（李斌）2025秋学生点评（#review-100456） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s451567ba6726c337",
+      "url": "https://icourse.club/course/6267/#review-86626",
+      "title": "计算机网络（李斌）2023秋学生点评（#review-86626） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8ca0fe9431f678de",
+      "url": "https://icourse.club/course/6267/#review-83118",
+      "title": "计算机网络（李斌）2023秋学生点评（#review-83118） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0b0f5d2ee57e2277",
+      "url": "https://icourse.club/course/22523/",
+      "title": "计算机网络B（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9f50666a7b3d615a",
+      "url": "https://icourse.club/course/22523/#review-88788",
+      "title": "计算机网络B（李斌）2023春学生点评（2025-01-05发布，#review-88788） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s20d0a93aca5ae95b",
+      "url": "https://icourse.club/course/19477/",
+      "title": "设计创新思维（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se208a8bff4cad677",
+      "url": "https://icourse.club/course/19478/",
+      "title": "设计创新实践 I（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbf9a2cfdb5903ba2",
+      "url": "https://icourse.club/course/20143/",
+      "title": "设计创新实践 II（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se5496c8f6c210e7e",
+      "url": "https://icourse.club/course/20903/",
+      "title": "设计创新实践 I（陈志波, 李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s833f572a0d8c7f63",
+      "url": "https://icourse.club/course/21318/",
+      "title": "科技写作与表达（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfdc8fad5d55a6218",
+      "url": "https://icourse.club/course/21155/",
+      "title": "“科学与社会”研讨课（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ed27f8938279683",
+      "url": "https://icourse.club/course/21336/",
+      "title": "设计创新实践 II（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5dbbead39618b177",
+      "url": "https://pi-review.com/pis/8750",
+      "title": "李斌 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:32:37.199Z",
+      "content_hash": "d9e0dcb966ff857cea060618ec73075a7ae4e7ac295e8e153059a57ebcb45554",
+      "coverage": "structured",
+      "evidence_hash": "81cc9bf5f6d1a72991cea08ad8a193a948f26023e36d5776fcb41155c4ce2fa3"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.059Z",
+  "verified_at": "2026-12-31T05:08:53.892Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "f1eb1e8af3827704ebe084f257e20d91a33f109a82f43b3b38fa2ec2b4245d75",
+  "audit": "2026-12-31 统领用 read 逐条打开任务15条URL，并核对动态页面：清单[1] advancesearch JSON 第6页（pageindex=5，100条）含李斌条目 a=5775、电子工程与信息科学系、信息科学技术学院、教授、硕导/博导、libin123；[3][4][5] 三个学科列表均含同一李斌条目；[6] dslx 2027 导师表原文中“李&nbsp;斌”链接为 expertid=1379；[7] dslx expert_paper 仅返回 JS 跳转 location.href='http://staff.ustc.edu.cn/~binli'，据此打开英文主页；[8] xspt 2027 为检索表单，按页面脚本 POST /zsml/bszsml/displayQuery/2027（dsxm=李斌）返回8行，dsbh均为1379，覆盖信息科学技术学院（081000信息与通信工程、085400电子信息）、集成电路学院（080900电子科学与技术、085400电子信息）、网络空间安全学院（083900网络空间安全、085400电子信息）、人工智能与数据科学学院（085400电子信息、140500智能科学与技术），考核方式均为申请考核、硕博连读，研究方向为“人工智能，AI4Science”“智能感知与识别，电子设计自动化”；[9] eeis 教授第2页含李斌；[10] eeis 详情页给出简介、2020—2025论文、招生信息表（081002信号与信息处理，硕/博）；[11][12][13] 教学信息、获奖信息、招生信息三页均为“暂无内容”；[14] pi-review 8750 为 Bin Li（电子工程与信息科学系，Website staff.ustc.edu.cn/~binli），0条评价；[15] icourse 按姓名搜课程22门3页全部读完。另逐条打开 icourse 教师页17712（16门课、57个点评）及名下16个课程页，并读同名条目 teacher/939（4门，0点评）、teacher/13537（2门，0点评）名下6个课程页；按姓名搜点评52条6页全部读完。公开可见原帖共52条（6267:21、22523:3、20903:1、19478:2、20143:4、19477:21），与页面标称数差异为22523 4/3、19477 24/21、20143 5/4，差额系已删除或未公开展示内容，未使用、未推测；平台 AI 总结未使用。按发帖时间 2024-01-01 至 2026-12-31 统计，可明确归到李斌个人的公开原帖6条：计算机网络5条（2023秋2条于2024年发布、2024秋2条于2025-01-16发布、2025秋1条于2026-01-27发布）和计算机网络B 1条（2023春课，2025-01-05发布）；2026秋学期计算机网络页无点评。合授的设计创新思维（19477）、设计创新实践I（19478、20903）、设计创新实践II（20143）在窗口内共27条公开点评（19477:20、19478:2、20143:4、20903:1），逐条核对正文均未点名李斌或“李老师”，只谈“老师们”“课程组”或课程整体，未计入个人评价。其余名下课程（科技写作与表达、科学与社会研讨课、设计创新实践II单列条目、早期设计创新类、创新思维与实践等）均0条点评。补充核实：英文主页 Teaching 栏列 Computer Networks 和 Design Innovation；research-program 页列四个研究生课题方向；cilab.net.cn 的 members/publications/news 页面给出实验室3位教师、11名博士、32名硕士，及“玑衡”模型、2026年论文；校新闻网给出2025年度吴文俊人工智能科学技术奖科技进步一等奖。身份链：faculty 主页、eeis 页、英文主页、dslx expertid=1379、xspt dsbh=1379 互相吻合；icourse teacher/17712 课程与英文主页 Teaching 对应，另两个同名条目无点评且未确证，已排除。关页：统领与三位作者全程未创建浏览器标签（read 与 curl/urllib），无残留。",
+  "library": [
+    {
+      "id": "s065238b87521ed33",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:44.895Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s520117f8c529f826",
+      "url": "https://eeis.ustc.edu.cn/2013/0510/c2648a19424/page.htm",
+      "title": "李 斌——电子工程与信息科学系教授页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7dcc18eab4c5f713",
+      "url": "http://staff.ustc.edu.cn/~binli/research-program-for-graduates.htm",
+      "title": "硕士研究生课题方向（李斌个人主页子页）",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s602a1d7e20b452c3",
+      "url": "https://cilab.net.cn/news/jiheng-power-weather-model-2026",
+      "title": "“玑衡”测天，智护电网（计算智能实验室，2026-06-11）",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc5d01545b606ce7d",
+      "url": "https://cilab.net.cn/publications",
+      "title": "论文发表——计算智能实验室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s73ad68d11b1e712e",
+      "url": "https://news.ustc.edu.cn/info/1055/94068.htm",
+      "title": "中国科大教授任少卿、李斌荣获中国人工智能最高奖（中国科大新闻网，2026-02-28）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2d95c74d4b122aa5",
+      "url": "https://cilab.net.cn/members",
+      "title": "研究团队——计算智能实验室",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.957Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8655ab9b28df83ec",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/zdylm/994600/list/index.htm",
+      "title": "中国科学技术大学 李斌——中文主页——招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sad2c4428d625418d",
+      "url": "http://staff.ustc.edu.cn/~binli/",
+      "title": "LI Bin's Homepage（李斌英文主页）",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb5e313ed811ab70",
+      "url": "https://faculty.ustc.edu.cn/libin123/zh_CN/zdylm/994598/list/index.htm",
+      "title": "中国科学技术大学 李斌——中文主页——教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s02f121cc845d0f21",
+      "url": "https://icourse.club/teacher/17712/",
+      "title": "李斌 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5c5427f43a12706c",
+      "url": "https://icourse.club/course/6267/",
+      "title": "计算机网络（李斌）2023秋学生点评（#review-83118） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3ec4b73ce81df687",
+      "url": "https://icourse.club/course/22523/",
+      "title": "计算机网络B（李斌）2023春学生点评（2025-01-05发布，#review-88788） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8ee820b37f423e1b",
+      "url": "https://icourse.club/course/19477/",
+      "title": "设计创新思维（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2c2b22b021b8647e",
+      "url": "https://icourse.club/course/19478/",
+      "title": "设计创新实践 I（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s406fe6b7d854c166",
+      "url": "https://icourse.club/course/20143/",
+      "title": "设计创新实践 II（李卫平, 宋怡, 陈志波...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8895b08df55e7878",
+      "url": "https://icourse.club/course/20903/",
+      "title": "设计创新实践 I（陈志波, 李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa1fdef7b30b0bf0f",
+      "url": "https://icourse.club/course/21318/",
+      "title": "科技写作与表达（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0d4890a1c602030",
+      "url": "https://icourse.club/course/21155/",
+      "title": "“科学与社会”研讨课（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1dde4bd93c1e8d23",
+      "url": "https://icourse.club/course/21336/",
+      "title": "设计创新实践 II（李斌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:08:53.892Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s254919acfdec4bff",
+      "url": "https://pi-review.com/pis/8750",
+      "title": "李斌 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:32:37.199Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17712/",
+      "status": "confirmed",
+      "basis": "教师页署名李斌，共16门课，含《计算机网络》（21006001，信息科学技术学院开课，3.5学分）和设计创新系列；与学校教师主页、电子工程与信息科学系页面、英文主页 Teaching 栏的 Computer Networks 与 Design Innovation、邮箱 binli@ustc.edu.cn、电子工程与信息科学系一致；faculty 教师库中仅此一位 libin123 李斌，全站第6页及三个学科列表均只有这一个李斌条目。"
+    },
+    {
+      "url": "https://icourse.club/teacher/939/",
+      "status": "ambiguous",
+      "basis": "评课社区另设同名“李斌”教师条目，名下4门课为2015—2018年的设计创新/设计创新II及智能优化方法（ESB5309），全部0条点评；课程系列与本人教学方向相符，但该条目无教师主页外链、无院系字段，无法确证与本人为同一人，未采用其任何内容。"
+    },
+    {
+      "url": "https://icourse.club/teacher/13537/",
+      "status": "ambiguous",
+      "basis": "评课社区另设同名“李斌”教师条目，名下2门课为2019春设计创新II（与宋怡、陈志波合授）和2021春计算思维导引（计算机科学与技术学院开课，与杨周旺、孙广中、李向阳合授），全部0条点评；无独立证据确证同一人，未采用其任何内容。"
+    },
+    {
+      "url": "https://pi-review.com/pis/8750",
+      "status": "confirmed",
+      "basis": "PI Review 页面为 Bin Li（李斌），University of Science and Technology of China，Department 电子工程与信息科学系，Website staff.ustc.edu.cn/~binli，与本人英文主页和系页一致；页面显示0条评价。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "计算机网络",
+      "code": "21006001",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋",
+        "2014春",
+        "2013春",
+        "2012春",
+        "2011春",
+        "2010春",
+        "2009春",
+        "2008春",
+        "2007春",
+        "2006秋",
+        "2005春",
+        "2004春",
+        "2003春"
+      ],
+      "url": "https://icourse.club/course/6267/"
+    },
+    {
+      "name": "计算机网络B",
+      "code": "EE200402",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22523/"
+    },
+    {
+      "name": "设计创新思维",
+      "code": "INEE150501",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19477/"
+    },
+    {
+      "name": "设计创新实践 I",
+      "code": "INEE150601",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19478/"
+    },
+    {
+      "name": "设计创新实践 II",
+      "code": "INEE150701",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20143/"
+    },
+    {
+      "name": "设计创新实践 I",
+      "code": "INEE150601",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/20903/"
+    },
+    {
+      "name": "科技写作与表达",
+      "code": "HS150124",
+      "terms": [
+        "2024春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21318/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10015E",
+      "terms": [
+        "2024春",
+        "2023秋",
+        "2022春",
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21155/"
+    },
+    {
+      "name": "设计创新实践 II",
+      "code": "INEE150701",
+      "terms": [
+        "2024春",
+        "2023春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/21336/"
+    }
+  ]
+}

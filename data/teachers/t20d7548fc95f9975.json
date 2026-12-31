@@ -148,11 +148,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/tangsongsong/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/tangsongsong/zh_CN/index.htm",
       "id": "s6e42284617492439",
-      "fetched_at": "2026-12-29T16:29:01.818Z",
+      "fetched_at": "2026-12-30T11:40:39.993Z",
       "content_hash": "047ea2c324a0dad5673a15f53b6b2e35097c26b1b70b316b28c631e8532dc6bf",
       "fulltext": true,
       "facts": {
@@ -178,6 +178,71 @@
       "collector": "detail",
       "anchors": [
         "t20d7548fc95f9975"
+      ]
+    },
+    {
+      "url": "https://bme.ustc.edu.cn/2022/0613/c28129a748691/page.htm",
+      "kind": "college",
+      "title": "生物医学工程学院 · 教授",
+      "id": "s1854d67f48b9f28a",
+      "fetched_at": "2026-12-30T11:40:37.633Z",
+      "content_hash": "5d33f0b8d68c6d8a7342c6ac89278bd9a9183f667fc0fab7456b1066a8152e1b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "唐颂颂"
+        ],
+        "directions": [
+          "医疗微纳机器人体系构建与功能化设计",
+          "微纳机器人体内可视化运动操控与精准诊疗",
+          "超声响应材料、声学器件与诊疗一体化技术"
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "songsongtang@ustc.edu.cn"
+        ],
+        "education": [
+          "2016/09-2021/06，北京科技大学，博士（导师：张学记），化学 2017/09-2019/10，美国加州大学圣地亚哥分校（UCSD），联合培养博士（导师：Joseph Wang），纳米工程 2012/09-2016/06，北京科技大学，学士，材料科学与工程（国际班） 在研项目 2025年国家级海外高层次青年人才项目 主要学术论文（*通讯作者，+共同一作）",
+          "S. Tang, H. Han, X. Ma, P. N. Patel, C. Gong, J. Zhang, E. Criado-Hidalgo, J. Yoo, J. Li, G. Kim, S. Yin, D. Wu, M. G. Shapiro, Q. Zhou, W. Gao*, Enzymatic microbubble robots, Nature Nanotechnology2026.",
+          "S. Tang+, F. Zhang+, H. Gong+, F. Wei, J. Zhuang, E. Karshalev, B. Esteban-Fernández de Ávila, C. Huang, Z. Zhou, Z. Li, L. Yin, H. Dong, R. H. Fang, X. Zhang*, L. Zhang*, J. Wang*, Enzyme-powered Janus platelet cell robots for active and targeted drug delivery. Science Robotics 2020, 5, eaba6137.",
+          "S. Tang+, D. Tang+, H. Zhou+, Y. Li*, D. Zhou, X. Peng, C. Ren, Y. Su, S. Zhang, H. Zheng, F. Wan, J. Yoo, H. Han, X. Ma, W. Gao*, S. Wu*, Bacterial outer membrane vesicle nanorobot. Proc. Natl. Acad. Sci. U. S. A.2024, 121, e2403460121.",
+          "X. Peng, S. Tang*, D. Tang, D. Zhou, Y. Li, Q. Chen, F. Wan, H. Lukas, H. Han, X. Zhang, W. Gao*, S. Wu*, Autonomous metal-organic framework nanorobots for active mitochondria-targeted cancer therapy. Science Advances 2023, 9, eadh1736.",
+          "J. Yoo+, S. Tang+, W. Gao*, Micro- and nanorobots for biomedical applications in the brain. Nature Reviews Bioengineering 2023, 1, 308-310.",
+          "Z. Cong, S. Tang*, L. Xie, M. Yang, Y. Li, D. Lu, J. Li, Q. Yang, Q. Chen, Z. Zhang, X. Zhang, S. Wu*, Magnetic-powered Janus cell robots loaded with oncolytic adenovirus for active and targeted virotherapy of bladder cancer. Advanced Materials 2022, 34, 2201042.",
+          "Y. Li+, Z. Cong+, L. Xie+, S. Tang*, C. Ren, X. Peng, D. Tang, F. Wan, H. Han, X. Zhang, W. Gao*, S. Wu*, Magnetically powered immunogenic macrophage microrobots for targeted multimodal cancer therapy. Small 2023, 2301489.",
+          "L. Xie+, Z. Cong+, S. Tang*, M. Yang, Y. Li, C. Ren, Q. Chen, D. Lu, F. Wan, X. Zhang, S. Wu*, Oncolytic adenovirus-loaded magnetic-driven Janus tumor cell robots for active and targeted virotherapy of homologous carcinoma. Materials Today Chemistry 2023, 30, 101560.",
+          "Y. Li+, S. Tang+, Z. Cong, D. Lu, Q. Yang, Q. Chen, X. Zhang*, S. Wu*, Biohybrid bacterial microswimmers with metal-organic framework exoskeletons enable cytoprotection and active drug delivery in a harsh environment. Materials Today Chemistry 2022, 23, 100609.",
+          "Q. Yang, S. Tang*, D. Lu, Y. Li, F. Wan, J. Li, Q. Chen, Z. Cong, X. Zhang, S. Wu*, Pollen typhae-based magnetic-powered microrobots toward acute gastric bleeding treatment. ACS Applied Bio Materials 2022, 5, 4425−4434.",
+          "Q. Chen, S. Tang*, Y. Li, Z. Cong, D. Lu, Q. Yang, X. Zhang, S. Wu*, Multifunctional metal-organic framework exoskeletons protect biohybrid sperm microrobots for active drug delivery from the surrounding threats. ACS Applied Materials & Interfaces 2021, 13, 58382−58392.",
+          "D. Lu, S. Tang*, Y. Li, Z. Cong, X. Zhang, S. Wu*, Magnetic-propelled Janus yeast cell robots functionalized with metal-organic frameworks for mycotoxin decontamination. Micromachines 2021, 12, 797.",
+          "S. Tang+, F. Zhang+, J. Zhao+, W. Talaat, F. Soto, E. Karshalev, C. Chen, Z. Hu, X. Lu, J. Li, Z. Lin, H. Dong, X. Zhang, A. Nourhani, J. Wang*, Structure-dependent optical modulation of propulsion and collective behavior of acoustic/light-driven hybrid microbowls. Advanced Functional Materials 2019, 29, 1809003.",
+          "S. Tang+, Y. Gu+, H. Lu, H. Dong*, K. Zhang, W. Dai, X. Meng, F. Yang, X. Zhang*, Highly-sensitive microRNA detection based on bio-bar-code assay and catalytic hairpin assembly two-stage amplification. Analytica Chimica Acta2018, 1004, 1-9.",
+          "C. Chen+, S. Tang+, H. Teymourian, E. Karshalev, F. Zhang, J. Li, F. Mou, Y. Liang, J. Guan, J. Wang*, Chemical/light-powered hybrid micromotors with \"on-the-fly\" optical brakes. Angewandte Chemie International Edtion 2018, 57, 8110 –8114.",
+          "H. Dong*, S. Tang, Y. Hao, H. Yu, W. Dai, G. Zhao, Y. Cao, H. Lu, X. Zhang*, H. Ju, Fluorescent MoS2 quantum dots: ultrasonic preparation, up-conversion and down-conversion bioimaging, and photodynamic therapy. ACS Applied Materials & Interfaces 2016, 8, 3107-3114."
+        ],
+        "experience": [
+          "2026/03-至今，中国科大苏州高等研究院，特任教授 2021/11-2025/12，美国加州理工学院，博士后（导师：Wei Gao）"
+        ],
+        "honors": [
+          "入选国家级海外高层次青年人才项目（2025年）"
+        ],
+        "recruitment": [
+          "课题组长期欢迎具有材料、化学、生物医学工程、机械、电子、医学、药学及相关交叉学科背景的优秀青年学者和学生加入，现招收博士后、副研究员及博士研究生，欢迎对微纳机器人、超声成像与响应材料/器件、生物医学工程等方向感兴趣者申请。"
+        ],
+        "ids": [
+          "email:songsongtang@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t20d7548fc95f9975",
+        "email:songsongtang@ustc.edu.cn"
       ]
     }
   ]

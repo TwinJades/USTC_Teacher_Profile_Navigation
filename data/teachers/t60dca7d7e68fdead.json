@@ -69,11 +69,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/fanghao/zh_CN/index.htm",
       "id": "s4136e10ba355ad82",
-      "fetched_at": "2026-12-29T16:40:07.049Z",
+      "fetched_at": "2026-12-30T11:40:58.425Z",
       "content_hash": "801964d181edaeb53d1be573bee41b1b6485762471936ebef22f5f874d69edad",
       "fulltext": true,
       "facts": {
@@ -116,6 +116,40 @@
       "collector": "detail",
       "anchors": [
         "t60dca7d7e68fdead"
+      ]
+    },
+    {
+      "url": "https://arts.ustc.edu.cn/2022/0617/c31166a559893/page.htm",
+      "kind": "college",
+      "title": "艺术教学中心 · 中国科学技术大学艺术教学中心",
+      "id": "s1527056e1e12cd12",
+      "fetched_at": "2026-12-30T11:40:55.416Z",
+      "content_hash": "230272a3d8d79a3eaf2bad2e903255b7d2f5a1580d9e80d6a065861ba78055fa",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "方浩"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "fanghao@ustc.edu.cn"
+        ],
+        "education": [
+          "1991年安徽师范大学美术系毕业，获学士学位。"
+        ],
+        "experience": [
+          "1991年本科毕业参加工作，在职研究生班进修，国家画院访问学者。"
+        ],
+        "ids": [
+          "email:fanghao@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t60dca7d7e68fdead",
+        "email:fanghao@ustc.edu.cn"
       ]
     }
   ]

@@ -78,11 +78,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/jiewei/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/jiewei/zh_CN/index.htm",
       "id": "s508fc9231719fc2e",
-      "fetched_at": "2026-12-29T16:29:01.907Z",
+      "fetched_at": "2026-12-30T11:40:53.546Z",
       "content_hash": "45fd41aae14826c265ae685ab04b3d36d57d6010a1bbcd2c65a694dcd0a51b58",
       "fulltext": true,
       "facts": {
@@ -116,6 +116,54 @@
       "anchors": [
         "t65346cb23f3e3415",
         "pi-review.com/pis/12448"
+      ]
+    },
+    {
+      "url": "https://cs.ustc.edu.cn/2020/1125/c23239a461596/page.htm",
+      "kind": "college",
+      "title": "计算机科学与技术学院 · 副教授",
+      "id": "s63084d961869caf0",
+      "fetched_at": "2026-12-30T11:40:51.540Z",
+      "content_hash": "5b08784db25814f8ffff19d98df15d1c7b228579dc59058e4a59c54f1e1fe199",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "解围"
+        ],
+        "units": [
+          "计算机科学与技术学院"
+        ],
+        "directions": [
+          "量子算法设计与分析",
+          "量子计算系统设计与优化",
+          "人工智能赋能量子计算"
+        ],
+        "titles": [
+          "副研究员"
+        ],
+        "roles": [
+          "硕士生导师",
+          "研究生导师"
+        ],
+        "emails": [
+          "xxieww@ustc.edu.cn",
+          "xxieww@gmail.com"
+        ],
+        "experience": [
+          "2020年7月加入中国科学技术大学计算机科学与技术学院。"
+        ],
+        "recruitment": [
+          "欢迎对量子计算和量子信息有浓厚兴趣且在计算机或数学或物理学科有一定基础的同学与我联系。无需具备量子力学基础，但需具备线性代数基础。",
+          "欢迎对量子计算和量子信息有浓厚兴趣且在计算机或数学或物理学科有一定基础的同学与我联系。"
+        ],
+        "ids": [
+          "email:xxieww@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t65346cb23f3e3415",
+        "email:xxieww@ustc.edu.cn"
       ]
     }
   ]

@@ -1,0 +1,273 @@
+{
+  "author": "TwinJades",
+  "overview": "孔繁羽是中国科学技术大学工程科学学院近代力学系的特任副研究员[1, 2]。个人主页的“工作经历”写他自 2024 年 9 月起在中国科学技术大学做博士后，李二强教授团队的成员页也把他列在“博士后”一栏[2, 3]。他 2012 年 9 月至 2016 年 6 月在四川农业大学读应用物理本科，2016 年 9 月起在中国科学技术大学力学专业读硕士，2018 年 9 月进入博士阶段，2024 年 6 月博士毕业[2, 3]。主页列出的研究方向是“基于分子动力学模拟的气液相变和流动”[2]。",
+  "sections": [
+    {
+      "title": "凝结与液滴生长：分子模拟的具体落点",
+      "text": "个人主页的研究方向详情页只重复了这一句，科学研究栏显示“暂无内容”，没有列出课题、项目或论文清单[4, 5]。从团队页和公开论文，可以看到这条方向落在哪些具体问题上。\n\n2024 年，他以第一作者在《International Journal of Heat and Mass Transfer》发表《Growth model for water vapor condensation on hygroscopic particle based on molecular simulation》（第 229 卷，文章号 125722），合作者为 Fenghua Qin、Wan Cheng 和 Xisheng Luo[3, 6]。从题目看，这项工作用分子模拟研究水蒸气在吸湿性颗粒上的凝结，并建立生长模型。\n\n2026 年，他与李二强及此前的合作者公开了同主题论文《Influence of particle groove on water molecule adsorption and droplet growth》[7, 8]。期刊版卷期为第 274 卷（文章号 129791），标注的卷期日期是 2027 年 3 月；Crossref 记录显示期刊版创建于 2026 年 11 月，SSRN 预印本记录创建于 2026 年 3 月[7, 8]。公开摘要介绍了研究做法和结果：用分子动力学模拟水蒸气在铜颗粒上的凝结，设计两种带沟槽结构的颗粒，考察沟槽对非均相凝结的影响。摘要称，沟槽充当优先成核的位点并促进凝结，低过饱和度时尤其明显；不论颗粒是否带沟槽，周围蒸气密度都呈现一致的规律，此前提出的生长速率模型仍然适用。液膜形成后，生长速率先突然增大、再逐渐减小；作者把这一变化解释为吸附的主导机制从颗粒与水之间的作用转向水与水之间的作用，以及沟槽循环形成和消失带来的表面形貌变化。按阶段分别使用生长速率模型，可以较准确地描述整个液滴生长过程[8]。\n\n两篇论文合起来看，他关心的是用分子尺度模拟检验凝结和液滴生长的简化模型在什么条件下成立、何时需要按阶段修正，以及颗粒表面的微结构如何影响成核与生长[6, 7, 8]。"
+    },
+    {
+      "title": "团队、招生与科研参与",
+      "text": "李二强主页的“液滴实验室”团队介绍列出超高速成像技术、液滴/气泡动力学、相变，以及液滴与医工、材料、环境、能源等领域的交叉研究方向；成员名单中有博士后、博士生、硕士生和本科生[3, 9]。孔繁羽本人的招生信息页显示“暂无内容”，教师名录也没有标注他的硕士生导师或博士生导师身份[1, 10]。这些只能说明公开页面没有发布招生信息，不能据此判断他是否有招生名额或是否接收本科生进组。\n\n个人主页公开的邮箱是 fykong@ustc.edu.cn[2]。对他的研究方向感兴趣、想了解本科生科研训练或参与课题机会的学生，可以直接发邮件询问。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "个人主页的“教学信息”栏显示“暂无内容”，没有列出所授课程[11]。截至 2026 年 12 月 30 日，在 USTC 评课社区按“孔繁羽”检索，教师与课程入口都没有匹配结果，点评入口同样没有匹配结果，因此没有可以归属到他的课程页或学生原帖[12, 13]。这里未纳入可核实的学生评价。这只说明公开可查的评课记录里没有他的课程反馈，不能理解为没有人评价过他的教学，也无法据此判断课堂节奏、作业量或考核方式。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s3787b969a7abbe14",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "8af766fbaed4a55542776d785a7ffe965edd22e09e1e2cded88eb43854cf35e5",
+      "coverage": "structured",
+      "evidence_hash": "35bdda3fc66512c9ee8edc38bd59074686d97a7f74289966c9b8973cb1209820"
+    },
+    {
+      "source_id": "s7fe04468b5639d0f",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:35.530Z",
+      "content_hash": "a146c5cb676fbca23805e45e0586700d45e928acf79aebda36a2bd0abd815463",
+      "coverage": "full",
+      "evidence_hash": "b91a16247480883144da21d401b5013fb1a930ad15047f8f28bca66e3cfab6a9"
+    },
+    {
+      "source_id": "sb198c8d606661d0d",
+      "url": "https://faculty.ustc.edu.cn/lierqiang/zh_CN/tdcy/88841/content/4666.htm",
+      "title": "中国科学技术大学 李二强--中文主页--孔繁羽",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s100259102c04c119",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/yjfx/1010280/content/7508.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页-- 基于分子动力学模拟的气液相变和流动",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa897c5d2eab702d8",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010281/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83a1c9ebeaa66619",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2024.125722",
+      "title": "Growth model for water vapor condensation on hygroscopic particle based on molecular simulation",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ca889b3117eaa2e",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129791",
+      "title": "Influence of particle groove on water molecule adsorption and droplet growth",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a1a0981021e5342",
+      "url": "https://doi.org/10.2139/ssrn.6403678",
+      "title": "Influence of particle groove on water molecule adsorption and droplet growth（SSRN 预印本记录）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s53feedbb9b2f6780",
+      "url": "https://faculty.ustc.edu.cn/lierqiang/zh_CN/index.htm",
+      "title": "中国科学技术大学 李二强--中文主页--首页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5ae27ede6c75bfc2",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010284/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sba4b470855a92955",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010282/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc46257206558b6f8",
+      "url": "https://icourse.club/search/?q=%E5%AD%94%E7%B9%81%E7%BE%BD&noredirect=True",
+      "title": "您的搜索「孔繁羽」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04e6936cf6e51db5",
+      "url": "https://icourse.club/search/?q=%E5%AD%94%E7%B9%81%E7%BE%BD",
+      "title": "您的搜索「孔繁羽」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.829Z",
+  "verified_at": "2026-12-30T12:15:44.750Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "80d2411ee2be6850be0cb2cb74ea948331c4388ac28fab95aa03d444c1cbd627",
+  "audit": "2026-12-30 用 read 逐条打开任务 6 条链接，并延伸读取教师主页各栏、研究方向页、英文页、李二强团队页与两篇论文 DOI 记录。教师名录 JSON（pageindex=17，totalnum=2512、totalpage=26，全 26 页扫描仅 1 位孔繁羽，a=27332，近代力学系/工程科学学院/特任副研究员，主页 URL 一致）与个人主页互证身份；教学信息、获奖信息、招生信息、科学研究栏均显示“暂无内容”；李二强团队页确认其博士后身份及 2024 年论文。Crossref 核对：2024 年论文第 229 卷 125722（published 2024-09）；2026 年论文第 274 卷 129791（published 2027-03，created 2026-11-03），SSRN DOI 10.2139/ssrn.6403678（created 2026-03-12）提供摘要。评课社区：全名“孔繁羽”搜课程/教师 0 结果、搜点评 0 结果，无教师页、课程页或分页；另以“孔繁”“繁羽”“孔”扩检均只返回其他教师课程。可归属课程 0 门、学生原帖 0 条，未使用平台 AI、评分推测、受限或撤回内容、其他教师点评。",
+  "library": [
+    {
+      "id": "s6a27c0ef747dcc07",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf89487696de4c1f1",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:35.530Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saa9c9f25e0c4f9ec",
+      "url": "https://faculty.ustc.edu.cn/lierqiang/zh_CN/tdcy/88841/content/4666.htm",
+      "title": "中国科学技术大学 李二强--中文主页--孔繁羽",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5ff17c780ed91716",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/yjfx/1010280/content/7508.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页-- 基于分子动力学模拟的气液相变和流动",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea0762b4367ac85d",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010281/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa48415112a710b10",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2024.125722",
+      "title": "Growth model for water vapor condensation on hygroscopic particle based on molecular simulation",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2ffba01538b77d9a",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129791",
+      "title": "Influence of particle groove on water molecule adsorption and droplet growth",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se591e3d41b006776",
+      "url": "https://doi.org/10.2139/ssrn.6403678",
+      "title": "Influence of particle groove on water molecule adsorption and droplet growth（SSRN 预印本记录）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s55e9d22366b7f278",
+      "url": "https://faculty.ustc.edu.cn/lierqiang/zh_CN/index.htm",
+      "title": "中国科学技术大学 李二强--中文主页--首页",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfaedf2044c8e5aa1",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010284/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se20ed8f674a33352",
+      "url": "https://faculty.ustc.edu.cn/kongfanyu/zh_CN/zdylm/1010282/list/index.htm",
+      "title": "中国科学技术大学 孔繁羽--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:15:44.750Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%AD%94%E7%B9%81%E7%BE%BD&noredirect=True",
+      "status": "rejected",
+      "basis": "评课社区按全名“孔繁羽”检索课程与教师无任何匹配，点评检索也无结果；没有评课教师页或课程页候选。教师身份由学校教师名录、个人主页与李二强团队成员页互证。"
+    }
+  ],
+  "courses": []
+}

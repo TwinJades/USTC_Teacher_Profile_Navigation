@@ -1,0 +1,590 @@
+{
+  "author": "TwinJades",
+  "overview": "李木军是中国科学技术大学工程科学学院精密机械与精密仪器系副教授、硕士生导师 [1, 2, 3]。他 1976 年 1 月生，1995—2000 年、2000—2003 年、2004—2007 年先后在本系完成学士、硕士和博士阶段的学习，2007—2009 年在同步辐射国家实验室做博士后，2009 年 10 月起任本系副教授，2012—2013 年和 2018—2019 年分别在美国俄亥俄州立大学、南加州大学做访问学者 [2, 4]。",
+  "sections": [
+    {
+      "title": "研究方向",
+      "text": "他列出的方向是数字化设计、超精密加工、光学制造和 3D 打印 [4]。更具体的概括是多尺度、多材料三维微纳结构的设计、应用与非传统加工：把光刻、超精密加工、3D 打印、DMD 数字光调控等技术结合起来，发展基于精密成型的加工方法，包括滚动型微纳米压印、光学玻璃元件的多尺度精密热压成型，以及有限元工程计算和工艺过程仿真 [2, 4]。\n\n论文列表共 23 条，时间从 2014 年到 2020 年，能看出几条相对集中的工作线 [4, 5]。卷对卷紫外压印方面，有残余层辅助脱模、填充角和树脂积聚对填充过程影响的研究；微透镜阵列方面，有剂量调制光刻结合低温热回流、空间受限或隔离热回流制备非球面或高填充因子阵列，以及两步热回流制备仿生复眼结构；大面积加工方面，有数字斜向扫描光刻结合运动台自校准和基于数字光栅投影的自校准方法；光场调控方面，有通过遗传算法优化多焦点位置生成光学针，以及焦点位置与强度比例可控的多焦点调制；3D 打印方面，2020 年的一篇论文用仿生工具路径提高打印件的强度与韧性 [4]。专利同样围绕这些工艺和装备，包括微透镜阵列及曲面仿生复眼的制作方法、非接触式连续滚印与大面积连续辊动曝光装置、基于数字微镜器件无掩膜光刻的旋转式曝光系统等 [2]。\n\n系主页列出的主持项目包括国家自然科学基金面上项目“非接触式滚压印技术及其动态压模机理研究”（51475442，2015—2018）、青年基金项目“基于同步辐射光刻的大深宽比微结构滚压印技术研究”（50905173，2010—2012）、教育部中央高校基本科研业务费青年创新基金“非球面玻璃透镜的精密热压成型关键技术研究”（2011—2012）和中国博士后科学基金项目（2008—2010）[4]。个人主页上 51475442 的详情页仍把项目状态标为“进行”，同页写的计划完成时间是 2018-12-31，页面发布时间为 2021-07-24 [6]。论文列表也停在 2020 年；这些页面没有收录 2021 年以后的内容，不能据此判断他近年没有新的研究或项目 [5, 6]。"
+    },
+    {
+      "title": "授课与课程",
+      "text": "系主页写明他主要讲授本科学科群基础课《机械制图及CAD》和研究生专业基础课《工程中的有限元方法》[4]。个人主页的授课信息只有两条，分别是研究生课程的《工程中的有限元方法》[7] 和本科生课程的《机械制图及CAD》[8]。评课社区教师条目 teacher/824 下列出 12 门课 [9]，其中三门有公开学生点评：《机械制图及CAD基础》《机械设计基础I》和《工程中的有限元》；两门 2026 春《工程科学实践》另有合授记录但暂无点评 [10, 11, 12, 13, 14]。\n\n### 机械制图及CAD基础（00950102，2025 秋）\n\n课程页有 3 条点评，全部标注为 2025 秋，发布时间分别为 2025-09-10、2026-02-15 和 2026-07-16 [10]。三人对 CAD 易上手这一点看法一致：有学生认为作业在课上基本能完成，期末在西区上机，做两套往年卷即可，耗时少、给分不错；也有自动化系大三选修的学生认为 CAD 简单、对自己有用，本人分数不错，但提到舍友总评只有 2.7，原因不明；第三条只写了“学点画图挺好的”这样的简短评价 [10]。分歧在难度和收获：两条把给分标为“超好”、收获“很多”，另一条把难度和作业标为“中等”、给分和收获标为“一般” [10]。\n\n### 机械设计基础I（ME200502）\n\n课程页有 4 条点评，学期为 2025 秋 1 条、2023 秋 2 条、2018 秋 1 条；2018 秋那条发布于 2019 年，超出今年及前两个自然年的范围，只能作为早期印象 [11]。2025 秋的学生（2026-02-19 发布）写得最详细：课名是“机械设计基础I”，实际内容大半是机械制图，包括画法几何、视图与剖视图、尺寸标注，以及标准件、公差、配合和粗糙度，再加上 AutoCAD 上机 [11]。他认为内容过时，提到机房 AutoCAD 是 2016 版、幻灯片里放的国标还是 1978 年的，有同学在课上问“学这个有什么用”时老师没能给出清楚的回答；软件操作只在第一节课讲了基本用法，之后主要靠自己摸索；讲课基本是念一套有年代感的幻灯片，声音让人犯困，早八尤其催眠 [11]。他同时肯定课本详尽清晰，并说作业比其他班少、实验课就是做作业，只点过一次名、没有期中考试，助教讲过两次习题课并教了 Solidworks，自己期末有几张图没画完，总评 88 [11]。\n\n2023 秋的两条都在 2024-02-24 发布，讲课和给分感受有差别 [11]。一条评价课程内容“照本宣科、基本读课件、不如自学”，但补充问问题会解答，觉得速度偏慢、没有重点；又认为 AutoCAD 作业比隔壁班少，偏重国标，多练对期末有利，最后总评 88，高于预期 [11]。另一条说老师有时表达卡壳，但讲得还算清晰，只是比较催眠；作业在上机时布置、课上基本做完；考试有不少要背的知识点，他放弃了这部分，最后成绩 3.3；他还说老师人挺好、不点名，对工程感兴趣可以多交流 [11]。这位学生后来回帖，希望机械制图与《工程科学实践》的衔接更紧密，评论区有同学回应两门课其实有关联，因为有几个项目要自己画图 [11]。更早的 2018 秋帖子认为这门课课时多、课堂催眠、作业比隔壁班少很多，但想拿高分不容易，并提到当时是 4 学分；课程页现在标的是 3 学分 [11]。\n\n### 工程中的有限元（MEEN6101P01）\n\n这是研究生课程，3 学分理论课，课程页列出 2020 秋至 2026 秋 [12]。页面显示 4 条点评、3 人评价，但公开可见的正文只有 2 条：一条是 2023 秋学生 2024-01-10 发布的长评，另一条是 2026 秋匿名用户 2026-10-09 的提问，只问“本学期已经签到几次了”，没有课程体验 [12]。按学期筛选，2024 秋和 2022 秋各显示 1 条点评计数，但不显示正文，无法判断内容 [12]。\n\n2023 秋那位学生自述平时上课在划水，考前把老师编写的书逐页认真看完，觉得内容多而且有意思，收获挺大；他提到考试题量大，即使没考热学部分，含未知数的矩阵乘法不能直接用计算器求逆也很费劲，原本以为大题会有两道往年题，结果只有一道，最后没做完；填空和简答都是往年题；他建议考前把相关题型动手做明白，并说课本和习题由助教在课上发 [12]。按发帖时间算，2024 年以来这门课只有这 1 条可读的实质体验帖，没有可供比较的分歧样本。\n\n### 合授与其他课程\n\n2026 春他与郑航、刘志刚等多位教师合授两班《工程科学实践》（20901103、20901104，2 学分实验课），两个课程页均显示暂无评价，不能把合授课的反馈归到他个人 [13, 14]。更早的《工程中的有限元法》（PM0510301，2015—2019 秋）、《机械制图及CAD(A1)》《机械制图及CAD(A2)》（含与沈连婠合授的班次）、《机械制图(非机类)》（2011 春）和《三维建模及仿真软件Solidworks》（2009—2010 秋）等课程页也都暂无评价 [9]。"
+    },
+    {
+      "title": "招生与信息缺口",
+      "text": "个人主页的“招生信息”栏目为 0 条、“学生信息”栏目为“暂无内容”[15]。系里公布的 2022 级研究生招生导师名单中也有他的名字 [16]。所查页面没有给出 2026 年或 2027 年的具体名额，也没有本科生进组要求或课题组成员名单；导师资格不等于对应年份还有名额 [15, 16]。系个人页给出的联系邮箱是 lmn@ustc.edu.cn，电话 0551-63607547 [4]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sde24d6481c7e3c09",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "content_hash": "ec5311d942930e82074a7c7095739cfc097e01c86c44feee3f0d146c2445f881",
+      "coverage": "structured",
+      "evidence_hash": "e400de4d719261c4e3017af2e1eaa6150914f295eeba54be63b1faef2f475eb9"
+    },
+    {
+      "source_id": "sf580db0d459b9c7b",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:58.906Z",
+      "content_hash": "f2c27387fdb103d44a8e5aa5e20474cc7e7c42bd191ae2ce98ccab61854ed8f6",
+      "coverage": "full",
+      "evidence_hash": "a0d09321b707d13fe745e269c10c277f9ee3b8b493bfbe70393e74e0396c1a04"
+    },
+    {
+      "source_id": "s68b168624b7ba5f9",
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "title": "工程科学学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "content_hash": "8783a411721341eaadfad9be402ad69d3265e0e969af367bb467b0b778f21ef6",
+      "coverage": "structured",
+      "evidence_hash": "212c169f21b990afce671b804dee28e36c6bdf8b089896ab9dc2912d8c390fef"
+    },
+    {
+      "source_id": "s34f1f4cf055bf01a",
+      "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414138/page.htm",
+      "title": "工程科学学院 · 副教授",
+      "fetched_at": "2026-12-30T11:40:53.913Z",
+      "content_hash": "17ab782bbc7097d97a5482cf4e1f44c89ec48e7253de75737918deb14e164a77",
+      "coverage": "full",
+      "evidence_hash": "32ac149cf639a4be80cfaa17f7504bbe61e66bdcb5f473610b9af7be4c200ed2"
+    },
+    {
+      "source_id": "s5e57fe51ef716529",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/lwcg/254764/list/index.htm",
+      "title": "中国科学技术大学 李木军--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb818891c82c4c417",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/kyxm/254767/content/9200.htm",
+      "title": "非接触式滚压印技术及其动态压模机理研究 - 科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5117d58e9408ee89",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/skxx/254770/content/1029.htm",
+      "title": "工程中的有限元方法 - 授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s72c57677f4d17c94",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/skxx/254770/content/1028.htm",
+      "title": "机械制图及CAD - 授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e13cc8d00011a81",
+      "url": "https://icourse.club/teacher/824/",
+      "title": "李木军 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9bedcc97e1aa90e9",
+      "url": "https://icourse.club/course/25815/",
+      "title": "机械制图及CAD基础（李木军） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s30c1d326061b288a",
+      "url": "https://icourse.club/course/25815/#review-101423",
+      "title": "机械制图及CAD基础 2025秋学生原帖 review-101423（doats，2026-02-15）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbc3bb688151c0081",
+      "url": "https://icourse.club/course/25815/#review-96900",
+      "title": "机械制图及CAD基础 2025秋学生原帖 review-96900（Ακτινοβόλος，2025-09-10）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e95a70ce1b04a3c",
+      "url": "https://icourse.club/course/25815/#review-104669",
+      "title": "机械制图及CAD基础 2025秋学生原帖 review-104669（泉此方KONAKONA，2026-07-16）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d5eec767ed7b151",
+      "url": "https://icourse.club/course/13624/",
+      "title": "机械设计基础I（李木军） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s342c26a85ace51e6",
+      "url": "https://icourse.club/course/13624/#review-101440",
+      "title": "机械设计基础I 2025秋学生原帖 review-101440（圆，2026-02-19 发布/02-22 修改）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e61cf9dba962de5",
+      "url": "https://icourse.club/course/13624/#review-83095",
+      "title": "机械设计基础I 2023秋学生原帖 review-83095（ccyyds，2024-02-24 发布/2025-09-22 修改）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8761c60c5999250e",
+      "url": "https://icourse.club/course/13624/#review-83091",
+      "title": "机械设计基础I 2023秋学生原帖 review-83091（邢动，2024-02-24 发布/2024-03-03 修改）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s29d88266e0e1d461",
+      "url": "https://icourse.club/course/13624/#review-15071",
+      "title": "机械设计基础I 2018秋学生原帖 review-15071（Alps，2019-08-22）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s18f2cb1d4a32388c",
+      "url": "https://icourse.club/course/19538/",
+      "title": "工程中的有限元（李木军） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc509ec784bbb6033",
+      "url": "https://icourse.club/course/19538/#review-76011",
+      "title": "工程中的有限元 2023秋学生原帖 review-76011（后周皇族，2024-01-10）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa0720e9d6c4b988f",
+      "url": "https://icourse.club/course/19538/#review-106603",
+      "title": "工程中的有限元 2026秋匿名提问 review-106603（2026-10-09）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s88c73b3434fa4fee",
+      "url": "https://icourse.club/course/19538/?term=20241",
+      "title": "工程中的有限元 2024秋学期筛选页（1条点评计数，无正文渲染）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4431ea5e45362b23",
+      "url": "https://icourse.club/course/19538/?term=20221",
+      "title": "工程中的有限元 2022秋学期筛选页（1条点评计数，无正文渲染）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e9c28deb315cec6",
+      "url": "https://icourse.club/course/26617/",
+      "title": "工程科学实践（郑航, 李木军, 刘志刚...）20901103 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd96882a68f2fb56b",
+      "url": "https://icourse.club/course/27311/",
+      "title": "工程科学实践（郑航, 李木军, 刘志刚...）20901104 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1365c1c194e1adf5",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/zsxx/254773/list/index.htm",
+      "title": "中国科学技术大学 李木军--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s697689787223bacf",
+      "url": "https://pmpi.ustc.edu.cn/2021/0706/c16665a516214/page.htm",
+      "title": "精密机械与精密仪器系2022级研究生招生导师名单",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.282Z",
+  "verified_at": "2026-12-31T06:01:39.339Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "6575f9521fff71cdff365f8cb0772f96e6ed78ca463119b1645a4084d83ca05b",
+  "audit": "截至2026-12-31，以read逐条打开任务清单5条URL，并打开个人主页全部相关子页（研究领域、论文3页、专利、科研项目及4条详情、授课信息2条详情、招生、学生、英文页）与系页；评课社区按姓名搜课程2页共12门，点评搜索1页共9条，教师页teacher/824，12个课程页全部打开。身份经教师名录JSON（a=8931，url=limujun，精密机械与精密仪器系/工程科学学院/副教授）、系副教授列表与系个人页、个人主页多源一致确认；合授课3600、3610、26617、27311均无评价，未归个人。近三年（2024—2026发帖/更新）公开可读学生体验帖共7条：《机械制图及CAD基础》3条（2025秋，#review-101423/#review-96900/#review-104669）、《机械设计基础I》3条（2025秋#review-101440，2023秋#review-83095/#review-83091，后两条2024年发布）、研究生《工程中的有限元》1条（2023秋#review-76011，2024-01-10发布）；另有2026秋匿名提问#review-106603（仅问签到次数，不作体验引用）；《机械设计基础I》2018秋#review-15071（2019年发布）仅作早期印象并注明超窗。19538页面标示4条点评/3人评价，公开仅渲染2条正文，另用?term=20241与?term=20221筛选各显示1条计数但无正文渲染，未推测。未使用平台AI总结、聚合评分或其他教师点评，未下载或转载附件，未披露学生身份。所有网站页面均以read读取，未创建浏览器标签，未开页无残留。",
+  "library": [
+    {
+      "id": "s6a27c0ef747dcc07",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.886Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd309d9763b6a6971",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:58.906Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4695346a922ff925",
+      "url": "https://pmpi.ustc.edu.cn/fjs_19781/list.htm",
+      "title": "工程科学学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.414Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s696b1a5f5e5dbf91",
+      "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414138/page.htm",
+      "title": "工程科学学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:53.913Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea4b9cfa06409092",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/lwcg/254764/list/index.htm",
+      "title": "中国科学技术大学 李木军--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s357fc64dfe13c760",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/kyxm/254767/content/9200.htm",
+      "title": "非接触式滚压印技术及其动态压模机理研究 - 科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s336b6a767e7f6501",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/skxx/254770/content/1029.htm",
+      "title": "工程中的有限元方法 - 授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3c4be494efb222ef",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/skxx/254770/content/1028.htm",
+      "title": "机械制图及CAD - 授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb7711006f6cc73d9",
+      "url": "https://icourse.club/teacher/824/",
+      "title": "李木军 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5837eba615f8196d",
+      "url": "https://icourse.club/course/25815/",
+      "title": "机械制图及CAD基础 2025秋学生原帖 review-104669（泉此方KONAKONA，2026-07-16）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfabaa3f8ad952a6b",
+      "url": "https://icourse.club/course/13624/",
+      "title": "机械设计基础I 2018秋学生原帖 review-15071（Alps，2019-08-22）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9a55d4fafd334c8f",
+      "url": "https://icourse.club/course/19538/",
+      "title": "工程中的有限元 2026秋匿名提问 review-106603（2026-10-09）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s116f5d3368f1cbdb",
+      "url": "https://icourse.club/course/19538/?term=20241",
+      "title": "工程中的有限元 2024秋学期筛选页（1条点评计数，无正文渲染）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb0b8900744184e9f",
+      "url": "https://icourse.club/course/19538/?term=20221",
+      "title": "工程中的有限元 2022秋学期筛选页（1条点评计数，无正文渲染）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3c89a50796bb5cfa",
+      "url": "https://icourse.club/course/26617/",
+      "title": "工程科学实践（郑航, 李木军, 刘志刚...）20901103 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb996f9341ffc4066",
+      "url": "https://icourse.club/course/27311/",
+      "title": "工程科学实践（郑航, 李木军, 刘志刚...）20901104 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5db927d6973f3196",
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/zsxx/254773/list/index.htm",
+      "title": "中国科学技术大学 李木军--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4fd355975163e10b",
+      "url": "https://pmpi.ustc.edu.cn/2021/0706/c16665a516214/page.htm",
+      "title": "精密机械与精密仪器系2022级研究生招生导师名单",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:01:39.339Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E6%9D%8E%E6%9C%A8%E5%86%9B",
+      "status": "confirmed",
+      "basis": "按姓名检索共 12 门课、2 页，课程署名均为“李木军”，全部指向同一教师条目 teacher/824；评课社区未出现第二位同名教师。"
+    },
+    {
+      "url": "https://icourse.club/teacher/824/",
+      "status": "confirmed",
+      "basis": "教师条目 824 名下的《机械制图及CAD基础》《工程中的有限元》分别对应官方主页授课信息《机械制图及CAD》《工程中的有限元方法》；《机械设计基础I》的开课单位为精密机械与精密仪器系，评论内容为机械制图与 AutoCAD，与本人教学方向一致。学校教师名录条目 a=8931 的 URL 指向 faculty.ustc.edu.cn/limujun，系副教授列表、系个人页与个人主页的出生年月、学历、工作经历一致（1976年1月生、2007年博士、2007—2009年博士后、2009年10月任副教授、两次访学）；合授课 3600/3610 与沈连婠、26617/27311 与郑航等多人合授且无点评，未归个人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "机械制图及CAD基础",
+      "code": "00950102",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25815/"
+    },
+    {
+      "name": "机械设计基础I",
+      "code": "ME200502",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2018秋",
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/13624/"
+    },
+    {
+      "name": "工程中的有限元",
+      "code": "MEEN6101P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19538/"
+    },
+    {
+      "name": "工程科学实践",
+      "code": "20901103",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26617/"
+    },
+    {
+      "name": "工程科学实践",
+      "code": "20901104",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/27311/"
+    },
+    {
+      "name": "工程中的有限元法",
+      "code": "PM0510301",
+      "terms": [
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/2180/"
+    },
+    {
+      "name": "机械制图及CAD(A1)",
+      "code": "009169",
+      "terms": [
+        "2017秋",
+        "2016秋",
+        "2015秋",
+        "2014秋",
+        "2013秋"
+      ],
+      "url": "https://icourse.club/course/3606/"
+    },
+    {
+      "name": "机械制图及CAD(A2)",
+      "code": "00917003",
+      "terms": [
+        "2017春",
+        "2016春",
+        "2015春",
+        "2014春"
+      ],
+      "url": "https://icourse.club/course/3615/"
+    },
+    {
+      "name": "机械制图及CAD(A1)",
+      "code": "00916901",
+      "terms": [
+        "2013春"
+      ],
+      "url": "https://icourse.club/course/3600/"
+    },
+    {
+      "name": "机械制图及CAD(A2)",
+      "code": "00917002",
+      "terms": [
+        "2011秋"
+      ],
+      "url": "https://icourse.club/course/3610/"
+    },
+    {
+      "name": "机械制图(非机类)",
+      "code": "00900401",
+      "terms": [
+        "2011春"
+      ],
+      "url": "https://icourse.club/course/3587/"
+    },
+    {
+      "name": "三维建模及仿真软件Solidworks",
+      "code": "009X3501",
+      "terms": [
+        "2010秋",
+        "2009秋"
+      ],
+      "url": "https://icourse.club/course/182/"
+    }
+  ]
+}

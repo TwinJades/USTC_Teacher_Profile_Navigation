@@ -1,0 +1,165 @@
+{
+  "author": "TwinJades",
+  "overview": "周选择是中国科学技术大学集成电路学院（国家示范性微电子学院）特任副研究员，所在学院属信息与智能学部 [1, 2]。学院师资列表把他列在“特任副研究员”一栏，研究方向是宽带隙半导体材料与器件；个人主页进一步写明，他的研究聚焦超宽禁带氧化镓（β-Ga₂O₃）材料与功率器件 [1, 3]。他 2018 年 9 月起在本学院攻读电子科学与技术硕博学位，2023 年 7 月至 2025 年 6 月留校做博士后，2025 年 7 月起任特任副研究员 [3]。",
+  "sections": [
+    {
+      "title": "研究方向",
+      "text": "氧化镓禁带宽度大、击穿场强高，还能用熔体法生长，在成本上比 SiC、GaN 更有潜力。难点在于氧化镓的 p 型掺杂仍难实现，同质 PN 结和增强型（常关）器件因此不易做，功率品质因数也受到限制。围绕这个问题，周选择和团队一方面引入 p 型 NiO 形成异质结，另一方面用氧退火或氮离子注入制作电流阻挡层 [4, 5]。\n\n2021 年，他用 TCAD 仿真研究横向掺杂变化对 β-Ga₂O₃ MOSFET 性能的影响。2022 年，团队用氧气氛围退火在表面形成补偿缺陷高阻层，研制出增强型 U 形槽栅垂直 MOSFET；同年 ISPSD 会议论文把 p 型 NiO 与凹槽栅结合，做出常关型异质结场效应晶体管，报告阈值电压 0.9 V、击穿电压 980 V [3, 4, 5]。2023 年，团队又用氮离子注入制作电流阻挡层，垂直槽栅 MOSFET 的饱和电流密度为 702.3 A/cm²，导通电阻为 10.4 mΩ·cm²；通过调节注入浓度，击穿电压可达到 534 V [4]。学院新闻写明，周选择是氧退火 APL 论文的第一作者，马永健是氮离子注入 EDL 论文的第一作者；学校新闻网写明，周选择是 ISPSD 异质结论文的第一作者 [4, 5]。他的主页还列出双势垒肖特基二极管和大面积多指 MOSFET 自热效应等论文 [3]。\n\n据个人主页，他在 IEEE EDL、IEEE TED、APL、ISPSD 等期刊和会议发表文章 30 余篇，主持国自然青年、科技委、中电科项目等，研究成果入选 2024 年度中国第三代半导体十大进展 [3]。"
+    },
+    {
+      "title": "招生与进组信息",
+      "text": "个人主页没有列出本年度的研究生招生名额、是否接收本科生进组，以及进组后的具体分工。公开材料未提及这些内容，不代表他不招或不接收；有意向的学生可以通过主页公开的邮箱 zhouxz@ustc.edu.cn 联系，并以学院当年的招生目录和通知为准 [3]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "截至 2026 年 12 月 30 日，按姓名在 USTC 评课社区检索，没有找到完全匹配的教师页或课程页，2024 年以来也没有可归属到周选择名下的学生原帖，因此本文未纳入可核实的学生评价 [6, 7]。这只能说明评课社区缺少可核实记录，不能据此推断他无人评价，也不足以判断课堂节奏、作业量、考试或给分。学校公开课表页面本次未能正常打开，他是否以助教、讲座或临时授课等形式参与教学，也无法从现有公开页面确认。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s3e1c58233c073e82",
+      "url": "https://sme.ustc.edu.cn/trfyjy/list.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 特任副研究员",
+      "fetched_at": "2026-12-29T16:45:55.970Z",
+      "content_hash": "391ba6ef970047c8221bbe912c86799dc3ac8d9230dcf77969eee29571a5a5e2",
+      "coverage": "structured",
+      "evidence_hash": "cdb99fe13661b62ef0d60d862c37f737589d47c020c055cbb82128e48609e741"
+    },
+    {
+      "source_id": "s75e2f580aada9b85",
+      "url": "https://www.ustc.edu.cn/yxjs.htm",
+      "title": "院系介绍-中国科学技术大学",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d8997c760d5a07b",
+      "url": "https://sme.ustc.edu.cn/2023/0925/c31014a613312/page.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 特任副研究员",
+      "fetched_at": "2026-12-30T11:40:34.463Z",
+      "content_hash": "abe20a6cbd8997fa4a532285070f531b490534eb7e2682be8db6cf0a633f3b01",
+      "coverage": "full",
+      "evidence_hash": "20400a163c7010a963ff76121a336dc38a4df4418b52e71723fc26ba48445930"
+    },
+    {
+      "source_id": "sa4612c46b1a72c8c",
+      "url": "https://sme.ustc.edu.cn/2023/0113/c30866a720918/page.htm",
+      "title": "中国科大研制出氧化镓垂直槽栅场效应晶体管",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa771006d0840acd1",
+      "url": "http://news.ustc.edu.cn/info/1055/79294.htm",
+      "title": "中国科大在氧化镓功率电子器件领域取得重要进展-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8e8de20f8fd7b06",
+      "url": "https://icourse.club/search/?q=%E5%91%A8%E9%80%89%E6%8B%A9",
+      "title": "搜索课程「周选择」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s986faab907b5a536",
+      "url": "https://icourse.club/search-reviews/?q=%E5%91%A8%E9%80%89%E6%8B%A9",
+      "title": "搜索点评「周选择」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.887Z",
+  "verified_at": "2026-12-30T12:28:02.701Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "91c48f56c4dff0f55f19feb6c610ea18a54303c98536d0cb24f44a15f48080d6",
+  "audit": "首版。统领独立打开清单全部URL及正文引用页：微电子学院“特任副研究员”列表1页共6人，链接至周选择个人页并全文核对；校“院系介绍”确认该院现名“集成电路学院、国家示范性微电子学院”并属信息与智能学部；院新闻（2023-01-13）与校新闻网（2022-05-25）核实氧化镓垂直槽栅与ISPSD异质结论文的教师贡献、第一作者和器件数据。评课社区：课程搜索“周选择”2页共17门，页面提示无完全匹配，全部为外科学、儿科学、医患沟通等读音相近课程且教师名单无本人；点评搜索1页2条，仅因“第二周选择退课”“每周选择+应用”字样命中，属词语巧合。未发现周选择的评课教师页或课程页，2024–2026年可归属课程0门、学生原帖0条；未使用评分、平台AI总结、其他教师点评、受限或撤回内容。限制：学校公开课表页面读取时返回HTTP 502，综合教务系统需统一身份认证登录，无法核对助教、讲座或临时授课。全程仅用read与一次性HTTP，未打开浏览器标签，无残留。",
+  "library": [
+    {
+      "id": "sb82adaa94ed3e79c",
+      "url": "https://sme.ustc.edu.cn/trfyjy/list.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 特任副研究员",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.970Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se5634e20d3cb9c70",
+      "url": "https://www.ustc.edu.cn/yxjs.htm",
+      "title": "院系介绍-中国科学技术大学",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa09fa69d1cdabe18",
+      "url": "https://sme.ustc.edu.cn/2023/0925/c31014a613312/page.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 特任副研究员",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:34.463Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s11f190d61cc2d87e",
+      "url": "https://sme.ustc.edu.cn/2023/0113/c30866a720918/page.htm",
+      "title": "中国科大研制出氧化镓垂直槽栅场效应晶体管",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1ce4c7dc9e080906",
+      "url": "http://news.ustc.edu.cn/info/1055/79294.htm",
+      "title": "中国科大在氧化镓功率电子器件领域取得重要进展-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:28:02.701Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%91%A8%E9%80%89%E6%8B%A9",
+      "status": "rejected",
+      "basis": "按全名检索未出现完全匹配的课程或教师页，未产生评课教师页候选；课程搜索共2页17门，均为读音或写法相近的无关课程，教师名单均无周选择。点评搜索仅2条含“选择”字样的无关结果，与本人无关。"
+    }
+  ],
+  "courses": []
+}

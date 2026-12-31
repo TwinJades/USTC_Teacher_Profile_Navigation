@@ -1,0 +1,397 @@
+{
+  "author": "TwinJades",
+  "overview": "高纬是中国科学技术大学精密机械与精密仪器系副教授、硕士生导师，2026 年 4 月起任现职；此前他在同一院系任特任副研究员（2022.04–2026.03）和博士后（2020.03–2022.03），博士毕业于佛罗里达州立大学机械工程专业，本科就读于西北工业大学机械设计制造及其自动化专业 [1]。系里教师页介绍他的研究为仿生机器人的系统集成和运动控制，目标是提升机器人的高动态运动能力和环境交互鲁棒性；他自己的说法更简短：提高机器人运动性能，缩小与生命体的差距 [1, 2]。他本科毕设时接触过腿式机器人，工作两年后辞职出国读研，在个人主页里提到是不想长期做重复性的工作 [3]。",
+  "sections": [
+    {
+      "title": "研究方向",
+      "text": "学校科研主页把方向分作两条：腿式机器人（双足/人形、四足机器人的仿生设计集成和全身运动控制）与移动机械臂（非结构化环境下的多模态感知和灵巧操作）[4]；个人站则概括为“鲁棒腿足式移动”和“多模态移动操作”[5]。\n\n腿式机器人这条线，早期工作基于降阶模型做动力学分析和优化控制：用直流无刷电机直驱的对称五连杆单足实现 3.8 m/s 跳跃，也研究过浅滩、雪地、草丛等大阻力地面上的跳跃策略 [6, 7]。到中科大后，工作对象扩展到多关节整机和复杂步态：双足机器人 RobBIE 用解耦的混合零动力学和混合线性倒立摆实现稳定行走 [8]；四足机器人 STRAY 用基于足端预设轨迹的强化学习，在小跑或跳跑中做主动脊柱控制 [9]；宇树 A1 平台上有结合步态对称性奖励和地形随机化的强化学习 [10]，也有从动物运动捕捉数据学习移动风格、并在下游任务中沿用的模仿学习 [11]；带两自由度脊柱的 QuadSpine 用双刚体模型的预测控制实现稳定小跑 [12]。近两年的论文和项目还涉及双足人形强化学习行走、融合多模态感知的人形运动控制、轮足复合机器人预测控制，以及人形机器人跨形态动作重定向等 [5]。\n\n科研项目包括“基于地面阻抗自感知的腿式运动实时优化控制研究”（国家自然科学基金青年科学基金，2022.01–2024.12，主持）、“面向高动态行为的双足人形机器人全身运动控制”（先进越野系统技术全国重点实验室开放基金，2024.01–2025.12，主持）和“双足人形机器人整机集成与控制”（企业横向，2025.03–2026.02，主持）等 [4]。系里还记载他发表 SCI/EI 论文 40 余篇，获 IEEE 国际会议最佳论文奖 1 次、提名奖 2 次 [2]。\n\n移动操作这条线的例子更“干活”：用惯性测量单元和微型马达组合的“遥操作套袖”，可以遥操作机械臂并反馈末端执行器受力 [13]；人形机器人则用基于 Transformer 的视觉伺服，把电动螺丝刀头对准螺丝头凹槽 [14]。对应项目有“面向工业应用的具身智能灵巧操作技术研发与示范应用”（安徽省省级科技创新攻坚计划，2025.12–2028.12，主持）和“具有可变空间构型和指尖刚度的高效末端执行器研究”（国家科技重大专项子课题，2026.03–2029.02，主持）[4]。他列出的专利涉及特征对齐视觉伺服、双足人形轨迹控制、轮足复合机器人、遥操作力反馈等 [5]。更早的一段工程经历是救援机器人：2020 年他作为领队带“撼地者”获首届“智创杯”前沿技术挑战赛锦标赛冠军 [2]。"
+    },
+    {
+      "title": "课题组与学生",
+      "text": "系里教师页写明高纬是硕士生导师 [2]，公开材料没有列出当年的招生名额和报考要求。本科生能看到的入口主要是竞赛和科研项目：作为指导老师，他带学生获 RoboMaster 2025 机甲大师超级对抗赛区域赛（中部）第一名、全国赛第二名，RoboMaster 2024 区域赛（东部）一等奖、全国赛二等奖，以及 2021 年“互联网+”大学生创新创业大赛安徽省金奖、全国铜奖 [2]。个人站日志记录了几届本科生完成大学生创新创业项目，以及 2024 至 2026 年多名硕士、本科生通过毕业答辩 [15]。“当前研究合作者”一栏里既有博士生、硕士生，也有本科生，页面没有说明本科生进组的具体方式或条件 [16]。实验室在 2026 年秋季把服务器升级为 3 块 RTX 5090，用 LXD 给每位成员开独立容器，可通过 SSH 或远程桌面接入，配置文档公开在个人站上 [17]。"
+    },
+    {
+      "title": "课程与学生评价",
+      "text": "学校个人主页的“教学培养”栏目前是空的，没有列出课程 [18]。评课社区上，他名下只有一门课：**2026秋**《机器人学基础》（课程号 ME201701），3.0 学分、理论课、专业基础课，开课单位为精密机械与精密仪器系，由董二宝和高纬合授；课程页把它列在工程科学学院和少年班学院机器人工程方向 2024 至 2026 级培养方案的三年级秋季专业基础课中 [19]。\n\n截至 2026 年 12 月 30 日，评课社区能归属到他的学生点评只有 1 条，由匿名用户于 2026 年 11 月 1 日发布，对应 **2026秋** 学期；2024、2025 两个自然年没有他名下的课程或公开点评 [19, 20]。这位学生认为“两位老师很优秀”，但课程难度不小：对线性代数基础的熟练度有要求，对力学也有要求，后面还涉及 Linux 相关内容，内容相当丰富。他觉得这是工院第一次开设这门课，24 级学生像“小白鼠”；主要意见是讲课顺序比较乱，没有按课本顺序讲 [21]。发帖时他明确说还没考试，页面上“给分超好”的标签是乱填的、没有参考价值 [21]。\n\n这条反馈针对的是两位老师合授的课程整体，没有区分各自的讲课部分，样本也只有一学期、一位学生；它能提示选课时留意线性代数、力学和 Linux 的要求，但不足以判断高纬个人的讲课风格、作业负担、答疑或评分方式 [19, 21]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd55948015de929de",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.366Z",
+      "content_hash": "a6a3c9d6c75252b293509306037ef2a07476b2785b2caad023b25a39b7691a69",
+      "coverage": "full",
+      "evidence_hash": "021cfcb2abadd47c8b7a8329b32f3a5c07321003c75e2068f26fe713cb243019"
+    },
+    {
+      "source_id": "s3809510f21d57934",
+      "url": "https://pmpi.ustc.edu.cn/2026/0723/c19781a748416/page.htm",
+      "title": "工程科学学院 · 副教授",
+      "fetched_at": "2026-12-30T11:40:33.678Z",
+      "content_hash": "20da81c5cef1c9221f467f01178f2ba7b21d52d53726c18531c0812a53c68b88",
+      "coverage": "full",
+      "evidence_hash": "26825149c5d90d22b0f8c3e4e03f1248aeca13022eaec4a1d1eeee25e20e51e8"
+    },
+    {
+      "source_id": "s762322f76195e640",
+      "url": "https://weigao.space/whyCN.html",
+      "title": "何因 - 高纬",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see5c39393a96b270",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/zdylm/27146/list/index.htm",
+      "title": "中国科学技术大学 高纬--个人主页--科学研究",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s290a095abe375a16",
+      "url": "https://weigao.space/whatCN.html",
+      "title": "何事 - 高纬",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf9c5b3269dcc0792",
+      "url": "https://weigao.space/indexWelcome08.html",
+      "title": "欢迎页 - 单足力优化跳跃",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se49d54fab9c44e33",
+      "url": "https://weigao.space/indexWelcome09.html",
+      "title": "欢迎页 - 单足大阻力跳跃",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a3036ae04351fa6",
+      "url": "https://weigao.space/indexWelcome06.html",
+      "title": "欢迎页 - 双足机器人",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5d4df4fb183d91f5",
+      "url": "https://weigao.space/indexWelcome05.html",
+      "title": "欢迎页 - 脊柱四足一代",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8790fffd510da97",
+      "url": "https://weigao.space/indexWelcome07.html",
+      "title": "欢迎页 - 学习对称四足移动",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s48b8c98d511fc7cc",
+      "url": "https://weigao.space/indexWelcome04.html",
+      "title": "欢迎页 - 风格模仿学习",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s12f17c30d7152e78",
+      "url": "https://weigao.space/indexWelcome02.html",
+      "title": "欢迎页 - 脊柱四足二代",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b98741ae92d45af",
+      "url": "https://weigao.space/indexWelcome03.html",
+      "title": "欢迎页 - 遥操作套袖",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s025766cd6e48270b",
+      "url": "https://weigao.space/",
+      "title": "欢迎页 - 微小特征对齐",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s79b988c310cf525a",
+      "url": "https://weigao.space/indexCN.html",
+      "title": "主页 - 高纬",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb4f6bb54a87a09b5",
+      "url": "https://weigao.space/whoCN.html",
+      "title": "何人 - 高纬",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s43157733007600ee",
+      "url": "https://weigao.space/how/how_to_configure_a_high-performance_server_for_lab_research_202609/proceduresCN_202609.html",
+      "title": "如何配置高性能服务器用于实验室科研？202609版",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s936ba406ba7d0515",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/zdylm/27147/list/index.htm",
+      "title": "中国科学技术大学 高纬--个人主页--教学培养",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa939b916c9f7276b",
+      "url": "https://icourse.club/course/27122/",
+      "title": "机器人学基础（董二宝, 高纬） - USTC评课社区",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s180c897c05c4c64e",
+      "url": "https://icourse.club/teacher/19216/",
+      "title": "高纬 - USTC评课社区",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf696b59e9b098d11",
+      "url": "https://icourse.club/course/27122/#review-106745",
+      "title": "匿名用户 2026秋《机器人学基础》点评 - USTC评课社区",
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.808Z",
+  "verified_at": "2026-12-30T12:10:51.756Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "c23dbc59cf82ed65c2fb42c3d4f8e18ab0d550b2c2a49e5499b0b2a206b57355",
+  "audit": "三份独立作者稿（author-k/author-q/author-m）并读后由统领对照原页终审。本人逐一打开清单 7 条原始 URL：faculty 高级检索 JSON 中确认唯一“高纬”条目（unit=精密机械与精密仪器系，prorank=副教授，gtutor=硕士生导师，collegeName=工程科学学院）；faculty 个人主页、科研页、教学培养页（正文“暂无内容”）；pmpi 副教授名录（19 人 2 页，仅 1 位高纬，董二宝同页）与高纬详情页；weigao.space 欢迎页及轮播 10 页、indexCN、whatCN、whoCN、whyCN、howCN、whenCN 与 202609 服务器配置页；icourse 姓名搜课、搜点评、教师页 19216、课程页 27122（含 review-106745 原帖），并搜课程名“机器人学基础”“机器人学”。评课社区覆盖 2024、2025、2026 三个自然年：可归属高纬的课程仅《机器人学基础》2026秋一门，公开点评仅 1 条（匿名，2026-11-01 11:36:17，学期中发布，学生自述尚未考试、给分标签为乱填无参考价值，故未采用其给分评价）；2024、2025 年无高纬名下课程页或点评。该点评评的是董二宝、高纬合授课程整体，未区分各自教学，正文明确不作个人归因并交代样本量 1。未转载原帖全文、未采集或使用受限/撤回内容、未使用平台 AI 总结或评分推测，也未使用董二宝名下其他课程点评。作者稿中作者-k 将处于实质审查阶段的准直驱电机专利误归“已授权”，终稿已删去该列举；作者-m 提到的培养方案闭卷笔试及“腿式机器人技术”选修课因仅见于用户维护的培养方案页面且与教师归属无证，终稿未纳入。三位作者均报告全程仅用 read 未开浏览器标签，均已完成交稿并释放调度角色；关页情况：未开页、已关净。",
+  "library": [
+    {
+      "id": "s3e42db158a8eb8b7",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.366Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd8fc8773be61f319",
+      "url": "https://pmpi.ustc.edu.cn/2026/0723/c19781a748416/page.htm",
+      "title": "工程科学学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:33.678Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s379576df4ac316c1",
+      "url": "https://weigao.space/whyCN.html",
+      "title": "何因 - 高纬",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s970630dea96fa846",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/zdylm/27146/list/index.htm",
+      "title": "中国科学技术大学 高纬--个人主页--科学研究",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5d51a09219b5b720",
+      "url": "https://weigao.space/whatCN.html",
+      "title": "何事 - 高纬",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88d1ed8d03b46aac",
+      "url": "https://weigao.space/indexWelcome08.html",
+      "title": "欢迎页 - 单足力优化跳跃",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7d8558f2e87f0157",
+      "url": "https://weigao.space/indexWelcome09.html",
+      "title": "欢迎页 - 单足大阻力跳跃",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa33726381612e431",
+      "url": "https://weigao.space/indexWelcome06.html",
+      "title": "欢迎页 - 双足机器人",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8d15ae69fa93b968",
+      "url": "https://weigao.space/indexWelcome05.html",
+      "title": "欢迎页 - 脊柱四足一代",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s16525903db177eb0",
+      "url": "https://weigao.space/indexWelcome07.html",
+      "title": "欢迎页 - 学习对称四足移动",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s994d74dfa0599a82",
+      "url": "https://weigao.space/indexWelcome04.html",
+      "title": "欢迎页 - 风格模仿学习",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se8b4f92ab9bc7f4e",
+      "url": "https://weigao.space/indexWelcome02.html",
+      "title": "欢迎页 - 脊柱四足二代",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc227c894c1ddfb65",
+      "url": "https://weigao.space/indexWelcome03.html",
+      "title": "欢迎页 - 遥操作套袖",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5af413afd4c76f70",
+      "url": "https://weigao.space/",
+      "title": "欢迎页 - 微小特征对齐",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0639141a11f9d568",
+      "url": "https://weigao.space/indexCN.html",
+      "title": "主页 - 高纬",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa9a2afcb28612912",
+      "url": "https://weigao.space/whoCN.html",
+      "title": "何人 - 高纬",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfd7e116cffe59198",
+      "url": "https://weigao.space/how/how_to_configure_a_high-performance_server_for_lab_research_202609/proceduresCN_202609.html",
+      "title": "如何配置高性能服务器用于实验室科研？202609版",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5fa82bfe29b86c25",
+      "url": "https://faculty.ustc.edu.cn/weigao/zh_CN/zdylm/27147/list/index.htm",
+      "title": "中国科学技术大学 高纬--个人主页--教学培养",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sce5c40041fb771c4",
+      "url": "https://icourse.club/course/27122/",
+      "title": "匿名用户 2026秋《机器人学基础》点评 - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07cfe60b25cebf9a",
+      "url": "https://icourse.club/teacher/19216/",
+      "title": "高纬 - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:10:51.756Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/19216/",
+      "status": "confirmed",
+      "basis": "评课社区教师页 19216 未填外链（教师主页显示“暂无”），按独立字段交叉核实：其唯一课程页 course/27122 开课单位为精密机械与精密仪器系；合授教师董二宝经精密机械与精密仪器系副教授名录（pmpi.ustc.edu.cn/fjs_19781/list.htm）与教师详情页确认同系副教授、硕士生导师；该课 2026 秋开设，与本档案教师 2026.04 起任该系副教授、2026.07 系页更新（研究方向仿生机器人、腿式机器人、移动机械臂）时间与内容吻合。全站按姓名搜索仅此 1 门课、1 条点评；搜点评另 1 条“高纬”命中为《高层大气环境》中“高纬能量注入”，与教师无关已排除。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "机器人学基础",
+      "code": "ME201701",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27122/"
+    }
+  ]
+}

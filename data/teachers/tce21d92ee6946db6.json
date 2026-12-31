@@ -76,11 +76,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/limujun/zh_CN/index.htm",
       "id": "sf580db0d459b9c7b",
-      "fetched_at": "2026-12-29T16:36:38.121Z",
+      "fetched_at": "2026-12-30T11:40:58.906Z",
       "content_hash": "f2c27387fdb103d44a8e5aa5e20474cc7e7c42bd191ae2ce98ccab61854ed8f6",
       "fulltext": true,
       "facts": {
@@ -176,6 +176,93 @@
       "collector": "detail",
       "anchors": [
         "tce21d92ee6946db6"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/2020/0307/c19781a414138/page.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 副教授",
+      "id": "s34f1f4cf055bf01a",
+      "fetched_at": "2026-12-30T11:40:53.913Z",
+      "content_hash": "17ab782bbc7097d97a5482cf4e1f44c89ec48e7253de75737918deb14e164a77",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "李木军"
+        ],
+        "directions": [
+          "数字化设计，超精密加工，光学制造，3D打印技术",
+          "主要研究兴趣在于多尺度、多材料三维微纳结构的设计、应用及其非传统加工技术。结合光刻",
+          "超精密加工",
+          "D打印",
+          "DMD数字光调控等先进技术",
+          "研究和发展了多种以精密成型技术为基础的非传统加工方法",
+          "包括滚动型微纳米压印技术",
+          "光学玻璃元件的多尺度精密热压成型",
+          "有限元工程计算及工艺过程仿真等。"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "lmn@ustc.edu.cn"
+        ],
+        "education": [
+          "1995.09－2000.06 中国科学技术大学 精密机械与精密仪器系 学士 2000.09－2003.06 中国科学技术大学 精密机械与精密仪器系 硕士 2004.02－2007.06 中国科学技术大学 精密机械与精密仪器系 博士"
+        ],
+        "experience": [
+          "2007-2009 同步辐射国家实验室 博士后 2012-2013 美国俄亥俄州立大学 访问学者 2018-2019 美国南加州大学 访问学者 2009-至今 中国科学技术大学 副教授"
+        ],
+        "recruitment": [
+          "主要论著：",
+          "近五年论文发表情况：",
+          "YuxuanSun, Wei Tian, Tao Zhang, Peng Chen, Mujun Li*. Strength and Toughness Enhancement in 3d Printing via Bioinspired Tool Path. Materials and Design, Volume 185: 108239 (2020).",
+          "Tao Zhang, Mujun Li*, Huichun Ye, Cuicui Shi.Ultra-long and high uniform optical needle generated with genetic algorithm based multifocal positions optimization. Optics communications, https://doi.org/10.1016/j.optcom.2019.125178, (2019).",
+          "Chen Yang, Mujun Li*, Jianping Wang, Huichun Ye, Jinfeng Qiu. Residual layer assisted demolding in roll-to-roll UV imprint lithography. Microelectronic Engineering, Volume 217: 111110 ( 2019).",
+          "Shengzhou Huang, Mujun Li*, Lei Wang, Yongsheng Su and Yi Liang.Precise fabrication of large-area microstructures by digital oblique scanning lithography strategy and stage self-calibration technique. Applied Physics Express, 12(9): 096501 (2019)",
+          "Shengzhou Huang, Mujun Li*, Lei Wang, Yongsheng Su and Yi Liang. A self-calibration method with high-accuracy and low-cost for large-area motion stage based on digital grating projection mode. Applied Physics Express, 12(12): 126503 (2019)",
+          "Tao Zhang, Mujun Li*, Jinfeng Qiu, Cuicui Shi, and Peng Chen, Multiple foci modulation with controllable positions and intensity ratios through decomposed optimization, Opt. Lett. 44, 2354-2357 (2019)",
+          "Xiaona Huang, Qiliang Wang, Honglun Yang, Shuai Zhong, Dongsheng Jiao, Kaili Zhang, Mujun Li*, Gang Pei*. Theoretical and experimental studies of impacts of heat shields on heat pipe evacuated tube solar collector. Renewable Energy, Volume 138, 2019, Pages 999-1009, https://doi.org/10.1016/j.renene.2019.02.008.",
+          "Junjie Zhu, Mujun Li*, Jinfeng Qiu, Chao Ji, Jianping Wang, and Huichun Ye. Fabrication of 100% fill-factor aspheric microlens array by dose-modulated lithography and low temperature thermal reflow. Microsystem Technologies, 2018, DOI: 10.1007/s00542-018-4226-2.",
+          "Jinfeng Qiu, Mujun Li*, Huichun Ye, Chen Yang, Cuicui Shi. Fabrication of high fill factor cylindrical microlens array with isolated thermal reflow. Applied Optics, Vol. 57, Issue 25, pp. 7296-7302 (2018).",
+          "Jinfeng Qiu, Mujun Li*, Huichun Ye, Junjie Zhu, Chao Ji. Fabrication of high fill-factor microlens array using spatially constrained thermal reflow. Sensors & Actuators: A. Physical, Volume 279, Pages 17–26, 2018 (DOI: 10.1016/j.sna.2018.05.039).",
+          "Chao Ji，Mujun Li *，Jinfeng Qiu，Junjie Zhu，Huichun Ye. Fabrication of seamless roller mold with smooth surface microstructures by rotation lithography and reflow process. Micro & Nano Letters, 2018, DOI: 10.1049/mnl.2018.0155",
+          "Qiu, Jinfeng; Li, Mujun*; Zhu, Junjie; Ji, Chao. Fabrication of microlens array with well-defined shape by spatially constrained thermal reflow. Journal of Micromechanics and Microengineering, 2018, 28(8): 085015, DOI:10.1088/1361-6439/aabd1d",
+          "Huichun Ye, Zhaolou Cao, Mujun Li*. Rapid fabrication of semiellipsoid microlenses using 3D-printing and Roll-to-Roll imprinting process，Microsystem Technologies, Volume 24, Issue 8, pp 3437–3441, 2018，DOI: 10.1007/s00542-018-3737-1",
+          "Jianping Wang, Mujun Li*, Jinfeng Qiu and Youquan Zhou. Filling Angle and its effect on filling process in roll-to-roll ultraviolet imprint lithography. Journal of Micromechanics and Microengineering, vol. 28, issue 3: 035011, 2018",
+          "Shengzhou Huang, Mujun Li*, Lianguan Shen, Jinfeng Qiu, Youquan Zhou. Fabrication of high quality aspheric microlens array by dose-modulated lithography and surface thermal reflow. Optics and Laser Technology, Volume 100, 1 March 2018, Pages 298–303.",
+          "Shengzhou Huang, Mujun Li* , Lianguan Shen, Jinfeng Qiu, Youquan Zhou. A simple method for shape modulation in microlens array fabrication via spin-coating process. Microsystem Technologies, 24(4), 1885-1889. 2018.",
+          "Zhou Youquan, Li Mujun*, Shen Lianguan, Ye Huichun, Wang Jianping, Huang Shengzhou. Effect of resin accumulation on filling process in roll-to-roll UV imprint lithography[J]. Journal of Vacuum Science & Technology B, 2017, 35(3): 031602 (Cover Story).",
+          "Huang Shengzhou, Li Mujun*, Shen Lianguan, Qiu Jinfeng, Zhou Youquan. Flexible fabrication of biomimetic compound eye array via two-step thermal reflow of simply pre-modeled hierarchic microstructures[J]. Optics Communications, 2017, 393: 213-218.",
+          "Huang Shengzhou, Li Mujun*, Shen Lianguan, Qiu Jinfeng, Zhou Youquan. Improved slicing strategy for digital micromirror device-based three-dimensional lithography with a single scan[J]. Micro & Nano Letters, 2017, 12(1): 49-52.",
+          "Huichun Ye, LianguanShen, Mujun Li*, Likai Li. A microlens array with different focal length fabricated by roll to roll UV lithography. Polymers & Polymer Composites, Vol. 26, No. 2, 2018",
+          "Yang Hu, Lianguan Shen, Jian Zhou and Mujun Li. Numerical Study of Temperature Distribution Control in Precision Glass Molding Furnace. International Journal of Precision Engineering and Manufacturing, Vol. 19, No. 6, pp. 829-835,2018.",
+          "Hujun Wang, Jinghua Liu, Xu Zheng, Xiaohui Rong, Xuwei Zheng, Hongyu Peng, Zhanghua Silber-Li, Mujun Li & Liyu Liu. Three-dimensional virtual surgery models for percutaneous coronary intervention (PCI) optimization strategies. Scientific Reports, 5:10945, 2015.",
+          "Zhou, Jian; Li, Mujun; Hu, Yang; Shi, Tianyi; Ji, Yueliang; Shen, Lianguan. Numerical Evaluation on the Curve Deviation of the Molded Glass Lens[J]. Journal of Manufacturing Science And Engineering-Transactions Of The ASME. 136(5): 051004, 2014.",
+          "承担科研项目",
+          "国家自然科学基金面上项目《非接触式滚压印技术及其动态压模机理研究》（51475442），2015年—2018年，主持；",
+          "国家自然科学基金青年基金项目《基于同步辐射光刻的大深宽比微结构滚压印技术研究》（50905173），2010年-2012年，主持；",
+          "教育部中央高校基本科研业务费青年创新基金《非球面玻璃透镜的精密热压成型关键技术研究》，2011年—2012年，主持。",
+          "中国博士后科学基金《基于同步辐射光刻的具有大高宽比微结构的滚动热压印压模加工技术研究》(20080430773)，2008年-2010年，主持.",
+          "国家自然科学基金面上项目《基于准LIGA技术的MEMS制造误差修正方法计算机仿真研究》 (60473133)，2005年-2007年，参与.",
+          "国家自然科学基金面上项目《加速器大功率同轴负载研制及高功率微波吸收材料特性研究》（10775128），2008年-2010年，参与.",
+          "国家自然科学基金面上项目《多尺度精密玻璃透镜的热压成型技术研究》（51075381） 2011年-2013年，参与.",
+          "专利情况 已授权发明专利3项，另有4项发明专利已受理",
+          "3、中国博士后科学基金《基于同步辐射光刻的具有大高宽比微结构的滚动热压印压模加工技术研究》(20080430773)，2008年-2010年，主持."
+        ],
+        "groups": [
+          "2007-2009年在国家同步辐射国家实验室",
+          "同步辐射国家实验室"
+        ],
+        "ids": [
+          "email:lmn@ustc.edu.cn"
+        ],
+        "birth_year": 1976
+      },
+      "collector": "detail",
+      "anchors": [
+        "tce21d92ee6946db6",
+        "email:lmn@ustc.edu.cn"
       ]
     }
   ]

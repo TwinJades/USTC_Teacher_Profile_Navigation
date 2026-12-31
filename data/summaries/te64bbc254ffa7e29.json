@@ -1,0 +1,369 @@
+{
+  "author": "TwinJades",
+  "overview": "何欣是中国科学技术大学科技商学院、管理学院金融学特任副教授，管理学院页面列其所属统计与金融系 [1]。他 2018 年本科毕业于上海交通大学工业工程系，2022 年在香港城市大学管理科学系获博士学位，英文页面写明他 2024 年加入中国科大 [1, 2]。教师个人主页标注硕士生导师；学校教师名录的检索条目则把单位写为科技商学院、先进技术研究院，职称记为“特任副研究员”[3, 4]。他的研究兴趣包括金融人工智能、资产定价、分布式金融、量化投资和中国市场，方法上结合计量经济学、机器学习与大语言模型 [1]。管院页面给出的邮箱是 xin.he@ustc.edu.cn，办公地点在国际金融研究院 1 号楼 609 室 [1]。",
+  "sections": [
+    {
+      "title": "研究：用树模型和机器学习做资产定价",
+      "text": "他的代表性成果是 2025 年发表在 Journal of Financial Economics 的 “Growing the Efficient Frontier on Panel Trees”，合作者为 Lin William Cong、Guanhao Feng、Jingyu He [1]。论文提出一类名为 P-Trees 的树模型，用来分析非平衡的个股收益面板，在引入经济逻辑指导的同时保持可解释性。按论文摘要，P-Trees 构造的测试资产能明显推进均值—方差有效前沿，其切线组合可作为交易因子并复现定价核，在投资和横截面定价上优于常用的可观测及潜在因子模型；在保持稀疏性的前提下，其样本外夏普比率接近只有过度参数化大模型才能达到的水平 [5]。这项工作的通俗介绍《面板树拓展有效前沿》刊于 2025 年 10 月《清华金融评论》第 143 期 [1]。管院页面把 2022 年 INQUIRE Europe 研究资助奖和 2024 年 IQAM 研究奖列在这篇论文条目下 [1]。\n\n另一条线是公司债券与收益预测。他与 Guanhao Feng、Yanchu Wang、Chunchi Wu 合作的 “Predicting Individual Corporate Bond Returns” 2025 年发表于 Journal of Banking and Finance，题目指向单只公司债券的收益预测，公开页面没有给出摘要 [1]。管院研究成果页还列出另外三篇期刊论文：与 Yihui Chen、Haoyuan Wei 合作的交叉持股与中国企业疫情韧性（International Review of Finance，2025）；关于卖空与企业 ESG 表现的 “The Sustainable Value of Market Discipline”（International Review of Finance，2026）；以及 “The risk of finance words”（Asia-Pacific Journal of Accounting & Economics，2026）[6]。\n\n在研项目延续“交叉预测”这条线。他主持 2026 年国家自然科学基金青年科学基金项目（C 类）“交叉预测网络下的投资组合研究”，执行期为 2027 年 1 月至 2029 年 12 月；2025 年获 INQUIRE Europe 资助，研究交叉可预测性的理论与证据；同年主持校级青年创新基金“实证资产定价中的交叉预测研究：理论与应用”和全球合作拓展培育基金项目“面板树对公司债券定价”[1]。他还在 2026 年主持一项校级研究生教改项目，面向科研能力培养改造《实证资产定价》课程 [1]。"
+    },
+    {
+      "title": "团队与招生",
+      "text": "他所在的研究团队 MLFINA 定位于量化基本面投资（quantamental investment），学术与业界应用并重，并在 GitHub 公开分享研究代码和数据 [7]。团队主页列出的教师成员为同在管理学院任金融学教职的 Yuanzhi Wang 与何欣，研究学生名单包括 12 名研究生和 2 名本科生，分布在科大、香港城市大学、北京大学汇丰商学院和山东大学；团队页面没有逐一标明每位学生的导师 [7]。团队公开的 blueprint 写明 AI 与 Git 用于选题、文献、编程、数据和写作等研究全流程，强调先快速做出完整初版再迭代，并偏好用书面异步沟通减少会议 [8]。\n\n招生方面，他的中文主页长期欢迎科大本科生加入团队做学术研究或投资实践，期望申请者在金融、数学、管科、统计中至少有一个方向的背景，把成绩单、简历和个人陈述发到 mlfina.ustc@gmail.com [1, 7]。研究生培养上，他欢迎学生申请科大硕士并选他做学术导师，支持申请香港城市大学博士或科大与港城大联合培养；合作方香港 Quantactix Lab 的合作教授为冯冠豪、何靖宇、王军波 [1]。英文页面（2025 年 10 月 28 日更新）另注明他目前不指导国际学生，这类咨询邮件不会回复 [2]。公开招募文字不等于当前仍有名额，有意向需要先邮件确认。"
+    },
+    {
+      "title": "课程与学生反馈",
+      "text": "管院“所授课程”页面列他讲授四门课 [9]：本科《金融机构与金融市场》（01712401，3 学分）、学术硕士《实证资产定价》（STAT6224P，3 学分）、专业硕士《实证资产定价》（FINA6421P，2 学分）和博士《金融工程讲座》（STAT7201P，2 学分）。评课社区他名下的课程页同样是这四门，并标注了学期和课号 [10]。\n\n**2026 春《金融机构与金融市场》**（01712401，统计与金融系，3 学分理论课）是金融学专业培养方案的专业核心课、金融学辅修必修课，也列入工商管理专业选修 [11]。课程页共有 3 条点评，发布于 2026 年 3 月至 6 月，其中 2 条写了课堂体验 [11, 12, 13, 14]。\n\n两位写体验的学生都认为课内讲授偏基础。一位辅修学生说，课程讲的是金融机构与金融市场最基础的内容，平时稍有了解就会觉得“非常科普”、没太大意思；他觉得最吸引人的是规定内容之外的交流讨论环节，这个环节一般用作签到，讨论过 OPEN、CRCL 等具体个股（他说开学聊过的几只后来涨幅不小）、以美国为主的政策，以及原油、黄金等品种，并鼓励用 AI 参与，没有相关基础的同学也能加入；老师还会补充量化里的挖因子、“因子动物园”和资产定价里的 Fama-French 三因子、q 因子，这位自评数理基础不扎实的学生表示听着有意思，并称这是自己本学期收获最多的课，还拉了几位没选课的朋友来听 [12]。另一位学生的概括更简短：内容不难、属于普及性内容，没有日常作业，只有一次大作业；老师年轻、个人能力很强，课上有不少拓展和互动；不管想拿学分还是想深入学都推荐 [13]。\n\n两条在难度标签上一条填“简单”、一条填“中等”，正文都认为内容不难；作业都填“很少”，给分都填“超好”[12, 13]。到课要求上，一位说讨论环节一般用作签到、自己平时全勤，另一位说老师不要求到课率，两种说法并存 [12, 13]。给分方面，那位辅修学生自述全勤、期末考试基本都会写、大作业按时完成，最后拿到 4.3，是他在科大拿过的最高分，并转述老师课堂上说过只要参加期末考试一般不会挂科，称这门课辅修友好 [12]；另一位只写了“给分好”[13]。这些是两名学生各自的经历，不能当作统一的给分承诺。\n\n第三条点评发布于 2026 年 3 月 3 日，正文只在询问课程群号，下面有一条回复给出群号；它在难度、作业、给分、收获四项上填的是“中等／中等／一般／一般”，但没有文字说明，不能当作实质体验 [14]。\n\n其余三个课程页均显示暂无评价：**2025 春**《金融工程讲座》（STAT7201P01，统计与金融系博士课，2 学分，与王泽荣合授）[15]；**2026 春**《实证资产定价》金融专硕班（FINA6421P01，MF 中心，2 学分，何欣与冯岳合授）[16]；以及同学期的学术硕士班（STAT6224P01，管理学院，3 学分，孙浩、何欣、冯岳合授）[17]。\n\n可核实的学生体验目前只有这两条，且同属 2026 春这一门本科课。2025 春《金融工程讲座》和 2026 春两门研究生《实证资产定价》均无可读点评，评课社区也没有他 2024 年的课程页，因此 2024、2025 两个自然年没有可归属的学生原帖可供概括。样本只有两人，无法代表全班，也不能外推到研究生课程。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s7b0401a8019287cc",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-2437.html",
+      "title": "何欣 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8cfa425aad5a494",
+      "url": "https://bs.ustc.edu.cn/english/profile-2437.html",
+      "title": "HE Xin | The School of Management",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0b93e51f01958784",
+      "url": "https://faculty.ustc.edu.cn/xinhesean/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:39.358Z",
+      "content_hash": "90020b9e919d0a549c1a545ea95e83c42b20adf097f5e48e49052dcbd510a39b",
+      "coverage": "full",
+      "evidence_hash": "46acfaf72de8b6719a00dbdafa1fffa6086ca01ebc3da8e47a9c6e1d825dacb0"
+    },
+    {
+      "source_id": "s6628861cbe50a1fd",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "content_hash": "13f0358f8d6d9a61bbcbae5fd53a42db965289ec71b1324ecc8ab10d013b6fbf",
+      "coverage": "structured",
+      "evidence_hash": "baf4c86bb2705b4374c28d4de709270ed6dec3abbdd28631958c5983e96ad231"
+    },
+    {
+      "source_id": "sce22170989f25e9b",
+      "url": "https://arxiv.org/abs/2501.16730",
+      "title": "Growing the Efficient Frontier on Panel Trees - arXiv:2501.16730",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s42e3d55d16274ce4",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-2437.html",
+      "title": "何欣期刊论文 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc516e6496e9a072c",
+      "url": "https://mlfina.github.io/home/",
+      "title": "MLFINA | home",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7c561854c6e8c330",
+      "url": "https://github.com/mlfina/home/blob/main/mlfina-blueprint-v3.md",
+      "title": "MLFINA Blueprint",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s045c8ccb47a20a6f",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-2437.html",
+      "title": "何欣教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e266aedc5f6751d",
+      "url": "https://icourse.club/teacher/18633/",
+      "title": "何欣 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa10b1da939fb524e",
+      "url": "https://icourse.club/course/26270/",
+      "title": "金融机构与金融市场（何欣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1f92341057a5c4c7",
+      "url": "https://icourse.club/course/26270/#review-103562",
+      "title": "金融机构与金融市场（何欣） - USTC评课社区（点评 #review-103562）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s10b7ac5c80ef6352",
+      "url": "https://icourse.club/course/26270/#review-103579",
+      "title": "金融机构与金融市场（何欣） - USTC评课社区（点评 #review-103579）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s16d297fabe3e5ad6",
+      "url": "https://icourse.club/course/26270/#review-101696",
+      "title": "金融机构与金融市场（何欣） - USTC评课社区（点评 #review-101696）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sde82ce9763e2250c",
+      "url": "https://icourse.club/course/25453/",
+      "title": "金融工程讲座（何欣, 王泽荣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa8b79085adb1b1db",
+      "url": "https://icourse.club/course/26361/",
+      "title": "实证资产定价（何欣, 冯岳） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc309dce0b8fc0f9a",
+      "url": "https://icourse.club/course/26787/",
+      "title": "实证资产定价（孙浩, 何欣, 冯岳） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.935Z",
+  "verified_at": "2026-12-30T12:47:41.608Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "12b0957e0cc5037daab977e90e364d4c564bd6d13f7d3d617e3c46e745b32c2f",
+  "audit": "2026-12-30以read逐条打开任务6条链接：教师名录高级搜索第17页（JSON含何欣条目，a=26383，单位科技商学院、先进技术研究院，职称特任副研究员，硕导，ename Xin HE Sean）、faculty 中文主页、mlfina 主页两次（规范到 /home/ 内容一致）、管院中文页（更新20261219）、评课社区按姓名搜索（4门课，1页）。另打开管院英文页（2024入职、2025-10-28更新、目前不指导国际学生）、管院所授课程页、研究成果页、icourse 教师页18633与全部4个课程页、点评搜索页（3条，1页）、各原帖对应原始HTML确认锚点 #review-103562/#review-103579/#review-101696、arXiv 2501.16730 P-Trees 摘要（与JFE论文标题作者一致）、MLFINA blueprint 原文。身份核实：教师页绑定 xinhesean.com 与 bs profile-2437，四个课号与管院所授课程页逐一对应，无需仅凭同名归档。课题分布：26270（金融机构与金融市场，2026春，本科，何欣单独授课）共3条点评，2条实质体验（2026-06-30），1条仅求群号（2026-03-03）；25453（2025春金融工程讲座，与王泽荣合授）、26361（2026春实证资产定价，与冯岳合授）、26787（2026春实证资产定价，孙浩/何欣/冯岳合授）均暂无评价；2024年无课程页，故2024、2025无归属学生原帖。限制：实质样本仅2名本科生同一门课同一学期；难度标签（简单/中等）与到课说法（讨论兼签到/不要求到课率）并存，已保留；第三条无体验文本，其自评标签未当反馈；未使用平台均分、AI总结或转载全文，未披露用户名与群号。失败/未读：xinhesean.com 及CV PDF 因TLS证书域名不匹配未读，SSRN 403，JBF 2025 论文公开库无摘要；均未引用其独有内容。浏览器：未开页，全程 read 与只读 curl，无标签创建，无残留，未触碰他人标签。",
+  "library": [
+    {
+      "id": "s1d288fcfc4c896e3",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-2437.html",
+      "title": "何欣 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48594b0dcdbf21e5",
+      "url": "https://bs.ustc.edu.cn/english/profile-2437.html",
+      "title": "HE Xin | The School of Management",
+      "kind": "college",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3e923638bdbdbd42",
+      "url": "https://faculty.ustc.edu.cn/xinhesean/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:39.358Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6a27c0ef747dcc07",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=17&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 17 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.885Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sda25a8ce40c36c01",
+      "url": "https://arxiv.org/abs/2501.16730",
+      "title": "Growing the Efficient Frontier on Panel Trees - arXiv:2501.16730",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s704e032008f3883c",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-cg-2437.html",
+      "title": "何欣期刊论文 | 中国科学技术大学管理学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s69f6a308e01e59df",
+      "url": "https://mlfina.github.io/home/",
+      "title": "MLFINA | home",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se456f46f6cea4fb5",
+      "url": "https://github.com/mlfina/home/blob/main/mlfina-blueprint-v3.md",
+      "title": "MLFINA Blueprint",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9ce58b73b0a9c7a2",
+      "url": "https://bs.ustc.edu.cn/chinese/profile-tc-2437.html",
+      "title": "何欣教学信息 | 中国科学技术大学管理学院",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s943713da17fc0135",
+      "url": "https://icourse.club/teacher/18633/",
+      "title": "何欣 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80a903f3cfbcbf53",
+      "url": "https://icourse.club/course/26270/",
+      "title": "金融机构与金融市场（何欣） - USTC评课社区（点评 #review-101696）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s95d77ca3a0c4ad3c",
+      "url": "https://icourse.club/course/25453/",
+      "title": "金融工程讲座（何欣, 王泽荣） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s52f9cd496e5690c8",
+      "url": "https://icourse.club/course/26361/",
+      "title": "实证资产定价（何欣, 冯岳） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s273268db8706364d",
+      "url": "https://icourse.club/course/26787/",
+      "title": "实证资产定价（孙浩, 何欣, 冯岳） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:47:41.608Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18633/",
+      "status": "confirmed",
+      "basis": "评课社区教师页 18633 及四个课程页均绑定个人主页 xinhesean.com 与管理学院官方主页 bs.ustc.edu.cn/chinese/profile-2437.html，研究方向与管院页一致（金融人工智能、资产定价、量化投资、中国市场）。管院“所授课程”页列出的四门课课号 01712401、STAT6224P、STAT7201P、FINA6421P 与评课社区四个课程页（01712401、STAT6224P01、STAT7201P01、FINA6421P01）逐一对应。按姓名检索课程共 4 门、1 页，无其他同名教师条目；点评检索共 3 条、1 页，全部落在课程 26270。四门中 26270 为何欣单独授课，其余三门为合授且暂无评价，不存在合授点评归属不清。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "金融机构与金融市场",
+      "code": "01712401",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26270/"
+    },
+    {
+      "name": "金融工程讲座",
+      "code": "STAT7201P01",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25453/"
+    },
+    {
+      "name": "实证资产定价",
+      "code": "FINA6421P01",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26361/"
+    },
+    {
+      "name": "实证资产定价",
+      "code": "STAT6224P01",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26787/"
+    }
+  ]
+}

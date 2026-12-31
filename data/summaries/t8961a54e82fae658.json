@@ -1,0 +1,273 @@
+{
+  "author": "TwinJades",
+  "overview": "任敏在网络空间安全学院师资页的“其他”栏中被列为全职人员，个人页标注职称为工程师，邮箱为 renmin66@ustc.edu.cn，页面只有姓名、学院、职称和邮箱四项信息 [1, 2]。学校教师个人主页系统把任敏的主页列在“网络信息中心”单位下，职称同为工程师 [3]；主页中的科学研究、教学信息、获奖信息、招生信息栏目均显示“暂无内容”[4]。超级计算中心“联系我们”页也列有任敏，邮箱同为 renmin66@ustc.edu.cn，分工为“算力门户、管理平台等业务系统建设；数据平台架构与建设维护”[5]。这些官方页面可以对应到同一人，但公开材料没有解释学院名录与网络信息中心之间具体的聘用或兼岗关系。",
+  "sections": [
+    {
+      "title": "岗位与工作",
+      "text": "2025年3月7日，学校召开智慧校园-大模型应用研讨会，网络信息中心任敏汇报了基于千问大模型和学校本地知识库构建的 USTChat 服务助手建设情况和后续工作计划 [6]。2026年12月24日的“AI赋能学生工作”研讨交流会上，网络信息中心信息与数据部主管任敏介绍了 USTCBuddy（科大智行）、WokeBuddy（蜗壳彗工）、科大智荐、电子签署等工具的使用场景 [7]。2024年3月，网络信息中心任敏在第七届智慧高校 CIO 上海论坛获“高校数字化转型发展先锋人物奖”[8]；2026年1月网络信息中心公示的2025年“智慧科大工作先进个人”名单中也列有任敏，所在单位为网络信息中心 [9]。"
+    },
+    {
+      "title": "研究合作",
+      "text": "能通过邮箱或署名单位核实到本人的论文有两篇。CCL 2025 论文《RJAG: Retrieval Judgment Augmented Generation》于2025年8月在济南举行，任敏是通讯作者，论文页邮箱为 renmin66@ustc.edu.cn [10]。论文处理的是检索增强生成中检索文档不相关时带进噪声的问题：让大模型把每篇检索文档判为“高度相关”“部分相关”“不相关”三级，再按任务类型决定使用哪些文档。开放生成任务如果缺少高度相关文档，会改写查询做网页搜索，并合并部分相关文档；封闭选择任务在没有高度相关文档时不使用参考资料。作者在四个数据集上报告结果优于标准 RAG 和 CRAG，代码已开源；论文也写明方法较依赖相关性判断的准确度，组合策略主要来自经验规则 [10]。\n\n另一篇是 ICC 2025 论文《Defending Against Poisoning Attacks in Federated Learning with Strong Privacy Protection》，任敏的署名单位为网络信息中心，合作者包括网络空间安全学院的薛开平 [11]。摘要介绍的方法用差分隐私在上传梯度上加噪以保护数据，并设计基于信任评分的概率分组机制检测恶意客户端，以缓解强隐私保护下模型精度下降的问题 [11]。"
+    },
+    {
+      "title": "课堂体验与学生评价",
+      "text": "截至2026年12月30日，在 USTC 评课社区按“任敏”检索课程，页面提示没有找到完全匹配的结果；列出的27门课分3页，任课教师都是读音或写法相近的其他人（如袁仁民、任保华），没有任敏的课程 [12]。按“任敏”检索点评，返回的46条分5页，均属模糊匹配到的其他教师点评，逐条核对没有一条提到任敏 [13]。因此本文未纳入可核实的学生评价，也没有对应的课程页可以参照；这只说明评课社区没有可归属的记录，不等于没有人上过任敏的课或在其他场合接受过指导。\n\n她的个人主页没有列出课程、招生或指导信息 [4]，学院页面也只给出邮箱 [2]。公开材料无法回答是否独立指导研究生、是否有本科进组名额或课堂风格如何；有需要可以直接发邮件到 renmin66@ustc.edu.cn 询问 [2]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s4d01b7f8093b6c58",
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "title": "网络空间安全学院 · 其他",
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "content_hash": "a93e45f72f5dd5db41e1ff7fb13a0e3f733475cc58fb6316a1f02832450e5314",
+      "coverage": "structured",
+      "evidence_hash": "c1fde8b170ed82be779bd452ae9ce00cdfbd01cbcd5f4804e77405dd415a8484"
+    },
+    {
+      "source_id": "s4863164826f7b254",
+      "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619453/page.htm",
+      "title": "网络空间安全学院 · 其他",
+      "fetched_at": "2026-12-30T11:40:33.809Z",
+      "content_hash": "b3d9433677d36f6525fcef765e8aeee8055f00999a7437299d697b525d51e2e9",
+      "coverage": "full",
+      "evidence_hash": "8ee9084fa032503c757754f0fc9b6767a6749a8ded8a8f536cf8983c4a93f493"
+    },
+    {
+      "source_id": "s1d13e53d27793c63",
+      "url": "https://faculty.ustc.edu.cn/unit_teacherlist.jsp?id=1071&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1004",
+      "title": "网络信息中心教师列表-中国科学技术大学教师个人主页系统",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scd164f15cc3888d9",
+      "url": "https://faculty.ustc.edu.cn/RenMin/zh_CN/index.htm",
+      "title": "中国科学技术大学 任敏--Chinese homepage--首页",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s30693b461d7002af",
+      "url": "http://scc.ustc.edu.cn/41067/list.htm",
+      "title": "联系我们 - 中国科学技术大学超级计算中心",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3fe96da176d525f0",
+      "url": "http://news.ustc.edu.cn/info/1001/90876.htm",
+      "title": "中国科大召开智慧校园-大模型应用研讨会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1081b177c41ded9a",
+      "url": "https://news.ustc.edu.cn/info/1055/97407.htm",
+      "title": "辅导员班主任联谊会成功举办“AI赋能学生工作”研讨交流会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5f2db6ffd05b85c9",
+      "url": "https://news.ustc.edu.cn/info/1055/86805.htm",
+      "title": "我校荣获第七届智慧高校CIO上海论坛“智慧校园-示范高校奖”-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s467c80e762350a43",
+      "url": "http://ustcnet.ustc.edu.cn/2026/0105/c33490a718810/page.htm",
+      "title": "关于对2025年智慧科大优秀项目和先进个人评审结果公示的通知",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f5609ccb86739e9",
+      "url": "https://aclanthology.org/2025.ccl-1.73.pdf",
+      "title": "RJAG: Retrieval Judgment Augmented Generation",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s406ffdc60fd953c9",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/icc52391.2025.11161309",
+      "title": "Defending Against Poisoning Attacks in Federated Learning with Strong Privacy Protection",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s25ad607daede659e",
+      "url": "https://icourse.club/search/?q=%E4%BB%BB%E6%95%8F",
+      "title": "搜索课程「任敏」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s75b123d0a64a3e8d",
+      "url": "https://icourse.club/search-reviews/?q=%E4%BB%BB%E6%95%8F",
+      "title": "搜索点评「任敏」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.841Z",
+  "verified_at": "2026-12-30T12:35:10.776Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "ac5f7dd73f51486c4df00b4547b8299d4c5e8d4fb430e9c52b895cef39dc1068",
+  "audit": "2026-12-30以read逐条打开任务3条链接（学院其他列表、任敏学院页、评课社区搜索）及全部课程搜索3页、点评搜索5页。身份核实：学院页载任敏、工程师、网络空间安全学院、renmin66@ustc.edu.cn；教师个人主页系统将其列在网络信息中心工程师，个人主页及科研/教学/获奖/招生子页均暂无内容；超级计算中心联系我们页任敏邮箱同为renmin66@ustc.edu.cn，分工为算力门户、管理平台等业务系统建设与数据平台架构维护；校新闻网2025-03-12报道网络信息中心任敏汇报USTChat，2026-12-28报道网络信息中心信息与数据部主管任敏在AI赋能学生工作会分享USTCBuddy等工具，2024-03-28报道网络信息中心任敏获高校数字化转型发展先锋人物奖；网络信息中心2026-01-05公示2025年智慧科大工作先进个人含任敏（网络信息中心）。论文：CCL 2025 RJAG全文12页读毕，任敏为通讯作者，邮箱renmin66@ustc.edu.cn，正文引用其方法与指标；ICC 2025经Crossref与OpenAlex核实题名、作者、单位（Min Ren属网络信息中心）与摘要（差分隐私梯度加噪、基于信任评分的概率分组检测恶意客户端），IEEE全文418未取，正文只写题录与摘要要点。课堂评价核查：课程搜索27门3页全为袁仁民、任保华等他人课程，无任敏课程页可附；点评搜索46条5页去重定位原页核对，无一提及任敏；作者另查教务处catalog公开接口12学期（2023春—2026秋）无任敏授课记录，但本次复核该站返回403，故终稿不引用该条。限制：公开页面未说明学院名录与网络信息中心的具体聘用关系；未见独立招生信息；查不到评课记录不等于无人评价。",
+  "library": [
+    {
+      "id": "sdeaca2dc579efdf5",
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "title": "网络空间安全学院 · 其他",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8961a54e82fae658",
+      "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619453/page.htm",
+      "title": "网络空间安全学院 · 其他",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:33.809Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s12719f3e3937dd85",
+      "url": "https://faculty.ustc.edu.cn/unit_teacherlist.jsp?id=1071&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1004",
+      "title": "网络信息中心教师列表-中国科学技术大学教师个人主页系统",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "secd1b4bb2f541e62",
+      "url": "https://faculty.ustc.edu.cn/RenMin/zh_CN/index.htm",
+      "title": "中国科学技术大学 任敏--Chinese homepage--首页",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2249357cb919a71d",
+      "url": "http://scc.ustc.edu.cn/41067/list.htm",
+      "title": "联系我们 - 中国科学技术大学超级计算中心",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdbcadcbd50273200",
+      "url": "http://news.ustc.edu.cn/info/1001/90876.htm",
+      "title": "中国科大召开智慧校园-大模型应用研讨会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2cbd944d4cfee123",
+      "url": "https://news.ustc.edu.cn/info/1055/97407.htm",
+      "title": "辅导员班主任联谊会成功举办“AI赋能学生工作”研讨交流会-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sadbad1c28c489f5b",
+      "url": "https://news.ustc.edu.cn/info/1055/86805.htm",
+      "title": "我校荣获第七届智慧高校CIO上海论坛“智慧校园-示范高校奖”-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s742c824a39725cbf",
+      "url": "http://ustcnet.ustc.edu.cn/2026/0105/c33490a718810/page.htm",
+      "title": "关于对2025年智慧科大优秀项目和先进个人评审结果公示的通知",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3eaadb4828c221d5",
+      "url": "https://aclanthology.org/2025.ccl-1.73.pdf",
+      "title": "RJAG: Retrieval Judgment Augmented Generation",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2be3f2635d976ee2",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/icc52391.2025.11161309",
+      "title": "Defending Against Poisoning Attacks in Federated Learning with Strong Privacy Protection",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:35:10.776Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E4%BB%BB%E6%95%8F",
+      "status": "rejected",
+      "basis": "评课社区按姓名检索课程明确提示无完全匹配，27门课分3页全为读音或写法相近的他人课程（袁仁民、任保华、朱仁斌等），逐页核对无任敏；点评检索46条分5页均为模糊匹配的无关点评，逐条核对无一提及任敏。站内无任敏教师页或课程页，2024—2026年可归属学生原帖为0。另以李健验证搜索覆盖标题中省略的合授教师，确认检索覆盖教师字段。"
+    }
+  ],
+  "courses": []
+}

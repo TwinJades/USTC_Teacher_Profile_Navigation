@@ -1,0 +1,336 @@
+{
+  "author": "TwinJades",
+  "overview": "翟伟是中国科学技术大学信息科学技术学院自动化系特任副研究员 [1, 2]。学校教师名录将他的单位列为自动化系，所属学院为信息科学技术学院 [1]。他 2022 年在中国科学技术大学获工学博士学位，2022 年至 2024 年在本校从事博士后研究，2024 年起任现职 [2]；个人英文主页写明博士专业为网络空间安全（Cyberspace Security），导师是查正军（Zheng-Jun Zha）和 Yang Cao [3]。中文主页的学科栏为控制科学与工程，研究方向列为机器学习、多媒体/多模态、具身智能、计算机视觉及其应用 [2]。",
+  "sections": [
+    {
+      "title": "研究方向与招生方向",
+      "text": "招生信息页把当前研究写成两个具体方向：一是基于神经形态传感器的动态视觉感知，包括设计适配动态视觉感知的神经形态传感器光学系统，以及针对神经拟态信号发展信号处理、表征学习和关系分析的新范式；二是具身智能，包括借鉴脑认知机制建立高效计算框架，发展以自我为中心的感知（理解自我中心场景、分析人-物交互、预测未来活动），并让具身智能体在复杂真实场景中具备可泛化的二维/三维视觉理解和交互策略 [4]。\n\n科学研究页的论文列表与这些方向对应：具身与人-物交互方面有从二维图像学习三维人-物交互关系的 LEMON（CVPR 2024）、从第一视角捕捉三维人-物交互区域的 EgoChoir（NeurIPS 2024）、面向开放词汇三维物体可供性定位的 GREAT（CVPR 2025），以及更早的可供性检测工作；神经形态视觉方面有事件相机光流估计（T-IP 2024）和事件异步高动态范围成像（Optics Express 2024）；此外还有弱监督目标定位与语义分割、纹理识别、多模态建模与视频生成等 [5]。\n\n中文主页简介称，他近五年在 CVPR、ICCV、NeurIPS 等会议及 T-PAMI、IJCV、T-NNLS、T-IP、中国科学（信息科学）等期刊发表文章 50 余篇；主持基金委面上、青年基金项目，以项目骨干身份参与科技部科技创新 2030“新一代人工智能”重大项目和基金委重点项目，并参与华为、腾讯、阿里巴巴（通义实验室）、理想汽车等企业委托的技术研发项目 [2]。个人英文主页的动态栏还列出 2026 年 CVPR 录用 7 篇（其中 1 篇 Highlight）、ICLR 录用 3 篇、T-PAMI 录用 1 篇等记录 [3]。获奖方面，主页列有 AAAI 2023 杰出论文奖、ACM MM Workshop 最佳学生论文奖（英文主页记为 2025 年 MSMA Workshop）、CVPR Workshop 各类挑战赛冠军 3 项和亚军 2 项，以及以指导教师身份获第二十五届机器人及人工智能大赛全国一等奖（2023 年）[2, 3]。他担任中国图像图形学会（CSIG）视觉大数据专委会副秘书长 [2]。他所在的多模态具身智能实验室（MEI-Lab）由查正军教授建立，实验室页面列出的固定研究人员为 8 人，团队页把翟伟列为特任副研究员、硕士生导师 [6]。"
+    },
+    {
+      "title": "授课记录",
+      "text": "中文主页“教学信息”页只列了三条：研究生计算机视觉课程教师、本科生图像处理课程助教、研究生计算机视觉课程助教，没有写学期和课号 [7]。\n\n个人英文主页的 Teaching 栏给出学期：2024 秋和 2025 秋讲授 Computer Vision，2026 春讲授 Deep Learning；助教经历为 2019 秋 Image Processing 和 2020 秋 Computer Vision [3]。\n\nUSTC 评课社区的“翟伟”教师条目关联 3 门课程 [8]：\n\n- **计算机视觉**（课号 CONT6407P02，傅雪阳、刘嘉威、翟伟）：自动化系研究生课程，硕士层次，3 学分，页面标注学期为 2024 秋、2025 秋、2026 秋 [9]。\n- **计算机视觉**（课号 CONT6407P01，查正军、傅雪阳、翟伟）：2025 秋，自动化系研究生课程，硕士层次，3 学分，暂无评价 [10]。\n- **Python与深度学习基础**（课号 CS150701，傅雪阳、翟伟）：2026 春，信息科学技术学院开设的素能拓展课程，自由选修，2 学分，暂无评价；页面同时把它列在少年班学院与人文与社会科学学院“网络与新媒体”专业的培养方案中 [11]。\n\n评课社区该教师条目没有附个人主页链接；课程页标注的开课单位、合授教师和学期与学校主页记录相符，合授的傅雪阳、刘嘉威也在自动化系师资名录中，查正军列于信息科学技术学院 [1, 9, 10, 11]。英文主页写的 2026 春 Deep Learning 与评课社区的《Python与深度学习基础》名称不一致，公开页面没有说明二者是否为同一门课 [3, 11]。"
+    },
+    {
+      "title": "学生课程反馈",
+      "text": "截至 2026 年 12 月 31 日，评课社区该教师条目下公开可读的学生点评共 5 条，全部在《计算机视觉》CONT6407P02 的课程页 [8, 9]。按原帖发布年份看，2024、2025 年没有可归属到他的公开点评；2026 年发布的可见原帖共 5 条，全部标注 **2025 秋** 学期，发布时间在 2026 年 2 月 5 日至 3 月 3 日之间 [9]。CONT6407P02 页面标注的 2024 秋与 2026 秋学期也没有可见点评，另外两门课均为暂无评价 [9, 10, 11]。课程页和教师页的计数都是 6 条点评（课程页另有 6 人评价），但课程页实际只渲染 5 条可读点评：学期筛选只有“2025 秋（6）”一项，5 星档标注 2 条却只显示 1 条 [8, 9]。另有 1 条计入统计但页面未公开展示，本文不猜测其内容，也不依据综合评分判断给分。\n\n**2025 年秋季《计算机视觉》（CONT6407P02）** 由傅雪阳、刘嘉威、翟伟合授，5 条原帖都没有点名具体授课或评分教师，下面的反馈只能视为课程整体体验 [9]。\n\n5 条原帖对课程负担的说法比较一致：没有平时作业，不点名考勤，可以不去上课 [12, 13, 14, 15, 16]；一位学生形容课堂内容基本是科普 [12]。期末考核是交一篇论文或报告，要求 1500 字以上，其中一条补充要引用超过 30 篇论文 [12, 13, 14]。\n\n给分方面的分歧最大。一条匿名点评把给分标为“杀手”，称出分 2.6，是自己本学期最低的一门课；发帖者说写的是此前做过的计算机视觉相关工作的小论文，自认为写得认真 [12]。该帖下有跟帖认同低分，并追问是否普遍压分、往年“给分好”的说法是否可信 [12]。另一条匿名点评也把给分标为“杀手”：期末报告写的是与自己研究方向相关的小综述，不算引用约 4500 字，花了一些时间，最后得 82 分；发帖者猜测评分的助教或老师有自己的偏好范围（原文用“sweet zone”），并认为公布的考核要求只有两行字 [13]。相反，一位使用昵称的用户把给分标为“超好”：称整个学期没什么事，期末论文只花了两小时左右，得 94 分，并建议选课 [14]。还有一条匿名点评说身边同学给分一般，尤其是写综述的，但也在别处看到高分 [15]；最简短的一条只说一节课不用去也能过，未提分数或写作细节 [16]。\n\n这些反馈只有 5 条，集中在同一门合授课程的同一个学期，关于给分的说法相互冲突（有人称出分 2.6、82 分，有人说 94 分），不能据此推断翟伟个人的评分方式，也不能外推到其他学期或课程。"
+    },
+    {
+      "title": "招生信息",
+      "text": "个人主页子页抬头和 MEI-Lab 团队页都标注翟伟为硕士生导师，学校教师名录检索条目的硕士生导师、博士生导师字段则为空 [1, 4, 6]。招生信息页没有标注年度，列出的是上述两个研究方向，以及五条招生要求：本科成绩优秀（特别是数学类课程）、编程能力优秀（Python、C++ 等）、英文水平较好、思维清晰逻辑性强并具备良好表达能力、性格乐观开朗积极主动并有毅力 [4]。该页写明有兴趣进入团队的学生可以发邮件和简历联系，邮箱见该页 [4]。公开页面没有给出他个人在某一年度的招生名额；MEI-Lab 招生页写的“每年招收多名硕士生与博士生”是实验室整体口径，不能据此判断他个人当年是否还有名额 [6]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sb28491cffee25ccc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5001&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：控制科学与工程教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "87c4864e32a6030b47f94ace456c72791d148901cab69a6e3825258e812918ca",
+      "coverage": "structured",
+      "evidence_hash": "399aa94d417450b3b9f26251e93b937bf0abdb6d297dd37929ab94ee2dfa9bbe"
+    },
+    {
+      "source_id": "s990bb5cf589f429a",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:46.738Z",
+      "content_hash": "f31f2625011601d0a271e747608917069309590bdeef5d5e7d6dec39ed4188a2",
+      "coverage": "full",
+      "evidence_hash": "6d0d35f61d9ea0151f8a6b326a059b781e25254a009fcd963676b1dc04e314a7"
+    },
+    {
+      "source_id": "s02c8deb9357c804e",
+      "url": "https://tiaotiao11-22.github.io/wzhai/",
+      "title": "Wei Zhai（翟伟）个人英文主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa0d8030194f817c5",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873128/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc597aeb4f95aa6ed",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873125/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--科学研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sae9aa5329558769a",
+      "url": "https://ustc-milab.work/",
+      "title": "中国科学技术大学 | 多模态具身智能实验室 (MEI-Lab)",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd228de4bbf39cd3a",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873126/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0715bfda830fd1a1",
+      "url": "https://icourse.club/teacher/18648/",
+      "title": "翟伟 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se815fd5b512939e7",
+      "url": "https://icourse.club/course/25500/",
+      "title": "计算机视觉（傅雪阳, 刘嘉威, 翟伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s990b998e335c2daf",
+      "url": "https://icourse.club/course/26124/",
+      "title": "计算机视觉（查正军, 傅雪阳, 翟伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sda3ef4980bd82f5c",
+      "url": "https://icourse.club/course/26337/",
+      "title": "Python与深度学习基础（傅雪阳, 翟伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0ad62cc321ef2ee1",
+      "url": "https://icourse.club/course/25500/#review-101227",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101227 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ac62e93299bf093",
+      "url": "https://icourse.club/course/25500/#review-101276",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101276 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11fe28fda30005ce",
+      "url": "https://icourse.club/course/25500/#review-101269",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101269 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9209a87ec77e7d8c",
+      "url": "https://icourse.club/course/25500/#review-101706",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101706 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb71b75125198974f",
+      "url": "https://icourse.club/course/25500/#review-101253",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101253 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.079Z",
+  "verified_at": "2026-12-31T05:11:05.139Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "16057b8a9da443f889c46c186ba27021b2eae5c78eb1e82f3f00535b01a7fa56",
+  "audit": "2026-12-31 用 read 逐条打开任务 5 条链接：全校教师名录第 13 页 raw JSON（totalnum 2512、totalpage 26，pageindex=12）与 disciplineid=5001 学科名录（totalnum 11）均含翟伟（a=21969，自动化系，信息科学技术学院，特任副研究员，主页 URL 一致）；中文主页及科学研究/教学信息/获奖信息/招生信息子页、英文个人主页、MEI-Lab 首页（团队页与招生板块）均已读。评课社区搜课程「翟伟」共 3 门课、1 页；teacher/18648 列 3 门课且未附个人主页链接，以同院系合授名单（傅雪阳、刘嘉威同列自动化系，查正军列信息科学技术学院）、教学信息页「研究生计算机视觉课程教师」、英文主页 Teaching（2024秋/2025秋 Computer Vision、2026春 Deep Learning）核对为同一人（confirmed）；course/22306（查正军、傅雪阳、刘嘉威）不含翟伟，未用其点评与平台 AI 总结。3 门课逐页读完：25500 计算机视觉 CONT6407P02（2024秋/2025秋/2026秋）页面与教师页计数 6 条点评、课程页 6 人评价，实际公开渲染 5 条可读点评，全部标 2025秋、发布于 2026-02-05 至 2026-03-03，锚点 101227/101276/101269/101706/101253（101227 下有 1 条跟帖）；学期筛选仅「2025秋 (6)」，5 星档标 2 条仅显示 1 条，第 6 条未公开显示、未猜测内容；2024秋/2026秋无可见点评；26124 CONT6407P01（2025秋）与 26337 CS150701（2026春）均暂无评价。按发布年份统计可归属公开原帖：2024 年 0 条、2025 年 0 条、2026 年 5 条。5 条点评均为三人合授课程且未点名教师，只作课程整体反馈；未转载点评全文、未使用评分推测、未披露发帖者身份。全部页面匿名公开可读，无分页遗漏；全程未创建浏览器标签。",
+  "library": [
+    {
+      "id": "s7a104bffaa5d61ac",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=5001&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：控制科学与工程教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9b8be7d2d4da09a5",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:46.738Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf81fa8c2c42cac12",
+      "url": "https://tiaotiao11-22.github.io/wzhai/",
+      "title": "Wei Zhai（翟伟）个人英文主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s58b882b5b32b12a3",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873128/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s588c99ea92e88601",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873125/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--科学研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc26b635f5429b53b",
+      "url": "https://ustc-milab.work/",
+      "title": "中国科学技术大学 | 多模态具身智能实验室 (MEI-Lab)",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8805687263237b6b",
+      "url": "https://faculty.ustc.edu.cn/zhaiwei/zh_CN/zdylm/873126/list/index.htm",
+      "title": "中国科学技术大学 翟伟--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saba570e289a0f74e",
+      "url": "https://icourse.club/teacher/18648/",
+      "title": "翟伟 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s70bda177dbcb250b",
+      "url": "https://icourse.club/course/25500/",
+      "title": "计算机视觉（CONT6407P02）2025秋学生点评 #review-101253 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb734100cbfed97a9",
+      "url": "https://icourse.club/course/26124/",
+      "title": "计算机视觉（查正军, 傅雪阳, 翟伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb3719be3d4e236ab",
+      "url": "https://icourse.club/course/26337/",
+      "title": "Python与深度学习基础（傅雪阳, 翟伟） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:11:05.139Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18648/",
+      "status": "confirmed",
+      "basis": "评课教师页未绑定个人主页。课程页显示《计算机视觉》CONT6407P02/CONT6407P01 开课单位为自动化系、《Python与深度学习基础》CS150701 开课单位为信息科学技术学院，与教师名录中翟伟的单位一致；合授的傅雪阳、刘嘉威同列自动化系师资名录，查正军列于信息科学技术学院；中文主页教学信息页写明其为研究生计算机视觉课程教师，英文主页 Teaching 记录 2024秋、2025秋 Computer Vision，与课程页学期对应；MEI-Lab 团队页将其个人主页链接指向同一英文主页。"
+    },
+    {
+      "url": "https://icourse.club/course/22306/",
+      "status": "rejected",
+      "basis": "另一门《计算机视觉》（CONT6407P01，2022秋—2026秋）页面署名查正军、傅雪阳、刘嘉威，不含翟伟；其14条点评与平台AI总结未归属、未采用。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "计算机视觉",
+      "code": "CONT6407P02",
+      "terms": [
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/25500/"
+    },
+    {
+      "name": "计算机视觉",
+      "code": "CONT6407P01",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26124/"
+    },
+    {
+      "name": "Python与深度学习基础",
+      "code": "CS150701",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26337/"
+    }
+  ]
+}

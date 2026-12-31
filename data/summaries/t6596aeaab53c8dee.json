@@ -1,0 +1,158 @@
+{
+  "author": "TwinJades",
+  "overview": "陈丽萍是中国科学技术大学信息学院副研究员，电子工程与信息科学系师资页将她列在“副教授”栏目中；该栏目同时收录副研究员、特任副研究员等系列 [1, 2]。她在本校取得信号与信息处理专业博士学位，所在实验室为语音及语言信息处理国家工程研究中心，该中心由科大讯飞股份有限公司与中国科学技术大学联合共建 [2, 3]。她的研究围绕语音信号处理，具体方向包括说话人隐私保护、语音合成和说话人识别，个人页面记载已发表论文40余篇 [2]。办公地点为高新校区信智楼B204，邮箱为 lipchen@ustc.edu.cn [2]。公开页面没有展开具体在研课题、招生名额或本科生进组方式，这些信息暂时无法确认 [2]。",
+  "sections": [
+    {
+      "title": "课程教学",
+      "text": "评课社区上，陈丽萍名下只有一门课：《语音信号与信息处理》（课程号 INFO7405P01），由杜俊与陈丽萍合授，开课单位为电子工程与信息科学系 [4, 5]。课程页列出的开课学期为 **2024春** 和 **2026春**，这是一门2.0学分的研究生理论课，课程层次标为博士，选课类别为基础 [4]。评课社区教师页同样只收录这一门课 [5]。\n\n截至2026年12月31日，这门课公开可见的学生点评只有1条，来自 **2024春** 学期，发布于2024年7月23日；课程页没有2025年的学期记录，**2026春** 也尚无点评 [4, 6]。因此，下面的内容只反映一位学生的体验，看不到不同学生之间的分歧，也无法比较不同学期的授课变化。\n\n这位匿名学生把课程难度标为“困难”、收获标为“很多”，说课程难度很高，有些地方听不太懂；平时基本没有作业，期末以报告加答辩的形式考核，答辩本身挺难；给分标为“一般”，正文说给分80+、“海星吧”，同时认为硕士生选修这门课难度偏高、课程很有用 [4, 6]。这些描述只代表该生的个人经历。\n\n点评中唯一明确点名的教师是杜俊。学生认为杜老师水平很高，答辩时指出的问题很关键，让人“醍醐灌顶”；全文没有单独评价陈丽萍的课堂讲解、答疑或指导 [4, 6]。由于这是合授课程，这部分好评不能直接算作陈丽萍个人的教学特点。她在课堂节奏、答疑方式和给分风格方面表现如何，目前没有可核实的公开学生反馈。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s2e5ef77df8bac064",
+      "url": "https://eeis.ustc.edu.cn/2615/list.htm",
+      "title": "信息科学技术学院 · 副教授",
+      "fetched_at": "2026-12-29T16:45:56.245Z",
+      "content_hash": "13f37ca5e046a79435f5fcbcb43d4ff3fce7365fd9d037eaec3cf079a536908e",
+      "coverage": "structured",
+      "evidence_hash": "a896b0b060a9a67cd85a815582cdaa090664c7b58453b4c8775a14f97796d5c5"
+    },
+    {
+      "source_id": "s68a7de0b2cd75ab3",
+      "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690199/page.htm",
+      "title": "信息科学技术学院 · 副教授",
+      "fetched_at": "2026-12-30T11:40:58.976Z",
+      "content_hash": "2456e2cf216910a3da64fe556f9193ea15aa9347ac3eba30a8715d0c2ef6746c",
+      "coverage": "full",
+      "evidence_hash": "5d173406a12c09a7728273e4a80f0088d5ca1a391e5caabaa61a9ec184eb0eaf"
+    },
+    {
+      "source_id": "sd5859b96d419b98f",
+      "url": "https://nelslip.ustc.edu.cn/main.htm",
+      "title": "语音及语言信息处理国家工程研究中心",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa27461fc9f925d42",
+      "url": "https://icourse.club/course/24257/",
+      "title": "语音信号与信息处理（杜俊, 陈丽萍）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc33b8ed61eb64eaf",
+      "url": "https://icourse.club/teacher/18278/",
+      "title": "陈丽萍 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb2c025aaa7fc0a7a",
+      "url": "https://icourse.club/course/24257/#review-86838",
+      "title": "语音信号与信息处理（杜俊, 陈丽萍）2024春匿名点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.414Z",
+  "verified_at": "2026-12-31T06:15:43.658Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "4a9da9cc65583c77c93f7f33d7a458d5c1d7b8e3fc6939c8bbebf5df76d1c543",
+  "audit": "统领与三位作者均独立用 read 打开全部指定链接，未使用浏览器，未创建任何标签页。官方个人页确认陈丽萍为信息学院副研究员、信号与信息处理专业博士，实验室为语音及语言信息处理国家工程研究中心，方向含语音信号处理、说话人隐私保护、语音合成、说话人识别，已发表论文40余篇；师资列表将其列在“副教授”栏目（同时收录副研究员等系列），发布时间2025-07-04。评课社区按姓名搜索课程1门、点评1条，教师页teacher/18278仅1门课1条点评；课程24257页学期为2024春、2026春，点评区共1条、无分页；唯一2024春匿名点评（#review-86838，2024-07-23 08:24:58）只点名杜俊，未点名称赞陈丽萍。同名相近课程12629（戴礼荣、凌震华、杜俊）、13928（凌震华、杜俊）均无陈丽萍、无点评，未纳入。PI Review按姓名无条目，仅作辅助核查，未引用。2024–2026窗口内可归属样本仅1条，无分歧可比较；2025年无学期记录，2026春无点评。未使用平台AI总结、评分推测、受限或撤回内容，未转载点评全文，未披露学生身份。",
+  "library": [
+    {
+      "id": "s5d363d2aef3e663b",
+      "url": "https://eeis.ustc.edu.cn/2615/list.htm",
+      "title": "信息科学技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:56.245Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6596aeaab53c8dee",
+      "url": "https://eeis.ustc.edu.cn/2025/0704/c2615a690199/page.htm",
+      "title": "信息科学技术学院 · 副教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:58.976Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb240e9a7fd9bf521",
+      "url": "https://nelslip.ustc.edu.cn/main.htm",
+      "title": "语音及语言信息处理国家工程研究中心",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sec1083a8f239263c",
+      "url": "https://icourse.club/course/24257/",
+      "title": "语音信号与信息处理（杜俊, 陈丽萍）2024春匿名点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se25c58032be41f68",
+      "url": "https://icourse.club/teacher/18278/",
+      "title": "陈丽萍 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:15:43.658Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18278/",
+      "status": "confirmed",
+      "basis": "按姓名检索课程与点评各仅1个结果；该教师页仅1门课、1条点评。所属课程24257开课单位为电子工程与信息科学系，与官方个人页院系一致；课程主题“语音信号与信息处理”与本人研究方向一致；合授教师杜俊的个人主页显示其属语音及语言信息处理国家工程研究中心并研究语音与声学，与陈丽萍官方页所列实验室一致。教师页未填个人主页，故以院系、研究方向与合授关系交叉确认，非仅凭同名。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "语音信号与信息处理",
+      "code": "INFO7405P01",
+      "terms": [
+        "2024春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/24257/"
+    }
+  ]
+}

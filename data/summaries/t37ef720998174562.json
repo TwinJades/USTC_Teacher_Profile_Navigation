@@ -1,0 +1,372 @@
+{
+  "author": "TwinJades",
+  "overview": "梁华为是中国科学技术大学自动化系正高名录中的研究员、控制科学与工程学科点博士生导师，工作单位在中国科学院合肥物质科学研究院，通信地址为合肥蜀山湖路350号 [1, 2]。他的研究围绕机器人与智能车辆技术与系统，方向包括检测技术与自动化装置、模式识别与智能系统、控制理论与控制工程，并主持开展了“智能先锋号”智能车的研制 [2]。在自动化系，他承担的研究生课程是《现代检测技术导论》[2]。",
+  "sections": [
+    {
+      "title": "研究：从感知到规划控制的智能车技术",
+      "text": "团队的工作集中在机器人环境感知、智能决策与协同控制，面向智能车辆与地面无人系统 [2, 3]。系主页列出的2014—2015年论文多从传感器信号与车辆运动模型入手，包括基于激光雷达回波信号的自适应阈值车道线检测、基于激光传感器的无人驾驶汽车动态障碍物检测与表示、双目视觉四边形闭环跟踪、结合车辆运动微分模型的 EKF-SLAM、可搜索无限个邻域的改进 A* 算法，以及仿生相机偏振导航传感器 [2]。导师遴选系统列出的2020—2023年论文更侧重感知与决策，例如城市环境下知识驱动的 LSTM 车辆轨迹预测、粗糙路面点云双重投影的可行驶区域检测、条件扩散模型下的多模态轨迹预测、非结构化动态环境中基于学习的模型预测轨迹规划控制器，以及基于粗到细马尔可夫随机场的点云地面分割 [3]。\n\n作为项目负责人，他主持过装备预研重点项目、国家自然科学基金重大研究计划项目、中科院战略新兴产业项目、中科院机器人创新院重点部署项目、安徽省智能网联汽车创新发展工程研发创新项目、广东省重大科技专项等 [2, 3]。“智能先锋号”智能车在国家基金委主办的“中国智能车未来挑战赛”和总装、陆装主办的“跨越险阻挑战赛”中多次取得成绩 [2]。获奖方面，系主页列有中科院科技进步二等奖、安徽省科学技术二等奖 [2]，导师遴选系统主页还列有中央军委科技委军队科学技术进步二等奖 [3]。公开材料显示，这项工作既有算法研究，也依托实车平台和场地试验；具体课题安排需要向老师了解。"
+    },
+    {
+      "title": "任职单位与行政职务",
+      "text": "几个官方页面关于他职务和单位的说法不完全一致。自动化系个人页发布于2021年5月，写他任应用技术研究所党委书记、副所长，并列出中国人工智能学会智能机器人专业委员会委员、智能驾驶专业委员会委员、中国指挥与控制学会无人系统专业委员会委员等兼职 [2]。导师遴选系统的简历写，2014年9月至2020年5月在应用技术研究所任党委书记、副所长，2020年5月至今在智能机械研究所任副所长，单位标为“合肥智能所” [3]。智能所“正高级专业技术人员”名录把他列在智能感知技术研究中心 [4]；“历任领导”页把2020年5月至2025年7月这一届的副所长列为马祖长、梁华为、高理富、叶晓东、宋全军 [5]。2025年7月30日，智能所宣布新一届领导班子，现任领导页列出的是杨先军、邓国庆、宋全军、黄河、陈池来，已没有梁华为 [6, 7]。\n\n智能感知技术研究中心的介绍页把定位写为具身智能端侧感知与交互，研究方向有多维力触觉传感器人机交互、机器人感知与智能控制、跨尺度机器人操控和工业智能检测技术，现有职工29人、高级职称23人 [8]。这份介绍没有单独列出智能车辆方向，而他本人主页写的方向是智能机器人和人工智能技术 [3]。准备进组的学生，工作地点（智能所地址为合肥科学岛）、所在课题组和当年具体课题，宜直接向本人确认。"
+    },
+    {
+      "title": "招生",
+      "text": "在2024、2025、2026年的中国科学技术大学博士生招生导师一览表中，合肥物质研究院名下都列有梁华为：三年均出现在081102 检测技术与自动化装置和081104 模式识别与智能系统；2025、2026年还出现在081203 计算机应用技术；2024、2025年另出现在085404 计算机技术、085406 控制工程、085410 人工智能三个专业学位领域，2026年名单中没有这三项 [9, 10, 11]。这些一览表只说明博士生招生资格，不等于还有名额，也不代表硕士招生情况，公开材料中没有找到对应的硕士生导师名单。他的招生信息写的是“欢迎有志于从事机器人和智能车辆技术研究与开发的人员加入我们的研究团队” [3]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "自动化系个人页写明他承担《现代检测技术导论》研究生课程 [2]。评课社区按姓名搜索只找到这一门课 [12]：课程号 CONT6202P01，开课单位自动化系，研究生课程、硕士层次的理论课，3学分 [13]。课程页把2015春至2022春共八个春季学期合在一页展示，全部显示“暂无评价”，没有学生点评，也没有分学期子页 [13]；教师页显示他名下共1门课、0个点评 [14]。按姓名搜索点评没有完全匹配的结果，页面返回的6条都是读音或写法相近的其他课程点评，与他无关 [15]。\n\n2024、2025、2026年，评课社区没有他名下的开课记录或学生原帖，因此本文未纳入可核实的学生评价。关于课堂节奏、作业量、考试形式、给分和答疑，目前没有公开学生原帖可供参考，不能从空白页面和平台默认字段推断。\n\n容易混淆的是，评课社区2026春也有一门同名《现代检测技术导论》，课程号同为 CONT6202P01，开课单位自动化系，挂在另一位正高教师刘轻尘名下，该页有1条学生点评 [1, 16]。这条点评评价的是刘轻尘的课堂，不属于梁华为，本文未采用。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s00debcc72079f5c7",
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "title": "信息科学技术学院 · 师资力量",
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "content_hash": "33788efc7d663aedd5db54974873462119f2594aae62dc0d7247887cd8ed238b",
+      "coverage": "structured",
+      "evidence_hash": "3d37e497948b3a4e02f9874aec86d4e130906bf76da69522dbfd1aaa6fd5c320"
+    },
+    {
+      "source_id": "sd8a660642117ac41",
+      "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484839/page.htm",
+      "title": "信息科学技术学院 · 师资力量",
+      "fetched_at": "2026-12-30T11:41:06.859Z",
+      "content_hash": "d4f778f7f62f4bb36ba9a3ff85c0e5b203546f8681673744080f7e60cbb9bac2",
+      "coverage": "full",
+      "evidence_hash": "8eb4afadf95cd540c11f631d27994dfde4608de3972714d61671023c70342a70"
+    },
+    {
+      "source_id": "sa36817e8d90272fb",
+      "url": "https://dslx.ustc.edu.cn/?expertid=1675&menu=expert_paper_detail",
+      "title": "个人主页 - 中国科学技术大学 - 导师遴选系统（梁华为）",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5f187edd15a58c0f",
+      "url": "http://www.iim.cas.cn/rcdw_2021/zgj/",
+      "title": "正高级专业技术人员----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf843e4bb463a6518",
+      "url": "http://www.iim.cas.cn/ztqk/lrld/202105/t20210530_385432.html",
+      "title": "历任领导----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s03a338368734f5c9",
+      "url": "http://iim.cas.cn/ztqk/xrld/",
+      "title": "现任领导----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74b80850bc4da1a1",
+      "url": "http://www.iim.ac.cn/xwzx_2021/jqyw/202507/t20250730_647248.html",
+      "title": "智能所新一届领导班子宣布大会召开----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02ebe93221d9c68d",
+      "url": "http://www.iim.cas.cn/jgsz_2021/yjjg/zngz/202512/t20251211_805402.html",
+      "title": "智能感知技术研究中心----合肥智能机械研究所",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb30ec7ab88ab569c",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2024",
+      "title": "2024年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3db45174f5959764",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2025",
+      "title": "2025年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scb6105cf868bd620",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "see20401e12c44326",
+      "url": "https://icourse.club/search/?q=%E6%A2%81%E5%8D%8E%E4%B8%BA",
+      "title": "搜索课程「梁华为」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s32f23dfdb244a46f",
+      "url": "https://icourse.club/course/4465/",
+      "title": "现代检测技术导论（梁华为） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa6f8ee60d6f1e8f",
+      "url": "https://icourse.club/teacher/15109/",
+      "title": "梁华为 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sad35749e00a0d437",
+      "url": "https://icourse.club/search-reviews/?q=%E6%A2%81%E5%8D%8E%E4%B8%BA",
+      "title": "搜索点评「梁华为」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9f7da824832fbe21",
+      "url": "https://icourse.club/course/26646/",
+      "title": "现代检测技术导论（刘轻尘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.533Z",
+  "verified_at": "2026-12-31T06:54:19.458Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "7afb36cce9278f12b2c75db31399e7149e1edf6f6384d60e69e7bfe3cd6479dc",
+  "audit": "2026-12-31 统领用read逐条打开任务3条URL并补充核对官方页面：[1] auto.ustc.edu.cn/25970/list.htm 自动化系师资名录，正高栏含梁华为（链接指向[2]）及刘轻尘；[2] 自动化系个人页（发布2021-05-10）：研究员、控制科学与工程学科点博导、单位中科院合肥物质科学研究院、地址蜀山湖路350号、研究方向、应用技术研究所党委书记/副所长、三学会兼职、承担《现代检测技术导论》研究生课程、“智能先锋号”、项目与获奖、2014—2015年论文；[3] dslx expertid=1675&menu=expert_paper_detail：单位合肥智能所、2014-09至2020-05应用技术研究所党委书记/副所长、2020-05至今智能机械研究所副所长，论文列表2020—2023（原页重复条目，按5项独立成果概括），招生欢迎语，获奖三项；[4] iim.cas.cn/rcdw_2021/zgj/：梁华为列智能感知技术研究中心正高；[5] iim.cas.cn 历任领导（202105路径）：2020-05至2025-07副所长含梁华为；[6] iim.cas.cn/ztqk/xrld/ 现任领导页：杨先军、邓国庆、宋全军、黄河、陈池来；[7] iim.ac.cn 2025-07-30新一届领导班子新闻同[6]；[8] iim.cas.cn 智能感知技术研究中心介绍页（202512路径）：定位具身智能端侧感知与交互、四个研究方向、职工29人/高级职称23人，未单列智能车辆方向；[9][10][11] dslx expertlist year=2024/2025/2026 标题均为“20XX年中国科学技术大学招生导师一览表”，内文标“博士生招生导师一览表”，合肥物质研究院块命中梁华为：081102与081104三年均在，081203在2025/2026，085404/085406/085410在2024/2025、2026未出现；[12] icourse搜课程“梁华为”共1门课、1页无分页；[13] course/4465：课程号CONT6202P01、自动化系、研究生课程/硕士、理论课、3.0学分，2015春—2022春8学期聚合一页，暂无评价、0点评，无review锚点及分学期子页；[14] teacher/15109：1门课、0个点评；[15] search-reviews“梁华为”：无完全匹配，6条模糊结果均属其他教师课程，全部排除；[16] course/26646：2026春刘轻尘同课号课程1条点评，仅核实归属，不采用其内容；另核实 course/9500：2017春教师“老师甲”、课程号CNY5202、0点评，不能归属。另：dsxt.ustc.edu.cn/zj_js.asp?zzid=1675（旧个人主页）http返回空内容、https重定向循环，未能读取，未作为已读依据。可归属于梁华为的学生点评0条，课程记录止于2022春，2024—2026年无他名下开课记录或学生原帖，正文已写明“未纳入可核实的学生评价”，未称无人评价。三作者独立稿件齐备（author-k/q/m），统领未代报lead release；全程仅用read，未创建浏览器标签，无残留ID。",
+  "library": [
+    {
+      "id": "s0fd091bc3c2cbdea",
+      "url": "https://auto.ustc.edu.cn/25970/list.htm",
+      "title": "信息科学技术学院 · 师资力量",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.593Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s37ef720998174562",
+      "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484839/page.htm",
+      "title": "信息科学技术学院 · 师资力量",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:06.859Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd576dad4a0a93ce0",
+      "url": "https://dslx.ustc.edu.cn/?expertid=1675&menu=expert_paper_detail",
+      "title": "个人主页 - 中国科学技术大学 - 导师遴选系统（梁华为）",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5b4004073c0789f0",
+      "url": "http://www.iim.cas.cn/rcdw_2021/zgj/",
+      "title": "正高级专业技术人员----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s19f9d415c77da8f2",
+      "url": "http://www.iim.cas.cn/ztqk/lrld/202105/t20210530_385432.html",
+      "title": "历任领导----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s21a202d37dda09fc",
+      "url": "http://iim.cas.cn/ztqk/xrld/",
+      "title": "现任领导----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s94f8bac6b59b8550",
+      "url": "http://www.iim.ac.cn/xwzx_2021/jqyw/202507/t20250730_647248.html",
+      "title": "智能所新一届领导班子宣布大会召开----合肥智能机械研究所",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7a824610ae41a9db",
+      "url": "http://www.iim.cas.cn/jgsz_2021/yjjg/zngz/202512/t20251211_805402.html",
+      "title": "智能感知技术研究中心----合肥智能机械研究所",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se606dc84099598e1",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2024",
+      "title": "2024年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s464055114e5d6758",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2025",
+      "title": "2025年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a2cdee701de394",
+      "url": "http://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfc46d8f8f5a60dce",
+      "url": "https://icourse.club/course/4465/",
+      "title": "现代检测技术导论（梁华为） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4ee38d3460e2e450",
+      "url": "https://icourse.club/teacher/15109/",
+      "title": "梁华为 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s86f15bd54dd7d0b9",
+      "url": "https://icourse.club/course/26646/",
+      "title": "现代检测技术导论（刘轻尘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:54:19.458Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E6%A2%81%E5%8D%8E%E4%B8%BA",
+      "status": "confirmed",
+      "basis": "按姓名搜索共1门课（当前第1页，无分页）：现代检测技术导论（梁华为），course/4465，2022春等8个春季学期。"
+    },
+    {
+      "url": "https://icourse.club/teacher/15109/",
+      "status": "confirmed",
+      "basis": "教师页显示梁华为共1门课（现代检测技术导论，链接回course/4465）、0个点评；课程号CONT6202P01、开课单位自动化系、研究生课程硕士层次，与自动化系个人页“承担自动化系《现代检测技术导论》研究生课程”及“控制科学与工程学科点博导”吻合，非仅凭同名。"
+    },
+    {
+      "url": "https://icourse.club/course/4465/",
+      "status": "confirmed",
+      "basis": "课程名、开课单位自动化系、课程号CONT6202P01、研究生课程/硕士层次与自动化系个人页互证；页面列2015春—2022春8个学期，暂无评价，0条点评。"
+    },
+    {
+      "url": "https://icourse.club/course/26646/",
+      "status": "rejected",
+      "basis": "2026春同名同课号《现代检测技术导论》挂在自动化系另一位正高教师刘轻尘名下（系师资名录[1]亦列刘轻尘为正高）；页面1条点评属刘轻尘课堂，未采用。"
+    },
+    {
+      "url": "https://icourse.club/course/9500/",
+      "status": "rejected",
+      "basis": "2017春同名《现代检测技术导论》，课程号CNY5202，页面教师显示为“老师甲”（未知），暂无评价，无法归属梁华为。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E6%A2%81%E5%8D%8E%E4%B8%BA",
+      "status": "rejected",
+      "basis": "站方提示无完全匹配，返回6条读音或写法相近的点评，分别属固体物理B（郑奇靖）、马克思主义基本原理（颜惠箭）、电子设计实践I（陆伟）、拓扑学（宋百林）、泛函分析（刘聪文）、马克思主义基本原理（陈小林），均与梁华为无关。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "现代检测技术导论",
+      "code": "CONT6202P01",
+      "terms": [
+        "2015春",
+        "2016春",
+        "2017春",
+        "2018春",
+        "2019春",
+        "2020春",
+        "2021春",
+        "2022春"
+      ],
+      "url": "https://icourse.club/course/4465/"
+    }
+  ]
+}

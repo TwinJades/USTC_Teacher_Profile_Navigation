@@ -1,0 +1,302 @@
+{
+  "author": "TwinJades",
+  "overview": "张通列在中国科学技术大学教师名录和合肥微尺度物质科学国家研究中心教师列表中，两处都指向同一个个人主页，归属单位为合肥微尺度物质科学国家研究中心 [1, 2]。名录条目没有填写职称、硕士生导师或博士生导师标记，邮箱、电话和通信地址也为空，头像是系统默认图 [1]。他的中文主页没有个人简介、教育或工作经历，邮箱栏显示为一长串无法直接识读的字符，团队成员栏为空 [3]。公开页面能整理出的内容很少，主要只有一条科研项目记录，以及教学、招生栏目为空、评课社区查不到归属课程这几点。",
+  "sections": [
+    {
+      "title": "项目记录与未解释的离职备注",
+      "text": "主页“科学研究”汇总页中，研究领域、论文成果、专利、著作成果都标为“暂无内容”，科研项目一栏只有 1 条：《HALF储存环圆束团运行模式研究》[4]。项目详情页写明，该项目所属单位为国家同步辐射实验室，属校级项目，编号校20210045，2020 年 3 月 6 日立项，2020 年 1 月 1 日开始，计划 2022 年 12 月 31 日完成，资助额度 12.0 万元 [5]。状态一栏仍写“进行”，但项目简要备注写着“21.5.18离职，项目委托给刘刚文T0502。”[5]\n\n这条备注与页面其他字段并不一致：状态和计划完成时间没有随人员变动更新，官方名录与中心教师列表也仍把张通列在微尺度研究中心名下 [1, 2, 5]。页面没有说明“离职”是指离开原单位还是离开学校，也没有交代之后是否重新入职或调岗。仅凭这些公开页面，无法确认他目前是否以教师或导师身份在岗，也无法判断项目的后续情况。项目名称指向 HALF 储存环的圆束团运行模式研究，主页没有进一步介绍他个人承担的部分，也没有列出相关论文或成果 [4, 5]。"
+    },
+    {
+      "title": "教学、招生与评课社区",
+      "text": "主页的“教学研究”页把教学资源、授课信息、教学成果都标为“暂无内容”，单独的授课信息页与招生信息页也显示共 0 条 [6, 7, 8]。公开主页没有给出他讲过的课程名称、课号或开课学期，也没有任何年度的招生方向、名额或本科进组说明。这些栏目为空只表示页面未收录，不能据此推断他不授课或不招生 [1, 8]。\n\n截至 2026 年 12 月 30 日，在 USTC 评课社区以“张通”检索课程，页面提示“没有找到完全匹配的结果”，返回的 33 门课全部是部分匹配，分 4 页列出，标题中的授课教师都不是张通 [9, 10, 11, 12]。以“张通”检索点评同样没有完全匹配，只有 20 条标注为“读音或写法相近”的结果，分两页，指向的也都是其他教师的课程 [13, 14]。部分合授课程的教师名单在搜索页被省略号截断，抽查课程原页后同样没有发现张通：2025 春《医患沟通》的完整教师名单为齐印宝、张旭中、张天骄、王玉兰、王艳，课程页暂无评价 [15]；含 2026 春学期的《领导力与沟通》只有张增田、徐毅两位教师，同样暂无评价 [16]。\n\n因此在 2024、2025、2026 三个自然年（截至 2026 年 12 月 30 日）内，没有可确认属于张通的学生亲历原帖。正文未纳入可核实的学生评价，无法按课程或学期概括课堂节奏、工作量、考试和给分体验，也无从保留学生间的不同意见。这是本次公开检索的结果，不等于他从未授课或无人修读过他的课 [9, 13]。由于名录和主页都没有可用的邮箱或电话，招生页面也是空的，想确认他是否在岗、是否开课或是否招收学生，需要直接向合肥微尺度物质科学国家研究中心或国家同步辐射实验室询问 [1, 3, 8]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s18700e916f2c4d95",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "73432428c583990253f0a8c82fe766955dc71819f0713830923325658236e69c",
+      "coverage": "structured",
+      "evidence_hash": "3de4dec8e3fc88be2ff3645c8bf652625fffdf622e4de7452af9e18a1fc5a846"
+    },
+    {
+      "source_id": "sfa1fc9f37c585f8f",
+      "url": "https://faculty.ustc.edu.cn/xyjslb.jsp?totalpage=16&PAGENUM=14&id=1030&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1014",
+      "title": "合肥微尺度物质科学国家研究中心教师列表（第 14 页）-中国科学技术大学教师个人主页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s31b541e981afeb3d",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:36.528Z",
+      "content_hash": "a724aa62958efd43bdf685ef82ad79acf39cc3f915a63fed76c6163ba59865f1",
+      "coverage": "full",
+      "evidence_hash": "f567f82fa0cb366c1be6c0a30ee21deafd75b76283c60402f51520e5713b4b12"
+    },
+    {
+      "source_id": "s7d3bbd20f4abad57",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zhym/25130/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se8ae220beaf0cbcd",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/kyxm/25135/content/3885.htm",
+      "title": "中国科学技术大学 张通--中文主页-- HALF储存环圆束团运行模式研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8c8d8b0e56bbf6f",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zhym/25136/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s646a182c56e033d3",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/skxx/25138/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5d5f191f415b5b0e",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zsxx/25141/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s68f84f4bc04b3d29",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E9%80%9A",
+      "title": "搜索课程「张通」第 1 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s543822f377c55ff1",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E9%80%9A&page=2&term=",
+      "title": "搜索课程「张通」第 2 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6a85f80632bee43f",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E9%80%9A&page=3&term=",
+      "title": "搜索课程「张通」第 3 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8c3203eb70876862",
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E9%80%9A&page=4&term=",
+      "title": "搜索课程「张通」第 4 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s056bf4f6f0590757",
+      "url": "https://icourse.club/search-reviews/?q=%E5%BC%A0%E9%80%9A",
+      "title": "搜索点评「张通」第 1 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s11f76535c11e1115",
+      "url": "https://icourse.club/search-reviews/?page=2&q=%E5%BC%A0%E9%80%9A&follow_type=",
+      "title": "搜索点评「张通」第 2 页 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s41b7d4b515a02315",
+      "url": "https://icourse.club/course/25340/",
+      "title": "医患沟通（齐印宝, 张旭中, 张天骄...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3e5c78b34a1d9df6",
+      "url": "https://icourse.club/course/25352/",
+      "title": "领导力与沟通（张增田, 徐毅） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.873Z",
+  "verified_at": "2026-12-30T12:23:45.026Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "842248649726050029a5ae22391fca3b9ced8c99536a9cb9b4dae4a622df94ba",
+  "audit": "2026-12-30 逐一以 read 打开任务清单 9 条 URL 及主页子页。教师名录第 9 页 JSON（totalnum 2512，响应 pageindex=8）含张通条目 a=1755、男、collegeName 合肥微尺度物质科学国家研究中心，职称、硕导/博导、邮箱/电话/地址均为空，url 指向 zhangtong 主页；中心教师列表第 14 页（共 182 人 16 页）列有张通并指向同一主页，身份 confirmed。中文主页仅姓名、加密邮箱串与空栏目；教学研究/授课信息/教学成果/获奖/招生均为 0 条；科学研究页仅 1 条校级项目《HALF储存环圆束团运行模式研究》（校20210045，国家同步辐射实验室，2020-01-01 至 2022-12-31，12.0 万元），详情页状态“进行”但备注“21.5.18离职，项目委托给刘刚文T0502”，页面未解释离职范围及后续变动，故任职现状按 ambiguous 处理、正文并列陈述。评课社区课程搜索无完全匹配、33 门部分匹配分 4 页，点评搜索无完全匹配、20 条近似结果分 2 页；逐页读完并逐门抓取 33 个部分匹配课程页确认页面均不含“张通”，另抽读医患沟通 25340、领导力与沟通 25352 等课程原页核对完整合授名单，均无张通且暂无评价。可归属张通的课程 0 门、2024–2026 年学生原帖 0 条，正文写明未纳入可核实的学生评价而非无人评价。未使用平台 AI 总结、评分推测或其他教师点评。三位作者与统领均未创建浏览器标签，无残留。",
+  "library": [
+    {
+      "id": "sf66c8db478a4e79e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s13d9c036601be879",
+      "url": "https://faculty.ustc.edu.cn/xyjslb.jsp?totalpage=16&PAGENUM=14&id=1030&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1014",
+      "title": "合肥微尺度物质科学国家研究中心教师列表（第 14 页）-中国科学技术大学教师个人主页",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4bb3517467993c12",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:36.528Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7615ce1d3926e7e2",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zhym/25130/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf23d42118c45207c",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/kyxm/25135/content/3885.htm",
+      "title": "中国科学技术大学 张通--中文主页-- HALF储存环圆束团运行模式研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scc484e4c1573900d",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zhym/25136/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--教学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6c3b154b05f57115",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/skxx/25138/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s27d0ab7b0e597e96",
+      "url": "https://faculty.ustc.edu.cn/zhangtong/zh_CN/zsxx/25141/list/index.htm",
+      "title": "中国科学技术大学 张通--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa090d62393c4561a",
+      "url": "https://icourse.club/course/25340/",
+      "title": "医患沟通（齐印宝, 张旭中, 张天骄...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf7832b420d749dd0",
+      "url": "https://icourse.club/course/25352/",
+      "title": "领导力与沟通（张增田, 徐毅） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:23:45.026Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%BC%A0%E9%80%9A",
+      "status": "rejected",
+      "basis": "按“张通”检索课程无完全匹配，33 门部分匹配课程分 4 页，标题教师均非张通；抽查医患沟通、领导力与沟通等课程原页完整名单亦无张通，无可确认的教师候选页或课程。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E5%BC%A0%E9%80%9A",
+      "status": "rejected",
+      "basis": "点评检索无完全匹配，20 条“读音或写法相近”结果分两页，全部指向其他教师的课程，无可归属张通的学生原帖。"
+    },
+    {
+      "url": "https://icourse.club/course/25340/",
+      "status": "rejected",
+      "basis": "2025 春《医患沟通》完整教师名单为齐印宝、张旭中、张天骄、王玉兰、王艳，无张通；课程页暂无评价。"
+    },
+    {
+      "url": "https://icourse.club/course/25352/",
+      "status": "rejected",
+      "basis": "含 2026 春学期的《领导力与沟通》教师为张增田、徐毅，无张通；课程页暂无评价。"
+    }
+  ],
+  "courses": []
+}

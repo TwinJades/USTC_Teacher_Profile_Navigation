@@ -66,11 +66,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/wanglin12345/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/wanglin12345/zh_CN/index.htm",
       "id": "s459ee83204b4322c",
-      "fetched_at": "2026-12-29T16:29:02.739Z",
+      "fetched_at": "2026-12-30T11:40:37.282Z",
       "content_hash": "0173a6e8e57f56b576c7af42b7104352e8c0dd4d3058ab0546fdde8aa41b3593",
       "fulltext": true,
       "facts": {
@@ -80,6 +80,32 @@
         "titles": [
           "助教"
         ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tc0cedded95b1bb13"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/2022/0911/c1451a567663/page.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "id": "s43e6d03aa8b6a05d",
+      "fetched_at": "2026-12-30T11:40:35.128Z",
+      "content_hash": "c0d47bcbb9546b5a47e89fe5efbb1fe1b4dbbf6b5a3f7c1a86f9e694f6924208",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王林"
+        ],
+        "education": [
+          "2018年毕业于北京体育大学本科运动训练专业",
+          "2020年毕业于北京体育大学运动训练学硕士学位"
+        ],
+        "honors": [
+          "2015年获得亚洲大奖赛冠军等等"
+        ],
+        "birth_year": 1995
       },
       "collector": "detail",
       "anchors": [

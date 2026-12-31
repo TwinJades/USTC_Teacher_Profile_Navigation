@@ -1,4 +1,6 @@
-import {mkdir,readFile,writeFile,copyFile,rename,cp} from 'node:fs/promises';
+import {mkdir,readFile,writeFile,copyFile,rename,cp,mkdtemp,rmdir} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {resolve} from 'node:path';
 import {build} from 'esbuild';
 import {records,pool,read} from './lib/store.mjs';
 import {project,validateSummary} from './lib/views.mjs';
@@ -12,7 +14,9 @@ import {searchUrl} from './collectors/icourse.mjs';
 const teachers=await records();
 const history=revisions();
 if(!teachers.length) throw Error('无档案，请先 npm run update');
-const dir=`.task-work/build-${Date.now()}`;
+await mkdir('.task-work',{recursive:true});
+const work=await mkdtemp('.task-work/build-');
+const dir=`${work}/site`;
 for(const path of ['assets','data/teachers','data/agent/teachers','teacher'])await mkdir(`${dir}/${path}`,{recursive:true});
 const output=(path,data)=>writeFile(`${dir}/${path}`,typeof data==='string'?data:JSON.stringify(data));
 const repo=process.env.GITHUB_REPOSITORY;
@@ -61,8 +65,34 @@ const collator=new Intl.Collator('zh-CN');rows.sort((a,b)=>collator.compare(a.na
 await output('data/index.json',rows);
 await output('data/agent/index.json',rows.map(({id,name,names,units})=>({id,name,names,units})));
 await output('data/coverage.json',{generated_at:new Date().toISOString(),records:rows.length,units:Object.fromEntries(coverage)});
-await rename('dist',`${dir}-previous`).catch(e=>{if(e.code!=='ENOENT')throw e;});
-await rename(dir,'dist');
-await rename('data/agent',`${dir}-agent-previous`).catch(e=>{if(e.code!=='ENOENT')throw e;});
-await cp('dist/data/agent','data/agent',{recursive:true});
+await cp(`${dir}/data/agent`,`${work}/agent`,{recursive:true});
+const swaps=[[dir,'dist',`${work}/previous-site`],[`${work}/agent`,'data/agent',`${work}/previous-agent`]];
+const undo=[];
+try {
+  for(const [next,target,backup] of swaps){
+    try {
+      await rename(target,backup);
+      undo.push([backup,target]);
+    } catch(error){if(error.code!=='ENOENT')throw error;}
+    await rename(next,target);
+    undo.push([target,next]);
+  }
+} catch(error){
+  for(const [from,to] of undo.reverse())await rename(from,to);
+  throw error;
+}
+
+// Never sweep shared workspaces or permanently delete older output.
+const backup=resolve(work);
+if(undo.length===swaps.length){
+  await rmdir(work);
+}else if(process.platform==='win32'){
+  execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-Command',
+    `$ErrorActionPreference='Stop'; Add-Type -AssemblyName Microsoft.VisualBasic; [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory($env:BUILD_BACKUP,'OnlyErrorDialogs','SendToRecycleBin','ThrowException')`],
+    {env:{...process.env,BUILD_BACKUP:backup}});
+}else if(process.platform==='darwin'){
+  execFileSync('osascript',['-e','on run argv','-e','tell application "Finder" to delete (POSIX file (item 1 of argv) as alias)','-e','end run',backup]);
+}else{
+  execFileSync('gio',['trash',backup]);
+}
 console.log(`构建 ${rows.length} 份档案，${rows.filter(r=>r.has_courses).length} 份含授课，${rows.filter(r=>r.has_summary).length} 份含总结。覆盖报告 dist/data/coverage.json`);

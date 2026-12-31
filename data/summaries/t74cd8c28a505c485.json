@@ -1,0 +1,588 @@
+{
+  "author": "TwinJades",
+  "overview": "程绍银是中国科学技术大学网络空间安全学院副教授、硕士生导师，1981 年生，安徽肥西人。本科（信息安全，1999–2003）和博士（计算机科学与技术，2003–2009）都在中国科大完成，2003 年 7 月起在校任教，2014 年 5 月至 2015 年 5 月在美国纽约州立大学石溪分校访学[1]。学院教师页把他的研究方向写作“软件与系统安全”，个人主页和英文主页的表述是“智能系统与软件安全”，包括软件脆弱性、二进制程序分析、智能系统安全、信息安全测评[1, 2, 3]。他面向本科生主要开春学期的《计算机安全》和秋学期的《软件安全与测试》，下面先介绍研究方向和项目，再按课程、学期整理近三年的学生反馈。",
+  "sections": [
+    {
+      "title": "研究方向与项目",
+      "text": "他的工作集中在程序安全分析：在缺少源码、甚至符号信息被剥离的二进制程序里发现漏洞、恢复函数含义和代码结构[3]。早期成果包括二进制漏洞检测系统 LoongChecker（个人主页标注获 TrustCom 2011 最佳论文奖）、PDVDS，以及 DroidFuzzer 等模糊测试工具；2021 年关于大规模去符号二进制函数名重命名的 ISSTA 论文获 ACM SIGSOFT 杰出论文奖[3]。近几年的论文转向用大语言模型理解二进制代码，例如 HexT5（ASE 2023）、去符号二进制代码理解的实证研究（ICSME 2024）、二进制代码分析基准 BinMetric（IJCAI 2025）、修复反编译 C 伪代码结构的 PseudoFix（ASE 2025）、在剥离符号的二进制中识别密码函数的 FoC（TOSEM 2026），以及免参考文本的二进制逆向评测（ASE 2026）等[3]。\n\n另一条线是智能系统安全，尤其是自动驾驶的多传感器融合定位：包括自适应 GPS 欺骗（MSN 2024）、虚假数据注入的安全分析（Information Fusion 2025），以及 USENIX Security 2025 的 The Ghost Navigator[3]。英文主页列出的项目有量子密钥分发评测方法研究（科技部，2020–2025）、自动驾驶系统安全分析（安徽省重点实验室，2021–2024）、人工智能系统数据安全研究（工信部，2019–2021）[3]。中文主页个人简介还写明他主持过国家重点研发计划、国家 863 计划、工信部产业技术基础平台项目、教育部博士点基金、安徽省自然科学基金、安徽省高等学校优秀青年人才基金等，发表论文 50 余篇，出版专著《TTCN-3语言及应用》（科学出版社，2014 年），起草国家标准 1 项，获授权发明专利 5 项[1, 3]。需要说明的是，中文主页的“论文成果”“科研项目”“获奖信息”栏目目前都显示 0 条，这些明细主要来自个人简介和英文主页[1, 3]。"
+    },
+    {
+      "title": "授课与课程信息",
+      "text": "教师主页“授课信息”列出两门本科生课程：《计算机安全》（春学期，课程号 210008，60 学时，3.0 学分）和《软件安全与测试》（秋学期，课程号 210036，40 学时，2.0 学分）[4, 5, 6]。评课社区把两门课的课程号分别记为 21000801 和 21003601，开课单位均为网络空间安全学院[7, 8]。英文主页写的授课区间是《Computer Security》2009 年春至 2026 年春、《Software Security and Testing》2013 年秋至 2026 年秋；2026 年秋的《软件安全与测试》在评课社区另有一条与方涵合授的记录，目前暂无评价[3, 9]。\n\n以下学生反馈均来自 USTC 评课社区未登录状态下公开可读的原帖，是学生个人体验而非官方结论。平台标注的点评数有时多于页面实际能看到的篇数，部分课程页还提示有用户删除过点评，所以只概括实际读到的帖子。\n\n### 《计算机安全》\n\n这门课在评课社区由程绍银单独列名，课程页共标 44 条点评，页面公开可读 38 篇；近三年修读学期为 **2024 春 16 篇、2025 春 2 篇、2026 春 3 篇**，合计 21 篇，下面的概括都来自这些帖子[7]。\n\n最集中的反馈是内容多、以过 PPT 和讲概念为主。2024 春有人吐槽连“Lite 版 PPT”字数都很多，还有人觉得其中部分句子不太通顺、很难理解；也有学生说老师每节课一定要把 PPT 过完，哪怕自己讲不完[10, 11, 12]。2025 春两篇公开反馈都提到平时听课的人很少；2026 春有学生直接称它为“本质背诵课”[13, 14, 15]。\n\n平时没有小测，也没有大作业，作业量总体不大，但点名次数不少。2024 春有学生记得有三次点名，认为不太占分；2025 春有人记得约 4 次；2026 春一名学生说“偶尔点名”，另一名则提醒最好去上课，因为经常点名，并称自己平时作业没按时交被直接扣了分[13, 14, 15, 16, 19]。最后一节课通常会发 review（复习提纲）或考纲，闭卷考试题型大致是概念解释、问答题和计算/综合大题。多名学生提到大题和作业题关系密切，2026 春学生列出的大题仍集中在攻击树、口令数量与穷举时间、BLP/Biba 模型、Unix 真实/有效 UID 与 GID、数据库和 OLS 标签等[12, 13, 14, 15, 17]。\n\n分歧集中在“考试难不难、给分松不松”。一类学生觉得主要是背诵关，突击之后结果不错：2024 春有人说“考前一天半速通，绰绰有余”，也有人复习三天拿到 85 分、觉得老师“挺奶”；2025 春两人分别复习两天半和不到两天就通过，其中一人自述给了 4（绩点），感觉改卷较松或老师捞了不少[13, 14, 18, 19]。另一类学生的感受相反：2024 春有人说考试并不简单、只是老师捞了不少，有人通宵复习后仍只考了四十多分，觉得至少 20 分的内容根本没背到，还有人说问答题题干和复习预期出入较大[20, 21, 22]。给分方面也有不同说法，有学生觉得给分不好说、自己只拿到一般水平，周围却有不少人优秀；还有学生按 review 复习后总评没到 90[12, 17, 20]。2026 春有更具体的抱怨：一名学生称当年大部分题目和社区流传的往年卷几乎一样，背过的人卷面分普遍偏高，阅卷就严格抠字眼，自己查卷后总评一分未调；另一名把课称作“网安八股”，希望改成开卷考试[16, 23]。社区里“老师不挂人/不挂科”的说法，在多条反馈里都是“据说”或“可能只调要挂的”，并非明确承诺[16, 18]。\n\n### 《软件安全与测试》\n\n这门课在评课社区也由程绍银单独列名，页面共 5 篇公开点评，全部可读：2024 秋 1 篇、2023 秋 2 篇、2022 秋 1 篇、2020 秋 1 篇；2025 秋虽然在开课学期列表里，却没有学生点评[8]。按近三年修读学期严格算只有 2024 秋的 1 篇，样本很少；2023 秋的 2 篇发布于或修改于 2024 年，可以补充了解当时的考核形式。\n\n2024 秋唯一一篇短评说，自己“考勤 0”，大作业由队友答辩，最后回来复习两天参加考试就通过了[24]。2023 秋的两篇写得更细：平时没有作业、没有小测，但有点名；考核包括点名、期中大作业和期末闭卷考试。期中大作业要组队，可选论文调研（人均 3 篇以上）或 SEED 实验，并用一节课答辩；老师当时说以后期末可能改成大作业[25, 26]。考试有明确考纲，约 60 分是照考纲默写，另有程序切片、测试样例构造等大题，最后一题有编程[25, 26]。给分方面，一名学生说所有来考试的人老师都给了及格，自己有一道默写没写出来仍拿了 95 分；另一名学生则提醒零基础学起来有压力，老师不会因为是大三选课就偏袒[25, 26]。更早的 2022 秋点评提到平时有不定期小测、小测多是课件原文，说明不同学期的平时安排会变[27]。\n\n对收获的评价偏保守：有人觉得课程把传统软件安全技术栈的框架勾勒了出来，但“广而浅”，比如数据流分析讲得还不如编译原理多；也有人觉得一门 2 学分的课要讲完四五门课的内容，跟上进度很难，虽然老师讲课有激情[25, 26]。由于 2025 秋没有点评，期末是否已改为大作业、目前是否还有小测，都无法从公开页面确认，选课时最好先了解当期开课安排。\n\n### 合授实践课程\n\n评课社区里，程绍银还挂名几门实践类课程，其中两门近年有公开点评，但点评都没点到他本人，只能作课程层面的参考。\n\n《信息安全实践》由程绍银与庄严合授，是先进技术研究院的研究生课，1 学分[28]。2025 春一篇肯定课程内容充实、老师敬业，但认为 1 学分实际对应约 40 学时理论课、课余约 40 小时实验和 20 小时期末大作业，提醒只想补 1 学分的学生慎选；2025 秋一篇说老师认真、有干货，五次作业加一次综合作业，没有考核，作业按时交就给分很好，并称自己很多次课没去、似乎没有点名[29, 30]。2023 春一篇明确称赞的是合授教师庄严，不能算到程绍银名下[31]。\n\n《网络安全设计与实践》（2026 春，与吴文涛、胡红钢、李健合授，1 学分实验课）有 3 篇公开点评，其中两篇长评集中批评“倒数第二个实验”：实验指导书疑似由 AI 生成后没核对，提交邮箱写错、文档前后要求不一致，一键配环境脚本 bug 多，还要读两篇合计数十页的英文论文、写近 10 页报告，学生认为单个实验的工作量远超 1 学分课程该有的水平[32, 33, 34]。有学生点名批评的是“nebuu.la 的实验和几个助教”，没有指向程绍银[34]。其余历史实践课程（2005–2016 年的《信息安全综合设计与实践》、2020–2021 秋的《信息安全设计与实践》、早期《信息安全实践》等）目前都没有公开点评[35]。"
+    },
+    {
+      "title": "招生与联系",
+      "text": "个人简介明确写有“硕士生导师”身份，但教师主页的“招生信息”栏目显示 0 条，没有列出年度名额、招生方向或报考要求[1, 36]。现有公开信息只能确认导师身份，不能说明当年是否还有名额，也没有提到本科生进组的条件。有意向的学生需要直接向本人或学院确认。学院教师页和个人主页给出的邮箱是 sycheng@ustc.edu.cn，个人主页列出的办公地点为西校区电三楼 710 和高新区学科一号楼 C309[2, 3]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s55c93d8bd65285bf",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:43:14.676Z",
+      "content_hash": "0b445d90da1568c66783f3173e46931c3267672ccd29dcfad41a371e6eb714cb",
+      "coverage": "full",
+      "evidence_hash": "e27fbed95fb4ff9cf62426296ff62c4e03131d022a114fd6204deb48edeb2bc0"
+    },
+    {
+      "source_id": "s499c4731e3867fd8",
+      "url": "https://cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm",
+      "title": "网络空间安全学院 · 副高",
+      "fetched_at": "2026-12-30T11:40:33.563Z",
+      "content_hash": "75ffbcab1008e6d34fa091a1f5309e1839645f2dd234c804f4ccd071f9609315",
+      "coverage": "full",
+      "evidence_hash": "ba43194b000664ae4cfeb78911ab7472701fdd44f51f43b1b801b3cc9a755668"
+    },
+    {
+      "source_id": "seffde38ff10dc7e7",
+      "url": "http://staff.ustc.edu.cn/~sycheng/",
+      "title": "Shaoyin Cheng (程绍银) 个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbd6911b299b790bd",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/list/index.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1b467bc46286deea",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2853.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--计算机安全",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s245ceddea06f138c",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2854.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--软件安全与测试",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0de641119d379e44",
+      "url": "https://icourse.club/course/6142/",
+      "title": "计算机安全（程绍银）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4815132f229ceac4",
+      "url": "https://icourse.club/course/6424/",
+      "title": "软件安全与测试（程绍银）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4fda04d635f7d09e",
+      "url": "https://icourse.club/course/26863/",
+      "title": "软件安全与测试（程绍银, 方涵）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s538f14fc5d0738f3",
+      "url": "https://icourse.club/course/6142/#review-84080",
+      "title": "《计算机安全》2024春学生点评（Lite版PPT篇幅与通顺度）#review-84080",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa60be32b3811c703",
+      "url": "https://icourse.club/course/6142/#review-84084",
+      "title": "《计算机安全》2024春学生点评（Lite版PPT字数多）#review-84084",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9876bccdcfa239f3",
+      "url": "https://icourse.club/course/6142/#review-84089",
+      "title": "《计算机安全》2024春学生点评（每节课过PPT、作业与大题相关、给分一般）#review-84089",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s44a5e2433464e71d",
+      "url": "https://icourse.club/course/6142/#review-93923",
+      "title": "《计算机安全》2025春学生点评（听课人少、点名多、两天半复习）#review-93923",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s571fa144690672f5",
+      "url": "https://icourse.club/course/6142/#review-93260",
+      "title": "《计算机安全》2025春学生点评（点名约4次、不到两天复习、给了4）#review-93260",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5771f2ab0fe9b47e",
+      "url": "https://icourse.club/course/6142/#review-102870",
+      "title": "《计算机安全》2026春学生点评（本质背诵课、偶尔点名、题型固定）#review-102870",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scc4e23fae7a94524",
+      "url": "https://icourse.club/course/6142/#review-102900",
+      "title": "《计算机安全》2026春学生点评（往年卷重复、阅卷严、经常点名、作业扣分）#review-102900",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4257db6ca7aa6942",
+      "url": "https://icourse.club/course/6142/#review-84120",
+      "title": "《计算机安全》2024春学生点评（详细题型回忆、复习提纲、总评没到90）#review-84120",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5cf94f87eec98a87",
+      "url": "https://icourse.club/course/6142/#review-84151",
+      "title": "《计算机安全》2024春学生点评（考前一天半速通、据说不挂科）#review-84151",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf15c7c267b8f235a",
+      "url": "https://icourse.club/course/6142/#review-84386",
+      "title": "《计算机安全》2024春学生点评（三次点名、复习三天得85分）#review-84386",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se66ca8e91b1fc332",
+      "url": "https://icourse.club/course/6142/#review-84100",
+      "title": "《计算机安全》2024春学生点评（考试不算简单、老师捞了不少）#review-84100",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s988bda206ba2f137",
+      "url": "https://icourse.club/course/6142/#review-84149",
+      "title": "《计算机安全》2024春学生点评（考得太细、通宵复习后考四十多分）#review-84149",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sce53114572df354e",
+      "url": "https://icourse.club/course/6142/#review-84086",
+      "title": "《计算机安全》2024春学生点评（问答题与复习预期出入大、计算题相对简单）#review-84086",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s13ac302a1de165cc",
+      "url": "https://icourse.club/course/6142/#review-102767",
+      "title": "《计算机安全》2026春学生点评（“网安八股”、希望开卷考试）#review-102767",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sae9a1e6a62ac2f1b",
+      "url": "https://icourse.club/course/6424/#review-88642",
+      "title": "《软件安全与测试》2024秋学生点评（考勤0、队友答辩、复习两天通过）#review-88642",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s94f0cba397b7243e",
+      "url": "https://icourse.club/course/6424/#review-75372",
+      "title": "《软件安全与测试》2023秋学生点评（点名、期中大作业、期末闭卷、零基础有压力）#review-75372",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4dbbf488c418f5ef",
+      "url": "https://icourse.club/course/6424/#review-76043",
+      "title": "《软件安全与测试》2023秋学生点评（详细考核与给分、广而浅、2024年补记）#review-76043",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8acb16312254b9a",
+      "url": "https://icourse.club/course/6424/#review-55236",
+      "title": "《软件安全与测试》2022秋学生点评（不定期小测、概念题60%以上）#review-55236",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92b9cdb747f7c772",
+      "url": "https://icourse.club/course/22824/",
+      "title": "信息安全实践（程绍银, 庄严）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5876afaedac3b27e",
+      "url": "https://icourse.club/course/22824/#review-92814",
+      "title": "《信息安全实践》2025春学生点评（1学分与工作量不匹配）#review-92814",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa9cf8e36cd1824e1",
+      "url": "https://icourse.club/course/22824/#review-100472",
+      "title": "《信息安全实践》2025秋学生点评（五次作业加综合作业、无考核、给分好）#review-100472",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77d4a5aafb440b75",
+      "url": "https://icourse.club/course/22824/#review-64448",
+      "title": "《信息安全实践》2023春学生点评（明确称赞庄老师）#review-64448",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0707e5dd6837827b",
+      "url": "https://icourse.club/course/26399/",
+      "title": "网络安全设计与实践（吴文涛, 程绍银, 胡红钢, 李健）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2b4235608a9f73a",
+      "url": "https://icourse.club/course/26399/#review-103735",
+      "title": "《网络安全设计与实践》2026春学生点评（AI生成文档、配置脚本、邮箱写错）#review-103735",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec4e13fcc8fb7d48",
+      "url": "https://icourse.club/course/26399/#review-103503",
+      "title": "《网络安全设计与实践》2026春学生点评（倒数第二个实验、虚拟机与报告工作量、点名称赞其他实验和助教）#review-103503",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s97836dbe4359c1aa",
+      "url": "https://icourse.club/teacher/1276/",
+      "title": "程绍银 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6b9c9df274b3e81c",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/zsxx/993413/list/index.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.799Z",
+  "verified_at": "2026-12-30T12:03:29.433Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "33a7ca04ca4f03bf96af25a531aedb7ef2ec0e2dbdc5bab28ba914a395ac9d3b",
+  "audit": "2026-12-30 以 read 逐条打开任务清单 [1]-[10] 全部链接：教师名录 JSON 第25页含程绍银（网络空间安全学院、副教授、主页 chengshaoyin）；中文主页、学院副高名单、学院教师页、教学研究、授课信息（2门本科课）、获奖/招生（均0条）、staff 英文主页、评课社区搜索第1-2页均已读。14个课程页全部逐一打开：仅6142、6424、22824、26399有公开点评，其余10个页面暂无评价；课程页实际公开可读点评共49篇（6142标44条/公开38篇，6424 5篇，22824 3篇，26399标4条/公开3篇），页面提示6142有4位、6424有1位用户删除过点评，未使用删除/隐藏内容、平台AI总结或评分推测。身份核实：6142课程号21000801、6424课程号21003601及开课学期、开课单位网络空间安全学院与教师主页210008/210036及英文主页Courses区间一致，14门课均归唯一教师页teacher/1276，无第二个同名教师。重点样本为2024-2026修读学期：计算机安全2024春16篇/2025春2篇/2026春3篇共21篇；软件安全与测试2024秋1篇（2025秋0篇），另以2023秋2篇（2024年发布或修改）和2022秋1篇作背景；合授信息安全实践2025春1篇、2025秋1篇（均未点名程绍银，2023春明确称赞庄严未归）；网络安全设计与实践2026春3篇（批评倒数第二个实验与助教，未点名程绍银）。三位作者及统领均仅用 read（统领另用只读 curl 提取原帖锚点），未开浏览器标签；任务标题中的“信息与智能学部”未在任何打开的原始页面出现，正文未写入。",
+  "library": [
+    {
+      "id": "s051d739b8e81a34c",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:43:14.676Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s97f4fd09f9187a6d",
+      "url": "https://cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm",
+      "title": "网络空间安全学院 · 副高",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:33.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se1aa297efa5fe4f2",
+      "url": "http://staff.ustc.edu.cn/~sycheng/",
+      "title": "Shaoyin Cheng (程绍银) 个人主页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s882681080889f7ce",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/list/index.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s19707f04a7fc08f5",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2853.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--计算机安全",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5eb16db30c642da7",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2854.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--软件安全与测试",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3b7fd277d3192906",
+      "url": "https://icourse.club/course/6142/",
+      "title": "《计算机安全》2026春学生点评（“网安八股”、希望开卷考试）#review-102767",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3f7ef0963a762f1a",
+      "url": "https://icourse.club/course/6424/",
+      "title": "《软件安全与测试》2022秋学生点评（不定期小测、概念题60%以上）#review-55236",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8787ada1599c86b5",
+      "url": "https://icourse.club/course/26863/",
+      "title": "软件安全与测试（程绍银, 方涵）- USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s34085422af8ba5fb",
+      "url": "https://icourse.club/course/22824/",
+      "title": "《信息安全实践》2023春学生点评（明确称赞庄老师）#review-64448",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s99118298fb57378d",
+      "url": "https://icourse.club/course/26399/",
+      "title": "《网络安全设计与实践》2026春学生点评（倒数第二个实验、虚拟机与报告工作量、点名称赞其他实验和助教）#review-103503",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8a1f42187786c07e",
+      "url": "https://icourse.club/teacher/1276/",
+      "title": "程绍银 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sffa70cdc1a5002c7",
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/zsxx/993413/list/index.htm",
+      "title": "中国科学技术大学 程绍银--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:03:29.433Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/1276/",
+      "status": "confirmed",
+      "basis": "评课社区按“程绍银”检索共14门课程，全部归属唯一的教师页 teacher/1276；课程《计算机安全》课程号21000801、《软件安全与测试》课程号21003601，与教师中文主页授课信息所列210008、210036及开课学期（春/秋）、学分、开课单位网络空间安全学院一致；英文个人主页Courses栏授课区间（2009春–2026春、2013秋–2026秋）也与评课社区学期列表吻合；未发现第二个同名教师页。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "计算机安全（程绍银）",
+      "code": "21000801",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春",
+        "2023春",
+        "2022春",
+        "2021春",
+        "2020春",
+        "2019春",
+        "2018春",
+        "2017春",
+        "2016春",
+        "2015秋",
+        "2014春",
+        "2013春",
+        "2012秋",
+        "2011秋",
+        "2010秋"
+      ],
+      "url": "https://icourse.club/course/6142/"
+    },
+    {
+      "name": "软件安全与测试（程绍银）",
+      "code": "21003601",
+      "terms": [
+        "2025秋",
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋",
+        "2019秋",
+        "2018秋",
+        "2017秋",
+        "2016秋",
+        "2015秋",
+        "2014春",
+        "2013秋"
+      ],
+      "url": "https://icourse.club/course/6424/"
+    },
+    {
+      "name": "软件安全与测试（程绍银, 方涵）",
+      "code": "21003601",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26863/"
+    },
+    {
+      "name": "信息安全实践（程绍银, 庄严）",
+      "code": "EIEN6717P01",
+      "terms": [
+        "2025秋",
+        "2025春",
+        "2024春",
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22824/"
+    },
+    {
+      "name": "网络安全设计与实践（吴文涛, 程绍银, 胡红钢, 李健）",
+      "code": "IS300501",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26399/"
+    },
+    {
+      "name": "信息安全设计与实践（吴文涛, 程绍银, 张卫明）",
+      "code": "22100401",
+      "terms": [
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19040/"
+    },
+    {
+      "name": "信息安全实践（蒋凡, 程绍银, 庄严）",
+      "code": "EIEN6705P02",
+      "terms": [
+        "2022春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20326/"
+    }
+  ]
+}

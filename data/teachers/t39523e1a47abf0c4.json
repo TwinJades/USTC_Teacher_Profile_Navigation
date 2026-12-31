@@ -69,11 +69,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/songge/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/songge/zh_CN/index.htm",
       "id": "s5c5d7ba90e16e17c",
-      "fetched_at": "2026-12-29T16:29:02.465Z",
+      "fetched_at": "2026-12-30T11:42:05.854Z",
       "content_hash": "d5cf3efd7223e6b42bb84ba91145a7d7e5198595bbb6c4286638c3cabd0ee6f1",
       "fulltext": true,
       "facts": {
@@ -130,6 +130,88 @@
       "collector": "detail",
       "anchors": [
         "t39523e1a47abf0c4"
+      ]
+    },
+    {
+      "url": "http://sppm.ustc.edu.cn/2023/0602/c29507a604796/page.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "id": "se0688e4247c70e80",
+      "fetched_at": "2026-12-30T11:42:03.843Z",
+      "content_hash": "dc23c081f2adc78779026301a727d9b0fec086b5d028521bdbddef208ad15cac",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "宋歌"
+        ],
+        "units": [
+          "中国科学技术大学",
+          "公共管理学院"
+        ],
+        "directions": [
+          "城市与区域经济",
+          "交通经济",
+          "产业经济",
+          "企业发展战略 基本情况： 宋歌",
+          "女",
+          "满族",
+          "博士",
+          "副教授",
+          "博士生导师 城市与区域经济",
+          "Ge.",
+          "宋歌",
+          "林子欣.制造业新建企业区位选择——来自284个地级市的微观数据[J].中国科技论坛",
+          ":93-102. Song, Ge*，Yang Jiawen",
+          "Journal of Geographical Sciences 26",
+          ": 1497-1516. Yang, Y., Hong, J., Song, G., & Hong, S.",
+          ". Technology policy",
+          "J.",
+          "Chen",
+          "M.",
+          "Zhu",
+          "Y.",
+          "& Song",
+          "G.",
+          "H.",
+          "Yang",
+          "& Ge",
+          "S.",
+          "Jiawen",
+          "Song",
+          "Ge",
+          "and Lin",
+          "Jian.",
+          "Fang",
+          "Chuanglin",
+          "Ross",
+          "Catherine",
+          ". 中国城市群的机动性：趋势与机遇 城乡规划：城市交通. 北京: 中国建筑工业出版社. 主讲课程： 高级经济学",
+          "客户数据分析与客户关系管理",
+          "大数据技术与分析"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "gsong@ustc.edu.cn"
+        ],
+        "education": [
+          "美国佐治亚理工学院 博士 城市与区域经济 Ph.D. in City and Regional Planning, Georgia Institute of Technology 英国伦敦大学学院 硕士 空间经济 M.Sc. Spatial Planning, University College London 北京大学 本科 城市与区域经济"
+        ],
+        "experience": [
+          "中国科学技术大学特任副研究员、特任研究员 2024.1-至今 中国科学技术大学 副教授"
+        ],
+        "ids": [
+          "email:gsong@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t39523e1a47abf0c4",
+        "email:gsong@ustc.edu.cn"
       ]
     }
   ]

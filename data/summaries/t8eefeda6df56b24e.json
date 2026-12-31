@@ -1,0 +1,230 @@
+{
+  "author": "TwinJades",
+  "overview": "刘伟杰是中国科学技术大学信息科学技术学院电子工程与信息科学系特任副研究员、硕士生导师，学科为信息与通信工程，办公地点在西区科技实验楼西楼[1, 2]。他2015年获合肥工业大学电子信息科学与技术专业学士学位，2021年11月在中国科大获信息与通信工程博士学位，随后在校内无线光通信与网络研究中心做博士后至2023年10月，2023年11月起任现职[1]。\n\n他的研究围绕无线光通信与感知，主要场景在水下。水下链路中收发端位置或姿态一变，光束就可能偏离接收端，因此他在光束对准与跟瞄上做系统实现，例如以微机电振镜（MEMS）搭建实时光束偏转与跟踪系统；相关专利还涉及面向水下光通信的无信标对准方法，以及结合商用相机与微机电振镜的对准方法[3]。另一类问题是信号起伏与干扰：光电倍增管（PMT）接收光信号时存在大动态范围与饱和非线性，他与合作者研究了饱和特性、自适应补偿和宽动态范围检测；水下同频双向通信中，本端发射信号的后向散射会干扰接收，相关论文和专利尝试了时间反转预处理、正交波形与异步叠加等抑制办法，也涉及基于多用户检测的实时异步上行系统和网络时间同步[3]。此外，他的工作还覆盖紫外光通信中的单光电倍增管光束跟踪与自适应门限更新、拍赫兹通信与多波段自适应传输，以及可见光通信和摄像头通信[3]。他与徐正元、徐敬、杜子豪合著《水下无线光通信》（人民邮电出版社，2021），2025年与黄诺、徐正元在《光学学报》发表水下无线光通信综述[3]。主页给出的总量是发表论文70余篇、申请发明专利10余项，其中已授权7项[1]。\n\n项目方面，他主持国家自然科学基金青年科学基金项目“水下同频双向无线光通信强干扰抑制技术研究”（2024年1月至2026年12月，在研），并参与国家自然科学基金重点项目和科技部国家重点研发计划[3]。公开成果中不少工作由合作者任第一作者：2024至2025年申请的专利里，第一发明人多数不是他，他多排在第二或第三位；2023年ICCSN会议的两篇最佳口头报告，第一作者也不是他；2025年Journal of Lightwave Technology上关于实时异步上行水下光通信系统的论文，他位列通讯作者[3]。这些合作者在主页上没有标注身份，页面也没有写学生如何参与或能获得什么署名，只能当作了解团队分工的线索。招生信息页只列出“0854”一个专业学位代码，没有写名额、研究方向或报考要求，是否还有名额需要直接向老师确认[4]。\n\n授课方面，教学信息页列出《矩阵分析与应用》：2023–2024学年为本研同堂，2024–2025学年为研究生课程[5]。在评课社区，刘伟杰名下只有这一门课，即他与龚晨合授的《矩阵分析与应用》，课程号INFO6101P01，3学分，硕士层次研究生课程，开课单位为电子工程与信息科学系，页面标注了2023秋、2024秋、2025秋、2026秋四个学期；教师页登记的个人主页链接和研究方向都与上述主页一致，可以确认是同一人[6, 7]。\n\n看评价前需要留意样本和归属限制。截至2026年12月31日，课程页计数为7条点评，未登录公开可见的是6条：2025秋5条、2024秋1条；另有1条计入总数但未在公开页面显示，本文未使用其内容。2023秋和2026秋没有公开可读的点评[7]。按发帖时间算，6条中1条发布于2025年（针对2024秋，写于2025年1月20日），5条发布于2026年（均针对2025秋，写于2026年1月9日至2月4日），2024年没有新帖。这门课由龚晨和刘伟杰合授，公开可读的6条点评没有一条点名刘伟杰，其中一条在质疑难度时点名的是龚晨[8]，所以这些体验只能看作对合授课程整体的反馈，不能拆到刘伟杰个人头上。\n\n**2024秋**只有1条公开点评。发帖学生认为作业只要交全、态度端正，最后分数就不会太差，自评难度中等、作业很多、给分超好、收获很多[9]。2026年1月有学生在帖下追问卷面要考多少、会不会挂科；7月，一位自称做过一次助教的用户回复说，挂科的可能也就一两个，主要是作业交得不好、卷面又没什么分数的，不用太担心[9]。这是评论区的个人自述，不能当作正式给分承诺。\n\n**2025秋**有5条公开可读点评，分歧比较明显。作业节奏前紧后松：一位学生描述前半学期每周一次作业、每次量比较多，想真正理解要多花时间，自己直言“全靠AI”；后半学期讲应用，比较轻松，最后交一份编程小报告；学期内点了两次名[10]。考试是焦虑的集中点：两条考前帖说往年试卷难以下手，尤其2017、2018年的部分题目毫无头绪，一条问期末要考到什么程度总评才能高于80，并质疑“龚晨老师这门课的难度是不是太超标了”；另一条担心卷面拿不到30分左右、总评过不了75；两条的给分自评都是“一般”[8, 11]。其中一条帖下有用户回复“正常交作业即可”，并说自己去年卷面46分、总评88分，但没有说明对应哪个学年[8]。刚考完的帖子说题目不多但真难、分值大，考了一道作业原题[10]；到1月31日出分后，该帖补充“出分非常惊艳”，作者表示十分建议选秋季矩阵[10]。另有两条简短的点评说“老师教的挺好的，给分也不错”和“工科必学，给分不错”[12, 13]。在1月31日及之后更新或发布的3条点评中，给分自评都是“超好”[10, 12, 13]。觉得往年缺少好用的考试资料，一位学生还把PPT、作业和考题整理成35页复习资料公开分享[10]。\n\n总体看，2025秋的5条里，难度自评困难4条、中等1条，作业量中等3条、很多2条；考前的担忧与出分后的正面反馈形成对照，但样本只有寥寥数条，且都来自合授课程，选课时更适合把它当作对这门课考核强度和作业投入的提醒，而不是对刘伟杰个人授课风格的定论。",
+  "sections": [],
+  "sources": [
+    {
+      "source_id": "s989cb491a42535a4",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:55.258Z",
+      "content_hash": "fcfc3ab43f3f34f9ea5a1d819d5b77f49997493ab0600e93ec47e339dc61e330",
+      "coverage": "full",
+      "evidence_hash": "b1c24472d3f4144c279af11a77421fa151fe159d64a1fa9caef9c0ad694937a3"
+    },
+    {
+      "source_id": "s8ca01f7b3deece93",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "content_hash": "7834096fa0ea4820514208ab831eea7f966ba6c74ceec387a5e6b578d29ee0e8",
+      "coverage": "structured",
+      "evidence_hash": "f1d76dc54c7fa3cd4a23acf5d4d43307da3558c16f8265543c306f8327542493"
+    },
+    {
+      "source_id": "s07fa535361101edf",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924508/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--科学研究",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4e31b2cc68497b58",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924511/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--招生信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa385913283c78184",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924509/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--教学信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8c3e72c6b1354077",
+      "url": "https://icourse.club/teacher/18121/",
+      "title": "刘伟杰 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04c4d2cfe67c2543",
+      "url": "https://icourse.club/course/23659/",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e0d1a4315890df0",
+      "url": "https://icourse.club/course/23659/#review-98261",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-98261",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e354a7b3f5a3b95",
+      "url": "https://icourse.club/course/23659/#review-90838",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2024秋学生原帖 review-90838",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5583edd4b4c1ca2a",
+      "url": "https://icourse.club/course/23659/#review-98925",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-98925",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s07d7a483da92e292",
+      "url": "https://icourse.club/course/23659/#review-98437",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-98437",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd3ed6afce63f9eec",
+      "url": "https://icourse.club/course/23659/#review-100936",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-100936",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s720c635b5df67baf",
+      "url": "https://icourse.club/course/23659/#review-101169",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-101169",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.273Z",
+  "verified_at": "2026-12-31T05:57:57.425Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "603cfcc08b43716c70a223141b0ee8c867aaa67111bbd3e6444e9283a98ab6b2",
+  "audit": "截至2026-12-31，用read逐一打开清单[1]–[6]全部URL：全校教师检索第7页（pageindex=6，共26页2512条）与学科4997检索（25条单页）均含刘伟杰（a=19761，unit电子工程与信息科学系，collegeName信息科学技术学院，链接lwj1993）；个人主页、教学信息（2023-2024本研同堂、2024-2025研究生）、招生信息（仅“0854”）可读；另读科学研究页（期刊30、会议37、专著1、专利12、项目3）用于正文，未采用加密联系方式。评课检索：姓名搜课程仅1门给课程23659，教师页teacher/18121显示1门课、7个点评且主页链接与研究方向均与faculty主页一致；课程页无分页，学期下拉仅2025秋(6)与2024秋(1)，默认、2025秋筛选、2024秋筛选、最新排序及搜点评页均只渲染6条公开卡片（review-98261/98437/98925/100936/101169/90838），另1条计入总数但未公开显示，未读取或使用；未使用平台AI总结、评分推测或他师课程。三自然年样本：按发帖年2024年0条、2025年1条（2024秋，01-20）、2026年5条（均2025秋，01-09至02-04）；按学期2024秋1、2025秋5、2023秋0、2026秋0。6条均属龚晨、刘伟杰合授课程，无一单独点名刘伟杰，review-98261点名质疑的是龚晨，故正文明确限定为合授课整体反馈。正文尾注13条按首次出现顺序与sources逐一对应。",
+  "library": [
+    {
+      "id": "sa2a603f166f345fc",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:55.258Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3dd1f7d9d5c391ec",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4997&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：信息与通信工程教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.920Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s633a49c4183120eb",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924508/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s380c07504909f96a",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924511/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--招生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sab6cac1fa6202695",
+      "url": "https://faculty.ustc.edu.cn/lwj1993/zh_CN/zdylm/924509/list/index.htm",
+      "title": "中国科学技术大学 刘伟杰--中文主页--教学信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd8187874bf10b3cb",
+      "url": "https://icourse.club/teacher/18121/",
+      "title": "刘伟杰 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2a66d866ec0b86d4",
+      "url": "https://icourse.club/course/23659/",
+      "title": "矩阵分析与应用（龚晨, 刘伟杰）2025秋学生原帖 review-101169",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:57:57.425Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%88%98%E4%BC%9F%E6%9D%B0",
+      "status": "confirmed",
+      "basis": "按姓名搜课程仅返回1门课《矩阵分析与应用（龚晨, 刘伟杰）》(course/23659)；搜点评仅返回该课程下6条公开点评；教师页仅teacher/18121一个刘伟杰，无同名候选。"
+    },
+    {
+      "url": "https://icourse.club/teacher/18121/",
+      "status": "confirmed",
+      "basis": "教师页“教师主页”链接为 https://faculty.ustc.edu.cn/lwj1993/zh_CN/index.htm，与教师主页一致；研究方向文字与主页简介吻合；名下唯一课程《矩阵分析与应用》开课单位为电子工程与信息科学系（与学科检索unit一致），且与教学信息页所列课程及硕士层次相符。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "矩阵分析与应用",
+      "code": "INFO6101P01",
+      "terms": [
+        "2023秋",
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/23659/"
+    }
+  ]
+}

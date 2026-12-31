@@ -70,11 +70,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm",
       "id": "s869ff3ebb3e0ab5e",
-      "fetched_at": "2026-12-29T16:29:01.172Z",
+      "fetched_at": "2026-12-30T11:40:43.573Z",
       "content_hash": "ca1de7bb40806f97cedfbda0a741ea7255ececce3b5479bf558c71cd6993de3b",
       "fulltext": true,
       "facts": {
@@ -103,6 +103,24 @@
         "groups": [
           "2023年在上海交通大学机械系统与振动全国重点实验室",
           "全国重点实验室"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1bc8d0b32724b4d1"
+      ]
+    },
+    {
+      "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753580/page.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 特任副研究员",
+      "id": "s314678fddd09ca58",
+      "fetched_at": "2026-12-30T11:40:41.819Z",
+      "content_hash": "647474f337629bb7ba2e86bfa743e7049fc10c4bb49d8f2d1d66f56de16c6f1a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "姜添曦"
         ]
       },
       "collector": "detail",

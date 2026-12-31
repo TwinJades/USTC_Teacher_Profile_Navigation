@@ -152,11 +152,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/WANGWEI/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/WANGWEI/zh_CN/index.htm",
       "id": "sffb5fa496b90a403",
-      "fetched_at": "2026-12-29T16:34:49.688Z",
+      "fetched_at": "2026-12-30T11:41:25.254Z",
       "content_hash": "88915451a965f0b20e296d305ba0c5a803e13baef34eacd0311c0ff55c9fc125",
       "fulltext": true,
       "facts": {
@@ -207,6 +207,39 @@
       "collector": "detail",
       "anchors": [
         "tf72e13fec72aff53"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/2025/0319/c25038a677389/page.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 正高",
+      "id": "s595b670a6ee20f3c",
+      "fetched_at": "2026-12-30T11:41:23.086Z",
+      "content_hash": "1f0f60e31a826e009ed6485312f2dcbb82c570bdaad4f39e0e864367fe6b5939",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王伟"
+        ],
+        "directions": [
+          "密码应用",
+          "网络与系统安全"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "emails": [
+          "weiwang2025@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:weiwang2025@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf72e13fec72aff53",
+        "email:weiwang2025@ustc.edu.cn"
       ]
     }
   ]

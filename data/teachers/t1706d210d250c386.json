@@ -66,11 +66,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/wangyong123/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/wangyong123/zh_CN/index.htm",
       "id": "s555d2320ff535fc2",
-      "fetched_at": "2026-12-29T16:38:56.117Z",
+      "fetched_at": "2026-12-30T11:41:11.027Z",
       "content_hash": "eb61ae0af16904a561b86d4b3ef40b130840bc0c1f1c8e12650d3b7abf12fce6",
       "fulltext": true,
       "facts": {
@@ -80,6 +80,37 @@
         "titles": [
           "副教授"
         ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1706d210d250c386"
+      ]
+    },
+    {
+      "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6215/page.htm",
+      "kind": "college",
+      "title": "体育教学中心 · 师资队伍",
+      "id": "s043d64777d5179c1",
+      "fetched_at": "2026-12-30T11:41:08.559Z",
+      "content_hash": "82c6ef96db4f2a1ac1615b68933c7526116a1a7ef58a20999183b9a02c75d35a",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王永"
+        ],
+        "directions": [
+          "体育人文社会学、学校体育",
+          "兼修足球教育训练学"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "honors": [
+          "曾被评为校优秀教师并获2007年度“张宗植青年教师奖”",
+          "获2013年度“杨亚基金”敬岗爱业奖",
+          "获2016年度“科大-兴业证券”教育奖"
+        ],
+        "birth_year": 1974
       },
       "collector": "detail",
       "anchors": [

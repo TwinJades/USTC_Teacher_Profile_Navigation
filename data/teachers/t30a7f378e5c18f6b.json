@@ -160,11 +160,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/xieyi/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/xieyi/zh_CN/index.htm",
       "id": "sb0b473c44a55a124",
-      "fetched_at": "2026-12-29T16:38:31.036Z",
+      "fetched_at": "2026-12-30T11:41:52.432Z",
       "content_hash": "8c2076a4ae668c8445193e8b227b4ac4a54df86746e088dfc011528f13f11d4b",
       "fulltext": true,
       "facts": {
@@ -234,6 +234,89 @@
       "anchors": [
         "t30a7f378e5c18f6b",
         "pi-review.com/pis/9275"
+      ]
+    },
+    {
+      "url": "http://chem.ustc.edu.cn/2014/0425/c2475a17251/page.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教师总表",
+      "id": "s1ef88baba615f06d",
+      "fetched_at": "2026-12-30T11:41:49.322Z",
+      "content_hash": "3bc860a19c40901bbdc7c12ef563dbc6662d66ccdb09e5dcb47ab8524abe501d",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "谢毅"
+        ],
+        "units": [
+          "化学系"
+        ],
+        "directions": [
+          "机敏纳米材料的结构设计、可控合成、性能及理论研究；",
+          "纳米单元有序组装与宏观尺度纳米结构构筑的新原理、新方法研究；",
+          "基于纳米结构的高效柔性能量存储与转换器件；",
+          "基于纳米结构的CO2富集和转换的光催化剂。 获奖及荣誉 曾获中国青年科学家奖",
+          "中国青年女科学家奖",
+          "中国科学院-拜耳青年科学家奖",
+          "教育部霍英东青年教师奖",
+          "中国科学院十大女杰称号",
+          "中国科学院青年科学家奖",
+          "中国科学院优秀研究生指导教师称号",
+          "宝钢教育基金会优秀教师奖",
+          "全国首届优秀博士学位论文奖",
+          "安徽省自然科学一等奖等奖项。 曾作为学术带头人主持完成国家基金委创新研究群体科学基金",
+          "现主持承担国家基金委重点基金",
+          "并作为首席科学家主持科技部重大研究计划项目及中国科学院方向性项目等重要课题。 文章及专著",
+          "J. Am. Chem. Soc., 2012, 134, 4287-4293",
+          "J. Am. Chem. Soc., 2012, 134, 7971-7977",
+          "Adv. Mater., 2012, 24, 1969-1974 (cover)",
+          "J. Am. Chem. Soc., 2011, 133, 13798-13801 (cover)",
+          "J. Am. Chem. Soc., 2011, 133, 17832-17838",
+          "Angew. Chem. Int. Ed., 2010, 49, 134-137",
+          "Phys. Rev. Lett., 2010, 105，226405",
+          "J. Am. Chem. Soc., 2010, 132, 7696-7701",
+          "J. Am. Chem. Soc.,2009,131, 7218-7219"
+        ],
+        "titles": [
+          "教授",
+          "特聘教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "yxie@ustc.edu.cn"
+        ],
+        "education": [
+          "1988年7月毕业于厦门大学化学系",
+          "1996年5月于中国科学技术大学获博士学位并留校任教",
+          "现中国科学技术大学化学系、合肥微尺度物质科学国家实验室纳米材料与化学研究部教授、博士生导师、教育部第三批长江特聘教授",
+          "国家杰出青年基金获得者（1998）"
+        ],
+        "experience": [
+          "1988年7月毕业于厦门大学化学系，1996年5月于中国科学技术大学获博士学位并留校任教。"
+        ],
+        "honors": [
+          "国家杰出青年基金获得者（1998）"
+        ],
+        "groups": [
+          "合肥微尺度物质科学国家实验室"
+        ],
+        "ids": [
+          "email:yxie@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~yxie"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t30a7f378e5c18f6b",
+        "email:yxie@ustc.edu.cn"
       ]
     }
   ]

@@ -146,11 +146,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/HEXIAOSONG/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/HEXIAOSONG/zh_CN/index.htm",
       "id": "sd3204dc657e147bc",
-      "fetched_at": "2026-12-29T16:42:22.869Z",
+      "fetched_at": "2026-12-30T11:40:53.041Z",
       "content_hash": "ff17808347d56e6f810206839c61aaf7620080b1cb565652f9005e73381b13b6",
       "fulltext": true,
       "facts": {
@@ -186,6 +186,67 @@
       "collector": "detail",
       "anchors": [
         "t4ee70695d4504a29"
+      ]
+    },
+    {
+      "url": "https://psy.ustc.edu.cn/2021/0909/c27895a522110/page.htm",
+      "kind": "college",
+      "title": "人文与社会科学学院 · 教师",
+      "id": "s8410af5ef5edcb60",
+      "fetched_at": "2026-12-30T11:40:50.746Z",
+      "content_hash": "77d4ee90664b70e45833c7b0c4610be1ae5f315cfe52e2e2515bbb6d0b87429b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "何晓松"
+        ],
+        "titles": [
+          "特任研究员",
+          "研究员"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "hexs@ustc.edu.cn"
+        ],
+        "education": [
+          "2004年及2011年毕业于中国科学技术大学",
+          "分获生命科学学士及生物物理学博士学位"
+        ],
+        "honors": [
+          "美国癫痫协会博士后研究奖学金和青年研究者奖等多项资助和奖项"
+        ],
+        "groups": [
+          "脑网络与功能实验室"
+        ],
+        "ids": [
+          "orcid:0000-0002-7941-2918",
+          "scholar:XC8Liz4AAAAJ",
+          "email:hexs@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "lab",
+          "title": "脑网络与功能实验室",
+          "url": "http://psy.ustc.edu.cn/nwlygnsysjs/list.htm"
+        },
+        {
+          "kind": "academic",
+          "title": "https://orcid.org/0000-0002-7941-2918",
+          "url": "https://orcid.org/0000-0002-7941-2918"
+        },
+        {
+          "kind": "academic",
+          "title": "https://scholar.google.com/citations?user=XC8Liz4AAAAJ&hl=en",
+          "url": "https://scholar.google.com/citations?user=XC8Liz4AAAAJ&hl=en"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t4ee70695d4504a29",
+        "email:hexs@ustc.edu.cn"
       ]
     }
   ]

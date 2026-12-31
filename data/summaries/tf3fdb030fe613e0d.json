@@ -1,0 +1,583 @@
+{
+  "author": "TwinJades",
+  "overview": "胡素磊是中国科学技术大学特任教授，在合肥微尺度物质科学国家研究中心工作。化学物理系师资表把他列为特任教授，姓名后带星号，表下注明该星号为双聘教师 [1]。他的本科在郑州大学就读（化学物理系页面记为理学学士，教师主页记为理论物理专业），2011 年起在中国科学院大连化学物理研究所读物理化学，2018 年获博士学位；同年进入中国科大做博士后，2021 年转特任副研究员，2022 年转副研究员，2023 年起任特任教授 [2, 3]。教师个人主页在“其他任职”写“人工智能与数学科学学院”，社会兼职栏列“中国科学技术大学人工智能与数学学院兼职博导”和“中国科学技术大学化学物理系兼职博导” [3]。",
+  "sections": [
+    {
+      "title": "研究：从催化剂演化动力学到可解释的公式发现",
+      "text": "化学物理系个人页对研究兴趣的表述是：发展物理启发的人工智能方法，结合神经网络势分子模拟，揭示从电子、原子到复合材料体系中涌现的一般性标度和演化规律，建立多尺度数学模型，用于理论指导下的催化材料理性设计、合成与性能维持。具体方向有三类：氧化物负载纳米材料的生长动力学；氧合物—氧化物复合界面离子的扩散、溶解和溶出动力学；氧化物孔道限域下金属或分子的吸附、解吸、扩散和输运动力学 [2]。\n\n课题组主页把现在的研究主线概括为“从连续流形到离散符号”，目标是让机器从高维动力学数据中自主找到有效坐标、层级结构和全局解析理论，为“人工智能参与自然规律发现”提供可解释、可证伪的框架。主页列出的验证对象按 OR/PMC 动力学、相场粗化或聚集系统、开放反应—输运系统三层递进，并打算向凝聚态、流体、等离子体、软物质、生命和天体等多尺度耗散结构问题迁移 [4, 5]。方法上有四条相互衔接的路线：用原子图、线图、KAN、PINN 以及小波、傅立叶分析提取拓扑特征和动态谱；用确定性独立筛选（SIS）、蒙特卡洛树搜索和大语言模型反事实推理做符号回归，并结合微分流形、层论与切空间联络寻找统一表达式；把控制方程和理论渐近解嵌入神经模型，处理积分—微分方程的降维和渐近求解；用流匹配学习粒径分布演化的概率流，做动力学曲线生成、机制判别、参数反演以及条件分子结构和公式树生成 [4, 5]。教师个人主页另列五个算法方向：物理驱动的神经—数值混合模拟与生成算法；几何深度学习与拓扑、张量特征提取；演化驱动的正交化符号回归与定律发现；融合大模型的反事实推理与自主智能体；基于流形与层论的复杂系统统一描述与涌现提取 [3]。\n\n课题组主页列出的代表性工作包括：2019 年 Nature Catalysis 用压缩应变调控单原子 Ru 位点电子结构以提升酸性水氧化电催化；2021 年 Science 提出金属—载体相互作用的 Sabatier 原理并用于超稳定金属纳米催化剂设计；2021 年 Nature Communications 量化抑制催化剂烧结的关键颗粒间距；2024 年 Science 讨论氧化物载体上金属—载体相互作用的本质；2025 年 Nature Catalysis 的 A data-driven leap towards stable catalysts，同年 Nature Communications 报道 RuO₂ 电子调控极化金属—氧氧化还原；2026 年 Nature Catalysis 的钙钛矿氧化物逐层滴定工作 [2, 5]。课题组页面称共收录 23 篇文章，其中 2 篇 Science、3 篇 Nature Catalysis、2 篇 Nature Communications [5]。有几篇论文的作者栏以“et al.”省略，不能根据页面位置判断个人署名顺序或贡献。荣誉方面，课题组页面列有国家高层次人才特殊支持计划青年拔尖人才项目、安徽省杰出青年基金、中国化学会唐敖庆理论化学青年奖、中科大墨子杰出青年特资津贴一等资助、合肥微尺度物质科学国家研究中心优秀博士后等 [5]；教师个人主页另列中国化学会唐敖庆理论化学青年奖（2022-12-10）和墨子杰出青年特资津贴一等（2021-10-13）[3]。\n\n团队成员页列出 10 位成员，其中 7 位写有研究方向：万尹鸣（奥斯特瓦尔德熟化非平均场模拟，KAN、小波/傅立叶与 PINN）、王鑫辉（金属—载体相互作用下纳米粒子化学势的尺寸依赖，大语言模型驱动符号发现）、徐元第（PMC 动力学标度律与全局解析解，微分流形与切空间联络）、陈逸林（广义符号回归，确定性筛选与混合演化搜索）、唐丁（基于特征相似度聚类的分层公式构建）、冯晨栋（KAN 与原子图/线图分子环境表征，流匹配生成）、邢屹然（含全局积分项的积分微分方程求解，快照子空间与 PINN）；雷宇韬、龙彦希、邓家怡的研究方向栏写“待补充” [6]。"
+    },
+    {
+      "title": "2027 年博士招生",
+      "text": "课题组主页和详情页的“2027 年博士研究生招生”栏写：依托合肥微尺度物质科学国家研究中心招收博士研究生 2 人，研究兴趣为符号发现、流形学习、科学智能，欢迎物理、数学、化学或计算机相关背景申请；详情页标注“信息发布日期：2023-04-13” [4, 5]。学校研究生招生处 2027 年招博导师名单页面说明，名单只表示相关招生院系和专业具备 2027 年度博士招生资格，报考前须先联系导师确认招生方式、招生计划并取得同意，后期还可能根据国家计划、报名情况和导师科研计划调整 [7]。按该页按姓名查询“胡素磊”的结果，他的导师编号为 6566242，出现在数学科学学院 070100 数学、化学与材料科学学院 070300 化学、人工智能与数据科学学院 085400 电子信息与 140500 智能科学与技术、合肥微尺度物质科学国家研究中心 070200 物理学与 070300 化学、未来技术学院 070200 物理学共 7 条记录，考试方式均为“申请考核, 硕博连读” [7]。2027 年招生导师一览表把“胡素磊”列在数学科学学院 070104 应用数学的导师名单中，链接指向同一 expertid=6566242 [8]；两处按一级学科和二级学科列示，专业口径不同。页面写出的 2 人应理解为网站上的招生计划，不等于当前名额或可跨院系通用。"
+    },
+    {
+      "title": "学生评价：复变函数（化学）",
+      "text": "评课社区教师页挂了 12 个课程页，页面统计“44 个点评”（把各课程页标注的评分人数相加也是 44）[9]。以下只整理截至 2026-12-31 公开可读的原帖；页面标注的点评数有时多于未登录时能看到的帖子，未公开显示或已删除的内容不纳入；合授课程中未点名教师的评价按课堂整体反馈看待；原帖里的评分标签只说明发帖人的感受，不用于推算教学质量。\n\n《复变函数（化学）》（MATH250102，化学物理系，本科专业基础课，2 学分，2024 秋、2025 秋）由胡素磊单独署名。页面标注 6 条点评、5 人评分，当前公开可读 3 篇：2024 秋 1 篇、2025 秋 2 篇 [10]。\n\n2024 秋可读的是一篇多次更新的长帖（2024-10-18 首发，2025-10-19 最后修改）。发帖人记录：课堂容量 70 人，最后 22 人选课，他认为与排课时段“5(3,4,8,9)”有关；上课不中途休息，板书乱、不写章节标题、“想到哪讲到哪”，前三周用来讲一个 MATLAB 程序（$z^{1/2}$ 的黎曼曲面），后面突然赶进度；上课偶尔走到学生跟前随机提问。考核上，编程作业要组队，结课前要完成并计入期末；期末与隔壁班同卷统考，卷面另有一道 MATLAB 编程题，发帖人记占 10 分，并提到统考卷有一题不算分；他本人说 MATLAB 代码题不会写。帖中还写：助教预告证明题考柯西—黎曼（CR）方程，实际考的是 Jordan 定理；Laplace 变换题的数字印错；第 4 题本班考 Rouché 定理，隔壁班同题号据称更难。给分方面，作者先说个人给分较好、上调一分，后来因优秀率“确实没有给满（7/22）”和其他人的低分评价，改成“给分杀手” [10]。\n\n2025 秋的两篇为这一门课补上了不同的体验。一篇 2026-02-12 发布、03-09 修改的计分帖开头抱怨出分慢、“等成绩等到天荒地老”，随后说成绩“貌似是 3/1 日出的”，自己总评 100，“感觉这次给分还好”，课程内容不多、题目是往年那几道反复用；评论区补充“这次没编程” [10]。另一篇 2026-06-23 的帖子写“前线捷报：从 26 秋开始复变函数（化学）没有 hsl 了”，跟帖说“去教人工智能数学原理与算法了” [10]。2026 秋 AI B 确实单列胡素磊，但接任安排没有查到教务处公开文件，不能当作定论。这三篇中，2024 秋长帖批评课堂节奏、考试信息差和给分，2025 秋两篇一个说总评 100、一个说不再开课；对给分的评价在“杀手”和“超好”之间摆动，可读样本只有 3 篇，不足以代表全部选课学生。"
+    },
+    {
+      "title": "学生评价：材料物理",
+      "text": "《材料物理》（MSEN6003P03，材料科学与工程系，硕士课程，4 学分）有三个课程页：2024 春、2025 春（胡素磊、袁龙）有 1 篇公开原帖 [11]；2023 春（王凌飞、胡素磊）暂无评价 [12]；2025 春（胡素磊、袁龙、李少锋）暂无评价 [13]。教师个人主页的授课信息只列出 2023–2024 学年春学期这一门《材料物理》，课程号 MSEN6003P.03，上课地点高新区，时间周一 3、4、5 节和周三 3、4 节，教室 GT-C122，考试形式为“开卷考试+小论文” [14, 15]。\n\n唯一可读的原帖标为 2024 春（2024-09-06 发布）。发帖人说平时没有作业，只有偶尔签到和期末的一篇论文综述；期末开卷但题难，“基本在 ppt 上找不到答案”，他推测期末占比相当高，成绩出来后认为老师没有调分，总评低于原本预期的高过 75 分；结论是“能接受低分的是一门好水课，不能接受就算” [11]。这篇没有区分胡素磊与袁龙各自负责什么，只能作为合授课堂的整体反馈；2025 春该教师组合下没有可读原帖，不能借用 2024 春的帖子代表 2025 春。\n\n《“科学与社会”研讨课》（FS100198，化学与材料科学学院，核心通识，1 学分，2024 秋、2025 春）页面显示“还没有评论”，没有可引用的学生原帖 [16]。"
+    },
+    {
+      "title": "学生评价：人工智能数学原理与算法系列",
+      "text": "2025 春试点课《人工智能数学原理与算法》（AI250101，4 学分，人工智能与数据科学学院，专业基础，理论实验课）的教师栏列了 14 位教师，含胡素磊。课程页标注 13 条点评、11 人评分、6 位用户曾删除点评，当前公开可读 10 篇。逐篇看，没有一篇点名胡素磊；讨论集中在课程是否该设为全校通修、试点班 80% 优秀率与全校 40% 的差别、理论课与实验脱节、考试手算注意力机制，以及助教和实验框架的工作，也有学生说突击一天拿到 4.3；有一篇未选课者专为公平问题打差评并引起争论 [17]。2025 春《人工智能数学原理与算法A》（AI1001A01，4 学分，14 人教师栏）只有 1 篇 2026-11-26 的帖子，问“为什么化院的置课是 B？我要学 A”，与胡素磊授课无关 [18]。\n\n2025 秋 AI1001B02（程万、胡素磊；3 学分，通修）页面 4 条点评、3 人评分，4 篇均可读 [19]。最详细的一篇 2026-02-10 发布、02-28 更新：课程为 40 学时理论加 40 学时实验；理论课比 A 系列少讲强化学习，内容接近机器学习基础介绍，与“数学原理”关系不大，闭卷考试要背整本书，课本和 PPT 错误多、可读性差，理论课作业少、只有几次计算题；实验课把两个工院课堂合在一起，每节签到，Python 约四周讲完，其中至少两节课只在配环境、下载库，实验 PPT 与“Python 科学计算”课重合度很高，中后期作业有反向传播、神经网络和一个三选一大作业，作业文档常自带错误，后期还出现读 30 分钟 PPT 就下课；助教人好、有问题会帮忙，但唯一一次习题课只持续 15 分钟；实验 40%、理论 60%，大作业原定 1 月 19 日截止，1 月 29 日助教还在催交，2 月 10 日仍未出分，2 月 28 日出分后该生大作业 9/10、总评 90；考试是 10 道要说明理由的判断题加 5 道计算题 [19]。另一篇 2026-07-08 的计分帖说“提前一年修是超级正确的决定”，自己没怎么学、实验课没去，仍拿到 4.0，语气是反讽；还有一篇 2026-02-12 的帖子说 2 月 13 日仍没出分，出分拿 87，“感觉给的还是太少了”，建议平时不必投入太大、考前冲刺即可 [19]。这 4 篇都没有点名两位教师各自讲什么，只能作为合授班整体体验。同期另一课堂 AI1001B01（冯福利、胡素磊、王文杰）只有 1 篇 2026-04-08 的帖子，说“25 秋提前选课的同学决策十分正确”“暂时还不知道其他班的情况”，未展开 [20]。\n\n2026 春 AI1001B05 的反馈最多。三人署名页（储琪、胡素磊、顾强强）标 23 条点评、18 人评分、2 位用户曾删除点评，公开可读 11 篇；另一“储琪、胡素磊”页只有 1 篇指向三人页的“详见”帖 [21, 22]。多篇原帖把理论课记在储琪名下（讲得清晰、负责，内容偏科普，认真听能掌握基础知识），把实验课记在“hsl”“胡老师”或“h教授”名下。实验课的具体意见集中在：Python 基础从四周压成两周速通、基本不讲语法，鼓励“vibe coding”，没系统学过 Python 的学生跟不上；提前半小时到七点上实验课，用 AI 生成的问题随机提问，实验计划也用 AI 生成（有帖注明七点上课后来改回）；从第四次实验起改成小组汇报、组内互评，验收由助教打分后再互评，且都限优秀率，帖中称优秀率 40%、80 分以上就算优秀；该班一学期 9 次实验，比别的班至少多 2 个，理论课延期两周而实验课没有顺延，导致实验进度混乱；4 月 9 日有学生提前完成实验去验收，被批评“破坏正常上课秩序”，随后课堂针对讲义提问约一小时；集群使用上，网页端默认申请 16 核会触发 QoS 限制而长期排队，改为 4 核以下可运行，示例代码里模型文件路径写错，conda 环境也不好配 [21]。给分方面，有学生称实验占 40%、与考试相当；评论区有人称期末出 75 分，拉低 GPA；有人 7 月 23 日出分后说“感觉还不错”，但因实验课体验仍保留低分；也有学生 10 月出分后写“出分被卡绩了”，承认自己组内汇报做得失败，把评分从 5 分下调 1 分，同时说“这门课不应该只有这么低”。一位自称 2026 春助教的用户说理论课合理、储老师讲得清晰，问题在实验课脱离未系统修过 Python 的学生，并认为胡老师开始可能比较严格的要求导致体验不佳，希望课程继续完善 [21]。也有计分帖把难度、作业、给分、收获都评到最好，但正文只有一句调侃，参考价值有限 [21]。这页的低分与对实验课的不满高度相关，不能读成对储琪理论课的评价；关于胡素磊的具体反馈主要落在实验课的组织、Python 前置要求和优秀率规则上。\n\n2026 秋 AI1001B01 由胡素磊单独署名，页面标 6 条点评、3 人评分，公开可读 5 篇；截至 2026-12-31 学期仍在进行，未见期末给分反馈 [23]。一篇计分帖抱怨上机课要跑西区、还要自带电脑，住东区的学生觉得折腾，同时注明这是统一要求；一篇未计分帖批评“AI PPT，AI 念稿”，到课率不到 20%，参与环节是上课找人解释自己的课题，并反讽“实验课锻炼使用 LLM 能力”；一篇未计分帖说“感觉老师讲话挺好玩的”，评论里有人觉得这评价偏高；一篇计分帖正文只有重复的“差评”；还有学生 12 月 6 日问什么时候考试，回复“据说在考试周” [23]。这些只反映学期前中段的印象。"
+    },
+    {
+      "title": "其他课程与样本范围",
+      "text": "2024–2026 三个自然年里，能直接落到胡素磊课堂的公开原帖为：复变函数（化学）3 篇、2024 春材料物理 1 篇、2025 秋 AI B 合授班 4 篇、2026 春 AI B 三人班 11 篇加 1 篇指向帖、2026 秋 AI B 5 篇；2025 春试点课和 A 班的 11 篇没有点名胡素磊，不计入个人评价。各课程页标注的点评数包含未公开或已删除的条目（如复变函数标 6 条只展示 3 篇、2026 春三人班标 23 条只展示 11 篇），这里只使用当前公开可读的文字，提到的截图、群聊图片和外部链接未逐一核验。对选课者，更实用的是在选课前确认当学期理论课与实验课由谁负责、Python 前置要求和实验验收与优秀率规则；对报考者，以当年官方招生目录、招生计划以及导师本人的回复为准。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s7f379057595253a6",
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "content_hash": "014c0a2056637b8a52a3698f6e0a2b7a34ceaac461c4f577fc113fc2182a8016",
+      "coverage": "structured",
+      "evidence_hash": "6da3246b9d88cb10daefd4151628c32d45a50d891fc56de76ab7c4470aa59d0e"
+    },
+    {
+      "source_id": "sf675ef19fb4f2cb8",
+      "url": "http://dcp.ustc.edu.cn/2024/0119/c35638a628918/page.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "fetched_at": "2026-12-30T11:41:04.084Z",
+      "content_hash": "960f0bd16eb8f4a769ba2d596aaec9262ab9ca2bec83a74bcb28b86a1c4ef1bf",
+      "coverage": "full",
+      "evidence_hash": "05e26f3465d6e596760472862569de990db8dfa587b8f1533b520f3fe97d91b2"
+    },
+    {
+      "source_id": "sedf21fa913aaa718",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/index.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--首页",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7a0ca612598fd5f8",
+      "url": "http://iis.ustc.edu.cn/main.htm",
+      "title": "智能交叉科学课题组｜从连续流形到离散符号",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2d5a0e50152fb935",
+      "url": "http://iis.ustc.edu.cn/_upload/tpl/17/fe/6142/template6142/displayinfo.htm",
+      "title": "团队负责人及发表论文｜智能交叉科学课题组",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s179c93bc74cfdd50",
+      "url": "http://iis.ustc.edu.cn/_upload/tpl/17/fe/6142/template6142/listcolumn.htm",
+      "title": "团队成员｜智能交叉科学课题组",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd23c763e7848267f",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.953Z",
+      "content_hash": "1fbe6aaad71c24e8286e2896984aedce6aef307e0bbace4d02f0e8e2d30b3d90",
+      "coverage": "structured",
+      "evidence_hash": "61e155f09f473b58078b08a78c0dde5149db18d0aae17b007682bb04d82e3e74"
+    },
+    {
+      "source_id": "s804eef1b6b9c8ba8",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "content_hash": "b2a94249d59e2a0be0c05ec3d01029fb4581bd81f97e889146eae581f58747e4",
+      "coverage": "structured",
+      "evidence_hash": "8627be206d5f231a36162ab54a1a283e30a0b69496bd0343155a5dfd31ffbf35"
+    },
+    {
+      "source_id": "see950c08348071d6",
+      "url": "https://icourse.club/teacher/17988/",
+      "title": "胡素磊 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f30b05c9c8c9a22",
+      "url": "https://icourse.club/course/24810/",
+      "title": "复变函数(化学)（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6f75fa0bbc871711",
+      "url": "https://icourse.club/course/24355/",
+      "title": "材料物理（胡素磊, 袁龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8488b30dae55c987",
+      "url": "https://icourse.club/course/22927/",
+      "title": "材料物理（王凌飞, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3ccc050db1c3ad45",
+      "url": "https://icourse.club/course/25692/",
+      "title": "材料物理（胡素磊, 袁龙, 李少锋） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf92d3d0fce5ab5d5",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/skxx/1035589/list/index.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfcdab3b1e4aac6e1",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/skxx/1035589/content/3143.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--材料物理",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b4229c65efae2e0",
+      "url": "https://icourse.club/course/25009/",
+      "title": "“科学与社会”研讨课（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd83e6085255c94b4",
+      "url": "https://icourse.club/course/25620/",
+      "title": "人工智能数学原理与算法（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b77363319abd162",
+      "url": "https://icourse.club/course/26235/",
+      "title": "人工智能数学原理与算法A（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s15a6d97113f4ebd0",
+      "url": "https://icourse.club/course/26524/",
+      "title": "人工智能数学原理与算法B（程万, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s20c58c450b2a1fd7",
+      "url": "https://icourse.club/course/26523/",
+      "title": "人工智能数学原理与算法B（冯福利, 胡素磊, 王文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s51147133480effc8",
+      "url": "https://icourse.club/course/26621/",
+      "title": "人工智能数学原理与算法B（储琪, 胡素磊, 顾强强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ea45c96fc703b1a",
+      "url": "https://icourse.club/course/26298/",
+      "title": "人工智能数学原理与算法B（储琪, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc7a0bc77df407fbf",
+      "url": "https://icourse.club/course/26874/",
+      "title": "人工智能数学原理与算法B（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.497Z",
+  "verified_at": "2026-12-31T06:46:53.039Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "b6f883c0dd37fcbe0cead427aa093238b226f39579ab0498e8cf8ec946d074f3",
+  "audit": "统领本人用 read 逐条打开任务清单[1]—[10]：faculty advancesearch 三份 JSON 经本地溢出日志核对胡素磊字段（a=5238，特任教授，硕导/博导，url=iis.ustc.edu.cn/main.htm）；iis 主页及 displayinfo、团队成员页、dcp 师资表与个人页均成功；dslx expert_paper 渲染为空但 JS 跳转到 MyHomePage.jsp?zgh=10758，已打开跳转后的 faculty 主页；dslx expertlist 为 968KB 单页大表，仅能核对与胡素磊相关片段（070104 应用数学等）；xspt 页面为 JS 检索，使用其 displayQuery POST 端点按 dsxm=胡素磊 查到 7 条记录，页面说明为招生资格非名额。评课按姓名搜索共 2 页、12 门课，全部打开并逐页阅读公开原帖；教师页17988核实身份。页面标注与公开可读原帖存在差异：24810 标6条读3条，26621 标23条读11条（2人删帖），26874 标6条读5条，25620 标13条读10条（6人删帖），24355/26524/26523/26298/26235 各1—4条全读，25009/22927/25692 暂无评价；无服务端分页（?page=2 无新内容）。未使用平台 AI 总结、评分推测、已删/受限内容；合授未点名不归个人，25620/26235 各篇均未点名胡素磊。三份独立初稿齐备（author-k/q/m）并已比对原文后由统领核定终稿。全程未开浏览器标签页（未开页，无残留）。",
+  "library": [
+    {
+      "id": "s1567d8b6d8809094",
+      "url": "https://dcp.ustc.edu.cn/4437/list.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:53.430Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd42fff59aba79805",
+      "url": "http://dcp.ustc.edu.cn/2024/0119/c35638a628918/page.htm",
+      "title": "化学与材料科学学院 · 系师资表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:04.084Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3b98b3e1fc11d47a",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/index.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--首页",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s41cc9023a90201dd",
+      "url": "http://iis.ustc.edu.cn/main.htm",
+      "title": "智能交叉科学课题组｜从连续流形到离散符号",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s019b676701de9fab",
+      "url": "http://iis.ustc.edu.cn/_upload/tpl/17/fe/6142/template6142/displayinfo.htm",
+      "title": "团队负责人及发表论文｜智能交叉科学课题组",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2fb873a13d3598e5",
+      "url": "http://iis.ustc.edu.cn/_upload/tpl/17/fe/6142/template6142/listcolumn.htm",
+      "title": "团队成员｜智能交叉科学课题组",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.953Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.909Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfb500f72c4ece444",
+      "url": "https://icourse.club/teacher/17988/",
+      "title": "胡素磊 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scd5a5a7e68a7ebef",
+      "url": "https://icourse.club/course/24810/",
+      "title": "复变函数(化学)（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sab61cfd6df4850da",
+      "url": "https://icourse.club/course/24355/",
+      "title": "材料物理（胡素磊, 袁龙） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3a3ade6ebaffcd84",
+      "url": "https://icourse.club/course/22927/",
+      "title": "材料物理（王凌飞, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc886b3f948137a64",
+      "url": "https://icourse.club/course/25692/",
+      "title": "材料物理（胡素磊, 袁龙, 李少锋） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s688fa7f9faf7c13c",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/skxx/1035589/list/index.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa7291e072541d2d1",
+      "url": "https://faculty.ustc.edu.cn/husulei/zh_CN/skxx/1035589/content/3143.htm",
+      "title": "中国科学技术大学 胡素磊--中文主页--材料物理",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s208c74ccd4a96e1d",
+      "url": "https://icourse.club/course/25009/",
+      "title": "“科学与社会”研讨课（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s05d56b22d3ed3801",
+      "url": "https://icourse.club/course/25620/",
+      "title": "人工智能数学原理与算法（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7991de07d7c91904",
+      "url": "https://icourse.club/course/26235/",
+      "title": "人工智能数学原理与算法A（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s05472a1b39aca138",
+      "url": "https://icourse.club/course/26524/",
+      "title": "人工智能数学原理与算法B（程万, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s300c637d4f91379b",
+      "url": "https://icourse.club/course/26523/",
+      "title": "人工智能数学原理与算法B（冯福利, 胡素磊, 王文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4ab6b9c6fd382d91",
+      "url": "https://icourse.club/course/26621/",
+      "title": "人工智能数学原理与算法B（储琪, 胡素磊, 顾强强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb0c7ef8bec05de15",
+      "url": "https://icourse.club/course/26298/",
+      "title": "人工智能数学原理与算法B（储琪, 胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s197d2525cdde13e1",
+      "url": "https://icourse.club/course/26874/",
+      "title": "人工智能数学原理与算法B（胡素磊） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:46:53.039Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17988/",
+      "status": "confirmed",
+      "basis": "评课社区教师页17988的“教师主页”链接指向 https://faculty.ustc.edu.cn/husulei ；12个课程页教师栏均链回17988；24810《复变函数(化学)》开课单位为化学物理系，与化学物理系师资表和个人页一致；26621一条原帖把“胡老师/复变函数(化学)”与 faculty.ustc.edu.cn/husulei/en 主页对应；26874（2026秋AI1001B01）单列胡素磊，开课单位人工智能与数据科学学院，与个人主页“人工智能与数学学院兼职博导”一致；按姓名检索未发现同名其他教师页。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "复变函数(化学)",
+      "code": "MATH250102",
+      "terms": [
+        "2024秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/24810/"
+    },
+    {
+      "name": "材料物理",
+      "code": "MSEN6003P03",
+      "terms": [
+        "2024春",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/24355/"
+    },
+    {
+      "name": "材料物理",
+      "code": "MSEN6003P03",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22927/"
+    },
+    {
+      "name": "材料物理",
+      "code": "MSEN6003P03",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25692/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS100198",
+      "terms": [
+        "2024秋",
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25009/"
+    },
+    {
+      "name": "人工智能数学原理与算法",
+      "code": "AI250101",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25620/"
+    },
+    {
+      "name": "人工智能数学原理与算法A",
+      "code": "AI1001A01",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/26235/"
+    },
+    {
+      "name": "人工智能数学原理与算法B",
+      "code": "AI1001B02",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26524/"
+    },
+    {
+      "name": "人工智能数学原理与算法B",
+      "code": "AI1001B01",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26523/"
+    },
+    {
+      "name": "人工智能数学原理与算法B",
+      "code": "AI1001B05",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26621/"
+    },
+    {
+      "name": "人工智能数学原理与算法B",
+      "code": "AI1001B05",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26298/"
+    },
+    {
+      "name": "人工智能数学原理与算法B",
+      "code": "AI1001B01",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26874/"
+    }
+  ]
+}

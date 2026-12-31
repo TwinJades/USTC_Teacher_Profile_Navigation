@@ -1,0 +1,300 @@
+{
+  "author": "TwinJades",
+  "overview": "郭畅在中国科学技术大学先进技术研究院任职。学校教师个人主页系统的名录把他的职称列为“研究实习员”，个人主页上的“职务”一栏写的是“工程师”，英文名 Guo Chang。[1, 2] 主页目前只显示姓名、职务和一段加密处理过的邮箱，科学研究、教学信息、获奖信息、招生信息四个栏目均显示“暂无内容”，公开页面上看不到他的研究方向、论文项目或招生说明。[2, 3, 4, 5, 6] 想提前了解课题或联系进组的学生，暂时没有可依据的公开材料。\n\n先研院公布的 2025、2026、2027 级硕士研究生招生导师名单，包括推免和统招部分，都没有出现“郭畅”。[7, 8, 9] 这几份名单标注“持续更新”，名单未收录只能说明公开页面没有列出他，不能据此判断他是否参与指导或还有没有名额。\n\n授课方面，在 USTC 评课社区按“郭畅”搜索，课程和点评都没有完全匹配的结果。[10, 11] 课程搜索列出的 5 门课是《有机化学(A2)》（课程号 01901203、01901205）和《有机合成化学B》（CHEM6405P01），署名教师都写作“郭昌”，开课单位是化学系。[12, 13, 14] 评课社区的郭昌教师页和合肥微尺度物质科学国家研究中心的官方介绍显示，他是该中心特任教授、博士生导师，研究方向为电化学合成与不对称催化。[15, 16] “昌”和“畅”不是同一个字，单位与主页地址也不同，这 5 门课下的学生点评不能归到郭畅名下。\n\n点评搜索返回的 48 条结果是读音或写法相近的模糊匹配，分布在 5 页，逐页核对后没有发现可确证属于郭畅的帖子。[11] 截至 2026 年 12 月 31 日，在 2024、2025、2026 三个自然年内的公开页面中，没有找到可归属他的学生原帖，因此这里未纳入可核实的学生评价。这只说明本次查阅的公开资料不足，不能等同于他不开课或没有学生评价；助教、实验指导以及未在课程页署名的合授环节，也不一定会留下可按姓名检索到的记录。",
+  "sections": [],
+  "sources": [
+    {
+      "source_id": "s8b00ec59e17031f0",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:41:14.254Z",
+      "content_hash": "c83308814e90cbc6db2942ae426699f62462eea37e832c96ef0b865d7ea110a4",
+      "coverage": "full",
+      "evidence_hash": "b9e0363b381555aeb55ab4735055b641b67ded1560d1dfb74838a3c213dd5d3b"
+    },
+    {
+      "source_id": "s786b1aabb3a47c6c",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "content_hash": "a3d39b15848f52b5f7d904e4667269606333af004fef8b746fe83ccadacdb11b",
+      "coverage": "structured",
+      "evidence_hash": "b4bb72715b73385039e3f66dd4f9f57cea6c9463f4d86ccea9a88b6038b23639"
+    },
+    {
+      "source_id": "sd6a7f7b097d0ce39",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024027/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--科学研究",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8743f07713f9aec8",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024028/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--教学信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s570b2792bd0550b3",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024029/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--获奖信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74e3f454a48b6ef2",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024030/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--招生信息",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s101f3217ad4abb1f",
+      "url": "https://iat.ustc.edu.cn/iat/2025zsdslb/20250319/6961.html",
+      "title": "中国科学技术大学先进技术研究院 2025招生导师列表",
+      "kind": "college",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s575c16b7aa4137be",
+      "url": "https://iat.ustc.edu.cn/iat/2026zsdslb/20250620/7514.html",
+      "title": "中国科学技术大学先进技术研究院 2026招生导师列表",
+      "kind": "college",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec2a696170ddbaa5",
+      "url": "https://iat.ustc.edu.cn/iat/2027zsdslb/20260527/7957.html",
+      "title": "中国科学技术大学先进技术研究院 2027招生导师列表",
+      "kind": "college",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4f247af2abda5f86",
+      "url": "https://icourse.club/search/?q=%E9%83%AD%E7%95%85",
+      "title": "搜索课程「郭畅」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se26552b4d57144cf",
+      "url": "https://icourse.club/search-reviews/?q=%E9%83%AD%E7%95%85",
+      "title": "搜索点评「郭畅」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbf0fc66220378c9c",
+      "url": "https://icourse.club/course/20015/",
+      "title": "有机化学(A2)（郭昌） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s006f876bd4a47417",
+      "url": "https://icourse.club/course/23517/",
+      "title": "有机合成化学B（韩志勇, 郭昌） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0cb745ef4dc9b807",
+      "url": "https://icourse.club/course/23051/",
+      "title": "有机化学(A2)（郭昌, 张凤莲） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc270acbdddac1ca3",
+      "url": "https://icourse.club/teacher/17214/",
+      "title": "郭昌 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9443125f10395e63",
+      "url": "https://www.hfnl.ustc.edu.cn/2022/0905/c36717a705732/page.htm",
+      "title": "郭 昌 - 合肥微尺度物质科学国家研究中心",
+      "kind": "academic",
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.622Z",
+  "verified_at": "2026-12-31T07:09:05.791Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "e314f986f4761a3f77738c0cef268e953ca303bef8a36f8313c2511ba3777b58",
+  "audit": "2026-12-31 审核：亲自用 read 打开清单全部 3 条 URL 及扩展页：教师名录第 9 页（内嵌 JSON 含郭畅：先进技术研究院、研究实习员、英文名 Guo Chang）、郭畅中文主页及科学研究/教学信息/获奖信息/招生信息四个子页、英文首页与英文个人信息页（jsxx）、先研院教师列表（10 人，含郭畅）、先研院 2025/2026/2027 级硕士招生导师名单（均未列郭畅，标注“持续更新”）、评课社区课程搜索“郭畅”（无完全匹配，5 门近似课程）与点评搜索 5 页共 48 条近似结果（无可归属条目）、候选 5 个课程页（20015/23517/26609/22271/23051）全文、评课教师页 teacher/17214、微尺度中心郭昌官方页（特任教授、博导，电化学合成与不对称催化）。另核对先研院官网及先进电源实验室同名学生页（非本人，未写入正文）。身份结论：郭畅=先进技术研究院研究实习员/主页职务工程师，名录未标硕导或博导；评课 5 门候选课程均署名郭昌（化学系），姓名用字、单位、主页不同，全部排除，courses 为空。样本：2024、2025、2026 三个自然年内可确证属于郭畅的公开学生原帖 0 条，正文据此写明未纳入可核实的学生评价，未使用平台 AI 总结、评分推测或受限内容。三份独立初稿与原文交叉核对一致，退修无必要；最终成稿由审核者据原文整理，尾注 16 条逐一对应实际引用页面。",
+  "library": [
+    {
+      "id": "sa3e3d94e3793f499",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:14.254Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf66c8db478a4e79e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=9&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 9 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.882Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0e434776287914c7",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024027/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s057611c305596798",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024028/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--教学信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1f058c49090696ff",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024029/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa77787818573a394",
+      "url": "https://faculty.ustc.edu.cn/guochang1/zh_CN/zdylm/1024030/list/index.htm",
+      "title": "中国科学技术大学 郭畅--中文主页--招生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6829a40707694df0",
+      "url": "https://iat.ustc.edu.cn/iat/2025zsdslb/20250319/6961.html",
+      "title": "中国科学技术大学先进技术研究院 2025招生导师列表",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa8b7ac12f9fee9e7",
+      "url": "https://iat.ustc.edu.cn/iat/2026zsdslb/20250620/7514.html",
+      "title": "中国科学技术大学先进技术研究院 2026招生导师列表",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf8096d52a5863303",
+      "url": "https://iat.ustc.edu.cn/iat/2027zsdslb/20260527/7957.html",
+      "title": "中国科学技术大学先进技术研究院 2027招生导师列表",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb41d0b313b62752c",
+      "url": "https://icourse.club/course/20015/",
+      "title": "有机化学(A2)（郭昌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s10e5f5906a5cc12a",
+      "url": "https://icourse.club/course/23517/",
+      "title": "有机合成化学B（韩志勇, 郭昌） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s92367a540d235328",
+      "url": "https://icourse.club/course/23051/",
+      "title": "有机化学(A2)（郭昌, 张凤莲） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7162899cbbcf29a4",
+      "url": "https://icourse.club/teacher/17214/",
+      "title": "郭昌 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd7b5cb5bc2b8f9c4",
+      "url": "https://www.hfnl.ustc.edu.cn/2022/0905/c36717a705732/page.htm",
+      "title": "郭 昌 - 合肥微尺度物质科学国家研究中心",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:09:05.791Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17214/",
+      "status": "rejected",
+      "basis": "评课社区教师页姓名为“郭昌”（昌，非“畅”），教师主页指向合肥微尺度物质科学国家研究中心，所属课程为化学系《有机化学(A2)》《有机合成化学B》；与先进技术研究院名录中“郭畅/研究实习员”、主页职务“工程师”的 guochang1 账户姓名用字、单位、主页地址均不一致，判为近名他人。该页关联的 5 门课程及其 13 条点评均不属于本目标教师。"
+    }
+  ],
+  "courses": []
+}

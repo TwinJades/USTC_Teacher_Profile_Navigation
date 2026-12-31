@@ -1,0 +1,870 @@
+{
+  "author": "TwinJades",
+  "overview": "王翔是中国科学技术大学人工智能与数据科学学院教授、博士生导师，学院教授名录和学院个人页都有他的条目[1, 2]。学院页给出的邮箱是 xiangwang@ustc.edu.cn，办公地址为高新校区信智大楼 B404；教育与工作经历写作：2010—2014 年在北京航空航天大学读计算机科学与技术本科，2014—2019 年在新加坡国立大学读计算机博士，2019—2021 年任 NUS Research Fellow、2021—2022 年任 Senior Research Fellow，2022 年 2 月起任中科大教授[2]。学校教师主页（页面标注最后更新于 2025 年 4 月 21 日）补充：他 2019 年 2 月获新加坡国立大学博士学位，入选 2021 年国家自然科学基金优秀青年科学基金项目（海外），2022 年 2 月加入中科大；个人简介还写明他任职于网络空间安全学院、大数据学院[3]。他本人维护的英文主页则把当前身份写为人工智能与数据科学学院教授，并注明兼任上海人工智能实验室联合聘任研究员[4]。这些页面来自不同时间，院系称呼不完全一致，但指向同一人。",
+  "sections": [
+    {
+      "title": "研究：从图推荐到可信大模型",
+      "text": "学院页把研究兴趣写成信息检索、数据挖掘、可信与可解释人工智能，具体落在推荐系统、图学习和社交媒体分析[2]；学校教师主页的说法更细一些，强调图学习中的可解释性、泛化性和鲁棒性，应用场景包括个性化推荐、图预训练、金融科技中的欺诈检测、信息安全和视频问答[3]。英文主页把当前重心列为四块：大模型的对齐、推理和知识编辑；带记忆、多步推理和多智能体协作的智能体；大模型与智能体驱动的推荐系统；以及大模型和智能体的安全（安全对齐、后门防御、多模态安全）[4]。\n\n早期代表工作集中在图推荐：Neural Graph Collaborative Filtering（SIGIR 2019）、KGAT（KDD 2019）、LightGCN（SIGIR 2020）和 Self-supervised Graph Learning for Recommendation（SIGIR 2021）都出现在学院页的论文列表里[2]。随后一组工作转向图神经网络的可解释性与泛化，例如 Towards Multi-Grained Explainability for Graph Neural Networks（NeurIPS 2021）和 Discovering Invariant Rationales for Graph Neural Networks（ICLR 2022）[2]。英文主页称，NGCF、LightGCN、SGL 分别是 SIGIR 2019、2020、2021 年被引最多的论文，部分工作被斯坦福课程采用，并进入 PyTorch Geometric 和 Deep Graph Library[4]。这句“被采用”是主页自述，本次材料没有独立核验。\n\n近两年的成果包括：AlphaEdit（ICLR 2025，主页称获杰出论文奖，是 3704 篇投稿中选出的 3 篇之一）、AnyEdit 等知识编辑工作，Llara（SIGIR 2024 最佳论文候选，把大模型与序列推荐对齐），以及 ICML 2025 Spotlight 的 Multi-agent Architecture Search via Agentic Supernet[4]。英文主页自报已发表 100 余篇顶会或期刊论文、Google Scholar 引用 3.5 万余次、h 指数 60；学院页仍保留“CCF-A 类长文 50 余篇、截至 2022 年 11 月引用 7500 余次、h 指数 35”的旧数据[2, 4]。两处统计的时间和口径不同。主页列出的荣誉包括 2024 年 SIGIR Early Career Researcher Award、2025 年吴文俊人工智能科学技术奖自然科学一等奖、MIT 科技评论“35 岁以下创新 35 人（中国）”和“AI 100 青年创新者”[4]。"
+    },
+    {
+      "title": "招生",
+      "text": "2027 年的两份校级名单口径略有差异。学校“2027 年招收攻读博士学位研究生导师名单”按姓名查“王翔”有两条，院系为 229 人工智能与数据科学学院，专业是 085400 电子信息和 140500 智能科学与技术，考核方式注明“申请考核、硕博连读”；研究方向一栏写的是“大模型基础技术、智能体基础技术、大模型及智能体安全可信；大模型驱动的智能推荐系统、可信可解释人工智能”[5]。另一份“2027 年中国科学技术大学招生导师一览表”把他列为人工智能与数据科学学院的校内指导教师（expertid 6566358），对应 085410 人工智能、085411 大数据技术与工程和 140500 智能科学与技术三个条目[6]。名单只说明具备 2027 年度博士招生资格；招生处页面明确提示报考前要先联系导师了解招生方式和计划，后期还可能调整[5]。\n\n学院页的招生信息列得更具体：招收博士和硕士要求较强的代码能力（C/C++ 或 Python）、英语 CET-6 500 分以上或同等水平，以及做高质量研究的决心；硕士和本科实习生同样要求代码能力，有 ACM-ICPC、KDD-Cup 等竞赛经历者会被考虑；此外还在招 NLP/IR/DM 方向的 tenure-track 教师和博士后[2]。英文主页的 Prospective Students 一栏说，欢迎对大模型、AI 智能体、大模型或智能体推荐和安全方向感兴趣的博士、硕士和本科生联系，附上简历和成绩单[4]。学校教师主页则仍写着欢迎对可信图深度学习感兴趣的同学报考，也欢迎本科生进组做科研锻炼和毕业设计[3]。这些是不同时间的招生意愿，不能当作当前名额。"
+    },
+    {
+      "title": "授课与学生反馈",
+      "text": "评课社区的教师页（绑定的主页是 xiangwang1223.github.io）列出 10 门课程[7]；学校教师主页的“授课信息”栏是空的（共 0 条），不能据此判断他不授课[8]。以下只概括 2024—2026 年学期、截至 2026 年 12 月 31 日公开可读的学生文字原帖；合授课程里没有点名王翔的内容只作为课程整体情况，不算到个人头上。评课页显示的点评数包含已删除或当前不可见的帖子，下文的人数以公开列表里实际能读到的文字帖为准。\n\n### 机器学习概论（2024 秋，与何向南合授）\n\n课程号 22900301，4 学分专业核心，公开可读 13 条文字帖（页面显示 16 条点评、15 人评价，并提示有 3 位用户删除过点评）[9]。据学生记录，这一轮删去了往年的贝叶斯和概率图模型，加入强化学习（MDP、RL、博弈），18 周内容包括线性回归与分类、正则化、神经网络与反向传播、聚类、决策树与集成学习、EM、PCA、SVM、MDP 和博弈[10, 11]。对王翔课堂的正面评价集中在讲授清楚：一名数院学生说他的数学推导“深入浅出特别清晰”，一名计科学生称他是“我见过讲课最清楚最有条理的老师之一”，跟着听一遍基本能懂，PPT 中英双语、细节较全；也有学生说 PPT 信息密度偏低或有点乱，但老师讲得耐心[10, 12, 13, 14, 15]。\n\n分歧集中在课程深度、作业和实验。有人觉得作为“概论”覆盖面广但只讲到导论和启发式层面，学完留下的多是名词，并不适合想学机器学习理论的人；也有人指出两位老师在泛化和优化算法部分内容重复，与数院运筹学课程重叠[16]。书面作业偏理论证明，考试偏计算，两者联系偏弱，有学生抱怨题目表述不清、手算梯度太多[9, 16]。实验缩减为 4 个：线性模型、神经网络、聚类与降维、强化学习；第一个实验用 NumPy 仿照 PyTorch 写框架，初版 bug 不少，当年担任编外助教的学生说仓库里约 70 条 issue、近 50 条都关于实验一[11]。有学生估计 4 次作业每次耗时超过 15 小时，从零配环境学 Python 很痛苦[17]。课程无点名、有回放，期末为半开卷，6 道大题集中在神经网络梯度、反向传播、MDP 与 Q-learning、线性回归和核方法，有学生觉得比作业友好，也有人觉得题量大、偏数学[10, 13, 15]。\n\n给分是学生反馈里最一致的好评。有学生按平时 50% 加期末 50% 算出自评 73.1，最后总评 80；另一人书面作业均分 99.75、实验均分 97、期末 77，总评被提到 92；有人估算自己难及格，最后被提到 2.7；还有人写“在王翔老师的强烈要求下，低分段同学的分数有了明显的提高，高分段同学的分数保持不变”[13, 15, 17, 18]。这些是个人个案。另有一条原帖说助教解压不了他的 zip，实验直接判 0，到出分才知道[19]，属于助教环节的个别事故，不宜算作王翔课堂本身的评价。\n\n### 人工智能原理与技术（2024 春、2025 春，与何向南合授）\n\n课程号 DS400101，3 学分专业选修，公开可读 9 条文字帖（页面显示 11 条点评、5 人曾删评）[20]。课程对标斯坦福 CS221，两位老师每周轮换授课，无期末考试；2025 春一名学生给出的构成是三次作业（搜索、RL、贝叶斯网络）占 60%，1～3 人组队的 VAE 项目占 40%，另有 2% 的附加分[21, 22]。学生提到的四次实验正是搜索策略、马尔可夫决策、贝叶斯网络和 VAE，要求用 Python、LaTeX，代码阅读量大；认可的人觉得这些实验是完整的小项目，认真做收获大，也有人说自己单人做 VAE 项目很累[23, 24, 25]。一名 2025 春初学者反映第二周节奏就不慢、概念太多有些懵，助教课后找老师开了回放并推荐参考书；习题课第一次开，体验一般[22]。\n\n给分引发的分歧更明显。2025 春多名学生说受教务处优秀率限制，按构成下调了 2～7 分，优秀率突破 40%；有人自述原始分 90 最后 84，感叹“脱粉回踩”，也有人原始分 94 给了 89[21, 24, 26]。一位自陈“24SP 学生、25SP 助教”的发帖者在置顶里解释，助教和老师都在争取提高优秀率，调分大致是按比例保序映射，但受硬性限制没法完全按开课初的预设给分[25]。这是学生兼助教的说法，不是官方通报。2024 春一位修课后又当助教的学生给课程扣了 1 分，理由是成绩拖了一整个暑假才出、原理性内容偏多且不够透彻；他同时特别感谢“邮件秒回的王翔老师”，并说当年实验贴近 CS221、对新手友好[27]。据学生说法，这门课在 2025 春之后与《机器学习概论》合并为《人工智能与机器学习基础》[21, 23]。\n\n### 人工智能与机器学习基础（2025 秋，与张岸合授）\n\n课程号 AI300201，4 学分专业核心，是王翔目前公开反馈最多、争议也最大的一门，公开可读 24 条文字帖（页面显示 27 条点评、22 人评价，6 人曾删评）[28]。两位老师主要讲算法和模型的数学原理，从线性模型、GMM 的 EM 到决策树、SVM、搜索和博弈；课堂不讲代码，学生要自学 Python、NumPy 和 PyTorch。评价较多的是“两位老师讲得都很好”“王先生和张女士贡献了出彩的课堂部分”，也有人提到“课程简单，不点名，与作业和实验关系不大；作业不简单”[29, 30]。\n\n课程没有期末考试，成绩由 3 次书面作业、3 次实验和期末大作业构成；实验包括线性回归与逻辑回归、PCA 降维与 GMM 聚类、决策树/集成学习/SVM，大作业是在 12×12 棋盘上训练五子棋强化学习智能体，分组完成、最多 3 人[29, 30, 31, 32]。工作量感受差别很大：有人说是上大学以来最累的一门课，报告一份比一份长，HW3 和 Lab3 撞在一起；也有人认为任务量不大、无点名适合实习，最后拿到 97 分[29, 31, 33]；一位物理背景学生则觉得课程浅、收获有限，强度主要在卷参数和优化[34]。一位零基础学生写 Lab1 花了约 50 小时，Lab2 的 GMM 聚类和 DBScore 指标让他觉得效果和指标都别扭，Lab3 三个实验合起来报告写了 30 多页[29]。\n\n最大的争议是评分。因为没有考试拉开分差，不少学生认为实验报告是否严格覆盖要求、证据和推理是否充分，比模型指标更影响得分，因而觉得付出和总评不一定成正比；也有人报告总评比平时作业实验均分高 4 分，或者拿到 99、98、97、95 分和满绩，还有 3.3 和 92 等不同结果[31, 32, 33, 35, 36, 37, 38]。另一位学生作业实验均分 94.8、总评 95，认为“获取知识”和“获取成绩”不是一回事，但课程本身仍值得上[31]。抱怨集中在五子棋大作业的效果分：一名学生称 performance 在 200 分里占 50 分，打不过助教的 baseline 会直接扣掉，折合总评约 6.25 分；他前六次作业实验均分 95 以上，总评却被拉低，建议王老师和张老师审核实验内容和评分标准，并提出“听说有小组提前拿到 baseline”，这是未经证实的传闻[29, 39]。也有人认为大作业设计能有效防止用 AI 水实验，真正想突破只能靠自己思考，同时指出五子棋强化学习收敛很吃训练轮数和算力[30]。王翔在课上反复强调的一句话被不止一位学生记下：“永远永远不要在验证集和测试集上训练你的模型，也永远不要用测试集调整你的超参”[30]。需要区分的是，这些争议多数针对课程考核设计和助教评分，学生点名王翔的内容主要是课堂讲授和这条规则。\n\n### 人工智能与机器学习基础（2026 秋，王翔单独开课）\n\n同一课号 AI300201 在 2026 秋由王翔单独开一个课堂（同课号还有张岸、冯文杰的平行课堂）[40]。截至 2026 年 12 月 31 日只有 1 条公开点评，发布于 2026 年 9 月 7 日，内容只有一句“本课程伟大无需多言”，分项标签为难度中等、作业中等、给分超好、收获很多，没有涉及讲课、作业量或考试[41]。学期尚未结束，样本太少，还不足以判断。\n\n### 数据建模与分析基础（2024 春，王翔单独开课）\n\n课程号 IS400201，2 学分专业选修，开课单位是网络空间安全学院，公开可读 7 条文字帖（页面显示 9 条点评、1 人删评）[42]。内容以搜索算法、强化学习、因果推理为主，最后两节介绍大模型（含多模态）前沿[43]。教学评价两极化：一名学生说老师人很好、很实诚，内容基础扎实，对大模型和多模态技术了解细致，作业有难度但能锻炼人，同时提到到课积极性不高[43]；另一名学生认为老师看得出认真准备，会在课上问有没有不懂的、在黑板推导并偶尔点人回答（不计分），但“水平并不很高”，PPT 基本照搬 CS221，还把幻灯片截成位图插入，单个文件有几十 MB，后期到课者目测不超过二三十人，最后一次周六补课请假的人比到课的人还多[44]。\n\n平时有 3 次作业，每次时限约一个月，书面作业自己写每次不少于 10 小时；原定一次强化学习大作业，一名学生说老师和助教考虑保研时间后取消了，最终主要按三次作业给分[44, 45]。给分获得普遍好评：“给分巨好”“三次作业都是 90+ 拿了优秀”，甚至有人调侃把它当水课抄作业也能保底 3.3[42, 44, 46]。吐槽集中在第三次作业：有人做它花的时间超过复习另一门硬课，有人质疑助教手里没有标准答案、批改凭感觉、给分有水分，还有人指出 3b、3c 两道自动驾驶背景的题极耗时间但区分度低[44, 45, 47]。出分偏慢，到 2024 年 7 月还有学生在问成绩[42]。\n\n### 其他相关课程\n\n2025 春的《人工智能数学原理与算法》（AI250101）由十余位教师分章合授，王翔负责机器学习基础 6 学时、图神经网络 8 学时和逻辑回归实验 4 学时，这一点写在课程组的主页上[48, 49]。挂在王翔教师页下的 25620 和 26235 两个入口里，学生点评主要讨论课程深度、理论与实验脱节以及学校把该课设为通修引发的争议，没有一条针对王翔个人[48, 50]。同课号的另一个入口 25135（149 人评价）中，有一条匿名长评专门写到王翔：他用“梦开始的地方”形容王翔讲的回归问题，说最大似然估计第一次出现时王翔讲得很卖力、自己听得很懵，整体感觉老师把内容完整讲了一遍但节奏太急，之前没接触过相关内容的同学难跟上；PPT 上放了完整清晰的模型结构图，老师却大多直接翻过，没有在图上更直观地推导，后半学期主要靠课后对着 PPT 自学。该生也把原因归于课程安排想讲的内容太多、最后多上了三周才赶完，而不是单独怪某一位老师；这条评论的其余部分是对培养方案和教务处的批评[51, 52]。\n\n王翔自 2022 秋至 2026 秋在多个学期开设“科学与社会”研讨课（FS10014I，1 学分核心通识，开课单位人工智能与数据科学学院），评课页至今没有学生点评，课程简介只注明“这个研讨课的王翔老师是网安学院的，不是工院同名教师”[53]。工程硕士专业英语（电子信息）（EIEN6201U03）页面列有 2024 秋和 2023 秋，但可读的只有 1 条 2023 秋的点评（不在本次重点年份内）：无考试，两次全英文汇报加小作业，任务量不小，该生说“王老师人很好，助教也很负责”，自己认真准备但口语一般，最后总评 75 分多[54]；2024 秋没有可读的学生文字帖。更早的 2023 春，同一课号 DS400101 的《人工智能原理与技术》由冯福利与王翔合授，有学生说王翔负责前半部分、用 CS221 幻灯片的翻译版，讲课逻辑比较清晰[55, 56]；这已不在本次重点年份内，只作背景。第三方导师评价平台 PI Review 对应页面显示 0 条评价，院系为人工智能与数据科学学院、个人主页指向同一个 GitHub 主页[57]。"
+    },
+    {
+      "title": "怎么概括",
+      "text": "在 2024—2026 年公开可读的学生原帖里，比较稳定的正面印象是王翔讲数学推导清楚、有条理、课件认真；2024 秋《机器学习概论》和 2024 春《数据建模与分析基础》的给分得到普遍好评。分歧主要出现在 2025 秋合并后的《人工智能与机器学习基础》：无期末考试、实验和报告占比高、五子棋大作业对算力和调参依赖大，加上优秀率限制下的调分，让同一门课出现了从 3.3 到 99 分的大量不同体验，批评更多指向课程考核与助教评分而不是他个人。2026 秋他单独开的新班目前只有一条没有具体内容的点评，想选课的话这一学期的后续反馈更值得等。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s5c20521563b614f5",
+      "url": "https://saids.ustc.edu.cn/zjs/list.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:55.028Z",
+      "content_hash": "b0f34199f05cf045bb906580d5d3934a793ddea336633a36608de12e7bbb0d2c",
+      "coverage": "structured",
+      "evidence_hash": "eb3f81b3876aa4edbabb479ab0ce41fa8c8aa77952de95b075bbb6a99ef69bc1"
+    },
+    {
+      "source_id": "s49a79f6f3590a4f1",
+      "url": "https://saids.ustc.edu.cn/2022/0321/c36362a549612/page.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "fetched_at": "2026-12-30T11:41:14.605Z",
+      "content_hash": "017f0cd586fb11254bcb30f45314416adf9f170482e7e7a3973f0e87d75b10dd",
+      "coverage": "full",
+      "evidence_hash": "647fd0a145eed81b04ea1657c4811a537b8699761932eb46d68c06bdb51b6d6e"
+    },
+    {
+      "source_id": "s961001c6c58aafc6",
+      "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/index.htm",
+      "title": "中国科学技术大学 王翔--中文主页--首页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s17dc8e1756225644",
+      "url": "https://xiangwang1223.github.io/",
+      "title": "Xiang Wang | Professor, USTC",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s93d7a1066b895e1b",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.974Z",
+      "content_hash": "8c3a9c800c7f69997d6e5d036b824515c2ed9f2e1565dd5a8792209705f6167c",
+      "coverage": "structured",
+      "evidence_hash": "6270f6122369769af90b2773b18f937161e82774ae264077bb247461d41146cf"
+    },
+    {
+      "source_id": "s2ef2671404306319",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "a0284b1bc55ff1aff86c7e0a22ff3dd4263eab637ff703dfdbd58d5231e2bae0",
+      "coverage": "structured",
+      "evidence_hash": "4e60c0a1d2d6ad102bd15923f5c937f27f8d139529460539e7f97c648230e787"
+    },
+    {
+      "source_id": "s159ec41d060077ba",
+      "url": "https://icourse.club/teacher/18001/",
+      "title": "王翔 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s85fd9013c5a5e3a6",
+      "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/skxx/608505/list/index.htm",
+      "title": "中国科学技术大学 王翔--中文主页--授课信息",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s46a7e3c4b0655e55",
+      "url": "https://icourse.club/course/24637/",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2d1c72f2795736a8",
+      "url": "https://icourse.club/course/24637/#review-90076",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-90076",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbd035dbf0d3e0b23",
+      "url": "https://icourse.club/course/24637/#review-91022",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-91022",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4f6e0a4cba291cfa",
+      "url": "https://icourse.club/course/24637/#review-87680",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-87680",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s738388b39d8113f3",
+      "url": "https://icourse.club/course/24637/#review-91934",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-91934",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5181eef0372ce299",
+      "url": "https://icourse.club/course/24637/#review-92054",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-92054",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa829954746d3f0c7",
+      "url": "https://icourse.club/course/24637/#review-89988",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-89988",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s59d794c08a83deae",
+      "url": "https://icourse.club/course/24637/#review-88039",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-88039",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d5f39ae01c80514",
+      "url": "https://icourse.club/course/24637/#review-92046",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-92046",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb0170946e933308f",
+      "url": "https://icourse.club/course/24637/#review-91964",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-91964",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s54c344cf6e9e24d5",
+      "url": "https://icourse.club/course/24637/#review-95360",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-95360",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s789db01f0e6a2596",
+      "url": "https://icourse.club/course/24192/",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7c11670f71be386d",
+      "url": "https://icourse.club/course/24192/#review-96023",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-96023",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9c9a0aac269533fe",
+      "url": "https://icourse.club/course/24192/#review-92329",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-92329",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se8a8b0b607515a71",
+      "url": "https://icourse.club/course/24192/#review-93257",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-93257",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf549e3b7e60602a5",
+      "url": "https://icourse.club/course/24192/#review-94189",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-94189",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc0ab816b8d9a64c9",
+      "url": "https://icourse.club/course/24192/#review-92361",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-92361",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf1f27daae66b14ef",
+      "url": "https://icourse.club/course/24192/#review-92523",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-92523",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf5637a14f68b653a",
+      "url": "https://icourse.club/course/24192/#review-87250",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-87250",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4ed76468e2c21da1",
+      "url": "https://icourse.club/course/26106/",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb48f5616e050d279",
+      "url": "https://icourse.club/course/26106/#review-97214",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-97214",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf2184d56c928b072",
+      "url": "https://icourse.club/course/26106/#review-97655",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-97655",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd6155baa4235c537",
+      "url": "https://icourse.club/course/26106/#review-97659",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-97659",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0c2415b11eec10b7",
+      "url": "https://icourse.club/course/26106/#review-101848",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101848",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4ffb2dd7bda688bf",
+      "url": "https://icourse.club/course/26106/#review-101852",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101852",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd98e36377f42af66",
+      "url": "https://icourse.club/course/26106/#review-101854",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101854",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdd636e2ae6a8f4f9",
+      "url": "https://icourse.club/course/26106/#review-101884",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101884",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s81befeead3170290",
+      "url": "https://icourse.club/course/26106/#review-101011",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101011",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d126f49441bd9db",
+      "url": "https://icourse.club/course/26106/#review-101846",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101846",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s685c4b101060c5be",
+      "url": "https://icourse.club/course/26106/#review-101882",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101882",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a44285edc2c7021",
+      "url": "https://icourse.club/course/26106/#review-101867",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101867",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s19158f0845514e4f",
+      "url": "https://icourse.club/course/26882/",
+      "title": "人工智能与机器学习基础（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5b374abc106058c9",
+      "url": "https://icourse.club/course/26882/#review-106203",
+      "title": "人工智能与机器学习基础（王翔） - USTC评课社区 #review-106203",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77ed9d376a5eb77b",
+      "url": "https://icourse.club/course/24258/",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3615d0a1b8acbff1",
+      "url": "https://icourse.club/course/24258/#review-83998",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-83998",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b4822afa1a37fea",
+      "url": "https://icourse.club/course/24258/#review-83997",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-83997",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb353c7fcf3d4227c",
+      "url": "https://icourse.club/course/24258/#review-84116",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-84116",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6529bba7d3a608f6",
+      "url": "https://icourse.club/course/24258/#review-86026",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-86026",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37a445c1b14ece26",
+      "url": "https://icourse.club/course/24258/#review-84154",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-84154",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd83e6085255c94b4",
+      "url": "https://icourse.club/course/25620/",
+      "title": "人工智能数学原理与算法（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4634dda0d0d8bb2b",
+      "url": "https://ustc-ai-sgy.github.io/",
+      "title": "人工智能数学原理与算法 - 课程主页",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b77363319abd162",
+      "url": "https://icourse.club/course/26235/",
+      "title": "人工智能数学原理与算法A（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02e391584ee30b9b",
+      "url": "https://icourse.club/course/25135/",
+      "title": "人工智能数学原理与算法 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se149be607ef0bb93",
+      "url": "https://icourse.club/course/25135/#review-96445",
+      "title": "人工智能数学原理与算法 - USTC评课社区 #review-96445",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s67f878a6795efbce",
+      "url": "https://icourse.club/course/21987/",
+      "title": "“科学与社会”研讨课（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sefcc92c7b6c6310b",
+      "url": "https://icourse.club/course/23550/",
+      "title": "工程硕士专业英语(电子信息)（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s30f5d945813403fb",
+      "url": "https://icourse.club/course/22519/",
+      "title": "人工智能原理与技术（冯福利, 王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s27e6668358173196",
+      "url": "https://icourse.club/course/22519/#review-69571",
+      "title": "人工智能原理与技术（冯福利, 王翔） - USTC评课社区 #review-69571",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scbbb597e8a2abe7b",
+      "url": "https://pi-review.com/pis/12893",
+      "title": "王翔 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:33:02.637Z",
+      "content_hash": "19812db72cab69420cb27c1d6c149aae75aee93018fb0ce5c55d0ae949a2e66c",
+      "coverage": "structured",
+      "evidence_hash": "ab46a1474e2ff942e99303cbfbffe2d2f2f87e8328e92c14583731366deba390"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.713Z",
+  "verified_at": "2026-12-31T07:48:41.806Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "c06e7a85c208fd3723d05143ed00dc34439ecff64d78cbdb3e3c453375610bfb",
+  "audit": "2026-12-31 由统领本人用 read 逐条打开清单 [1]-[8] 并读完评课社区搜索页第 1-3 页、教师页及名下全部课程页，另核查 AI250101 官方课程主页、25135 重复入口、张岸/冯文杰平行课堂页与 PI Review。访问限制：[2] dslx 导师页 read/curl 超时，浏览器打开后重定向到 faculty.ustc.edu.cn 王翔主页；[6] staff.ustc.edu.cn/~xiangwang/ 只返回跳转页，实际内容为 xiangwang1223.github.io；[1][3] 为 JS 交互列表，read 只见空表，相关内容经数据采集事实、作者浏览器查询结果与页面标题交叉核对。评课身份：teacher/18001 绑定 xiangwang1223.github.io，确认归本人；机械系同名王翔（teacher/818，精密机械与精密仪器系）和“王翔宇”排除。样本：24637 页面 16 条/15 人/3 人删评，公开可读 13 条；24192 11 条/11 人/5 人删评，可读 9 条；26106 27 条/22 人/6 人删评，可读 24 条；26882 1 条；24258 9 条/9 人/1 人删评，可读 7 条；25620 与 26235 无点名王翔的帖子，仅作课程整体背景；25135 149 人评价中仅 #review-96445 点名王翔授课；21987 与 PI Review 均 0 条；23550 仅 2023 秋 1 条。未采用任何平台 AI 总结、综合评分或其他教师点评；学生自述成绩仅作个案并注明。作者 k/q/m 三份独立稿已分别保存为 .author-k/q/m.md 及其 .audit.md，三名作者实际模型/强度回执见 .authors.json；正文由统领综合三稿并逐条对照原文核对后定稿。标签：统领开过 t1714554662 并已关闭；authors 报告其自建 t1714554665/t1714554673/t1714554670/t1714554678 均已关闭；收尾查 tabs 只剩用户或其他代理的 t1714554645、t1714554215、t1714554640、t1714554616，本人及子作者无残留。",
+  "library": [
+    {
+      "id": "se615f4c8e7df8c83",
+      "url": "https://saids.ustc.edu.cn/zjs/list.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.028Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfcc2cdd1a3903074",
+      "url": "https://saids.ustc.edu.cn/2022/0321/c36362a549612/page.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:14.605Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb0cfec0df6c94f18",
+      "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/index.htm",
+      "title": "中国科学技术大学 王翔--中文主页--首页",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s296f2276349c5d80",
+      "url": "https://xiangwang1223.github.io/",
+      "title": "Xiang Wang | Professor, USTC",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.974Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s16b47ea86d3b60cd",
+      "url": "https://icourse.club/teacher/18001/",
+      "title": "王翔 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1ce28fcd17e3d1dc",
+      "url": "https://faculty.ustc.edu.cn/xiangwang/zh_CN/skxx/608505/list/index.htm",
+      "title": "中国科学技术大学 王翔--中文主页--授课信息",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0c377d041349fdc",
+      "url": "https://icourse.club/course/24637/",
+      "title": "机器学习概论（何向南, 王翔） - USTC评课社区 #review-95360",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3533c8748171fe39",
+      "url": "https://icourse.club/course/24192/",
+      "title": "人工智能原理与技术（何向南, 王翔） - USTC评课社区 #review-87250",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s08e574d4ef527f89",
+      "url": "https://icourse.club/course/26106/",
+      "title": "人工智能与机器学习基础（王翔, 张岸） - USTC评课社区 #review-101867",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "see3c1c0208a89235",
+      "url": "https://icourse.club/course/26882/",
+      "title": "人工智能与机器学习基础（王翔） - USTC评课社区 #review-106203",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s64eff6680e71b94c",
+      "url": "https://icourse.club/course/24258/",
+      "title": "数据建模与分析基础（王翔） - USTC评课社区 #review-84154",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s05d56b22d3ed3801",
+      "url": "https://icourse.club/course/25620/",
+      "title": "人工智能数学原理与算法（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7c41d6189be2ab7b",
+      "url": "https://ustc-ai-sgy.github.io/",
+      "title": "人工智能数学原理与算法 - 课程主页",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7991de07d7c91904",
+      "url": "https://icourse.club/course/26235/",
+      "title": "人工智能数学原理与算法A（陈晓辉, 凌震华, 孙广中...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4a2eb74e12534cea",
+      "url": "https://icourse.club/course/25135/",
+      "title": "人工智能数学原理与算法 - USTC评课社区 #review-96445",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s92c159914df4293c",
+      "url": "https://icourse.club/course/21987/",
+      "title": "“科学与社会”研讨课（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sec9097f5bd1931a3",
+      "url": "https://icourse.club/course/23550/",
+      "title": "工程硕士专业英语(电子信息)（王翔） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s46cf995aa934313b",
+      "url": "https://icourse.club/course/22519/",
+      "title": "人工智能原理与技术（冯福利, 王翔） - USTC评课社区 #review-69571",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T07:48:41.806Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0d937e83fc15a791",
+      "url": "https://pi-review.com/pis/12893",
+      "title": "王翔 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:33:02.637Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18001/",
+      "status": "confirmed",
+      "basis": "教师页个人主页链接为 xiangwang1223.github.io，与学院页外链、学校教师主页及 PI Review 一致；研究方向（信息检索与推荐、图数据挖掘、可解释深度学习）与学院页和英文主页吻合；名下课程的课号、开课单位与其人工智能与数据科学学院、网络空间安全学院任职相符。"
+    },
+    {
+      "url": "https://icourse.club/teacher/818/",
+      "status": "rejected",
+      "basis": "同名王翔的机电工程导论、机械制造技术基础、现代制造系统导论等课程归属教师页 818，开课单位为精密机械与精密仪器系；与本人履历和院系不符，排除。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E7%8E%8B%E7%BF%94",
+      "status": "ambiguous",
+      "basis": "按姓名搜索共 28 门候选，混有机械系同名王翔和“王翔宇”；仅教师页 18001 名下课程、以及 AI250101 官方课程主页列名的课程由本人确认，其余排除。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "机器学习概论",
+      "code": "22900301",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24637/"
+    },
+    {
+      "name": "人工智能与机器学习基础",
+      "code": "AI300201",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26106/"
+    },
+    {
+      "name": "人工智能与机器学习基础",
+      "code": "AI300201",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26882/"
+    },
+    {
+      "name": "人工智能原理与技术",
+      "code": "DS400101",
+      "terms": [
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24192/"
+    },
+    {
+      "name": "人工智能原理与技术",
+      "code": "DS400101",
+      "terms": [
+        "2023春"
+      ],
+      "url": "https://icourse.club/course/22519/"
+    },
+    {
+      "name": "数据建模与分析基础",
+      "code": "IS400201",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24258/"
+    },
+    {
+      "name": "人工智能数学原理与算法",
+      "code": "AI250101",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25620/"
+    },
+    {
+      "name": "人工智能数学原理与算法",
+      "code": "AI250101",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/25135/"
+    },
+    {
+      "name": "人工智能数学原理与算法A",
+      "code": "AI1001A01",
+      "terms": [
+        "2025春"
+      ],
+      "url": "https://icourse.club/course/26235/"
+    },
+    {
+      "name": "工程硕士专业英语(电子信息)",
+      "code": "EIEN6201U03",
+      "terms": [
+        "2024秋",
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23550/"
+    },
+    {
+      "name": "“科学与社会”研讨课",
+      "code": "FS10014I",
+      "terms": [
+        "2026秋",
+        "2026春",
+        "2025秋",
+        "2025春",
+        "2024秋",
+        "2023春",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/21987/"
+    }
+  ]
+}

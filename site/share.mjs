@@ -17,7 +17,7 @@ const CARD_SCALE = 2;
 const PAPER = '#fbfaf7';
 const INK = '#152131';
 const INK_SOFT = '#445262';
-const MUTED = '#7b8490';
+const MUTED = '#526378';
 const RULE = '#e5e0d7';
 const ACCENT = '#24557f';
 const ACCENT_DEEP = '#17324d';
@@ -210,12 +210,14 @@ const styleText = `
   background: var(--ts-subtle);
 }
 .t-share__fallback .t-share__md { justify-self: stretch; }
+.t-share__collection { min-width: 0; }
+.t-share__collection summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+.t-share__collection a { margin-top: 12px; }
 .t-share__preview {
   display: block;
-  width: auto;
+  width: min(100%, 480px);
   height: auto;
-  max-width: min(100%, 320px);
-  max-height: 420px;
+  margin-inline: auto;
   border: 1px solid var(--ts-border);
   border-radius: 10px;
   background: ${PAPER};
@@ -460,6 +462,52 @@ function drawQrTile(ctx, qr, x, y, size) {
   }
 }
 
+function drawEmblem(ctx, profile, serial, y) {
+  const seed = parseInt(serial, 16) || 0;
+  const unit = profile.units.join(' ');
+  const petals = /物理|天文/.test(unit) ? 3 : /数学/.test(unit) ? 8 : /化学|材料/.test(unit) ? 6 : 4 + seed % 4;
+  const hue = 168 + seed % 85;
+  const foil = ctx.createLinearGradient(40, y, CARD_W - 40, y + 264);
+  foil.addColorStop(0, `hsl(${hue}, 95%, 72%)`);
+  foil.addColorStop(.52, '#fff2ba');
+  foil.addColorStop(1, '#bc9bff');
+  ctx.fillStyle = '#101e38';
+  ctx.fillRect(0, 0, CARD_W, y + 266);
+  ctx.fillStyle = foil;
+  ctx.fillRect(0, y + 262, CARD_W, 4);
+  ctx.textBaseline = 'middle';
+  setFont(ctx, 600, 20);
+  ctx.fillText(SITE_NAME, CARD_PAD, y);
+  ctx.textAlign = 'right';
+  ctx.fillText('稀有度 · 暂未评级', CARD_W - CARD_PAD, y);
+  setFont(ctx, 500, 16, MONO);
+  ctx.fillText('NO. ' + serial, CARD_W - CARD_PAD, y + 230);
+  ctx.textAlign = 'left';
+  ctx.fillText('USTC / FACULTY', CARD_PAD, y + 230);
+  ctx.translate(CARD_W / 2, y + 122);
+  ctx.strokeStyle = foil;
+  ctx.lineWidth = 1.5;
+  ctx.setLineDash([2, 6]);
+  ctx.beginPath();
+  ctx.arc(0, 0, 117, 0, 2 * Math.PI);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.rotate(seed % 180 * Math.PI / 180);
+  for (let i = 0; i < petals; i++) {
+    ctx.rotate(Math.PI / petals);
+    for (let j = 0; j < 6; j++) {
+      ctx.globalAlpha = 1 - j * .15;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 106 - j * 4, 21 + seed % 16 + j * 3, j * .04, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    ctx.beginPath();
+    ctx.arc(106, 0, 4, 0, 2 * Math.PI);
+    ctx.fill();
+  }
+}
+
 function buildCardCanvas(profile, url) {
   const mctx = document.createElement('canvas').getContext('2d');
   if (!mctx) throw new Error('Canvas 2D is unavailable');
@@ -474,25 +522,8 @@ function buildCardCanvas(profile, url) {
     blocks.push({ height, gapBefore, draw });
   };
 
-  // 1. Header line
-  add(20, 0, (ctx, y) => {
-    ctx.save();
-    ctx.fillStyle = ACCENT;
-    ctx.beginPath();
-    ctx.arc(PAD + 4, y + 10, 4, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = INK_SOFT;
-    setFont(ctx, 600, 13.5, SANS);
-    setLetterSpacing(ctx, '1.6px');
-    ctx.textBaseline = 'middle';
-    ctx.fillText(SITE_NAME, PAD + 17, y + 10.5);
-    ctx.fillStyle = MUTED;
-    setFont(ctx, 500, 12, SANS);
-    setLetterSpacing(ctx, '1.8px');
-    ctx.textAlign = 'right';
-    ctx.fillText('教师档案 · 分享卡片', W - PAD, y + 10.5);
-    ctx.restore();
-  });
+  const serial = new URL(url).pathname.split('/').filter(Boolean).at(-1).slice(-8).toUpperCase();
+  add(266, 0, (ctx, y) => drawEmblem(ctx, profile, serial, y));
 
   // 2. Name (shrinks first, then wraps up to 2 lines)
   let nameSize = 54;
@@ -512,7 +543,7 @@ function buildCardCanvas(profile, url) {
   }
   const nameLineHeight = Math.round(nameSize * 1.24);
   const nameHeight = nameLines.length * nameLineHeight + 20;
-  add(nameHeight, 20, (ctx, y) => {
+  add(nameHeight, 36, (ctx, y) => {
     ctx.save();
     ctx.fillStyle = INK;
     setFont(ctx, nameWeight, nameSize, SANS);
@@ -737,21 +768,8 @@ function buildCardCanvas(profile, url) {
   if (!ctx) throw new Error('Canvas 2D is unavailable');
   ctx.scale(CARD_SCALE, CARD_SCALE);
 
-  // Paper, top rule and quiet editorial arcs
   ctx.fillStyle = PAPER;
   ctx.fillRect(0, 0, W, height);
-  ctx.save();
-  ctx.strokeStyle = 'rgba(36, 85, 127, 0.11)';
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.arc(W - 24, 18, 152, 0, Math.PI * 2);
-  ctx.stroke();
-  ctx.beginPath();
-  ctx.arc(W - 24, 18, 100, 0, Math.PI * 2);
-  ctx.stroke();
-  ctx.restore();
-  ctx.fillStyle = ACCENT;
-  ctx.fillRect(0, 0, W, 6);
 
   let y = 46;
   for (const block of blocks) {
@@ -908,7 +926,7 @@ export function mountShare(container, teacher) {
   });
   const preview = makeEl('img', {
     class: 't-share__preview',
-    alt: `${profile.name}的信息分享卡片预览`,
+    alt: `${profile.name}教师收藏卡，稀有度暂未评级，扫码查看档案`,
     decoding: 'async',
   });
   const imageHint = makeEl(
@@ -932,8 +950,11 @@ export function mountShare(container, teacher) {
     },
     '重试复制',
   );
-  imageRow.append(downloadPng, retryBtn);
-  imageFallback.append(preview, imageHint, imageRow);
+  const collection = makeEl('details', { class: 't-share__collection' });
+  const cardTitle = makeEl('summary', {}, '预览教师收藏卡');
+  collection.append(cardTitle, preview, downloadPng);
+  imageFallback.append(imageHint, imageRow);
+  imageRow.append(retryBtn);
 
   // ---- markdown fallback: auto-selected textarea + select / download --------
   const mdFallback = makeEl('div', {
@@ -973,9 +994,10 @@ export function mountShare(container, teacher) {
   mdRow.append(selectBtn, downloadMd);
   mdFallback.append(mdHint, mdArea, mdRow);
 
-  section.append(head, status, imageFallback, mdFallback);
+  section.append(head, collection, status, imageFallback, mdFallback);
 
   // ---- state & helpers -----------------------------------------------------
+  let disposed = false;
   let busy = false;
   let cardBlob = null;
   let cardBlobUrl = '';
@@ -1003,6 +1025,7 @@ export function mountShare(container, teacher) {
     const task = (async () => {
       const canvas = buildCardCanvas(profile, url);
       const blob = await canvasToBlob(canvas);
+      if (disposed) throw new Error('Card disposed');
       if (cardBlobUrl) URL.revokeObjectURL(cardBlobUrl);
       cardBlob = blob;
       cardBlobUrl = URL.createObjectURL(blob);
@@ -1014,17 +1037,17 @@ export function mountShare(container, teacher) {
     });
   }
 
-  function showImageFallback(objectUrl) {
-    preview.src = objectUrl;
-    downloadPng.href = objectUrl;
-    downloadPng.download = pngName;
-    imageFallback.hidden = false;
-  }
-
-  function hideImageFallback() {
-    imageFallback.hidden = true;
-    preview.removeAttribute('src');
-  }
+  collection.addEventListener('toggle', async () => {
+    if (!collection.open || preview.hasAttribute('src')) return;
+    try {
+      const card = await ensureCard();
+      preview.src = card.url;
+      downloadPng.href = card.url;
+    } catch {
+      collection.open = false;
+      setStatus('收藏卡生成失败，请重试或复制 Markdown。', 'error');
+    }
+  });
 
   function selectMarkdown() {
     if (mdFallback.hidden) return;
@@ -1053,13 +1076,14 @@ export function mountShare(container, teacher) {
     setBusy(true);
     setStatus('正在生成分享图片…', 'pending');
     try {
-      const { blob, url: objectUrl } = await ensureCard();
+      const { blob } = await ensureCard();
       const copied = await copyImageBlob(blob);
       if (copied) {
-        hideImageFallback();
+        imageFallback.hidden = true;
         setStatus('已复制分享图片，可直接粘贴到聊天或文档中。', 'ok');
       } else {
-        showImageFallback(objectUrl);
+        collection.open = true;
+        imageFallback.hidden = false;
         setStatus('未能自动复制图片：可下载 PNG，或长按／右键图片复制。', 'error');
       }
     } catch (error) {
@@ -1095,7 +1119,7 @@ export function mountShare(container, teacher) {
       const { blob } = await ensureCard();
       const copied = await copyImageBlob(blob);
       if (copied) {
-        hideImageFallback();
+        imageFallback.hidden = true;
         setStatus('已复制分享图片，可直接粘贴到聊天或文档中。', 'ok');
       } else {
         setStatus('仍未能自动复制：请下载 PNG，或长按／右键图片复制。', 'error');
@@ -1117,6 +1141,7 @@ export function mountShare(container, teacher) {
   });
 
   function dispose() {
+    disposed = true;
     if (cardBlobUrl) URL.revokeObjectURL(cardBlobUrl);
     if (mdDownloadUrl) URL.revokeObjectURL(mdDownloadUrl);
     cardBlob = null;

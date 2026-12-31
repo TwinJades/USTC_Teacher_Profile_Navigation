@@ -1,0 +1,504 @@
+{
+  "author": "TwinJades",
+  "overview": "冯文杰是中国科学技术大学人工智能与数据科学学院教授，2025 年 2 月入职，此前在新加坡国立大学任 Research Fellow（2020 年 10 月起）。他 2014 年本科毕业于北京交通大学计算机科学与技术专业，2020 年在中国科学院计算技术研究所获得博士学位 [1, 2]。学院教师页给出的邮箱是 fengwenjie@ustc.edu.cn，个人主页为 wenchieh.github.io [1, 2]。",
+  "sections": [
+    {
+      "title": "研究：稠密模式检测与可信 AI",
+      "text": "他博士阶段研究大规模图数据中的群体异常模式挖掘，关注图里抱团出现的稠密子结构。SpecGreedy 把多种稠密子图定义统一到谱理论框架下，获 ECML-PKDD 2020 最佳数据挖掘学生论文奖；后续工作把稠密模式检测扩展到张量（TKDD 2023）和多层网络（ICDE 2025、TKDE 期刊论文），也用于交易流水中的洗钱代理检测（MonLAD，WSDM 2022）[1, 3]。迁移学习方面，他参与的 BDA（ICDM 2017）获 ICDM 2026 十年最高影响力论文奖，AdaRNN（CIKM 2021）则处理时间序列的分布漂移 [2, 3]。\n\n近几年他的工作更多落在可信与安全的学习系统上：图像生成模型的机器遗忘（CCS 2025）、文件访问漏洞建模 FAVDisco（TOSEM）、词级攻击下的文本表示鲁棒性（NAACL 2024）、兼顾身份保持与多样性的合成人脸扩散模型 ID3（NeurIPS 2024），以及非独立同分布数据下的联邦学习（ACM MM 2024）[1, 3]。个人主页和论文页还列出三篇 NeurIPS 2026（其中时间序列质量评估 TSQAgent 为 Spotlight）、一篇 ACM MM 2026、一篇 ICLR 2026 和两篇 ICLR 2027 [2, 3]。"
+    },
+    {
+      "title": "招生与进组",
+      "text": "2027 年博士招生导师名单中，他列在人工智能与数据科学学院、140500 智能科学与技术专业下，考核方式为申请考核和硕博连读；研究方向为大数据挖掘与学习、信息系统与应用，以及安全可信 AI、AI4Science、基础模型、深度学习和智能体系统 [4, 5]。官方名单说明，进入名单只表示具备当年招生资格，报考前须先联系导师确认招生方式、招生计划和其他要求，计划后续也可能调整 [4]。\n\n学院页和个人主页列出的要求更具体：博士生要有较强的数学基础（微积分、线性代数、优化、信息论、概率统计）和英语水平（六级 500 分以上或同等水平）；硕士生和本科实习生看重数学基础，有 ACM-ICPC、KDD-Cup 等竞赛经历或高水平论文者优先；同时招聘数据挖掘/机器学习方向的青年教职和博士后，要求已获或即将获得博士学位、至少三篇第一作者顶级会议论文 [1, 2]。个人主页欢迎有意者附简历发邮件联系 [2]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "评课社区的冯文杰教师页把教师主页指向 wenchieh.github.io，与学院页一致；页面共列出 4 门课，都在 2025 秋和 2026 秋，2024 年没有他的课程记录 [6, 1]。2025 秋的两门课均为合授，学生点评挂在课程页下，多数没有写明针对哪位教师。以下把课程层面的评价与明确点名冯文杰的反馈分开说明。\n\n**2025 秋 机器学习A**（与王杰合授，AI300101，4 学分本科专业核心课）的点评最多。课程页显示 53 人评价、60 条点评，另注明 14 位用户曾删除过点评；截至 2026 年 12 月 30 日，未登录可读的完整正文为 45 条，页面计数与可见正文数量并不完全一致 [7]。课程主页列出的主讲只有王杰，另有 7 位助教 [8]。45 条点评中直接点名冯文杰的只有一条（2025 年 12 月发布，2026 年 1 月修改）：该学生称冯文杰上课经常迟到、讲得让人听不懂、学不到东西，并质疑第六次作业的参考文献，评论区有人补充另一位老师也经常迟到 [9]。这是单个学生的负面体验；另有一条点评在罗列课程问题时也笼统提到“上课经常迟到”，但没有指明教师 [10]。其余点评多指向课程安排或另一位合授教师，不宜当作对冯文杰个人授课方式的判断。\n\n从课程层面看，学生的分歧集中在进度、语言和作业量。多名学生反映前 11 至 12 周几乎都在补数学基础和凸优化，决策树、SVM、神经网络、强化学习等内容压到最后约四周赶完；讲义、作业、考试和大作业报告都要求英文 [10, 11, 12, 13, 14]。作业量被反复抱怨：有学生说一次作业六七道大题、每题六七个小题，期末周仍有 14 页作业，之后又追加第 7 次；作业答案不公开，不上习题课的学生看不到答案，而考试又会考作业题 [11, 13, 15, 16, 17]。考试为期中、期末各三小时，有学生估计期中约 40 个小问；课程原按 15 周安排，期中后改成 18 周结课 [13, 18]。大作业使用约四万张图片，有学生反映不提供 GPU，作业限制使用现成算法库，评测使用隐藏测试集 [19, 20]。出分时间也引起不满：有学生说成绩拖到第二学期开学才公布，期末 86 分、总评 89 分 [19]；另一条 2026 年 2 月的点评同样对出分慢和总评 89 不满 [21]。\n\n也有不同意见。一位自称助教的用户发长帖回应，称课程面向机器学习初学者，数学推导和英文语料是多年要求；7 位助教中有 3 位是王老师自行找资源增加，批改大作业时助教逐个手动调通；最终优秀率 39%，调分力度较大并再次向上取整；他否认大作业来自京东方横向项目，称数据来自合作企业，并对开课时未及时发现课程时间被改成 15 周表示歉意 [20]。学生中也有正面评价：一位 2026 年 3 月的点评说王老师讲得好、助教答疑友善迅速，身边不少同学拿到优秀 [22]；一位 2026 年 5 月的点评说夏令营笔试考到了课上的最小二乘、朴素贝叶斯、KKT、PCA 等内容 [23]；另有学生期末 82、期中 50、总评 87，认为可以接受 [15]。\n\n**2025 秋 数据科学基础**（与何向南合授，DSCI6001P01，3 学分硕士理论课）页面显示 2 条点评，公开可读正文只有 1 条 [24, 25]。这条 2025 年 11 月的点评语气反讽，实际抱怨大作业随机组队、有队友不做事，以及作业在截止日期前三天才发布；同时肯定助教清理群广告很负责 [25]。只有一条样本，且没有点名两位教师中的任何一位，只能作为课程组织方式的参考。\n\n**2026 秋 人工智能与机器学习基础**（AI300203，4 学分本科专业核心课，评课页只列冯文杰）页面标着 1 条点评，但没有公开可读的正文，另有 1 位用户删除过点评，因此未纳入可核实的学生评价 [26]。课程页链接的资料站显示，这门课每周五 15:55–18:20 上课，内容依次覆盖线性回归、性能评估、正则化、神经网络、聚类、EM、PCA、SVM、决策树、集成学习、搜索、MDP、强化学习和博弈，向量矩阵微分等数学专题放在晚间习题课 [27]。作业包括一次数学基础诊断和四次书面作业，多数作业标注预计 4–6 小时，允许 AI 辅助但须说明用法并给出独立核验，部分参考解答已公开 [28]；实验包括一次环境配置、三次单人实验，以及一个 3–4 人小组的多智能体协作强化学习期末项目，通过在线评测提交 [29]。这些只是课程资料站公布的安排；截至 2026 年 12 月 30 日还没有公开学生反馈，实际课堂体验有待后续评价。\n\n**2026 秋 数据科学基础**（DSCI6001P01，3 学分硕士课，评课页只列冯文杰）暂无评价，未纳入可核实的学生评价 [30]。PI Review 的冯文杰页面也是 0 条评价 [31]。\n\n目前关于他的授课反馈几乎都来自 2025 秋的两门合授课。能明确归属到冯文杰本人的公开点评只有一条迟到与讲课效果的批评，其余关于数学比重、英文要求、作业和考试的意见都是课程层面的描述。2026 秋两门课还没有可读的学生原帖，选课时只能先参考课程资料站公布的安排，不能把合授班的评价直接套到他个人身上。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "seb0759b1722dfc9e",
+      "url": "https://saids.ustc.edu.cn/2025/0319/c36362a677431/page.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "fetched_at": "2026-12-30T11:40:33.836Z",
+      "content_hash": "6c05388c7d104b124961ceee1492b3dcdadf3382d58c0ad3c7ae2a5dcb63b8ad",
+      "coverage": "full",
+      "evidence_hash": "90e2fe674bfdbb24001e24b15c569f180a3ce04cf48933f7d21ac1a9a2ab59d7"
+    },
+    {
+      "source_id": "s48ff16a6dff9e0dd",
+      "url": "https://wenchieh.github.io/",
+      "title": "About me - WENCHIEH",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec1177692af91bcc",
+      "url": "https://wenchieh.github.io/publications/",
+      "title": "PUBLICATIONS (Google Scholar Profile) - WENCHIEH",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfe59952f702813b5",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.950Z",
+      "content_hash": "2f6c3bd1e9c49da813bfd2af77000ad9020edc3da15eb11cb2f54c3214ba4791",
+      "coverage": "structured",
+      "evidence_hash": "8bd1959b5aff491fc459c774800e59610d4b981ca8a892b40b61f8dd24591cc5"
+    },
+    {
+      "source_id": "s93684aab2ee7ab70",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "content_hash": "8d15196bd98d3d1b629a77bb64ac669c6950b14642f79e0d29b7d7007b29a438",
+      "coverage": "structured",
+      "evidence_hash": "857c0ab321f787b5b66883578bdc2b9d0380a90d41673f02b19343eb7c59e711"
+    },
+    {
+      "source_id": "sc57d7914afb74df0",
+      "url": "https://icourse.club/teacher/18954/",
+      "title": "冯文杰 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s41b659dc55d6e7e5",
+      "url": "https://icourse.club/course/25967/",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc54a4476f6e6516c",
+      "url": "https://miralab.ai/course/ml_2025fall/",
+      "title": "AI3001.01 - Machine Learning (Fall 2025) | MIRA Lab",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb57413f52b475fe2",
+      "url": "https://icourse.club/course/25967/#review-97925",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97925）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb549c682a9d61526",
+      "url": "https://icourse.club/course/25967/#review-97567",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97567）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s994ff420301c56e2",
+      "url": "https://icourse.club/course/25967/#review-98723",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-98723）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74d19ee50a4fd7aa",
+      "url": "https://icourse.club/course/25967/#review-97541",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97541）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1c4c6cf6346f4b41",
+      "url": "https://icourse.club/course/25967/#review-97488",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97488）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s75d25ebc5e3aa439",
+      "url": "https://icourse.club/course/25967/#review-97575",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97575）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s58efe22d91356065",
+      "url": "https://icourse.club/course/25967/#review-97882",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97882）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s47412b44b9eceabd",
+      "url": "https://icourse.club/course/25967/#review-97568",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97568）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4145fdb283682428",
+      "url": "https://icourse.club/course/25967/#review-98557",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-98557）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sef2806dea4d351f7",
+      "url": "https://icourse.club/course/25967/#review-97569",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97569）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3b102a66aeea80ad",
+      "url": "https://icourse.club/course/25967/#review-97347",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-97347）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb8c8add1eda082a5",
+      "url": "https://icourse.club/course/25967/#review-102020",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-102020）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s415ef3768c685159",
+      "url": "https://icourse.club/course/25967/#review-101542",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-101542）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se861c453fad2bd20",
+      "url": "https://icourse.club/course/25967/#review-102133",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-102133）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s980b60e17ca81b3a",
+      "url": "https://icourse.club/course/25967/#review-102597",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-102597）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9a2645853877a3e",
+      "url": "https://icourse.club/course/26126/",
+      "title": "数据科学基础（何向南, 冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdbe9f3f0b09c43c6",
+      "url": "https://icourse.club/course/26126/#review-97442",
+      "title": "数据科学基础（何向南, 冯文杰） - USTC评课社区（点评 #review-97442）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se572402ff52c5c31",
+      "url": "https://icourse.club/course/26884/",
+      "title": "人工智能与机器学习基础（冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1fc57530d2d6083c",
+      "url": "https://aiml.temaurinum.moe/schedule/",
+      "title": "课程安排 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s83c45279f5349205",
+      "url": "https://aiml.temaurinum.moe/assignments/",
+      "title": "作业 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s36d98710a08c1772",
+      "url": "https://aiml.temaurinum.moe/labs/",
+      "title": "实验 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s945e3fb13ce3b585",
+      "url": "https://icourse.club/course/26969/",
+      "title": "数据科学基础（冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5e39a66f84f8c353",
+      "url": "https://pi-review.com/pis/13660",
+      "title": "冯文杰 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:33:02.087Z",
+      "content_hash": "7c10079e7d3e1c01a0a514424e3fe5fdcfbda601f5790b71c85f45d14b38014b",
+      "coverage": "structured",
+      "evidence_hash": "f32bc168cfd1821a616ccbb4812edbf24fa5495aa93631bff2800f78f02b4e9f"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.852Z",
+  "verified_at": "2026-12-30T12:36:39.379Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "8215ca4cc46ddf0acd740f3e14da404cea6c1ddc2a2b3dc812cbd342b24a4d1e",
+  "audit": "2026-12-30 以 read 逐条打开清单 8 条 URL，另用原文 HTML/接口核对动态页。清单[2] expert_paper?expertid=6572529 仅 JS 跳转至 faculty.ustc.edu.cn（提示主页未开通），无正文；[3] xspt 页为交互查询，调用其 displayQuery/2027 接口查得冯文杰（人工智能与数据科学学院、140500 智能科学与技术、导师编号 6572529、申请考核/硕博连读）；[1] dslx 一览表在 140500 智能科学与技术行确认 expertid=6572529。身份以学院教师页、个人主页 wenchieh.github.io、评课社区教师页及招生名单交叉确认。评课社区按姓名检索得 4 门课（1 页），逐一打开课程页与教师页；search-reviews 共 46 条、5 页全部核对。机器学习A 2025秋：页面显示 53 人评价、60 条点评、14 位用户曾删除点评，公开可读正文 45 条（45 个 review 锚点），全部逐条阅读；直接点名冯文杰的仅 review-97925，其余为课程层面或针对另一合授教师的反馈，正文已分开并注明归属限制。数据科学基础 2025秋：页面显示 2 条点评，公开可读仅 review-97442。人工智能与机器学习基础 2026秋：页面标 1 条点评但无公开正文，未采用。数据科学基础 2026秋：0 条。2024 年无课程记录。PI Review 0 条评价。未使用平台 AI 摘要、评分推断、受限或已删除内容，未转载原帖全文；正文按首次引用顺序列 31 条来源。",
+  "library": [
+    {
+      "id": "s373b4100e6669ea3",
+      "url": "https://saids.ustc.edu.cn/2025/0319/c36362a677431/page.htm",
+      "title": "人工智能与数据科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:33.836Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1c247130cd97898c",
+      "url": "https://wenchieh.github.io/",
+      "title": "About me - WENCHIEH",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0544e3b0a8697722",
+      "url": "https://wenchieh.github.io/publications/",
+      "title": "PUBLICATIONS (Google Scholar Profile) - WENCHIEH",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.950Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se33da3778167cfd6",
+      "url": "https://icourse.club/teacher/18954/",
+      "title": "冯文杰 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd921ba38a335f38a",
+      "url": "https://icourse.club/course/25967/",
+      "title": "机器学习A（王杰, 冯文杰） - USTC评课社区（点评 #review-102597）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1e236f1d959be417",
+      "url": "https://miralab.ai/course/ml_2025fall/",
+      "title": "AI3001.01 - Machine Learning (Fall 2025) | MIRA Lab",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7adbcd0c2c1e6fad",
+      "url": "https://icourse.club/course/26126/",
+      "title": "数据科学基础（何向南, 冯文杰） - USTC评课社区（点评 #review-97442）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s96b7be46e96ec231",
+      "url": "https://icourse.club/course/26884/",
+      "title": "人工智能与机器学习基础（冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sba78d40b716f902e",
+      "url": "https://aiml.temaurinum.moe/schedule/",
+      "title": "课程安排 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3a29a942f797d416",
+      "url": "https://aiml.temaurinum.moe/assignments/",
+      "title": "作业 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb98c1300e73e3bbc",
+      "url": "https://aiml.temaurinum.moe/labs/",
+      "title": "实验 | 人工智能与机器学习基础",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8a059d58aea6da23",
+      "url": "https://icourse.club/course/26969/",
+      "title": "数据科学基础（冯文杰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:36:39.379Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s796bbca603ff54b2",
+      "url": "https://pi-review.com/pis/13660",
+      "title": "冯文杰 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:33:02.087Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18954/",
+      "status": "confirmed",
+      "basis": "评课社区教师页挂出的教师主页 https://wenchieh.github.io/ 与学院教师页（saids.ustc.edu.cn/2025/0319/c36362a677431/page.htm）所列个人主页一致；4 门课开课单位均为人工智能与数据科学学院；2027 年博士导师名单（xspt 查询 dsbh=6572529）与招生导师一览表（expertid=6572529）均指向同名的本院教师，且研究方向与主页一致。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "机器学习A",
+      "code": "AI300101",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25967/"
+    },
+    {
+      "name": "数据科学基础",
+      "code": "DSCI6001P01",
+      "terms": [
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26126/"
+    },
+    {
+      "name": "人工智能与机器学习基础",
+      "code": "AI300203",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26884/"
+    },
+    {
+      "name": "数据科学基础",
+      "code": "DSCI6001P01",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26969/"
+    }
+  ]
+}

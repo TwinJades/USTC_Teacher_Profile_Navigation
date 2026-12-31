@@ -1,0 +1,917 @@
+{
+  "author": "TwinJades",
+  "overview": "王百宗是中国科学技术大学信息学院实验教学中心的实验师，所属学院为信息科学技术学院[1]。他 1997 年至 2015 年在电子工程与信息科学系从事实验教学与课程建设，2015 年起转入信息与计算机国家级示范实验教学中心，负责微波与射频实验室的建设管理；2014 年起担任信息科学技术学院本科生班主任，2022 年任该院 2022 级本科生年级组长，2020 年加入《计算机程序设计》课程组担任主讲教师[2][3]。个人主页的招生信息栏暂无内容[4]。",
+  "sections": [
+    {
+      "title": "教学与课程建设",
+      "text": "个人主页教学信息栏列出的工作分两条主线。微波与射频方面，1997 年至今承担《微波技术基础》《天线技术基础》实验教学，2010 年至今承担《微波电路原理与设计》实验教学，1997 年至 2014 年还承担《微波测量》《射频系统工程》《移动通信工程》实验教学；电路与计算机方面，2016 年至今承担《电子技术实验III》实验教学，2018 年至 2020 年承担《Java Web开发技术》理论与实验教学，2020 年至今承担《计算机程序设计A》《计算机程序设计》理论与实验教学[5]。他主编《微波与射频实验》实验指导书，合作编写《微波技术基础》《微波实验》《电子技术实验》实验指导书及《计算机程序设计学习实践》；教学项目有“基于3D模型的微波实验演示教学系统设计”（2018—2019）和“新工科模式下的射频综合实验项目开发”（2021—2022）[5]。科研方向列有火力发电站灰烟检测与波导系统介质测量、微波自动测量系统设计、基于PHP的综合信息管理平台、微波虚拟仿真平台与3D模型[6]。\n\n在信息与计算机实验教学中心网站，他署名的课程页列出《微波技术基础》的五个实验项目，从微波测试系统及基本参数测量到微波传输线仿真及匹配网络设计[7]；《天线技术基础》列天线增益、反射特性和方向图测量三项[8]；《微波电路原理与设计》列滤波器与放大器的特性测量、设计仿真四项[9]。获奖信息栏有 2018 年校第六届青年教师教学竞赛一等奖、2024 年 6 月安徽省教学成果二等奖（《面向智能时代，依托科教整合建设计算机程序设计金课》）、2021 与 2023 年教育部—华为智能基座“栋梁之师”，以及 2016 年和 2025 年王宽诚育才奖[10]。"
+    },
+    {
+      "title": "评课社区身份与样本",
+      "text": "评课社区按姓名检索只出现一个“王百宗”教师候选，其教师页（teacher/880）列出 14 个课程条目，课程名称、课号与合授教师能和官方主页的教学记录、开课单位对应，页面标注的研究方向“微波技术”也与他的实验教学方向一致，因此确认为同一人[11]。以下只采用 2024 年至 2026 年截至 2026 年 12 月 30 日未登录即可读到的学生原帖正文，不使用平台 AI 总结，不凭评分标签推断；部分页面提示曾有用户删除点评，或实际可见条数少于页面计数，均按实际读到的原帖交代。"
+    },
+    {
+      "title": "计算机程序设计：反馈最集中",
+      "text": "《计算机程序设计A》（CS1001A02，4.0 学分，2020 秋至 2024 秋）与《计算机程序设计》（CS100302，3.0 学分，2025 秋、2026 秋）均由王百宗单独署名[12][13]。\n\n**2024 秋**的《计算机程序设计A》有 7 条公开原帖。给分好是最集中的共同评价：有学生期末 81.5 分、总评 95 拿到 4.3[14]，也有学生因 94 分被卡绩而不满[15]；另一条短评只留下“作业巨多，考试巨难”[16]。课堂上，学生描述他以 PPT 配合投屏现场写程序，节奏偏快，会补充其他班不讲的小细节（如前置与后置自增的区别），QQ 群里发资料、答疑快[15][17]。作业负担随基础差别很大：有学生说前中期每周都有瀚海平台作业、实验上机和 OJ 作业，还出现过三百行的大模拟[15]；也有学生说作业多到周末大半时间都搭进去[14]；有信息学基础的学生则认为上课不必细听，期末前复习指针和数组即可，实验课二十分钟内能完成[18]。平时有多次小测和一次上机编程小测，题量接近期末；期末为统考，题量大，有学生考完觉得悬，但老师提醒多写、空白无法给分[15][17]。还有学生记得他开课时说“多点时间去学数分，不用花太多时间放在程设，不会给你们挂科”[19]。\n\n**2025 秋**的《计算机程序设计》有 6 条公开原帖。给分好仍是最一致的评价：学生称班里优秀率突破了 40%[20]，有学生期末 83 分、上机五十多分被拉到 90.5 分[21]，也有人记录自己总评 95 分，或提到室友 89 分被卡[22]。有学生记下总评构成：平时 50%（作业 18%、实验 22%、机考 10%）加期末 50%[22][23]。批评集中在讲课顺序：备课认真、会用 demo 现场演示，但内容安排零散，会把没讲过的内容提前用进程序里，有学生听了几周后决定放弃听课；对零基础学生不太友好，教材也不适合自读[22][23]。理论作业在瀚海教学网提交，学生提醒要留意作业更新；实验作业提前布置，提前做完找助教检查即可不去晚上的实验课[22]。期末由王老师自己出题，分笔试和上机；有学生认为笔试里可读性极低的 C 语言语法题、越界数组、多选题和流程图题偏“为考而考”，流程图最难在排版[21][22]；另有学生总评 84.5 分，认为扣分与课程设计有关，并自述机考只拿到二十分左右，转述老师建议“要善于与 AI 对话，而不是完全依赖 AI”[24]。考前会发复习卷并安排助教习题课；雨课堂签到似乎不影响总评[22][23]。\n\n**2026 秋**截至 12 月 30 日只有 1 条公开原帖（11 月 22 日发布，12 月 28 日最后修改）[25]。该生记录 11 月 17 日起五楼机房断电导致线上 OJ 平台无法使用，11 月 24 日恢复；12 月 9 日期末 OJ 上机考完；他说今年砍了学分，课程只上到 13 周，期末仍由王老师出题，思维难度不高但考验代码熟练度，并把作业标为“很多”。学期尚未结束，笔试和总评的反馈还没出现[25]。"
+    },
+    {
+      "title": "电子技术实验III：0.5 学分的实验课",
+      "text": "《电子技术实验III》（21007504，0.5 学分，2024 秋至 2026 秋，王百宗与肖鸿、胡新伟合授）实际公开 3 条原帖[26]。2024 秋的一条点名王百宗：他为人随和，看到窗边同学冷会关窗开空调，实验遇到问题会及时帮忙；该生认为五个写报告的实验加照讲义完成的考试，对理解丙类功放、乘法器和调频调幅波形有帮助，考试完成较快，拿到 4.3[27]。同一学期的另一条未点名，认为讲义详细到照做即可、几乎不用思考，考试也照讲义做，区分度低；该生拿 84 分，并贴出老师的书面答复：实验报告里部分需要计算的数据没算会扣分，总成绩虽高于 85，但受 40% 优秀率限制、排名靠后只能压到 85 以下[28]。2025 秋仅 1 条公开原帖，只表达对作业多、给分差的不满，没有具体过程[29]。2026 秋暂无公开点评（页面标称 5 条，实际只显示 3 条）[26]。"
+    },
+    {
+      "title": "微波技术基础：合授课程，评价未点名个人",
+      "text": "《微波技术基础》有 EE300301（王百宗、陈卫东、张祥）与 EE300302（王百宗、周凌云、张祥）两个条目，3.5 学分、专业核心、理论实验课，均列 2024 春至 2026 春[30][31]。课程主页把陈卫东、周凌云列为主讲教师，王百宗、张祥列为课程实验教师[32]，因此其中谈讲课、命题和给分的评价不能直接算到王百宗头上；谈实验的内容由王百宗与张祥共同负责，原帖同样没有点名个人。2024 春两个条目均无点评；2025 春共 5 条公开原帖（EE300301 三条、EE300302 两条），2026 春 EE300302 公开 2 条（下拉计数为 3 条）[30][31]。\n\n在 EE300301 的 2025 春评价里，有学生把课程内容形容为电路加数理方程加一点电磁场，闭卷下等于要背一些概念，内容不多、难的地方基本不考[33]；另一位说期末前几节课会画重点，复习课题目类似作业题，自己估卷面不到 70、总评 83，感到给分约四六开[34]。还有学生觉得老师上课有意思、内容信手拈来、偶尔跑题，课时短学分多，整体体验不错[35]。EE300302 的 2025 春两条评价提到期末前发复习范围和重点例题、背诵痛苦，复习课题基本就是考试计算题，一位三次点名都到课的学生总评 89，认为被卡绩[36][37]。2026 春一条详细复盘称最后复习课讲的题基本就是考试原题（只换了参数），试卷题型与复习课放的样卷一致，填空简答要靠复习大纲 PPT 准备，习题课资料不发、必须现场听且可以拍照，课程无小测、无期中[38]；同期的另一条引述第一节课“这门课是给冲 95 分 4.3 分提高 GPA 好保研的同学准备的”，对给分评价很差，并自行省略了后文[39]。实验部分，线下实验多被认为照讲义操作、记录数据即可；被集中批评的是线上虚拟仿真实验：2025 春学生抱怨系统操作逻辑差、没有存档、经常闪退，重做三次，怀疑由校外公司开发；另一人说 3D 建模让人头晕，做两小时实验很难受；2026 春仍有学生质疑线下做过的内容为什么还要在线上再做一遍[33][34][37][38]。"
+    },
+    {
+      "title": "微波电路原理与设计：研究生课，点评主要指向主讲教师",
+      "text": "《微波电路原理与设计》（ELEC6415P01，3.0 学分，硕士层次理论实验课）2024 秋由孙利国、王百宗合授，2025 秋起张祥加入[40][41]。王百宗承担实验教学，中心课程页列出的实验是微波滤波器与放大器的特性测量、设计和仿真[9]。公开点评多数在谈主讲教师或课程整体，没有点名王百宗，以下只作课程参考[40][41]。\n\n2024 秋两个条目共 4 条公开原帖，评价两极。负面的两条中，一条说作业全交、考试写满、实验自己做，最后只有 70 多分，劝人别选[42]；另一条列出约 8 次纸质作业、2 次仿真、1 次线下实验，认为事多分少，助教批作业给分偏低（满分 10 分只给 5 到 6 分），讲课声音小、后排听不清，出分拖了三个多月，开卷考试仍只拿 70 多分[43]。正面评价认为考试只有 40 分计算题、其余题目在 PPT 里找得到，实验有视频指导、很简单，自己完成作业和实验拿 80 分没问题[44][45]。2025 秋公开 2 条实质长评（另有 1 条转让资料的广告不计）：两人都提到约 5 次书面作业（题目多沿用往年）、2 次仿真（微带带通滤波器与 LNA，后者建议用旧版 ADS）、1 次半天完成的线下实验（报告三人一组）；开卷考试含每章一题的论述、传输线转移矩阵和奇偶模等计算题以及写感悟建议的题[46][47]。当年考试难度比传闻低，两人分别拿到 98 分和 95 分，都表示推荐；也都提到老师年长、声音较小、板书乱但 PPT 充足，想听课要坐前排，其中一人明确致谢孙利国[46][47]。2026 秋暂无公开点评[40]。"
+    },
+    {
+      "title": "天线技术基础",
+      "text": "《天线技术基础》（00620301，2.5 学分，专业选修理论实验课）2024 秋由王百宗、朱旗、夏雨龙、张祥合授[48]。2024 秋只有 1 条实质原帖（另一条是求课程群）：全英文 PPT、英文作业和英文教材，考试开考约一小时就有不少人离场，后面有十来道简答题，有些写不出字；实验只去一次、过程简单，两人交一份报告；出分后该生觉得自己这种水平能拿到该分数，猜测老师“海底捞”[49]。2025 秋、2026 秋的课程条目由王百宗、朱旗合授，目前暂无点评[50]。原帖未点名教师。"
+    },
+    {
+      "title": "其他情况",
+      "text": "评课社区教师页的 14 个课程条目中，《电子技术实验III》的 2021 春、2022 秋、2023 秋三个条目和《天线技术基础》2025 秋、2026 秋条目目前没有公开学生评价[50][51][52][53]；《Java Web 开发技术》的 4 条点评都发布于 2018 年至 2020 年，2024 年以来没有新帖，这里不再展开[54]。部分课程页的列表计数多于未登录时实际能读到的原帖数，已删除或未公开的内容无法核实；涉及合授但未点名的学生意见，只能作为课程层面的参考，不能当作对王百宗个人的评价。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s567d8bb9dfe61575",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "2ecf4311f389b39dcdfa18a9b04ec190f0f5327d6dbf1891eb329152cf5a4785",
+      "coverage": "structured",
+      "evidence_hash": "e0d0e15cc4f76fbe7795386b77980d3a448cec8a9bd373930d4f4223f4e124be"
+    },
+    {
+      "source_id": "s59b2d88b5ff584a1",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:38.491Z",
+      "content_hash": "77831ac4e69229148aa2907a89d81500d725310f1e47c5e6a9fef219131cf0bd",
+      "coverage": "full",
+      "evidence_hash": "740c5503beeda28c35bbc731f5bd44a7d3c4bb7c16aa6557cb28b7e031d94cb8"
+    },
+    {
+      "source_id": "sf5832c5ef9bb55cf",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/more/994516/jsjjgd/index.htm",
+      "title": "王百宗中文主页—个人简介",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s802230732803cb2a",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994520/list/index.htm",
+      "title": "王百宗中文主页—招生信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s882f9ef7f7e51550",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994518/list/index.htm",
+      "title": "王百宗中文主页—教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6bc064b8b0e2a80e",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994517/list/index.htm",
+      "title": "王百宗中文主页—科学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb624c58c47c59d3b",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544180/page.htm",
+      "title": "信息与计算机实验教学中心课程页：微波技术基础（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s384ef020c5fc2844",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544178/page.htm",
+      "title": "信息与计算机实验教学中心课程页：天线技术基础（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74b760c682c1fd65",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544179/page.htm",
+      "title": "信息与计算机实验教学中心课程页：微波电路原理与设计（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3913c96e5727635c",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994519/list/index.htm",
+      "title": "王百宗中文主页—获奖信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s41c32b119538ddf5",
+      "url": "https://icourse.club/teacher/880/",
+      "title": "USTC评课社区教师页：王百宗（teacher/880）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s19d7fdb44a1b94c3",
+      "url": "https://icourse.club/course/19165/",
+      "title": "评课社区课程页：计算机程序设计A（王百宗，CS1001A02）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s036326fe642464b3",
+      "url": "https://icourse.club/course/25837/",
+      "title": "评课社区课程页：计算机程序设计（王百宗，CS100302）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sab5475b07ca0b10e",
+      "url": "https://icourse.club/course/19165/#review-89708",
+      "title": "评课社区学生原帖 #89708（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0de98ca77b433670",
+      "url": "https://icourse.club/course/19165/#review-88509",
+      "title": "评课社区学生原帖 #88509（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3435db03b50f8436",
+      "url": "https://icourse.club/course/19165/#review-89215",
+      "title": "评课社区学生原帖 #89215（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s39be113aea80a192",
+      "url": "https://icourse.club/course/19165/#review-90270",
+      "title": "评课社区学生原帖 #90270（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04daf812184d0a5b",
+      "url": "https://icourse.club/course/19165/#review-90437",
+      "title": "评课社区学生原帖 #90437（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ff4afa691c37dda",
+      "url": "https://icourse.club/course/19165/#review-89174",
+      "title": "评课社区学生原帖 #89174（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s193a2d50e931b6dc",
+      "url": "https://icourse.club/course/25837/#review-98978",
+      "title": "评课社区学生原帖 #98978（计算机程序设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s29255c9303864638",
+      "url": "https://icourse.club/course/25837/#review-99767",
+      "title": "评课社区学生原帖 #99767（计算机程序设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e263ce2e819485f",
+      "url": "https://icourse.club/course/25837/#review-99718",
+      "title": "评课社区学生原帖 #99718（计算机程序设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s20f161a24028747e",
+      "url": "https://icourse.club/course/25837/#review-99684",
+      "title": "评课社区学生原帖 #99684（计算机程序设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s10260637a0f512d0",
+      "url": "https://icourse.club/course/25837/#review-100035",
+      "title": "评课社区学生原帖 #100035（计算机程序设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s122518439eaab10e",
+      "url": "https://icourse.club/course/25837/#review-106892",
+      "title": "评课社区学生原帖 #106892（计算机程序设计，2026秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sebccccd8095acd0d",
+      "url": "https://icourse.club/course/24635/",
+      "title": "评课社区课程页：电子技术实验III（王百宗、肖鸿、胡新伟，21007504）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38c8aff3ce10a7ad",
+      "url": "https://icourse.club/course/24635/#review-88726",
+      "title": "评课社区学生原帖 #88726（电子技术实验III，2024秋，点名王百宗）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0c28d3a5bbb8f6b7",
+      "url": "https://icourse.club/course/24635/#review-90173",
+      "title": "评课社区学生原帖 #90173（电子技术实验III，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s389af0ad61ee7117",
+      "url": "https://icourse.club/course/24635/#review-100964",
+      "title": "评课社区学生原帖 #100964（电子技术实验III，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa512fe2a12a018ce",
+      "url": "https://icourse.club/course/24520/",
+      "title": "评课社区课程页：微波技术基础（王百宗、陈卫东、张祥，EE300301）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s91c3e19b26c9ffbf",
+      "url": "https://icourse.club/course/24519/",
+      "title": "评课社区课程页：微波技术基础（王百宗、周凌云、张祥，EE300302）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd4193089c497fb81",
+      "url": "https://ephemeral-lokum-b3bdd7.netlify.app/",
+      "title": "微波技术基础课程主页（课程实验教师：王百宗、张祥）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0fd513e6cabd6c82",
+      "url": "https://icourse.club/course/24520/#review-93815",
+      "title": "评课社区学生原帖 #93815（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa4b462dd5482b72c",
+      "url": "https://icourse.club/course/24520/#review-93812",
+      "title": "评课社区学生原帖 #93812（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s89e5520a0c56f51e",
+      "url": "https://icourse.club/course/24520/#review-93825",
+      "title": "评课社区学生原帖 #93825（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8b618741d92f1366",
+      "url": "https://icourse.club/course/24519/#review-93579",
+      "title": "评课社区学生原帖 #93579（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se3ba2ff8abce1c85",
+      "url": "https://icourse.club/course/24519/#review-93840",
+      "title": "评课社区学生原帖 #93840（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s287c2572a111b2b1",
+      "url": "https://icourse.club/course/24519/#review-102926",
+      "title": "评课社区学生原帖 #102926（微波技术基础，2026春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s967df62473d9aceb",
+      "url": "https://icourse.club/course/24519/#review-103498",
+      "title": "评课社区学生原帖 #103498（微波技术基础，2026春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9e816e4a33a3620f",
+      "url": "https://icourse.club/course/25507/",
+      "title": "评课社区课程页：微波电路原理与设计（孙利国、王百宗、张祥，ELEC6415P01）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s43bd603cbbc5ff63",
+      "url": "https://icourse.club/course/24715/",
+      "title": "评课社区课程页：微波电路原理与设计（孙利国、王百宗，ELEC6415P01）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se0808f86b4b59e27",
+      "url": "https://icourse.club/course/25507/#review-92427",
+      "title": "评课社区学生原帖 #92427（微波电路原理与设计，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92fa4d8a48b557d4",
+      "url": "https://icourse.club/course/24715/#review-92371",
+      "title": "评课社区学生原帖 #92371（微波电路原理与设计，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d463aa829604b69",
+      "url": "https://icourse.club/course/25507/#review-96558",
+      "title": "评课社区学生原帖 #96558（微波电路原理与设计，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9d0f7ae1f8924bb9",
+      "url": "https://icourse.club/course/24715/#review-96701",
+      "title": "评课社区学生原帖 #96701（微波电路原理与设计，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se1a26f4a4d508a49",
+      "url": "https://icourse.club/course/25507/#review-100843",
+      "title": "评课社区学生原帖 #100843（微波电路原理与设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b33ecf2c0ac9165",
+      "url": "https://icourse.club/course/25507/#review-100252",
+      "title": "评课社区学生原帖 #100252（微波电路原理与设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd127c520e86946fe",
+      "url": "https://icourse.club/course/24598/",
+      "title": "评课社区课程页：天线技术基础（王百宗、朱旗、夏雨龙、张祥，00620301，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8f43327f3960e4f4",
+      "url": "https://icourse.club/course/24598/#review-87674",
+      "title": "评课社区学生原帖 #87674（天线技术基础，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s34caea0682fd37c8",
+      "url": "https://icourse.club/course/25759/",
+      "title": "评课社区课程页：天线技术基础（王百宗、朱旗，00620301，2025秋、2026秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scf96c786144167e1",
+      "url": "https://icourse.club/course/20229/",
+      "title": "评课社区课程页：电子技术实验III（王百宗，21007507，2021春，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9145a1a4cefc64a9",
+      "url": "https://icourse.club/course/22692/",
+      "title": "评课社区课程页：电子技术实验III（王百宗、肖鸿、吴善珍，21007502，2022秋，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1ce00bc354c2b27a",
+      "url": "https://icourse.club/course/23465/",
+      "title": "评课社区课程页：电子技术实验III（王百宗、肖鸿、吴善珍、季芳芳，21007503，2023秋，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s88c61d57aa2e7181",
+      "url": "https://icourse.club/course/13739/",
+      "title": "评课社区课程页：Java Web开发技术（王百宗、王安，CS150901）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.924Z",
+  "verified_at": "2026-12-30T12:52:36.552Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "782214d8aa8beeaf62ab30bb1bdd355f2445098df058f2d08f1cffd6effea5e2",
+  "audit": "2026-12-30 首版。统领独立打开清单三条链接、个人主页全部栏目、评课社区搜索两页、教师页 teacher/880、14 个课程页、实验中心三个课程页及课程主页；身份 confirmed（课程清单、学期、合授名单与官方主页及实验中心页面吻合，仅一个候选）。2024–2026 公开可读实质原帖约 31 条（2024秋14、2025春5、2025秋9、2026春2、2026秋1），另有求课程群/转让资料 2 条不计；部分页面标称条数多于未登录可见条数（删除或未公开，未使用）。合授课程未点名王百宗的评价只作课程整体参考；未使用平台 AI 总结、未凭评分推断、未披露学生身份、未转载全文。2026 秋学期进行中，相关反馈有限。",
+  "library": [
+    {
+      "id": "s43e9e4628f3b406e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbac6576c0c3267e9",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:38.491Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scef7ab8fae891bad",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/more/994516/jsjjgd/index.htm",
+      "title": "王百宗中文主页—个人简介",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s851a162378a411ae",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994520/list/index.htm",
+      "title": "王百宗中文主页—招生信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sde891bc74c188dad",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994518/list/index.htm",
+      "title": "王百宗中文主页—教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa8ddc1e6fa64cf9d",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994517/list/index.htm",
+      "title": "王百宗中文主页—科学研究",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf75d71cda33c177b",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544180/page.htm",
+      "title": "信息与计算机实验教学中心课程页：微波技术基础（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sce8e5db449f9a2b8",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544178/page.htm",
+      "title": "信息与计算机实验教学中心课程页：天线技术基础（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb48bb81cf4bbdf3a",
+      "url": "https://etcis-web.ustc.edu.cn/2022/0117/c3658a544179/page.htm",
+      "title": "信息与计算机实验教学中心课程页：微波电路原理与设计（发布者王百宗）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2198d6d1ea6a4b6b",
+      "url": "https://faculty.ustc.edu.cn/wangbaizong/zh_CN/zdylm/994519/list/index.htm",
+      "title": "王百宗中文主页—获奖信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scbf63aa632cfae00",
+      "url": "https://icourse.club/teacher/880/",
+      "title": "USTC评课社区教师页：王百宗（teacher/880）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se43cef600028ec0a",
+      "url": "https://icourse.club/course/19165/",
+      "title": "评课社区学生原帖 #89174（计算机程序设计A，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s594b0772650c6d83",
+      "url": "https://icourse.club/course/25837/",
+      "title": "评课社区学生原帖 #106892（计算机程序设计，2026秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s664a7a2752993fbf",
+      "url": "https://icourse.club/course/24635/",
+      "title": "评课社区学生原帖 #100964（电子技术实验III，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s962e608ccbe062f3",
+      "url": "https://icourse.club/course/24520/",
+      "title": "评课社区学生原帖 #93825（微波技术基础，2025春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scdfaa157caca2ec5",
+      "url": "https://icourse.club/course/24519/",
+      "title": "评课社区学生原帖 #103498（微波技术基础，2026春）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3cbe38e7ebc6016d",
+      "url": "https://ephemeral-lokum-b3bdd7.netlify.app/",
+      "title": "微波技术基础课程主页（课程实验教师：王百宗、张祥）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2fe9db2f51f4179a",
+      "url": "https://icourse.club/course/25507/",
+      "title": "评课社区学生原帖 #100252（微波电路原理与设计，2025秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s98a2f0a933faabc4",
+      "url": "https://icourse.club/course/24715/",
+      "title": "评课社区学生原帖 #96701（微波电路原理与设计，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdabca6547f4682ce",
+      "url": "https://icourse.club/course/24598/",
+      "title": "评课社区学生原帖 #87674（天线技术基础，2024秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd3d6ab05cfb0e60a",
+      "url": "https://icourse.club/course/25759/",
+      "title": "评课社区课程页：天线技术基础（王百宗、朱旗，00620301，2025秋、2026秋）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scef4d9ceef1ea3e2",
+      "url": "https://icourse.club/course/20229/",
+      "title": "评课社区课程页：电子技术实验III（王百宗，21007507，2021春，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se91db72a0d3c0202",
+      "url": "https://icourse.club/course/22692/",
+      "title": "评课社区课程页：电子技术实验III（王百宗、肖鸿、吴善珍，21007502，2022秋，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6644a3a6db0a881f",
+      "url": "https://icourse.club/course/23465/",
+      "title": "评课社区课程页：电子技术实验III（王百宗、肖鸿、吴善珍、季芳芳，21007503，2023秋，无点评）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7eeeb5a7f59f53f9",
+      "url": "https://icourse.club/course/13739/",
+      "title": "评课社区课程页：Java Web开发技术（王百宗、王安，CS150901）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:52:36.552Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/880/",
+      "status": "confirmed",
+      "basis": "评课社区按姓名“王百宗”检索仅出现一个教师候选 teacher/880（研究方向：微波技术，14门课程条目）。其课程名称与学期区间（计算机程序设计A 2020秋—2024秋、计算机程序设计 2025秋/2026秋、微波技术基础、天线技术基础、微波电路原理与设计、电子技术实验III、Java Web开发技术）逐项对应官方个人主页教学信息与教师名录；开课单位“信息科学技术学院/电子工程与信息科学系”、实验中心署名课程页与师资名单均吻合；无其他同名教师候选，故判定为同一人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "计算机程序设计A",
+      "code": "CS1001A02",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2021秋",
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/19165/"
+    },
+    {
+      "name": "计算机程序设计",
+      "code": "CS100302",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25837/"
+    },
+    {
+      "name": "微波技术基础",
+      "code": "EE300301",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24520/"
+    },
+    {
+      "name": "天线技术基础",
+      "code": "00620301",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24598/"
+    },
+    {
+      "name": "微波电路原理与设计",
+      "code": "ELEC6415P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/25507/"
+    },
+    {
+      "name": "电子技术实验III",
+      "code": "21007504",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24635/"
+    },
+    {
+      "name": "电子技术实验III",
+      "code": "21007508",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20230/"
+    },
+    {
+      "name": "微波技术基础",
+      "code": "EE300302",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24519/"
+    },
+    {
+      "name": "微波电路原理与设计",
+      "code": "ELEC6415P01",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/24715/"
+    },
+    {
+      "name": "Java Web开发技术",
+      "code": "CS150901",
+      "terms": [
+        "2020春",
+        "2019春",
+        "2018春"
+      ],
+      "url": "https://icourse.club/course/13739/"
+    },
+    {
+      "name": "电子技术实验III",
+      "code": "21007507",
+      "terms": [
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20229/"
+    },
+    {
+      "name": "电子技术实验III",
+      "code": "21007502",
+      "terms": [
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22692/"
+    },
+    {
+      "name": "电子技术实验III",
+      "code": "21007503",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23465/"
+    },
+    {
+      "name": "天线技术基础",
+      "code": "00620301",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/25759/"
+    }
+  ]
+}

@@ -69,11 +69,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/yunenghai/zh_CN/index.htm",
       "id": "s70b6494ff8c07650",
-      "fetched_at": "2026-12-29T16:29:02.866Z",
+      "fetched_at": "2026-12-30T11:40:41.415Z",
       "content_hash": "9127541e5253113c27a7c42ccbad30e71abbee9907d30e5b7e7c7bed058b5120",
       "fulltext": true,
       "facts": {
@@ -144,6 +144,42 @@
       "collector": "detail",
       "anchors": [
         "t24cb2c26eabe82c4"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/2021/0312/c25038a476133/page.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 正高",
+      "id": "se90184d79962db9f",
+      "fetched_at": "2026-12-30T11:40:39.392Z",
+      "content_hash": "3ee3367abe1ced637dc036fdf1f6a53bab7035bca164a70577f0ccf1b531925f",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "俞能海"
+        ],
+        "directions": [
+          "视频处理与多媒体通信",
+          "信息检索",
+          "媒体内容安全"
+        ],
+        "titles": [
+          "教授"
+        ],
+        "emails": [
+          "ynh@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600681"
+        ],
+        "ids": [
+          "email:ynh@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t24cb2c26eabe82c4",
+        "email:ynh@ustc.edu.cn"
       ]
     }
   ]

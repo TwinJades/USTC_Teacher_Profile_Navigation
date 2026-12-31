@@ -1,0 +1,498 @@
+{
+  "author": "TwinJades",
+  "overview": "李宇怀是中国科学技术大学副研究员，教师目录把他登记在合肥微尺度物质科学国家研究中心名下 [1]；他同时是量子物理与量子信息研究部的固定岗科研人员 [2]，并出现在未来技术学院师资队伍的“副高”名单里 [3]。研究部页面给出的工作地址是上海市浦东新区秀浦路 99 号中国科大上海研究院，公开邮箱为 liyuhuai@ustc.edu.cn [2]。2026 年 6 月的一份学术报告简介写他 2017 年在中国科大获理学博士学位，研究方向包括新型量子纠缠源、自由空间大尺度量子光干涉，以及光学和超导量子计算 [4]。他的学校个人主页栏目大多为空，教育经历、工作经历、研究领域都显示“暂无内容” [5]；博士目录中的个人详情链接（expertid=6566365）跳转后也落在同一份简版主页 [6]。",
+  "sections": [
+    {
+      "title": "研究：在自由空间里维持量子干涉",
+      "text": "他近年工作的主线，是在大气湍流条件下维持远距离独立光源之间的量子干涉，并把相关技术用于量子密钥分发。2026 年一份学术报告的摘要把主要障碍归为波前畸变、模式退化和相位扰动，对应的手段包括基于自适应光学的单模空间滤波，以及不稳定链路下的频率追踪、相位追踪和时钟同步 [4]。\n\n2020 年，团队在上海城市大气信道首次实现自由空间测量设备无关量子密钥分发（MDI-QKD）：两条链路长度分别为 7.7 km 和 11.5 km，通信双方相距 19.2 km。为应对湍流带来的耦合效率低和光强涨落，实验用抗强湍流的自适应光学把双链路总信道效率提高约 4～10 倍，以超稳晶振和脉冲到达时间反馈取得 32 ps 的独立时钟同步精度，并用 HCN 分子吸收池校准把干涉光频差控制在 10 MHz 以内；论文共同第一作者为曹原、博士后李宇怀和博士生杨奎星 [7]。2023 年的工作进一步演示自由空间与光纤混合组网和星形拓扑，在正午强日光背景下完成 MDI-QKD，并模拟补偿卫星过境的多普勒频移，使全程 HOM 干涉可见度接近理论极限；共同第一作者为李宇怀和博士生李双林 [8]。\n\n2026 年 5 月，团队在 Nature Photonics 报告 14.2 km 城市大气信道上的自由空间双场量子密钥分发（TF-QKD）：两条链路各 7.1 km，安全成码率超过相同信道损耗下的 PLOB 无中继容量界限。实验以超稳激光和铷原子钟作为本地频率与时间参考，不依赖辅助锁定通道，并按瞬时信道效率筛选数据；李宇怀与 Ting Zeng、Min-Yan Wang 为共同第一作者 [9]。\n\n同一时期，他还参与单光子干涉和光源、超导量子比特控制方面的工作。2024 年的预印本在 8.4 km 城市大气链路上用基于量子点的单光子源和非平衡迈克尔逊干涉仪实现单光子干涉，相位测量精度 16.2 mrad，他列第二作者 [10]。2023 年 Phys. Rev. Applied 的论文给出 780 nm 纯态光子对源，相干时间数十皮秒，两个独立光源间的 HOM 干涉可见度超过经典极限；他列第二作者，页面上以星号对应他的邮箱 [11]。超导量子计算方面，2024 年 Optics Express 的工作提出用光传输线传送微波控制信号，以缓解稀释制冷机中同轴电缆的空间和热负荷压力，测得平均单比特 XEB 错误率 0.139%、控制错误率 0.014%，他列第二作者 [12]；2026 年的一篇预印本以他为第一作者，进一步在低温板用光电流恢复微波信号控制可调频 transmon 比特，报告单比特门和双比特门保真度分别为 99.915%±0.005% 与 99.676%±0.041% [13]。\n\n学校主页列出了 5 条专利记录，内容涉及偏振编码装置及量子密钥分发光源、基于多孔径合成的量子通信接收装置，以及由他列第一发明人的“直流基准信号的传输方法及传输系统” [14]。科研项目栏只有一项：国家自然科学基金青年基金“远距离自由空间量子干涉实验研究”（批准号 11904358，资助 25 万元，2020 年 1 月启动，计划 2022 年 12 月完成），页面上的状态仍写着“进行” [15]。"
+    },
+    {
+      "title": "招生：2027 年博士资格与报考前要确认的事",
+      "text": "2027 年博士招生目录中，他以导师编号 6566365 出现在物理学院（070200 物理学）、合肥微尺度物质科学国家研究中心（070200 物理学、079901 量子科学与技术）和未来技术学院（070200 物理学、085400 电子信息），考核方式为申请考核、硕博连读，研究方向写的是“自由空间量子通信、量子物理” [16]。2027 年招生导师一览表按二级学科列出的位置包括三个单位的 070203 原子与分子物理、微尺度的 990100 量子科学与技术，以及未来技术学院的 085401 新一代电子信息技术，导师编号相同 [17]。微尺度中心的空间量子物理与技术研究部也把他列在研究人员中，研究部主任为彭承志 [18]。\n\n这些名单代表 2027 年度博士招生资格，不是实际名额：目录注明报考前须先联系导师，了解招生方式、招生计划和其他要求，经导师同意后方可报考，后期计划还可能调整 [16]。研究部 2026 年招生海报按方向列出了招生需求和导师名单，其中没有出现李宇怀；海报写明招生学院为物理学院、微尺度学院和未来技术学院（限直博），并列出团队学生待遇参考、QPQ Colloquium 等信息 [19]。招生院系在合肥，而他的研究部地址在上海浦东 [2, 19]，打算报考的学生最好先问清实验地点和具体课题。主页的招生信息栏为空 [20]。联系邮箱可用研究部页面公布的 liyuhuai@ustc.edu.cn [2]，APS 论文的通讯邮箱与此一致 [11]。"
+    },
+    {
+      "title": "授课与评课社区：未纳入可核实的学生评价",
+      "text": "学校主页的“授课信息”栏为 0 条 [21]。评课社区上，他的教师页收录 1 门课、0 个点评 [22]。唯一关联的课程是 **2026春** 的“电子信息类前沿课程”（课程号 EIEN740205）：近代物理系开课，研究生课程中的博士层次理论课，选课类别标为“基础”，3.0 学分，由林毅恒、许小冶、霍永恒、尹春明、王孟祺、张延磊、李宇怀 7 位教师合授 [23]。按姓名搜课程只返回这 1 门（共 1 门、第 1 页，没有后续分页）[24]。\n\n课程页显示“暂无评价”和“还没有评论耶”，没有可打开的学生原帖，也没有点评分页 [23]。按姓名搜点评时，页面提示“没有找到完全匹配的结果”，返回的 5 条相近结果分别属于优化理论基础、细胞生物学 I、微分方程引论、日本美术导览、生物系统数学建模等其他课程，均未提及李宇怀，不能算作他的评价 [25]。教师页在 0 条点评状态下显示的“平均分 0.00”“归一化平均分 7.75”，以及课程页难度、作业量等“你猜”项，都只是空样本的界面显示，不是学生评分 [22, 23]。同名课程还有其他教师开的班次，教师名单里没有他，相应评价也不归他 [23]。\n\n截至 2026 年 12 月 31 日，2024、2025、2026 三个自然年内没有可归属于李宇怀的公开学生原帖，因此未纳入可核实的学生评价，无法描述课堂节奏、作业量、考试方式、给分或不同学生的分歧。这反映的是评课社区记录和主页维护范围的限制，不等于他没有授课或学生没有意见；合授课程目前也没有具名到个人的点评可供参考。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sd01d96c7ac81cae6",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "content_hash": "c5be2cf0f52a723468f983bc08cdbf762379532c9136f20cc2a8e2149a3cd456",
+      "coverage": "structured",
+      "evidence_hash": "fd5d165006ea8fc41cf7460a7df331d546cdaa6c9b4ba4ab17bd0fddbef51383"
+    },
+    {
+      "source_id": "s4f7d9c6d45f24046",
+      "url": "https://quantum.ustc.edu.cn/node/377",
+      "title": "李宇怀 | 量子物理与量子信息研究部",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sccfde427f65d5dfc",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:57.840Z",
+      "content_hash": "efcc7ef6650c7cd08a448914ee292b058a79a22b9e7990c6354b94970b12b732",
+      "coverage": "structured",
+      "evidence_hash": "1946614452e63145de2a8a802f5e49e88d626a0895b834b6a25b05d9df3eddc6"
+    },
+    {
+      "source_id": "s16e4f111ba4a4ec8",
+      "url": "https://iop.cas.cn/xshd/xsbg/202606/t20260602_8212542.html",
+      "title": "[纳米物理与器件重点实验室系列学术报告（186）] 自由空间大尺度量子干涉及其应用",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2c5629524f651ab3",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:41:09.150Z",
+      "content_hash": "b0e9ef82a81bdcece92f6c72e29c839db0fef0f0dee86f243ae6dc08833b63bc",
+      "coverage": "full",
+      "evidence_hash": "36e64a1bdfca24b7db34a9717d2986182ee1795ec3ffb70d58f0cbdf19d2d915"
+    },
+    {
+      "source_id": "sd60b9efa1b13622e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566365",
+      "title": "博导详情跳转页（expertid=6566365）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s921e1792060907d0",
+      "url": "https://quantum.ustc.edu.cn/node/928",
+      "title": "中国科大在量子通信领域取得重要进展：首次在自由空间信道实现测量设备无关量子密钥分发实验",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37b1011dcd2a6cc7",
+      "url": "https://kyb.ustc.edu.cn/2023/0925/c6076a613274/page.htm",
+      "title": "中国科大实现远距离测量设备无关的自由空间-光纤混合量子密钥分发网络实验",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5af027710fae9e7c",
+      "url": "https://www.nature.com/articles/s41566-026-01910-6",
+      "title": "Free-space twin-field quantum key distribution | Nature Photonics",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s979a25c4993ee835",
+      "url": "https://arxiv.org/abs/2408.03259",
+      "title": "Single-photon interference over 8.4 km urban atmosphere: towards testing quantum effects in curved spacetime with photons",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b9f63c81675c8c7",
+      "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.19.064083",
+      "title": "Pure-State Photon-Pair Source with a Long Coherence Time for Large-Scale Quantum Information Processing",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f2bad9e6e4a3de3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38297608/",
+      "title": "Optical transmission of microwave control signal towards large-scale superconducting quantum computing",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sea136c87a7f6d135",
+      "url": "https://arxiv.org/abs/2608.19602",
+      "title": "High fidelity control of superconducting qubits with optical transmitted signal",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb5d79f0103b59d80",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/zlcg/163629/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd541c0cde1f89e9e",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/kyxm/163631/content/13476.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页-- 远距离自由空间量子干涉实验研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8cb85c83f8965c92",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "content_hash": "02598ba811121c4d2e1f747037fa3a0b4aa2d5ccd5c7548a5e964e541962bd2e",
+      "coverage": "structured",
+      "evidence_hash": "18e9d4315d0121c8a87553ac75e2b9fa64adfe267422192dd6de49ebc7356840"
+    },
+    {
+      "source_id": "s99d57c653271363f",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "content_hash": "9445b9b4a539cc5caac4b819530e9712a0982fd7af5afce6dde732dddad1c68e",
+      "coverage": "structured",
+      "evidence_hash": "50a14054c7784ecfc34e3571931e6c16cd1a8ee6c49eb43567c94ebe453ee99a"
+    },
+    {
+      "source_id": "sd0fc2906ec4aa201",
+      "url": "https://www.hfnl.ustc.edu.cn/26111/list.htm",
+      "title": "空间量子物理与技术研究部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd6a33228e48c38ba",
+      "url": "https://quantum.ustc.edu.cn/index.php/node/762",
+      "title": "招生信息 | 量子物理与量子信息研究部",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4d54b1de1d7a72e5",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/zsxx/163637/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--招生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb49698d5440e1597",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/skxx/163634/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0833cd579e1b3cb5",
+      "url": "https://icourse.club/teacher/18886/",
+      "title": "李宇怀 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sda3da33bf2b7f6b9",
+      "url": "https://icourse.club/course/26352/",
+      "title": "电子信息类前沿课程（林毅恒, 许小冶, 霍永恒...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdf9d599c6b23751a",
+      "url": "https://icourse.club/search/?q=%E6%9D%8E%E5%AE%87%E6%80%80",
+      "title": "搜索课程「李宇怀」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s07fb0e5d75a46f0f",
+      "url": "https://icourse.club/search-reviews/?q=%E6%9D%8E%E5%AE%87%E6%80%80",
+      "title": "搜索点评「李宇怀」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.542Z",
+  "verified_at": "2026-12-31T06:55:22.158Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "ada5475fb8dac83892cef7ada361659625a2a55e770364c9b0111d18d4834b85",
+  "audit": "2026-12-31 独立打开清单 [1]-[7] 全部链接及正文引用页；[1] 教师名录仅此一名李宇怀；[4] 经自身 JS 跳转到 zgh=10639 再落到同一 LIYUHUAI 主页；[5] 静态页为空表，按页面自带脚本 POST displayQuery/2027 以 dsxm=李宇怀查询得 5 行，dsbh 均为 6566365；[3] 专家一览表原始 HTML 中 expertid=6566365 出现 5 处，院系与二级学科已逐一核对。评课社区：搜课程共 1 门（第 1 页无分页）、教师页 1 门课 0 点评、课程页 0 点评且无分页；搜点评无完全匹配，5 条相近结果均属其他课程，逐条排除；同名课程其他班次未将其列为教师。2024-2026 可归属公开学生原帖 0 条。正文未使用平台 AI 总结、评分推测或受限全文；Nature 页通过机构公开访问，APS 仅用公开摘要与署名信息。",
+  "library": [
+    {
+      "id": "s3c1637bb02f4a7c4",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=20&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 20 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.887Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf12c29bd54729fd2",
+      "url": "https://quantum.ustc.edu.cn/node/377",
+      "title": "李宇怀 | 量子物理与量子信息研究部",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb6ed7f27afafe4d",
+      "url": "https://set.ustc.edu.cn/szdw/list.htm",
+      "title": "未来技术学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:57.840Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3cae838bb6407780",
+      "url": "https://iop.cas.cn/xshd/xsbg/202606/t20260602_8212542.html",
+      "title": "[纳米物理与器件重点实验室系列学术报告（186）] 自由空间大尺度量子干涉及其应用",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5e21dbf9e3850900",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:09.150Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s77b5e2f2f421988a",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6566365",
+      "title": "博导详情跳转页（expertid=6566365）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se41a7e9111adc415",
+      "url": "https://quantum.ustc.edu.cn/node/928",
+      "title": "中国科大在量子通信领域取得重要进展：首次在自由空间信道实现测量设备无关量子密钥分发实验",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s31957a7f126e7a07",
+      "url": "https://kyb.ustc.edu.cn/2023/0925/c6076a613274/page.htm",
+      "title": "中国科大实现远距离测量设备无关的自由空间-光纤混合量子密钥分发网络实验",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s88d9ce6991b02904",
+      "url": "https://www.nature.com/articles/s41566-026-01910-6",
+      "title": "Free-space twin-field quantum key distribution | Nature Photonics",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1b2033d11840dff5",
+      "url": "https://arxiv.org/abs/2408.03259",
+      "title": "Single-photon interference over 8.4 km urban atmosphere: towards testing quantum effects in curved spacetime with photons",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1cdeb461f0bd1a78",
+      "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.19.064083",
+      "title": "Pure-State Photon-Pair Source with a Long Coherence Time for Large-Scale Quantum Information Processing",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s15f4c56d2b31862d",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38297608/",
+      "title": "Optical transmission of microwave control signal towards large-scale superconducting quantum computing",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7170cb4cf50473fc",
+      "url": "https://arxiv.org/abs/2608.19602",
+      "title": "High fidelity control of superconducting qubits with optical transmitted signal",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se3eeb8bcbc125016",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/zlcg/163629/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3029af9c7f77f552",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/kyxm/163631/content/13476.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页-- 远距离自由空间量子干涉实验研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.959Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.910Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s797dc9eb20a69d28",
+      "url": "https://www.hfnl.ustc.edu.cn/26111/list.htm",
+      "title": "空间量子物理与技术研究部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s74a3dd23632a4398",
+      "url": "https://quantum.ustc.edu.cn/index.php/node/762",
+      "title": "招生信息 | 量子物理与量子信息研究部",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb36e4b7e6a3996d6",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/zsxx/163637/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--招生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s84d0dc2940b2e65c",
+      "url": "https://faculty.ustc.edu.cn/LIYUHUAI/zh_CN/skxx/163634/list/index.htm",
+      "title": "中国科学技术大学 李宇怀--中文主页--授课信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s54efb10a04c7ac03",
+      "url": "https://icourse.club/teacher/18886/",
+      "title": "李宇怀 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s73117019dc43cd4d",
+      "url": "https://icourse.club/course/26352/",
+      "title": "电子信息类前沿课程（林毅恒, 许小冶, 霍永恒...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:55:22.158Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18886/",
+      "status": "confirmed",
+      "basis": "评课社区教师 18886 姓名“李宇怀”与目标一致；全校教师目录 2512 人中仅此一人同名，其主页 LIYUHUAI 与 dslx expertid=6566365、xspt dsbh=6566365 及未来技术学院副高名单交叉一致。该教师页唯一课程 EIEN740205 为近代物理系博士层次前沿课，合授者林毅恒、霍永恒、许小冶等与李宇怀同列 2027 博导表原子与分子物理、量子科学与技术或新一代电子信息技术名单，且李宇怀具备未来技术学院 085400 电子信息博士招生资格，与课程学科方向吻合。局限：评课社区教师页未填个人主页外链，归属依据为姓名唯一性、课程属性与合授教师网络的交叉一致，非页面自证；该课 0 条点评，归属不影响正文学生反馈结论。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "电子信息类前沿课程",
+      "code": "EIEN740205",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26352/"
+    }
+  ]
+}

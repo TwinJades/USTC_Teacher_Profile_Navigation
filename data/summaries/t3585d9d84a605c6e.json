@@ -1,0 +1,684 @@
+{
+  "author": "TwinJades",
+  "overview": "俞建青是中国科学技术大学数学科学学院副教授、硕士生导师，办公室在数学科学学院新楼 424 室。学院师资页和学校主页都把研究方向归在微分方程，主页里点开的说明写的是“流形上的整体分析、Atiyah-Singer 指标理论” [1][2][3]。学校教师检索系统的数学学科页和全校名单页里，俞建青各只有一条记录，都指向同一个主页，登记为副教授、硕士生导师 [4][5]。他的个人主页内容很少：论文成果、授课信息、招生信息三个栏目都是 0 条，从主页看不出发表记录和招生名额 [1]。评课社区教师页列出他的 12 门课 [6]。",
+  "sections": [
+    {
+      "title": "研究方向和课程的关系",
+      "text": "主页没有论文条目，能说明他研究什么的只有研究方向那一行、一项科研项目和两门选讲课的内容 [2]。科研项目栏里只有一项已结题的国家自然科学基金面上项目“阿蒂亚-辛格指标理论中的若干问题”（批准号 11771411），2018 年 1 月启动，计划 2021 年底完成，资助额度 48 万元 [7]。几何学选讲（研究生课，4 学分）在 2023 春的一条点评里被逐项列出过：用曲率表示示性类的 Chern-Weil 理论、超向量丛与超联络、Clifford 代数与 Spin 丛、Gauss-Bonnet-Chern 定理的两种证明、Poincaré-Hopf 公式的解析证明、热核方法证明指标定理、Berline-Vergne 局部化公式、解析挠率，参考书是张伟平和冯惠涛的《流形上的几何与分析》[8]。微分几何选讲 2025 春的点评说课的重点是指标定理及其应用，最见功夫的是局部指标定理和 eta 变分的详细计算 [9]；2026 春的点评说课程从 L 亏格、A 亏格、Clifford 作用讲到 Weitzenböck 公式、Lichnerowicz 公式，最后用 Atiyah-Singer 指标定理推出高斯-博内陈定理和符号差定理 [10]。两门研究生选讲课讲的就是他自己研究方向的内容；相比之下，本科的复变函数B和微分几何离这个方向远得多。主页写明他是硕士生导师，但招生信息栏为空，有没有名额要自己确认 [1]。"
+    },
+    {
+      "title": "复变函数B（2026 秋）",
+      "text": "这门课是数学科学学院的本科专业基础课，2 学分。课程页标注 12 条点评，公开可见 11 条，全部来自这一个学期 [11]。其中两条是本学期助教自己写的：一位说正在上俞老师的微分几何，另一位也说俞老师是他们微分几何课的老师，这也是 2026 秋他在教微分几何的旁证 [12][13]。\n\n课堂管理很松，多位学生提到无点名、无提问、无小测 [14][15]。助教说老师自己写的讲义很用心，平时爱在课程群里开玩笑，气氛轻松 [12]。也有学生明说不评价讲课水平，理由是自己已经听不进大班课 [14]。\n\n作业是课后题里挑着做，量不算大 [14]。考试是这一学期争议最大的地方：一位助教指出今年的题不像复变B的常规难度，1.6 是偏综合的 Rouché 定理应用，第二大题用到无穷远留数、钥匙孔围道和扇形围道，第四大题直接放了一道证明题，并说这次考试两极分化严重 [13]；另一位助教说 B 的考试有逐年向 A 靠拢的趋势，24、25、26 三年一年比一年难，他写的复习资料没押中今年的技巧 [12]。一位学生说备考一周、刷完 2015—2025 年的复变B卷子仍然觉得不顺手、时间不够，助教那份复习资料对他来说太深 [14]；另一位学生则认为今年考题很常规，把复变 A、B 的往年卷做一遍就能拟合出题路 [16]。\n\n给分是这门课口碑的主要来源。助教按往年经验说总评应是考试与作业 4:6 计算并做了微调，优秀线是期末卷面 70 分，优秀给满 [12]。学生端的说法有：总评 4.0 [14][17]，总评 4.3 [18]，期末 70 分对应总评 85 [15]。有学生听说算法是 46 开加 4 分或者 55 开，并提到隔壁班 46 开没有调分——这是转述，不是官方说明 [17]。\n\n分歧也在这里：一条匿名点评认为今年考试很糟，并提醒读者不要只看好评 [19]。另外，助教的两条点评信息量大，但属于课程工作人员的视角，不能当作普通选课学生的体验 [12][13]。"
+    },
+    {
+      "title": "微分几何（2026 秋）",
+      "text": "课程页显示 2026 秋开课 [20]，但这学期只有一条询问课程群的帖子 [21]，没有可用的课堂评价。2026 秋他确实在教这门课，依据是课程页列出的学期和上面两位复变函数B助教的说明 [12][13][20]。往年点评集中在 2017 秋和 2018 秋，共 7 条 [22][23][24][25][26][27][28]。共同的正面说法是自写讲义详细、课后习题他自己讲、给分宽松 [22][23][24][25][26][27]。分歧在讲课方式：一条说上课基本按书念，不去上课问题也不大，讲的内容偏少 [27]；另一条说中规中矩，该讲的都讲到位 [25]。考试方面，一条提到和另一个班联考、有难题，两个小时不够用，建议延长考试时间 [28]。这些是七八年前的反馈，不能直接套到今年。"
+    },
+    {
+      "title": "微分几何选讲（2024 春、2025 春、2026 春）",
+      "text": "研究生课程，4 学分，课程页上三个学期各有 1 条点评，共 3 条，样本很少 [29]。\n\n**2024 春**那条说内容和上一年的几何学选讲接近，参考冯张的《流形上的几何与分析》和 BGV，课后要花大量时间，建议把笔记上的内容自己推一遍，否则容易学后面忘前面；还说老师喜欢上课提问，但经常冷场 [30]。**2025 春**那条认为老师注重细节是好事也是坏事：讲义可以用来自学，但开头讲得太慢、太基础，那位学生后来主要靠笔记自学；让他印象最深的是局部计算的流畅程度，他说这需要长期训练才能做到 [9]。**2026 春**那条说课程前半用 Clifford 作用把联络、曲率和各种微分算子统一起来，结果简洁漂亮；五月之后讲的复几何部分难度陡增，最后几节与谱相关的内容没听懂，结论是这门课对自己来说可能太早，但达到了入门指标定理的目的 [10]。\n\n三条点评的正文都没有展开作业和期末考核的具体安排，选课前最好向当学期确认。"
+    },
+    {
+      "title": "代数拓扑（2022 秋—2024 秋）",
+      "text": "研究生课程、本研贯通、4 学分，课程页标注 14 条点评，公开可见 12 条：2024 秋 5 条、2023 秋 3 条、2022 秋 4 条 [31]。\n\n课程内容以 Hatcher 为主线，从单纯同调、奇异同调、奇异上同调讲到 Poincaré 对偶，之后补充 Thom 同构、Euler 类、向量丛和层上同调 [32][33]。2022 秋有学生认为补充的向量丛部分是这门课最出彩的地方，另一位也认为把 Thom 同构放在 Poincaré 对偶之后是亮点 [33][34]。\n\n**2024 秋**的反馈最集中，也最负面。一位学生列出他掌握的数字：选课 82 人，挂科（总评低于 60 分）约 20 人，及格线约在期末卷面 25—30 分；他说老师讲的是保序调分，并给出卷面 35 分对应总评 70、卷面 48 分对应总评 87 这样的对应关系，据此认为总成绩只取决于期末卷面、与作业无关 [35]。另一位匿名点评的说法不一样：87 人里挂了接近 30 人，帖中自己也提到有人说 20 人，并称卷面 30 分以下全挂 [36]。课程页上也没有官方成绩分布可查，读者只能知道挂科规模不小、具体比例有争议。2024 秋 5 条里还有一条只发了一句网络梗和图片，没有实质内容 [31]。\n\n讲课上的批评集中在三点：缺少动机和直观解释 [36][37]，例子偏少 [37]，口头禅多、影响听课 [36]。还有一条认为考试考定理证明本身不合理 [37]。一位 2024 秋的学生说考前因病退课，看了卷面和成绩分布之后很后怕，同时说老师本人和善 [38]。\n\n也有不同意见。同一条 2024 秋点评的评论区里，有人逐题反驳“考试和平时差别很大”的说法，认为多数题是作业原题、最后一次课讲过的题或讲义上的内容，真正不是送分题的只有 30 分左右，并把考不好的原因归到改卷太严 [35]。2023 秋的一条点评说这学期比上一年讲得清楚，细节不清楚的地方讲义上都能查到，作业量少且全是讲义上的结论，期末三天速成拿到 90 分 [39]。2022 秋的助教则说明作业由助教布置、一共 9 次取最高的 8 次、几乎交了就满分，调分是按期末排名手动调，优秀率给到 43% [32]。同一学期还有一条认为老师把 Thom 同构放在 Poincaré 对偶之后是用心良苦，并说给分非常慷慨 [34]。"
+    },
+    {
+      "title": "其他课程和没有评价的课",
+      "text": "几何学选讲（2023 春）只有 1 条点评：没有期末考试，交报告代替，老师很宽容，和课程有一点关系的内容就可以；课间喜欢和学生聊天并根据反馈调整；讲义严谨细致，但课上常有大量不明所以的计算，讲义因此不可或缺 [8]。复变函数B（2019 秋）在评课社区上与程希骏并列，7 条点评里有一条明确说实际上只有俞建青老师授课 [40][41]。这批点评的共同点是按课本讲、每节课开头回顾上节课内容、期末计算量大、改卷按步骤给分、给分好 [40]。分析III（2020 秋，与殷浩合上）只有 1 条很长的点评，说两位老师都很尽职，习题课里放开讲的部分由俞老师负责，内容涉及向量丛、联络、曲率和 Morse 引理 [42]。\n\n另有 5 个课程页面在评课社区上没有评价：微分流形（2014 秋）、非线性偏微分方程（2016 春）、分析III习题（2021 秋，同一课程号有两个页面）、代数I习题（2023 秋）[6]。\n\n上面所有课堂描述都来自公开点评的转述。样本最集中的是 2026 秋的复变函数B和 2024 秋的代数拓扑；微分几何今年没有可用的学生评价，微分几何选讲每年只有一条；2025 秋没有查到归在他名下的新点评。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sa25303df57d8c94a",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:41:05.604Z",
+      "content_hash": "8a435cb11ae7332be0d322835459dde6ac1aed5f797ea3f376e868ae9915c4b5",
+      "coverage": "full",
+      "evidence_hash": "8eeadfd9d4e580b2df4b1c953d2fccdf459da26aa495d9e1df18273e06fdc71e"
+    },
+    {
+      "source_id": "s38dc7aded75e04de",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/yjfx/230761/content/3073.htm",
+      "title": "中国科学技术大学 俞建青--中文主页--研究方向（微分方程：流形上的整体分析、Atiyah-Singer指标理论）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf4c99c8c38f411bf",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "content_hash": "f340b0e049853457af749252583a257137df167d3aebc117ac31ead1d7f371c3",
+      "coverage": "structured",
+      "evidence_hash": "333aee69cb856ab728fcf7edb79a64c09e6ea02c65c9e12238ff7303791d20bb"
+    },
+    {
+      "source_id": "s7fa20345c4c47f20",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "content_hash": "3c11803efb1beac5622305090838356753abb519bc392e23290747ae76146fd3",
+      "coverage": "structured",
+      "evidence_hash": "bf610b73f8c4b3ba19d34f9cedc8938888a0e22c6832258fc0293f0469881104"
+    },
+    {
+      "source_id": "s0fafc7d0afdebaf3",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "54de64701fc4849d9b6c8eb32436adaff83b94ef39f62df1aab46e9a043a86ec",
+      "coverage": "structured",
+      "evidence_hash": "52c7d82e27b816a9f41f5f01d960ade869320f5fdc46bd0003871ffc8999f20c"
+    },
+    {
+      "source_id": "saac7192f4e8e2b85",
+      "url": "https://icourse.club/teacher/15058/",
+      "title": "俞建青 - USTC评课社区（12 门课）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7d25bdf0c6f2f413",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/kyxm/230767/content/11879.htm",
+      "title": "中国科学技术大学 俞建青--中文主页--科研项目：阿蒂亚-辛格指标理论中的若干问题",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s18956f82a4fb693c",
+      "url": "https://icourse.club/course/20548/#review-65712",
+      "title": "几何学选讲 2023春点评（交报告、指标定理内容）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d4ba61ce2897293",
+      "url": "https://icourse.club/course/24287/#review-94185",
+      "title": "微分几何选讲 2025春点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b3a0e698e666524",
+      "url": "https://icourse.club/course/24287/#review-102711",
+      "title": "微分几何选讲 2026春点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s995b07a17bf48366",
+      "url": "https://icourse.club/course/18274/",
+      "title": "复变函数B（俞建青）课程页（00154805）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa189d12a19fbcd1",
+      "url": "https://icourse.club/course/18274/#review-106930",
+      "title": "复变函数B 2026秋点评（助教之一：讲义、A化趋势、4:6调分、优秀线70）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s995c4cc6b34b0e0e",
+      "url": "https://icourse.club/course/18274/#review-106987",
+      "title": "复变函数B 2026秋点评（另一位助教：考题构成、两极分化）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdfeeba44f2399c76",
+      "url": "https://icourse.club/course/18274/#review-106921",
+      "title": "复变函数B 2026秋匿名点评（无点名无提问无小测、备考一周、总评4.0）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc4a754bb61e0d879",
+      "url": "https://icourse.club/course/18274/#review-107067",
+      "title": "复变函数B 2026秋点评（无点名无小测、期末70总评85）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8c4e3f5ca8974e1c",
+      "url": "https://icourse.club/course/18274/#review-106898",
+      "title": "复变函数B 2026秋点评（考题常规、拟合往年卷、4.3）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd8ba837ec99b13fb",
+      "url": "https://icourse.club/course/18274/#review-106988",
+      "title": "复变函数B 2026秋点评（46开+4分或55开传闻、总评4.0）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s158d7ae72ec3ffdb",
+      "url": "https://icourse.club/course/18274/#review-106994",
+      "title": "复变函数B 2026秋点评（总评4.3）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd2f925f26e4ff87b",
+      "url": "https://icourse.club/course/18274/#review-106911",
+      "title": "复变函数B 2026秋匿名短评（负面感叹）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s238cc752c5886f4e",
+      "url": "https://icourse.club/course/13475/",
+      "title": "微分几何（俞建青）课程页（MATH300901）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s38564d23a5e48e02",
+      "url": "https://icourse.club/course/13475/#review-106117",
+      "title": "微分几何 2026秋留言（询问课程群）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6f4ec3b33d65b8e4",
+      "url": "https://icourse.club/course/13475/#review-10646",
+      "title": "微分几何 2018秋点评（认真负责、课后习题自己讲、给分好）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd4b2869f3481ec9c",
+      "url": "https://icourse.club/course/13475/#review-11362",
+      "title": "微分几何 2018秋点评（给分好且讲义详细）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s30260d0caced3563",
+      "url": "https://icourse.club/course/13475/#review-10686",
+      "title": "微分几何 2018秋点评（自写讲义nice、给分不错）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s93f0605e3fea3479",
+      "url": "https://icourse.club/course/13475/#review-6206",
+      "title": "微分几何 2017秋点评（中规中矩、该讲到位、给分很好）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se99a784e905d1891",
+      "url": "https://icourse.club/course/13475/#review-10683",
+      "title": "微分几何 2017秋点评（给分好、考试简单、讲课不快）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02a7ca1056843e01",
+      "url": "https://icourse.club/course/13475/#review-5836",
+      "title": "微分几何 2017秋点评（按书念、内容偏少、给分超好）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb305eea052fcad4c",
+      "url": "https://icourse.club/course/13475/#review-66915",
+      "title": "微分几何 2017秋点评（联考有难题、时间不够）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa75974c32f7453d8",
+      "url": "https://icourse.club/course/24287/",
+      "title": "微分几何选讲（俞建青）课程页（MATH7430P01）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4398889eecbac986",
+      "url": "https://icourse.club/course/24287/#review-85216",
+      "title": "微分几何选讲 2024春点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd0ea1d950c477c16",
+      "url": "https://icourse.club/course/12971/",
+      "title": "代数拓扑（俞建青）课程页（MATH5004P01）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sefb7b5566731ea51",
+      "url": "https://icourse.club/course/12971/#review-58386",
+      "title": "代数拓扑 2022秋点评（助教：课程内容、作业9次取8次、调分与优秀率43%）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s14a4d6723abb4604",
+      "url": "https://icourse.club/course/12971/#review-58002",
+      "title": "代数拓扑 2022秋点评（讲义、向量丛补充出彩）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se95fd7544f731883",
+      "url": "https://icourse.club/course/12971/#review-57757",
+      "title": "代数拓扑 2022秋点评（Thom同构安排、给分慷慨）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2ddeb369c687714d",
+      "url": "https://icourse.club/course/12971/#review-88818",
+      "title": "代数拓扑 2024秋点评（82人、约20人挂科、保序调分与卷面—总评个例、评论区争论）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd03198309a20aa7e",
+      "url": "https://icourse.club/course/12971/#review-89845",
+      "title": "代数拓扑 2024秋匿名点评（87人挂近30人、缺动机、口头禅多）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s58086d664536a634",
+      "url": "https://icourse.club/course/12971/#review-93677",
+      "title": "代数拓扑 2024秋匿名点评（缺直观解释与例子、考试考证明不合理）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc0be0cf8e4735c37",
+      "url": "https://icourse.club/course/12971/#review-89870",
+      "title": "代数拓扑 2024秋点评（因病退课、老师本人和善）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s594a75e61a46497e",
+      "url": "https://icourse.club/course/12971/#review-76075",
+      "title": "代数拓扑 2023秋点评（比上一年清楚、作业少、三天速成90）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se54ddb939c7a65ee",
+      "url": "https://icourse.club/course/14561/",
+      "title": "复变函数B（程希骏, 俞建青）课程页（00154807）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6ea83c8a0178f452",
+      "url": "https://icourse.club/course/14561/#review-17347",
+      "title": "复变函数B 2019秋点评（页面标两位老师、实际只有俞建青授课）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s04eb72302ac064ab",
+      "url": "https://icourse.club/course/18955/#review-26791",
+      "title": "分析III 2020秋点评（习题课由俞老师负责部分拓展）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.479Z",
+  "verified_at": "2026-12-31T06:42:48.767Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "1bab2f0d59972fe4a8e40ca19b0f645abbaf4803e60b03fed32dd5e6b587dabe",
+  "audit": "统领与三位作者分别用 read 打开任务清单 5 条原链接并读完：全校教师名单第 13 页（JSON，totalnum 2512/26 页）与数学学科页（31 条）中俞建青 a=8181 各一条，指向同一 faculty 主页；学院师资表副教授组列出微分方程、jianqing@ustc.edu.cn、新楼424；个人主页写明副教授、硕士生导师、南开大学陈省身数学研究所博士，论文/授课/招生栏目均 0 条，科研项目仅 1 项已结题面上项目（11771411），研究方向页写“微分方程；流形上的整体分析、Atiyah-Singer指标理论”。评课社区搜索“俞建青”2 页共 12 门课，教师页 teacher/15058，12 个课程页逐个打开并核对原始 HTML 的 #review 锚点；2024—2026 窗口公开可读原帖：复变函数B 18274 共 11 条（全部 2026秋，8 条带评分、2 条助教未评分、1 条匿名未评分，页面标 12 条/1 条删除），代数拓扑 12971 共 12 条（2024秋 5、2023秋 3、2022秋 4；页面标 14 条/13 人评价），微分几何选讲 24287 共 3 条（2024/2025/2026 春各 1），微分几何 13475 仅 1 条 2026秋问群帖（页面标 9 条/7 人评价；另有 2017/2018 秋 7 条旧评），2025秋无新帖；几何学选讲 20548 2023春 1 条、复变函数B 14561 2019秋 7 条、分析III 18955 2020秋 1 条仅作旧背景，5 个课程页（2366、12651、21080、23240、23420）暂无评价。未采用平台 AI 总结、总分/标签推断、已删除或未渲染点评、其他教师课程页评论；学生挂科人数 82/20 与 87/30 为帖中自述且互相冲突，正文已并列。三位作者均仅用 read/web_search，未创建浏览器标签；统领也全程用 read，无标签残留。",
+  "library": [
+    {
+      "id": "sa93e82cb08b617d1",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:05.604Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s808a9c7658fbfe86",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/yjfx/230761/content/3073.htm",
+      "title": "中国科学技术大学 俞建青--中文主页--研究方向（微分方程：流形上的整体分析、Atiyah-Singer指标理论）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5aeb0f9d7754b406",
+      "url": "https://math.ustc.edu.cn/azcp/list.htm",
+      "title": "数学科学学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:52.882Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s51a9575f5c7fc968",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=4869&pageindex=1&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "学科方向：数学教师名录（第 1 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.923Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9eeca988e0900cbf",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=13&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 13 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s003b9c2722784627",
+      "url": "https://icourse.club/teacher/15058/",
+      "title": "俞建青 - USTC评课社区（12 门课）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s748d308502d1d88d",
+      "url": "https://faculty.ustc.edu.cn/yujianqing/zh_CN/kyxm/230767/content/11879.htm",
+      "title": "中国科学技术大学 俞建青--中文主页--科研项目：阿蒂亚-辛格指标理论中的若干问题",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4a1dc52a682a7076",
+      "url": "https://icourse.club/course/20548/",
+      "title": "几何学选讲 2023春点评（交报告、指标定理内容）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s84211295030fcd7c",
+      "url": "https://icourse.club/course/24287/",
+      "title": "微分几何选讲 2024春点评",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s36853c46288ddf43",
+      "url": "https://icourse.club/course/18274/",
+      "title": "复变函数B 2026秋匿名短评（负面感叹）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s964fd356563f90a5",
+      "url": "https://icourse.club/course/13475/",
+      "title": "微分几何 2017秋点评（联考有难题、时间不够）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s84386a1df3bac9a1",
+      "url": "https://icourse.club/course/12971/",
+      "title": "代数拓扑 2023秋点评（比上一年清楚、作业少、三天速成90）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s816d110c749c3be6",
+      "url": "https://icourse.club/course/14561/",
+      "title": "复变函数B 2019秋点评（页面标两位老师、实际只有俞建青授课）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd2aecaeaa0c1a81f",
+      "url": "https://icourse.club/course/18955/",
+      "title": "分析III 2020秋点评（习题课由俞老师负责部分拓展）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:42:48.767Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/15058/",
+      "status": "confirmed",
+      "basis": "教师页 12 门课程开课单位均为数学科学学院；faculty 主页、数学学院师资表与两份教师检索页均只对应数学科学学院副教授、硕士生导师俞建青（a=8181，主页 yujianqing）；研究方向“流形上的整体分析、Atiyah-Singer指标理论”与几何学选讲、微分几何选讲点评内容吻合；复变函数B两位助教帖均称同时在上俞老师微分几何；2019秋复变函数B学生帖称实际只有俞建青授课。"
+    },
+    {
+      "url": "https://icourse.club/search/?q=%E4%BF%9E%E5%BB%BA%E9%9D%92",
+      "status": "confirmed",
+      "basis": "搜索共 12 门课、分 2 页，均落入同一教师页 teacher/15058，课程号与数学科学学院培养方案一致；第 2 页含代数拓扑与非线偏微。未发现其他同名候选混入。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "复变函数B",
+      "code": "00154805",
+      "terms": [
+        "2026秋",
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18274/"
+    },
+    {
+      "name": "复变函数B（程希骏, 俞建青）",
+      "code": "00154807",
+      "terms": [
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/14561/"
+    },
+    {
+      "name": "微分几何",
+      "code": "MATH300901",
+      "terms": [
+        "2026秋",
+        "2018秋",
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/13475/"
+    },
+    {
+      "name": "微分几何选讲",
+      "code": "MATH7430P01",
+      "terms": [
+        "2026春",
+        "2025春",
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24287/"
+    },
+    {
+      "name": "几何学选讲",
+      "code": "MATH7410P01",
+      "terms": [
+        "2023春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/20548/"
+    },
+    {
+      "name": "代数拓扑",
+      "code": "MATH5004P01",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋",
+        "2016秋"
+      ],
+      "url": "https://icourse.club/course/12971/"
+    },
+    {
+      "name": "分析III（殷浩, 俞建青）",
+      "code": "00166801",
+      "terms": [
+        "2020秋"
+      ],
+      "url": "https://icourse.club/course/18955/"
+    },
+    {
+      "name": "微分流形",
+      "code": "MA0410401",
+      "terms": [
+        "2014秋"
+      ],
+      "url": "https://icourse.club/course/2366/"
+    },
+    {
+      "name": "非线性偏微分方程",
+      "code": "MA0513101",
+      "terms": [
+        "2016春"
+      ],
+      "url": "https://icourse.club/course/12651/"
+    },
+    {
+      "name": "分析III（习题）（俞建青, 孙雯）",
+      "code": "001682EX01",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/21080/"
+    },
+    {
+      "name": "分析III(习题)（俞建青, 孙雯）",
+      "code": "001682EX01",
+      "terms": [
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/23240/"
+    },
+    {
+      "name": "代数I(习题)",
+      "code": "001661EX01",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23420/"
+    }
+  ]
+}

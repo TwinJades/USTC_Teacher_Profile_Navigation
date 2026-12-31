@@ -1,0 +1,620 @@
+{
+  "author": "TwinJades",
+  "overview": "徐晓嵘是中国科学技术大学教授、博士生导师。学校教师名录把他列在工程科学学院精密机械与精密仪器系[1]，生物医学工程学院官网的教授名录也设有他的个人页[2]；精密机械与精密仪器系师资页同样列他为教授，研究方向为多模态医疗影像及手术导航、微纳米药物包裹、医疗仪器标准化[3]。院系个人页显示他是英国物理学会会士、国际光电工程学会（SPIE）资深会员：1992年本科毕业于中国科学技术大学精密机械与仪器系，1995年获美国纽约州立大学石溪分校硕士，1999年获麻省理工学院机械工程博士，随后在斯坦福大学设计研究中心做博士后；2000年任硅谷一家医疗仪器初创公司技术总监，2004年底起在俄亥俄州立大学生物医学工程系任助理教授，后获终身教职副教授；2012年回中国科大，2014至2018年任精密机械与精密仪器系系主任，2021年加盟中国科大苏州高等研究院[2, 4]。两处院系页面的简介与论文清单基本同版，论文年份覆盖2016至2021年，未列出2022年后的成果[2, 4]。",
+  "sections": [
+    {
+      "title": "研究在解决什么问题",
+      "text": "手术导航这条线要解决术中定位与路径判断。系页介绍团队研制了十余款便携式诊疗及手术导航系统，两项技术实现了产业转化和临床应用，申请20余项国内外专利；他提出原位投射式手术导航和远程手术技术，医生可凭裸眼观测病灶边界与手术路径，相关技术在数百例临床实验中验证；基于深度学习的皮肤镜自动诊疗技术也在国际皮肤病诊断竞赛中取得成绩[2, 4]。论文清单里能看到具体装置：2019年用于手术导航与远程指导的同轴投射成像系统、手持式近红外荧光投射成像设备，2020年基于 Microsoft HoloLens 的可穿戴增强现实导航系统，以及2021年黑色素瘤前哨淋巴结定位的病例报告[4]。主页专利栏列7项，包括2014年“一种乳腺癌显像投射导航系统”，其余多为与司廷等合作的微液滴主动制备装置和载药胶囊喷头[5]。\n\n微纳米药物包裹关注的是把氧、纳米颗粒、药物乃至细胞包进结构可控的微囊，再按需释放。做法是用流动聚焦、电雾化和界面剪切等微流控技术构建多层、多组分的微纳胶囊，再以磁场、光、超声、温度等外部激励实现定向富集和遥控释放；论文覆盖载氧与载药微泡的超声触发（2016—2017）、多腔室微球的微流控制备（2017、2019）、双乳液空间梯度释放与脂质体-微泡磁靶向（2020）、可编程界面纺丝微纤维（2021）等[4]。同一套工艺也用于农用制剂：主页横向项目“多介质微流体技术制备农药控释新剂型的开发与应用”2016年11月立项、计划2018年底完成，资助额度105万元[6]。\n\n医疗仪器标准化针对医学光学仪器缺少可溯源标准的问题。系页称他提出“数字仿体”概念，制备出能模拟红细胞氧合与光谱特性的微球，并承担国家重大科研仪器研制项目、研制仿生生物光学仿体的三维打印系统[2, 4]。论文清单中可见用载血红蛋白微胶囊模拟组织氧动态、多层组织仿体、模拟氧合与灌注的便携式仿体、静电纺丝纤维偏振仿体，以及用于连体双胞胎分离手术规划的三维打印仿体（2017—2021）[4]。对应项目“生物光学仿体的三维打印制备与表征系统”为国家自然科学基金国家重大科研仪器研制项目（批准号81327803），2014年1月启动、计划2018年底完成，资助额度700万元[7]。\n\n个人主页的教育经历、工作经历、研究领域、论文成果、授课信息、招生信息、学生信息等栏目都显示为空，只有科研项目5项和专利7项有内容[8]。项目状态栏也有滞后：同轴投射、农药控释、生物光学仿体三个项目都标“进行”，但计划完成时间分别是2022年6月、2018年12月、2018年12月，不能当作2026年正在进行的招生课题[6, 7, 9]。此外，“同轴投射式影像的技术基础研究”是2020年立项、计划2022年6月完成的横向项目，经费20万元[9]；“多模态伤口影像的基础问题和标准化研究”是国家自然科学基金面上项目（批准号81271527，2013—2016年，70万元），状态为“完成”[10]。公开页面没有给出团队成员名单、本科生进组方式或学生在课题中的分工，以上技术环节只能说明课题覆盖面。"
+    },
+    {
+      "title": "课程与课堂反馈",
+      "text": "个人主页“授课信息”栏目为0条；以下课程名称、课号、学期来自评课社区。按姓名检索共12门课，教师页（teacher/14566）也列12门、页面统计6个点评[11, 12]。未登录状态下公开可读的点评正文有4条：2024—2026年发布的有3条，其中1条只是催问评论；若以课程学期限定在2024—2026年，则只剩1条有实质课堂描述。\n\n**光机电一体化技术及应用**（INST6404P01，精密机械与精密仪器系，硕士，2学分）：课程页18658列2026秋、2025秋、2024秋及2019—2022年夏季等7个学期，2024秋另有与朱志强合授的独立页面25522，暂无评价[13, 14]。18658页显示3人评价、均分8.7，但未登录只看到1条2025秋文字点评（2026-09-09发布）：该学生自评难度中等、作业中等、给分一般、收获“没有”，说课不难但“学不到东西”，作业“基本水，但是浪费时间”，无考试但有研讨，最麻烦的是每节课都要到、对需要外出办事的学生不友好[13]。另外2条评分没有公开正文，无法核实其体验，也不能用汇总分反推。\n\n**BME设计与管理**（BMED6228P01，生物医学工程学院，硕士，3学分）：2026秋、2025秋；唯一公开点评属于2025秋、2026-08-03发布，正文只问“怎么没人评论呢?有无大手子现身说法啊”，没有课程内容、作业或考试信息[15]。\n\n**生物医学工程技术基础I**（BMED6001P01，生物医学工程学院，硕士，2学分）：徐晓嵘条目只列2023秋、2022秋，1条点评对应2023秋、2024-01-24发布。学生说课程主要讲生物基础、生物医学光学基础、微流控和微纳加工；选课的人非常多、平时上课“比较水”；内容很杂很多，期末会隐晦地划重点，闭卷考试，需要花时间背；平时有几次作业，不算特别麻烦也不算特别水；给分很好，是“中规中矩的必修课”[16]。同课2024秋至2026秋列在杨亮的同名条目且暂无评价，不能把这段体验套到近年的课上[17]。\n\n**医疗器械设计**（BMED6209P01，生物医学工程学院，硕士，3学分）：2024秋、2023秋、2022秋，暂无评价[18]。**医疗仪器设计**（ME403301，精密机械与精密仪器系，本科专业选修，2学分）：2026秋，列入少年班学院和工程科学学院测控技术与仪器专业2023—2026级培养方案，暂无评价[19]。\n\n其余课程中，《生物医学工程文献阅读与论文写作》（BMED7402P01，2023秋）有1条2023-12-04发布的点评，早于2024—2026年发帖窗口，未纳入；页面另提示曾有1位用户删除过点评[20]。2024秋、2025秋同名条目授课教师显示为“老师甲”，未确认归属，也暂无评价[21]。《药物运输》（2017秋）、《生物医学光学》（2016夏两个合授条目）、《机电工程国际前沿专题》（2011夏）和新生“科学与社会”研讨课（2015—2020）均暂无评价[12]。\n\n总体看，2024—2026年发布且能归属到他的学生原帖共3条：2026年发布的2025秋光机电点评和2024年发布的2023秋生物医学工程技术基础I点评提供了具体课堂描述，2026年发布的BME设计与管理那条只是催问；按课程学期落在2024—2026年，有实质内容的只有2025秋光机电1条。样本太少，不足以概括他普遍的教学风格、给分松紧或指导方式；空点评页只说明本次未查到可引用反馈，不等于无人选课或没有评价。2024—2026年没有可归属的本科课堂文字反馈。"
+    },
+    {
+      "title": "2027年博士招生",
+      "text": "研究生招生处2027年博士招生导师名单系统按姓名“徐晓嵘”返回5条记录，导师编号均为3705：工程科学学院（单位代码209）的080400仪器科学与技术、085400电子信息，生命科学与医学部-生物医学工程学院（单位代码916）的083100生物医学工程、085400电子信息、086000生物与医药；研究方向都写“1、生物医学工程；2、智能医疗仪器”，考试方式均为“申请考核、硕博连读”[22]。名单页面说明，这只说明相关院系和专业具备2027年度博士招生资格，考生报考前须先联系招生导师、经导师同意后方可报考，名单后期可能根据国家计划、报名情况和导师科研计划调整；页面没有给出具体名额[23]。\n\n2027年招生导师一览表（dslx，expertid=3705）按更细的二级学科列名：工程科学学院080401精密仪器及机械、080402测试计量技术及仪器、085407仪器仪表工程；生物医学工程学院083100生物医学工程、085404计算机技术、085409生物医学工程、0860生物与医药；苏州高等研究院085405软件工程[24]。需要注意，该表把徐晓嵘列在苏州高等研究院085405软件工程一行，而研究生招生处系统按姓名查询未返回苏州高等研究院或软件工程记录，两处口径不一致，本文按原页面并列，具体以招生单位解释为准。\n\n生物医学工程学院2026-12-14发布的《2027年博士研究生招生实施办法》写明，该院2027年招生学科为083100生物医学工程，工程博士类别为085400电子信息、086000生物与医药；招生方式包括普通招考（“申请-考核”制）、硕博连读和专项计划。硕博连读网上报名时间为2026年12月14日至12月31日，普通招考（申请-考核）网上报名及缴费时间为2027年1月15日至4月30日。综合考核为面试，按研究方向分组，内容包括英语能力与专业知识考核，考生须用PPT汇报学习科研经历及攻博研究计划，每人不少于20分钟；综合成绩即面试成绩（百分制），低于60分或思想政治素质和品德考核不合格者不予录取，拟录取须落实导师[25]。这些时间和细则出自生物医学工程学院的安排，工程科学学院对应专业的2027年考核安排本次未取得。\n\n硕士层次的招生专业与名额不在本次链接可查范围；个人主页“招生信息”“学生信息”为空，也不能据此推断不招硕士或不要本科生[8]。以上信息适合用来核对导师资格和博士考核流程，报考前仍需向导师和院系确认当年名额、培养地点与具体要求。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "se19b2dcaced6361d",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "content_hash": "e712174c5377ce805adf928ccbb90f38aed1ca053d3be64fee1ce8d7f5e8e416",
+      "coverage": "structured",
+      "evidence_hash": "edbd068872f87b1d1cbcae3d34651b51f6c8e597ab4b12d780d50517b0689df3"
+    },
+    {
+      "source_id": "sa4f191b24fd7a108",
+      "url": "https://bme.ustc.edu.cn/2021/1115/c28129a532910/page.htm",
+      "title": "徐晓嵘 - 生物医学工程学院",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf1c8423dd0660396",
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "content_hash": "c7cddddac142b6872a06a7d18d7ce09a980530702bf25a4ad3fedc7865d64e57",
+      "coverage": "structured",
+      "evidence_hash": "09b4b10d2449d1bf403b257e8de3ab402d162f94f7477354ef86dfa620acf8dc"
+    },
+    {
+      "source_id": "s0308b8468578e36d",
+      "url": "https://pmpi.ustc.edu.cn/2021/1011/c19780a525228/page.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-30T11:40:50.813Z",
+      "content_hash": "8fa59c0e877c9f0d8f5106b253bdfad0c5214163c112e6512c96a900ee523a51",
+      "coverage": "full",
+      "evidence_hash": "02a88c8fa1eb77b343493447e4dcbdb1659051b6664169f14c9feffbde07268f"
+    },
+    {
+      "source_id": "s536fd8c64782af14",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/zlcg/88333/list/index.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2926233db4ff58c4",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/18017.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--多介质微流体技术制备农药控释新剂型的开发与应用",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7c79a4222f146c5b",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/8429.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--生物光学仿体的三维打印制备与表征系统",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4b425500fa7d124d",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:53.092Z",
+      "content_hash": "65c20ec85e57244da68c299dc2e8e2e60f00b940bb3b3829ddb1497ee6c46c15",
+      "coverage": "full",
+      "evidence_hash": "9ec9e05fcf22a1d2c576a7f6341a09c7017907aefd610a8d66d90a148334da85"
+    },
+    {
+      "source_id": "s7b672b097b56d6ab",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/18851.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--同轴投射式影像的技术基础研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2128cf9ad261a3e0",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/7744.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--多模态伤口影像的基础问题和标准化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa392dc22b2cf2fb5",
+      "url": "https://icourse.club/search/?q=%E5%BE%90%E6%99%93%E5%B5%98",
+      "title": "搜索课程「徐晓嵘」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9301f17ed532f4f7",
+      "url": "https://icourse.club/teacher/14566/",
+      "title": "徐晓嵘 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a48ba8b48709543",
+      "url": "https://icourse.club/course/18658/#review-106291",
+      "title": "光机电一体化技术及应用（徐晓嵘） - USTC评课社区（点评 #review-106291）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa6d646be67ef258b",
+      "url": "https://icourse.club/course/25522/",
+      "title": "光机电一体化技术及应用（徐晓嵘, 朱志强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1faf8bcdec358f62",
+      "url": "https://icourse.club/course/26178/#review-105714",
+      "title": "BME设计与管理（徐晓嵘） - USTC评课社区（点评 #review-105714）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa70ced902da517ac",
+      "url": "https://icourse.club/course/22244/#review-81003",
+      "title": "生物医学工程技术基础I（徐晓嵘） - USTC评课社区（点评 #review-81003）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6fd0312cc4a7abf3",
+      "url": "https://icourse.club/course/24959/",
+      "title": "生物医学工程技术基础I（杨亮） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s01346f2c2b5c156c",
+      "url": "https://icourse.club/course/22253/",
+      "title": "医疗器械设计（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4762ca21fd5f2fef",
+      "url": "https://icourse.club/course/27129/",
+      "title": "医疗仪器设计（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa90216dc5ad06414",
+      "url": "https://icourse.club/course/23882/",
+      "title": "生物医学工程文献阅读与论文写作（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s464519ca1e7eee6e",
+      "url": "https://icourse.club/course/24966/",
+      "title": "生物医学工程文献阅读与论文写作 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s93faadf79cc63bd7",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E5%BE%90%E6%99%93%E5%B5%98&yxsh=&zydm=",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单查询结果（徐晓嵘）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se07c56904e766bef",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "content_hash": "469ec888c6746308a13fd7cb108ebfa7b42c8553e355afb704df5859cdbc1b2e",
+      "coverage": "structured",
+      "evidence_hash": "7b6f6c14e7b876e3f1f1fa08c670ccf9dd544387ffc9ef3069acbcb1ea486370"
+    },
+    {
+      "source_id": "s7c9fb7cc73658585",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "content_hash": "3974699fad0c57ee5b98eef5027894a906554f87e6723b8a20f351771ba2f7a3",
+      "coverage": "structured",
+      "evidence_hash": "63338df4fe1501eafe2e812be58dd5d85a271d46fe45da7b9a3cb15b960c684a"
+    },
+    {
+      "source_id": "sb5955c85e9067f6e",
+      "url": "https://bme.ustc.edu.cn/2026/1214/c28110a762538/page.htm",
+      "title": "生物医学工程学院2027年博士研究生招生实施办法",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.200Z",
+  "verified_at": "2026-12-31T05:45:18.343Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "c785e6e817850b59dc45ca1e180a030ddc3a62fb38dad351610ae6ac8734b18b",
+  "audit": "统领与三位作者分别用 read 打开任务清单全部8条原始URL。教师名录第12页JSON中徐晓嵘条目为 a=3730、unit=精密机械与精密仪器系、collegeName=工程科学学院、prorank=教授；个人主页及其授课信息、招生信息、学生信息、研究领域、论文成果等子页均为0条或“暂无内容”，科研项目5项、专利7项，逐页核过项目详情18017、18851、8429、7744及专利列表；pmpi师资第2页与个人简介页、BME学院个人页（标注2024-10-10）互证经历、方向和2016—2021年论文清单。dslx expert_paper&expertid=3705 实为跳转脚本，目标 faculty MyHomePage?zgh=06936 显示徐晓嵘；dslx 2027一览表原始HTML约101万字节，按上下文核对徐晓嵘出现在工程科学学院、生物医学工程学院、苏州高等研究院085405软件工程；xspt 2027页面为前端查询表单，POST/GET其 /zsml/bszsml/displayQuery/2027?dsxm=徐晓嵘 返回5行（dsbh=3705，209工程科学学院080400/085400，916生医工083100/085400/086000），与dslx的苏州高等研究院记录口径不一致，正文已并列说明。评课社区姓名搜索2页共12门课、teacher/14566共12门6点评，12个课程页全部打开；未登录公开可读文字点评共4条：18658的#review-106291（2025秋，2026-09-09）、22244的#review-81003（2023秋，2024-01-24）、26178的#review-105714（2025秋，2026-08-03，仅催问）、23882的#review-73315（2023秋，2023-12-04，早于窗口）；18658页显示3人评价、均分8.7，学期筛选仅2025秋(3)，HTML只渲染1条点评块，?rating=5/?sort_by=pubtime/?page=2均无额外公开正文，另2条未推测；23882页提示有1位用户删除过点评，未使用；24966（2024秋、2025秋）教师显示“老师甲”，未归属；24959为杨亮同名课（2024秋—2026秋），无评价。2024—2026年发布的3条中2条含具体课堂描述（分别对应2025秋、2023秋），按课程学期在窗口内的实质反馈仅1条；未使用平台AI总结、未转载全文、未引用评分推测内容。BME学院2026-12-14办法2027博士招生细则已逐条核对。全程主导未开浏览器标签；author-m报道曾开1个标签t1714554619并关闭，收尾核对标签列表时t1714554619已不存在，另有Magpie标签t1714554215（dslx页）非本任务主导创建，未触碰；author-k、author-q未开页。",
+  "library": [
+    {
+      "id": "sa7d343f5862844cc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=12&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 12 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.883Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf6e064e09865c4f2",
+      "url": "https://bme.ustc.edu.cn/2021/1115/c28129a532910/page.htm",
+      "title": "徐晓嵘 - 生物医学工程学院",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s06769166d9b297e6",
+      "url": "https://pmpi.ustc.edu.cn/js_19780/list2.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:53.922Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sea19b0a7bdae9630",
+      "url": "https://pmpi.ustc.edu.cn/2021/1011/c19780a525228/page.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:50.813Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6fe8f5107c0a8b8a",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/zlcg/88333/list/index.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8a265e23815c907f",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/18017.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--多介质微流体技术制备农药控释新剂型的开发与应用",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sacfa56f2e577582c",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/8429.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--生物光学仿体的三维打印制备与表征系统",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s97eddbd68febc414",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:53.092Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sce8ba3c40f98b6d5",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/18851.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--同轴投射式影像的技术基础研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2e08a35479c8acca",
+      "url": "https://faculty.ustc.edu.cn/xuxiaorong/zh_CN/kyxm/88335/content/7744.htm",
+      "title": "中国科学技术大学 徐晓嵘--中文主页--多模态伤口影像的基础问题和标准化研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s255f99f7837e5c5c",
+      "url": "https://icourse.club/teacher/14566/",
+      "title": "徐晓嵘 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb34b1f7e821ddd20",
+      "url": "https://icourse.club/course/18658/",
+      "title": "光机电一体化技术及应用（徐晓嵘） - USTC评课社区（点评 #review-106291）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s56fa60ae955347b6",
+      "url": "https://icourse.club/course/25522/",
+      "title": "光机电一体化技术及应用（徐晓嵘, 朱志强） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd703b2c7650b7aa3",
+      "url": "https://icourse.club/course/26178/",
+      "title": "BME设计与管理（徐晓嵘） - USTC评课社区（点评 #review-105714）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6bf4aa04239c9746",
+      "url": "https://icourse.club/course/22244/",
+      "title": "生物医学工程技术基础I（徐晓嵘） - USTC评课社区（点评 #review-81003）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf3d66c35bd7da177",
+      "url": "https://icourse.club/course/24959/",
+      "title": "生物医学工程技术基础I（杨亮） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1373844e5194e1f4",
+      "url": "https://icourse.club/course/22253/",
+      "title": "医疗器械设计（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sddbff63eb24b5e74",
+      "url": "https://icourse.club/course/27129/",
+      "title": "医疗仪器设计（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s045905092ab8da6d",
+      "url": "https://icourse.club/course/23882/",
+      "title": "生物医学工程文献阅读与论文写作（徐晓嵘） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4eaf175c96ad4e64",
+      "url": "https://icourse.club/course/24966/",
+      "title": "生物医学工程文献阅读与论文写作 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9f8b6115047e1734",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E5%BE%90%E6%99%93%E5%B5%98&yxsh=&zydm=",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单查询结果（徐晓嵘）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.988Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.920Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3256d6fce9435343",
+      "url": "https://bme.ustc.edu.cn/2026/1214/c28110a762538/page.htm",
+      "title": "生物医学工程学院2027年博士研究生招生实施办法",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:45:18.343Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%BE%90%E6%99%93%E5%B5%98",
+      "status": "confirmed",
+      "basis": "按姓名检索评课社区共2页12门课，授课教师均署名徐晓嵘或由其与朱志强、储开芹、Zachary J. Smith、李卫华合授；开课单位为精密机械与精密仪器系和生物医学工程学院，与学校教师名录、两院系师资页所列单位和方向一致；课号覆盖INST/BMED/ME，教师页teacher/14566将这12门课归在同一人名下。"
+    },
+    {
+      "url": "https://icourse.club/teacher/14566/",
+      "status": "confirmed",
+      "basis": "教师页署名徐晓嵘，共12门课、6个点评；课程列表与姓名搜索一致，全部课程的开课单位为精密机械与精密仪器系或生物医学工程学院，与其官方任职单位一致；课程主题（医疗仪器、生物医学光学、微流控/生物医学工程）与其院系页研究方向吻合；未发现另一个同名教师的评课条目。"
+    },
+    {
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=3705",
+      "status": "confirmed",
+      "basis": "该链接返回跳转脚本，目标为 https://faculty.ustc.edu.cn/system/resource/tsites/MyHomePage.jsp?zgh=06936，页面显示徐晓嵘、教授、博士、邮箱 xux@ustc.edu.cn，与教师名录（a=3730、精密机械与精密仪器系）及两院系个人页为同一人；expertid=3705 与 xspt 查询结果的 dsbh=3705 一致。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "光机电一体化技术及应用",
+      "code": "INST6404P01",
+      "terms": [
+        "2026秋",
+        "2025秋",
+        "2024秋",
+        "2022夏",
+        "2021夏",
+        "2020夏",
+        "2019夏"
+      ],
+      "url": "https://icourse.club/course/18658/"
+    },
+    {
+      "name": "生物医学工程技术基础I",
+      "code": "BMED6001P01",
+      "terms": [
+        "2023秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22244/"
+    },
+    {
+      "name": "BME设计与管理",
+      "code": "BMED6228P01",
+      "terms": [
+        "2026秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/26178/"
+    },
+    {
+      "name": "生物医学工程文献阅读与论文写作",
+      "code": "BMED7402P01",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23882/"
+    },
+    {
+      "name": "机电工程国际前沿专题",
+      "code": "209M02",
+      "terms": [
+        "2011夏"
+      ],
+      "url": "https://icourse.club/course/3653/"
+    },
+    {
+      "name": "新生“科学与社会”研讨课",
+      "code": "6010119E",
+      "terms": [
+        "2020春",
+        "2019秋",
+        "2017春",
+        "2016秋",
+        "2016春",
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/12488/"
+    },
+    {
+      "name": "生物医学光学",
+      "code": "PI05312",
+      "terms": [
+        "2016夏"
+      ],
+      "url": "https://icourse.club/course/12750/"
+    },
+    {
+      "name": "药物运输",
+      "code": "PI0531401",
+      "terms": [
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/13797/"
+    },
+    {
+      "name": "生物医学光学",
+      "code": "PI0531201",
+      "terms": [
+        "2016夏"
+      ],
+      "url": "https://icourse.club/course/22155/"
+    },
+    {
+      "name": "医疗器械设计",
+      "code": "BMED6209P01",
+      "terms": [
+        "2024秋",
+        "2023秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/22253/"
+    },
+    {
+      "name": "光机电一体化技术及应用",
+      "code": "INST6404P01",
+      "terms": [
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/25522/"
+    },
+    {
+      "name": "医疗仪器设计",
+      "code": "ME403301",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27129/"
+    }
+  ]
+}

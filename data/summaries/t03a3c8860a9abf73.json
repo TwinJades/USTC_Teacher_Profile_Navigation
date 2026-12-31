@@ -1,0 +1,638 @@
+{
+  "author": "TwinJades",
+  "overview": "金西是中国科学技术大学集成电路学院（国家示范性微电子学院）副教授、博士生导师，邮箱 jinxi@ustc.edu.cn，也列在学院的副教授/副研究员（校内）名录里 [1, 2]。物理学院官网的副高级职称名录和物理系教学委员会名单里都有他，职称为副高或副教授；物理学院学科点负责人页面还把“微电子学与固体电子学”的副负责人列为金西、曹刚 [3, 4, 5]。集成电路实验中心的师资页也列他为副教授，简介与学院页逐字一致 [6]。学院简介写他的研究方向是把 CPU、DSP、FPGA 异构 IP 核芯片技术混合应用到弱信号数据的加速处理，近 3 年在可重构计算方向发表或录用论文 10 多篇，其中 6 篇在 FCCM、FPGA 会议，获得或公告国家发明专利 5 项，出版《数字集成电路设计》教材一本，目前依托华为创新计划等项目开展研究 [1]。",
+  "sections": [
+    {
+      "title": "授课安排",
+      "text": "金西的课都挂在物理学系。学校的课程目录与排课记录显示，2024—2026 年的六个春、夏学期他都没有排课，秋季只上两门：研究生课程《超大规模集成电路工艺学》（ELEC5303P.01，3 学分 60 学时，考试方式为笔试开卷）由他一人讲授；本科计划内专业选修课《集成电路设计》（002078.01，5 学分 100 学时，笔试闭卷）由他和同事合授 [7]。后者在 2024 秋由金西、王茁同批排课，2025 秋和 2026 秋改为按周次分工——王茁负责第 1 至 7 周，金西负责第 8 至 14 周，许中广负责第 15 至 18 周 [7]。官方课程信息里，《集成电路设计》列的两本教材是拉扎维《模拟CMOS集成电路设计》和拉贝艾《数字集成电路：电路、系统与设计》，参考资料注明可参考金西的《数字集成电路设计》；《超大规模集成电路工艺学》列的教材是王蔚、田丽、任明远《集成电路制造技术——原理与工艺》第 2 版 [8]。"
+    },
+    {
+      "title": "超大规模集成电路工艺学",
+      "text": "在评课社区搜“金西”，课程列表与教师页（teacher/57）都是 9 门课；点评搜索显示公开可读的点评共 17 条，其中 11 条来自《超大规模集成电路工艺学》[9, 10, 11, 12, 13]。这门课页面的点评计数是 14 条，未登录状态下实际能看到 11 张卡片，2023 秋、2025 秋、2026 秋各有一条没有公开展示；下面只概括能看到的 11 条，其中属于 2024—2026 学年的是 8 条，谈课程实质的 6 条 [13]。\n\n**2024 秋**只有一条（2025 年 2 月发布）：考试内容大部分能在书上找到，简答题最后一节课会说，考前简单准备即可，给分高 [14]。\n\n**2025 秋**有两条，都在 2026 年 1 月 14 日发布，整体评价正面。一条说课程偏科普，内容多结合老师的产业经历，上课幽默风趣、水平高，最后复习课讲了考试内容、考试形式和复习重点；寒假后第一周出分，给分慷慨，小论文交得早还能拿到老师明确说过的“早鸟加分” [15]。另一条说作业是交一份介绍自己专业的 6 页学术报告 PPT，考试开卷，约八成内容能在书上找到，有一小部分比较难找，认真准备资料、对工艺流程和原则有点了解就不会挂；老师从产业界和量产实例的角度讲工艺，视野开阔，值得听 [16]。这学期已经有人提到“一小部分难找”，只是整体评价仍然积极。\n\n**2026 秋**截至 12 月 31 日有 5 条公开可读的帖子。9 月 8 日的一条在找课程群，11 月 2 日的一条吐槽教室里的有声鼠标，都与教学无关 [17, 18]。其余 3 条都发在 12 月 28 日至 29 日考试之后，页面标注“学期中未出分”：一条说上课信息密度低，试卷把书翻烂了也找不到 [19]；一条说复习资料、PPT 里强调要复习的重点和给的五章习题与试题对不上，认为社区里的高评分与这次考试体验不符 [20]；第三条凭考后记忆列出填空题 20 分、判断题 10 分、综合分析题 30 分，内容涉及拉单晶的籽晶、扩散、干法刻蚀、离子注入退火、多层金属化等工艺知识，以及铜金属化工艺选择、栅刻蚀要求、ALE 指标、瑞利判据、EUV 与同步辐射光源的比较等，并说开卷没有想象中简单，考场上第一次翻书很难 [21]。\n\n更早的 2021 秋、2022 秋有 3 条公开点评，描述与近两年相近：课堂偏科普，老师幽默但经常跑题，会点一两次名，作业是 6 页调研或短 PPT，考试开卷、书上容易找到，最后一节课会告知考点，难度小、给分不错，选课人数多，适合大四和研究生 [22, 23, 24]。\n\n分歧集中在“复习重点和教材能不能覆盖试卷”。2024 秋和 2025 秋的 3 条都认为教材和复习课能覆盖大部分考点，认真准备即可通过，其中两条明确说给分高或慷慨；2026 秋考后的 3 条则认为复习资料与试卷脱节、翻书难找。两边样本都只有个位数，2026 秋的成绩尚未公布，这 3 条反映的是考后感受，不能据此推断最终给分，往年的口碑也不能保证 2026 秋的结果。"
+    },
+    {
+      "title": "集成电路设计与其他课程",
+      "text": "近三年《集成电路设计》没有可归到金西个人的具体教学评价。2023 秋、2024 秋对应的“金西、王茁”课程页没有任何点评 [25]。2025 秋、2026 秋对应的“金西、王茁、许中广”课程页里，未登录状态下只能看到 1 条 2026 秋的帖子（11 月 5 日），内容是抱怨每节课被两份早饭的气味熏到，没有点名教师，也没谈授课、作业或考试；2025 秋没有公开可读的点评 [26, 27]。页面计数和学期筛选还显示有未公开展示的点评，无法引用。\n\n再早的合授版本能看出金西在课里负责的环节。2019 秋至 2022 秋的《集成电路设计》（易波、金西、王茁）有 3 条公开点评 [28]：2021 秋的学生认为数字集成电路和模拟集成电路部分的深度与讲授都不够，唯一有意思的是金西讲的可靠性设计部分，有不少调节气氛的段子 [29]；2020 秋的学生说没有作业和小测、开卷考试，金西会讲复习课，三位老师共同出题分三部分，模拟设计最难，自己考得不好但总评仍接近 70 分 [30]；2022 秋的学生自述总评 87 分、给分好，但批评课程安排混乱、网课没上完就考试，提到金西时只说“上课还听了一点” [31]。这些年份的“开卷”与近三年官方标注的“笔试闭卷”不同，早年经验不宜直接套用 [7, 28, 30]。\n\n2018 秋的《超大规模集成电路CAD》（金西）有一条 2021 年发布的点评：大课、不会挂人、开卷，复习课基本对着要考的内容讲，签到宽松，因考研缺课的学生在复习课签到也拿到平时分，发邮件向老师要课件也没被为难，带书按大纲复习一天接近 80 分 [32, 33]。同一年“易波、金西、谢家纯”版《集成电路设计》的一条点评说没有作业、没有小测、不需要到课、不可能挂科，这条没有点名任何教师 [34, 35]。另外三门课——《微纳米加工工艺》（2012 夏）、《集成电路CAD》（2003 春至 2012 秋）和《大规模集成电路工艺》（2018 秋）——课程页均显示暂无评价 [36, 37, 38]。\n\n总体看，2024—2026 年公开可读、能归属到金西课程的学生反馈集中在《超大规模集成电路工艺学》：2024 秋 1 条、2025 秋 2 条、2026 秋实质 3 条；《集成电路设计》近三年只有一条与教学无关的匿名帖，本文未纳入可核实的学生评价。以上仅概括截至 2026 年 12 月 31 日公开可读的原帖，未公开展示或需要登录的内容不在其列。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sf2353fe2b87353a3",
+      "url": "https://sme.ustc.edu.cn/2022/0601/c31000a556948/page.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "fetched_at": "2026-12-30T11:40:47.761Z",
+      "content_hash": "73a93316130a2e20ec0a9161c635926abe893ed7d6d28f4c50d33b2b50bbe567",
+      "coverage": "full",
+      "evidence_hash": "776a1b35287086c6e49859ecae0c6faaaf3893209166c314793814dd931bfad6"
+    },
+    {
+      "source_id": "sc694e00da89fc5c2",
+      "url": "https://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "fetched_at": "2026-12-29T16:45:55.860Z",
+      "content_hash": "d9f19e1dbe43c34092d42f31b36a3aa643c29d15e29ad760acb6518f1aa0054b",
+      "coverage": "structured",
+      "evidence_hash": "ae3f2dd67373b06d02b883fa64744e762663bebc000b81a4005cc5fb54dd3a94"
+    },
+    {
+      "source_id": "s7ffd592bdf19e246",
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "title": "副高级职称 - 中国科学技术大学物理学院物理系",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s16b91be16fc50579",
+      "url": "https://phys.ustc.edu.cn/17680/list.htm",
+      "title": "物理系教学委员会 - 中国科学技术大学物理学院物理系",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s05512962577144dc",
+      "url": "http://physics.ustc.edu.cn/2026/1205/c43362a761841/page.htm",
+      "title": "物理学院学科点负责人及副负责人",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s59a72e6376032ed6",
+      "url": "http://iclab.ustc.edu.cn/2026/0421/c41628a727737/page.htm",
+      "title": "金西 - 中国科大集成电路实验中心",
+      "kind": "faculty",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s56718abff6abc848",
+      "url": "https://catalog.ustc.edu.cn/query/lesson",
+      "title": "中国科学技术大学课程目录与排课查询（2024—2026学年排课记录）",
+      "kind": "teaching",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s576442cc0031adb5",
+      "url": "https://catalog.ustc.edu.cn/query/course",
+      "title": "中国科学技术大学课程目录查询（课程信息、教材与考试方式）",
+      "kind": "teaching",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd8f86d03ae8d3ecb",
+      "url": "https://icourse.club/search/?q=%E9%87%91%E8%A5%BF",
+      "title": "搜索课程「金西」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa6ff55182d9c1ba8",
+      "url": "https://icourse.club/teacher/57/",
+      "title": "金西 - USTC评课社区教师页",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scda66d3882f17dca",
+      "url": "https://icourse.club/search-reviews/?q=%E9%87%91%E8%A5%BF",
+      "title": "搜索点评「金西」第1页 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7fc16f411407bbd8",
+      "url": "https://icourse.club/search-reviews/?page=2&q=%E9%87%91%E8%A5%BF&follow_type=",
+      "title": "搜索点评「金西」第2页 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se89b1d4e9e8e036c",
+      "url": "https://icourse.club/course/18474/",
+      "title": "超大规模集成电路工艺学（金西） - USTC评课社区课程页",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb572d1c29ab5c1a1",
+      "url": "https://icourse.club/course/18474/#review-91652",
+      "title": "超大规模集成电路工艺学（金西）2024秋学生原帖 review-91652",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc62fdb3ea32b94e3",
+      "url": "https://icourse.club/course/18474/#review-98517",
+      "title": "超大规模集成电路工艺学（金西）2025秋学生原帖 review-98517",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0bf7b060091ce110",
+      "url": "https://icourse.club/course/18474/#review-98565",
+      "title": "超大规模集成电路工艺学（金西）2025秋学生原帖 review-98565",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbf3bae3d82d1023c",
+      "url": "https://icourse.club/course/18474/#review-106279",
+      "title": "超大规模集成电路工艺学（金西）2026秋学生原帖 review-106279",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "seeb4765a948d93f5",
+      "url": "https://icourse.club/course/18474/#review-106757",
+      "title": "超大规模集成电路工艺学（金西）2026秋学生原帖 review-106757",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7e07ac831687043c",
+      "url": "https://icourse.club/course/18474/#review-107362",
+      "title": "超大规模集成电路工艺学（金西）2026秋学生原帖 review-107362",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s928100e7e1b8af08",
+      "url": "https://icourse.club/course/18474/#review-107367",
+      "title": "超大规模集成电路工艺学（金西）2026秋学生原帖 review-107367",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s556adcb1ac670840",
+      "url": "https://icourse.club/course/18474/#review-107371",
+      "title": "超大规模集成电路工艺学（金西）2026秋学生原帖 review-107371",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s638ca0c42830632a",
+      "url": "https://icourse.club/course/18474/#review-42607",
+      "title": "超大规模集成电路工艺学（金西）2021秋学生原帖 review-42607",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc0790a25c044b981",
+      "url": "https://icourse.club/course/18474/#review-63404",
+      "title": "超大规模集成电路工艺学（金西）2022秋学生原帖 review-63404",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd5ae21e08f39bca2",
+      "url": "https://icourse.club/course/18474/#review-65248",
+      "title": "超大规模集成电路工艺学（金西）2022秋学生原帖 review-65248",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s29beaae9f328d976",
+      "url": "https://icourse.club/course/23429/",
+      "title": "集成电路设计（金西, 王茁） - USTC评课社区课程页（2024秋、2023秋，暂无评价）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s858347a1bf09d8d5",
+      "url": "https://icourse.club/course/25784/",
+      "title": "集成电路设计（金西, 王茁, 许中广） - USTC评课社区课程页（2026秋、2025秋）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdf6cdba08926fbd1",
+      "url": "https://icourse.club/course/25784/#review-106792",
+      "title": "集成电路设计（金西, 王茁, 许中广）2026秋学生原帖 review-106792",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa9bf40d5b3e664fa",
+      "url": "https://icourse.club/course/18281/",
+      "title": "集成电路设计（易波, 金西, 王茁） - USTC评课社区课程页（2019秋—2022秋）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scdfa0f02c36a4e40",
+      "url": "https://icourse.club/course/18281/#review-38904",
+      "title": "集成电路设计（易波, 金西, 王茁）2021秋学生原帖 review-38904",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5fc8a2c53246eff6",
+      "url": "https://icourse.club/course/18281/#review-28214",
+      "title": "集成电路设计（易波, 金西, 王茁）2020秋学生原帖 review-28214",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scad0fe6e210b0077",
+      "url": "https://icourse.club/course/18281/#review-61753",
+      "title": "集成电路设计（易波, 金西, 王茁）2022秋学生原帖 review-61753",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "secbd7392596238f2",
+      "url": "https://icourse.club/course/6393/",
+      "title": "超大规模集成电路CAD（金西） - USTC评课社区课程页（2015秋—2018秋）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s716003fc6a411c9b",
+      "url": "https://icourse.club/course/6393/#review-28212",
+      "title": "超大规模集成电路CAD（金西）2018秋学生原帖 review-28212",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8ba1f87c4e24b523",
+      "url": "https://icourse.club/course/6790/",
+      "title": "集成电路设计（易波, 金西, 谢家纯） - USTC评课社区课程页（2013秋—2018秋）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7ca00aa911572f58",
+      "url": "https://icourse.club/course/6790/#review-11643",
+      "title": "集成电路设计（易波, 金西, 谢家纯）2018秋学生原帖 review-11643",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s19898642e2eadeb9",
+      "url": "https://icourse.club/course/2529/",
+      "title": "微纳米加工工艺（金西） - USTC评课社区课程页（2012夏，暂无评价）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e418269a773d74b",
+      "url": "https://icourse.club/course/6786/",
+      "title": "集成电路CAD（金西） - USTC评课社区课程页（2003春—2012秋，暂无评价）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s16f093052c3e63dc",
+      "url": "https://icourse.club/course/18847/",
+      "title": "大规模集成电路工艺（金西） - USTC评课社区课程页（2018秋，暂无评价）",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.136Z",
+  "verified_at": "2026-12-31T05:27:01.964Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "0dacc7427bbffb96a7bcf38c9f5e5617f4864bf56c2fc336d16d0e6b238871b4",
+  "audit": "截至2026-12-31，用 read 逐一打开清单3条URL、评课社区课程搜索、教师页teacher/57、9门课程页及搜点评2页（共17条，公开可见17张卡片：18474为11条、18281为3条、25784为1条、6393为1条、6790为1条）。18474页面计数14条（学期下拉2026秋6、2025秋3、2024秋1、2023秋1、2022秋2、2021秋1），未登录仅渲染11张卡片；25784计数2条、学期下拉合计3、仅渲染1条；未登录、未绕过、未引用未公开内容。正文所述近三年样本为18474的8条（2024秋1、2025秋2、2026秋5，其中实质评价6条）及25784的1条非教学匿名帖。身份核实：微电子学院简介邮箱jinxi@ustc.edu.cn与物理系副高级职称名录、教学委员会一致；学院简介称其任物理系SoC设计室负责人、国家专用集成电路设计工程技术研究中心合肥中心副主任；物理学院学科点页面列其为微电子学与固体电子学副负责人；官方排课系统2024—2026九个学期中金西仅在3个秋季学期各有2门物理学系课程（ELEC5303P.01、002078.01），春、夏学期0条，考试方式分别为笔试开卷、笔试闭卷，2025秋/2026秋002078.01由王茁、金西、许中广按周次分工；以上均经本人以本地HTTPS请求复核catalog.ustc.edu.cn的semester/list、lesson/list-for-teach与course/infos接口。faculty.ustc.edu.cn/jinxi（高级工程师、学士、内容空）无法确认为同一人，未采信；题目所称「信息与智能学部」未能从公开页面确认。未使用平台AI总结、评分推断或其他教师点评；未发现404，评课社区与学院页面均可公开读取。",
+  "library": [
+    {
+      "id": "s03a3c8860a9abf73",
+      "url": "https://sme.ustc.edu.cn/2022/0601/c31000a556948/page.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:47.761Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc37e51c74eaee5a9",
+      "url": "https://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+      "title": "集成电路学院、国家示范性微电子学院 · 指导教师（校内）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.860Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8b2007948743d5a6",
+      "url": "https://phys.ustc.edu.cn/17659/list.htm",
+      "title": "副高级职称 - 中国科学技术大学物理学院物理系",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8c1e286bb21e81d5",
+      "url": "https://phys.ustc.edu.cn/17680/list.htm",
+      "title": "物理系教学委员会 - 中国科学技术大学物理学院物理系",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s314284bde51462f4",
+      "url": "http://physics.ustc.edu.cn/2026/1205/c43362a761841/page.htm",
+      "title": "物理学院学科点负责人及副负责人",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s75c8ba28cf941f6a",
+      "url": "http://iclab.ustc.edu.cn/2026/0421/c41628a727737/page.htm",
+      "title": "金西 - 中国科大集成电路实验中心",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2df516b536f0fed5",
+      "url": "https://catalog.ustc.edu.cn/query/lesson",
+      "title": "中国科学技术大学课程目录与排课查询（2024—2026学年排课记录）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9b6b80c77c68c546",
+      "url": "https://catalog.ustc.edu.cn/query/course",
+      "title": "中国科学技术大学课程目录查询（课程信息、教材与考试方式）",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbb80d40d3f368145",
+      "url": "https://icourse.club/teacher/57/",
+      "title": "金西 - USTC评课社区教师页",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s00641d31e1712672",
+      "url": "https://icourse.club/course/18474/",
+      "title": "超大规模集成电路工艺学（金西）2022秋学生原帖 review-65248",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb7ef85973606dbbd",
+      "url": "https://icourse.club/course/23429/",
+      "title": "集成电路设计（金西, 王茁） - USTC评课社区课程页（2024秋、2023秋，暂无评价）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd646b8985f3058f3",
+      "url": "https://icourse.club/course/25784/",
+      "title": "集成电路设计（金西, 王茁, 许中广）2026秋学生原帖 review-106792",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2085010db5e79b56",
+      "url": "https://icourse.club/course/18281/",
+      "title": "集成电路设计（易波, 金西, 王茁）2022秋学生原帖 review-61753",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf832f76822d7aad9",
+      "url": "https://icourse.club/course/6393/",
+      "title": "超大规模集成电路CAD（金西）2018秋学生原帖 review-28212",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb93eda9c679a6957",
+      "url": "https://icourse.club/course/6790/",
+      "title": "集成电路设计（易波, 金西, 谢家纯）2018秋学生原帖 review-11643",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2c90455e444b57a1",
+      "url": "https://icourse.club/course/2529/",
+      "title": "微纳米加工工艺（金西） - USTC评课社区课程页（2012夏，暂无评价）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1b82239530ab076c",
+      "url": "https://icourse.club/course/6786/",
+      "title": "集成电路CAD（金西） - USTC评课社区课程页（2003春—2012秋，暂无评价）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7f22b0dd07c6292a",
+      "url": "https://icourse.club/course/18847/",
+      "title": "大规模集成电路工艺（金西） - USTC评课社区课程页（2018秋，暂无评价）",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:27:01.964Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E9%87%91%E8%A5%BF",
+      "status": "confirmed",
+      "basis": "课程搜索「金西」只有一位教师条目（teacher/57），共9门课，开课单位均为物理学系或物理学院，课程号分别为ELEC5303P01、00207801、ES3521201、00212801、00208001、203M22。"
+    },
+    {
+      "url": "https://icourse.club/teacher/57/",
+      "status": "confirmed",
+      "basis": "teacher/57 的9门课均以物理学系/物理学院为开课单位，与微电子学院简介中金西任「物理系SoC设计室负责人」一致；微电子学院简介邮箱jinxi@ustc.edu.cn与物理系副高级职称名录、物理系教学委员会名单中的金西一致；官方排课中金西的课程均为物理学系（departmentCode 002），课程002078参考资料列其《数字集成电路设计》教材，与简介所称出版教材对应；学生原帖点名金西讲可靠性设计、复习课。无同名冲突。"
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/jinxi/zh_CN/index.htm",
+      "status": "rejected",
+      "basis": "该教师主页系统账号显示职称高级工程师、学位学士，无院系、研究方向为空，授课信息0条，与学院页面副教授、博士生导师不一致，无法确认为同一人，未用于正文。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "超大规模集成电路工艺学",
+      "code": "ELEC5303P01",
+      "terms": [
+        "2019秋",
+        "2020秋",
+        "2021秋",
+        "2022秋",
+        "2023秋",
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/18474/"
+    },
+    {
+      "name": "集成电路设计",
+      "code": "00207801",
+      "terms": [
+        "2013秋",
+        "2014秋",
+        "2015秋",
+        "2016秋",
+        "2017秋",
+        "2018秋"
+      ],
+      "url": "https://icourse.club/course/6790/"
+    },
+    {
+      "name": "超大规模集成电路CAD",
+      "code": "ES3521201",
+      "terms": [
+        "2015秋",
+        "2016秋",
+        "2017秋",
+        "2018秋"
+      ],
+      "url": "https://icourse.club/course/6393/"
+    },
+    {
+      "name": "集成电路设计",
+      "code": "00207801",
+      "terms": [
+        "2019秋",
+        "2020秋",
+        "2021秋",
+        "2022秋"
+      ],
+      "url": "https://icourse.club/course/18281/"
+    },
+    {
+      "name": "集成电路设计",
+      "code": "00207801",
+      "terms": [
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/25784/"
+    },
+    {
+      "name": "微纳米加工工艺",
+      "code": "203M22",
+      "terms": [
+        "2012夏"
+      ],
+      "url": "https://icourse.club/course/2529/"
+    },
+    {
+      "name": "集成电路CAD",
+      "code": "00212801",
+      "terms": [
+        "2003春",
+        "2003秋",
+        "2004秋",
+        "2005秋",
+        "2006秋",
+        "2007秋",
+        "2008秋",
+        "2009秋",
+        "2010秋",
+        "2011秋",
+        "2012秋"
+      ],
+      "url": "https://icourse.club/course/6786/"
+    },
+    {
+      "name": "大规模集成电路工艺",
+      "code": "00208001",
+      "terms": [
+        "2018秋"
+      ],
+      "url": "https://icourse.club/course/18847/"
+    },
+    {
+      "name": "集成电路设计",
+      "code": "00207801",
+      "terms": [
+        "2023秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/23429/"
+    }
+  ]
+}

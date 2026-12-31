@@ -1,0 +1,684 @@
+{
+  "author": "TwinJades",
+  "overview": "裴曦是中国科学技术大学核科学技术学院的特任副研究员，教师主页标注学位为博士，学校教师名录与核科学技术学院教师列表中的条目都指向同一个个人主页。[1, 2, 3, 4]\n\n核医学物理研究所（INMP）网站的成员页也列有他，职称写作“副研究员”，公开邮箱为 xpei@ustc.edu.cn，教育背景为南京航空航天大学理学学士、中国科学院大学核能科学与工程博士，研究领域为“智能优化方法、放射治疗计划设计与优化等关键技术研究”；页面还称他主持并参与包括自然科学基金等多项科研项目，在学术刊物和国际会议上累计发表研究论文二十余篇。[5] 有一处公开信息不一致值得留意：核医学物理研究所“师资队伍”汇总表把他的单位一栏填为“安徽慧软科技有限公司”，而学校教师主页系统与学院教师名录列的是核科学技术学院。如果你关心他的校内人事关系或团队归属，建议直接向本人或学院确认。[6, 1, 2]",
+  "sections": [
+    {
+      "title": "研究方向与成果",
+      "text": "他公开的科研项目集中在放射治疗（放疗）计划优化和放疗数据软件上。个人主页“科研项目”栏有两条记录，状态都标为“进行”：一项是“基于粒子群算法的质子调强放疗鲁棒优化方法研究”，属安徽省自然科学基金，批准号 1908085MA27，2019 年 3 月立项，计划 2022 年 6 月完成，资助 10 万元；另一项是“放射治疗数据管理和智能软件”，属企事业单位委托的横向项目，编号 KD1712190409，2017 年 9 月立项，计划 2019 年 9 月完成，资助 30 万元。两条信息均发布于 2021 年 7 月，计划完成时间早已过去，状态栏可能没有及时更新，不宜直接理解为他眼下仍在执行的新课题。[7, 8, 9]\n\n从论文能更具体地看到他研究的问题。调强放疗（IMRT）计划需要在肿瘤靶区剂量和正常器官保护之间反复权衡，人工制定费时且依赖物理师经验；用深度学习预测三维剂量来辅助自动计划，又会遇到预测值本身有偏差、不完全符合临床最优的问题。在 2021 年发表于《中华放射医学与防护杂志》的《基于三维预测剂量的自调节调强放疗自动计划方法》中，裴曦是通信作者，署名单位为中国科学技术大学核科学技术学院，作者贡献声明写明他与徐榭负责研究设计、技术指导和论文修改。该方法先用 3D U-Res-Net_B 网络预测三维剂量分布，再在直接子野优化每次迭代中比较当前计算剂量与预测剂量，在靶区取两者中较高、在危及器官取两者中较低的剂量作为当次调节目标，然后继续优化。研究基于核医学物理研究所联合开发的商用放疗计划软件 DeepPlan 实现，在 30 例直肠癌术后病例上测试：自动计划靶区达到 100% 处方剂量的体积占比（V100%）均值为 94.67%，与临床计划的 95.03% 差异无统计学意义，小肠、膀胱、股骨头等部分剂量指标低于预测值和临床值。这项研究与医院放疗科（中科大附属第一医院、安徽省肿瘤医院）及软件企业合作者共同完成，偏算法与临床应用结合。[10]\n\n专利方面，个人主页列出 3 项：2019 年公开的“一种基于卷积神经网络的 CT 影像分类方法、装置及介质”（申请号 201910382463.1）和“一种基于多序列 MRI 的 sCT 生成方法”（申请号 201910382461.2），列表里均由裴曦署名在前、与徐榭共同署名；另有 2009 年公开的“一种多叶准直器静态调强叶片序列算法”（申请号 200910116119.4），裴曦为 8 位共同发明人之一。[11] 研究所 2025 年的一则新闻称，他参与发明的“用于近距离放射治疗的冷阴极 X 射线球管”获得专利授权，该专利针对近距离放疗放射源成本高、能量固定的限制。[12] 研究所 2026 年的 AAPM 年会投稿列表中，Xi Pei 出现在质子治疗虚拟源模型多中心验证和 BNCT 剂量计算两篇摘要的作者名单里。[13] 整体来看，他的公开工作偏向数值优化、医学影像处理与放疗计划软件的工程实现。"
+    },
+    {
+      "title": "课程与学生评价",
+      "text": "个人主页的“授课信息”栏目前没有记录。[14] 在 USTC 评课社区按“裴曦”检索课程和教师，显示没有匹配；按姓名检索点评时，页面提示没有完全相同的结果，只列出 6 条“读音或写法相近”的点评，分别挂在《计算物理B（张仁友, 吴雨生）》《药物化学（顾振华）》《大学物理-基础实验B》《力学A（毛文哲）》《例说民法（卜英浩）》《物理有机化学（宋钦华）》名下。逐一核对这些课程页后，授课教师名单中都没有裴曦。[15, 16, 17, 18, 19, 20, 21, 22] 再按姓氏“裴”扩大检索，点评 26 条（3 页）与课程 34 门（4 页）涉及的是裴刚、裴晓鹏、裴端卿、裴世兰、裴元吉等其他教师，以及裴礼文、裴坚编写的教材和裴蜀定理，与裴曦无关。[23, 24]\n\n同方向的课程也不能混用：《放射治疗物理原理》的页面列的是唐泽波、杨益东、刘慧或左阳等，《放射治疗剂量学与计划设计》列的是吴爱东（其中 2023 春页面另列平台占位项“特邀教师”），《医学物理和放射医学前沿》列的是杨益东、闻捷、刘慧、卢晓明或梁文轩等，教师名单中都没有裴曦；其中《放射治疗物理原理》合并页唯一的 1 条点评来自 2022 秋，只谈上述授课教师和助教，不能算到他头上。[25, 26, 27, 28, 29, 30, 31]\n\n因此，目前未纳入可核实的学生评价。2024 年、2025 年和 2026 年（截至 2026 年 12 月 31 日）都没有可归属于裴曦本人的学生亲历点评样本，无法据此说明他的课堂节奏、作业与考试负担或学生分歧。这反映的是评课社区收录与个人主页公开授课信息的限制，不等于断定他没有开课或从未有学生评价；合授课程里未点名他的部分，以及占位条目“特邀教师”，也不能默认算到他头上。[15, 25, 29]"
+    },
+    {
+      "title": "招生与联系信息",
+      "text": "个人主页的“研究领域”“论文成果”“招生信息”“学生信息”栏目均显示为空或 0 条，学校教师名录数据也未标注其硕士生导师或博士生导师身份；2026 年中国科大招生导师一览表中同样检索不到“裴曦”。这些只说明公开页面没有给出招生信息，不能据此断定他没有招生资格；有意报考或进组做科研的学生，需直接向本人或核科学技术学院核实当年的招生资格、招收方式与名额。[32, 33, 34, 35, 36, 1]\n\n公开联系方式来自研究所成员页：邮箱 xpei@ustc.edu.cn，地址为合肥市黄山路 443 号中国科大西区科技实验楼东 12 层。[5] 主页上研究领域、论文与招生几栏都没有填写，联系时可以直接问清他目前是否在学院内指导学生、课题偏算法还是偏临床物理，以及与企业合作的放疗软件项目学生能否参与。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sfc6f967518da5fdc",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "content_hash": "848f870dd5b0721d220bc9dad61b8c925f39e74fc723069daf2c65e7a1c1f520",
+      "coverage": "structured",
+      "evidence_hash": "5024759d3b30f08bdddc9e90154589610f1b0d8ce705a4e251c561408f7e047d"
+    },
+    {
+      "source_id": "sc50d06863a55145f",
+      "url": "https://faculty.ustc.edu.cn/unit_teacherlist.jsp?PAGENUM=5&id=1018&lang=zh_CN&st=0&totalpage=5&urltype=tsites.CollegeTeacherList&wbtreeid=1003",
+      "title": "核科学技术学院教师列表-中国科学技术大学教师个人主页系统",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s33bbcb926740629a",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:51.974Z",
+      "content_hash": "e398be0096a0664246d57d871e569d33e78bd37481a6962f4900ae75ba97eba1",
+      "coverage": "full",
+      "evidence_hash": "ddbd885d0c2dc748fb42276f470d6664f94a03ec379cc225e4260641b869b71e"
+    },
+    {
+      "source_id": "sc7e46550a152da5c",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/jsxx/59241/jsxx/jsxx.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--教师详细",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdc667387902f83c0",
+      "url": "http://inmp.ustc.edu.cn/2021/0427/c25802a482503/page.htm",
+      "title": "裴曦",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb77b5b54f1a96add",
+      "url": "https://inmp.ustc.edu.cn/22881/list.htm",
+      "title": "师资队伍",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1575daaeaf53b7d8",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf821bd4ecab71de7",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/content/13258.htm",
+      "title": "中国科学技术大学 裴曦--中文主页-- 基于粒子群算法的质子调强放疗鲁棒优化方法研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5bfd53ea0bd6e05b",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/content/18130.htm",
+      "title": "中国科学技术大学 裴曦--中文主页-- 放射治疗数据管理和智能软件",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa5626f7605fd0c43",
+      "url": "https://www.cjrmp.net/html/2021/6/20210608.htm",
+      "title": "基于三维预测剂量的自调节调强放疗自动计划方法",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1c029a6187f7fed7",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/zlcg/59245/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4ecc3237d4f2d5bc",
+      "url": "https://inmp.ustc.edu.cn/2025/0722/c22884a692345/page.htm",
+      "title": "核医学物理研究所获冷阴极X射线球管专利授权",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0ca8953fc710f7fd",
+      "url": "http://inmp.ustc.edu.cn/2026/0427/c22884a736065/page.htm",
+      "title": "核医学物理研究所将在第68届AAPM年会上展示多项放射治疗研究成果",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s960733e9f5225ca9",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/skxx/59250/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s12048d4016f12b7a",
+      "url": "https://icourse.club/search/?q=%E8%A3%B4%E6%9B%A6",
+      "title": "搜索点评「裴曦」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s37dc1efe98686e2a",
+      "url": "https://icourse.club/search/?q=%E8%A3%B4%E6%9B%A6&noredirect=True",
+      "title": "您的搜索「裴曦」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc41d4fc4aff8733b",
+      "url": "https://icourse.club/course/18285/",
+      "title": "计算物理B（张仁友, 吴雨生） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ee80c3e00856e60",
+      "url": "https://icourse.club/course/5998/",
+      "title": "药物化学（顾振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sede93301507aeb7e",
+      "url": "https://icourse.club/course/24426/",
+      "title": "大学物理-基础实验B（王晓方, 张增明, 蔡俊...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s51f90495180b9441",
+      "url": "https://icourse.club/course/23761/",
+      "title": "力学A（毛文哲） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5e996cc2d0e62efd",
+      "url": "https://icourse.club/course/484/",
+      "title": "例说民法（卜英浩） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2c53d6c6e9001315",
+      "url": "https://icourse.club/course/4309/",
+      "title": "物理有机化学（宋钦华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s307b48d0803eabcd",
+      "url": "https://icourse.club/search-reviews/?q=%E8%A3%B4",
+      "title": "搜索点评「裴」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc586262536020231",
+      "url": "https://icourse.club/search/?q=%E8%A3%B4&noredirect=True",
+      "title": "搜索课程「裴」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sed7e787636389a28",
+      "url": "https://icourse.club/course/21853/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东, 刘慧） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0467636368ad54f1",
+      "url": "https://icourse.club/course/25576/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东, 左阳...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s59e8d6dc77a16a01",
+      "url": "https://icourse.club/course/27240/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa0aa22a299d4b260",
+      "url": "https://icourse.club/course/22960/",
+      "title": "放射治疗剂量学与计划设计（吴爱东） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s08695a0469c366b6",
+      "url": "https://icourse.club/course/23145/",
+      "title": "放射治疗剂量学与计划设计（吴爱东, 特邀教师） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9f6ac709d5abd8ef",
+      "url": "https://icourse.club/course/25436/",
+      "title": "医学物理和放射医学前沿（杨益东, 闻捷, 刘慧...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se3035706560d354e",
+      "url": "https://icourse.club/course/22966/",
+      "title": "医学物理和放射医学前沿（杨益东, 闻捷, 卢晓明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5a576726a02d5199",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/yjgk/59243/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s92f36f974a0e69f9",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/lwcg/59244/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1116f6cfe7483ca2",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/zsxx/59253/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s664293ed952763a3",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/xsxx/59254/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9ded91a13bd153e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.170Z",
+  "verified_at": "2026-12-31T05:40:36.365Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "a1a24860aafd8667ca755c543eb45f8656ecb16ce5c20077c48ad653aef8808a",
+  "audit": "2026-12-31 由统领与三位独立作者（kimi、qwen4、minimax，均 high）分头用 read/web_search 核对，统领复核全部正文事实。教师名录第 23 页 JSON 中裴曦条目（a=2821，unit=核科学技术学院，prorank=特任副研究员，sex=男，gtutor 与 doctorTutor 为空，URL 指向 peixi）；学院教师列表第 5/5 页同条；个人主页及子页确认学位博士、职称特任副研究员，研究领域/论文成果/著作成果/授课信息/招生信息/学生信息/教学资源/教学成果/获奖信息/教师博客均为空或 0 条，科研项目 2 条（均发布 2021-07-24，状态“进行”但计划完成于 2019、2022 年），专利 3 条；核医学物理研究所成员页与师资队伍表确认副研究员、xpei@ustc.edu.cn、南京航空航天大学理学学士与中国科学院大学核能科学与工程博士、研究领域智能优化方法/放射治疗计划设计与优化，师资表单位栏写安徽慧软科技有限公司（与学院名录不一致，已成稿保留）；2021 年《中华放射医学与防护杂志》论文页核对通信作者、单位、作者贡献、30 例直肠癌病例与 V100% 94.67% vs 95.03% 等数字；INMP 2025 专利新闻与 2026 AAPM 投稿表核对两处成果。评课社区：按“裴曦”搜课程/教师 0 匹配，搜点评仅 1 页 6 条模糊结果（均为其他教师课程，逐一核对原页排除，无第 2 页）；按“裴”搜点评 3 页 26 条、课程 4 页 34 门均为其他教师或教材/定理；同方向课程 21853、25576、27240、22960、23145、25436、22966 及 19020、18373、20694 等逐页核对教师名单均无裴曦；可归属学生原帖 0 条（2024、2025、2026 均 0），正文按“未纳入可核实的学生评价”表述，未使用平台 AI 总结、评分推测或转载原文。招生导师一览表 2026 全页 805,850 字节检索无“裴曦”（同页有“裴仁军”“裴浩东”）。部分非核心候选课程页（5998、24426、23761、484、4309）由作者逐一打开并以全文检索确认无“裴曦”，统领复核其搜索页标题与作者核查记录。所有参与者全程仅用 read/web_search/只读 HTTP，未创建浏览器标签页，无残留。",
+  "library": [
+    {
+      "id": "s948726bcf3a77b33",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=23&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 23 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.889Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s45fa8103a42dfdbf",
+      "url": "https://faculty.ustc.edu.cn/unit_teacherlist.jsp?PAGENUM=5&id=1018&lang=zh_CN&st=0&totalpage=5&urltype=tsites.CollegeTeacherList&wbtreeid=1003",
+      "title": "核科学技术学院教师列表-中国科学技术大学教师个人主页系统",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5c80cfda64b49322",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:51.974Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbff41b81d50eaa5e",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/jsxx/59241/jsxx/jsxx.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--教师详细",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s260225163e436a34",
+      "url": "http://inmp.ustc.edu.cn/2021/0427/c25802a482503/page.htm",
+      "title": "裴曦",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5673ffc7bb8f3373",
+      "url": "https://inmp.ustc.edu.cn/22881/list.htm",
+      "title": "师资队伍",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s04fc47f9ef30de8a",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3ef4d48957872bf4",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/content/13258.htm",
+      "title": "中国科学技术大学 裴曦--中文主页-- 基于粒子群算法的质子调强放疗鲁棒优化方法研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf92bcd546536b966",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/kyxm/59247/content/18130.htm",
+      "title": "中国科学技术大学 裴曦--中文主页-- 放射治疗数据管理和智能软件",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2ac9a83a77c9e543",
+      "url": "https://www.cjrmp.net/html/2021/6/20210608.htm",
+      "title": "基于三维预测剂量的自调节调强放疗自动计划方法",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s808546f764cc792c",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/zlcg/59245/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--专利",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s86754c25ae1aab38",
+      "url": "https://inmp.ustc.edu.cn/2025/0722/c22884a692345/page.htm",
+      "title": "核医学物理研究所获冷阴极X射线球管专利授权",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc53b9be3384b7306",
+      "url": "http://inmp.ustc.edu.cn/2026/0427/c22884a736065/page.htm",
+      "title": "核医学物理研究所将在第68届AAPM年会上展示多项放射治疗研究成果",
+      "kind": "lab",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd010916ac30002d3",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/skxx/59250/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s07b52159377075e3",
+      "url": "https://icourse.club/course/18285/",
+      "title": "计算物理B（张仁友, 吴雨生） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb587c100a10fc3bc",
+      "url": "https://icourse.club/course/5998/",
+      "title": "药物化学（顾振华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1d09fae4fb43e574",
+      "url": "https://icourse.club/course/24426/",
+      "title": "大学物理-基础实验B（王晓方, 张增明, 蔡俊...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd5e49a29c7ab14e7",
+      "url": "https://icourse.club/course/23761/",
+      "title": "力学A（毛文哲） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se0403ed0c13a9744",
+      "url": "https://icourse.club/course/484/",
+      "title": "例说民法（卜英浩） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4b4c13b759a599b8",
+      "url": "https://icourse.club/course/4309/",
+      "title": "物理有机化学（宋钦华） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5bcb5c7594df1ca9",
+      "url": "https://icourse.club/course/21853/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东, 刘慧） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s6ffe8b32deb717b0",
+      "url": "https://icourse.club/course/25576/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东, 左阳...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa9a0163c9d10a553",
+      "url": "https://icourse.club/course/27240/",
+      "title": "放射治疗物理原理（唐泽波, 杨益东） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7f39ea83e8ec5357",
+      "url": "https://icourse.club/course/22960/",
+      "title": "放射治疗剂量学与计划设计（吴爱东） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s71d9736612dc9d40",
+      "url": "https://icourse.club/course/23145/",
+      "title": "放射治疗剂量学与计划设计（吴爱东, 特邀教师） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb128781aeb57c8cc",
+      "url": "https://icourse.club/course/25436/",
+      "title": "医学物理和放射医学前沿（杨益东, 闻捷, 刘慧...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8d114d32be573537",
+      "url": "https://icourse.club/course/22966/",
+      "title": "医学物理和放射医学前沿（杨益东, 闻捷, 卢晓明...） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9293e41c30be3296",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/yjgk/59243/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf020e09318c4998d",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/lwcg/59244/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--论文成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80d5d62f04ee1979",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/zsxx/59253/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sdd65db02ae9b9c1b",
+      "url": "https://faculty.ustc.edu.cn/peixi/zh_CN/xsxx/59254/list/index.htm",
+      "title": "中国科学技术大学 裴曦--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a2cdee701de394",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:40:36.365Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E8%A3%B4%E6%9B%A6&noredirect=True",
+      "status": "rejected",
+      "basis": "按全名检索课程/教师返回 0 匹配；个人主页授课信息 0 条，评课社区无裴曦教师页或名下课程页。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E8%A3%B4%E6%9B%A6",
+      "status": "rejected",
+      "basis": "全名点评检索只有 1 页 6 条“读音或写法相近”结果，分属计算物理B、药物化学、大学物理-基础实验B、力学A、例说民法、物理有机化学；逐一核对原课程页，教师名单与内容均无裴曦，不能归属。"
+    },
+    {
+      "url": "https://icourse.club/course/21853/",
+      "status": "rejected",
+      "basis": "放射治疗物理原理合并页教师为唐泽波、杨益东、刘慧，无裴曦；页面唯一 1 条点评来自 2022 秋，只谈上述教师与助教。"
+    },
+    {
+      "url": "https://icourse.club/course/23145/",
+      "status": "rejected",
+      "basis": "放射治疗剂量学与计划设计 2023 春页面教师为吴爱东与平台占位项“特邀教师”，无姓名可归属，不能推断为裴曦。"
+    }
+  ],
+  "courses": []
+}

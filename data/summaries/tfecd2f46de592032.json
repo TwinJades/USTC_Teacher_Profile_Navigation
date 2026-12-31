@@ -1,0 +1,161 @@
+{
+  "author": "TwinJades",
+  "overview": "侯丽是中国科学技术大学公共管理学院的特任副研究员，2026年12月起在学院任职，研究方向为空间计量、区域治理和政策评估[1][2]。学院师资名单和她的个人页职称栏写作“特任副研究员”，个人页经历栏则写作“特聘副研究员”；页面上留的邮箱是 houli@ustc.edu.cn[1][2]。\n\n她此前的学习和工作都在统计学领域：2017年9月至2024年3月在中国科学技术大学统计金融系攻读理学博士，2022年12月至2023年12月赴加拿大约克大学数学与统计系联合培养，2024年5月至2026年12月在中国科学技术大学统计与金融系做博士后[1]。管理学院英文师资页仍保留着她博士后阶段的条目，写明所属统计与金融系、学科为概率论与统计、2024年入职，邮箱与现在相同，可以对应她转入公共管理学院之前的身份[3]。",
+  "sections": [
+    {
+      "title": "研究的问题",
+      "text": "她列出的两篇代表性论文都围绕空间动态面板数据模型。这类数据同时包含多个地区（或网络节点）和多个时期的观测，地区之间以及前后期之间会相互影响，普通面板回归处理不了这种依赖。页面写明的应用方向是宏观经济、区域治理和政策评估[1]。\n\n2020年发表在 PNAS 的论文由 Jin, B.、Wu, Y.、Rao, C. R. 与她合作完成，她排第四作者。针对一般空间动态面板数据模型，论文没有沿用两阶段最小二乘、拟极大似然或广义矩估计，而是用空间权重矩阵的特征值和特征向量直接构造一致的最小二乘估计量，证明估计量在较温和条件下一致且渐近正态，再用模拟研究和实际数据例子展示方法的表现[4]。\n\n2024年发表在 Journal of Econometrics 的论文她是第一作者，把问题推进到高维情形。原来的特征分解做法要求空间权重矩阵的特征值和特征向量都是实数，对应无向关系；这篇改用复最小二乘估计，使方法也能处理有向网络的时空数据。论文还提出复正交贪心算法做变量选择并分析其收敛性质，并把固定效应纳入模型、给出相应的模型变换。摘要点到的应用背景包括流行病学和社会网络分析[5]。\n\n项目方面，她主持国家自然科学基金青年项目（2027—2029）、安徽省自然科学基金青年项目（2025—2027）、中国博士后科学基金第79批面上资助（2026—2027）和校青年创新基金项目（2026—2027）各一项，另参与一项国家自然科学基金重大项目（2025—2029）[1]。"
+    },
+    {
+      "title": "授课与学生评价",
+      "text": "截至2026年12月30日，在USTC评课社区精确搜索“侯丽”，没有匹配到任何课程或教师条目[6]；用姓名搜索点评，站点提示没有找到完全匹配的结果，列出的127条都是读音或写法相近的其他课程点评[7]。因此这里未纳入可核实的学生评价，也没有她的课程页可以参照。她2024年至2026年主要在统计与金融系做博士后、2026年12月才转入公共管理学院，公开页面也没有列出主讲课程；但查不到评价不等于她从未授课，更不能据此判断课堂节奏、作业量或给分[1]。\n\n学院页面没有写研究生招生、科研助理或本科进组的名额信息[1]。想了解是否开课或能否进组，可以直接用页面上的邮箱 houli@ustc.edu.cn 询问；从研究方向看，对空间计量、面板数据、统计推断和政策评估分析感兴趣的学生更容易对上她的题目[1]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s6ff0361270e0333c",
+      "url": "http://sppm.ustc.edu.cn/2026/1023/c29507a756964/page.htm",
+      "title": "公共管理学院 · 师资队伍",
+      "fetched_at": "2026-12-30T11:40:33.576Z",
+      "content_hash": "27a6f3c53acf4c863c7e7884d905d0ca4017921438ee0bea8155b5341c59a2c2",
+      "coverage": "full",
+      "evidence_hash": "62f9891d25da6bfedaf86c66402e39400cf6f6fa3a6549fbb3e2568dbc6ff7d6"
+    },
+    {
+      "source_id": "s1b48ef3cdb715e29",
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "title": "公共管理学院 · 师资队伍",
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "content_hash": "0ac79f6c9541445f1abc26112330148a6d212b4f53f6aceea749b959741f34c4",
+      "coverage": "structured",
+      "evidence_hash": "4bbedc3352088efb1680bdaf4b9541161e454bdbb4631759bee6fcd82cb07278"
+    },
+    {
+      "source_id": "s9ebb391f4db1d866",
+      "url": "https://bs.ustc.edu.cn/english/profile-2368.html",
+      "title": "HOU Li | The School of Management, USTC",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8062ec4cd7bbfe83",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32094164/",
+      "title": "Estimation and model selection in general spatial dynamic panel data models - PubMed",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2e42f67557a5b389",
+      "url": "https://ideas.repec.org/a/eee/econom/v238y2024i2s0304407623003214.html",
+      "title": "Estimation and variable selection for high-dimensional spatial dynamic panel data models | IDEAS/RePEc",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s73790e471fe4d1d5",
+      "url": "https://icourse.club/search/?q=%E4%BE%AF%E4%B8%BD&noredirect=True",
+      "title": "您的搜索「侯丽」没有匹配到任何课程或老师 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8bd851bd699996e2",
+      "url": "https://icourse.club/search/?q=%E4%BE%AF%E4%B8%BD",
+      "title": "搜索点评「侯丽」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:35.790Z",
+  "verified_at": "2026-12-30T12:04:01.347Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "2e3b069f00f4810a0e860c61a9bdb84e45ad7a9355ba82edcc4a3985873f3b0c",
+  "audit": "本次为侯丽（tfecd2f46de592032）首版：统领独立打开清单全部URL（[1]师资队伍页、[2]公共管理学院个人页、[3]评课社区搜索入口）及全部正文引用页，并逐页核对评课社区检索：精确姓名“侯丽”无课程/教师匹配（0门课、0位教师）；点评搜索127条/13页均为模糊相近结果、无完全匹配且无正文提及；姓氏“侯”112门课/12页、公共管理课程48门/5页（均“暂无评价”）、“侯老师”点评检索及pi-review均无侯丽。身份依据：个人页（特任副研究员，houli@ustc.edu.cn，2026.12起公共管理学院，2024.05—2026.12统计与金融系博士后）与管理学院英文师资页（HOU Li，Postdoctoral Fellow，统计学与金融系，2024年入职，同邮箱）互证；个人页职称栏/师资名单写“特任副研究员”，经历栏写“特聘副研究员”，正文已注明。两篇代表作经PubMed（PNAS 2020, 117(10):5235-5241，作者Jin B/Wu Y/Rao CR/Hou L）与RePEc（JE 2024, 238(2):105605，Hou L/Jin B/Wu Y）核对。限制：管理学院中文页返回无权限；教务处开课查询403；学院页无课程、招生与名额信息；2024—2026年可归属学生原帖0条，正文写“未纳入可核实的学生评价”，未写成无人评价。三位独立作者稿均亲自联网核查，未使用平台AI或评分推测。",
+  "library": [
+    {
+      "id": "sfecd2f46de592032",
+      "url": "http://sppm.ustc.edu.cn/2026/1023/c29507a756964/page.htm",
+      "title": "公共管理学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:33.576Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s66bc9698bad96749",
+      "url": "https://sppm.ustc.edu.cn/szdw_35641/list.htm",
+      "title": "公共管理学院 · 师资队伍",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:56.950Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s832b8e1720b25a31",
+      "url": "https://bs.ustc.edu.cn/english/profile-2368.html",
+      "title": "HOU Li | The School of Management, USTC",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9a92af31b21b62af",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32094164/",
+      "title": "Estimation and model selection in general spatial dynamic panel data models - PubMed",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9f92814ddfc489d1",
+      "url": "https://ideas.repec.org/a/eee/econom/v238y2024i2s0304407623003214.html",
+      "title": "Estimation and variable selection for high-dimensional spatial dynamic panel data models | IDEAS/RePEc",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-30T12:04:01.347Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E4%BE%AF%E4%B8%BD&noredirect=True",
+      "status": "rejected",
+      "basis": "评课社区按全名“侯丽”精确检索课程与教师返回“没有匹配到任何课程或老师”，未产生评课教师页候选；点评检索仅返回127条读音或写法相近的其他课程点评（13页逐页核对，无一提及侯丽）；姓氏“侯”全部112门课、“公共管理”48门课与pi-review检索均无其条目，无同名候选可归属。"
+    }
+  ],
+  "courses": []
+}

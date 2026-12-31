@@ -1,0 +1,196 @@
+{
+  "author": "TwinJades",
+  "overview": "姚汉逊列名于中国科学技术大学工程科学学院近代力学系教授名录，系主页介绍其为特任教授、博士生导师，2025 年起在科大工作，研究方向包括流体力学、CFD 与湍流理论 [1, 2]。他 2010–2014 年就读于中国海洋大学物理系，2015–2017 年在悉尼大学航空工程系攻读研硕（导师 Ben Thornber），2018–2022 年在伦敦帝国理工学院航空工程系获博士（导师 George Papadakis），2022–2025 年在约翰斯·霍普金斯大学机械工程系及数据密集型工程与科学研究所做博士后（合作导师 Charles Meneveau）[2]。",
+  "sections": [
+    {
+      "title": "研究：湍流中的跨尺度能量传递",
+      "text": "湍流研究的一个核心问题是能量如何在不同尺度之间传递。博士阶段，他在帝国理工主要研究边界层旁路转捩（bypass transition），分析转捩边界层中的跨尺度能量传递，以及层流/湍流界面在尺度间能量传递中的作用，相关成果发表于 2022、2023 年的《Journal of Fluid Mechanics》[2]。\n\n在约翰斯·霍普金斯大学做博士后期间，他的工作转向各向同性湍流的统计理论。2024 年《Physical Review Letters》论文检验了 Kolmogorov 于 1962 年提出的精细相似假设（KRSH）能否直接用于尺度间的能量传递：他与合作者利用约翰斯·霍普金斯湍流数据库（JHTDB）的高分辨率模拟数据，统计了约 200 万个随机分布、不同半径球体内流体的平均行为，发现正向级串和偶尔出现的反向级串（能量从小尺度传向大尺度）都符合 KRSH [2, 3]。Physics Magazine 在 2024 年 4 月的报道中指出，反向级串对应局地负的能量耗散率，而热力学第二定律只适用于平衡系统，这一结果把湍流与熵联系起来，提示非平衡统计力学可以作为描述湍流的理论框架 [3]。同一研究方向上，系主页还列出 2023 年《Journal of Fluid Mechanics (Rapids)》关于各向同性湍流中熵与涨落关系的论文（获 JFM Emerging Scholar Best Paper Runner-up 奖）、2024 年《Journal of Fluid Mechanics》比较结构函数与滤波两种表述下局地能量级串率的论文、2025 年《Journal of Turbulence》分析各向同性湍流惯性区正向与反向级串区域间歇性的论文，以及 2026 年《Philosophical Transactions of the Royal Society A》上的拉格朗日有限时间平均涨落关系论文（主页标注为专题邀稿）[2, 4]。系主页还提到，他的成果发表于 PRL、JFM、JFM (Rapid)、Philosophical Transactions A、PRF、Journal of Turbulence 等期刊，并担任 JFM 等期刊审稿人；其湍流理论与统计力学工作获得 Corrsin–Kovasznay Outstanding Paper Award [2]。\n\n湍流建模与湍流大数据也是系主页列出的方向，具体涉及直接数值模拟（DNS）、大涡模拟（LES）、边界层转捩模型和湍流数据库；环境流体方向包括二维湍流、Rayleigh–Bénard 对流、大气边界层和磁流体 [2]。Google Scholar 收录的工作中，可以看到他 2017 年关于 Spalart–Allmaras 湍流模型的局部关联转捩模型论文，2024 年关于稳定大气边界层数据集中能量级串与浮力损失的 AGU 会议摘要，以及 2025 年关于风电场大涡模拟数据库 JHTDB-wind 的论文 [4]。2026 年，他与 W. Zhang 合作挂出预印本，从几何力学角度讨论湍流实空间中的能量传递 [2, 4]。他的 Google Scholar 页面目前仍标注单位为 JHU，截至 2026 年 12 月 31 日显示总被引 158 次、h 指数 7；这些只是该平台的收录与计数口径 [4]。"
+    },
+    {
+      "title": "课程与学生评价",
+      "text": "公开来源没有列出姚汉逊的主讲课程、课号或开课学期 [2, 4]。近代力学系的“主干课程”页面只列出课程名称和内容简介，没有任课教师名单 [5]。截至 2026 年 12 月 31 日，在 USTC 评课社区按姓名检索，课程搜索没有完全匹配的结果，点评搜索也没有匹配到任何点评 [6, 7]。因此本文未纳入可核实的学生评价，课堂节奏、作业量、考试形式和给分情况都没有可引用的学生反馈；这仅反映公开平台的收录情况，不等于他没有授课，现有资料也不足以判断他目前是否承担课程。"
+    },
+    {
+      "title": "本科生参与与招生",
+      "text": "系主页写明，课题组欢迎本科生加入研究，并常年招收硕士、博士、博士后、副研究员等，欢迎邮件联系 [2]。这是主页的表述，页面没有给出年度名额或具体进组要求。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "sdfb20a986b909e61",
+      "url": "https://mech.ustc.edu.cn/4590/list.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-29T16:45:54.636Z",
+      "content_hash": "fe0d06446a7693b133913acb7e2cc544e8489793451da61297baca59266b6242",
+      "coverage": "structured",
+      "evidence_hash": "0cac0cecfcdb884280566f84bcaf3f057445849b4c936f6efbc61ef8c11bb92c"
+    },
+    {
+      "source_id": "s92f7f5944a404088",
+      "url": "https://mech.ustc.edu.cn/2025/0728/c4590a692868/page.htm",
+      "title": "工程科学学院 · 教授",
+      "fetched_at": "2026-12-30T11:41:01.786Z",
+      "content_hash": "3e5210da3cea043216ec5de7e644c325550c839d049b5dfcb958ccf757af72b3",
+      "coverage": "full",
+      "evidence_hash": "1dc2c5c364af1db4da1bdff8362219646848976fb3ff3b1ec335c9278f57308e"
+    },
+    {
+      "source_id": "se708df6cd770f586",
+      "url": "https://physics.aps.org/articles/v17/s45",
+      "title": "Link Verified between Turbulence and Entropy — Physics Magazine",
+      "kind": "other",
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc1f278f257461d20",
+      "url": "https://scholar.google.com/citations?user=DM2CrqkAAAAJ&hl=en",
+      "title": "Hanxun Yao - Google Scholar",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfa801c72f104d22d",
+      "url": "https://mech.ustc.edu.cn/4578/list.htm",
+      "title": "主干课程 — 中国科学技术大学近代力学系",
+      "kind": "teaching",
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd09a230c6077f69d",
+      "url": "https://icourse.club/search/?q=%E5%A7%9A%E6%B1%89%E9%80%8A",
+      "title": "搜索课程「姚汉逊」 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6bda95e4095807d2",
+      "url": "https://icourse.club/search-reviews/?q=%E5%A7%9A%E6%B1%89%E9%80%8A",
+      "title": "您的搜索「姚汉逊」没有匹配到任何点评 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.443Z",
+  "verified_at": "2026-12-31T06:23:18.711Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "f5f5f8d01a6253ea071ce9009416506e7dd8447701c349be661caa176041d1f3",
+  "audit": "逐条打开清单 5 条链接：教授名录第 1 页第 6 条为姚汉逊（条目日期 2025-07-28），指向其个人主页；主页写明近代力学系特任教授、博士生导师、2025 至今任职、教育与论文经历，并给出 Google Scholar 链接；Scholar（user=DM2CrqkAAAAJ，单位 JHU）论文、合作者与主页逐一对应，确认同一人；ResearchGate 返回 HTTP 403（Cloudflare/DataDome），未读取、未引用；评课社区按姓名检索课程无完全匹配，仅 7 门杨焕雄物理类课程（逐一核对后全部排除），点评搜索 0 条，无教师页、无课程页；另核对了 7 门候选课程及“姚寒晖”教师页以确认检索会索引任课教师姓名；另读系主页“主干课程”页（无任课教师名单）、Physics Magazine 报道与两篇 arXiv 摘要以核对研究表述；有效可归属学生原帖 0 条，2024、2025、2026 年均无。",
+  "library": [
+    {
+      "id": "s20943df0e2981969",
+      "url": "https://mech.ustc.edu.cn/4590/list.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.636Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbbe113449f706da8",
+      "url": "https://mech.ustc.edu.cn/2025/0728/c4590a692868/page.htm",
+      "title": "工程科学学院 · 教授",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:41:01.786Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9706f8a5846f0cd4",
+      "url": "https://physics.aps.org/articles/v17/s45",
+      "title": "Link Verified between Turbulence and Entropy — Physics Magazine",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sad882b0d48e475ea",
+      "url": "https://scholar.google.com/citations?user=DM2CrqkAAAAJ&hl=en",
+      "title": "Hanxun Yao - Google Scholar",
+      "kind": "academic",
+      "navigation": true,
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s15bfd8db9a345103",
+      "url": "https://mech.ustc.edu.cn/4578/list.htm",
+      "title": "主干课程 — 中国科学技术大学近代力学系",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:23:18.711Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%A7%9A%E6%B1%89%E9%80%8A",
+      "status": "rejected",
+      "basis": "按姓名检索无完全匹配；USTC 评课社区无姚汉逊教师页，站点内检索仅返回 7 门杨焕雄的物理类课程，均与姚汉逊无关。"
+    },
+    {
+      "url": "https://icourse.club/course/4765/",
+      "status": "rejected",
+      "basis": "《电动力学（杨焕雄）》，授课教师仅杨焕雄，非姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/4458/",
+      "status": "rejected",
+      "basis": "《现代数学物理方法（杨焕雄）》，授课教师仅杨焕雄，非姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/24628/",
+      "status": "rejected",
+      "basis": "《量子力学A（杨焕雄, 陈晨）》，合授名单无姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/12793/",
+      "status": "rejected",
+      "basis": "《量子力学A（杨焕雄）》，授课教师仅杨焕雄，非姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/21755/",
+      "status": "rejected",
+      "basis": "《电动力学（杨焕雄, 潘海俊）》，合授名单无姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/6657/",
+      "status": "rejected",
+      "basis": "《量子力学B（杨焕雄）》，授课教师仅杨焕雄，非姚汉逊。"
+    },
+    {
+      "url": "https://icourse.club/course/6668/",
+      "status": "rejected",
+      "basis": "《量子力学C（杨焕雄）》，授课教师仅杨焕雄，非姚汉逊。"
+    }
+  ],
+  "courses": []
+}

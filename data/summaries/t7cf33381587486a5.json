@@ -1,0 +1,423 @@
+{
+  "author": "TwinJades",
+  "overview": "侯再红在中国科学技术大学教师主页系统里登记在“中科院合肥物质研究院”名下，男 [1]。学校精密机械与精密仪器系的“所系结合教师”页面介绍他是中科院合肥物质科学研究院研究员、博士生导师，所在单位为安徽光学精密机械研究所，主要研究方向写的是光学 [2]。他的学校教师主页目前基本没有内容：首页没有个人简介，科学研究、教学信息、获奖信息、招生信息四个栏目都显示“暂无内容” [3, 4, 5, 6, 7]。在评课社区上，也没有找到能归属到他名下的课程或学生评价 [8, 9]。",
+  "sections": [
+    {
+      "title": "头衔与经历",
+      "text": "教师名录条目只填了姓名、单位、性别和主页地址，职称与导师资格字段为空 [1]。精密机械与精密仪器系的页面写明他是“中科院合肥物质科学研究院研究员 博士生导师”，个人简介为安徽光学精密机械研究所研究员，电话、邮箱、学习经历、工作经历、学术任职、招生信息和发表文章等栏目均未填写 [2]。2013 年合肥战略能源和物质科学大型仪器区域中心的专家介绍称，他是研究员、中国科学院 2011 年度“现有关键技术人才”，在中科院安徽光机所大气光学中心从事激光大气传输的一线实验研究，参与关键探测设备和大型综合设备的研制，并担任技术团队负责人；该页还称相关科研成果获得国家级科技进步奖两项，但没有给出奖项名称、年份和个人排名 [10]。这则介绍发布时间较早，只能反映当时的公开情况。"
+    },
+    {
+      "title": "近年发表与合作论文",
+      "text": "2022 年《红外与激光工程》一篇论文的导师简介栏介绍，侯再红是研究员、博士，主要从事激光大气传输、激光大气参数测量等方面的研究 [11]。这篇论文研究激光大气传输后的远场光斑参数测量：探测器阵列靶受空间和成本限制，难以均匀密排，采样容易失真，作者因此改用漫反射屏加相机成像，相机距靶面 880 mm，采样帧频高于 52 Hz，系统最小测量分辨力小于 0.39 mm，质心位置平均偏差 0.05 mm，到靶功率测量不确定度优于 10%，用于测量激光发射系统的跟瞄精度和到靶功率 [11]。\n\n2024 年，他以通讯作者身份参与的一项研究用 Hartmann 结构的波前测量模型比较四种微透镜阵列排布。数值模拟显示，5×5 阵列和 19 片六边形排布能有效重构到 25 阶像差，但要保证较高精度，重构阶数不宜超过 21；25 片或 31 片稀疏排布能有效重构到 36 阶；像差阶数更高时，系统就难以准确测量 [12]。\n\n2025 年的一篇论文报告了在南京溧水的近地面湍流观测。作者在气象塔 3 m 到 95.63 m 共 7 个高度用温度脉动仪采集数据，时间为 2024 年 12 月 21—29 日，每天 22 小时以上。观测期内近地面折射率结构常数通常在 10⁻¹⁷ 到 10⁻¹³ m^(-2/3) 之间，正午前后较强；白天 3 m 与 95.63 m 的相关系数为 0.811，夜间降到约 0.201；裸土上方的湍流起伏最强，水体较平缓，阴天时三种下垫面的差异被明显抑制 [13]。\n\n2026 年 3 月《Optics Express》的一篇论文用 Zernike 多项式分解比较高斯光束和平顶光束的热晕像差。在弱热晕假设下，平顶光的热晕以倾斜项为主，高斯光则有明显的多模式耦合；在 N_D = 50 时，低阶校正后的最大 Strehl 比分别为 0.54 和 0.22，作者据此提出从光源端整形光束、让像差更容易校正的思路 [14]。2026 年 12 月《Remote Sensing》的一篇论文研究全天空相机做 1—15 分钟云量临近预报：用多尺度对齐和逐像素权重在当前帧持续与平流外推之间分配可靠性，再做局部均值相减的残差修正，以减小鱼眼镜头光学平流误差和跨相机站点的辐射偏差 [15]。\n\n在上述 2022、2024、2025 年三篇论文和 2026 年的 Remote Sensing 论文里，第一作者都同时署名中国科学技术大学或研究生院科学岛分院；2022 年论文的作者简介写明第一作者程乙轮是博士生，导师简介为侯再红 [11, 12, 13, 15]。从论文能看到的工作包括外场观测、光学测量装置研制和数据处理，但网页没有写明哪些学生由侯再红直接指导，不能据此推断他的指导方式。"
+    },
+    {
+      "title": "招生与报考线索",
+      "text": "2027 年中国科学技术大学招收攻读博士学位研究生导师名单的查询结果显示，侯再红（导师编号 3934）的招生单位为“168 研究生院科学岛分院（合肥物质院）”，列在物理学（070200）、仪器科学与技术（080400）和电子信息（085400）三个专业下，研究方向均写为“激光大气传输技术研究”和“激光特征参数测量技术研究”，招生方式为申请考核、硕博连读 [16]。学校 2027 年招生导师一览表按学院汇总时，把他列在环境科学与光电技术学院名下，出现在光学（070207）、精密仪器及机械（080401）和控制工程（085406）[17]。\n\n导师名单页面说明，这份名单只表示相关院系、专业具备 2027 年度博士招生资格；考生报考前须先联系招生导师，了解招生方式、招生计划和其他要求，经导师同意后方可报考；后期还可能根据国家下达计划数、考生报名情况和导师教学科研计划调整 [18]。科学岛分院 2027 年博士研究生招生实施办法也要求考生报考前先联系导师确认当年招生计划，并写明分院 2027 年拟招收博士生约 300 名，实际招生计划以学校正式下达为准 [19]。这个数字是分院总数，不是侯再红个人的名额。他的个人主页“招生信息”栏为空 [7]，本科进组、硕士招生或当年剩余名额都没有公开说明，需要直接向学院或导师核实。"
+    },
+    {
+      "title": "授课与评课社区学生评价",
+      "text": "截至 2026 年 12 月 31 日，在 USTC 评课社区按“侯再红”搜索课程，页面提示“没有找到完全匹配的结果”，返回的 31 门读音或写法相近的课程全部属于侯中怀（化学物理系）和胡宗好（体育教学中心）；四页逐页查看，课程标题和教师中都没有出现侯再红 [8]。按姓名搜索点评同样没有完全匹配，仅返回 1 条结果，挂在郑奇靖老师的“固体物理B”课程下；该课程页的授课教师栏只有郑奇靖，页面中也没有出现侯再红 [9]。PI Review 导师评价站按姓名同样查不到匹配的 PI [20]。学校教师主页的“教学信息”栏显示“暂无内容” [5]。\n\n因此，本次没有找到可归属于侯再红的课程页，也没有 2024—2026 年（截至今日）可归属的学生原帖，本文不描述课堂体验、作业、考试或给分，也不附空点评课程页。检索范围限于评课社区的公开检索页面和课程页、学校教师主页以及可公开访问的官方页面；查不到记录不等于他没有授课，也不等于没有人评价过他。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s49b99118a0ef49f1",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "3aacf45745736deafb06ba34a5af450c0e5892171307560eb9b8b2c5948c2e24",
+      "coverage": "structured",
+      "evidence_hash": "bd73fba223b773bc6650edb623736c135db91d09fda5b72631d65fe99e90e8c6"
+    },
+    {
+      "source_id": "sf74b34e853d2e6ba",
+      "url": "https://pmpi.ustc.edu.cn/2020/0310/c19784a414309/page.htm",
+      "title": "侯再红（中国科学技术大学精密机械与精密仪器系·所系结合教师）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3cace2c2e094f0b7",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:50.544Z",
+      "content_hash": "39581ea69ca341cd1d3d505405be92c22073fd6b605958ebeb7dee45cb6b1a51",
+      "coverage": "full",
+      "evidence_hash": "bd0a55791c83b7f6f2932c2cfcae73dea27e864d39843f0ec80ca910536dd53c"
+    },
+    {
+      "source_id": "s0d86686eb47ec835",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806897/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se75f2c3e11bd894b",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806898/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sec7a9a3bd48c627c",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806899/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7ece42a2628aeea9",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806900/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4661aa89a405580d",
+      "url": "https://icourse.club/search/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "title": "搜索课程「侯再红」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8a887c4ea90affa9",
+      "url": "https://icourse.club/search-reviews/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "title": "搜索点评「侯再红」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9a5177bac8e8c535",
+      "url": "http://sepsc.kjtj.cas.cn/zj/201303/t20130322_309850.html",
+      "title": "侯再红----合肥战略能源和物质科学大型仪器区域中心",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb33fb21bf3d37ed5",
+      "url": "https://www.researching.cn/articles/OJ7019ed0389f9db56",
+      "title": "Design of laser parameter measurement system based on diffuse reflection imaging（漫反射成像法的激光参数测量系统设计）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s100e4e78644bb2da",
+      "url": "https://www.mdpi.com/2304-6732/11/4/383",
+      "title": "Simulation Analysis of an Atmospheric Turbulence Wavefront Measurement System（Photonics 2024, 11(4), 383）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf8c7a5eab148579a",
+      "url": "https://www.mdpi.com/2304-6732/12/12/1168",
+      "title": "Research on Near-Surface Atmospheric Turbulence Characteristics Based on Temperature Pulsation Meter in the Nanjing Area（Photonics 2025, 12(12), 1168）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8b93ff58124a5709",
+      "url": "https://doi.org/10.1364/oe.585216",
+      "title": "Impact of an initial laser beam profile on the structure and correctability of thermal blooming aberrations（Optics Express, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sf98a86b78197ee35",
+      "url": "https://www.mdpi.com/2072-4292/18/24/4361",
+      "title": "Spatial Reliability Allocation for All-Sky Cloud Nowcasting Across Camera Sites（Remote Sensing 2026, 18(24), 4361）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scfb0ebf5fe648824",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E4%BE%AF%E5%86%8D%E7%BA%A2&yxsh=&zydm=",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单（侯再红查询结果）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scbe92af6bde7f52c",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd367a09644853d87",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "se0e12a9da502b547",
+      "url": "https://www.hf.cas.cn/sbpy/yjsc/zs/zsxx/zsxx_bszs/202612/t20261221_8327583.html",
+      "title": "中国科学技术大学研究生院科学岛分院2027年博士研究生招生实施办法",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8cd90506a2990695",
+      "url": "https://pi-review.com/search/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "title": "Search PI - PI Review",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.126Z",
+  "verified_at": "2026-12-31T05:38:44.219Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "305fd691f3141151a901181e98f6859724dbcaf44c59eeb5d1005c0a60188543",
+  "audit": "2026-12-31 核验。身份：教师名录 JSON 中侯再红（a=21188，男，单位中科院合肥物质研究院，主页 houzaihong，职称/导师字段空）；中科大精密机械与精密仪器系“所系结合教师”页（栏目 19784）写明中科院合肥物质科学研究院研究员、博士生导师，单位为安徽光学精密机械研究所，方向“光学”；2013 年合肥区域中心专家页称其为中国科学院 2011 年度“现有关键技术人才”、在安光所大气光学中心做激光大气传输实验、任技术团队负责人、获国家级科技进步奖两项（未列奖项明细）。个人主页首页无简介，科学研究/教学信息/获奖信息/招生信息四栏“暂无内容”，英文页同为空白。招生：xspt 2027 博士招生导师名单查询 JSON 显示导师编号 3934，招生单位 168 研究生院科学岛分院（合肥物质院），专业 070200 物理学、080400 仪器科学与技术、085400 电子信息，方向“激光大气传输技术研究、激光特征参数测量技术研究”，方式申请考核、硕博连读；xspt 名单页 6 条注释说明仅为资格名单、报考前须联系导师并经同意；科学岛分院 2027 年博士招生实施办法写明拟招约 300 名（分院总数，以学校下达为准）；dslx 2027 招生导师一览表按学院列在环境科学与光电技术学院（070207 光学、080401 精密仪器及机械、085406 控制工程）。论文：2022 IRLA 漫反射成像激光参数测量（spacejournal 原链接本次复取 HTTP 550，改由 researching.cn 原刊页面及 PDF 核实：880 mm、>52 Hz、<0.39 mm、0.05 mm、<10%，作者含程乙轮/侯再红等，导师简介侯再红，第一作者单位含中科大）；2024 Photonics 11(4) 383（侯再红通讯作者，Hartmann 波前，25/36 阶与 21 阶精度）；2025 Photonics 12(12) 1168（作者之一，南京溧水 7 高度 3–95.63 m、2024-12-21 至 29、22 h+/日、Cn2 10^-17–10^-13 m^-2/3、幂律 −0.505、3 m 与 95.63 m 相关 0.811/0.201、三种下垫面）；2026 Optics Express DOI 10.1364/oe.585216（Crossref 摘要：热晕像差、ND=50 时低阶校正 SR 0.54/0.22）；2026 Remote Sensing 18(24) 4361（作者之一，全天空云 1–15 min，三相机站）。评课：icourse 课程搜索 4 页 31 门近音课程全部属侯中怀/胡宗好，无侯再红；逐一核对 teacher/583、teacher/1364 与 31 门课程标题/课号；点评搜索仅 1 条近音结果属郑奇靖固体物理B（course/24101），该页无侯再红；PI Review 无匹配。可归属课程页 0、2024–2026 可归属学生原帖 0 条，未使用平台 AI、评分推测、受限/撤回内容或其他教师点评。",
+  "library": [
+    {
+      "id": "s84ad311bead5ff02",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=14&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 14 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbbdf2b05655a6f34",
+      "url": "https://pmpi.ustc.edu.cn/2020/0310/c19784a414309/page.htm",
+      "title": "侯再红（中国科学技术大学精密机械与精密仪器系·所系结合教师）",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8cf7771865ec426e",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:50.544Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd6788c51fe0070e8",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806897/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s98d6ffd0739f14f4",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806898/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--教学信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s34826a06f6574907",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806899/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4d6a16dbd67c41a5",
+      "url": "https://faculty.ustc.edu.cn/houzaihong/zh_CN/zdylm/806900/list/index.htm",
+      "title": "中国科学技术大学 侯再红--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se0664fb2d84381bc",
+      "url": "http://sepsc.kjtj.cas.cn/zj/201303/t20130322_309850.html",
+      "title": "侯再红----合肥战略能源和物质科学大型仪器区域中心",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s788dc139e5940e8d",
+      "url": "https://www.researching.cn/articles/OJ7019ed0389f9db56",
+      "title": "Design of laser parameter measurement system based on diffuse reflection imaging（漫反射成像法的激光参数测量系统设计）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1df41862ae3f651b",
+      "url": "https://www.mdpi.com/2304-6732/11/4/383",
+      "title": "Simulation Analysis of an Atmospheric Turbulence Wavefront Measurement System（Photonics 2024, 11(4), 383）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s77febe1849d0634b",
+      "url": "https://www.mdpi.com/2304-6732/12/12/1168",
+      "title": "Research on Near-Surface Atmospheric Turbulence Characteristics Based on Temperature Pulsation Meter in the Nanjing Area（Photonics 2025, 12(12), 1168）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5b8de5a4ca1365b0",
+      "url": "https://doi.org/10.1364/oe.585216",
+      "title": "Impact of an initial laser beam profile on the structure and correctability of thermal blooming aberrations（Optics Express, 2026）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sb23993e6095a76f7",
+      "url": "https://www.mdpi.com/2072-4292/18/24/4361",
+      "title": "Spatial Reliability Allocation for All-Sky Cloud Nowcasting Across Camera Sites（Remote Sensing 2026, 18(24), 4361）",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8fa53560f7b21eed",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/displayQuery/2027?dsxm=%E4%BE%AF%E5%86%8D%E7%BA%A2&yxsh=&zydm=",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单（侯再红查询结果）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s535cef2374763c5d",
+      "url": "https://www.hf.cas.cn/sbpy/yjsc/zs/zsxx/zsxx_bszs/202612/t20261221_8327583.html",
+      "title": "中国科学技术大学研究生院科学岛分院2027年博士研究生招生实施办法",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7571063a48bf42b0",
+      "url": "https://pi-review.com/search/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "title": "Search PI - PI Review",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:38:44.219Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "status": "rejected",
+      "basis": "按“侯再红”检索课程无完全匹配；4 页共 31 门近音课程全部为侯中怀（化学物理系，teacher/583，21 门，个人主页 staff.ustc.edu.cn/~hzhlj）或胡宗好（体育教学中心，teacher/1364，10 门）名下，无门课程署名侯再红。两名候选姓名、院系、课程号与个人主页均独立排除。"
+    },
+    {
+      "url": "https://icourse.club/teacher/583/",
+      "status": "rejected",
+      "basis": "候选为侯中怀，化学物理系教师，研究方向 nonlinear chemistry，21 门课 64 个点评；姓名与单位（化学物理系 vs 中科院合肥物质研究院）均不符。"
+    },
+    {
+      "url": "https://icourse.club/teacher/1364/",
+      "status": "rejected",
+      "basis": "候选为胡宗好，10 门体育类课程（健美、乒乓球、基础体育、游泳等），开课单位体育教学中心；姓名与单位均不符。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "status": "rejected",
+      "basis": "点评搜索无完全匹配，仅 1 条近音结果挂在郑奇靖“固体物理B”（course/24101/#review-103869）；该课程页授课教师仅郑奇靖，全文未出现侯再红，属其他教师课程，未采用。"
+    },
+    {
+      "url": "https://pi-review.com/search/?q=%E4%BE%AF%E5%86%8D%E7%BA%A2",
+      "status": "rejected",
+      "basis": "PI Review 按姓名检索无匹配 PI。"
+    }
+  ],
+  "courses": []
+}

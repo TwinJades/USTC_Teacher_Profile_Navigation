@@ -69,11 +69,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm",
       "id": "s6014785b80de1d3a",
-      "fetched_at": "2026-12-29T16:35:22.470Z",
+      "fetched_at": "2026-12-30T11:40:47.575Z",
       "content_hash": "1c99ade2714a961f7cef6cf322af1f0751ecd58b1168e25a7838cd61f2040b83",
       "fulltext": true,
       "facts": {
@@ -84,6 +84,38 @@
       "collector": "detail",
       "anchors": [
         "tfab9e7ec63ae85c3"
+      ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/2022/0311/c25039a548369/page.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "id": "s8dccfbb7c1fff7c6",
+      "fetched_at": "2026-12-30T11:40:44.913Z",
+      "content_hash": "4d67fa3b52fe0bc0f63fd0acbe6e3feb8ef37c241de485740d2173f8756b08c4",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张东恒"
+        ],
+        "titles": [
+          "博士后研究员",
+          "研究员"
+        ],
+        "emails": [
+          "dongheng@ustc.edu.cn"
+        ],
+        "recruitment": [
+          "职称：博士后研究员"
+        ],
+        "ids": [
+          "email:dongheng@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tfab9e7ec63ae85c3",
+        "email:dongheng@ustc.edu.cn"
       ]
     }
   ]

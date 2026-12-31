@@ -254,11 +254,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/index.htm",
       "id": "s5111823c440c8cb0",
-      "fetched_at": "2026-12-29T16:42:25.859Z",
+      "fetched_at": "2026-12-30T11:40:58.934Z",
       "content_hash": "4acaf94a6a1c8bc8df1d450abe1bd5011a28a45749a150029d1bd93c1b934959",
       "fulltext": true,
       "facts": {
@@ -312,6 +312,30 @@
       "anchors": [
         "t88fb6ea74168dbdf",
         "pi-review.com/pis/8953"
+      ]
+    },
+    {
+      "url": "https://mse.ustc.edu.cn/2011/0422/c3333a29063/page.htm",
+      "kind": "college",
+      "title": "化学与材料科学学院 · 教授",
+      "id": "s2a49ebb49e1d0e54",
+      "fetched_at": "2026-12-30T11:40:57.169Z",
+      "content_hash": "1b8822234c5bf273dbc8921bee9cef56aa9410b7ea6a4926f20274e4038b3add",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "张文华"
+        ],
+        "units": [
+          "材料科学与工程系"
+        ],
+        "phones": [
+          "0551-63607215"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t88fb6ea74168dbdf"
       ]
     }
   ]

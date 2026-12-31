@@ -1,0 +1,305 @@
+{
+  "author": "TwinJades",
+  "overview": "姜添曦是工程科学学院精密机械与精密仪器系的特任副研究员。2015 年和 2020 年，他在本系先后取得测控技术与仪器专业学士和仪器科学与技术专业博士学位；2020 年 6 月至 2023 年 7 月在上海交通大学机械系统与振动全国重点实验室从事博士后研究，现任精密机械与精密仪器系特任副研究员[1, 2, 3]。公开资料里能确认的主要是研究方向、论文、项目和专利；课程、招生名额和指导方式没有明确记录，准备选课或联系导师的同学需要留意。",
+  "sections": [
+    {
+      "title": "他研究什么",
+      "text": "他的工作围绕一个具体的工程难题：常规的振动与噪声辨识依赖多传感器阵列，系统复杂、体积和功耗都偏大。他的思路是让超材料结构对声波和弹性波产生特定的共振或散射响应，把波源的位置和类型编码进单个测点或单通道的信号，再用压缩感知、机器学习等方法反推回来[4, 5]。他的博士论文《空间噪声/振动传输编码超材料理论与应用》（导师何清波、冯志华）同样针对这一问题，并获得第十一届“上银优秀机械博士论文奖”优秀奖[5]。\n\n沿着单传感器感知这条线，2020 年他以第一作者在 Nature Communications 上发表随机耦合局域共振超材料的工作，用单个传感器识别弹性振动；2022 年作为共同第一作者在 Cell Reports Physical Science 上用空间散射编码的结构化边界实现单换能器弹性波感知，对应“单换能器超声触摸屏”专利；2024 年在 Smart Materials and Structures 上以第一作者把空间编码超结构用于单传感器冲击区域识别；2026 年在 International Journal of Mechanical Sciences 上作为共同第一作者兼通讯作者提出可自重构的手性编码超结构，用于单通道动力学辨识[4, 6]。同期，他作为共同第一作者参与的工作把空间振动调制用于工业四旋翼无人机桨叶损伤定位（IEEE Transactions on Industrial Electronics，2024）[6]。\n\n声学感知方向上，他 2019 年以第一作者在 Physical Review Applied 提出用空间卷曲各向异性超材料实现单探测器“声学相机”，2018 年在 Applied Physics Letters 上用声子晶体腔共振增强指向性声学探测；在 2023 年的鹦鹉螺仿生压缩感知声学成像装置（Cell Reports Physical Science）和 2025 年的“太极”声学超材料（Mechanical Systems and Signal Processing）中，他是通讯作者之一[4, 6]。另一条线是主动超材料振动噪声控制，目标不是读取振动而是按需隔振、吸声，包括 2017 年以第一作者发表的双向可调低频隔振超材料，以及参与的刚度—质量编码宽带可调隔振结构（Journal of Sound and Vibration，2020）和折纸可调吸声超材料（Smart Materials and Structures，2021）[4, 6]。2023 年他还以第一作者在 Physical Review Applied 发表基于超材料的模拟循环神经网络工作[4, 6]。"
+    },
+    {
+      "title": "项目与专利",
+      "text": "科研项目页面显示，他主持 2025—2028 年国家自然科学基金面上项目和 2025—2026 年中国科大青年创新基金，在 2026—2030 年国家自然科学基金重点项目中担任子课题负责人，2022—2024 年的青年科学基金项目（C 类）以优秀结题；更早还主持过机械系统与振动全国重点实验室开放基金、航空科学基金和博士后基金等项目[7]。论文列表另列有 4 项发明专利，分别涉及单传感器振动激励辨识系统、单换能器超声触摸屏、单传感器声学相机和主动编码可调隔振系统[6]。这些说明课题组近几年有持续经费，但不代表具体的研究生招生名额。\n\n从课题内容看，研究横跨力学超材料设计、动力学建模与动态测试，以及压缩感知、机器学习等信号处理；测控、仪器、机械或力学背景的学生都能找到切入点，但公开页面没有说明组内分工和指导方式[4]。"
+    },
+    {
+      "title": "招生、联系与指导信息",
+      "text": "学校教师目录中，他的条目职称为特任副研究员，硕士生导师、博士生导师两栏均未填写[2]；个人主页的“招生信息”和“学生信息”栏目分别显示 0 条[8, 9]；系官网特任副研究员名单只列姓名，没有电话和邮箱[3]，系个人详情页目前也只有标题、没有正文[10]。主页上的邮箱字段是一串加密字符，页面上取不到可直接使用的地址[1]。这些空白只说明相关栏目没有录入，不能据此断定他不招生或不带学生。有心联系的同学，最好先通过系里或主页找到联系方式，再确认当年是否招生、有无名额以及课题方向。"
+    },
+    {
+      "title": "授课与评课反馈",
+      "text": "个人主页的“授课信息”栏目显示共 0 条[11]，系师资名单也只列姓名、没有列出主讲课程[3]。在评课社区（icourse.club）以“姜添曦”搜索课程，没有完全匹配的结果，只按读音或写法相近列出 6 门《晶体学》《结构生物学I(晶体学)》，授课教师是陶余勇、孙霞、滕脉坤等其他老师，开课单位为生命科学学院或物理学系，且全部暂无评价，与姜添曦无关；按姓名搜索点评为 0 条[12, 13]。评课社区导航的导师点评站 PI Review 也搜不到他的条目[14]。\n\n因此，本文未纳入可核实的学生评价。截至 2026 年 12 月 31 日，在公开可读的评课社区页面中，没有找到 2024、2025、2026 年或更早学期属于他的课程页和学生原帖，样本数为 0。这只说明公开范围内缺少可归属的反馈，不等于没有人评价过他，也不排除存在尚未被评课社区收录的课程。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s869ff3ebb3e0ab5e",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:43.573Z",
+      "content_hash": "ca1de7bb40806f97cedfbda0a741ea7255ececce3b5479bf558c71cd6993de3b",
+      "coverage": "full",
+      "evidence_hash": "64e45c6cc98c925c9a2f2bfc9879d634fb73fd452f07000e98e2df5acd82398a"
+    },
+    {
+      "source_id": "s4caa42b6f090e48b",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "content_hash": "bdc8f20ac21c5e1697b6d6052b1bfa38ddda717ef753c6cdbab87cf9e3c16fe7",
+      "coverage": "structured",
+      "evidence_hash": "79eb67d4cd937abd06e440f8247329763b7c48787d9d08fc15286cd456d7970f"
+    },
+    {
+      "source_id": "s46678403985f6069",
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "content_hash": "d00366968655b7b895526db057e56811e4a6fe5ab9b990abe69579ddbdb38a69",
+      "coverage": "structured",
+      "evidence_hash": "02e92e2b2ae26fe9340942e74aa43833e6f143c89f0beeba1c512682457de128"
+    },
+    {
+      "source_id": "s547efc09d4149ca6",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987338/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8c9d34a76e3c2be8",
+      "url": "https://news.ustc.edu.cn/info/1047/83170.htm",
+      "title": "工程科学学院博士毕业生姜添曦喜获“上银优秀机械博士论文优秀奖”-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s4652d16d19b3e1f5",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987339/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--论文列表",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7bddeccc30df5c1c",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987341/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2134a3b18c75c7d2",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zsxx/987346/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sc54cba0c67e349e4",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/xsxx/987348/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s314678fddd09ca58",
+      "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753580/page.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "fetched_at": "2026-12-30T11:40:41.819Z",
+      "content_hash": "647474f337629bb7ba2e86bfa743e7049fc10c4bb49d8f2d1d66f56de16c6f1a",
+      "coverage": "full",
+      "evidence_hash": "a7b0dba7af65fbff29520ba4771b8817cf4aa0fc3aa98fd9b9679a87095ba6a2"
+    },
+    {
+      "source_id": "s87ac0f2001c73c65",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/skxx/987353/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6f3a008c65f5ea95",
+      "url": "https://icourse.club/search/?q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "title": "搜索课程「姜添曦」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s74a8cb5c5961fc5e",
+      "url": "https://icourse.club/search-reviews/?q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "title": "搜索点评「姜添曦」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd63255ed4efd35a5",
+      "url": "https://pi-review.com/search/?select=pi&q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "title": "Search PI - PI Review（姜添曦检索无结果）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.051Z",
+  "verified_at": "2026-12-31T04:58:24.563Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "7f1e30390e4401fdec92bcb2c6099cd0f5cffe72d5ea718e01e30d9fc54c8694",
+  "audit": "2026-12-31 由统领与三位作者分别用 read 独立核对指定链接及子页。教师名录 JSON（pageindex=6 返回 pageindex=5，100 条/页，totalnum 2512）含姜添曦条目：a=24411，unit=精密机械与精密仪器系，collegeName=工程科学学院，prorank=特任副研究员，gtutor 与 doctorTutor 为空，url 指向 jiangtianxi 主页；个人主页与系“特任副研究员”名单（14 人，1 页）互证身份；系个人详情页可打开但正文容器为空，仅有标题。主页及子页显示：研究领域三大方向、论文列表 18 篇与 4 项发明专利、科研项目（2025—2028 面上主持、2025—2026 校青年创新基金、2026—2030 重点子课题负责人、2022—2024 青年 C 类优秀结题等）、学生信息 0 条、招生信息 0 条、授课信息 0 条；学校新闻网 2023-05-22 报道其博士论文《空间噪声/振动传输编码超材料理论与应用》（导师何清波、冯志华）获第十一届上银优秀机械博士论文奖优秀奖。评课社区：按“姜添曦”搜课程仅 6 门读音相近的晶体学课程（18447/3421/5611/10201/18853/19089，均已打开核对，授课教师为陶余勇、孙霞、滕脉坤等，均暂无评价）；搜点评 0 条；“姜添”（noredirect 无课程/老师）、“添曦”（18 条模糊点评，均无关）、“tianxi”（0 条）、单字“姜”（59 门 6 页，作者核验无其课程）等兜底检索无结果；PI Review 检索无条目。2024、2025、2026 年可归属学生反馈样本数为 0。限制：评课社区无其教师页或课程页；个人主页邮箱为加密字符串；系页无正文；公开材料无法确认是否授课、是否具硕博导资格及招生名额。三位作者均未开浏览器标签（未开页），全程 read。",
+  "library": [
+    {
+      "id": "sdfb37c76720d3c6b",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:43.573Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7b348d59eb7ce5ec",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=6&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 6 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.880Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s96fc538dbd24fa3f",
+      "url": "https://pmpi.ustc.edu.cn/trfyjy/list.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:54.909Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9d0fc816df6a63a5",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987338/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--研究领域",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "saa13c75e51120066",
+      "url": "https://news.ustc.edu.cn/info/1047/83170.htm",
+      "title": "工程科学学院博士毕业生姜添曦喜获“上银优秀机械博士论文优秀奖”-中国科大新闻网",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd3e6bfe4fa696ba6",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987339/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--论文列表",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd20702e59564ab7e",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zdylm/987341/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--科研项目",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc34cb5edbcb50a3a",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/zsxx/987346/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--招生信息",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc14f2d3ca3b6954b",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/xsxx/987348/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--学生信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sf01419331b4b2293",
+      "url": "https://pmpi.ustc.edu.cn/2026/0916/c25536a753580/page.htm",
+      "title": "工程科学学院 · 特任副研究员",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:41.819Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd42b41bd7eb8d8eb",
+      "url": "https://faculty.ustc.edu.cn/jiangtianxi/zh_CN/skxx/987353/list/index.htm",
+      "title": "中国科学技术大学 姜添曦--中文主页--授课信息",
+      "kind": "teaching",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sccc4201b4f68d28b",
+      "url": "https://pi-review.com/search/?select=pi&q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "title": "Search PI - PI Review（姜添曦检索无结果）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T04:58:24.563Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "status": "rejected",
+      "basis": "评课社区按“姜添曦”检索课程无完全匹配，页面提示“没有找到完全匹配的结果，以下是读音或写法相近的内容”，仅返回 6 门《晶体学》《结构生物学I(晶体学)》（授课教师为陶余勇、孙霞、滕脉坤等，且均暂无评价），与姜添曦无关。教师名录 JSON、个人主页、系特任副研究员名单三处互证其身份为精密机械与精密仪器系特任副研究员，评课社区无对应教师页。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "status": "rejected",
+      "basis": "评课社区按“姜添曦”检索点评，页面提示“没有匹配到任何点评”；宽式检索“姜添”“添曦”“tianxi”均为模糊匹配且无一条指向本人，故无可归属学生原帖。"
+    },
+    {
+      "url": "https://pi-review.com/search/?select=pi&q=%E5%A7%9C%E6%B7%BB%E6%9B%A6",
+      "status": "rejected",
+      "basis": "PI Review 按中文名检索显示“Your search - 姜添曦 - did not match any PI”，无该教师条目。"
+    }
+  ],
+  "courses": []
+}

@@ -1,0 +1,563 @@
+{
+  "author": "TwinJades",
+  "overview": "张文华是中国科学技术大学化学与材料科学学院特任教授、博士生导师，任职于材料科学与工程系，研究方向为理论与计算化学，重点是小分子催化转化机制的理论研究和新型催化材料的理论设计 [1]。她2008/2009年在中国科学技术大学与瑞典皇家工学院获博士学位，2023年12月起任特任教授，此前在材料科学与工程系任副教授 [1]。个人主页教学信息列出的课程包括本科生《量子化学》《固体材料结构基础》和研究生《固体材料结构学》《密度泛函理论与应用》[2]。",
+  "sections": [
+    {
+      "title": "研究关注什么",
+      "text": "她主要用理论计算拆解催化反应，再据此设计催化剂。主页列出的代表性论文以单原子催化为主线：2019年报道氮掺杂石墨烯上单个Mo/Cr原子将氮气高选择性电还原为氨，2021年与合作者从理论角度综述单原子催化，2023年、2024年继续讨论掺杂石墨烯上单原子的局域配位环境及电催化氮还原的催化剂设计框架；CO₂还原方面，2024年的工作分析Al-Cu合金电催化CO₂制乙烯的机制。她还参与了铱单原子水氧化调控、铂镍二聚体氨硼烷脱氢、CO₂加氢中相邻铂单体协同作用等计算与实验结合的研究 [3]。主页自述主持国家自然科学基金面上、青年项目，发表论文100余篇、他引近万次 [4]。\n\n招生方面，个人主页写明招收化学、材料、凝聚态物理方向的研究生 [5]。2027年博士招生导师名单中，她在化学与材料科学学院、精准智能化学全国重点实验室和未来技术学院列名，涉及化学、材料科学与工程、物理学、材料与化工等专业 [6]；该名单只说明招生资格，报考前仍需先联系导师 [7]。"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "评课社区教师页（teacher/17699）共列16门课、20条点评 [8]。课程名称与个人主页教学信息基本对应，可确认属于她。以下只看2024年至2026年公开可读的学生原帖；页面统计中另有若干条点评未公开正文，不作为依据，合授课未点名教师的内容也不归到她个人名下。\n\n**量子化学（本科，00315103）**：2026春页面公开2条点评（该页共统计6条，其余未公开正文）[9]。一位匿名学生在3月抱怨每次课都有小测、又不说明小测题目 [10]；另一位在7月给出5星，认为给分大方、老师人不错且想让学生学会，但课堂语调平、很难听进去，建议照着PPT自己找资源学，并吐槽周三饭点小测、作业与考试题目难以对应，结论是选给分好的老师更实际 [11]。两条都提到小测，分歧在课堂讲授与给分之间的取舍。2024春与李震宇合授的另一门量子化学（00315101）暂无评价 [12]。\n\n**固体材料结构基础（本科，01400701）**：由杜平武与张文华合授，杜平武讲前半学期的晶体基础与点群，张文华讲后半学期的群论与空间群 [13]。2024秋有3条公开点评：一条肯定课程硬核、仔细听有收获，指出滑移面、螺旋轴若不弄懂，到非点式空间群就很难跟上；期末题量大，涉及多个晶系的空间群排布图、赛兹算符和倒易点阵推导，张老师加了半小时并放宽阅卷，该生期末卷面92+4、总评4.3 [14]。另一条批评教材陈旧、PPT重复且顺序混乱，觉得后半学期讲课很难听进去 [15]。还有一条期中留言只抱怨PPT，未指明教师 [16]。2025秋有1条计数但未公开正文；2026秋新班（朱彦武、杜平武、张文华）有2条计数，正文同样未公开 [13, 17]。另需说明：2023秋的帖子称张老师出国、当学期由杜平武独自授课，因此不能当作她的课堂反馈 [13]。\n\n**固体材料结构学（研究生，MSEN6002P01）**：周仕明、杜平武、张文华合授，公开2条点评 [18]。2025春一条说实际由张老师和周老师分别讲授结构对称性与实际晶体结构、缺陷；平时有《结晶学》作业，期末前有5分钟双人汇报，期中偏难、期末较松；难点仍是非点式空间群，正交晶系多练可以掌握，努力能拿不错分数 [19]。2026春一条未区分教师：有课后作业、不定期课堂小测和闭卷期中期末，当年汇报改为自选加分项；作者建议有别的选择就选别的课，若必须选，每节课都要到，晶体对称性基础弱的话听课比自学PPT有效；其中考范围在点式空间群之前，期末只有一道空间群大题，其余是后两章实际晶体结构的简答题，并说当时成绩未出，关于给分宽松只是听说 [20]。\n\n**计算材料学实验（本科选修，MSE400001）**：武晓君、吴红、胡伟、张文华、吕海峰合授，2026春有1条点评 [21]。学生说课程用Materials Studio建模、VASP计算，多数人没学过VASP，老师和助教耐心带着解决问题，课下几乎没有作业，考核是自选主题的计算汇报；班级小且受优秀率限制，没学过计算的同学想拿高分需把大作业工作量做大 [22]。该帖没有点名教师，只能视为课程整体体验。\n\n其余相关课程页，如2026秋《固体物理》、2024秋《电子密度泛函理论及应用》和2024春《无机与分析化学实验》，均暂无公开评价 [23, 24, 25]；PI Review 上她的页面为0条评价 [26]。样本方面，2024—2026年可读且涉及她讲授的点评只有《量子化学》2条、《固体材料结构基础》2024秋3条、《固体材料结构学》2条，每门课仅一两位学生长评，不足以概括课堂全貌；未公开或已删除的点评、平台AI总结和评分均未采用。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s5111823c440c8cb0",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:58.934Z",
+      "content_hash": "4acaf94a6a1c8bc8df1d450abe1bd5011a28a45749a150029d1bd93c1b934959",
+      "coverage": "full",
+      "evidence_hash": "1ec7f7c7b13d7d1c4ceceb7b39faf6d944059975d8c93be2f6ad9c6f14bda344"
+    },
+    {
+      "source_id": "s3ef2e8e113f1dbf4",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995306/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--教学信息",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s76e22113492dfea7",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995305/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--科学研究",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s712750bbc222f607",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/more/995304/jsjjgd/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--简介",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8e639988b7beeaf8",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995308/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--招生信息",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3453d3929447c000",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.914Z",
+      "content_hash": "886a48ecb0c151d1c7e6ece1bae9c4cc5e90f36e56b365bbe71be9f1946f7d24",
+      "coverage": "structured",
+      "evidence_hash": "368e155471bb8de02068d8cd5aca7143024b7d52a3da351260814dfd9429d374"
+    },
+    {
+      "source_id": "sfa879ce9433f8791",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "content_hash": "8f051afd65794dfa9bcbc4babef0f481f5d5306264f8db0554e592acf1e1249a",
+      "coverage": "structured",
+      "evidence_hash": "1191c1dcdcc6c9c216b616545cd1f60b92dd3cb533300185019c4713c47d85e9"
+    },
+    {
+      "source_id": "s5d33df18db1a76f2",
+      "url": "https://icourse.club/teacher/17699/",
+      "title": "张文华 - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7b148f3770115b47",
+      "url": "https://icourse.club/course/24062/",
+      "title": "量子化学（张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s656f2c0db1aab1a4",
+      "url": "https://icourse.club/course/24062/#review-102082",
+      "title": "量子化学（张文华） - USTC评课社区 点评 #review-102082",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa80beaa311215606",
+      "url": "https://icourse.club/course/24062/#review-105091",
+      "title": "量子化学（张文华） - USTC评课社区 点评 #review-105091",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s187b718900cdd898",
+      "url": "https://icourse.club/course/24482/",
+      "title": "量子化学（李震宇, 张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sb7665c6fe41fb3f2",
+      "url": "https://icourse.club/course/20660/",
+      "title": "固体材料结构基础（杜平武, 张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s27e59b8f842d8f23",
+      "url": "https://icourse.club/course/20660/#review-91368",
+      "title": "固体材料结构基础（杜平武, 张文华） - USTC评课社区 点评 #review-91368",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s84dec70cbce05e1d",
+      "url": "https://icourse.club/course/20660/#review-89770",
+      "title": "固体材料结构基础（杜平武, 张文华） - USTC评课社区 点评 #review-89770",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd98d309ce1f97f4e",
+      "url": "https://icourse.club/course/20660/#review-87935",
+      "title": "固体材料结构基础（杜平武, 张文华） - USTC评课社区 点评 #review-87935",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sda7bcfb1303f7b9b",
+      "url": "https://icourse.club/course/26830/",
+      "title": "固体材料结构基础（朱彦武, 杜平武, 张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7586dd3f097b75e5",
+      "url": "https://icourse.club/course/21618/",
+      "title": "固体材料结构学（周仕明, 杜平武, 张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s349996bce1406eb6",
+      "url": "https://icourse.club/course/21618/#review-92489",
+      "title": "固体材料结构学（周仕明, 杜平武, 张文华） - USTC评课社区 点评 #review-92489",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6d36ef8855a968b7",
+      "url": "https://icourse.club/course/21618/#review-103237",
+      "title": "固体材料结构学（周仕明, 杜平武, 张文华） - USTC评课社区 点评 #review-103237",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s457d5d03cce3b9cc",
+      "url": "https://icourse.club/course/24352/",
+      "title": "计算材料学实验（武晓君, 吴红, 胡伟...） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s77c316b722f0bac9",
+      "url": "https://icourse.club/course/24352/#review-103955",
+      "title": "计算材料学实验（武晓君, 吴红, 胡伟...） - USTC评课社区 点评 #review-103955",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s641d76145431f6fd",
+      "url": "https://icourse.club/course/27177/",
+      "title": "固体物理（朱彦武, 张文华, 张树辰...） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5d8ec435a9f0284b",
+      "url": "https://icourse.club/course/22274/",
+      "title": "电子密度泛函理论及应用（张国桢, 张文华） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9df4388b8f2a5e47",
+      "url": "https://icourse.club/course/24572/",
+      "title": "无机与分析化学实验（刘华蓉, 姚奇志, 李娇...） - USTC评课社区",
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "saad4523c5125920a",
+      "url": "https://pi-review.com/pis/8953",
+      "title": "张文华 · PI Review 导师页",
+      "fetched_at": "2026-12-29T18:33:02.087Z",
+      "content_hash": "7968b882f310e38a29c271221e2733f5a94c08920dd641cc967789b5b3e6835d",
+      "coverage": "structured",
+      "evidence_hash": "3203b7218a72185db63a27b42ba2aac8088b8c9eedce77a6012813e11a656af7"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.346Z",
+  "verified_at": "2026-12-31T06:17:36.660Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "4a468871d5b9a7d66da26a94df22ef56b202f9d5666fe053a30f746cb5bb1cfd",
+  "audit": "2026-12-31独立核验。身份：faculty检索JSON三处（a=5816）均指向zhangwenhua1主页，单位材料科学与工程系/化学与材料科学学院，教授、硕导、博导；个人主页与MSE教授页共享Researcher ID B-3146-2010及电话0551-63607215；dslx expert_paper&expertid=5646的原始HTML跳转至该主页，xspt displayQuery(dsxm=张文华)返回6行dsbh=5646。评课社区按姓名搜索共18门课（2页），teacher/17699列16门、20条点评，与主页教学信息四课对应，确认归属；同名teacher/14411（疑重复条目）与teacher/17765（同步辐射课）均0点评且未并入。2027招生：dslx列化材学院070304/080501/0856、精准智能化学全国重点实验室070205/070304/0856、未来技术学院070304/080501共8条；xspt按一级学科列6行，未列未来技术学院，口径差异未推断。逐页打开18门课程（含24482、21460等）：24062统计6条、公开2条（均2026春），20660统计10条含1条已删除、公开9条，26830统计2条、公开0条，21618公开2条，24352公开1条（5人合授未点名），12867仅2016秋1条超出窗口；其余课程页0条，19555属另一教师ID。2024—2026窗口公开可读且可归属个人讲授的点评共7条（24062两条2026春；20660三条2024秋，其中87935未指明教师；21618两条2025春/2026春），2025秋、2026秋及24062其余4条正文未公开，已删除、平台AI总结和评分均未使用。所有页面仅用read打开，未创建浏览器标签。",
+  "library": [
+    {
+      "id": "sf725345f90637efb",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:58.934Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd0d90da4068d52f4",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995306/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--教学信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd82806e740d6fc1b",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995305/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--科学研究",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s67c4b4c6fdd2b207",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/more/995304/jsjjgd/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--简介",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0a99b371afadc126",
+      "url": "https://faculty.ustc.edu.cn/zhangwenhua1/zh_CN/zdylm/995308/list/index.htm",
+      "title": "中国科学技术大学 张文华--中文主页--招生信息",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.914Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.992Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3a810b17dd7917e5",
+      "url": "https://icourse.club/teacher/17699/",
+      "title": "张文华 - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s343ba81bcf15fa2a",
+      "url": "https://icourse.club/course/24062/",
+      "title": "量子化学（张文华） - USTC评课社区 点评 #review-105091",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc1b1c55fcc341e81",
+      "url": "https://icourse.club/course/24482/",
+      "title": "量子化学（李震宇, 张文华） - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "se5f498a4ce64040a",
+      "url": "https://icourse.club/course/20660/",
+      "title": "固体材料结构基础（杜平武, 张文华） - USTC评课社区 点评 #review-87935",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2303a60d102ec6c5",
+      "url": "https://icourse.club/course/26830/",
+      "title": "固体材料结构基础（朱彦武, 杜平武, 张文华） - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbfaaf026529c633b",
+      "url": "https://icourse.club/course/21618/",
+      "title": "固体材料结构学（周仕明, 杜平武, 张文华） - USTC评课社区 点评 #review-103237",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9d3c8ab0f2c0b0b6",
+      "url": "https://icourse.club/course/24352/",
+      "title": "计算材料学实验（武晓君, 吴红, 胡伟...） - USTC评课社区 点评 #review-103955",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5519431dfe5fdf79",
+      "url": "https://icourse.club/course/27177/",
+      "title": "固体物理（朱彦武, 张文华, 张树辰...） - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sec47fbe08bceb56f",
+      "url": "https://icourse.club/course/22274/",
+      "title": "电子密度泛函理论及应用（张国桢, 张文华） - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scf43700ab67f7857",
+      "url": "https://icourse.club/course/24572/",
+      "title": "无机与分析化学实验（刘华蓉, 姚奇志, 李娇...） - USTC评课社区",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T06:17:36.660Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sed45fef002f90ecd",
+      "url": "https://pi-review.com/pis/8953",
+      "title": "张文华 · PI Review 导师页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T18:33:02.087Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17699/",
+      "status": "confirmed",
+      "basis": "教师页名为张文华，列16门课；其量子化学（00315103）、固体材料结构基础（01400701）、固体材料结构学（MSEN6002P01）及电子密度泛函理论及应用与教师个人主页教学信息页所列四类课程对应，开课单位为化学物理系/材料科学与工程系，与faculty检索条目及个人主页单位一致；与另两个同名教师ID的课程无重叠。"
+    },
+    {
+      "url": "https://icourse.club/teacher/14411/",
+      "status": "ambiguous",
+      "basis": "同名张文华，仅挂固体材料结构学2019春（course/21460，MS1520701，高琛、周仕明、张文华），0条点评；与17699名下course/1377课号、学期、合授人重合，疑为平台重复条目，无法确认独立身份，未并入、未引用。"
+    },
+    {
+      "url": "https://icourse.club/teacher/17765/",
+      "status": "ambiguous",
+      "basis": "同名张文华，仅挂同步辐射应用基础（course/19555，国家同步辐射实验室，7人合授），不在其个人主页教学信息及17699课程列表内，0条点评；仅凭同名不并档，未引用。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "量子化学",
+      "code": "00315103",
+      "terms": [
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/24062/"
+    },
+    {
+      "name": "量子化学",
+      "code": "00315101",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24482/"
+    },
+    {
+      "name": "固体材料结构基础",
+      "code": "01400701",
+      "terms": [
+        "2021秋",
+        "2022秋",
+        "2023秋",
+        "2024秋",
+        "2025秋"
+      ],
+      "url": "https://icourse.club/course/20660/"
+    },
+    {
+      "name": "固体材料结构基础",
+      "code": "01400701",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26830/"
+    },
+    {
+      "name": "固体材料结构学",
+      "code": "MSEN6002P01",
+      "terms": [
+        "2022春",
+        "2022秋",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/21618/"
+    },
+    {
+      "name": "固体材料结构学",
+      "code": "MSEN6002P01",
+      "terms": [
+        "2020春",
+        "2021春"
+      ],
+      "url": "https://icourse.club/course/19760/"
+    },
+    {
+      "name": "固体材料结构学",
+      "code": "MS1520701",
+      "terms": [
+        "2015春",
+        "2016春",
+        "2017春",
+        "2019春"
+      ],
+      "url": "https://icourse.club/course/1377/"
+    },
+    {
+      "name": "计算材料学实验",
+      "code": "MSE400001",
+      "terms": [
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/24352/"
+    },
+    {
+      "name": "固体物理",
+      "code": "MSEN6001P02",
+      "terms": [
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/27177/"
+    },
+    {
+      "name": "电子密度泛函理论及应用",
+      "code": "CHEM6432P01",
+      "terms": [
+        "2022秋",
+        "2024秋"
+      ],
+      "url": "https://icourse.club/course/22274/"
+    },
+    {
+      "name": "电子密度泛函理论及应用",
+      "code": "CHEM6432P01",
+      "terms": [
+        "2023秋"
+      ],
+      "url": "https://icourse.club/course/23520/"
+    },
+    {
+      "name": "电子密度泛函理论及应用",
+      "code": "CHEM6432P01",
+      "terms": [
+        "2020秋",
+        "2021秋"
+      ],
+      "url": "https://icourse.club/course/19132/"
+    },
+    {
+      "name": "电子密度泛函理论与应用",
+      "code": "CH45206A01",
+      "terms": [
+        "2019秋"
+      ],
+      "url": "https://icourse.club/course/18459/"
+    },
+    {
+      "name": "原子尺度材料模拟",
+      "code": "MS15218E01",
+      "terms": [
+        "2016秋",
+        "2017秋"
+      ],
+      "url": "https://icourse.club/course/12867/"
+    },
+    {
+      "name": "计算材料学",
+      "code": "MS1521001",
+      "terms": [
+        "2015秋"
+      ],
+      "url": "https://icourse.club/course/6291/"
+    },
+    {
+      "name": "无机与分析化学实验",
+      "code": "01917401",
+      "terms": [
+        "2024春"
+      ],
+      "url": "https://icourse.club/course/24572/"
+    }
+  ]
+}

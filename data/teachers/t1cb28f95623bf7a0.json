@@ -150,11 +150,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/xusonglin/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/xusonglin/zh_CN/index.htm",
       "id": "scaf9c9d20fcab85f",
-      "fetched_at": "2026-12-29T16:43:15.417Z",
+      "fetched_at": "2026-12-30T11:42:03.948Z",
       "content_hash": "9200e5caa36d402199a2ce8691054c25f7977a7a3218fa438ad29d3733127b82",
       "fulltext": true,
       "facts": {
@@ -227,6 +227,34 @@
       "anchors": [
         "t1cb28f95623bf7a0",
         "pi-review.com/pis/9078"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/2010/0828/c4590a42260/page.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "id": "scc7694128e0c1948",
+      "fetched_at": "2026-12-30T11:42:01.377Z",
+      "content_hash": "72d9c68d9a99bcf23dc2ac512e3d2e5e6b51ba94dadf1a351527cb8c7563bce2",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "徐松林"
+        ],
+        "titles": [
+          "研究员"
+        ],
+        "emails": [
+          "slxu99@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:slxu99@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t1cb28f95623bf7a0",
+        "email:slxu99@ustc.edu.cn"
       ]
     }
   ]

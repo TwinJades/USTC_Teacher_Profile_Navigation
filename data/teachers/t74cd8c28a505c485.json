@@ -128,6 +128,44 @@
       "anchors": [
         "t74cd8c28a505c485"
       ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/2021/0610/c25039a512385/page.htm",
+      "kind": "college",
+      "title": "网络空间安全学院 · 副高",
+      "id": "s499c4731e3867fd8",
+      "fetched_at": "2026-12-30T11:40:33.563Z",
+      "content_hash": "75ffbcab1008e6d34fa091a1f5309e1839645f2dd234c804f4ccd071f9609315",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "程绍银"
+        ],
+        "directions": [
+          "软件与系统安全"
+        ],
+        "titles": [
+          "副教授"
+        ],
+        "emails": [
+          "sycheng@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:sycheng@ustc.edu.cn"
+        ]
+      },
+      "links": [
+        {
+          "kind": "personal",
+          "title": "个人主页",
+          "url": "http://staff.ustc.edu.cn/~sycheng/"
+        }
+      ],
+      "collector": "detail",
+      "anchors": [
+        "t74cd8c28a505c485",
+        "email:sycheng@ustc.edu.cn"
+      ]
     }
   ]
 }

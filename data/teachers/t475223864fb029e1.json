@@ -69,11 +69,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/huhaiyang/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/huhaiyang/zh_CN/index.htm",
       "id": "s413b1a0e8db8e18a",
-      "fetched_at": "2026-12-29T16:29:02.535Z",
+      "fetched_at": "2026-12-30T11:41:23.567Z",
       "content_hash": "ba00b96a2500233e7e9f0af8c3afc7ce9fdd6423f4b2de6753c8eb6f6839419a",
       "fulltext": true,
       "facts": {
@@ -85,6 +85,50 @@
       "collector": "detail",
       "anchors": [
         "t475223864fb029e1"
+      ]
+    },
+    {
+      "url": "http://sppm.ustc.edu.cn/2022/0314/c29507a548516/page.htm",
+      "kind": "college",
+      "title": "公共管理学院 · 师资队伍",
+      "id": "s3930de5973c024e9",
+      "fetched_at": "2026-12-30T11:41:21.280Z",
+      "content_hash": "adf1820c239a94e2cb62e739eae3298b9f2b50e2867c0c7b113e16f6416f3601",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "胡海洋"
+        ],
+        "units": [
+          "中国科学技术大学",
+          "公共管理学院"
+        ],
+        "directions": [
+          "知识产权",
+          "基 本 情 况：",
+          "年9月至2007年7月在西南科技大学法学专业学习，获学士学位；",
+          "年7月至2009年12月在中国科学技术大学经济法专业研究生学习， 获硕士学位【2008年通过国家司法考试，获得法律职业资格证书】",
+          "年1月至今任中国科学技术大学公共事务学院教师【期间：2010年",
+          "月至2011年8月借调中国科学院人事教育局教育培训处工作，2012年8",
+          "月赴美国华盛顿大学（西雅图）短期交流，2012年9月至今在中国科大公",
+          "共管理专业博士研究生学习（在职），2015年10月赴中国台湾交通大学短期交流】；",
+          "年10月至2021年10月任中国科大公共事务学院团委书记；",
+          "年10月至2021年10月任中国科大公共事务学院党委委员；",
+          "年9月至2017年9月兼任《科技与法律》学术期刊编辑部执行主任；",
+          "年9月至2019年10月任安徽省怀宁县人民政府副县长（挂职）；",
+          "年10月至今任中国科学技术大学科技创新与区域发展研究中心主任（安徽省重点智库）"
+        ],
+        "emails": [
+          "husea@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:husea@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "t475223864fb029e1",
+        "email:husea@ustc.edu.cn"
       ]
     }
   ]

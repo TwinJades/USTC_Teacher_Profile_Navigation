@@ -1,0 +1,466 @@
+{
+  "author": "TwinJades",
+  "overview": "张东恒是中国科学技术大学网络空间安全学院的特任副研究员，博士，学院副高教师名录在列。[1, 2, 3] 网络空间安全学院是学校信息与智能学部的组成单位。[4] 学院2022年发布的教师介绍页给出的邮箱是 dongheng@ustc.edu.cn，页面上的职称当时写作“博士后研究员”。[5] 学校教师主页把他的研究方向列为“智能感知技术”，论文成果、专利、著作成果、科研项目各栏都是空的。[2, 6] 他的本科和博士都读于电子科技大学信息与通信工程学院，师从陈彦，曾在腾讯优图实验室做研究实习；目前他在陈彦教授领衔的 Intelligent Perception Lab（智能感知实验室）和 Research Center for Data to Cyberspace（RCDC）工作。[7, 8]",
+  "sections": [
+    {
+      "title": "研究与成果",
+      "text": "他做的是非接触感知：不贴电极、不戴设备、不靠摄像头，用商用 WiFi 或毫米波雷达反射回来的无线电信号测人的呼吸、心跳、姿态和位置。早期第一作者工作集中在校准商用 WiFi 的相位偏移、监测呼吸、跟踪多人轨迹与生命体征（BreathTrack、MTrack 等，其中相位校准论文还附了开源代码）；论文列表显示，他后来更多参与毫米波雷达成像、姿态估计和心脏监测工作，且大多与陈彦合作。[7, 8]\n\n2024年12月，陈彦团队在《自然·通讯》发表非接触长期心脏活动监测研究：利用心脏机械活动谐波中的“拍频效应”，把心跳特征提取频段从基频移到约10倍频，无需模型训练；在6222名参与者的医院场景和连续21个夜晚的日常场景中，中位误差分别为26.1毫秒和34.1毫秒。第一作者为博士后张宾宾，通讯作者为陈彦，张东恒是共同作者。[9] 2025年5月，团队又在《自然·通讯》发表非接触房颤检测研究，基于心脏电-机械耦合机制与知识迁移，在6258例受试者中灵敏度0.844、特异度0.995，并在27例高风险受试者的日常监测中于临床确诊前识别出2例房颤；共同第一作者是博士生袁雨琴和博士后陈金波，张东恒为共同作者。[10] 2025年4月，团队与学校赋权企业中科知奇联合研发的“非接触式心脏健康监测技术及应用”获第50届日内瓦国际发明展金奖，学院报道提到评委会主席为陈彦、张东恒颁奖，并称该技术已申请国内外发明专利20余项、完成多轮临床验证。[11] 2025年8月，团队的非接触心电监测论文获 IEEE TMC 2024年度唯一最佳论文奖，第一作者为博士生陈金波，通讯作者为陈彦，张东恒是共同作者。[12]\n\n他近期担任通讯作者的成果，是2026年《雷达学报（中英文）》15卷6期的驾驶员心跳感知论文：第一作者丁凌娜为硕士生；论文用基于自注意力的射频特征提取器和深度盲源分离网络分离心跳与车载干扰，真实行车实验中报告心率绝对误差4.92 bpm、心搏间期中位误差65.93 ms。[13] 2025年14卷1期的4D成像雷达隔墙人体姿态重建论文，第一作者张锐为博士生，张东恒是共同作者之一；论文报告平均关节位置误差较此前最佳方法降低33.57%。[14] 2024年7月，他还在高新校区信智楼做过 ICASSP 2024 参会分享，介绍心率变异性测量和信号自动校准方面的工作。[15]"
+    },
+    {
+      "title": "授课与评课社区反馈",
+      "text": "截至2026年12月31日，USTC评课社区的张东恒教师页只收录了两门课，均为与陈彦合授、网络空间安全学院开设的研究生理论课：《高级信号处理》（课程号 CYSC6004P01，硕士层次，3.0学分）和《先进无线感知与安全》（课程号 CYSC7403P01，博士层次，2.0学分）；两门课页面列出的学期都是2024秋、2025秋和2026秋。[16, 17, 18]\n\n公开可读的学生原帖很少。《高级信号处理》页面计数为6条点评（另有提示1位用户曾删除过点评），但未登录访客能读到正文的只有3条：2024秋1条、2025秋2条；其余2025秋1条、2026秋2条没有公开正文。评课社区公告说明，设为“仅登录学生用户可见”的点评仍会计入课程评分和总点评数，但未登录看不到正文；这些未公开点评的内容无法核实，不作概括。[17, 19] 《先进无线感知与安全》页面显示2条点评、1人评价，但未登录状态下没有可读正文，未纳入可核实的学生评价，不能据此说“无人评价”。[18] 2026秋学期两门课都在开课列表中，截至2026年12月31日没有公开可读的学生原帖。\n\n**高级信号处理**的3条公开原帖分别属于2024秋和2025秋。2024秋的一位学生（2025年7月25日发布）自评难度中等、作业很少、收获很多，说张老师负责，上课会手推公式、板书很多，有不懂的会及时解答；平时不点名，考试最后有复习课，给分较高；同时提醒没有信号处理基础的同学期末需要稍微下点功夫。[20]\n\n2025秋的两条都发布于2026年1月29日。一条匿名点评写“zdh老师”年轻但基础扎实、板书详细、一步步带着推导，课后会及时更新PPT，小测提前通知且不计入分数；平时没有作业，只有一份很简单的课程大作业，能练 LaTeX 和文献调研，交完后老师会给反馈；他认为期末复习课无论平时是否到课都很有用，考试也简单——按他的说法，没有基础的人考前花三小时过一遍复习重点PPT也能拿85分以上，自己不到一小时就交卷，认识的同学最低96分；他还觉得这门课对组内、组外同学一视同仁。这条自评难度简单、作业很少、收获很多。[21]\n\n另一条2025秋点评自评难度中等、收获一般，没有点名具体老师，适合看作合授课程的整体反馈：这位学生和同学都没有信号基础，选课后考完试觉得要挂，最后出分被老师“捞”了，给了不错的分数；课程没有考勤，考核是电子版课程报告加考试，考前有复习和重点PPT；他的建议是有信号基础可以放心选，没有基础只要不追求太高的分数（原文写“4+”）也可以选。[22]\n\n三条公开原帖的共同点是：点名张东恒的帖子都提到板书推导细、讲得清楚、答疑及时；作业负担不重，考前有复习课或重点PPT，给分偏宽松。分歧主要在没有信号基础的学生怎么应对期末：2025秋一位说考前几小时过重点PPT即可拿高分、考试简单，另一位考后曾担心挂科、不建议零基础冲高分数，2024秋的学生则提醒零基础期末要下点功夫。由于公开可读样本只有3条，且两条2025秋点评中只有一条点名张东恒，这些体验不能外推到整个学期、2026秋课堂或另一位合授教师。[20, 21, 22]"
+    },
+    {
+      "title": "联系与招生",
+      "text": "公开邮箱为 dongheng@ustc.edu.cn，学院页面、个人学术主页和2026年那篇论文的通讯地址一致。[5, 7, 13] 想进组做研究的学生需要留意：这些成果大多出自陈彦团队，IP Lab 主页写明实验室欢迎研究生和本科生参与多模态智能感知研究，但公开的招生联系邮箱是陈彦的 eecyan@ustc.edu.cn；学校教师检索页没有标注张东恒的硕士生或博士生导师资格，2026、2027年博士生招生导师一览表的网络空间安全学院名单中有陈彦、没有张东恒。[1, 8, 23, 24] 教师主页的论文和项目栏也没有填列内容，个人学术主页的论文列表列到2024年。[6, 7] 是否还有名额、能否独立指导，建议先发邮件或向学院确认，不宜把团队合作成果直接当作他的独立招生资格。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s6a8eb90c88f4a88f",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "content_hash": "e3b68935d4d4687fe91b0a788ea265e2f836526848ce6d3c9e718e35ecb479af",
+      "coverage": "structured",
+      "evidence_hash": "18503d821509caa3780aa6a06ba45832e4807a740d90a2071e6a7aa79e9e90e7"
+    },
+    {
+      "source_id": "s6014785b80de1d3a",
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-30T11:40:47.575Z",
+      "content_hash": "1c99ade2714a961f7cef6cf322af1f0751ecd58b1168e25a7838cd61f2040b83",
+      "coverage": "full",
+      "evidence_hash": "a08e89d1d5e4368a134332eaa97573b79bcf009122cd80e97fe2f7fb86e8325b"
+    },
+    {
+      "source_id": "s51a1d32e196781d9",
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "title": "网络空间安全学院 · 副高",
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "content_hash": "1a3fb81291aef333fd6a24ab513dcd55729ff1cee88422c7f208d3d915d15f43",
+      "coverage": "structured",
+      "evidence_hash": "e37cfe11b50c4aa2cbbf69d92ae1629eb85740ceff760dd4fe486a86d403e404"
+    },
+    {
+      "source_id": "s171b99d86c86ec53",
+      "url": "https://iid.ustc.edu.cn/main.htm",
+      "title": "中国科学技术大学信息与智能学部",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8dccfbb7c1fff7c6",
+      "url": "https://cybersec.ustc.edu.cn/2022/0311/c25039a548369/page.htm",
+      "title": "网络空间安全学院 · 副高",
+      "fetched_at": "2026-12-30T11:40:44.913Z",
+      "content_hash": "4d67fa3b52fe0bc0f63fd0acbe6e3feb8ef37c241de485740d2173f8756b08c4",
+      "coverage": "full",
+      "evidence_hash": "116868c5652be44bd7d326f44b0f1dcdeb3cc4d1b9eac2499ce18ea0fdeb3990"
+    },
+    {
+      "source_id": "s6250319c243d9cd1",
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/zhym/238442/list/index.htm",
+      "title": "中国科学技术大学 张东恒--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5d41a05f254ef167",
+      "url": "http://staff.ustc.edu.cn/~dongheng/",
+      "title": "Dongheng Zhang 张东恒",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ac9c05b5773f22d",
+      "url": "https://ustc-ip-lab.github.io/",
+      "title": "Intelligent Perception Lab",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sbbef21b412da766b",
+      "url": "https://cybersec.ustc.edu.cn/2024/1206/c23834a664103/page.htm",
+      "title": "中国科大实现非接触心脏活动监测",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s370e63c35d05e2d5",
+      "url": "https://news.ustc.edu.cn/info/1048/91673.htm",
+      "title": "中国科大实现非接触房颤监测新突破",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0966f43a219ce75a",
+      "url": "https://news.ustc.edu.cn/info/1055/91218.htm",
+      "title": "陈彦教授团队斩获第50届日内瓦国际发明展金奖",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s88ae48da9521e5c2",
+      "url": "https://news.ustc.edu.cn/info/1055/92461.htm",
+      "title": "中国科大非接触心电监测研究成果荣获IEEE TMC 2024年度最佳论文奖",
+      "kind": "college",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s7673480d310aa0ee",
+      "url": "https://radars.ac.cn/article/doi/10.12000/JR26042?viewType=HTML",
+      "title": "基于深度盲源分离的毫米波雷达驾驶员心跳感知方法研究",
+      "kind": "academic",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0d7f4324010da8b1",
+      "url": "https://radars.ac.cn/cn/article/doi/10.12000/JR24132",
+      "title": "基于4D成像雷达的隔墙人体姿态重建与行为识别研究",
+      "kind": "academic",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd1df3d6a4eab5b58",
+      "url": "http://staff.ustc.edu.cn/~dongheng/news/",
+      "title": "Dongheng Zhang 张东恒 - 新闻",
+      "kind": "personal",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s6bb68ec7e871c4fc",
+      "url": "https://icourse.club/teacher/18426/",
+      "title": "张东恒 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8dd8ac7963a383ef",
+      "url": "https://icourse.club/course/25501/",
+      "title": "高级信号处理（陈彦, 张东恒） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s25c22642c009c282",
+      "url": "https://icourse.club/course/24704/",
+      "title": "先进无线感知与安全（陈彦, 张东恒） - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s97bf2fb518914de1",
+      "url": "https://icourse.club/announcements/",
+      "title": "公告栏 - USTC评课社区",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3b5106737c4e63fb",
+      "url": "https://icourse.club/course/25501/#review-96380",
+      "title": "高级信号处理（陈彦, 张东恒） - USTC评课社区 #review-96380",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfc13f2b78a1b67b0",
+      "url": "https://icourse.club/course/25501/#review-100794",
+      "title": "高级信号处理（陈彦, 张东恒） - USTC评课社区 #review-100794",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd4a59d6ac1a3a3fd",
+      "url": "https://icourse.club/course/25501/#review-100762",
+      "title": "高级信号处理（陈彦, 张东恒） - USTC评课社区 #review-100762",
+      "kind": "icourse",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd9ded91a13bd153e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scbe92af6bde7f52c",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.108Z",
+  "verified_at": "2026-12-31T05:16:36.392Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "5c4f20970cf81d14782970c27f128131e65227ecf6c0e0ada12f5a942de86efe",
+  "audit": "2026-12-31核对。清单5条URL均亲自打开：教师检索JSON（2512条、26页，含张东恒：网络空间安全学院、特任副研究员，gtutor/doctorTutor为空）；教师主页及子页（研究领域“智能感知技术”，论文/专利/著作/项目均暂无内容或0条）；学院副高名录含张东恒；2022年学院页职称“博士后研究员”、邮箱dongheng@ustc.edu.cn；评课搜索2门课、仅1页。评课教师页teacher/18426共2门课、7条点评；course/25501计数6条（学期筛选2026秋2、2025秋3、2024秋1，另提示1位用户曾删除过点评），公开可读正文3条：#review-96380（2024秋，2025-07-25）、#review-100794与#review-100762（2025秋，2026-01-29，后一条末次修改04:24:18）；course/24704计数2条/1人评价（2026秋1、2024秋1），公开可读正文0条。平台公告（2022-07-04）说明“仅登录学生用户可见”的点评仍计入课程评分与总数、未登录看不到正文，故未公开的3条（25501：2025秋1、2026秋2）与2条（24704）均未采集、未概括，未用评分反推内容。身份链：检索JSON→学院副高名录→学院页邮箱→个人学术主页同邮箱/同实验室/师从陈彦→评课2门CYSC课均与陈彦合授且方向吻合。补充核实：学院2024-12-06新闻（NC心脏监测）、校新闻91673（2025 NC房颤）、91218（2025-04日内瓦金奖，陈彦与张东恒领奖）、92461（TMC 2024最佳论文）、雷达学报JR26042（2026,15(6)，丁凌娜一作、张东恒通讯，4.92 bpm/65.93 ms）、JR24132（2025,14(1)，张锐一作，33.57%）、个人学术主页论文列表（2018–2024）与新闻页（2024-07-29 ICASSP分享）、IP Lab主页（陈彦领导，招生邮箱eecyan@ustc.edu.cn）、dslx 2026/2027博士生招生导师名单网络空间安全学院部分有陈彦、无张东恒。限制：staff页Bio学位年份表述自相矛盾（未采用年份）；24704的“1人评价/2条点评”计数不一致；2026秋无公开可读学生原帖。未开浏览器标签（未开页），无残留。",
+  "library": [
+    {
+      "id": "s458b29ca16b218f3",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=15&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 15 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.884Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s12ed6770f9d30afa",
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:47.575Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s7554cd7756dbbe5e",
+      "url": "https://cybersec.ustc.edu.cn/fg_25039/list.htm",
+      "title": "网络空间安全学院 · 副高",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.679Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sceeb22b4b2e45ab7",
+      "url": "https://iid.ustc.edu.cn/main.htm",
+      "title": "中国科学技术大学信息与智能学部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sca50ec6fecc2405b",
+      "url": "https://cybersec.ustc.edu.cn/2022/0311/c25039a548369/page.htm",
+      "title": "网络空间安全学院 · 副高",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:44.913Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa19f3885d8ca5396",
+      "url": "https://faculty.ustc.edu.cn/zhangdongheng/zh_CN/zhym/238442/list/index.htm",
+      "title": "中国科学技术大学 张东恒--中文主页--科学研究",
+      "kind": "faculty",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s548eb8a961d2e210",
+      "url": "http://staff.ustc.edu.cn/~dongheng/",
+      "title": "Dongheng Zhang 张东恒",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbd8c09898e8f6307",
+      "url": "https://ustc-ip-lab.github.io/",
+      "title": "Intelligent Perception Lab",
+      "kind": "lab",
+      "navigation": true,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2c88565ece88562e",
+      "url": "https://cybersec.ustc.edu.cn/2024/1206/c23834a664103/page.htm",
+      "title": "中国科大实现非接触心脏活动监测",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1926a70770f9beca",
+      "url": "https://news.ustc.edu.cn/info/1048/91673.htm",
+      "title": "中国科大实现非接触房颤监测新突破",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s28137302568d45c8",
+      "url": "https://news.ustc.edu.cn/info/1055/91218.htm",
+      "title": "陈彦教授团队斩获第50届日内瓦国际发明展金奖",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0ba64b6a5df0dcea",
+      "url": "https://news.ustc.edu.cn/info/1055/92461.htm",
+      "title": "中国科大非接触心电监测研究成果荣获IEEE TMC 2024年度最佳论文奖",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s530ab2024cb873c3",
+      "url": "https://radars.ac.cn/article/doi/10.12000/JR26042?viewType=HTML",
+      "title": "基于深度盲源分离的毫米波雷达驾驶员心跳感知方法研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s4bcea10f50802298",
+      "url": "https://radars.ac.cn/cn/article/doi/10.12000/JR24132",
+      "title": "基于4D成像雷达的隔墙人体姿态重建与行为识别研究",
+      "kind": "academic",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s3ae018d346344582",
+      "url": "http://staff.ustc.edu.cn/~dongheng/news/",
+      "title": "Dongheng Zhang 张东恒 - 新闻",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5d6b21f762b526a6",
+      "url": "https://icourse.club/teacher/18426/",
+      "title": "张东恒 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s91b43dff46f18443",
+      "url": "https://icourse.club/course/25501/",
+      "title": "高级信号处理（陈彦, 张东恒） - USTC评课社区 #review-100762",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s46ecc0354dd4061c",
+      "url": "https://icourse.club/course/24704/",
+      "title": "先进无线感知与安全（陈彦, 张东恒） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5f1dfc74d1abd372",
+      "url": "https://icourse.club/announcements/",
+      "title": "公告栏 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s48a2cdee701de394",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2026",
+      "title": "2026年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:16:36.392Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/18426/",
+      "status": "confirmed",
+      "basis": "学校教师检索JSON（网络空间安全学院、特任副研究员、主页URL为/zhangdongheng/）与学院副高名录均指向其本人主页；学院2022年页与个人学术主页邮箱同为dongheng@ustc.edu.cn，个人主页写明师从陈彦、在Intelligent Perception Lab与RCDC工作；评课教师页仅2门课，均为网络空间安全学院CYSC研究生课、与陈彦合授，课程方向与其“智能感知技术”研究一致；两条点名点评以“张老师”“zdh老师”指称，可归属其本人。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "高级信号处理",
+      "code": "CYSC6004P01",
+      "terms": [
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/25501/"
+    },
+    {
+      "name": "先进无线感知与安全",
+      "code": "CYSC7403P01",
+      "terms": [
+        "2024秋",
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/24704/"
+    }
+  ]
+}

@@ -193,11 +193,11 @@
       ]
     },
     {
+      "url": "https://faculty.ustc.edu.cn/wanghailong1/zh_CN/index.htm",
       "kind": "faculty",
       "title": "教师个人主页",
-      "url": "https://faculty.ustc.edu.cn/wanghailong1/zh_CN/index.htm",
       "id": "s42e4543231c6ab71",
-      "fetched_at": "2026-12-29T16:29:00.269Z",
+      "fetched_at": "2026-12-30T11:41:59.942Z",
       "content_hash": "0f66ac4639d80df171b8fce7afb6632857497dc640045fbf4ea623a8e2e22fd1",
       "fulltext": true,
       "facts": {
@@ -250,6 +250,105 @@
       "anchors": [
         "tf1c851d14bae3461",
         "pi-review.com/pis/8874"
+      ]
+    },
+    {
+      "url": "https://mech.ustc.edu.cn/2016/0818/c4590a42225/page.htm",
+      "kind": "college",
+      "title": "工程科学学院 · 教授",
+      "id": "s06d144b6ae4e0163",
+      "fetched_at": "2026-12-30T11:41:58.391Z",
+      "content_hash": "5fb39b6a34496dfd0d85b034c25dc0a09238c6345d73a911e2d54f5cacb8703b",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王海龙"
+        ],
+        "directions": [
+          "微纳米力学、生物力学、计算力学工程应用 代表论文：",
+          "X Zhang*",
+          "M Wang",
+          "H Wang*",
+          "M Upmanyu*",
+          "J Boland*",
+          "Acta Mater.",
+          ": 118432",
+          "X Han",
+          "J Liu",
+          "ACS Appl. Mater. Interfaces",
+          ": 52524–5253, 2022.",
+          "R Yan",
+          "Langmuir",
+          ": 12897–12906, 2021, Cover Paper.",
+          "M Wang#",
+          "Y Peng#",
+          "Coarsening of polycrystalline patterns in atomically thin surface crystals",
+          "Appl. Phys. Lett.",
+          ": 123102, 2021.",
+          "A Shahabi",
+          "A Karma",
+          "Phys. Rev. Mater.",
+          ": 074003, 2021.",
+          "H Wang",
+          "ET Nilsen",
+          "Mechanical basis for thermonastic movements of coldhardy Rhododendron leaves",
+          "J. R. Soc. Interface",
+          ": 20190751, 2020, Cover Paper.",
+          "AS Abhilash",
+          "CS Chen",
+          "RG Wells",
+          "VB Shenoy*",
+          "Biophys J.",
+          ": 2592-2603, 2014.",
+          "AA Svoronos",
+          "T Boudou",
+          "MS Sakar",
+          "JY Schell",
+          "JR Morgan",
+          "Necking and failure of constrained 3D microtissues induced by cellular tension",
+          "Proc. Natl. Acad. Sci. USA",
+          ": 20923-20928, 2013.",
+          "LA Zepeda-Ruiz",
+          "GH Gilmer and M Upmanyu*",
+          "Atomistics of vapor-liquid-solid nanowire growth",
+          "Nat. Comm.",
+          ": 1956",
+          "M Upmanyu",
+          "CV Ciobanu",
+          "Morphology of epitaxial core-shell nanowires",
+          "Nano Lett.",
+          ":4305-4311, 2008."
+        ],
+        "titles": [
+          "特任教授",
+          "教授"
+        ],
+        "roles": [
+          "博士生导师"
+        ],
+        "emails": [
+          "hailwang@ustc.edu.cn"
+        ],
+        "phones": [
+          "0551-63600917"
+        ],
+        "education": [
+          "1997年9月～2001年7月，中国科学技术大学，理论与应用力学学士 2001年9月～2006年7月，中国科学技术大学，固体力学博士 2006年9月～2010年9月，美国东北大学，机械工程博士"
+        ],
+        "experience": [
+          "2010年10月～2011年9月，美国东北大学，机械与工业工程系，博士后 2011年9月～2013年9月，布朗大学，工程学院、博士后 2013年9月～2016年9月，宾夕法尼亚大学，材料科学与工程系，博士后 2016年12月～至今，中国科学技术大学，近代力学系，特任教授"
+        ],
+        "honors": [
+          "国家青年高层次人才计划入选者"
+        ],
+        "ids": [
+          "email:hailwang@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "tf1c851d14bae3461",
+        "email:hailwang@ustc.edu.cn"
       ]
     }
   ]

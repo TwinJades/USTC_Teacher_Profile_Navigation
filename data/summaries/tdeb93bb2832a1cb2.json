@@ -1,0 +1,435 @@
+{
+  "author": "TwinJades",
+  "overview": "钱晨在中国科学技术大学环境学院、环境科学与工程系任教。学校教师名录与个人主页标注职称为“特任教授”，环境学院师资页把他列在“正高级”一栏，履历写明 2024 年 12 月起任教授，2020 年 6 月至 2024 年 12 月任副研究员，2017 年 6 月至 2020 年 6 月在校做博士后；他于 2017 年 6 月在本校获得博士学位，本科也在中国科学技术大学就读。学院师资页公布的邮箱是 qianc@ustc.edu.cn [1, 2, 3, 4]。\n\n他的研究集中在水环境数据分析与环境人工智能，重点是环境样品的荧光光谱和光散射数据解析，并研制了小型化三维荧光监测污染溯源仪 [2]。",
+  "sections": [
+    {
+      "title": "研究方向与部分成果",
+      "text": "个人主页列出三个方向：环境光谱分析算法开发针对“复杂多变的水环境导致监测数据相互串扰”的问题，解析水中荧光、散射等过程的机理，研发相适应的分析算法；环境仪器设备研发着眼把新方法做成适用于实际环境的分析与监测仪器，获取高质量、高通量数据；环境大数据分析用传统机器学习方法和多智能体开发框架，处理自动化实验及高通量监测数据 [5, 6, 7]。\n\n2027 年博士招生名单中他填报的研究介绍更具体：基于电荷转移模型分析溶解性有机质（DOM）荧光光谱，拓展荧光光谱的适用范围；利用干涉散射谱解析环境颗粒物的本征信息，据此消除光散射干扰；研制小型化三维荧光监测污染溯源仪，为实际水环境监测与污染溯源提供支持 [9]。\n\n对应到论文，学院师资页和主页研究成果页列出的工作包括：诊断用三维荧光光谱定量 DOM 时出现的意外荧光污染物（Water Research，2019），用瑞利散射校正荧光激发-发射矩阵的内滤效应（Analytical Chemistry，2023）；通过等离激元散射干涉识别纳米颗粒（Angewandte Chemie International Edition，2019），单根银纳米线界面电化学的动态成像（Nature Communications，2023），以及 2026 年发表于 Nature Sensors 的小型化低成本激发-发射矩阵传感器；算法方面有深度学习自动追踪、计数天然水体中的活体浮游生物（Environmental Science & Technology，2023），结合高分辨质谱与生态模型量化富营养化过程中 DOM 的组装（Water Research，2025）[4, 8]。\n\n个人主页称他以第一或通讯作者发表 SCI 论文 20 余篇、拥有发明专利 9 件；2027 年招生信息写论文 22 篇、授权发明专利 9 件；学院师资页写发明专利 7 件，论文列表列到 2024 年。三处统计口径和更新时间不同，阅读时宜留意 [2, 4, 9]。他获 2024 年 Masao Horiba Awards（京都），现任 IWA 国际水协中国青年委员会委员、中国环境科学学会生态环境人工智能专业委员会委员 [4, 10]。"
+    },
+    {
+      "title": "课程与公开学生评价",
+      "text": "USTC 评课社区上，钱晨的教师页共收录 3 门课程，开课单位均为环境科学与工程系（直属），截至 2026 年 12 月 31 日点评数为 0 [13, 14]：\n\n- **环境人工智能**（ENVI6010P01）：研究生硕士课程，2.0 学分，理论课，页面列出 **2025秋、2026秋** 两个学期 [15]。\n- **AI for 环境监测**（ENVI6414P01）：研究生硕士课程，1.0 学分，理论课，页面列出 **2026春** [16]。\n- **环境生态学原理**（ENVS400501）：本科专业选修、理论课，2.0 学分，署名教师为花正双、钱晨，页面列出 **2023春、2024春、2025春、2026春** 四个学期；2023春另有一个只署名花正双的同名课程页 [17, 18]。\n\n截至 2026 年 12 月 31 日，这三门课的课程页均显示“暂无评价”，教师页登记 0 个点评；以“钱晨”搜索点评没有完全匹配结果，返回的 8 条相近结果都属于其他教师的课程 [14, 17, 19]。因此本文未纳入可核实的学生评价，2026 年以及 2025、2024 年的课堂节奏、作业量、考试形式、给分和答疑情况都没有公开的学生原帖可据实转述。这只说明本次在评课社区公开页面没有查到可归属的点评，不能推断其他渠道没有讨论。合授的《环境生态学原理》此后如出现点评，未具名授课教师的内容也不能直接算到他个人名下 [17]。"
+    },
+    {
+      "title": "博士招生资格",
+      "text": "中国科学技术大学研究生招生处的 2027 年博士招生导师名单可按姓名查询，钱晨名下有两条记录，院系均为环境学院，专业分别是 083000 环境科学与工程和 085700 资源与环境，考核方式为申请考核、硕博连读 [9]。2027 年中国科学技术大学博士生招生导师一览表中，环境学院 083002 环境工程与 085701 环境工程列有其名，姓名链接指向他的教师主页 [11, 12]。名单页面说明，名单表示相关招生院系、专业具备 2027 年度博士招生资格，考生报考前须先联系导师了解招生方式、招生计划和其他要求，经导师同意后方可报考，后期还可能根据国家下达计划数、报名情况和导师教学科研计划调整 [9]。因此，出现在名单上不等于目前还有名额。公开页面没有说明硕士招生名额或本科生进组条件，想了解这些需直接联系本人 [4]。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s440e6769fc4fd66b",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "content_hash": "f49398dbdfaa2baa0bfec08ae9d1d9c914e952c5db9748a66ec10f98835cd2f5",
+      "coverage": "structured",
+      "evidence_hash": "756c7d545f1695ccd63d5a2a091c010d17751351ea6c0a46b392311eaf1d9172"
+    },
+    {
+      "source_id": "s1b7bafd90ecac05b",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "fetched_at": "2026-12-29T16:29:01.763Z",
+      "content_hash": "a5952c936f79b1c2d66ccaddf67c67370b70b74ec695c5dbbe87aa063c952906",
+      "coverage": "full",
+      "evidence_hash": "d3afc27283e67ac8e7a90ecfb5a674ecf03b71f2738633fca4551c695328b972"
+    },
+    {
+      "source_id": "sf85b5dc07831f5f3",
+      "url": "https://soe.ustc.edu.cn/ys/list4.htm",
+      "title": "环境学院 · 正高级",
+      "fetched_at": "2026-12-29T16:45:58.200Z",
+      "content_hash": "fec78357598209e6a3c594d4247991c3a41d517de460fb439b9b0d373c28e83b",
+      "coverage": "structured",
+      "evidence_hash": "f3c923e58a535ed4d332bc26ec6140b75efb4d5f01f90d56ebeec9e2a60d15e8"
+    },
+    {
+      "source_id": "s9a1d48adbf405ba2",
+      "url": "https://soe.ustc.edu.cn/2021/0624/c26804a514311/page.htm",
+      "title": "环境学院 · 正高级",
+      "fetched_at": "2026-12-30T11:40:49.174Z",
+      "content_hash": "9e8d7478c5245f4db03ac2035a46a9180d6e4f473cd701f248950615fa338869",
+      "coverage": "full",
+      "evidence_hash": "b761825893e076be1846a52c780878984aa5645308a2f270dafcd93b022057ca"
+    },
+    {
+      "source_id": "s3f077f890e31c951",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7406.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境光谱分析算法开发",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9ce9022bae97bf47",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7408.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境仪器设备研发",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sd25cf53c2b248b49",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7407.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境大数据分析",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5b24fd4f124d3056",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/zdylm/999672/list/index.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--研究成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1c150bfc155dd145",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "fetched_at": "2026-12-29T16:10:56.966Z",
+      "content_hash": "0b08d72602b6ad767b40e4e13981f918a62bb856f2a9fa952391bc13d9af812f",
+      "coverage": "structured",
+      "evidence_hash": "dde9c05049c9c26d0cbf3619d78a1c3102d18a3a03b5706961bf75e2eff857c1"
+    },
+    {
+      "source_id": "sbee0190d7d0db64e",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/zdylm/999674/list/index.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s2234d55602fcc94e",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "fetched_at": "2026-12-29T16:10:56.925Z",
+      "content_hash": "de9624c574c084aac0564bf6a05bfcd96189103e27c8024109f7de5149cf01a6",
+      "coverage": "structured",
+      "evidence_hash": "dfe5b368836bc89557c2b916c3b68a76205ccaab75e65dcbda9bb52c9764ee22"
+    },
+    {
+      "source_id": "s6bd5f64db1715b45",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572288",
+      "title": "2027年招生导师一览表（钱晨，expertid=6572288）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfcccb3d547a01e53",
+      "url": "https://icourse.club/search/?q=%E9%92%B1%E6%99%A8",
+      "title": "搜索课程「钱晨」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0011a4fe4e3ba8dd",
+      "url": "https://icourse.club/teacher/17964/",
+      "title": "钱晨 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s3f9b728add34b26a",
+      "url": "https://icourse.club/course/26211/",
+      "title": "环境人工智能（钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sadd905bffcabbd60",
+      "url": "https://icourse.club/course/26355/",
+      "title": "AI for 环境监测（钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s969d5394ffc2c069",
+      "url": "https://icourse.club/course/22834/",
+      "title": "环境生态学原理（花正双, 钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sdd4d1a2fd3a12d46",
+      "url": "https://icourse.club/course/22529/",
+      "title": "环境生态学原理（花正双） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8d4a35447f345dd0",
+      "url": "https://icourse.club/search-reviews/?q=%E9%92%B1%E6%99%A8",
+      "title": "搜索点评「钱晨」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-30T11:47:36.153Z",
+  "verified_at": "2026-12-31T05:32:14.924Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "1eedecd0d5f566e67c77df9aa360e8477df62dde8f918c4b6486a6b90b7a5d34",
+  "audit": "统领与三位独立作者均用 read 逐条打开任务清单 9 条链接并核对子页。教师名录第 8 页 JSON 中钱晨条目 a=2850、unit=环境科学与工程系、collegeName=环境学院、prorank=特任教授、主页链接 qianchen；个人主页与学院师资页确认特任教授、2017.6 获博士学位、2024.12 起教授（学院页正文履历；meta 旧文案未采用），邮箱 qianc@ustc.edu.cn；研究方向子页 7406/7407/7408 与研究成果、获奖信息页核对论文、专利数口径差异（20 余篇/22 篇、9 件/7 件）与 2024 Masao Horiba Awards。xspt 2027 博士招生页为 JS 检索表单，按其脚本 POST /zsml/bszsml/displayQuery/2027（dsxm=钱晨）取得 2 条：dsbh=6572288、环境学院、083000 环境科学与工程与 085700 资源与环境、ksfsmc=申请考核,硕博连读，并含研究介绍与论文/专利表述。dslx 2027 招生导师一览表原始 HTML 含 6572288 于 083002 环境工程与 085701 环境工程行；expert_paper&expertid=6572288 经 MyHomePage.jsp 跳转至 faculty.ustc.edu.cn 钱晨主页。icourse 搜索“钱晨”仅 3 门课（teacher/17964），三门课页与教师页均为公开“暂无评价”、0 点评，无分页；点评搜索“钱晨”无完全匹配，8 条相近结果均为其他教师课程，已排除；另核对 2023春 只署名花正双的同名课程页 22529。2024、2025、2026 三个自然年可归属钱晨的公开学生原帖为 0，正文如实写明“未纳入可核实的学生评价”及范围限制，未使用平台 AI 总结、评分或他人点评。",
+  "library": [
+    {
+      "id": "s43e9e4628f3b406e",
+      "url": "https://faculty.ustc.edu.cn/system/resource/tsites/advancesearch.jsp?collegeid=&disciplineid=0&pageindex=8&pagesize=100&productType=0&viewUniqueId=1066239&showlang=zh_CN&viewmode=8&viewid=1066239&siteOwner=2006639312",
+      "title": "中国科学技术大学教师名录（第 8 页）",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:16:51.881Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s653b471e59ff8d32",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/index.htm",
+      "title": "教师个人主页",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:29:01.763Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sbf2462f3fffd3498",
+      "url": "https://soe.ustc.edu.cn/ys/list4.htm",
+      "title": "环境学院 · 正高级",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:58.200Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s70c010045da19ead",
+      "url": "https://soe.ustc.edu.cn/2021/0624/c26804a514311/page.htm",
+      "title": "环境学院 · 正高级",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-30T11:40:49.174Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s64966b07167b9c91",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7406.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境光谱分析算法开发",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s62b33d8911a85027",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7408.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境仪器设备研发",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s59eb4403bd395ded",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/yjfx/999671/content/7407.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--环境大数据分析",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s9a6ca101c789add4",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/zdylm/999672/list/index.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--研究成果",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s80cdef2663d7d1f1",
+      "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027",
+      "title": "中国科学技术大学2027年招收攻读博士学位研究生导师名单",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.966Z",
+      "coverage": "link"
+    },
+    {
+      "id": "scc0f492b06064a73",
+      "url": "https://faculty.ustc.edu.cn/qianchen/zh_CN/zdylm/999674/list/index.htm",
+      "title": "中国科学技术大学 钱晨--中文主页--获奖信息",
+      "kind": "faculty",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd27291c2a95c1952",
+      "url": "https://dslx.ustc.edu.cn/?menu=expertlist&year=2027",
+      "title": "2027年中国科学技术大学招生导师一览表",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:10:56.925Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s0d003a59ca978500",
+      "url": "https://dslx.ustc.edu.cn/?menu=expert_paper&expertid=6572288",
+      "title": "2027年招生导师一览表（钱晨，expertid=6572288）",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s99fdb5311a743b5a",
+      "url": "https://icourse.club/teacher/17964/",
+      "title": "钱晨 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa666e6ec50d5803d",
+      "url": "https://icourse.club/course/26211/",
+      "title": "环境人工智能（钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s01bb28684b3e87a5",
+      "url": "https://icourse.club/course/26355/",
+      "title": "AI for 环境监测（钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "seec7c465f5b93423",
+      "url": "https://icourse.club/course/22834/",
+      "title": "环境生态学原理（花正双, 钱晨） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2660a732cb84379d",
+      "url": "https://icourse.club/course/22529/",
+      "title": "环境生态学原理（花正双） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T05:32:14.924Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/teacher/17964/",
+      "status": "confirmed",
+      "basis": "评课社区教师页“钱晨”共 3 门课、0 点评，3 门课开课单位均为环境科学与工程系（直属），与教师名录（unit=环境科学与工程系、collegeName=环境学院）一致；课程主题“环境人工智能”“AI for 环境监测”与其主页方向“环境光谱分析算法开发”“环境大数据分析”对应；合授人花正双为环境学院教师；按姓名检索课程仅此一位“钱晨”教师。"
+    },
+    {
+      "url": "https://icourse.club/course/26211/",
+      "status": "confirmed",
+      "basis": "课程名“环境人工智能（钱晨）”，课程号 ENVI6010P01，开课单位环境科学与工程系（直属），教师页 teacher/17964，学期 2025秋、2026秋，公开页面暂无评价。"
+    },
+    {
+      "url": "https://icourse.club/course/26355/",
+      "status": "confirmed",
+      "basis": "课程名“AI for 环境监测（钱晨）”，课程号 ENVI6414P01，开课单位环境科学与工程系（直属），教师页 teacher/17964，学期 2026春，公开页面暂无评价。"
+    },
+    {
+      "url": "https://icourse.club/course/22834/",
+      "status": "confirmed",
+      "basis": "课程名“环境生态学原理（花正双, 钱晨）”，课程号 ENVS400501，开课单位环境科学与工程系（直属），学期 2023春至2026春，钱晨为合授署名教师，公开页面暂无评价；未具名评价不得归个人。"
+    },
+    {
+      "url": "https://icourse.club/course/22529/",
+      "status": "rejected",
+      "basis": "同名课程页“环境生态学原理（花正双）”，2023春，课程号 ENVS400501，开课单位环境学院，署名仅花正双，未列钱晨，不归入钱晨名下。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E9%92%B1%E6%99%A8",
+      "status": "rejected",
+      "basis": "页面提示“没有找到完全匹配的结果”，8 条读音或写法相近的点评分属近世代数（陈小伍）、中国马克思主义与当代（徐飞）、线性代数(B1)（陈洪佳）、材料制备与加工（彭冉冉, 余彦）、光学A（陈巍, 王纺翔）、计算方法（赵泉）、时间序列分析A（刘杰）、数学分析(A1)（任广斌），均非钱晨课程，全部排除。"
+    }
+  ],
+  "courses": [
+    {
+      "name": "环境人工智能",
+      "code": "ENVI6010P01",
+      "terms": [
+        "2025秋",
+        "2026秋"
+      ],
+      "url": "https://icourse.club/course/26211/"
+    },
+    {
+      "name": "AI for 环境监测",
+      "code": "ENVI6414P01",
+      "terms": [
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/26355/"
+    },
+    {
+      "name": "环境生态学原理",
+      "code": "ENVS400501",
+      "terms": [
+        "2023春",
+        "2024春",
+        "2025春",
+        "2026春"
+      ],
+      "url": "https://icourse.club/course/22834/"
+    }
+  ]
+}
