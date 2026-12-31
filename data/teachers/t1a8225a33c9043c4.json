@@ -33,6 +33,35 @@
       "anchors": [
         "cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm"
       ]
+    },
+    {
+      "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm",
+      "title": "王峰 个人页面",
+      "kind": "college",
+      "id": "s54a06d1a2607ac92",
+      "fetched_at": "2026-12-31T14:17:46.691Z",
+      "content_hash": "15428a1e87abe51d27768a4358bdc5a9aa79375d36ae17bb122770403b61b8e5",
+      "fulltext": true,
+      "facts": {
+        "names": [
+          "王峰"
+        ],
+        "titles": [
+          "实验师"
+        ],
+        "emails": [
+          "wf0229@ustc.edu.cn"
+        ],
+        "ids": [
+          "email:wf0229@ustc.edu.cn"
+        ]
+      },
+      "collector": "detail",
+      "anchors": [
+        "cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm",
+        "t1a8225a33c9043c4",
+        "email:wf0229@ustc.edu.cn"
+      ]
     }
   ],
   "evidence": [
@@ -43,7 +72,7 @@
         {
           "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm",
           "title": "王峰",
-          "fetched_at": "2026-12-31T12:11:19.245Z"
+          "fetched_at": "2026-12-31T14:17:47.693Z"
         }
       ]
     },
@@ -54,7 +83,7 @@
         {
           "url": "http://staff.ustc.edu.cn/~wf0229/",
           "title": "王峰 中国科学技术大学 网络信息中心",
-          "fetched_at": "2026-12-31T12:11:19.267Z"
+          "fetched_at": "2026-12-31T14:17:47.700Z"
         }
       ]
     },
@@ -65,7 +94,7 @@
         {
           "url": "https://news.ustc.edu.cn/info/1055/92093.htm",
           "title": "我校在身份认证领域研究成果荣获IEEE ICC最佳论文奖",
-          "fetched_at": "2026-12-31T12:11:19.320Z"
+          "fetched_at": "2026-12-31T14:17:48.010Z"
         }
       ]
     },
@@ -76,9 +105,10 @@
         {
           "url": "https://ustcnet.ustc.edu.cn/2025/0820/c33415a695942/page.htm",
           "title": "网络信息中心指导学生团队荣获全国大学生信息安全竞赛一等奖",
-          "fetched_at": "2026-12-31T12:11:19.410Z"
+          "fetched_at": "2026-12-31T14:17:48.393Z"
         }
       ]
     }
-  ]
+  ],
+  "icourse_candidates": []
 }

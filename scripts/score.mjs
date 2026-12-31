@@ -4,9 +4,6 @@ import {stale} from './ai/version.mjs';
 import {withdrawnReview} from './lib/history.mjs';
 import {prepareCard,engine,evaluateCard,ratingRequest,rarityRequest,rarityVersion,cardRarity,reviewPlan} from './lib/card.mjs';
 
-const ids=[...new Set(process.argv.slice(2))];
-if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('npm run score -- 教师ID [教师ID …]');
-const year=new Date().getUTCFullYear();
 let next=0;
 async function judge(payload){
   await pause(Math.max(0,next-Date.now()));
@@ -50,12 +47,10 @@ async function assess(input,receipt,{axes,rarity}){
   }
   if(rarity)receipt.rarity.runs.push({model:engine,answers:{rarity:rating.answers.rarity},...(!selection?{usage:rating.usage}:{})});
 }
-for(const id of ids){
-  const t=await read(`data/teachers/${id}.json`);
-  if(!t)throw Error(`无档案 ${id}`);
-  const s=await read(`data/summaries/${id}.json`);
-  const input=prepareCard(t,s&&!withdrawnReview(t,s)?{...s,stale:stale(t,s)}:null,year);
-  if(!input.blocks.length){console.log(t.name,id,'没有可评分材料，跳过');continue;}
+export async function scoreTeacher(t,s){
+  const {id}=t;
+  const input=prepareCard(t,s&&!withdrawnReview(t,s)?{...s,stale:stale(t,s)}:null,new Date().getUTCFullYear());
+  if(!input.blocks.length){console.log(t.name,id,'没有可评分材料，跳过');return;}
   const file=`data/card-scores/${id}.json`;
   let receipt=await read(file);
   if(receipt?.version!==input.version)receipt={id,version:input.version,created:new Date().toISOString(),runs:[]};
@@ -71,4 +66,14 @@ for(const id of ids){
   const rarity=cardRarity(id,input,receipt.rarity);
   await save(`.task-work/card-audit/${id}.json`,{id,version,...rarity});
   console.log(t.name,id,axes.map(a=>a.label+':'+(a.value??a.reason)),rarity);
+}
+
+if(import.meta.main){
+  const ids=[...new Set(process.argv.slice(2))];
+  if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('npm run score -- 教师ID [教师ID …]');
+  for(const id of ids){
+    const t=await read(`data/teachers/${id}.json`);
+    if(!t)throw Error(`无档案 ${id}`);
+    await scoreTeacher(t,await read(`data/summaries/${id}.json`));
+  }
 }

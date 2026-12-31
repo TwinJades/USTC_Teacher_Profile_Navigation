@@ -8,6 +8,7 @@ import {reviewAuthorizedFor} from './ai/permissions.mjs';
 import {searchUrl} from './collectors/icourse.mjs';
 import {library} from './lib/library.mjs';
 import {parseModelConfig} from './ai/config.mjs';
+import {scoreTeacher} from './score.mjs';
 
 const base='.task-work/direct';
 const text=file=>readFile(file,'utf8');
@@ -88,12 +89,21 @@ export async function publish(id){
   await save(target,summary);
   await rename(file,`${prefix}.published.md`);
   console.log(id,'已保存审核者定稿');
+  try{
+    await scoreTeacher(t,summary);
+  }catch(cause){
+    throw new Error(`${id} 定稿已保存，评分失败。请单独重试：npm run score -- ${id}`,{cause});
+  }
 }
 if(import.meta.main){
   const args=process.argv.slice(2),ids=[...new Set(args.filter(x=>!x.startsWith('--')))];
   if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('请指定教师 ID');
   for(const id of ids){
-    if(args.includes('--publish')){await publish(id);continue;}
+    if(args.includes('--publish')){
+      try{await publish(id);}
+      catch(error){console.error(id,error);process.exitCode=1;}
+      continue;
+    }
     const t=await read(`data/teachers/${id}.json`);
     if(!t)throw Error(`找不到 ${id}`);
     console.log(await prepare(t,await read(`data/summaries/${id}.json`),args.includes('--rebuild'))??`${id} 无变化`);

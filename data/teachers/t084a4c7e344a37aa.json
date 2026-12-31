@@ -254,6 +254,54 @@
       "anchors": [
         "t084a4c7e344a37aa"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+      "title": "章俊彦 · 教学信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s86042570f31aa7c6",
+      "fetched_at": "2026-12-31T14:17:41.244Z",
+      "content_hash": "58edf12ceec3d375f813a9c814ebcae2bc132634b907bb4601ac741a7bff83b9"
+    }
+  ],
+  "icourse_candidates": [
+    "https://icourse.club/teacher/18900/"
+  ],
+  "evidence": [
+    {
+      "type": "研究工作",
+      "text": "2025年5月起在中国科学技术大学数学科学学院工作(特任教授),研究方向为流体力学偏微分方程(自由边界问题、奇异极限和稳定性等)。",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T14:17:44.060Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "2027春 非线性双曲方程(研究生课,预计新增课程)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T14:17:44.063Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "2026夏 数学前沿课程讲座",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T14:17:44.063Z"
+        }
+      ]
     }
   ]
 }

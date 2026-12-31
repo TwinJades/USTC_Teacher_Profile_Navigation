@@ -26,4 +26,6 @@
 
 审核者把决定保存在 `.task-work/direct/<id>.result.md`：第一行单独写“通过”或“退修”，也可写“退修 author-2”指定作者；未指定时默认第一位。后面是完整终稿或修订要求。`next --flat` 将该轮意见归档，返回 `previous`、`feedback` 和本轮 `output`。只把修订稿写到新的 `output`，不要覆盖旧稿。重新派发的审核者按 `drafts` 读取最新组合。续跑先读取审核决定，退修交回原作者，不得将意见当作终稿。调度者依据真实运行回执保存 `<id>.runs.json` 数组，字段为 `role`、`model`、`effort`。角色按配置顺序使用 author-1、author-2、author-3 和 verifier，更新只使用 author-1 和 verifier。项目只做路由、来源版本与模型记录，不用脚本评判正文或尾注。
 
-`npm run summarize -- 教师ID --publish` 保存本轮决定，署名由 `gh api user` 获取。`npm run build` 构建页面。每位教师在主分支只保留 `data/summaries/<id>.json`；更新提交到 Git 后按日期切换历史版本。首次无旧版，删除后重新添加的档案不恢复已撤回版本。
+主控核实运行回执并保存 `.runs.json` 后，通知审核者执行 `npm run summarize -- 教师ID --publish`。审核者已结束时由主控代为执行一次，多位教师串行发布以共用请求限速。署名由 `gh api user` 获取。仅通过并成功保存的定稿会触发本地 Magpie 的 `ustc-llm/decision` 评分；退修、准备任务及周更不调用评分。评分失败保留定稿，命令以非零状态结束；主对话可直接执行 `npm run score -- 教师ID [教师ID …]` 单独评分或续跑，无需重新审核。输入未变时复用有效回执。最后 `npm run build` 构建页面。
+
+每位教师在主分支只保留 `data/summaries/<id>.json`；更新提交到 Git 后按日期切换历史版本。首次无旧版，删除后重新添加的档案不恢复已撤回版本。

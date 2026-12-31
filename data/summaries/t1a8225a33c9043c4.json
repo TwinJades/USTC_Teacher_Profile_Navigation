@@ -1,0 +1,382 @@
+{
+  "author": "TwinJades",
+  "overview": "王峰是中国科学技术大学网络空间安全学院的实验师，学院官网把他列在师资队伍“其他”栏目的全职名单里，个人页面只给出姓名、职称、学院和邮箱 [1, 2]。他的个人主页署名为“中国科学技术大学 网络信息中心 信息部 王峰”，留下的邮箱与学院页面一致，可以确认两处指向同一个人 [3]。网络空间安全学院是信息与智能学部的组成单位 [4]。网络信息中心“统一身份认证”服务指南把这项服务的业务联系人写为“王峰”，邮箱同样一致，并注明学校统一身份认证系统由网络信息中心自主研发、兼容 JASIG CAS 协议 [5]。",
+  "sections": [
+    {
+      "title": "统一身份认证与校园账号运维",
+      "text": "他在个人主页维护两份面向校内师生的技术文档，内容都围绕校园账号和身份接入。\n\n《中国科学技术大学统一身份认证系统接入指南》的更新日志显示文档于 2019 年 6 月 21 日首次完成。文档介绍学校统一身份认证采用中央认证服务（CAS），遵循 CAS 协议规范自主实现了 CAS Server 逻辑，接入时推荐使用官方 CAS Client；按文档所述，学校实现了 CAS 1.0 和 2.0 的相关协议，CAS 3.0 的 `/p3/serviceValidate` 和 `/p3/proxyValidate` 并未实现，支持账号密码和微信企业号 OAuth 两种授权方式，做到了校内业务系统的单点登录（SSO），但不支持单点登出，用户注销时仍需在各个服务里逐一退出或关闭浏览器。接入指南、日志查看、注意事项、常见问题等小节至今仍标着“TBC”（待补写）[6]。\n\n另一份《关于 Office365 与 Office2016 在校园内的使用》记录了学校 `ustc.edu.cn` 和 `mail.ustc.edu.cn` 两个微软教育版域的管理情况。页面说明两个域当时都已有不少用户，合并会涉及删号，网络信息中心因此同时管理两个域；管理员账户采用复杂密码加 APP 动态口令的两步验证 [7]。页面上 2018 年至 2024 年的通知还记录了运维中遇到的具体问题：2022 年 9 月，`mail.ustc.edu.cn` 域被微软封锁，OneDrive 文件变为只读；2023 年 10 月起，因微软调整教育版存储政策，页面多次提醒师生迁移数据；2024 年 4 月，因 Mail 域存储超出微软 100T 限制，通知要求相关用户在 7 月 1 日前完成迁移，未处理的账号会被禁用并删除数据；2024 年 5 月，页面宣布教育版 OneDrive 不再维护，建议把重要数据迁往睿客网 [7]。"
+    },
+    {
+      "title": "研究与成果：身份认证论文与系统建设",
+      "text": "2025 年 6 月 26 日，中国科大新闻网报道了学校在身份认证方向的一项论文成果。报道称，在 2025 年 6 月 8 日至 12 日于加拿大蒙特利尔举行的 2025 IEEE ICC（国际通信大会）上，网络空间安全学院学生张烨（指导老师为薛开平教授）的论文《User Behavior-Based Dynamic Authentication Design for Enhanced Identity Security》获大会最佳论文奖（Best Paper Award）；王峰（网络信息中心）与薛开平（网络空间安全学院/网络信息中心）为该论文的通讯作者。本届大会共收到约 2500 篇投稿，最终评出 17 篇最佳论文，占总投稿数的 0.68% [8]。\n\n报道介绍，该研究针对多因子认证在提升安全性的同时往往显著降低用户体验的矛盾，提出基于用户行为感知的动态身份认证方案：通过多维度信息采集提高身份伪造的攻击难度，并用概率学习方法对用户行为习惯动态建模，使认证策略自适应更新，降低用户认证过程中的感知成本。报道还称，这项研究直接应用于学校统一身份认证系统的建设实践；2025 年 5 月，学校新版统一身份认证系统入选《2025 年中国高校数字化优秀案例》[8]。\n\n2025 年 6 月 3 日，网络信息中心发布消息：学校申报的“基于FIDO2与ITDR的高校零信任身份认证系统建设与应用”获评 2025 年中国高校数字化优秀案例。消息介绍，学校建设的新一代基于 FIDO2 与身份威胁检测与响应（ITDR）的零信任身份认证系统于 2025 年 2 月 11 日上线，全面支持多因素认证与无密码认证，并集成身份威胁检测与响应引擎，实时分析身份安全威胁并动态处置 [9]。这篇报道没有点名王峰个人，只能说明学校与网络信息中心在身份安全方向的工作，不能当作他的个人成果 [9]。"
+    },
+    {
+      "title": "指导学生与招生信息",
+      "text": "2025 年 8 月 20 日，网络信息中心报道，在西安举行的第十八届全国大学生信息安全竞赛作品赛全国总决赛上，王峰指导的学生团队作品《PassSlayer——零信任全覆盖无密码认证系统》获全国一等奖，王峰获优秀指导教师奖。团队成员为队长曾健斌，队员李鹏飞、韩昊辰、娄黔闽 [10]。作品针对园区网络、应用和云基础设施中的账号盗用、证书滥用、横向渗透问题，提出“网络层—应用层—基础设施层”三层统一无密码认证体系：网络层通过证书实现设备级安全接入，应用层通过 Passkey 实现无密码单点认证，基础设施层通过短期证书实现全链路最小权限控制，并结合动态用户行为风险引擎与多维证书滥用检测算法；作品依托学校统一身份认证系统进行纵向拓展 [10]。该赛事为全国普通高校大学生竞赛 A 级赛事，本届共征集作品 800 余项、参赛人数 3000 余人 [10]。\n\n他主页的 Office 365 通知里还出现过学生参与运维的记录：2023 年 4 月的通知提到欢迎一位同学协助管理 `mail.ustc.edu.cn` 域，有特殊配置需求的同学可以联系这位同学 [7]。公开页面没有给出更多关于本科生或研究生进组、助研机会的信息。\n\n招生方面，学院 2026 年预推免招生公告写明“报考同学可提前联系我院导师进行推荐”，2026 年博士报名通告要求考生在报考前先联系招生导师、了解导师是否有招生计划并经导师同意 [11, 12]。这两份公告都没有附导师名单，学院师资页和个人主页也没有列出招生资格或名额信息，因此无法判断他是否在招生导师之列 [1, 2, 11, 12]。"
+    },
+    {
+      "title": "课程与评课社区",
+      "text": "截至 2026 年 12 月 31 日，在 USTC 评课社区按“王峰”搜索课程，没有找到完全匹配的结果，返回的 27 门课分布在 3 页，均为读音或写法相近的课程 [13]。逐一核对后，其中 26 门属于王高峰：评课社区的王高峰教师页列出 26 门课程，其官方主页显示他是科技哲学系副教授、博士生导师，研究方向为科技伦理和科技政策 [14, 15]。剩下的 1 门是 2026 春开设的研究生课程《超导与永磁电机技术》，开课单位为自动化系，授课教师为王秋良、王海峰 [16]。这些课程和教师都与网络空间安全学院的王峰对不上。\n\n按点评搜索“王峰”同样没有完全匹配的结果，返回的 4 条近音结果分属其他教师的课程，内容没有指向王峰 [17]。学院官网的“教学日历”栏目目前没有条目 [18]，学院师资页和个人主页也没有列出课程 [1, 2]。因此，截至 2026 年 12 月 31 日，公开可读的评课社区页面中没有可归属到王峰的课程页，也没有 2024、2025、2026 年的学生原帖可供概括，样本数为 0。这不等于他从未授课或无人评价，只是本次检索范围内查不到可核实的学生反馈；课堂节奏、作业量、考试和答疑情况也就没有可引用的学生原帖依据。"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "s7a8995d1c62a7754",
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "title": "网络空间安全学院 · 其他",
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "content_hash": "b86842ff8b1f5d8cca92e8dc87837412201451e4f7e29603c8d03b9ca9db445b",
+      "coverage": "structured",
+      "evidence_hash": "8b357cba85961ed8905c70f99ab0b4b6c992944e05bca0e1a38e4be8b7a39c89"
+    },
+    {
+      "source_id": "s54a06d1a2607ac92",
+      "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm",
+      "title": "王峰 个人页面",
+      "fetched_at": "2026-12-31T14:17:46.691Z",
+      "content_hash": "15428a1e87abe51d27768a4358bdc5a9aa79375d36ae17bb122770403b61b8e5",
+      "coverage": "full",
+      "evidence_hash": "4bba3cfba271f9aa7f8d662c8719e2d63f701b3dcb69fb28bab844d6ed72af0b"
+    },
+    {
+      "source_id": "sa66d575d5d2fd4bc",
+      "url": "http://staff.ustc.edu.cn/~wf0229/",
+      "title": "王峰 中国科学技术大学 网络信息中心",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s171b99d86c86ec53",
+      "url": "https://iid.ustc.edu.cn/main.htm",
+      "title": "中国科学技术大学信息与智能学部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s0de6fce2836cfebe",
+      "url": "https://ustcnet.ustc.edu.cn/40944/list.htm",
+      "title": "统一身份认证 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s5171a6b5b76c74f2",
+      "url": "http://staff.ustc.edu.cn/~wf0229/cas/",
+      "title": "中国科学技术大学统一身份认证系统简介 - 王峰个人主页",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "scf9510bd29cfdd45",
+      "url": "http://staff.ustc.edu.cn/~wf0229/office365/",
+      "title": "关于Office365与Office2016在校园内的使用 - 王峰个人主页",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s549279e3bd30d001",
+      "url": "https://news.ustc.edu.cn/info/1055/92093.htm",
+      "title": "我校在身份认证领域研究成果荣获IEEE ICC最佳论文奖-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1ec3575d7d3b47b3",
+      "url": "https://ustcnet.ustc.edu.cn/2025/0603/c33415a686723/page.htm",
+      "title": "我校身份认证系统荣获2025年中国高校数字化优秀案例 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sa9d76378fbd67d0d",
+      "url": "https://ustcnet.ustc.edu.cn/2025/0820/c33415a695942/page.htm",
+      "title": "网络信息中心指导学生团队荣获全国大学生信息安全竞赛一等奖 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s654f6fa35cbd5035",
+      "url": "https://cybersec.ustc.edu.cn/2026/0903/c23827a752108/page.htm",
+      "title": "2026年网络空间安全学院预推免招生公告",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s8ae6d2ec832fffd1",
+      "url": "https://cybersec.ustc.edu.cn/2026/0407/c23827a725640/page.htm",
+      "title": "2026年中国科学技术大学网络空间安全学院招收攻读博士学位研究生报名通告",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s1e6ef26bc65ab71c",
+      "url": "https://icourse.club/search/?q=%E7%8E%8B%E5%B3%B0",
+      "title": "搜索课程「王峰」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s82ee2ca204bf3889",
+      "url": "https://icourse.club/teacher/16828/",
+      "title": "王高峰 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sfd0766d6b400ec9e",
+      "url": "http://sts.ustc.edu.cn/2018/0723/c27967a522944/page.htm",
+      "title": "王高峰 副教授 - 中国科学技术大学科技哲学系",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s02a72ee2e118bc16",
+      "url": "https://icourse.club/course/26650/",
+      "title": "超导与永磁电机技术（王秋良, 王海峰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "sabc584cd20ad305e",
+      "url": "https://icourse.club/search-reviews/?q=%E7%8E%8B%E5%B3%B0",
+      "title": "搜索点评「王峰」 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "source_id": "s9b3d5a17d84dfdc6",
+      "url": "https://cybersec.ustc.edu.cn/jxrl/list.htm",
+      "title": "教学日历 - 中国科学技术大学网络空间安全学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    }
+  ],
+  "models": [
+    {
+      "model": "magpie/group/kimi-k3.2-flash",
+      "effort": "high",
+      "role": "author-1"
+    },
+    {
+      "model": "magpie/group/qwen-4-max",
+      "effort": "high",
+      "role": "author-2"
+    },
+    {
+      "model": "magpie/auto/minimax-m4",
+      "effort": "high",
+      "role": "author-3"
+    },
+    {
+      "model": "magpie/group/deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "role": "verifier"
+    }
+  ],
+  "generated_at": "2026-12-31T14:17:48.624Z",
+  "verified_at": "2026-12-31T14:27:53.371Z",
+  "workflow_version": "ai-summary-v1-ad2b11d1e64e4bdb",
+  "source_version": "4320522dcebdf99b16675010b417bb2ef0230c14f59f1bae6a3caa6e13ac7e11",
+  "audit": "2026-12-31 用 read 逐条打开任务6条原始链接及主页直接子页：网络空间安全学院师资“其他”页列王峰于“全职”；学院王峰页（2023-11-17）为实验师、邮箱wf0229@ustc.edu.cn；staff主页（wf0229）署网络信息中心信息部，邮箱一致；USTC新闻网2025-06-26报道王峰（网络信息中心）与薛开平为IEEE ICC 2025最佳论文通讯作者；网络信息中心2025-08-20报道王峰指导团队获第十八届全国大学生信息安全竞赛一等奖及优秀指导教师奖；网络信息中心40944页列王峰为统一身份认证业务联系人。另读信息与智能学部首页（网络空间安全学院为组成单位）、个人主页cas/office365子页、网络信息中心2025-06-03优秀案例新闻、学院教学日历（页面为空）、2026预推免与博士招生公告（均未附导师名单）。评课社区：课程搜索“王峰”3页共27门，无完全匹配，26门属王高峰（教师页16828与其官方主页核实为科技哲学系副教授、博导），1门为自动化系王秋良、王海峰2026春《超导与永磁电机技术》；点评搜索1页4条近音结果均非王峰；未使用平台AI总结、评分推测或撤回内容。确证属于王峰的课程0门，2024/2025/2026公开学生原帖样本0条。限制：网络信息中心工作人员名单页跳转统一身份认证需登录；官方页面均未列其课程、招生资格或名额；office365页所述协助管理邮箱域的学生“张烨”与ICC论文第一作者“张烨”同名，未认定为同一人；学院教师页信息极简。全程未使用浏览器标签。",
+  "library": [
+    {
+      "id": "sdeaca2dc579efdf5",
+      "url": "https://cybersec.ustc.edu.cn/qt_26776/list.htm",
+      "title": "网络空间安全学院 · 其他",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-29T16:45:55.836Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1a8225a33c9043c4",
+      "url": "https://cybersec.ustc.edu.cn/2023/1117/c26776a619451/page.htm",
+      "title": "王峰 个人页面",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:17:46.691Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s65e791ba1daaaaa9",
+      "url": "http://staff.ustc.edu.cn/~wf0229/",
+      "title": "王峰 中国科学技术大学 网络信息中心",
+      "kind": "personal",
+      "navigation": true,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sceeb22b4b2e45ab7",
+      "url": "https://iid.ustc.edu.cn/main.htm",
+      "title": "中国科学技术大学信息与智能学部",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s36566c1ab261ce95",
+      "url": "https://ustcnet.ustc.edu.cn/40944/list.htm",
+      "title": "统一身份认证 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s8663fac4fc9ba853",
+      "url": "http://staff.ustc.edu.cn/~wf0229/cas/",
+      "title": "中国科学技术大学统一身份认证系统简介 - 王峰个人主页",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sd23012fa8a03c083",
+      "url": "http://staff.ustc.edu.cn/~wf0229/office365/",
+      "title": "关于Office365与Office2016在校园内的使用 - 王峰个人主页",
+      "kind": "personal",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s1ab0449b6fa8f8a8",
+      "url": "https://news.ustc.edu.cn/info/1055/92093.htm",
+      "title": "我校在身份认证领域研究成果荣获IEEE ICC最佳论文奖-中国科大新闻网",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sfa36c47eea9650ab",
+      "url": "https://ustcnet.ustc.edu.cn/2025/0603/c33415a686723/page.htm",
+      "title": "我校身份认证系统荣获2025年中国高校数字化优秀案例 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s546f5c26a358cf7d",
+      "url": "https://ustcnet.ustc.edu.cn/2025/0820/c33415a695942/page.htm",
+      "title": "网络信息中心指导学生团队荣获全国大学生信息安全竞赛一等奖 - 中国科学技术大学网络信息中心",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5c93883d03880496",
+      "url": "https://cybersec.ustc.edu.cn/2026/0903/c23827a752108/page.htm",
+      "title": "2026年网络空间安全学院预推免招生公告",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sa0e55dc8b1d648c1",
+      "url": "https://cybersec.ustc.edu.cn/2026/0407/c23827a725640/page.htm",
+      "title": "2026年中国科学技术大学网络空间安全学院招收攻读博士学位研究生报名通告",
+      "kind": "admissions",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s2bc9655ee3a8a605",
+      "url": "https://icourse.club/teacher/16828/",
+      "title": "王高峰 - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "sc4042d5138ff8b8b",
+      "url": "http://sts.ustc.edu.cn/2018/0723/c27967a522944/page.htm",
+      "title": "王高峰 副教授 - 中国科学技术大学科技哲学系",
+      "kind": "other",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s65a94ad1a436c052",
+      "url": "https://icourse.club/course/26650/",
+      "title": "超导与永磁电机技术（王秋良, 王海峰） - USTC评课社区",
+      "kind": "icourse",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    },
+    {
+      "id": "s5f1d494dfcae2501",
+      "url": "https://cybersec.ustc.edu.cn/jxrl/list.htm",
+      "title": "教学日历 - 中国科学技术大学网络空间安全学院",
+      "kind": "college",
+      "navigation": false,
+      "fetched_at": "2026-12-31T14:27:53.371Z",
+      "coverage": "link"
+    }
+  ],
+  "identities": [
+    {
+      "url": "https://icourse.club/search/?q=%E7%8E%8B%E5%B3%B0",
+      "status": "rejected",
+      "basis": "按“王峰”检索课程提示“没有找到完全匹配的结果”，3页共27门均为读音或写法相近的课程，没有王峰本人的课程页或教师页；其中26门属于王高峰，1门为自动化系王秋良、王海峰合授的《超导与永磁电机技术》。"
+    },
+    {
+      "url": "https://icourse.club/teacher/16828/",
+      "status": "rejected",
+      "basis": "王高峰教师页，共26门课；其官方主页显示为科技哲学系副教授、博士生导师，研究方向为科技伦理、科技政策，邮箱为wanggf(at)ustc.edu.cn，与本任务网络空间安全学院实验师王峰（wf0229@ustc.edu.cn）不是同一人。"
+    },
+    {
+      "url": "https://icourse.club/course/26650/",
+      "status": "rejected",
+      "basis": "《超导与永磁电机技术》2026春，开课单位为自动化系，授课教师为王秋良、王海峰，与王峰本人无关。"
+    },
+    {
+      "url": "https://icourse.club/search-reviews/?q=%E7%8E%8B%E5%B3%B0",
+      "status": "rejected",
+      "basis": "点评检索提示没有完全匹配的结果，仅返回4条读音或写法相近的点评，涉及密码学导论（李卫海、胡红钢）、人工智能基础（王上飞）、歌唱艺术（叶晓雯）、计算物理B（张仁友、吴雨生），内容未指向王峰，无可归属的学生原帖。"
+    }
+  ],
+  "courses": []
+}
