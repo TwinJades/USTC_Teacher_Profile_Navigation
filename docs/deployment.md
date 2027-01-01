@@ -12,7 +12,7 @@ update.yml 每周一北京时间 09:17 运行，亦可在 Actions 触发。采�
 
 `node scripts/school.mjs` 先扫描评课社区，再按姓名选出的主档评分。按姓名去重只控制本次任务量，不能据此统计独立教师人数。单独运行 `node scripts/scan-icourse.mjs` 只更新课程索引，不评分。两者不要同时运行。
 
-运行记录位于 `.task-work/icourse/index/`：`roster.json` 记录主档和未选 ID，`report.json` 记录逐名搜索结果，`progress.json` 记录进度。任务收尾时写入失败名单 `score-failures.json` 和汇总 `outcome.json`。中途强制退出可能没有汇总，续跑时程序会检查已存回执。
+运行记录位于 `.task-work/icourse/index/`：`roster.json` 记录主档和未选 ID，`report.json` 记录逐名搜索结果，`progress.json` 记录进度。任务收尾时写入失败名单 `score-failures.json` 和汇总 `outcome.json`。中途强制退出可能没有汇总。扫描完成后可用 `node scripts/school.mjs --plan` 离线检查原名单、扫描报告、档案与评分回执，确认后用 `node scripts/school.mjs --resume` 跳过扫描，先补评再处理未评分档案。名单或扫描报告缺失时不能按原批次续跑。
 
 `npm run build` 不联网评分。新增材料但原有依据仍可核实时，网站和导出图片保留上次结果并注明待补评。恢复额度后运行 `npm run score -- --pending`，再运行 `npm run build`。该命令只补已有回执的变更档案，首次评分尚未完成时应续跑全校任务。
 
