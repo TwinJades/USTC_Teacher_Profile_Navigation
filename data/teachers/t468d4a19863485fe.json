@@ -130,6 +130,88 @@
       "anchors": [
         "t468d4a19863485fe"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17037/",
+      "kind": "icourse",
+      "title": "马啸 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "马啸"
+        ]
+      },
+      "courses": [
+        {
+          "name": "复变函数B",
+          "code": "00154806",
+          "url": "https://icourse.club/course/20626/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "遍历理论初步",
+          "code": "MATH5014P01",
+          "url": "https://icourse.club/course/24276/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100915",
+          "url": "https://icourse.club/course/21347/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "复变函数A",
+          "code": "00150503",
+          "url": "https://icourse.club/course/18945/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统选讲II",
+          "code": "MA0611001",
+          "url": "https://icourse.club/course/18545/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "遍历理论",
+          "code": "MATH6411P01",
+          "url": "https://icourse.club/course/19529/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "saf3b1dd5d470f7cd",
+      "fetched_at": "2026-12-31T20:26:49.188Z",
+      "content_hash": "5eed2bf6b73a380b559cdd15220c38999a9e280f92345cc8503ceef8a6352b90",
+      "collector": "icourse",
+      "anchors": [
+        "t468d4a19863485fe",
+        "icourse.club/teacher/17037"
+      ]
     }
   ]
 }

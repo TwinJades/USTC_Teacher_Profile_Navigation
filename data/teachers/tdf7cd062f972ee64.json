@@ -176,6 +176,77 @@
       "anchors": [
         "tdf7cd062f972ee64"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18106/",
+      "kind": "icourse",
+      "title": "杨勋 - USTC评课社区",
+      "id": "sba64cb27cc56dbab",
+      "fetched_at": "2027-01-01T00:37:42.289Z",
+      "content_hash": "26db4f9258a3921e6fbf2eec8d11a485eefe0b488ce1c3bac9fa9abe34cf5bf2",
+      "facts": {
+        "names": [
+          "杨勋"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/yangxun/zh_CN"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150101",
+          "url": "https://icourse.club/course/26052/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012Z",
+          "url": "https://icourse.club/course/23600/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据可视化",
+          "code": "DSCI6401P01",
+          "url": "https://icourse.club/course/25200/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150103",
+          "url": "https://icourse.club/course/27312/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18106",
+        "tdf7cd062f972ee64"
+      ]
     }
   ]
 }

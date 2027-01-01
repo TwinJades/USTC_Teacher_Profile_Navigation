@@ -279,6 +279,89 @@
         "t59b4d57c10736b98",
         "pi-review.com/pis/10134"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17410/",
+      "kind": "icourse",
+      "title": "陈雪 - USTC评课社区",
+      "id": "s1e1f386aa589f547",
+      "fetched_at": "2026-12-31T22:27:05.261Z",
+      "content_hash": "8bb9d073462a50cfe2b0eafd8675b6806729da3853d93261ce8c174c3db97e9d",
+      "facts": {
+        "names": [
+          "陈雪"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xuechen1989/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "算法基础",
+          "code": "01114604",
+          "url": "https://icourse.club/course/21469/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022春"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "高级算法设计与分析",
+          "code": "COMP7102P01",
+          "url": "https://icourse.club/course/21120/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "计算机数学",
+          "code": "COMP7101P02",
+          "url": "https://icourse.club/course/21543/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "算法基础",
+          "code": "01114604",
+          "url": "https://icourse.club/course/22469/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "算法基础(H)",
+          "code": "CS370101",
+          "url": "https://icourse.club/course/26962/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17410",
+        "t59b4d57c10736b98"
+      ]
     }
   ]
 }

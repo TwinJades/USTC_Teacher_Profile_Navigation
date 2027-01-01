@@ -269,6 +269,120 @@
         "tbaf29a50e38e827f",
         "pi-review.com/pis/12438"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15628/",
+      "kind": "icourse",
+      "title": "张兰 - USTC评课社区",
+      "id": "s2289c4e4e3c7367c",
+      "fetched_at": "2027-01-01T00:13:26.835Z",
+      "content_hash": "836cee25a5005effec36ec947a298ef9c4e1d28d74083cd60e23c7d819257319",
+      "facts": {
+        "names": [
+          "张兰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100125",
+          "url": "https://icourse.club/course/19334/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200225",
+          "url": "https://icourse.club/course/20096/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数据隐私的方法伦理和实践",
+          "code": "01118701",
+          "url": "https://icourse.club/course/18026/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2021春"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "大数据隐私",
+          "code": "COMP7216P01",
+          "url": "https://icourse.club/course/20765/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数据中的经济学和隐私",
+          "code": "CS0517701",
+          "url": "https://icourse.club/course/13444/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算经济学",
+          "code": "COMP6220P01",
+          "url": "https://icourse.club/course/20313/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117R",
+          "url": "https://icourse.club/course/13661/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15628",
+        "tbaf29a50e38e827f"
+      ]
     }
   ]
 }

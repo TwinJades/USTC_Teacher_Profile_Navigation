@@ -270,6 +270,34 @@
         "tb62f481419241625",
         "pi-review.com/pis/8902"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/skxx/77426/list/index.htm",
+      "title": "翟志刚 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sf7157b80ff9b61d3",
+      "fetched_at": "2026-12-31T20:24:07.095Z",
+      "content_hash": "231b6c37f95caf6dbb46ab81d797c2d00677df7ce596132a2b778f91a458ef2f",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/skxx/77426/content/2144.htm",
+          "name": "激波动力学",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaizhigang/zh_CN/skxx/77426/content/2143.htm",
+          "name": "流体力学基础",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -90,6 +90,154 @@
       "anchors": [
         "te5c5361e938504ff"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1042/",
+      "kind": "icourse",
+      "title": "张志勇 - USTC评课社区",
+      "id": "s244a0b92e5c9740a",
+      "fetched_at": "2026-12-31T21:52:23.124Z",
+      "content_hash": "68279f6f0c617770d92f998594240b4fd5e8719fa73b353ad16f86155fc421cd",
+      "facts": {
+        "names": [
+          "张志勇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangzhiyong/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生物学野外实习",
+          "code": "00815801",
+          "url": "https://icourse.club/course/20566/",
+          "terms": [
+            "2024夏",
+            "2023夏",
+            "2022夏",
+            "2021夏"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "生物学野外实习",
+          "code": "00815801",
+          "url": "https://icourse.club/course/21795/",
+          "terms": [
+            "2025夏",
+            "2024夏",
+            "2022夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生态学与生物多样性",
+          "code": "ECOL6003P01",
+          "url": "https://icourse.club/course/24705/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "普通生物学",
+          "code": "00814401",
+          "url": "https://icourse.club/course/20216/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023秋",
+            "2022秋",
+            "2021春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "生态学与生物多样性",
+          "code": "ECOL6003P01",
+          "url": "https://icourse.club/course/26113/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "分子植物学与生态学前沿",
+          "code": "ECOL6005P01",
+          "url": "https://icourse.club/course/21062/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物大分子的分子设计及计算机模拟",
+          "code": "BI75201",
+          "url": "https://icourse.club/course/4683/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "遗传学文献阅读与分析",
+          "code": "BIOL7131P01",
+          "url": "https://icourse.club/course/19849/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "遗传学文献阅读与分析",
+          "code": "BIOL7131P03",
+          "url": "https://icourse.club/course/20267/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "遗传学文献阅读与分析",
+          "code": "BIOL7131P04",
+          "url": "https://icourse.club/course/21709/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普通生物学",
+          "code": "00814401",
+          "url": "https://icourse.club/course/22045/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1042",
+        "te5c5361e938504ff"
+      ]
     }
   ]
 }

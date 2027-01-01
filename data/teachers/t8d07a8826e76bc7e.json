@@ -165,6 +165,40 @@
       "anchors": [
         "t8d07a8826e76bc7e"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/skxx/994825/list/index.htm",
+      "title": "金汉锋 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "scef8b15de5fb5bcf",
+      "fetched_at": "2026-12-31T20:22:54.785Z",
+      "content_hash": "102e666df7072e19a4bd212628f2eb52bb5b0db3e405a99e743e4399e367bca5",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/skxx/994825/content/3864.htm",
+          "name": "应用数学基础",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/skxx/994825/content/3863.htm",
+          "name": "火灾动力学实验测量方法",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jinhanfeng/zh_CN/skxx/994825/content/3523.htm",
+          "name": "燃烧学A",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        }
+      ]
     }
   ]
 }

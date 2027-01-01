@@ -249,6 +249,153 @@
         "tf2a04d9d71bf70ed",
         "pi-review.com/pis/9217"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1211/",
+      "kind": "icourse",
+      "title": "徐林莉 - USTC评课社区",
+      "id": "sb67a5db2ca4f3662",
+      "fetched_at": "2027-01-01T00:52:19.502Z",
+      "content_hash": "09889010c1fb08e678400e5c9689d867e96eb8050781d8a4abefef9dd20cfd69",
+      "facts": {
+        "names": [
+          "徐林莉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~linlixu/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能基础",
+          "code": "01116601",
+          "url": "https://icourse.club/course/324/",
+          "terms": [
+            "2013春",
+            "2010秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BE",
+          "url": "https://icourse.club/course/19343/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111901",
+          "url": "https://icourse.club/course/325/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 37
+        },
+        {
+          "name": "Web信息处理与应用",
+          "code": "01117901",
+          "url": "https://icourse.club/course/172/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2013秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117N",
+          "url": "https://icourse.club/course/13131/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "机器学习与知识发现",
+          "code": "COMP6110P01",
+          "url": "https://icourse.club/course/19153/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 31
+        },
+        {
+          "name": "工程硕士专业英语（电子信息）",
+          "code": "EIEN6201U11",
+          "url": "https://icourse.club/course/20514/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U12",
+          "url": "https://icourse.club/course/23090/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U11",
+          "url": "https://icourse.club/course/23229/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111901",
+          "url": "https://icourse.club/course/24074/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1211",
+        "tf2a04d9d71bf70ed"
+      ]
     }
   ]
 }

@@ -215,6 +215,92 @@
         "t6b524f9159907f1a",
         "email:houzhibo@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17992/",
+      "kind": "icourse",
+      "title": "侯志博 - USTC评课社区",
+      "id": "s092dec68cdc5403f",
+      "fetched_at": "2026-12-31T22:57:36.496Z",
+      "content_hash": "fe76ca809d0639ac7541a84cba275446d717759788c44a1515b0b8c1c799c04e",
+      "facts": {
+        "names": [
+          "侯志博"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/houzhibo/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "量子光学",
+          "code": "PHYS5255P02",
+          "url": "https://icourse.club/course/25433/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "量子光学",
+          "code": "PHYS5255P01",
+          "url": "https://icourse.club/course/22956/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100168",
+          "url": "https://icourse.club/course/23622/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "量子光学",
+          "code": "PHYS5255P02",
+          "url": "https://icourse.club/course/24431/",
+          "terms": [
+            "2026春",
+            "2024春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A09",
+          "url": "https://icourse.club/course/24907/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A10",
+          "url": "https://icourse.club/course/24001/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17992",
+        "t6b524f9159907f1a"
+      ]
     }
   ]
 }

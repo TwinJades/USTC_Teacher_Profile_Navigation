@@ -210,6 +210,76 @@
       "anchors": [
         "t3cc0e5265cd4a140"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17817/",
+      "kind": "icourse",
+      "title": "李闯 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李闯"
+        ]
+      },
+      "courses": [
+        {
+          "name": "功能高分子",
+          "code": "CHEM6019P01",
+          "url": "https://icourse.club/course/22264/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001102",
+          "url": "https://icourse.club/course/25119/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001102",
+          "url": "https://icourse.club/course/26614/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001102",
+          "url": "https://icourse.club/course/26280/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/23048/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s547eb27838a6c8ef",
+      "fetched_at": "2026-12-31T20:26:39.448Z",
+      "content_hash": "26efc5eb7db9b19ba528ad6a2f092c7792d00abf8536302df795e67d5436367a",
+      "collector": "icourse",
+      "anchors": [
+        "t3cc0e5265cd4a140",
+        "icourse.club/teacher/17817"
+      ]
     }
   ]
 }

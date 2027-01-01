@@ -119,6 +119,128 @@
       "anchors": [
         "t20a7c5a1e8ca1f11"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17426/",
+      "kind": "icourse",
+      "title": "徐伟 - USTC评课社区",
+      "id": "s8f2e7f45c70ffe6a",
+      "fetched_at": "2026-12-31T21:58:51.922Z",
+      "content_hash": "be188ab5d3dcf1516ba6e1aaa716d1f6ad9f03113ac251c4a4a0dd311969fe88",
+      "facts": {
+        "names": [
+          "徐伟"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0909/c23239a463206/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "编译原理和技术",
+          "code": "01116302",
+          "url": "https://icourse.club/course/25468/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "程序调试方法",
+          "code": "CS151901",
+          "url": "https://icourse.club/course/25847/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "网络系统实验",
+          "code": "CS403301",
+          "url": "https://icourse.club/course/21229/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "程序调试技术",
+          "code": "CS151601",
+          "url": "https://icourse.club/course/21951/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "编译工程",
+          "code": "EIEN6010P01",
+          "url": "https://icourse.club/course/25213/",
+          "terms": [
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117402",
+          "url": "https://icourse.club/course/24485/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "网络程序设计",
+          "code": "EIEN6716P01",
+          "url": "https://icourse.club/course/25505/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "系统程序设计基础",
+          "code": "CS200301",
+          "url": "https://icourse.club/course/26651/",
+          "terms": [
+            "2026夏",
+            "2026春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "系统程序设计基础",
+          "code": "CS200302",
+          "url": "https://icourse.club/course/26340/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17426",
+        "t20a7c5a1e8ca1f11"
+      ]
     }
   ]
 }

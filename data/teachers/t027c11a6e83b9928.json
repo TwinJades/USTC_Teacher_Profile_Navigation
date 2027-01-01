@@ -205,6 +205,199 @@
       "anchors": [
         "t027c11a6e83b9928"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17723/",
+      "kind": "icourse",
+      "title": "许小卫 - USTC评课社区",
+      "id": "sac5addf32cd5a0a6",
+      "fetched_at": "2026-12-31T20:52:06.709Z",
+      "content_hash": "4243f90f949b8c6f159e44da301c84ecdde107eba6d3ac6cf24e3cc455409c12",
+      "facts": {
+        "names": [
+          "许小卫"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xuxiaowei/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100905",
+          "url": "https://icourse.club/course/13220/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 61
+        },
+        {
+          "name": "微分几何",
+          "code": "MATH300901",
+          "url": "https://icourse.club/course/2348/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2016秋",
+            "2015秋",
+            "2013秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "泛函分析",
+          "code": "00101402",
+          "url": "https://icourse.club/course/14191/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2018秋"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100913",
+          "url": "https://icourse.club/course/25663/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "实分析",
+          "code": "00125001",
+          "url": "https://icourse.club/course/14341/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "泛函分析",
+          "code": "MATH300401",
+          "url": "https://icourse.club/course/23933/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "微分流形",
+          "code": "MATH5003P01",
+          "url": "https://icourse.club/course/18530/",
+          "terms": [
+            "2022秋",
+            "2019秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100913",
+          "url": "https://icourse.club/course/25298/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "数理方程A",
+          "code": "00150607",
+          "url": "https://icourse.club/course/12376/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010110T",
+          "url": "https://icourse.club/course/14122/",
+          "terms": [
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100910",
+          "url": "https://icourse.club/course/26694/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数理方程B",
+          "code": "00154903",
+          "url": "https://icourse.club/course/2985/",
+          "terms": [
+            "2015春",
+            "2014春",
+            "2013春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10016C",
+          "url": "https://icourse.club/course/21963/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高等实分析",
+          "code": "MATH5001P01",
+          "url": "https://icourse.club/course/26069/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "泛函分析(H)",
+          "code": "00170601",
+          "url": "https://icourse.club/course/23825/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "泛函分析",
+          "code": "00101401",
+          "url": "https://icourse.club/course/18265/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17723",
+        "t027c11a6e83b9928"
+      ]
     }
   ]
 }

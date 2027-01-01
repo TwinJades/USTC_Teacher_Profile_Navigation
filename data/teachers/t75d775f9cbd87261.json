@@ -256,6 +256,99 @@
         "t75d775f9cbd87261",
         "pi-review.com/pis/13607"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18571/",
+      "kind": "icourse",
+      "title": "钟志诚 - USTC评课社区",
+      "id": "sfa46706ed0b0ca5a",
+      "fetched_at": "2026-12-31T23:24:23.122Z",
+      "content_hash": "f531817d3e537f947656a05ac217fd98750e57b15b6449a8d676fd52cfe9f078",
+      "facts": {
+        "names": [
+          "钟志诚"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://saids.ustc.edu.cn/2024/0530/c36362a642532/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能的数理科学基础",
+          "code": "ISTE7001P01",
+          "url": "https://icourse.club/course/26221/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P04",
+          "url": "https://icourse.club/course/26183/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U14",
+          "url": "https://icourse.club/course/25220/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B03",
+          "url": "https://icourse.club/course/26876/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS200102",
+          "url": "https://icourse.club/course/26557/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能在材料科学中的应用",
+          "code": "ISTE6004P01",
+          "url": "https://icourse.club/course/26682/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014K",
+          "url": "https://icourse.club/course/27043/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18571",
+        "t75d775f9cbd87261"
+      ]
     }
   ]
 }

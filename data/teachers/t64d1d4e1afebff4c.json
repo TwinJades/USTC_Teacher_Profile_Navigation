@@ -168,6 +168,67 @@
       "anchors": [
         "eeis.ustc.edu.cn/2024/0613/c2648a643777/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18513/",
+      "kind": "icourse",
+      "title": "刘武 - USTC评课社区",
+      "id": "sf1b2fe943c3512b9",
+      "fetched_at": "2026-12-31T23:09:29.159Z",
+      "content_hash": "4f84efb43e345a89dd9164386a9ad7badf5d9750bdf1f6b95dc4023ab7473aad",
+      "facts": {
+        "names": [
+          "刘武"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liuwu"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150101",
+          "url": "https://icourse.club/course/26052/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150103",
+          "url": "https://icourse.club/course/27312/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012S",
+          "url": "https://icourse.club/course/24999/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18513",
+        "t64d1d4e1afebff4c"
+      ]
     }
   ]
 }

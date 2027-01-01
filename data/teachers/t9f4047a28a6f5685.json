@@ -298,6 +298,159 @@
       "anchors": [
         "t9f4047a28a6f5685"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14471/",
+      "kind": "icourse",
+      "title": "初宝进 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "初宝进"
+        ]
+      },
+      "courses": [
+        {
+          "name": "物理化学III",
+          "code": "00315601",
+          "url": "https://icourse.club/course/12839/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "物理化学III",
+          "code": "00315601",
+          "url": "https://icourse.club/course/25995/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "材料物性",
+          "code": "01412701",
+          "url": "https://icourse.club/course/18987/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "物理化学III",
+          "code": "00315601",
+          "url": "https://icourse.club/course/12769/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理化学III",
+          "code": "00315601",
+          "url": "https://icourse.club/course/24589/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料科学导论（英）",
+          "code": "206M0501",
+          "url": "https://icourse.club/course/3739/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "铁电材料与器件",
+          "code": "MS1521301",
+          "url": "https://icourse.club/course/6741/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体化学",
+          "code": "MSEN6012P01",
+          "url": "https://icourse.club/course/12509/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101145",
+          "url": "https://icourse.club/course/13113/",
+          "terms": [
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料物性",
+          "code": "01412701",
+          "url": "https://icourse.club/course/18323/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体化学",
+          "code": "MSEN6012P01",
+          "url": "https://icourse.club/course/22928/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料科学导论(英)",
+          "code": "206M0501",
+          "url": "https://icourse.club/course/23335/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s614538dc0b4254db",
+      "fetched_at": "2026-12-31T20:27:59.901Z",
+      "content_hash": "bddb82a2b8ebe474cd9811d5e085b57821cb6bc77468d711f4ed91acfa0eb7e1",
+      "collector": "icourse",
+      "anchors": [
+        "t9f4047a28a6f5685",
+        "icourse.club/teacher/14471"
+      ]
     }
   ]
 }

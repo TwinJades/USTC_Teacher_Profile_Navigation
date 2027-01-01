@@ -92,6 +92,186 @@
       "anchors": [
         "tb762dc36b1c54d16"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1378/",
+      "kind": "icourse",
+      "title": "殷剑巍 - USTC评课社区",
+      "id": "s146082c3016b70a3",
+      "fetched_at": "2027-01-01T00:11:37.543Z",
+      "content_hash": "979a159445b35f455786a7b3d78d953f64ec28d3a93ecf37f51c6059abab4e29",
+      "facts": {
+        "names": [
+          "殷剑巍"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6232/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "网球I",
+          "code": "PE0011507",
+          "url": "https://icourse.club/course/13141/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "台球（专训）",
+          "code": "PE0053104",
+          "url": "https://icourse.club/course/21379/",
+          "terms": [
+            "2023春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "网球",
+          "code": "PE0400501",
+          "url": "https://icourse.club/course/5795/",
+          "terms": [
+            "2018秋",
+            "2018春",
+            "2017秋",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "网球II",
+          "code": "PE0011606",
+          "url": "https://icourse.club/course/12894/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "足球I",
+          "code": "PE0010510",
+          "url": "https://icourse.club/course/18234/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "台球(专训)",
+          "code": "PE0053103",
+          "url": "https://icourse.club/course/23134/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000149",
+          "url": "https://icourse.club/course/1559/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 34
+        },
+        {
+          "name": "网球",
+          "code": "PE00506",
+          "url": "https://icourse.club/course/5796/",
+          "terms": [
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网球(提高班)",
+          "code": "103T2201",
+          "url": "https://icourse.club/course/5802/",
+          "terms": [
+            "2004春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网球I(俱乐部)",
+          "code": "PE00506",
+          "url": "https://icourse.club/course/13041/",
+          "terms": [
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网球I(俱乐部)",
+          "code": "PE00506",
+          "url": "https://icourse.club/course/13059/",
+          "terms": [
+            "2017秋",
+            "2017春",
+            "2016秋",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网球II(俱乐部)",
+          "code": "PE00519",
+          "url": "https://icourse.club/course/13161/",
+          "terms": [
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000119",
+          "url": "https://icourse.club/course/18562/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1378",
+        "tb762dc36b1c54d16"
+      ]
     }
   ]
 }

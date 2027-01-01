@@ -241,6 +241,134 @@
         "t6c7763c374cd0811",
         "pi-review.com/pis/8798"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1062/",
+      "kind": "icourse",
+      "title": "王卫东 - USTC评课社区",
+      "id": "s794bc9ff86069aa8",
+      "fetched_at": "2026-12-31T23:15:35.193Z",
+      "content_hash": "ab6394d3119a51dfb11858336b5cc24ca5058974bc0d76d1d15b70ef2d0098db",
+      "facts": {
+        "names": [
+          "王卫东"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://eeis.ustc.edu.cn/2010/0825/c2648a19474/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012H",
+          "url": "https://icourse.club/course/22039/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "电子系统综合设计",
+          "code": "00620601",
+          "url": "https://icourse.club/course/18967/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "无线系统设计",
+          "code": "EE401001",
+          "url": "https://icourse.club/course/25863/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "现代微波测量",
+          "code": "ELEC6419P02",
+          "url": "https://icourse.club/course/4449/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "锁相与频率合成技术",
+          "code": "006180",
+          "url": "https://icourse.club/course/6744/",
+          "terms": [
+            "2017春",
+            "2015春",
+            "2014春",
+            "2013秋",
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "频率合成与锁相技术",
+          "code": "00603701",
+          "url": "https://icourse.club/course/6844/",
+          "terms": [
+            "2006秋",
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微波测量",
+          "code": "00620801",
+          "url": "https://icourse.club/course/18969/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微波测量",
+          "code": "00620801",
+          "url": "https://icourse.club/course/20646/",
+          "terms": [
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子系统综合设计",
+          "code": "00620601",
+          "url": "https://icourse.club/course/24600/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1062",
+        "t6c7763c374cd0811"
+      ]
     }
   ]
 }

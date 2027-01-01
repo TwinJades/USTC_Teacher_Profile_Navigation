@@ -91,6 +91,53 @@
       "anchors": [
         "t3c17e5ea458314cf"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17373/",
+      "kind": "icourse",
+      "title": "王纺翔 - USTC评课社区",
+      "id": "s7fd6d37d6ab99886",
+      "fetched_at": "2026-12-31T22:30:43.495Z",
+      "content_hash": "74cb7ab9b20422c8c189cd2c250ffb323b2b8ab45da3cc80b2ec03debb09fa81",
+      "facts": {
+        "names": [
+          "王纺翔"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangfangxiang/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "光学A",
+          "code": "PHYS1003A02",
+          "url": "https://icourse.club/course/21008/",
+          "terms": [
+            "2023秋",
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A09",
+          "url": "https://icourse.club/course/27218/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17373",
+        "t3c17e5ea458314cf"
+      ]
     }
   ]
 }

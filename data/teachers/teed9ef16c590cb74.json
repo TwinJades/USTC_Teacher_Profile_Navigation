@@ -146,6 +146,140 @@
         "teed9ef16c590cb74",
         "pi-review.com/pis/12480"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1197/",
+      "kind": "icourse",
+      "title": "郑浩然 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "郑浩然"
+        ]
+      },
+      "courses": [
+        {
+          "name": "系统与控制导论",
+          "code": "00819401",
+          "url": "https://icourse.club/course/5399/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013春",
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "生物信息学",
+          "code": "COMP6213P01",
+          "url": "https://icourse.club/course/4618/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2019秋",
+            "2017秋",
+            "2015秋",
+            "2011秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "信号与系统",
+          "code": "01111701",
+          "url": "https://icourse.club/course/497/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息论",
+          "code": "01111601",
+          "url": "https://icourse.club/course/587/",
+          "terms": [
+            "2006春",
+            "2005春",
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息论基础",
+          "code": "01114801",
+          "url": "https://icourse.club/course/600/",
+          "terms": [
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字信号处理基础",
+          "code": "01113201",
+          "url": "https://icourse.club/course/2733/",
+          "terms": [
+            "2004春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代计算机控制理论与技术",
+          "code": "CS0511801",
+          "url": "https://icourse.club/course/4486/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "系统建模与仿真",
+          "code": "01116801",
+          "url": "https://icourse.club/course/13534/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2017春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6ffc05b08f25551c",
+      "fetched_at": "2026-12-31T20:29:22.633Z",
+      "content_hash": "4a59c2e97c75dff762673b78f8d5c3d0e43baa6f70233224861c603245561588",
+      "collector": "icourse",
+      "anchors": [
+        "teed9ef16c590cb74",
+        "icourse.club/teacher/1197"
+      ]
     }
   ]
 }

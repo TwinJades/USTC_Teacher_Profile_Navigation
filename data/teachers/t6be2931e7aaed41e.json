@@ -216,6 +216,119 @@
       "anchors": [
         "t6be2931e7aaed41e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1710/",
+      "kind": "icourse",
+      "title": "朱莹春 - USTC评课社区",
+      "id": "s80caa51f24adc55c",
+      "fetched_at": "2026-12-31T23:14:30.314Z",
+      "content_hash": "be9013ee47327f3c3b43602bd767469890f0a3524917d1aefa9200a3c8f3bd2c",
+      "facts": {
+        "names": [
+          "朱莹春"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuyingchun1/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A06",
+          "url": "https://icourse.club/course/21408/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A08",
+          "url": "https://icourse.club/course/21702/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "核与粒子物理导论",
+          "code": "PH2421201",
+          "url": "https://icourse.club/course/12753/",
+          "terms": [
+            "2018秋",
+            "2016秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "原子物理",
+          "code": "02205404",
+          "url": "https://icourse.club/course/1251/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "对撞物理",
+          "code": "PH2520101",
+          "url": "https://icourse.club/course/13879/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205406",
+          "url": "https://icourse.club/course/1259/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205406",
+          "url": "https://icourse.club/course/1247/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205405",
+          "url": "https://icourse.club/course/20224/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1710",
+        "t6be2931e7aaed41e"
+      ]
     }
   ]
 }

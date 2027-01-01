@@ -111,6 +111,163 @@
         "teb428c5316eb2994",
         "pi-review.com/pis/9005"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1180/",
+      "kind": "icourse",
+      "title": "熊焰 - USTC评课社区",
+      "id": "sae54327970a567d5",
+      "fetched_at": "2027-01-01T00:48:01.521Z",
+      "content_hash": "f174290d3ac16a2cde4821a0b5f1cd458c9c585396aae5cc77db26681c1b316e",
+      "facts": {
+        "names": [
+          "熊焰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0828/c23235a460082/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "形式化方法导引",
+          "code": "CS400501",
+          "url": "https://icourse.club/course/21280/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "形式化方法导引",
+          "code": "CS400501",
+          "url": "https://icourse.club/course/20498/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "操作系统",
+          "code": "011S1701",
+          "url": "https://icourse.club/course/2663/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "高级操作系统",
+          "code": "COMP6104P01",
+          "url": "https://icourse.club/course/7018/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "操作系统",
+          "code": "011S17",
+          "url": "https://icourse.club/course/2662/",
+          "terms": [
+            "2015秋",
+            "2012秋",
+            "2011秋",
+            "2010春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117401",
+          "url": "https://icourse.club/course/2679/",
+          "terms": [
+            "2013春",
+            "2010秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物联网技术及应用",
+          "code": "011M1301",
+          "url": "https://icourse.club/course/4322/",
+          "terms": [
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "移动互连网计算及安全",
+          "code": "011Y1401",
+          "url": "https://icourse.club/course/5142/",
+          "terms": [
+            "2004秋",
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6151/",
+          "terms": [
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机网络",
+          "code": "011S0901",
+          "url": "https://icourse.club/course/6258/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101192",
+          "url": "https://icourse.club/course/12293/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级操作系统",
+          "code": "CS0511301",
+          "url": "https://icourse.club/course/19661/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1180",
+        "teb428c5316eb2994"
+      ]
     }
   ]
 }

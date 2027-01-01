@@ -132,6 +132,201 @@
       "anchors": [
         "t62cbfb0b9bb6bf46"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1040/",
+      "kind": "icourse",
+      "title": "单革 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "单革"
+        ]
+      },
+      "courses": [
+        {
+          "name": "细胞生物学II",
+          "code": "BIOL5041P07",
+          "url": "https://icourse.club/course/18015/",
+          "terms": [
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/13751/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2018春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "细胞生物学文献阅读与分析",
+          "code": "BI36201A01",
+          "url": "https://icourse.club/course/5564/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/5555/",
+          "terms": [
+            "2015春",
+            "2014秋",
+            "2014春",
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI04101",
+          "url": "https://icourse.club/course/12299/",
+          "terms": [
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/12361/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI04101",
+          "url": "https://icourse.club/course/13032/",
+          "terms": [
+            "2017秋",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学遗传学",
+          "code": "91000401",
+          "url": "https://icourse.club/course/19044/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI0410103",
+          "url": "https://icourse.club/course/13802/",
+          "terms": [
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/18670/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/21445/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BIOL5041P04",
+          "url": "https://icourse.club/course/18437/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学",
+          "code": "00850701",
+          "url": "https://icourse.club/course/5544/",
+          "terms": [
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI04101",
+          "url": "https://icourse.club/course/5551/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI0410101",
+          "url": "https://icourse.club/course/13557/",
+          "terms": [
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学遗传学",
+          "code": "91000401",
+          "url": "https://icourse.club/course/18421/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学文献阅读与分析",
+          "code": "BI36201A01",
+          "url": "https://icourse.club/course/18756/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sfd73fd519c5589e0",
+      "fetched_at": "2026-12-31T20:27:17.882Z",
+      "content_hash": "f7713ae55b2b37d9e2cea01abf8f5e6bb088e902bd9c251612a71f641a7a9c8f",
+      "collector": "icourse",
+      "anchors": [
+        "t62cbfb0b9bb6bf46",
+        "icourse.club/teacher/1040"
+      ]
     }
   ]
 }

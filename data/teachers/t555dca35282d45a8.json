@@ -130,6 +130,72 @@
         "t555dca35282d45a8",
         "pi-review.com/pis/8812"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/83/",
+      "kind": "icourse",
+      "title": "叶邦角 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "叶邦角"
+        ]
+      },
+      "courses": [
+        {
+          "name": "电磁学(H)",
+          "code": "PHYS1004H01",
+          "url": "https://icourse.club/course/25415/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A02",
+          "url": "https://icourse.club/course/23138/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "电磁学(H)",
+          "code": "PHYS1004H01",
+          "url": "https://icourse.club/course/24422/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "电磁学(H)",
+          "code": "PHYS1004H01",
+          "url": "https://icourse.club/course/26487/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "电磁学(H)",
+          "code": "PHYS1004H01",
+          "url": "https://icourse.club/course/27342/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sd8e32a12435f55fe",
+      "fetched_at": "2026-12-31T20:27:09.478Z",
+      "content_hash": "5c8b2a26a0ddb9574ce18eaa9b61bb1bac592fe95d846859116629b9a610ee9b",
+      "collector": "icourse",
+      "anchors": [
+        "t555dca35282d45a8",
+        "icourse.club/teacher/83"
+      ]
     }
   ]
 }

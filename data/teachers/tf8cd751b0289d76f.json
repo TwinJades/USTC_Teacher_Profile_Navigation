@@ -225,6 +225,105 @@
         "tf8cd751b0289d76f",
         "email:tanxiaoqin@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/tanxiaoqin/zh_CN/skxx/687058/list/index.htm",
+      "title": "谭小琴 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sdfa848aa890e9303",
+      "fetched_at": "2026-12-31T20:26:01.719Z",
+      "content_hash": "0c5265cffb17ee0b5a0dc03853cc2f914fa79e7eeff36ff6ac162369c93086d3",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/tanxiaoqin/zh_CN/skxx/687058/content/3206.htm",
+          "name": "自然辩证法概论",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tanxiaoqin/zh_CN/skxx/687058/content/3205.htm",
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18123/",
+      "kind": "icourse",
+      "title": "谭小琴 - USTC评课社区",
+      "id": "s45007c627f2c254e",
+      "fetched_at": "2027-01-01T00:14:13.575Z",
+      "content_hash": "1946c52cc78114dd263d9df8cc8d50e138ad1c5c320053bc73a4f6fee049b717",
+      "facts": {
+        "names": [
+          "谭小琴"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/tanxiaoqin/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101406",
+          "url": "https://icourse.club/course/23674/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101405",
+          "url": "https://icourse.club/course/23931/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U27",
+          "url": "https://icourse.club/course/25055/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U09",
+          "url": "https://icourse.club/course/23755/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18123",
+        "tf8cd751b0289d76f"
+      ]
     }
   ]
 }

@@ -206,6 +206,63 @@
         "t3492ab1acf76922a",
         "pi-review.com/pis/13660"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18954/",
+      "kind": "icourse",
+      "title": "冯文杰 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "冯文杰"
+        ]
+      },
+      "courses": [
+        {
+          "name": "数据科学基础",
+          "code": "DSCI6001P01",
+          "url": "https://icourse.club/course/26126/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "机器学习A",
+          "code": "AI300101",
+          "url": "https://icourse.club/course/25967/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 53
+        },
+        {
+          "name": "人工智能与机器学习基础",
+          "code": "AI300203",
+          "url": "https://icourse.club/course/26884/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据科学基础",
+          "code": "DSCI6001P01",
+          "url": "https://icourse.club/course/26969/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sc57d7914afb74df0",
+      "fetched_at": "2026-12-31T20:26:37.070Z",
+      "content_hash": "ed55df0be36ffbb7e8b4aa3fa073eddb49854a7af3f5fd63cc9a4942191ce6db",
+      "collector": "icourse",
+      "anchors": [
+        "t3492ab1acf76922a",
+        "icourse.club/teacher/18954"
+      ]
     }
   ]
 }

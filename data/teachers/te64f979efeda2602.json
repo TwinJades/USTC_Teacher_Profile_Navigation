@@ -233,6 +233,180 @@
       "anchors": [
         "te64f979efeda2602"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1551/",
+      "kind": "icourse",
+      "title": "丁卫平 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "丁卫平"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生物微机电系统概论",
+          "code": "MED150101",
+          "url": "https://icourse.club/course/20381/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "分子输运生物工程学",
+          "code": "BMED6401P01",
+          "url": "https://icourse.club/course/890/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "生物医学工程专题",
+          "code": "02350101",
+          "url": "https://icourse.club/course/4664/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M01",
+          "url": "https://icourse.club/course/4667/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4668/",
+          "terms": [
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4669/",
+          "terms": [
+            "2017夏",
+            "2016夏",
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物微纳机电系统概论",
+          "code": "02325001",
+          "url": "https://icourse.club/course/4691/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程建模",
+          "code": "02325201",
+          "url": "https://icourse.club/course/13858/",
+          "terms": [
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/14004/",
+          "terms": [
+            "2018夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息系统",
+          "code": "21051801",
+          "url": "https://icourse.club/course/567/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息系统基础",
+          "code": "21051001",
+          "url": "https://icourse.club/course/572/",
+          "terms": [
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010113Z",
+          "url": "https://icourse.club/course/3102/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2017春",
+            "2016秋",
+            "2015春",
+            "2014秋",
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011W",
+          "url": "https://icourse.club/course/20844/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s058c8028e9669075",
+      "fetched_at": "2026-12-31T20:29:13.324Z",
+      "content_hash": "d6300bbd4dd390b37d2ec3f690f701aede6bf7edde81c06e9964bdfb16c53020",
+      "collector": "icourse",
+      "anchors": [
+        "te64f979efeda2602",
+        "icourse.club/teacher/1551"
+      ]
     }
   ]
 }

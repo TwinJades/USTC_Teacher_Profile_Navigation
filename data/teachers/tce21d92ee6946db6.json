@@ -264,6 +264,161 @@
         "tce21d92ee6946db6",
         "email:lmn@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/824/",
+      "kind": "icourse",
+      "title": "李木军 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李木军"
+        ]
+      },
+      "courses": [
+        {
+          "name": "机械制图及CAD基础",
+          "code": "00950102",
+          "url": "https://icourse.club/course/25815/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "工程中的有限元",
+          "code": "MEEN6101P01",
+          "url": "https://icourse.club/course/19538/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "机械设计基础I",
+          "code": "ME200502",
+          "url": "https://icourse.club/course/13624/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "工程科学实践",
+          "code": "20901103",
+          "url": "https://icourse.club/course/26617/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程科学实践",
+          "code": "20901104",
+          "url": "https://icourse.club/course/27311/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机械制图及CAD(A1)",
+          "code": "00916901",
+          "url": "https://icourse.club/course/3600/",
+          "terms": [
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机械制图及CAD(A2)",
+          "code": "00917002",
+          "url": "https://icourse.club/course/3610/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "三维建模及仿真软件Solidworks",
+          "code": "009X3501",
+          "url": "https://icourse.club/course/182/",
+          "terms": [
+            "2010秋",
+            "2009秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程中的有限元法",
+          "code": "PM0510301",
+          "url": "https://icourse.club/course/2180/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机械制图(非机类)",
+          "code": "00900401",
+          "url": "https://icourse.club/course/3587/",
+          "terms": [
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机械制图及CAD(A1)",
+          "code": "009169",
+          "url": "https://icourse.club/course/3606/",
+          "terms": [
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机械制图及CAD(A2)",
+          "code": "00917003",
+          "url": "https://icourse.club/course/3615/",
+          "terms": [
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s8e13cc8d00011a81",
+      "fetched_at": "2026-12-31T20:28:49.121Z",
+      "content_hash": "dd97246ce703b86ea487c0de0bd59e64db1e56a3bc079fb6b7cdfa1c193bde2c",
+      "collector": "icourse",
+      "anchors": [
+        "tce21d92ee6946db6",
+        "icourse.club/teacher/824"
+      ]
     }
   ]
 }

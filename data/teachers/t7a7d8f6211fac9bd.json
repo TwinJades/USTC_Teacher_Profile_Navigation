@@ -321,6 +321,140 @@
       "anchors": [
         "t7a7d8f6211fac9bd"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1275/",
+      "kind": "icourse",
+      "title": "薛开平 - USTC评课社区",
+      "id": "s8660ff1c3a928a7d",
+      "fetched_at": "2026-12-31T23:12:49.606Z",
+      "content_hash": "7ce412d5d57bc64c8c90e6dff9ad2fa6d263a8a27f5728dafae46d0b654398e8",
+      "facts": {
+        "names": [
+          "薛开平"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kpxue"
+        },
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~kpxue"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机网络",
+          "code": "21006002",
+          "url": "https://icourse.club/course/6265/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2014春",
+            "2011秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机网络",
+          "code": "21006003",
+          "url": "https://icourse.club/course/14636/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机网络",
+          "code": "21006002",
+          "url": "https://icourse.club/course/18387/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "网络安全协议",
+          "code": "21003101",
+          "url": "https://icourse.club/course/5816/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 32
+        },
+        {
+          "name": "网络安全协议",
+          "code": "21003101",
+          "url": "https://icourse.club/course/24112/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 30
+        },
+        {
+          "name": "网络安全协议",
+          "code": "21000901",
+          "url": "https://icourse.club/course/5818/",
+          "terms": [
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全综合设计与实践",
+          "code": "21001001",
+          "url": "https://icourse.club/course/551/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全综合设计与实践",
+          "code": "21003201",
+          "url": "https://icourse.club/course/552/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全综合设计与实践",
+          "code": "210032",
+          "url": "https://icourse.club/course/12440/",
+          "terms": [
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网络安全协议",
+          "code": "21003101",
+          "url": "https://icourse.club/course/23066/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1275",
+        "t7a7d8f6211fac9bd"
+      ]
     }
   ]
 }

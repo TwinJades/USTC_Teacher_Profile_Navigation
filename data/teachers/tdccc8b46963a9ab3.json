@@ -77,6 +77,91 @@
         "tdccc8b46963a9ab3",
         "email:hmliang@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1424/",
+      "kind": "icourse",
+      "title": "洪孟良 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "洪孟良"
+        ]
+      },
+      "courses": [
+        {
+          "name": "马克思主义基本原理",
+          "code": "MARX101125",
+          "url": "https://icourse.club/course/6868/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春",
+            "2011春"
+          ],
+          "review_count": 92
+        },
+        {
+          "name": "*楚辞欣赏",
+          "code": "106X0201",
+          "url": "https://icourse.club/course/35/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "道家哲学思想专题研究",
+          "code": "PHIL6409P01",
+          "url": "https://icourse.club/course/20437/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国传统色彩",
+          "code": "HS162201",
+          "url": "https://icourse.club/course/22575/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U62",
+          "url": "https://icourse.club/course/25285/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0c63ee097932eb2d",
+      "fetched_at": "2026-12-31T20:28:55.323Z",
+      "content_hash": "1be697d73fa5de997489244c9099240aa595a61ec883eda44d44d7663b09066c",
+      "collector": "icourse",
+      "anchors": [
+        "tdccc8b46963a9ab3",
+        "icourse.club/teacher/1424"
+      ]
     }
   ]
 }

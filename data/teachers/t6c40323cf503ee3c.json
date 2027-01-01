@@ -228,6 +228,156 @@
         "t6c40323cf503ee3c",
         "pi-review.com/pis/8878"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/189/",
+      "kind": "icourse",
+      "title": "蔡辉山 - USTC评课社区",
+      "id": "s0d2ebc39c3f08ab5",
+      "fetched_at": "2026-12-31T23:15:32.799Z",
+      "content_hash": "9c9ce72b147298e4b8d399e1e70a511ce1db2226006626fc35b8d890b692ac9a",
+      "facts": {
+        "names": [
+          "蔡辉山"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caihuishan/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学",
+          "code": "02250504",
+          "url": "https://icourse.club/course/12808/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "电动力学",
+          "code": "02205703",
+          "url": "https://icourse.club/course/4768/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "电动力学",
+          "code": "02205704",
+          "url": "https://icourse.club/course/4769/",
+          "terms": [
+            "2026春",
+            "2017春",
+            "2016春",
+            "2013春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012V",
+          "url": "https://icourse.club/course/21989/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A12",
+          "url": "https://icourse.club/course/19589/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "等离子体物理学基础",
+          "code": "PHYS6152P01",
+          "url": "https://icourse.club/course/5232/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "力学",
+          "code": "02250503",
+          "url": "https://icourse.club/course/14235/",
+          "terms": [
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "电动力学",
+          "code": "02205702",
+          "url": "https://icourse.club/course/4782/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热学",
+          "code": "02209403",
+          "url": "https://icourse.club/course/4158/",
+          "terms": [
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "等离子体物理导论",
+          "code": "02212501",
+          "url": "https://icourse.club/course/5240/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "等离子体物理学基础",
+          "code": "PHYS6152P01",
+          "url": "https://icourse.club/course/22428/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "等离子体电磁流体力学",
+          "code": "PHYS6154P01",
+          "url": "https://icourse.club/course/24435/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/189",
+        "t6c40323cf503ee3c"
+      ]
     }
   ]
 }

@@ -50,6 +50,164 @@
         "t5c3cbae3931a4066",
         "pi-review.com/pis/8881"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17751/",
+      "kind": "icourse",
+      "title": "徐飞 - USTC评课社区",
+      "id": "s2557b59e582b3933",
+      "fetched_at": "2026-12-31T23:02:02.701Z",
+      "content_hash": "b1d7bf6bc8693ab1f0c366859fdbe8015ad56da92fba96c9b13b340144fd211c",
+      "facts": {
+        "names": [
+          "徐飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://sts.ustc.edu.cn/2008/0401/c27966a522941/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中西文化比较概论",
+          "code": "HS161901",
+          "url": "https://icourse.club/course/22572/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "科学哲学概论",
+          "code": "HS156501",
+          "url": "https://icourse.club/course/20138/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PHIL7101U03",
+          "url": "https://icourse.club/course/256/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PS06101A03",
+          "url": "https://icourse.club/course/13283/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "重要思想概论",
+          "code": "10401017",
+          "url": "https://icourse.club/course/6589/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学前沿问题专题研究",
+          "code": "PHIL7001P01",
+          "url": "https://icourse.club/course/22773/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学前沿问题专题研究",
+          "code": "PHIL7001P01",
+          "url": "https://icourse.club/course/22424/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学前沿问题专题研究",
+          "code": "PHIL7001P01",
+          "url": "https://icourse.club/course/23757/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学研究的理论与方法",
+          "code": "PHIL6006P01",
+          "url": "https://icourse.club/course/25568/",
+          "terms": [
+            "2026秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学社会学",
+          "code": "PHIL6008P01",
+          "url": "https://icourse.club/course/5109/",
+          "terms": [
+            "2021春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学前沿问题专题研究",
+          "code": "PHIL7001P01",
+          "url": "https://icourse.club/course/5118/",
+          "terms": [
+            "2026秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学研究的理论与方法",
+          "code": "PHIL6006P01",
+          "url": "https://icourse.club/course/5119/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17751",
+        "t5c3cbae3931a4066"
+      ]
     }
   ]
 }

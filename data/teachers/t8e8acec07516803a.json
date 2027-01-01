@@ -131,6 +131,36 @@
         "t8e8acec07516803a",
         "pi-review.com/pis/8938"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/skxx/183122/list/index.htm",
+      "title": "王熹徽 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "scae8357d7d51613d",
+      "fetched_at": "2026-12-31T20:22:57.946Z",
+      "content_hash": "081d98f9b10715e781dcae4172a97c3e9b8e3379d0fefddb8b806bc0f2185889",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/skxx/183122/content/1805.htm",
+          "name": "《管理控制》（本科生）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/skxx/183122/content/1804.htm",
+          "name": "《战略管理》（硕士研究生、MBA）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangxihui/zh_CN/skxx/183122/content/1803.htm",
+          "name": "《Strategic Management》 （留学生）",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

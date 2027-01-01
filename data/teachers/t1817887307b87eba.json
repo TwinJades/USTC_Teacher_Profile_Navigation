@@ -33,6 +33,132 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0601/c30996a556935/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17262/",
+      "kind": "icourse",
+      "title": "胡芹 - USTC评课社区",
+      "id": "s506adf268aaa883c",
+      "fetched_at": "2026-12-31T21:49:12.422Z",
+      "content_hash": "fdd86f0d38d27df51a1819b1e0d5ca8201dd61da5fe1b48e052d9972eca6f040",
+      "facts": {
+        "names": [
+          "胡芹"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c30996a556935/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740208",
+          "url": "https://icourse.club/course/22826/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "半导体器件原理",
+          "code": "ELEC5304P02",
+          "url": "https://icourse.club/course/22315/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "微电子专业基础实验",
+          "code": "21900401",
+          "url": "https://icourse.club/course/21259/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "微电子专业基础实验",
+          "code": "21900402",
+          "url": "https://icourse.club/course/20486/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "半导体器件原理",
+          "code": "ELEC5304P01",
+          "url": "https://icourse.club/course/23552/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN740102",
+          "url": "https://icourse.club/course/21437/",
+          "terms": [
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011X",
+          "url": "https://icourse.club/course/21985/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P08",
+          "url": "https://icourse.club/course/22312/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微纳电子器件工艺实验",
+          "code": "ELEC6435P01",
+          "url": "https://icourse.club/course/26994/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17262",
+        "t1817887307b87eba"
+      ]
     }
   ]
 }

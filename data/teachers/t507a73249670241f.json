@@ -95,6 +95,36 @@
       "anchors": [
         "t507a73249670241f"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/872/",
+      "kind": "icourse",
+      "title": "王水 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王水"
+        ]
+      },
+      "courses": [
+        {
+          "name": "空间物理进展",
+          "code": "00719001",
+          "url": "https://icourse.club/course/5201/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "se674c060119ebc0e",
+      "fetched_at": "2026-12-31T20:26:58.835Z",
+      "content_hash": "56abdbfa5c1d3ae13bc7c9693a12ae18211eee9be76d61cab7ad4b93686ccdef",
+      "collector": "icourse",
+      "anchors": [
+        "t507a73249670241f",
+        "icourse.club/teacher/872"
+      ]
     }
   ]
 }

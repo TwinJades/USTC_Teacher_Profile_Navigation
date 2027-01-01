@@ -267,6 +267,208 @@
       "anchors": [
         "t366a42c948b342b0"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/377/",
+      "kind": "icourse",
+      "title": "徐铜文 - USTC评课社区",
+      "id": "s1633d78f959238e6",
+      "fetched_at": "2026-12-31T22:23:56.715Z",
+      "content_hash": "1376c084a8ff8fe4c0144a51d33a37c40cab6b27c119dfa30cd4344e973c7291",
+      "facts": {
+        "names": [
+          "徐铜文"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/23448/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/927/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术前沿",
+          "code": "CH6620401",
+          "url": "https://icourse.club/course/928/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜化学与膜技术",
+          "code": "01201601",
+          "url": "https://icourse.club/course/5898/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜技术基本原理及应用",
+          "code": "01907301",
+          "url": "https://icourse.club/course/5899/",
+          "terms": [
+            "2014春",
+            "2013春",
+            "2011秋",
+            "2010秋",
+            "2009秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CH65201",
+          "url": "https://icourse.club/course/5903/",
+          "terms": [
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与膜技术",
+          "code": "019821",
+          "url": "https://icourse.club/course/5904/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术前沿",
+          "code": "CH6620401",
+          "url": "https://icourse.club/course/12507/",
+          "terms": [
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CH6520101",
+          "url": "https://icourse.club/course/13814/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术前沿",
+          "code": "CH6620401",
+          "url": "https://icourse.club/course/13910/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/18349/",
+          "terms": [
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CH6520101",
+          "url": "https://icourse.club/course/18463/",
+          "terms": [
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/18861/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CHEN6001P01",
+          "url": "https://icourse.club/course/19140/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CHEN6001P01",
+          "url": "https://icourse.club/course/22277/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CHEN6001P01",
+          "url": "https://icourse.club/course/23522/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等分离工程",
+          "code": "CHEM6439P02",
+          "url": "https://icourse.club/course/25171/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/377",
+        "t366a42c948b342b0"
+      ]
     }
   ]
 }

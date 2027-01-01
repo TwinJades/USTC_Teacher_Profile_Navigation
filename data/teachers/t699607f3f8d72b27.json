@@ -140,6 +140,75 @@
         "t699607f3f8d72b27",
         "pi-review.com/pis/8661"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/104/",
+      "kind": "icourse",
+      "title": "苏吉虎 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "苏吉虎"
+        ]
+      },
+      "courses": [
+        {
+          "name": "有机化学C",
+          "code": "20650101",
+          "url": "https://icourse.club/course/13251/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "有机化学",
+          "code": "206501",
+          "url": "https://icourse.club/course/12870/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "电子顺磁共振波谱学：原理和应用",
+          "code": "PHYS6501P01",
+          "url": "https://icourse.club/course/4875/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5f2dacb400a816fc",
+      "fetched_at": "2026-12-31T20:33:02.057Z",
+      "content_hash": "64036e21f9c97bb67b980454035a7b171de60a2f53d5fb5803684459143209f7",
+      "collector": "icourse",
+      "anchors": [
+        "t699607f3f8d72b27",
+        "icourse.club/teacher/104"
+      ]
     }
   ]
 }

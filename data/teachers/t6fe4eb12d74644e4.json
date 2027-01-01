@@ -144,6 +144,91 @@
         "t6fe4eb12d74644e4",
         "pi-review.com/pis/12450"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16954/",
+      "kind": "icourse",
+      "title": "闫宇博 - USTC评课社区",
+      "id": "s3fe16d5c53f4d11e",
+      "fetched_at": "2026-12-31T23:19:09.951Z",
+      "content_hash": "48f6225e1ac5782b5b2f6b66f1fd27a0a245a3da2f4aaa7e9f531b315550f71a",
+      "facts": {
+        "names": [
+          "闫宇博"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23239a461675/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机体系结构(H)",
+          "code": "CS3002H01",
+          "url": "https://icourse.club/course/22513/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114502",
+          "url": "https://icourse.club/course/14591/",
+          "terms": [
+            "2022春",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机体系结构",
+          "code": "01113502",
+          "url": "https://icourse.club/course/18022/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013W",
+          "url": "https://icourse.club/course/23595/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机网络",
+          "code": "01114403",
+          "url": "https://icourse.club/course/18314/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 8
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16954",
+        "t6fe4eb12d74644e4"
+      ]
     }
   ]
 }

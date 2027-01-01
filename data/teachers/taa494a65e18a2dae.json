@@ -111,6 +111,73 @@
       "anchors": [
         "taa494a65e18a2dae"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18247/",
+      "kind": "icourse",
+      "title": "郑柘炀 - USTC评课社区",
+      "id": "s64c883a6962a7eb5",
+      "fetched_at": "2026-12-31T21:18:06.715Z",
+      "content_hash": "5f5b2afcf44a734c7341895c303ec7f66948fb0c3ac694c8e2cf4fefbcfb49e3",
+      "facts": {
+        "names": [
+          "郑柘炀"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://eezyzheng.github.io/website/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "线性电子线路",
+          "code": "02318101",
+          "url": "https://icourse.club/course/25812/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "半导体器件物理",
+          "code": "02315001",
+          "url": "https://icourse.club/course/24104/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "功率半导体电子器件",
+          "code": "ELEC6432P01",
+          "url": "https://icourse.club/course/24207/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路制造设备导论",
+          "code": "IC400301",
+          "url": "https://icourse.club/course/27069/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18247",
+        "taa494a65e18a2dae"
+      ]
     }
   ]
 }

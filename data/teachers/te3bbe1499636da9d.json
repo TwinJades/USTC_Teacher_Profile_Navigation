@@ -130,6 +130,211 @@
       "anchors": [
         "te3bbe1499636da9d"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/258/",
+      "kind": "icourse",
+      "title": "王建伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王建伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "数学分析(B1)",
+          "code": "MATH100608",
+          "url": "https://icourse.club/course/12834/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2016秋"
+          ],
+          "review_count": 52
+        },
+        {
+          "name": "数学分析(B2)",
+          "code": "MATH100708",
+          "url": "https://icourse.club/course/20152/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 39
+        },
+        {
+          "name": "多变量微积分",
+          "code": "00151302",
+          "url": "https://icourse.club/course/12377/",
+          "terms": [
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154807",
+          "url": "https://icourse.club/course/1681/",
+          "terms": [
+            "2020秋",
+            "2012秋",
+            "2007秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "单变量微积分",
+          "code": "00151205",
+          "url": "https://icourse.club/course/1211/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2015秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "数理方程A",
+          "code": "001506",
+          "url": "https://icourse.club/course/2979/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数理方程A",
+          "code": "00150602",
+          "url": "https://icourse.club/course/2978/",
+          "terms": [
+            "2017春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "复变函数A",
+          "code": "00150502",
+          "url": "https://icourse.club/course/1655/",
+          "terms": [
+            "2014秋",
+            "2013秋",
+            "2011秋",
+            "2010秋",
+            "2008秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "初等数论",
+          "code": "00100501",
+          "url": "https://icourse.club/course/942/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008春",
+            "2006春",
+            "2005春",
+            "2004春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数理方程B",
+          "code": "00154905",
+          "url": "https://icourse.club/course/2998/",
+          "terms": [
+            "2013春",
+            "2011春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数学分析(2)",
+          "code": "00100201",
+          "url": "https://icourse.club/course/2815/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学分析(3)",
+          "code": "00100301",
+          "url": "https://icourse.club/course/2823/",
+          "terms": [
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "线性代数",
+          "code": "00151405",
+          "url": "https://icourse.club/course/5452/",
+          "terms": [
+            "2010春",
+            "2005秋",
+            "2004秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100907",
+          "url": "https://icourse.club/course/5486/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算数论",
+          "code": "00101901",
+          "url": "https://icourse.club/course/6076/",
+          "terms": [
+            "2007春",
+            "2006秋",
+            "2006春",
+            "2005春",
+            "2004秋",
+            "2004春",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学分析(B2)",
+          "code": "MATH100703",
+          "url": "https://icourse.club/course/25662/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6c4e0923c3804acb",
+      "fetched_at": "2026-12-31T20:29:09.451Z",
+      "content_hash": "64b8f08f3b041b77309dba414091a289cb00bcae957de4e64a3f60d2a87f73c5",
+      "collector": "icourse",
+      "anchors": [
+        "te3bbe1499636da9d",
+        "icourse.club/teacher/258"
+      ]
     }
   ]
 }

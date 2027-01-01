@@ -117,6 +117,102 @@
         "tf1e30605f910f9b4",
         "pi-review.com/pis/12475"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1213/",
+      "kind": "icourse",
+      "title": "邢凯 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "邢凯"
+        ]
+      },
+      "courses": [
+        {
+          "name": "操作系统原理与设计(H)",
+          "code": "01170501",
+          "url": "https://icourse.club/course/2681/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 47
+        },
+        {
+          "name": "量化金融工程：从理论到实践",
+          "code": "CS150401",
+          "url": "https://icourse.club/course/13717/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "面向交叉学科的Python程序设计与跨学科实践",
+          "code": "CS151401",
+          "url": "https://icourse.club/course/20044/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6150/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BL",
+          "url": "https://icourse.club/course/18198/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sd34320c163407f30",
+      "fetched_at": "2026-12-31T20:29:28.688Z",
+      "content_hash": "421d2ba961633f757f73bd6a755f2aba8827bc1f9357a70b4e11154cd2623f77",
+      "collector": "icourse",
+      "anchors": [
+        "tf1e30605f910f9b4",
+        "icourse.club/teacher/1213"
+      ]
     }
   ]
 }

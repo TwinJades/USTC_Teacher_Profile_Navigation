@@ -278,6 +278,42 @@
       "anchors": [
         "t1b63da0e8b6f0e72"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/xkong/zh_CN/skxx/17129/list/index.htm",
+      "title": "孔旭 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s42940a841ab76bef",
+      "fetched_at": "2026-12-31T20:18:53.713Z",
+      "content_hash": "41e01372d918372c1092c4ed91e7c999b4509abdf4223c68c69176db37644d4c",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/xkong/zh_CN/skxx/17129/content/3157.htm",
+          "name": "天文学实验",
+          "code": "",
+          "terms": [
+            "2022-2023 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xkong/zh_CN/skxx/17129/content/3156.htm",
+          "name": "星系天文学",
+          "code": "",
+          "terms": [
+            "2022-2023 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xkong/zh_CN/skxx/17129/content/3155.htm",
+          "name": "天体物理概观",
+          "code": "",
+          "terms": [
+            "2022-2023 春学期"
+          ]
+        }
+      ]
     }
   ]
 }

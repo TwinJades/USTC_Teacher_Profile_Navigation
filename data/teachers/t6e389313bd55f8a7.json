@@ -83,6 +83,90 @@
       "anchors": [
         "t6e389313bd55f8a7"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16609/",
+      "kind": "icourse",
+      "title": "沈仲弢 - USTC评课社区",
+      "id": "s324305012bd864fc",
+      "fetched_at": "2026-12-31T23:17:25.531Z",
+      "content_hash": "39ee498fe55cd63f2099fe3d92111c03726c1d486e4db706236b445225e7ab9a",
+      "facts": {
+        "names": [
+          "沈仲弢"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/shenzhongtao/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "电子技术基础",
+          "code": "EE250104",
+          "url": "https://icourse.club/course/22012/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "近代信息处理",
+          "code": "ELEC6103P01",
+          "url": "https://icourse.club/course/22828/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "物理电子学导论",
+          "code": "ELEC6101P01",
+          "url": "https://icourse.club/course/22827/",
+          "terms": [
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理电子学导论",
+          "code": "ELEC6101P01",
+          "url": "https://icourse.club/course/26353/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "近代信息处理",
+          "code": "ELEC6103P01",
+          "url": "https://icourse.club/course/18775/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16609",
+        "t6e389313bd55f8a7"
+      ]
     }
   ]
 }

@@ -201,6 +201,358 @@
         "t63afb3f75222132b",
         "pi-review.com/pis/9227"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/list/index.htm",
+      "title": "袁仁民 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "se4c3f9ba153fb2e4",
+      "fetched_at": "2026-12-31T20:21:43.510Z",
+      "content_hash": "5633c0f4df68698c1270012843859b8f4db4ed658ab47fb160437eae2e15d719",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/content/3465.htm",
+          "name": "流体力学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/content/1127.htm",
+          "name": "大气探测和遥感学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/content/1126.htm",
+          "name": "高等大气物理学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/content/1125.htm",
+          "name": "大气探测学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yuanrenmin/zh_CN/skxx/181298/content/1124.htm",
+          "name": "大气湍流和光传输",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/314/",
+      "kind": "icourse",
+      "title": "袁仁民 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "袁仁民"
+        ]
+      },
+      "courses": [
+        {
+          "name": "地球探索与野外考察III",
+          "code": "ESS150801",
+          "url": "https://icourse.club/course/20576/",
+          "terms": [
+            "2021夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "地球探索与野外考察III",
+          "code": "ESS150801",
+          "url": "https://icourse.club/course/22997/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "地球探索与野外考察I",
+          "code": "ESS150601",
+          "url": "https://icourse.club/course/19889/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "地球探索与野外考察I",
+          "code": "ESS150601",
+          "url": "https://icourse.club/course/25738/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "大气探测学",
+          "code": "00727701",
+          "url": "https://icourse.club/course/1938/",
+          "terms": [
+            "2025秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "流体力学",
+          "code": "00700101",
+          "url": "https://icourse.club/course/21997/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "大气探测学",
+          "code": "00727701",
+          "url": "https://icourse.club/course/22681/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "温室气体与全球变化",
+          "code": "ESS151401",
+          "url": "https://icourse.club/course/25642/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大气科学进展",
+          "code": "00718101",
+          "url": "https://icourse.club/course/1954/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气物理实验",
+          "code": "007313",
+          "url": "https://icourse.club/course/13576/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气物理专业实习",
+          "code": "007065",
+          "url": "https://icourse.club/course/1940/",
+          "terms": [
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气物理实验和实习",
+          "code": "007207",
+          "url": "https://icourse.club/course/1946/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "温室气体与全球变化",
+          "code": "ESS151401",
+          "url": "https://icourse.club/course/26358/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气探测",
+          "code": "00724301",
+          "url": "https://icourse.club/course/1936/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气探测和遥感",
+          "code": "00702901",
+          "url": "https://icourse.club/course/1937/",
+          "terms": [
+            "2006春",
+            "2005春",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气湍流及光传输",
+          "code": "ATMO6104P01",
+          "url": "https://icourse.club/course/1939/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等大气物理学",
+          "code": "00723301",
+          "url": "https://icourse.club/course/6958/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气物理实验",
+          "code": "007313",
+          "url": "https://icourse.club/course/12788/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BA",
+          "url": "https://icourse.club/course/18190/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011H",
+          "url": "https://icourse.club/course/19276/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球探索与野外考察III",
+          "code": "ESS150801",
+          "url": "https://icourse.club/course/20606/",
+          "terms": [
+            "2022夏",
+            "2021夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气探测中的科学与技术应用",
+          "code": "GEPH7506P01",
+          "url": "https://icourse.club/course/21568/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气科学野外实习",
+          "code": "00728701",
+          "url": "https://icourse.club/course/21776/",
+          "terms": [
+            "2022夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气湍流基础理论及应用",
+          "code": "ATMO6122P01",
+          "url": "https://icourse.club/course/24644/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "温室气体与全球变化",
+          "code": "ESS151401",
+          "url": "https://icourse.club/course/25238/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大气探测中的科学与技术应用",
+          "code": "GEPH7506P01",
+          "url": "https://icourse.club/course/25655/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "流体力学",
+          "code": "00700101",
+          "url": "https://icourse.club/course/26819/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sd5950f46e11b4aec",
+      "fetched_at": "2026-12-31T20:27:22.666Z",
+      "content_hash": "587356e0e0917ab769fa4529768c9aee1a6a5d80621b9499dacbe62b685e8e34",
+      "collector": "icourse",
+      "anchors": [
+        "t63afb3f75222132b",
+        "icourse.club/teacher/314"
+      ]
     }
   ]
 }

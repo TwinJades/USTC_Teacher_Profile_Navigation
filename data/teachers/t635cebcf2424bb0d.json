@@ -138,6 +138,114 @@
       "anchors": [
         "t635cebcf2424bb0d"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/323/",
+      "kind": "icourse",
+      "title": "盛英明 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "盛英明"
+        ]
+      },
+      "courses": [
+        {
+          "name": "探秘华夏名山",
+          "code": "ESS151501",
+          "url": "https://icourse.club/course/24978/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "大陆地质野外研究方法",
+          "code": "GEOL6502P01",
+          "url": "https://icourse.club/course/13304/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学热力学",
+          "code": "GE1520401",
+          "url": "https://icourse.club/course/1476/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学热力学",
+          "code": "GE1520401",
+          "url": "https://icourse.club/course/1477/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学热力学和动力学",
+          "code": "GEOL6104P01",
+          "url": "https://icourse.club/course/12597/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学热力学和动力学",
+          "code": "GEOL6104P02",
+          "url": "https://icourse.club/course/25253/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大陆地质野外研究方法",
+          "code": "GEOL6502P02",
+          "url": "https://icourse.club/course/25255/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sec74207bc2fcec7d",
+      "fetched_at": "2026-12-31T20:27:21.477Z",
+      "content_hash": "819977ae5686653d72bc51d57466ea1ac6c8eccc268a17dfcdffcf3162264e4f",
+      "collector": "icourse",
+      "anchors": [
+        "t635cebcf2424bb0d",
+        "icourse.club/teacher/323"
+      ]
     }
   ]
 }

@@ -147,6 +147,215 @@
         "t50e77315d9d5cf2b",
         "pi-review.com/pis/8890"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14490/",
+      "kind": "icourse",
+      "title": "徐允河 - USTC评课社区",
+      "id": "s107ded3ee5a11c85",
+      "fetched_at": "2026-12-31T22:51:47.135Z",
+      "content_hash": "0f525dd01c267eb49e158459c57115684ce5355bdbb967c932f10a543fdcd0dc",
+      "facts": {
+        "names": [
+          "徐允河"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://chem.ustc.edu.cn/2020/1203/c2474a462602/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10010V",
+          "url": "https://icourse.club/course/24988/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901103",
+          "url": "https://icourse.club/course/26009/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901103",
+          "url": "https://icourse.club/course/18345/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2019秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "有机化学(A2)",
+          "code": "01901202",
+          "url": "https://icourse.club/course/12565/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2020春",
+            "2016春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901102",
+          "url": "https://icourse.club/course/3475/",
+          "terms": [
+            "2016秋",
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "材料有机化学",
+          "code": "CHEM6031P01",
+          "url": "https://icourse.club/course/23514/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "累积考核",
+          "code": "CH06101",
+          "url": "https://icourse.club/course/12946/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "累积考核",
+          "code": "CHEM7001P02",
+          "url": "https://icourse.club/course/13286/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901103",
+          "url": "https://icourse.club/course/23843/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901104",
+          "url": "https://icourse.club/course/13800/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901104",
+          "url": "https://icourse.club/course/3479/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A2)",
+          "code": "01901202",
+          "url": "https://icourse.club/course/3491/",
+          "terms": [
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A2)",
+          "code": "01901204",
+          "url": "https://icourse.club/course/13253/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "019011",
+          "url": "https://icourse.club/course/13405/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BW",
+          "url": "https://icourse.club/course/18208/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901103",
+          "url": "https://icourse.club/course/18858/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机合成化学A",
+          "code": "CHEM6007P01",
+          "url": "https://icourse.club/course/26027/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901103",
+          "url": "https://icourse.club/course/26838/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14490",
+        "t50e77315d9d5cf2b"
+      ]
     }
   ]
 }

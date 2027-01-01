@@ -245,6 +245,123 @@
         "t2469994b3a083eb3",
         "pi-review.com/pis/13446"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17421/",
+      "kind": "icourse",
+      "title": "陈景润 - USTC评课社区",
+      "id": "s98966f9a18cd9265",
+      "fetched_at": "2026-12-31T22:03:47.164Z",
+      "content_hash": "9009229787a60353913c728aff2ebf36e3ae013bf7c6dc5ea64f9fa74bf1e9f7",
+      "facts": {
+        "names": [
+          "陈景润"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenjingrun/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能的数理科学基础",
+          "code": "ISTE7001P01",
+          "url": "https://icourse.club/course/26221/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "优化理论基础",
+          "code": "AI300401",
+          "url": "https://icourse.club/course/26885/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "计算方法B",
+          "code": "00151107",
+          "url": "https://icourse.club/course/21189/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "工程数学",
+          "code": "MCEN6202P02",
+          "url": "https://icourse.club/course/23687/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程数学",
+          "code": "MCEN6202P02",
+          "url": "https://icourse.club/course/25027/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程数学",
+          "code": "MCEN6202P02",
+          "url": "https://icourse.club/course/26566/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学前沿课程",
+          "code": "MATH400301",
+          "url": "https://icourse.club/course/21791/",
+          "terms": [
+            "2022夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100110",
+          "url": "https://icourse.club/course/24759/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学计算选讲",
+          "code": "MATH7418P01",
+          "url": "https://icourse.club/course/26077/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17421",
+        "t2469994b3a083eb3"
+      ]
     }
   ]
 }

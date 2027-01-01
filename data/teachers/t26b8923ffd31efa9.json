@@ -37,6 +37,157 @@
         "sts.ustc.edu.cn/2008/0401/c27966a522939/page.htm",
         "email:shym@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1401/",
+      "kind": "icourse",
+      "title": "史玉民 - USTC评课社区",
+      "id": "sd22271b972dc14de",
+      "fetched_at": "2026-12-31T22:05:44.739Z",
+      "content_hash": "4cbdc33fb5fd509e4bb2389dab364a5442fa38421b2173895c53c33a395936f4",
+      "facts": {
+        "names": [
+          "史玉民"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://sts.ustc.edu.cn/2008/0401/c27966a522939/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "科学哲学概论",
+          "code": "HS156501",
+          "url": "https://icourse.club/course/20138/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U60",
+          "url": "https://icourse.club/course/12416/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "西方科学哲学导论",
+          "code": "PHIL6001P01",
+          "url": "https://icourse.club/course/19567/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "专业文献研读",
+          "code": "PL2620201",
+          "url": "https://icourse.club/course/190/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国概况",
+          "code": "WB0510101",
+          "url": "https://icourse.club/course/235/",
+          "terms": [
+            "2017春",
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学的历史与文化研究",
+          "code": "PL2520101",
+          "url": "https://icourse.club/course/5107/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "西方科学哲学及文献选读",
+          "code": "PL2520701",
+          "url": "https://icourse.club/course/6042/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中西管理思想史",
+          "code": "MBA000101",
+          "url": "https://icourse.club/course/12656/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "管理思想史",
+          "code": "MBA802601",
+          "url": "https://icourse.club/course/19755/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学文化概论",
+          "code": "PHIL6004P01",
+          "url": "https://icourse.club/course/20427/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技哲学专业文献研读",
+          "code": "PHIL7002P01",
+          "url": "https://icourse.club/course/20438/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1401",
+        "t26b8923ffd31efa9"
+      ]
     }
   ]
 }

@@ -146,6 +146,207 @@
         "tf33ec49b56514760",
         "pi-review.com/pis/9272"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1183/",
+      "kind": "icourse",
+      "title": "安虹 - USTC评课社区",
+      "id": "s26b4b343b9650a71",
+      "fetched_at": "2027-01-01T00:52:44.722Z",
+      "content_hash": "353d4c43a874a06f8c7ab9146cc64138240dc07fc11949a12cd75888fb40808b",
+      "facts": {
+        "names": [
+          "安虹"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0426/c23235a460072/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "高性能处理器体系结构",
+          "code": "01118001",
+          "url": "https://icourse.club/course/6941/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6147/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机系统概论",
+          "code": "011701",
+          "url": "https://icourse.club/course/6240/",
+          "terms": [
+            "2011夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算机系统概论(H)",
+          "code": "01170401",
+          "url": "https://icourse.club/course/6242/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2020秋"
+          ],
+          "review_count": 44
+        },
+        {
+          "name": "高性能计算",
+          "code": "COMP7201P01",
+          "url": "https://icourse.club/course/6943/",
+          "terms": [
+            "2024秋",
+            "2020秋",
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算之美与乐趣II",
+          "code": "CS151301",
+          "url": "https://icourse.club/course/20571/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算之美与乐趣I",
+          "code": "CS151201",
+          "url": "https://icourse.club/course/20043/",
+          "terms": [
+            "2023夏",
+            "2023春",
+            "2022夏",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算系统概论A",
+          "code": "CS1002A02",
+          "url": "https://icourse.club/course/20775/",
+          "terms": [
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 25
+        },
+        {
+          "name": "科学人工智能",
+          "code": "COMP6400P01",
+          "url": "https://icourse.club/course/26958/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“龙星计划”课程",
+          "code": "011M03",
+          "url": "https://icourse.club/course/3/",
+          "terms": [
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多核计算",
+          "code": "011X1801",
+          "url": "https://icourse.club/course/1753/",
+          "terms": [
+            "2008秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101191",
+          "url": "https://icourse.club/course/3055/",
+          "terms": [
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "虚拟机技术",
+          "code": "011Y2801",
+          "url": "https://icourse.club/course/6018/",
+          "terms": [
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机系统原型设计",
+          "code": "01140001",
+          "url": "https://icourse.club/course/6239/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高性能处理器体系结构前沿",
+          "code": "011Y2201",
+          "url": "https://icourse.club/course/6942/",
+          "terms": [
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015L",
+          "url": "https://icourse.club/course/21159/",
+          "terms": [
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS150136",
+          "url": "https://icourse.club/course/21322/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1183",
+        "tf33ec49b56514760"
+      ]
     }
   ]
 }

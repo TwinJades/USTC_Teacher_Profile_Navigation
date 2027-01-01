@@ -264,6 +264,106 @@
       "anchors": [
         "t9c19ff8dc81a651a"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17250/",
+      "kind": "icourse",
+      "title": "徐来林 - USTC评课社区",
+      "id": "s154b37c6e5484296",
+      "fetched_at": "2026-12-31T23:52:43.505Z",
+      "content_hash": "d0708ed3e2952991d30b883d6e41e9bc08c8e4b46ed579909816a86f084ac127",
+      "facts": {
+        "names": [
+          "徐来林"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xll/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学A",
+          "code": "PHYS1001A05",
+          "url": "https://icourse.club/course/22033/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A01",
+          "url": "https://icourse.club/course/20998/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "超越标准模型",
+          "code": "PHYS6454P01",
+          "url": "https://icourse.club/course/24437/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "高能物理实验数据分析",
+          "code": "PHYS6055P01",
+          "url": "https://icourse.club/course/24434/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高能物理实验数据分析",
+          "code": "PHYS6055P01",
+          "url": "https://icourse.club/course/20443/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "超越标准模型",
+          "code": "PHYS6454P01",
+          "url": "https://icourse.club/course/26497/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "超越标准模型",
+          "code": "PHYS6454P01",
+          "url": "https://icourse.club/course/26778/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17250",
+        "t9c19ff8dc81a651a"
+      ]
     }
   ]
 }

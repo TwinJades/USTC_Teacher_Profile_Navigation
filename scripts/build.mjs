@@ -2,7 +2,7 @@ import {mkdir,readFile,writeFile,copyFile,rename,cp,mkdtemp,rmdir} from 'node:fs
 import {execFileSync} from 'node:child_process';
 import {resolve} from 'node:path';
 import {build} from 'esbuild';
-import {records,pool,read} from './lib/store.mjs';
+import {records,pool,read,save} from './lib/store.mjs';
 import {project,validateSummary} from './lib/views.mjs';
 import {absolute} from './lib/web.mjs';
 import {stale} from './ai/version.mjs';
@@ -10,15 +10,17 @@ import {revisions,exportHistory,withdrawnReview} from './lib/history.mjs';
 import {integrate} from './lib/library.mjs';
 import {pageKey} from '../site/assets/catalog.mjs';
 import {searchUrl} from './collectors/icourse.mjs';
-import {prepareCard,evaluateCard,cardRarity,reviewPlan,rarityVersion} from './lib/card.mjs';
+import {storedCard,decisionData} from './lib/card.mjs';
+import {archiveSources} from './lib/archive.mjs';
 
 const teachers=await records();
+const pending=[];
 const history=revisions();
 if(!teachers.length) throw Error('无档案，请先 npm run update');
 await mkdir('.task-work',{recursive:true});
 const work=await mkdtemp('.task-work/build-');
 const dir=`${work}/site`;
-for(const path of ['assets','data/teachers','data/agent/teachers','teacher'])await mkdir(`${dir}/${path}`,{recursive:true});
+for(const path of ['assets','data/teachers','data/decisions','data/agent/teachers','teacher'])await mkdir(`${dir}/${path}`,{recursive:true});
 const output=(path,data)=>writeFile(`${dir}/${path}`,typeof data==='string'?data:JSON.stringify(data));
 const repo=process.env.GITHUB_REPOSITORY;
 async function template(page,base){
@@ -40,12 +42,12 @@ const rows=await pool(teachers,20,async t=>{
   if(v.summary)v.editions=await exportHistory(dir,t,v.summary,history.get(id));
   const receipt=await read(`data/card-scores/${id}.json`);
   if(receipt?.id===id){
-    const input=prepareCard(t,v.summary,new Date().getUTCFullYear());
-    if(input.version===receipt.version){
-      const rarity=receipt.rarity?.version===rarityVersion(input)?receipt.rarity:null;
-      const pending=reviewPlan(input,receipt.runs,rarity?.runs??[]);
-      const {grade}=cardRarity(id,input,rarity);
-      if(!pending.axes.length&&!pending.rarity)v.cardScore={...evaluateCard(input,receipt.runs),grade};
+    const stored=storedCard(t,summary,receipt);
+    if(!stored||stored.pending)pending.push(id);
+    if(stored){
+      v.cardScore=stored.card;
+      if(stored.pending)v.cardScore.pending=true;
+      await output(`data/decisions/${id}.json`,{...decisionData(receipt),period:stored.period});
     }
   }
   v.linkChecks=t.linkChecks;
@@ -65,18 +67,21 @@ const rows=await pool(teachers,20,async t=>{
   }
   await mkdir(`${dir}/teacher/${id}`);
   const agentLinks=new Map();
-  const evidenceLinks=v.evidence?.flatMap(e=>e.sources.map(s=>({...s,kind:'other'})))??[];
+  const evidenceLinks=archiveSources(v).map(s=>({...s,kind:'other'}));
   for(const l of [...links,...v.courses.map(c=>({kind:'teaching',title:c.name,url:c.url})),...v.library??[],...evidenceLinks]){
     const key=pageKey(l.url);
     if(!agentLinks.has(key)&&l.status!=='error')agentLinks.set(key,{kind:l.kind,title:l.title,url:l.url});
   }
   await Promise.all([output(`teacher/${id}/index.html`,detail.replace('<title>教师档案',`<title>${name.replaceAll('&','&amp;').replaceAll('<','&lt;')} · 教师档案`)),output(`data/teachers/${id}.json`,v),output(`data/agent/teachers/${id}.json`,{id,name,units,links:[...agentLinks.values()]})]);
-  return {id,name,names,units,titles,roles,disciplines,age_group,birth_year:v.birth_year,undergraduate:v.undergraduate?'欢迎本科生进组':undefined,directions:v.directions.filter(d=>d.length<36).slice(0,3),links:primary.slice(0,5),has_recruitment:!!v.recruitment.length,has_courses:!!v.courses.length,has_summary:!!v.summary};
+  const has_icourse=v.courses.some(c=>new URL(c.url).hostname==='icourse.club');
+  const has_official_courses=v.courses.some(c=>new URL(c.url).hostname==='faculty.ustc.edu.cn');
+  return {id,name,names,units,titles,roles,disciplines,age_group,birth_year:v.birth_year,undergraduate:v.undergraduate?'欢迎本科生进组':undefined,directions:v.directions.filter(d=>d.length<36).slice(0,3),links:primary.slice(0,5),has_recruitment:!!v.recruitment.length,has_courses:!!v.courses.length,has_icourse,has_official_courses,has_summary:!!v.summary};
 });
 const collator=new Intl.Collator('zh-CN');rows.sort((a,b)=>collator.compare(a.name,b.name));
 await output('data/index.json',rows);
 await output('data/agent/index.json',rows.map(({id,name,names,units})=>({id,name,names,units})));
-await output('data/coverage.json',{generated_at:new Date().toISOString(),records:rows.length,units:Object.fromEntries(coverage)});
+const courses={any:rows.filter(r=>r.has_courses).length,icourse:rows.filter(r=>r.has_icourse).length,official:rows.filter(r=>r.has_official_courses).length,both:rows.filter(r=>r.has_icourse&&r.has_official_courses).length};
+await output('data/coverage.json',{generated_at:new Date().toISOString(),records:rows.length,courses,units:Object.fromEntries(coverage)});
 await cp(`${dir}/data/agent`,`${work}/agent`,{recursive:true});
 const swaps=[[dir,'dist',`${work}/previous-site`],[`${work}/agent`,'data/agent',`${work}/previous-agent`]];
 const undo=[];
@@ -95,6 +100,7 @@ try {
 }
 
 // Never sweep shared workspaces or permanently delete older output.
+await save('.task-work/card-audit/pending.json',pending.sort());
 const backup=resolve(work);
 if(undo.length===swaps.length){
   await rmdir(work);

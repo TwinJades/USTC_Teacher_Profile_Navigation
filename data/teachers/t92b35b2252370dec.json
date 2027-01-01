@@ -93,6 +93,154 @@
         "t92b35b2252370dec",
         "email:qiliuql@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14847/",
+      "kind": "icourse",
+      "title": "刘淇 - USTC评课社区",
+      "id": "s458fbb5c20814032",
+      "fetched_at": "2026-12-31T23:45:49.500Z",
+      "content_hash": "aab1125e676c73eb386441b27069549e48957ecf3b5bd2adf69f83cb53361748",
+      "facts": {
+        "names": [
+          "刘淇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~qiliuql"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014J",
+          "url": "https://icourse.club/course/19345/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "数据科学导论",
+          "code": "CS150301",
+          "url": "https://icourse.club/course/13634/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "数据库概论",
+          "code": "011S1801",
+          "url": "https://icourse.club/course/20000/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据库概论",
+          "code": "011S1801",
+          "url": "https://icourse.club/course/13768/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据科学导论",
+          "code": "CS150301",
+          "url": "https://icourse.club/course/18420/",
+          "terms": [
+            "2021秋",
+            "2019秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "数据分析及实践",
+          "code": "DS300101",
+          "url": "https://icourse.club/course/24511/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "数据分析及实践",
+          "code": "DS300101",
+          "url": "https://icourse.club/course/20053/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 40
+        },
+        {
+          "name": "机器学习与数据挖掘前沿",
+          "code": "COMP7204P01",
+          "url": "https://icourse.club/course/19666/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据库概论",
+          "code": "011S1801",
+          "url": "https://icourse.club/course/13535/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101197",
+          "url": "https://icourse.club/course/13132/",
+          "terms": [
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "认知智能与机器学习前沿",
+          "code": "ISTE7003P01",
+          "url": "https://icourse.club/course/26685/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14847",
+        "t92b35b2252370dec"
+      ]
     }
   ]
 }

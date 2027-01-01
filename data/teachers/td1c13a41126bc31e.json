@@ -319,6 +319,150 @@
         "td1c13a41126bc31e",
         "email:xux@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14566/",
+      "kind": "icourse",
+      "title": "徐晓嵘 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "徐晓嵘"
+        ]
+      },
+      "courses": [
+        {
+          "name": "光机电一体化技术及应用",
+          "code": "INST6404P01",
+          "url": "https://icourse.club/course/18658/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2022夏",
+            "2021夏",
+            "2020夏",
+            "2019夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "生物医学工程技术基础I",
+          "code": "BMED6001P01",
+          "url": "https://icourse.club/course/22244/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "BME设计与管理",
+          "code": "BMED6228P01",
+          "url": "https://icourse.club/course/26178/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生物医学工程文献阅读与论文写作",
+          "code": "BMED7402P01",
+          "url": "https://icourse.club/course/23882/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "机电工程国际前沿专题",
+          "code": "209M02",
+          "url": "https://icourse.club/course/3653/",
+          "terms": [
+            "2011夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010119E",
+          "url": "https://icourse.club/course/12488/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2017春",
+            "2016秋",
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学光学",
+          "code": "PI05312",
+          "url": "https://icourse.club/course/12750/",
+          "terms": [
+            "2016夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "药物运输",
+          "code": "PI0531401",
+          "url": "https://icourse.club/course/13797/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学光学",
+          "code": "PI0531201",
+          "url": "https://icourse.club/course/22155/",
+          "terms": [
+            "2016夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医疗器械设计",
+          "code": "BMED6209P01",
+          "url": "https://icourse.club/course/22253/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "光机电一体化技术及应用",
+          "code": "INST6404P01",
+          "url": "https://icourse.club/course/25522/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医疗仪器设计",
+          "code": "ME403301",
+          "url": "https://icourse.club/course/27129/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9301f17ed532f4f7",
+      "fetched_at": "2026-12-31T20:28:52.911Z",
+      "content_hash": "580b37c85b5848edebe2c0b76e6a130ede0f438c3d19ffb2a031333bff113110",
+      "collector": "icourse",
+      "anchors": [
+        "td1c13a41126bc31e",
+        "icourse.club/teacher/14566"
+      ]
     }
   ]
 }

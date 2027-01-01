@@ -100,6 +100,162 @@
       "anchors": [
         "tf90547c329409d7c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15404/",
+      "kind": "icourse",
+      "title": "刘丹 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘丹"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生物技术导论",
+          "code": "00818401",
+          "url": "https://icourse.club/course/12426/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/24130/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生物技术导论",
+          "code": "00818401",
+          "url": "https://icourse.club/course/21727/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "00871202",
+          "url": "https://icourse.club/course/13751/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2018春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/25623/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/26310/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/26627/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学III",
+          "code": "BI0510603",
+          "url": "https://icourse.club/course/18754/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学III",
+          "code": "BI0510603",
+          "url": "https://icourse.club/course/19649/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学III",
+          "code": "BI0510602",
+          "url": "https://icourse.club/course/18755/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BI0410103",
+          "url": "https://icourse.club/course/13802/",
+          "terms": [
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物与医药导论",
+          "code": "BPEN6001P02",
+          "url": "https://icourse.club/course/20747/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物技术导论",
+          "code": "00818401",
+          "url": "https://icourse.club/course/21221/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5a5402c7eb72e127",
+      "fetched_at": "2026-12-31T20:29:32.254Z",
+      "content_hash": "7f68a1538d7b64a9b35337d0b2c7132d432390c3f3e292ffe36516a39de4e5ec",
+      "collector": "icourse",
+      "anchors": [
+        "tf90547c329409d7c",
+        "icourse.club/teacher/15404"
+      ]
     }
   ]
 }

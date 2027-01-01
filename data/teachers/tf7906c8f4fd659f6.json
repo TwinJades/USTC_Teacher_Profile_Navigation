@@ -77,6 +77,181 @@
       "anchors": [
         "tf7906c8f4fd659f6"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15218/",
+      "kind": "icourse",
+      "title": "吴枫 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "吴枫"
+        ]
+      },
+      "courses": [
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/21844/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "HS152501",
+          "url": "https://icourse.club/course/14469/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "HS152503",
+          "url": "https://icourse.club/course/12909/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/25744/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007102",
+          "url": "https://icourse.club/course/14419/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE151101",
+          "url": "https://icourse.club/course/20784/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007101",
+          "url": "https://icourse.club/course/14069/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "信号建模与算法实践",
+          "code": "00620501",
+          "url": "https://icourse.club/course/18966/",
+          "terms": [
+            "2024秋",
+            "2024春",
+            "2023春",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007103",
+          "url": "https://icourse.club/course/18087/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007102",
+          "url": "https://icourse.club/course/18694/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007107",
+          "url": "https://icourse.club/course/19829/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/21123/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "210X0201",
+          "url": "https://icourse.club/course/12841/",
+          "terms": [
+            "2019春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010110L",
+          "url": "https://icourse.club/course/12457/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2018春",
+            "2017秋",
+            "2017春",
+            "2016秋",
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100129",
+          "url": "https://icourse.club/course/19304/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s71bf2ff2e4def4b3",
+      "fetched_at": "2026-12-31T20:29:27.718Z",
+      "content_hash": "7ec6a72300c1b9c62713806047426ca024586520aca9e572859d3389cc6f77ac",
+      "collector": "icourse",
+      "anchors": [
+        "tf7906c8f4fd659f6",
+        "icourse.club/teacher/15218"
+      ]
     }
   ]
 }

@@ -214,6 +214,65 @@
       "anchors": [
         "t9b0113a8f44929ac"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18124/",
+      "kind": "icourse",
+      "title": "陈士祥 - USTC评课社区",
+      "id": "sba45f83cee57d87d",
+      "fetched_at": "2026-12-31T23:52:00.294Z",
+      "content_hash": "e4c2a9a3b85475b1ae94107ffcfddcb6cf8c48d59ee8c0c97df78fd21f5baa11",
+      "facts": {
+        "names": [
+          "陈士祥"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenshixiang/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "运筹学",
+          "code": "MATH301102",
+          "url": "https://icourse.club/course/23685/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 39
+        },
+        {
+          "name": "最优化算法",
+          "code": "MATH5015P01",
+          "url": "https://icourse.club/course/24277/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "最优化算法",
+          "code": "MATH5015P01",
+          "url": "https://icourse.club/course/26413/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 8
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18124",
+        "t9b0113a8f44929ac"
+      ]
     }
   ]
 }

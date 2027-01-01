@@ -343,6 +343,83 @@
         "t8bc66f6fe0c35b9b",
         "email:manli90@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18546/",
+      "kind": "icourse",
+      "title": "李满 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李满"
+        ]
+      },
+      "courses": [
+        {
+          "name": "工程热力学A",
+          "code": "01314802",
+          "url": "https://icourse.club/course/25108/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "热超材料基础",
+          "code": "ME402401",
+          "url": "https://icourse.club/course/25833/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热超材料基础",
+          "code": "ME402401",
+          "url": "https://icourse.club/course/26568/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等传热学",
+          "code": "PEET6103P01",
+          "url": "https://icourse.club/course/25397/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012C",
+          "url": "https://icourse.club/course/27026/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等传热传质学",
+          "code": "PEET7106P01",
+          "url": "https://icourse.club/course/27203/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "se00221daa951ead8",
+      "fetched_at": "2026-12-31T20:27:49.043Z",
+      "content_hash": "4264d6db86708c377370b48dace68e9015483806b0e1b145fe07e7cf209af47a",
+      "collector": "icourse",
+      "anchors": [
+        "t8bc66f6fe0c35b9b",
+        "icourse.club/teacher/18546"
+      ]
     }
   ]
 }

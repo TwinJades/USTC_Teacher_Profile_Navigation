@@ -227,6 +227,128 @@
         "t8743977870b3150e",
         "pi-review.com/pis/8871"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16363/",
+      "kind": "icourse",
+      "title": "赵纯 - USTC评课社区",
+      "id": "s8eaea9a3d10bc8a6",
+      "fetched_at": "2026-12-31T23:36:51.926Z",
+      "content_hash": "fd47d5535fa660c9dfd63eef202d40d95d0bf140c2ee81c60c6af27da5208168",
+      "facts": {
+        "names": [
+          "赵纯"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chunzhao/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机语言和科学建模",
+          "code": "ATMS400101",
+          "url": "https://icourse.club/course/24645/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机语言和科学建模",
+          "code": "ATMS400101",
+          "url": "https://icourse.club/course/21998/",
+          "terms": [
+            "2025秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大气模式中的物理及化学",
+          "code": "ATMO6121P01",
+          "url": "https://icourse.club/course/14152/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "温室气体与全球变化",
+          "code": "ESS151401",
+          "url": "https://icourse.club/course/25642/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "科学人工智能",
+          "code": "COMP6400P01",
+          "url": "https://icourse.club/course/26958/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "温室气体与全球变化",
+          "code": "ESS151401",
+          "url": "https://icourse.club/course/26358/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "交叉研究实践",
+          "code": "20870101",
+          "url": "https://icourse.club/course/14158/",
+          "terms": [
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010119I",
+          "url": "https://icourse.club/course/18168/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100149",
+          "url": "https://icourse.club/course/19278/",
+          "terms": [
+            "2026秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16363",
+        "t8743977870b3150e"
+      ]
     }
   ]
 }

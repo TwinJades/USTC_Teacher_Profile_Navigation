@@ -79,6 +79,203 @@
       "anchors": [
         "tff1d05c65c0eb7d7"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/427/",
+      "kind": "icourse",
+      "title": "何卫东 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "何卫东"
+        ]
+      },
+      "courses": [
+        {
+          "name": "功能高分子",
+          "code": "CHEM6019P04",
+          "url": "https://icourse.club/course/1031/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2011秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "普通化学实验",
+          "code": "01908003",
+          "url": "https://icourse.club/course/13805/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "普通化学实验",
+          "code": "01908002",
+          "url": "https://icourse.club/course/12840/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001101",
+          "url": "https://icourse.club/course/20684/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "普通化学实验",
+          "code": "01908003",
+          "url": "https://icourse.club/course/3298/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "化学原理C",
+          "code": "020M0201",
+          "url": "https://icourse.club/course/12279/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013夏"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001101",
+          "url": "https://icourse.club/course/26848/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学原理(C)",
+          "code": "020M02",
+          "url": "https://icourse.club/course/1064/",
+          "terms": [
+            "2015春",
+            "2014春",
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "聚合物实验室合成",
+          "code": "02005701",
+          "url": "https://icourse.club/course/5880/",
+          "terms": [
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子化学(B)",
+          "code": "02001301",
+          "url": "https://icourse.club/course/6881/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子化学实验",
+          "code": "02001401",
+          "url": "https://icourse.club/course/6890/",
+          "terms": [
+            "2010秋",
+            "2010春",
+            "2009秋",
+            "2008秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子科学基础",
+          "code": "02013901",
+          "url": "https://icourse.club/course/6924/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子科学导论",
+          "code": "02012901",
+          "url": "https://icourse.club/course/6927/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学原理C",
+          "code": "020M0201",
+          "url": "https://icourse.club/course/13227/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理化学",
+          "code": "CHEM6035P01",
+          "url": "https://icourse.club/course/21525/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "scea50d19ef96558d",
+      "fetched_at": "2026-12-31T20:29:38.247Z",
+      "content_hash": "cbc5f4672b282d234b933d2e8befb066bbc7f9e1f0eef674a2e05cadee60db97",
+      "collector": "icourse",
+      "anchors": [
+        "tff1d05c65c0eb7d7",
+        "icourse.club/teacher/427"
+      ]
     }
   ]
 }

@@ -241,20 +241,24 @@ export function initTheme() {
 }
 
 function showUsageNotice() {
-  const key = 'ustc-teacher-nav.notice.v1';
+  const key = 'ustc-teacher-nav.notice.v3';
   try { if (sessionStorage.getItem(key)) return; } catch { /* Storage is optional. */ }
   const notice = h('dialog', {
     class: 'usage-notice', 'aria-labelledby': 'notice-title', 'aria-describedby': 'notice-copy',
   },
-    h('h2', {id:'notice-title'}, '关于本站信息与 AI 测评'),
+    h('h1', {id:'notice-title', tabindex:'-1', autofocus:true}, '使用前请注意'),
     h('div', {id:'notice-copy'},
-      h('p', null, '本站仅从公开网络收集信息。'),
-      h('p', null, h('strong', null, '所有 AI 测评、分数和卡片稀有度均纯属娱乐，'),
-        '不具备任何实际参考意义，不构成对教师的价值评判，也不代表学校立场。')),
-    h('form', {method:'dialog'}, h('button', {type:'submit', autofocus:true}, '我知道了')),
+      h('p', null, '本站是非官方项目，不代表中国科学技术大学。'),
+      h('p', null, h('strong', null, '公开资料不完整。'), '我们爬取的网站有限，可能漏读、误配同名信息，或引用过时的页面。部分教师的授课、育人等工作缺少公开记录。个别学生的体验也不能代表所有学生。'),
+      h('p', null, h('strong', null, 'AI 工作流仍在试验中，不是标准化的教师评价流程。'), '选材、截取原文和提示词都会影响结果。AI 可能把团队成果归给个人，即使多次评分一致、通过 AI 审核，也可能出错。'),
+      h('p', null, h('strong', null, '分数、雷达图和稀有度纯属娱乐，没有实际评价价值。'), '低分或缺项不代表能力不足。请勿据此排名、选课、择师或评聘。重要信息请核对原文。')),
+    h('form', {method:'dialog'}, h('button', {type:'submit', value:'acknowledged'},
+      '我已明确知晓本站爬取的网站不全、部分教师的资料和证据不足、AI 工作流不够规范且可能出错，不打算把本网站的任何内容当成严肃、客观评价教师的标准')),
   );
   notice.addEventListener('close', () => {
-    try { sessionStorage.setItem(key, '1'); } catch { /* Show again on the next page. */ }
+    if (notice.returnValue === 'acknowledged') {
+      try { sessionStorage.setItem(key, '1'); } catch { /* Show again on the next page. */ }
+    }
     notice.remove();
   }, {once:true});
   document.body.append(notice);

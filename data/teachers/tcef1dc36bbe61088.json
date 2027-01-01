@@ -93,6 +93,52 @@
       "anchors": [
         "tcef1dc36bbe61088"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19182/",
+      "kind": "icourse",
+      "title": "张玉东 - USTC评课社区",
+      "id": "s0ac8594328d6a62e",
+      "fetched_at": "2027-01-01T00:26:45.883Z",
+      "content_hash": "67b0cf2c57535670617acb021264a54a2acb4fbcf4902d32bf1062ab2766e67b",
+      "facts": {
+        "names": [
+          "张玉东"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://home.ustc.edu.cn/~zyd2020/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能",
+          "code": "EIEN6030P02",
+          "url": "https://icourse.club/course/26985/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "软件需求工程",
+          "code": "EIEN6033P01",
+          "url": "https://icourse.club/course/27321/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/19182",
+        "tcef1dc36bbe61088"
+      ]
     }
   ]
 }

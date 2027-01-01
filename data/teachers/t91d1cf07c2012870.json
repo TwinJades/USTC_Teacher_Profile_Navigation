@@ -110,6 +110,30 @@
       "anchors": [
         "t91d1cf07c2012870"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhaogang1/zh_CN/skxx/45298/list/index.htm",
+      "title": "赵钢 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sd90dea2c16dd3f31",
+      "fetched_at": "2026-12-31T20:23:04.761Z",
+      "content_hash": "ec0195e69e42230961d4a671739f23e9d08e552585759e18e6c3e6d15ccee80a",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaogang1/zh_CN/skxx/45298/content/1037.htm",
+          "name": "微机电系统设计与制造",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaogang1/zh_CN/skxx/45298/content/1036.htm",
+          "name": "工程光学1",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

@@ -172,6 +172,36 @@
       "anchors": [
         "ta281c87be0349913"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18886/",
+      "kind": "icourse",
+      "title": "李宇怀 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李宇怀"
+        ]
+      },
+      "courses": [
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740205",
+          "url": "https://icourse.club/course/26352/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0833cd579e1b3cb5",
+      "fetched_at": "2026-12-31T20:28:02.267Z",
+      "content_hash": "0da8385e6ea6ccc38b16ad0844beb23abadd4b46a63e7afa846616126e0ee173",
+      "collector": "icourse",
+      "anchors": [
+        "ta281c87be0349913",
+        "icourse.club/teacher/18886"
+      ]
     }
   ]
 }

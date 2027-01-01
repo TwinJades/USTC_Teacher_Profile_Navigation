@@ -125,6 +125,30 @@
         "t5263f0393af70803",
         "pi-review.com/pis/9206"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/maolei/zh_CN/skxx/64114/list/index.htm",
+      "title": "毛磊 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s28bb891ba5edd346",
+      "fetched_at": "2026-12-31T20:21:09.616Z",
+      "content_hash": "c0db230f61ae8a2569c3bbfe07c4c2e5d3a622ba32c4ba4a26f218068be717ce",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/maolei/zh_CN/skxx/64114/content/1013.htm",
+          "name": "机电控制系统分析与设计",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/maolei/zh_CN/skxx/64114/content/1012.htm",
+          "name": "机械振动理论",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

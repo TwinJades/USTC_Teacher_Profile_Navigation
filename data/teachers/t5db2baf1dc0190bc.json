@@ -253,6 +253,103 @@
         "t5db2baf1dc0190bc",
         "pi-review.com/pis/9042"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/110/",
+      "kind": "icourse",
+      "title": "彭新华 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "彭新华"
+        ]
+      },
+      "courses": [
+        {
+          "name": "固体物理B",
+          "code": "02211801",
+          "url": "https://icourse.club/course/1395/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "固体物理B",
+          "code": "02211802",
+          "url": "https://icourse.club/course/1396/",
+          "terms": [
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自旋动力学和磁共振",
+          "code": "004Y4401",
+          "url": "https://icourse.club/course/5921/",
+          "terms": [
+            "2010春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子信息实验中的磁共振技术",
+          "code": "004Y4301",
+          "url": "https://icourse.club/course/6611/",
+          "terms": [
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理B",
+          "code": "02211802",
+          "url": "https://icourse.club/course/18685/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BP",
+          "url": "https://icourse.club/course/19424/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理B",
+          "code": "02211801",
+          "url": "https://icourse.club/course/25615/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "se4f228000dbdd6c7",
+      "fetched_at": "2026-12-31T20:33:01.963Z",
+      "content_hash": "2d4036aaa3f81049d4924f3248fd767de8c613cff783b4c285938766918acba8",
+      "collector": "icourse",
+      "anchors": [
+        "t5db2baf1dc0190bc",
+        "icourse.club/teacher/110"
+      ]
     }
   ]
 }

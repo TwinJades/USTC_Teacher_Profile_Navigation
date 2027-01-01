@@ -257,6 +257,52 @@
         "t15ed18a0c8b10273",
         "pi-review.com/pis/13281"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18544/",
+      "kind": "icourse",
+      "title": "孙达 - USTC评课社区",
+      "id": "sc1bb87868ce693f1",
+      "fetched_at": "2026-12-31T21:46:44.695Z",
+      "content_hash": "8189745aa225f1360de68a0fe5870bc61c229fff75985f1ff18703b691cc4e54",
+      "facts": {
+        "names": [
+          "孙达"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2022/0418/c23236a640205/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能基础",
+          "code": "01111902",
+          "url": "https://icourse.club/course/25103/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "模拟与数字电路A",
+          "code": "EE2506A02",
+          "url": "https://icourse.club/course/26977/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18544",
+        "t15ed18a0c8b10273"
+      ]
     }
   ]
 }

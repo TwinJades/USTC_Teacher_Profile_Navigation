@@ -231,6 +231,198 @@
         "t5706df535f7bd732",
         "email:billzeng@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1196/",
+      "kind": "icourse",
+      "title": "曾凡平 - USTC评课社区",
+      "id": "s0f25ce85f7d6f060",
+      "fetched_at": "2026-12-31T20:31:17.802Z",
+      "content_hash": "bc254d4359b9c6168ad8063a88825e48b62440d45e4d21c01bf129f5c2580669",
+      "facts": {
+        "names": [
+          "曾凡平"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~billzeng/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "网络安全",
+          "code": "COMP6216P01",
+          "url": "https://icourse.club/course/5815/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2011秋"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "计算机安全原理与实践",
+          "code": "CS402601",
+          "url": "https://icourse.club/course/25196/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013I",
+          "url": "https://icourse.club/course/24992/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机网络",
+          "code": "011S1901",
+          "url": "https://icourse.club/course/6261/",
+          "terms": [
+            "2021春",
+            "2018春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "信息安全导论",
+          "code": "01118401",
+          "url": "https://icourse.club/course/14366/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 36
+        },
+        {
+          "name": "系统建模与仿真",
+          "code": "01116801",
+          "url": "https://icourse.club/course/5407/",
+          "terms": [
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全实验",
+          "code": "01117601",
+          "url": "https://icourse.club/course/543/",
+          "terms": [
+            "2016夏",
+            "2015秋",
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字信号处理基础",
+          "code": "01114301",
+          "url": "https://icourse.club/course/2730/",
+          "terms": [
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字信号处理基础",
+          "code": "01114301",
+          "url": "https://icourse.club/course/2731/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字信号处理基础",
+          "code": "01113201",
+          "url": "https://icourse.club/course/2732/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机控制",
+          "code": "01114001",
+          "url": "https://icourse.club/course/6156/",
+          "terms": [
+            "2006春",
+            "2005春",
+            "2004春",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机控制基础",
+          "code": "01114901",
+          "url": "https://icourse.club/course/6159/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机控制技术",
+          "code": "01102501",
+          "url": "https://icourse.club/course/6164/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全导论",
+          "code": "01118401",
+          "url": "https://icourse.club/course/23045/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1196",
+        "t5706df535f7bd732"
+      ]
     }
   ]
 }

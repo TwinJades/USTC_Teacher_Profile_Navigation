@@ -291,6 +291,145 @@
         "tbc7d982bba5a8974",
         "pi-review.com/pis/9008"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1185/",
+      "kind": "icourse",
+      "title": "华蓓 - USTC评课社区",
+      "id": "s285e5052d41971b7",
+      "fetched_at": "2027-01-01T00:14:15.954Z",
+      "content_hash": "e196685ef10b7050b3e4a8b23381ae06300a9eb21bb3e3f4b2abbe7be84e8d76",
+      "facts": {
+        "names": [
+          "华蓓"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/bhua/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机网络",
+          "code": "01114401",
+          "url": "https://icourse.club/course/6259/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 47
+        },
+        {
+          "name": "计算机网络",
+          "code": "01114401",
+          "url": "https://icourse.club/course/25895/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013V",
+          "url": "https://icourse.club/course/25928/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/13582/",
+          "terms": [
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6147/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "网络算法学",
+          "code": "01118501",
+          "url": "https://icourse.club/course/5823/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101190",
+          "url": "https://icourse.club/course/3056/",
+          "terms": [
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "无线传感器网络",
+          "code": "011Y3101",
+          "url": "https://icourse.club/course/3251/",
+          "terms": [
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机网络基础",
+          "code": "011X1601",
+          "url": "https://icourse.club/course/6273/",
+          "terms": [
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高速路由器关键技术",
+          "code": "011Y3401",
+          "url": "https://icourse.club/course/7080/",
+          "terms": [
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机网络",
+          "code": "01114401",
+          "url": "https://icourse.club/course/22683/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1185",
+        "tbc7d982bba5a8974"
+      ]
     }
   ]
 }

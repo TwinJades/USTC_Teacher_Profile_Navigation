@@ -114,6 +114,42 @@
       "anchors": [
         "tf0aeef35789211fa"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhourenjun/zh_CN/skxx/130706/list/index.htm",
+      "title": "周任君 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s10a8ba92f5355c61",
+      "fetched_at": "2026-12-31T20:25:48.589Z",
+      "content_hash": "2772c4b9af9fbbf30988622acdf24568084ed86a6099f0802c1147f82e7c9d3d",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhourenjun/zh_CN/skxx/130706/content/1150.htm",
+          "name": "《大气-海洋学概论》慕课",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhourenjun/zh_CN/skxx/130706/content/1149.htm",
+          "name": "专业选修课《应用气象》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhourenjun/zh_CN/skxx/130706/content/1148.htm",
+          "name": "本硕贯通课《数值预报和数值模拟方法》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhourenjun/zh_CN/skxx/130706/content/1147.htm",
+          "name": "全院必修课《大气-海洋学概论》",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

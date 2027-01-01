@@ -133,6 +133,120 @@
       "anchors": [
         "tcea92684ed426361"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/skxx/51986/list/index.htm",
+      "title": "刘锐 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sa62704259a6048dd",
+      "fetched_at": "2026-12-31T20:24:49.225Z",
+      "content_hash": "cd72f582093437ed554a9157db3980d91d82fa13933c3bc2dc8885ab18259be6",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/skxx/51986/content/1389.htm",
+          "name": "大规模在线开放课程（MOOC）示范课程《生命科学简史》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/skxx/51986/content/1388.htm",
+          "name": "《生命科学史》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/skxx/51986/content/1387.htm",
+          "name": "《生命科学简史》",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16758/",
+      "kind": "icourse",
+      "title": "刘锐 - USTC评课社区",
+      "id": "s911f78012c59b404",
+      "fetched_at": "2027-01-01T00:26:30.300Z",
+      "content_hash": "f76a048d95a4f01038114346a01de811f06fe64fc96faf0acbcab96676003b7d",
+      "facts": {
+        "names": [
+          "刘锐"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liurui1/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生物学之美",
+          "code": "HS166501",
+          "url": "https://icourse.club/course/26038/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "化学简史",
+          "code": "HS162401",
+          "url": "https://icourse.club/course/24783/",
+          "terms": [
+            "2026秋",
+            "2024秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "生命科学简史",
+          "code": "HS152002",
+          "url": "https://icourse.club/course/18371/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "中国科学家的信念与征程",
+          "code": "HS167301",
+          "url": "https://icourse.club/course/26389/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "生命科学史",
+          "code": "SCTH6404P01",
+          "url": "https://icourse.club/course/18625/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16758",
+        "tcea92684ed426361"
+      ]
     }
   ]
 }

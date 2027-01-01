@@ -29,6 +29,185 @@
       "anchors": [
         "www.tj.ustc.edu.cn/2010/0529/c1451a6208/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1373/",
+      "kind": "icourse",
+      "title": "马震 - USTC评课社区",
+      "id": "s10d5f0668f8cf1b6",
+      "fetched_at": "2027-01-01T00:38:20.710Z",
+      "content_hash": "63d161997b80a8da1acb42fd1e7a1ae272921296d60d432aa681738c38cad1a9",
+      "facts": {
+        "names": [
+          "马震"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6208/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "基础体育",
+          "code": "PE0000143",
+          "url": "https://icourse.club/course/1554/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 30
+        },
+        {
+          "name": "自行车I(俱乐部)",
+          "code": "PE0051301",
+          "url": "https://icourse.club/course/13155/",
+          "terms": [
+            "2021秋",
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "自行车(专训)",
+          "code": "PE0053001",
+          "url": "https://icourse.club/course/21378/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "足球I",
+          "code": "PE0010507",
+          "url": "https://icourse.club/course/13185/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "足球I(俱乐部)",
+          "code": "PE0051202",
+          "url": "https://icourse.club/course/13047/",
+          "terms": [
+            "2021秋",
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "足球II",
+          "code": "PE0010603",
+          "url": "https://icourse.club/course/12877/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "乒乓球",
+          "code": "103T0434",
+          "url": "https://icourse.club/course/279/",
+          "terms": [
+            "2012春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "游泳",
+          "code": "PE00127",
+          "url": "https://icourse.club/course/4054/",
+          "terms": [
+            "2014夏",
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "足球",
+          "code": "PE00512",
+          "url": "https://icourse.club/course/6414/",
+          "terms": [
+            "2016秋",
+            "2016春",
+            "2015秋",
+            "2015春",
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自行车",
+          "code": "PE00513",
+          "url": "https://icourse.club/course/12586/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自行车",
+          "code": "PE00513",
+          "url": "https://icourse.club/course/12910/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "足球II(俱乐部)",
+          "code": "PE0052502",
+          "url": "https://icourse.club/course/13165/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自行车II(俱乐部)",
+          "code": "PE0052602",
+          "url": "https://icourse.club/course/13168/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1373",
+        "te091e075dc73c2f8"
+      ]
     }
   ]
 }

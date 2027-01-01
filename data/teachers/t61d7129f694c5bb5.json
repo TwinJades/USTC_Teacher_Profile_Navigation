@@ -102,6 +102,80 @@
       "anchors": [
         "t61d7129f694c5bb5"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18057/",
+      "kind": "icourse",
+      "title": "李健 - USTC评课社区",
+      "id": "s68439b12df8713fd",
+      "fetched_at": "2026-12-31T23:06:49.499Z",
+      "content_hash": "117f182e79dab7b77eb4b136f31baa683d94efec997e35790efc20d4af4fa582",
+      "facts": {
+        "names": [
+          "李健"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://infonetlijian.github.io/homepage/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机网络",
+          "code": "21006002",
+          "url": "https://icourse.club/course/25803/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算机网络",
+          "code": "21006001",
+          "url": "https://icourse.club/course/23851/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "网络安全设计与实践",
+          "code": "IS300501",
+          "url": "https://icourse.club/course/26399/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机网络",
+          "code": "21006002",
+          "url": "https://icourse.club/course/24632/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "网络安全协议",
+          "code": "21003101",
+          "url": "https://icourse.club/course/23066/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18057",
+        "t61d7129f694c5bb5"
+      ]
     }
   ]
 }

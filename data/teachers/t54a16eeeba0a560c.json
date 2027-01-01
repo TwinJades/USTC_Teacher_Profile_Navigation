@@ -255,6 +255,133 @@
         "t54a16eeeba0a560c",
         "pi-review.com/pis/9041"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14597/",
+      "kind": "icourse",
+      "title": "朱文光 - USTC评课社区",
+      "id": "s766c9818a446b70f",
+      "fetched_at": "2026-12-31T22:54:57.899Z",
+      "content_hash": "0f2fcf4649f90bc06b233b2c5133aa35280d52c135d0115688fd09a9b7dccd09",
+      "facts": {
+        "names": [
+          "朱文光"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhuwenguang"
+        }
+      ],
+      "courses": [
+        {
+          "name": "热力学与统计物理B",
+          "code": "02206301",
+          "url": "https://icourse.club/course/4124/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470203",
+          "url": "https://icourse.club/course/24022/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10010C",
+          "url": "https://icourse.club/course/19405/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470201",
+          "url": "https://icourse.club/course/23778/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470201",
+          "url": "https://icourse.club/course/24918/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010118G",
+          "url": "https://icourse.club/course/12468/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470101",
+          "url": "https://icourse.club/course/23775/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470101",
+          "url": "https://icourse.club/course/25876/",
+          "terms": [
+            "2026夏",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470104",
+          "url": "https://icourse.club/course/26495/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14597",
+        "t54a16eeeba0a560c"
+      ]
     }
   ]
 }

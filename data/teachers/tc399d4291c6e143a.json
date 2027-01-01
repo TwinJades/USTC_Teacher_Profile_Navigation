@@ -225,6 +225,86 @@
       "anchors": [
         "tc399d4291c6e143a"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17897/",
+      "kind": "icourse",
+      "title": "王程韡 - USTC评课社区",
+      "id": "s386074896af69db5",
+      "fetched_at": "2027-01-01T00:18:54.311Z",
+      "content_hash": "b1d7423ef4a5047041a9b899ab0803d253e346ca9cee98f7a469cec482c7e07c",
+      "facts": {
+        "names": [
+          "王程韡"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chadwick/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "当我们谈论科学时",
+          "code": "HS161101",
+          "url": "https://icourse.club/course/22564/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "二次元医学社会史",
+          "code": "HS161401",
+          "url": "https://icourse.club/course/22567/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "中国科学家的信念与征程",
+          "code": "HS167301",
+          "url": "https://icourse.club/course/26389/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "科技史前沿专题讨论",
+          "code": "SCTH7401P01",
+          "url": "https://icourse.club/course/26129/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技史理论与方法",
+          "code": "SCTH6001P01",
+          "url": "https://icourse.club/course/25445/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17897",
+        "tc399d4291c6e143a"
+      ]
     }
   ]
 }

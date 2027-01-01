@@ -301,6 +301,42 @@
         "t342bd79564f00b24",
         "pi-review.com/pis/8883"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhangxiande/zh_CN/skxx/126482/list/index.htm",
+      "title": "张先得 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s290af86d35662d23",
+      "fetched_at": "2026-12-31T20:19:27.808Z",
+      "content_hash": "3a90b7651c674dafcf602a428ceaf63caa3578a3dab08c44983ae37ef3219496",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangxiande/zh_CN/skxx/126482/content/1589.htm",
+          "name": "2017: Fall, Combinatorics",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangxiande/zh_CN/skxx/126482/content/1588.htm",
+          "name": "2018: Linear Algebra, Combinatorics",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangxiande/zh_CN/skxx/126482/content/1587.htm",
+          "name": "2019: Linear Algebra, Combinatorics",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangxiande/zh_CN/skxx/126482/content/1586.htm",
+          "name": "2020: Selected topics in graph theory and combinatorics",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

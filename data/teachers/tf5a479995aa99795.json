@@ -273,6 +273,176 @@
       "anchors": [
         "tf5a479995aa99795"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/skxx/661152/list/index.htm",
+      "title": "孙哲 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s5e024eeeea82c39f",
+      "fetched_at": "2026-12-31T20:25:57.212Z",
+      "content_hash": "6c8c821fd062f2ff54a83d633f7d6b72c6924c9246ac40b14aa4467296c713af",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/skxx/661152/content/3853.htm",
+          "name": "几何拓扑及高阶Teichmüller理论选讲",
+          "code": "",
+          "terms": [
+            "2026-2027 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/skxx/661152/content/3513.htm",
+          "name": "几何拓扑及高阶Teichmüller理论选讲",
+          "code": "",
+          "terms": [
+            "2024-2025 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/zh_CN/skxx/661152/content/3163.htm",
+          "name": "几何拓扑及高阶Teichmüller理论选讲",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17889/",
+      "kind": "icourse",
+      "title": "孙哲 - USTC评课社区",
+      "id": "s27976c73b789054d",
+      "fetched_at": "2027-01-01T00:53:31.510Z",
+      "content_hash": "a7b6bc5d5399243eebeb9bdc813aaad2d47c0a5d1168231705b75fd03aa34211",
+      "facts": {
+        "names": [
+          "孙哲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/sunzhe1/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "华罗庚讨论班(H)",
+          "code": "MATH370101",
+          "url": "https://icourse.club/course/25953/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "几何拓扑及高阶Teichmüller理论选讲",
+          "code": "MATH7429P01",
+          "url": "https://icourse.club/course/23943/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "算术与代数（习题）",
+          "code": "001685EX01",
+          "url": "https://icourse.club/course/22671/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算术与代数(习题)",
+          "code": "001685EX01",
+          "url": "https://icourse.club/course/23166/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "李群及其表示论(法)",
+          "code": "001688F01",
+          "url": "https://icourse.club/course/25082/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "交换代数（习题）",
+          "code": "001686EX01",
+          "url": "https://icourse.club/course/22448/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析II(口试)",
+          "code": "001665KS01",
+          "url": "https://icourse.club/course/23011/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "交换代数(习题)",
+          "code": "001686EX01",
+          "url": "https://icourse.club/course/23020/",
+          "terms": [
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中法班讨论班",
+          "code": "00169601",
+          "url": "https://icourse.club/course/23029/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "李群及其表示论(习题)",
+          "code": "001688EX01",
+          "url": "https://icourse.club/course/24479/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "李群及其表示论(法)",
+          "code": "001688F01",
+          "url": "https://icourse.club/course/25608/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17889",
+        "tf5a479995aa99795"
+      ]
     }
   ]
 }

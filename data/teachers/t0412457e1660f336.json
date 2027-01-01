@@ -85,6 +85,54 @@
       "anchors": [
         "t0412457e1660f336"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16391/",
+      "kind": "icourse",
+      "title": "杨玖重 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "杨玖重"
+        ]
+      },
+      "courses": [
+        {
+          "name": "同步辐射应用",
+          "code": "21411501",
+          "url": "https://icourse.club/course/13704/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "反应动力学与同步辐射光电离质谱",
+          "code": "NSTE6009P01",
+          "url": "https://icourse.club/course/20409/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "反应动力学与同步辐射光电离质谱",
+          "code": "NSTE6009P01",
+          "url": "https://icourse.club/course/21627/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sb50f4e172cbbcb6f",
+      "fetched_at": "2026-12-31T20:26:06.729Z",
+      "content_hash": "c8d397c93e960766b9b1bb8f2cf7615d7e66545d8bb586a71014645babb7ab20",
+      "collector": "icourse",
+      "anchors": [
+        "t0412457e1660f336",
+        "icourse.club/teacher/16391"
+      ]
     }
   ]
 }

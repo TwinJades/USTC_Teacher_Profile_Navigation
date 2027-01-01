@@ -234,6 +234,134 @@
         "t91d1a0abeba05f45",
         "pi-review.com/pis/8792"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16320/",
+      "kind": "icourse",
+      "title": "盛东 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "盛东"
+        ]
+      },
+      "courses": [
+        {
+          "name": "现代原子与分子物理导论",
+          "code": "PHYS5101P01",
+          "url": "https://icourse.club/course/17997/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 27
+        },
+        {
+          "name": "力学B",
+          "code": "PHYS1001B06",
+          "url": "https://icourse.club/course/21381/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "力学B",
+          "code": "PHYS1001B11",
+          "url": "https://icourse.club/course/20180/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "热学B",
+          "code": "PHYS1002B06",
+          "url": "https://icourse.club/course/20196/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "力学与热学",
+          "code": "02215309",
+          "url": "https://icourse.club/course/14401/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代原子与分子物理导论",
+          "code": "PHYS5101P01",
+          "url": "https://icourse.club/course/25705/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "力学与热学",
+          "code": "02215309",
+          "url": "https://icourse.club/course/14019/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代制造技术",
+          "code": "00918401",
+          "url": "https://icourse.club/course/13972/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010118Y",
+          "url": "https://icourse.club/course/18165/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015K",
+          "url": "https://icourse.club/course/19293/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s916613a6b8882748",
+      "fetched_at": "2026-12-31T20:27:52.735Z",
+      "content_hash": "6ce580140bbc1230cc99bdacec00dcbac82c7955111eaaf71dac511031a9f910",
+      "collector": "icourse",
+      "anchors": [
+        "t91d1a0abeba05f45",
+        "icourse.club/teacher/16320"
+      ]
     }
   ]
 }

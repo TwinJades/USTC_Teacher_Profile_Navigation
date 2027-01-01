@@ -122,6 +122,162 @@
       "anchors": [
         "t82379893c4241814"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18216/",
+      "kind": "icourse",
+      "title": "肖腾飞 - USTC评课社区",
+      "id": "s457af01563c79da7",
+      "fetched_at": "2026-12-31T23:33:45.952Z",
+      "content_hash": "dac992817c616cdef19792ff4f709b3660281b9d67de0cee27cbabb43e8dd2bf",
+      "facts": {
+        "names": [
+          "肖腾飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2023/0904/c1451a611126/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "龙狮运动I",
+          "code": "PE0014801",
+          "url": "https://icourse.club/course/24386/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "武术II",
+          "code": "PE0014102",
+          "url": "https://icourse.club/course/23996/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "自卫防身术I",
+          "code": "PE0014502",
+          "url": "https://icourse.club/course/25395/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "武术I",
+          "code": "PE0014001",
+          "url": "https://icourse.club/course/24385/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "龙狮运动II",
+          "code": "PE0014901",
+          "url": "https://icourse.club/course/24387/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "养生(2)",
+          "code": "PE0011801",
+          "url": "https://icourse.club/course/24381/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012005",
+          "url": "https://icourse.club/course/25392/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "跆拳道II",
+          "code": "PE00126W03",
+          "url": "https://icourse.club/course/24383/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "养生(1)",
+          "code": "PE0011701",
+          "url": "https://icourse.club/course/25390/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000158",
+          "url": "https://icourse.club/course/23992/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "健身龙舞Ⅰ",
+          "code": "PE0015201",
+          "url": "https://icourse.club/course/24390/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "自卫防身术II",
+          "code": "PE0014602",
+          "url": "https://icourse.club/course/26479/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18216",
+        "t82379893c4241814"
+      ]
     }
   ]
 }

@@ -29,6 +29,250 @@
       "anchors": [
         "www.tj.ustc.edu.cn/2010/0529/c1451a6235/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1375/",
+      "kind": "icourse",
+      "title": "吴成林 - USTC评课社区",
+      "id": "s0e4caf5900187447",
+      "fetched_at": "2027-01-01T00:44:37.514Z",
+      "content_hash": "2c903e7265dbcff55db8fa628c83e37549e38a8227af6b015131f1d381f1dc02",
+      "facts": {
+        "names": [
+          "吴成林"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2010/0529/c1451a6235/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "基础体育",
+          "code": "PE0000155",
+          "url": "https://icourse.club/course/1556/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 29
+        },
+        {
+          "name": "篮球II",
+          "code": "PE0010205",
+          "url": "https://icourse.club/course/12875/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "羽毛球II",
+          "code": "PE0011006",
+          "url": "https://icourse.club/course/18236/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 30
+        },
+        {
+          "name": "健美I",
+          "code": "PE0011105",
+          "url": "https://icourse.club/course/13201/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "健美II",
+          "code": "PE0011202",
+          "url": "https://icourse.club/course/12889/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "羽毛球I",
+          "code": "PE0010906",
+          "url": "https://icourse.club/course/21367/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "健美",
+          "code": "PE00505",
+          "url": "https://icourse.club/course/620/",
+          "terms": [
+            "2016秋",
+            "2016春",
+            "2015秋",
+            "2015春",
+            "2014秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "篮球I(俱乐部)",
+          "code": "PE0050101",
+          "url": "https://icourse.club/course/14454/",
+          "terms": [
+            "2021秋",
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "武术II",
+          "code": "PE0014101",
+          "url": "https://icourse.club/course/12905/",
+          "terms": [
+            "2017秋",
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "健美I(俱乐部)",
+          "code": "PE0050502",
+          "url": "https://icourse.club/course/13040/",
+          "terms": [
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋",
+            "2019春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "篮球I",
+          "code": "PE0010105",
+          "url": "https://icourse.club/course/21366/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "游泳",
+          "code": "103T3703",
+          "url": "https://icourse.club/course/4055/",
+          "terms": [
+            "2015夏",
+            "2014夏",
+            "2013夏",
+            "2012夏",
+            "2011夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "武术",
+          "code": "103T0701",
+          "url": "https://icourse.club/course/3929/",
+          "terms": [
+            "2015秋",
+            "2015春",
+            "2014秋",
+            "2014春",
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "田径",
+          "code": "103T0605",
+          "url": "https://icourse.club/course/4756/",
+          "terms": [
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "篮球",
+          "code": "103T0101",
+          "url": "https://icourse.club/course/5322/",
+          "terms": [
+            "2016春",
+            "2015秋",
+            "2015春",
+            "2014秋",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "篮球(提高班)",
+          "code": "103T1705",
+          "url": "https://icourse.club/course/5328/",
+          "terms": [
+            "2005秋",
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "健美II(俱乐部)",
+          "code": "PE00518",
+          "url": "https://icourse.club/course/13160/",
+          "terms": [
+            "2017春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "体适能I",
+          "code": "PE0011917",
+          "url": "https://icourse.club/course/26762/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1375",
+        "te7643272282241d3"
+      ]
     }
   ]
 }

@@ -35,6 +35,78 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0330/c30298a597040/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15393/",
+      "kind": "icourse",
+      "title": "齐莹 - USTC评课社区",
+      "id": "sd9ed84baadff2986",
+      "fetched_at": "2026-12-31T20:57:53.595Z",
+      "content_hash": "7b9339d3ac6f904e25a72a4dcf5d9eb4f369c65d79a6a897bebfcf391461869a",
+      "facts": {
+        "names": [
+          "齐莹"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597040/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101026",
+          "url": "https://icourse.club/course/21340/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 64
+        },
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX100208",
+          "url": "https://icourse.club/course/20596/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U58",
+          "url": "https://icourse.club/course/23678/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/27079/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15393",
+        "t03e5845ba7934fc0"
+      ]
     }
   ]
 }

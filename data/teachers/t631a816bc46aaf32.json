@@ -57,6 +57,96 @@
       "anchors": [
         "t631a816bc46aaf32"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18259/",
+      "kind": "icourse",
+      "title": "邢宇航 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "邢宇航"
+        ]
+      },
+      "courses": [
+        {
+          "name": "发育生物学",
+          "code": "00811901",
+          "url": "https://icourse.club/course/26257/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "发育生物学",
+          "code": "00811901",
+          "url": "https://icourse.club/course/25611/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分子生物学I",
+          "code": "00818501",
+          "url": "https://icourse.club/course/24603/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "遗传学文献阅读与分析",
+          "code": "BIOL7131P03",
+          "url": "https://icourse.club/course/24152/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物化学与分子生物学文献阅读与分析",
+          "code": "BIOL7151P02",
+          "url": "https://icourse.club/course/24672/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "发育生物学",
+          "code": "00811902",
+          "url": "https://icourse.club/course/25098/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级遗传学",
+          "code": "BIOL6131P01",
+          "url": "https://icourse.club/course/26629/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s56b8348ed0c33339",
+      "fetched_at": "2026-12-31T20:27:16.732Z",
+      "content_hash": "41d847c191f02feafd2401454130800647d67d1a79e42d9f27ca3acf09a0f166",
+      "collector": "icourse",
+      "anchors": [
+        "t631a816bc46aaf32",
+        "icourse.club/teacher/18259"
+      ]
     }
   ]
 }

@@ -229,6 +229,45 @@
       "anchors": [
         "t23ea57d016208da1"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19058/",
+      "kind": "icourse",
+      "title": "王毅琳 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王毅琳"
+        ]
+      },
+      "courses": [
+        {
+          "name": "纳米科学与工程前沿实验",
+          "code": "NSEN6003P01",
+          "url": "https://icourse.club/course/27188/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "纳米科学与工程前沿实验",
+          "code": "NSEN6003P01",
+          "url": "https://icourse.club/course/26207/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s338919aa4e0ba72b",
+      "fetched_at": "2026-12-31T20:26:19.070Z",
+      "content_hash": "ef5dfc8e7f336e083114a5f9f64d7f47775d31639443d6e7adf832a747f92f30",
+      "collector": "icourse",
+      "anchors": [
+        "t23ea57d016208da1",
+        "icourse.club/teacher/19058"
+      ]
     }
   ]
 }

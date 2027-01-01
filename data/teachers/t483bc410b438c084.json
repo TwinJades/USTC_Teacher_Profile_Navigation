@@ -104,6 +104,30 @@
       "anchors": [
         "t483bc410b438c084"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/chaxianjie/zh_CN/skxx/141330/list/index.htm",
+      "title": "查显杰 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s120bb6759281d7c5",
+      "fetched_at": "2026-12-31T20:20:34.548Z",
+      "content_hash": "d81ed51d9e291491c500ad815b474fec0353d6093ce785b311978b3f7c45bf22",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/chaxianjie/zh_CN/skxx/141330/content/1098.htm",
+          "name": "信号分析与数据处理",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chaxianjie/zh_CN/skxx/141330/content/1097.htm",
+          "name": "空间大地测量学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

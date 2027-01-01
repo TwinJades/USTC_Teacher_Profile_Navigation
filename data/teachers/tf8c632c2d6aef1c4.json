@@ -118,6 +118,34 @@
       "anchors": [
         "tf8c632c2d6aef1c4"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wenxu/zh_CN/skxx/986398/list/index.htm",
+      "title": "闻旭 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sac508fe65cf86445",
+      "fetched_at": "2026-12-31T20:26:01.267Z",
+      "content_hash": "0d0322e326aad1030750496a107c580895d4787c51c3d9b22811a43f113b41a6",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wenxu/zh_CN/skxx/986398/content/3435.htm",
+          "name": "燃烧流体力学数值计算方法",
+          "code": "",
+          "terms": [
+            "2024-2025 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wenxu/zh_CN/skxx/986398/content/3436.htm",
+          "name": "工程软件原理及应用",
+          "code": "",
+          "terms": [
+            "2024-2025 春学期"
+          ]
+        }
+      ]
     }
   ]
 }

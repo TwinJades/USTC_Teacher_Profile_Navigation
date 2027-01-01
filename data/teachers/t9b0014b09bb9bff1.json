@@ -87,6 +87,46 @@
       "anchors": [
         "t9b0014b09bb9bff1"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/96/",
+      "kind": "icourse",
+      "title": "潘建伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "潘建伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "量子力学A",
+          "code": "02214801",
+          "url": "https://icourse.club/course/21883/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "量子光学和量子信息导论",
+          "code": "203M19",
+          "url": "https://icourse.club/course/6624/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9ca9186e8ff11e70",
+      "fetched_at": "2026-12-31T20:27:52.738Z",
+      "content_hash": "dc1451ff24d64c7f1fa1099c166377afec0f9c43767c91773a07804a84a528a9",
+      "collector": "icourse",
+      "anchors": [
+        "t9b0014b09bb9bff1",
+        "icourse.club/teacher/96"
+      ]
     }
   ]
 }

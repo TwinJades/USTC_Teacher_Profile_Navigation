@@ -248,6 +248,107 @@
         "t4ee70695d4504a29",
         "email:hexs@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17636/",
+      "kind": "icourse",
+      "title": "何晓松 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "何晓松"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100123",
+          "url": "https://icourse.club/course/23587/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153103",
+          "url": "https://icourse.club/course/21819/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 48
+        },
+        {
+          "name": "认知神经科学(心理学)",
+          "code": "BIOL5122P02",
+          "url": "https://icourse.club/course/24145/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "医学心理学",
+          "code": "91000201",
+          "url": "https://icourse.club/course/25619/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学心理学",
+          "code": "91000201",
+          "url": "https://icourse.club/course/26292/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200223",
+          "url": "https://icourse.club/course/24236/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学心理学",
+          "code": "91000201",
+          "url": "https://icourse.club/course/25132/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5a3a3c63eb1afc76",
+      "fetched_at": "2026-12-31T20:26:58.832Z",
+      "content_hash": "718454d7dbe86b9eea3091c5542f3046ddb6cd4476d81b9efd30514d903d5045",
+      "collector": "icourse",
+      "anchors": [
+        "t4ee70695d4504a29",
+        "icourse.club/teacher/17636"
+      ]
     }
   ]
 }

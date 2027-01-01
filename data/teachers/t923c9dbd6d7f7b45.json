@@ -221,6 +221,42 @@
       "anchors": [
         "t923c9dbd6d7f7b45"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/list/index.htm",
+      "title": "徐宽 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s5ac16de9d3e44b4e",
+      "fetched_at": "2026-12-31T20:23:05.595Z",
+      "content_hash": "3ee56cd6dffb4ab0399234894ac38eb2240863a3c3300723692015a2719aed14",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/content/1506.htm",
+          "name": "2021 Spring 计算方法B",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/content/1505.htm",
+          "name": "2020 Fall 计算方法B",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/content/1504.htm",
+          "name": "2020 Spring Spectral methods",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xukuan/zh_CN/skxx/172338/content/1503.htm",
+          "name": "2019 Spring Spectral methods",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

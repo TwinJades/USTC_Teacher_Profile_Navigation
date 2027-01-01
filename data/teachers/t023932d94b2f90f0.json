@@ -207,6 +207,66 @@
         "t023932d94b2f90f0",
         "email:huyz@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18101/",
+      "kind": "icourse",
+      "title": "胡诣哲 - USTC评课社区",
+      "id": "sb172754df641b175",
+      "fetched_at": "2026-12-31T20:50:43.924Z",
+      "content_hash": "9077d99991f9d1564188d914645c50ea66faa23b96c3d15838741b404d3d5d40",
+      "facts": {
+        "names": [
+          "胡诣哲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://faculty.ustc.edu.cn/huyz"
+        }
+      ],
+      "courses": [
+        {
+          "name": "先进模拟集成电路设计技术",
+          "code": "ELEC6404P01",
+          "url": "https://icourse.club/course/23553/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "芯片科技概论",
+          "code": "IC190101",
+          "url": "https://icourse.club/course/25013/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/23850/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18101",
+        "t023932d94b2f90f0"
+      ]
     }
   ]
 }

@@ -85,6 +85,45 @@
         "t2c8a60ea2af62f13",
         "email:jianjunm@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19109/",
+      "kind": "icourse",
+      "title": "孟建军 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "孟建军"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生理学",
+          "code": "MED200301",
+          "url": "https://icourse.club/course/26716/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级生理学",
+          "code": "BIOL6425P01",
+          "url": "https://icourse.club/course/26913/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s819060ac5ddd778f",
+      "fetched_at": "2026-12-31T20:26:31.104Z",
+      "content_hash": "c387fd3f80ee9717476e8d3885131176d0a8e51bba04f8ae71cdb79a8da70fed",
+      "collector": "icourse",
+      "anchors": [
+        "t2c8a60ea2af62f13",
+        "icourse.club/teacher/19109"
+      ]
     }
   ]
 }

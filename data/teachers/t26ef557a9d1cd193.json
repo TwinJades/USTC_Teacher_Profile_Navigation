@@ -89,6 +89,170 @@
       "anchors": [
         "t26ef557a9d1cd193"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17025/",
+      "kind": "icourse",
+      "title": "唐莉 - USTC评课社区",
+      "id": "see386c1c314fb9aa",
+      "fetched_at": "2026-12-31T22:05:53.149Z",
+      "content_hash": "c7c9fdfae1d107611d56b7ba40ada1851e68b36095605705d11c88a34f67e985",
+      "facts": {
+        "names": [
+          "唐莉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2019/0904/c1451a390575/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "跆拳道II",
+          "code": "PE00126W02",
+          "url": "https://icourse.club/course/18247/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 27
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000127",
+          "url": "https://icourse.club/course/18564/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 18
+        },
+        {
+          "name": "自卫防身术II",
+          "code": "PE0014602",
+          "url": "https://icourse.club/course/19565/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "自卫防身术I",
+          "code": "PE0014501",
+          "url": "https://icourse.club/course/21375/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "自卫防身术Ⅰ",
+          "code": "PE0014501",
+          "url": "https://icourse.club/course/20174/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "跆拳道I",
+          "code": "PE00125W02",
+          "url": "https://icourse.club/course/18246/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "游泳",
+          "code": "PE0012707",
+          "url": "https://icourse.club/course/21373/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2023秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "搏击I(俱乐部)",
+          "code": "PE00507W01",
+          "url": "https://icourse.club/course/18249/",
+          "terms": [
+            "2021秋",
+            "2021春",
+            "2020秋",
+            "2020春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000138",
+          "url": "https://icourse.club/course/14727/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "瑜伽II",
+          "code": "PE0013302",
+          "url": "https://icourse.club/course/18569/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012006",
+          "url": "https://icourse.club/course/18245/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "散打I",
+          "code": "PE00130W01",
+          "url": "https://icourse.club/course/18248/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17025",
+        "t26ef557a9d1cd193"
+      ]
     }
   ]
 }

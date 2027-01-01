@@ -289,6 +289,90 @@
         "td8649a524b5a412a",
         "pi-review.com/pis/8642"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17132/",
+      "kind": "icourse",
+      "title": "尼克 - USTC评课社区",
+      "id": "s835e948ad8c90523",
+      "fetched_at": "2027-01-01T00:33:13.508Z",
+      "content_hash": "2fba89c32f5ede9269d82c475c2bb8f0776abb6c2637a9fb939143b0c659c1e4",
+      "facts": {
+        "names": [
+          "尼克"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~nfr/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "优化理论",
+          "code": "COMP6224P01",
+          "url": "https://icourse.club/course/21542/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "最优化导论",
+          "code": "CS401701",
+          "url": "https://icourse.club/course/24190/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "排队论及其应用",
+          "code": "COMP6209P01",
+          "url": "https://icourse.club/course/19156/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "排队论及其应用",
+          "code": "CS0513601",
+          "url": "https://icourse.club/course/19662/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013T",
+          "url": "https://icourse.club/course/19336/",
+          "terms": [
+            "2026秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17132",
+        "td8649a524b5a412a"
+      ]
     }
   ]
 }

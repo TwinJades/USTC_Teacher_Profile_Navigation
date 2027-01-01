@@ -341,6 +341,189 @@
         "ta75ef4b2e3b13155",
         "pi-review.com/pis/8855"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/xuxiaohua/zh_CN/skxx/134066/list/index.htm",
+      "title": "徐小华 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s5ad3cef09f0054d0",
+      "fetched_at": "2026-12-31T20:23:44.864Z",
+      "content_hash": "9e6a268bda649611a9bcbe84ac495c861641b1ae1601e54cf6482bffe6461383",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/xuxiaohua/zh_CN/skxx/134066/content/2543.htm",
+          "name": "高级算法设计与分析",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xuxiaohua/zh_CN/skxx/134066/content/2542.htm",
+          "name": "网络计算与高效算法",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xuxiaohua/zh_CN/skxx/134066/content/2541.htm",
+          "name": "计算机程序设计",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17346/",
+      "kind": "icourse",
+      "title": "徐小华 - USTC评课社区",
+      "id": "s40cd83a3f3d98676",
+      "fetched_at": "2027-01-01T00:00:32.704Z",
+      "content_hash": "61a91f590acb7f7362dc68f82739ae7ef3bf9e1572c5168176ea71f7bba3f01c",
+      "facts": {
+        "names": [
+          "徐小华"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xiaohuaxu/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数据结构A",
+          "code": "CS2502A01",
+          "url": "https://icourse.club/course/25192/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A21",
+          "url": "https://icourse.club/course/21121/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A21",
+          "url": "https://icourse.club/course/20773/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P03",
+          "url": "https://icourse.club/course/23534/",
+          "terms": [
+            "2026春",
+            "2023秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P01",
+          "url": "https://icourse.club/course/23532/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "计算机程序设计",
+          "code": "CS100321",
+          "url": "https://icourse.club/course/25891/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "高级算法设计与分析",
+          "code": "COMP7102P01",
+          "url": "https://icourse.club/course/21120/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "计算机程序设计B",
+          "code": "CS1001B03",
+          "url": "https://icourse.club/course/22728/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A21",
+          "url": "https://icourse.club/course/24697/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "COMP7203P01",
+          "url": "https://icourse.club/course/20768/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BN",
+          "url": "https://icourse.club/course/20862/",
+          "terms": [
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "形式语言与计算复杂性",
+          "code": "COMP6106P02",
+          "url": "https://icourse.club/course/21539/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级算法设计与分析",
+          "code": "COMP7102P01",
+          "url": "https://icourse.club/course/20766/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17346",
+        "ta75ef4b2e3b13155"
+      ]
     }
   ]
 }

@@ -29,6 +29,110 @@
       "anchors": [
         "www.tj.ustc.edu.cn/2024/0831/c1451a652098/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18621/",
+      "kind": "icourse",
+      "title": "陈若涵 - USTC评课社区",
+      "id": "s1644657f4487d5eb",
+      "fetched_at": "2026-12-31T22:43:35.106Z",
+      "content_hash": "199c0d1b15704ab8d370ccb5b5b2a7fad5aca446420b9b49dff772a4d15dd0c8",
+      "facts": {
+        "names": [
+          "陈若涵"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2024/0831/c1451a652098/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "游泳",
+          "code": "PE0012703",
+          "url": "https://icourse.club/course/25964/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "篮球文化与经典比赛赏析",
+          "code": "PE190102",
+          "url": "https://icourse.club/course/25974/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "体适能I",
+          "code": "PE0011910",
+          "url": "https://icourse.club/course/25391/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "篮球I",
+          "code": "PE0010104",
+          "url": "https://icourse.club/course/25388/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012001",
+          "url": "https://icourse.club/course/25393/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "篮球II",
+          "code": "PE0010202",
+          "url": "https://icourse.club/course/25389/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000104",
+          "url": "https://icourse.club/course/25566/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 12
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18621",
+        "t4a41ce2576e589f2"
+      ]
     }
   ]
 }

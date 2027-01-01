@@ -8,7 +8,8 @@ import {reviewAuthorizedFor} from './ai/permissions.mjs';
 import {searchUrl} from './collectors/icourse.mjs';
 import {library} from './lib/library.mjs';
 import {parseModelConfig} from './ai/config.mjs';
-import {scoreTeacher} from './score.mjs';
+import {runBatch,scoreTeacher} from './score.mjs';
+import {archiveSources} from './lib/archive.mjs';
 
 const base='.task-work/direct';
 const text=file=>readFile(file,'utf8');
@@ -36,7 +37,7 @@ export async function prepare(t,old,force=false){
   const prefix=`${base}/${id}`;
   await mkdir(base,{recursive:true});
   const candidates=await read('.task-work/icourse/candidates.json',{candidates:[]});
-  const evidenceUrls=t.evidence?.flatMap(e=>e.sources.map(s=>s.url))??[];
+  const evidenceUrls=archiveSources(t).map(s=>s.url);
   const urls=[...new Set([...t.sources.flatMap(s=>[s.url,...[...s.links??[],...s.courses??[]].map(l=>l.url)]),...evidenceUrls,...old?.library?.map(s=>s.url)??[]].filter(u=>absolute(u)))];
   const issued=await read(`${prefix}.job.json`);
   if(issued?.fingerprint===teacherFingerprint(t)&&issued.version===workflowVersion()&&issued.previous===old?.verified_at&&issued.update===update)return {teacher:id,agent:'teacher-lead',mode:issued.mode,task:`${prefix}.md`};
@@ -79,7 +80,7 @@ export async function publish(id){
     if(!absolute(url))throw Error('来源网址格式错误');
     const s=t.sources.find(x=>x.url===url);
     if(!s)return {source_id:'s'+hash(url).slice(0,16),url,title:title||new URL(url).hostname,kind,navigation,fetched_at:time.mtime.toISOString(),coverage:'link'};
-    return {source_id:s.id,url,title:s.title,fetched_at:s.fetched_at,content_hash:s.content_hash,coverage:s.review&&!reviewAuthorizedFor(process.cwd(),s)?'excluded':s.fulltext?'full':'structured',evidence_hash:structuredEvidence(s)};
+    return {source_id:s.id,url,title:s.title,kind:s.kind,navigation,fetched_at:s.fetched_at,content_hash:s.content_hash,coverage:s.review&&!reviewAuthorizedFor(process.cwd(),s)?'excluded':s.fulltext?'full':'structured',evidence_hash:structuredEvidence(s)};
   });
   const summary={author:githubAuthor(),overview:result.overview,sections:result.sections,sources,models,generated_at:job.started,verified_at:time.mtime.toISOString(),workflow_version:job.version,source_version:job.fingerprint,...(job.update?{mode:'update',base_verified_at:job.previous}:{})};
   summary.audit=refs.audit;
@@ -90,7 +91,7 @@ export async function publish(id){
   await rename(file,`${prefix}.published.md`);
   console.log(id,'已保存审核者定稿');
   try{
-    await scoreTeacher(t,summary);
+    await scoreTeacher(t,summary,{published:true});
   }catch(cause){
     throw new Error(`${id} 定稿已保存，评分失败。请单独重试：npm run score -- ${id}`,{cause});
   }
@@ -98,12 +99,8 @@ export async function publish(id){
 if(import.meta.main){
   const args=process.argv.slice(2),ids=[...new Set(args.filter(x=>!x.startsWith('--')))];
   if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('请指定教师 ID');
-  for(const id of ids){
-    if(args.includes('--publish')){
-      try{await publish(id);}
-      catch(error){console.error(id,error);process.exitCode=1;}
-      continue;
-    }
+  if(args.includes('--publish'))await runBatch(ids,publish);
+  else for(const id of ids){
     const t=await read(`data/teachers/${id}.json`);
     if(!t)throw Error(`找不到 ${id}`);
     console.log(await prepare(t,await read(`data/summaries/${id}.json`),args.includes('--rebuild'))??`${id} 无变化`);

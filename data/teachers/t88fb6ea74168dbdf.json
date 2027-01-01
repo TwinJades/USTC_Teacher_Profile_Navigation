@@ -337,6 +337,190 @@
       "anchors": [
         "t88fb6ea74168dbdf"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17699/",
+      "kind": "icourse",
+      "title": "张文华 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张文华"
+        ]
+      },
+      "courses": [
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/26830/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "原子尺度材料模拟",
+          "code": "MS15218E01",
+          "url": "https://icourse.club/course/12867/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算材料学实验",
+          "code": "MSE400001",
+          "url": "https://icourse.club/course/24352/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "固体材料结构学",
+          "code": "MSEN6002P01",
+          "url": "https://icourse.club/course/21618/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "量子化学",
+          "code": "00315103",
+          "url": "https://icourse.club/course/24062/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/20660/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "无机与分析化学实验",
+          "code": "01917401",
+          "url": "https://icourse.club/course/24572/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子密度泛函理论与应用",
+          "code": "CH45206A01",
+          "url": "https://icourse.club/course/18459/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子密度泛函理论及应用",
+          "code": "CHEM6432P01",
+          "url": "https://icourse.club/course/19132/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算材料学",
+          "code": "MS1521001",
+          "url": "https://icourse.club/course/6291/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体材料结构学",
+          "code": "MS1520701",
+          "url": "https://icourse.club/course/1377/",
+          "terms": [
+            "2019春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P02",
+          "url": "https://icourse.club/course/27177/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体材料结构学",
+          "code": "MSEN6002P01",
+          "url": "https://icourse.club/course/19760/",
+          "terms": [
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子化学",
+          "code": "00315101",
+          "url": "https://icourse.club/course/24482/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子密度泛函理论及应用",
+          "code": "CHEM6432P01",
+          "url": "https://icourse.club/course/23520/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子密度泛函理论及应用",
+          "code": "CHEM6432P01",
+          "url": "https://icourse.club/course/22274/",
+          "terms": [
+            "2024秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5d33df18db1a76f2",
+      "fetched_at": "2026-12-31T20:27:49.040Z",
+      "content_hash": "bbaec2687dd82200f5def0fcc6f7acc1068edd903cd6cc9277a8bd7fc565f016",
+      "collector": "icourse",
+      "anchors": [
+        "t88fb6ea74168dbdf",
+        "icourse.club/teacher/17699"
+      ]
     }
   ]
 }

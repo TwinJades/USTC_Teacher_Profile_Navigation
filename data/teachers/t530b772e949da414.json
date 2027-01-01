@@ -209,6 +209,38 @@
       "anchors": [
         "t530b772e949da414"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18899/",
+      "kind": "icourse",
+      "title": "万雍 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "万雍"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015D",
+          "url": "https://icourse.club/course/25937/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s127b1fc72e09c21c",
+      "fetched_at": "2026-12-31T20:27:01.044Z",
+      "content_hash": "7b152ba13f91ed1c81b8b9907c55b170fa05857b84e29676e2d9c7ccdd306de1",
+      "collector": "icourse",
+      "anchors": [
+        "t530b772e949da414",
+        "icourse.club/teacher/18899"
+      ]
     }
   ]
 }

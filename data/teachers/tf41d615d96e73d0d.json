@@ -105,6 +105,26 @@
         "tf41d615d96e73d0d",
         "email:hjss@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/skxx/51826/list/index.htm",
+      "title": "何劲松 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s98b531e20e6a551d",
+      "fetched_at": "2026-12-31T20:25:54.238Z",
+      "content_hash": "03718852b0791833fb3eed1220b8173325288eb96dbcdc6ecf9bba420d237798",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/hejingsong/zh_CN/skxx/51826/content/3183.htm",
+          "name": "机器学习",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        }
+      ]
     }
   ]
 }

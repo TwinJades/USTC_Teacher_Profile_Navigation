@@ -305,6 +305,241 @@
         "t6c386e77817c4ef9",
         "pi-review.com/pis/9003"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1204/",
+      "kind": "icourse",
+      "title": "王上飞 - USTC评课社区",
+      "id": "sb6488a03de520733",
+      "fetched_at": "2026-12-31T20:31:18.159Z",
+      "content_hash": "6f431c42e34d6b0294eb6db33521941784904791e974ccbd263c09f0cf21540a",
+      "facts": {
+        "names": [
+          "王上飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~sfwang/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A08",
+          "url": "https://icourse.club/course/6219/",
+          "terms": [
+            "2016秋",
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013O",
+          "url": "https://icourse.club/course/19352/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机视觉",
+          "code": "COMP6212P01",
+          "url": "https://icourse.club/course/19157/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "人工智能原理",
+          "code": "011S2001",
+          "url": "https://icourse.club/course/320/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "程序设计",
+          "code": "01115700",
+          "url": "https://icourse.club/course/5148/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "模式识别",
+          "code": "CS0514801",
+          "url": "https://icourse.club/course/13407/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "程序设计I",
+          "code": "01116401",
+          "url": "https://icourse.club/course/5150/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111903",
+          "url": "https://icourse.club/course/14364/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2022春",
+            "2019春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "C语言程序设计",
+          "code": "21050203",
+          "url": "https://icourse.club/course/108/",
+          "terms": [
+            "2010春",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多媒体技术",
+          "code": "CS05143",
+          "url": "https://icourse.club/course/1743/",
+          "terms": [
+            "2016秋",
+            "2015秋",
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字图像处理",
+          "code": "01108601",
+          "url": "https://icourse.club/course/2746/",
+          "terms": [
+            "2004春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自然人机交互设计",
+          "code": "011Y3301",
+          "url": "https://icourse.club/course/5922/",
+          "terms": [
+            "2009秋",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机文化基础",
+          "code": "21050514",
+          "url": "https://icourse.club/course/6170/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机文化基础与C语言上机",
+          "code": "210L0216",
+          "url": "https://icourse.club/course/6190/",
+          "terms": [
+            "2009秋",
+            "2008秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101197",
+          "url": "https://icourse.club/course/12296/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111902",
+          "url": "https://icourse.club/course/18673/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级人工智能",
+          "code": "COMP6109P01",
+          "url": "https://icourse.club/course/19152/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多媒体技术与应用",
+          "code": "CS400301",
+          "url": "https://icourse.club/course/24188/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1204",
+        "t6c386e77817c4ef9"
+      ]
     }
   ]
 }

@@ -196,6 +196,86 @@
         "tffa584f0faab39a0",
         "pi-review.com/pis/9171"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17744/",
+      "kind": "icourse",
+      "title": "陈志 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "陈志"
+        ]
+      },
+      "courses": [
+        {
+          "name": "核动力系统与设备",
+          "code": "NSTE6103P01",
+          "url": "https://icourse.club/course/12364/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "辐射防护",
+          "code": "NSE300101",
+          "url": "https://icourse.club/course/6477/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "核电厂系统与设备",
+          "code": "21411201",
+          "url": "https://icourse.club/course/3795/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012春",
+            "2011春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "seca6c7e45995d5a8",
+      "fetched_at": "2026-12-31T20:29:39.434Z",
+      "content_hash": "8351cf8c3c1c712022328e93115e28f3ee6bc71bc4b1f5a97045010871bdcc1c",
+      "collector": "icourse",
+      "anchors": [
+        "tffa584f0faab39a0",
+        "icourse.club/teacher/17744"
+      ]
     }
   ]
 }

@@ -96,6 +96,98 @@
       "anchors": [
         "tb933d926b617d280"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16448/",
+      "kind": "icourse",
+      "title": "杨旭东 - USTC评课社区",
+      "id": "s06995442b544cfbf",
+      "fetched_at": "2027-01-01T00:12:51.226Z",
+      "content_hash": "74e1b9818e0bf5ed54f7e760363a5cd9b5c158f6621fd6429a10685f3cdd697b",
+      "facts": {
+        "names": [
+          "杨旭东"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://www.tj.ustc.edu.cn/2017/0922/c1451a191706/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "羽毛球II",
+          "code": "PE0011009",
+          "url": "https://icourse.club/course/13776/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 37
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000161",
+          "url": "https://icourse.club/course/13750/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "羽毛球I",
+          "code": "PE0010904",
+          "url": "https://icourse.club/course/13869/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "游泳",
+          "code": "PE0012718",
+          "url": "https://icourse.club/course/21372/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "羽毛球",
+          "code": "PHED6401Q01",
+          "url": "https://icourse.club/course/18571/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16448",
+        "tb933d926b617d280"
+      ]
     }
   ]
 }

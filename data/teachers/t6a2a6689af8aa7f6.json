@@ -192,6 +192,77 @@
         "t6a2a6689af8aa7f6",
         "pi-review.com/pis/8843"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1726/",
+      "kind": "icourse",
+      "title": "张国庆 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张国庆"
+        ]
+      },
+      "courses": [
+        {
+          "name": "普通化学（英）",
+          "code": "019165E01",
+          "url": "https://icourse.club/course/13318/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "厨房化学",
+          "code": "CHEM150501",
+          "url": "https://icourse.club/course/24677/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "厨房化学",
+          "code": "CHEM150501",
+          "url": "https://icourse.club/course/23511/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "外科学文献阅读与分析",
+          "code": "CLIN7101P01",
+          "url": "https://icourse.club/course/26954/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015A",
+          "url": "https://icourse.club/course/27051/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s75d4b29403c9a3fd",
+      "fetched_at": "2026-12-31T20:27:22.672Z",
+      "content_hash": "653316f00f4152307a0325b9a358e8ef7e62c165f1cfbbf174bc15644be25c80",
+      "collector": "icourse",
+      "anchors": [
+        "t6a2a6689af8aa7f6",
+        "icourse.club/teacher/1726"
+      ]
     }
   ]
 }

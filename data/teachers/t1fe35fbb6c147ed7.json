@@ -119,6 +119,110 @@
       "anchors": [
         "t1fe35fbb6c147ed7"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17147/",
+      "kind": "icourse",
+      "title": "王挺 - USTC评课社区",
+      "id": "sba1a3386be049d6c",
+      "fetched_at": "2026-12-31T21:57:54.294Z",
+      "content_hash": "61c30c8088e82b0f7e26b4d6f556ab5e304a8659a7da5df3866d236aa4f6badc",
+      "facts": {
+        "names": [
+          "王挺"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597039/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "思想道德修养与法律基础",
+          "code": "MARX100121",
+          "url": "https://icourse.club/course/19491/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U26",
+          "url": "https://icourse.club/course/23756/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101024",
+          "url": "https://icourse.club/course/20146/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 48
+        },
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX100208",
+          "url": "https://icourse.club/course/20596/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6009P01",
+          "url": "https://icourse.club/course/19500/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/26161/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/27079/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17147",
+        "t1fe35fbb6c147ed7"
+      ]
     }
   ]
 }

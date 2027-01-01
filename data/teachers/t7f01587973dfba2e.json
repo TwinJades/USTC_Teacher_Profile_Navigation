@@ -90,6 +90,102 @@
       "anchors": [
         "t7f01587973dfba2e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16423/",
+      "kind": "icourse",
+      "title": "彭莉君 - USTC评课社区",
+      "id": "sd9e0374ebe43965b",
+      "fetched_at": "2026-12-31T23:30:28.054Z",
+      "content_hash": "7172ce475e029af80cb578c6b5e0053fb25028725e93431e24069d1fc5861195",
+      "facts": {
+        "names": [
+          "彭莉君"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597052/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "毛泽东思想和中国特色社会主义理论体系概论",
+          "code": "MARX100418",
+          "url": "https://icourse.club/course/20150/",
+          "terms": [
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101420",
+          "url": "https://icourse.club/course/22354/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 43
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U07",
+          "url": "https://icourse.club/course/22356/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U33",
+          "url": "https://icourse.club/course/24263/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "组织行为学",
+          "code": "01570601",
+          "url": "https://icourse.club/course/13958/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101404",
+          "url": "https://icourse.club/course/27075/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16423",
+        "t7f01587973dfba2e"
+      ]
     }
   ]
 }

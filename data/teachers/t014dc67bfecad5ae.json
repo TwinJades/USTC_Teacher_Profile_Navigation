@@ -84,6 +84,151 @@
       "anchors": [
         "t014dc67bfecad5ae"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/skxx/996307/list/index.htm",
+      "title": "焦冬生 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sa9dbb4db9fd940db",
+      "fetched_at": "2026-12-31T20:18:16.805Z",
+      "content_hash": "4a5fbbd765da947e8ac5ad1091950ad6d3ba73c50f90fb3079c30d45a9f59151",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/skxx/996307/content/2684.htm",
+          "name": "相变贮能：理论和应用",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/skxx/996307/content/2683.htm",
+          "name": "热物理基础实验1",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1016/",
+      "kind": "icourse",
+      "title": "焦冬生 - USTC评课社区",
+      "id": "sa6546641827a4148",
+      "fetched_at": "2026-12-31T20:48:29.512Z",
+      "content_hash": "def4e1656d3e1dc80fe22b505a3a430d9f4d261f7b560ace349f7e6e4506f30d",
+      "facts": {
+        "names": [
+          "焦冬生"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jiaodongsheng/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "热物理基础实验(1)",
+          "code": "01309001",
+          "url": "https://icourse.club/course/4174/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "热物理基础实验(1)",
+          "code": "01309001",
+          "url": "https://icourse.club/course/24486/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "热物理基础实验(1)",
+          "code": "01309001",
+          "url": "https://icourse.club/course/18986/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热物理基础实验(1)",
+          "code": "013090",
+          "url": "https://icourse.club/course/4175/",
+          "terms": [
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热物理基础实验(1)",
+          "code": "01309001",
+          "url": "https://icourse.club/course/4176/",
+          "terms": [
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "相变贮能：理论和应用",
+          "code": "PEET7413P01",
+          "url": "https://icourse.club/course/5001/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程科学基础实验",
+          "code": "20901001",
+          "url": "https://icourse.club/course/18081/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1016",
+        "t014dc67bfecad5ae"
+      ]
     }
   ]
 }

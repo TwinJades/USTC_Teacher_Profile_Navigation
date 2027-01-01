@@ -200,6 +200,175 @@
         "t7994aebba32af230",
         "pi-review.com/pis/9114"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15148/",
+      "kind": "icourse",
+      "title": "马杰 - USTC评课社区",
+      "id": "s5e5c5e74cbfc6ddc",
+      "fetched_at": "2026-12-31T21:45:51.914Z",
+      "content_hash": "0f2e0b394ab1a87566f40844e870718825396b327373e23dd902a31778163799",
+      "facts": {
+        "names": [
+          "马杰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~jiema/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "组合学",
+          "code": "00135401",
+          "url": "https://icourse.club/course/5520/",
+          "terms": [
+            "2020秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "极值与概率图论",
+          "code": "MA0544701",
+          "url": "https://icourse.club/course/12655/",
+          "terms": [
+            "2020春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "极值组合",
+          "code": "MATH6115P01",
+          "url": "https://icourse.club/course/20365/",
+          "terms": [
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "组合学进阶",
+          "code": "MATH301501",
+          "url": "https://icourse.club/course/21915/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "组合学",
+          "code": "MATH301001",
+          "url": "https://icourse.club/course/20622/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "纯粹数学前沿",
+          "code": "00136501",
+          "url": "https://icourse.club/course/13997/",
+          "terms": [
+            "2018夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合网络",
+          "code": "MA0644201",
+          "url": "https://icourse.club/course/5530/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101121",
+          "url": "https://icourse.club/course/12465/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "华罗庚讨论班(H)",
+          "code": "00171102",
+          "url": "https://icourse.club/course/18663/",
+          "terms": [
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合图论选讲",
+          "code": "MA0601001",
+          "url": "https://icourse.club/course/18814/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "图论选讲",
+          "code": "MATH7425P01",
+          "url": "https://icourse.club/course/20961/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "图论选讲",
+          "code": "MATH7425P01",
+          "url": "https://icourse.club/course/21601/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100156",
+          "url": "https://icourse.club/course/21964/",
+          "terms": [
+            "2026秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "图论选讲",
+          "code": "MATH7425P01",
+          "url": "https://icourse.club/course/26424/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15148",
+        "t7994aebba32af230"
+      ]
     }
   ]
 }

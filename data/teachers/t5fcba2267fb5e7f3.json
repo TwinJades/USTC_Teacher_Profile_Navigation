@@ -303,6 +303,117 @@
       "anchors": [
         "t5fcba2267fb5e7f3"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16788/",
+      "kind": "icourse",
+      "title": "葛亮 - USTC评课社区",
+      "id": "sd00fe9b5ff978756",
+      "fetched_at": "2026-12-31T23:04:59.119Z",
+      "content_hash": "672ebe8c2423398d76655adf77f9bacc5e5d1d95a8eae4d5210f1e0f41904b37",
+      "facts": {
+        "names": [
+          "葛亮"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/geliang/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/23448/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "膜科学与技术",
+          "code": "CH6520101",
+          "url": "https://icourse.club/course/18463/",
+          "terms": [
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分离科学与技术",
+          "code": "01913601",
+          "url": "https://icourse.club/course/18861/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等分离工程",
+          "code": "CHEM6439P02",
+          "url": "https://icourse.club/course/25171/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化工原理",
+          "code": "01912802",
+          "url": "https://icourse.club/course/23053/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等分离工程",
+          "code": "CHEM6439P01",
+          "url": "https://icourse.club/course/23521/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学工艺学",
+          "code": "CHEM6440P01",
+          "url": "https://icourse.club/course/24684/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境化学",
+          "code": "01904001",
+          "url": "https://icourse.club/course/25115/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16788",
+        "t5fcba2267fb5e7f3"
+      ]
     }
   ]
 }

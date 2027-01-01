@@ -62,6 +62,64 @@
       "anchors": [
         "tc81ba5fa6033c437"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18923/",
+      "kind": "icourse",
+      "title": "余虎 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "余虎"
+        ]
+      },
+      "courses": [
+        {
+          "name": "随机过程B",
+          "code": "01714402",
+          "url": "https://icourse.club/course/25880/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数字化战略与创新",
+          "code": "MNSC400501",
+          "url": "https://icourse.club/course/27145/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物流技术与装备",
+          "code": "MEMA6427P01",
+          "url": "https://icourse.club/course/26453/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据科学基础",
+          "code": "MSAE6108P01",
+          "url": "https://icourse.club/course/26751/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sc41a8a4c84cb384b",
+      "fetched_at": "2026-12-31T20:28:35.908Z",
+      "content_hash": "79d1995f31caff75bd72410f01e469a9ee9a41b7738549d28a7a66060414af92",
+      "collector": "icourse",
+      "anchors": [
+        "tc81ba5fa6033c437",
+        "icourse.club/teacher/18923"
+      ]
     }
   ]
 }

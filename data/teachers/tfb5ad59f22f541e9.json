@@ -256,6 +256,30 @@
         "tfb5ad59f22f541e9",
         "pi-review.com/pis/9255"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liushiyong/zh_CN/skxx/3090/list/index.htm",
+      "title": "刘世勇 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sd1d9b0291c3ad22c",
+      "fetched_at": "2026-12-31T20:26:06.745Z",
+      "content_hash": "1ba0141ac667fbee2b61b13535866415058cc339c98226b140763cb6c1d2df7a",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liushiyong/zh_CN/skxx/3090/content/1229.htm",
+          "name": "《功能高分子》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liushiyong/zh_CN/skxx/3090/content/1228.htm",
+          "name": "《高分子化学》",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

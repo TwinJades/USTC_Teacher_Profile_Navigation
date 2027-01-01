@@ -1,4 +1,5 @@
 import QRCode from 'qrcode';
+import {maxScore,tierOf} from './assets/attribute-scale.mjs';
 import {drawCampus} from './assets/campus.mjs';
 import {attributes,foil,illustrationGlints} from './assets/card-art.mjs';
 
@@ -281,10 +282,11 @@ function stringList(value) {
 }
 
 function axesDescription(axes) {
-  return axes.map(a=>a.label+'：'+(a.value??'?')).join('，');
+  const groups={S:'基准',A:'专业',B:'特色'};
+  return axes.map(a=>a.value===null?'缺项':`${groups[tierOf[a.label]]??''}属性${a.label}：${a.value}`).join('，');
 }
 
-function normalizeScore(score) {
+export function normalizeScore(score) {
   if (!score || typeof score !== 'object' || !Array.isArray(score.axes)) return null;
   const axes = [];
   for (const axis of score.axes) {
@@ -292,13 +294,13 @@ function normalizeScore(score) {
     const label = cleanText(axis.label);
     if (!label) continue;
     const numeric = typeof axis.value === 'number' && Number.isFinite(axis.value);
-    const value = numeric ? Math.max(0, Math.min(100, Math.round(axis.value))) : null;
+    const value = numeric ? Math.max(0, Math.min(maxScore, Math.round(axis.value))) : null;
     const item = {label, value};
     if (axis.unstable === true) item.unstable = true;
     axes.push(item);
   }
   if (axes.length !== 6) return null;
-  return {axes, grade: cleanText(score.grade)};
+  return {axes, grade: cleanText(score.grade), ...(score.pending?{pending:true}:{})};
 }
 
 function extractProfile(teacher) {
@@ -464,7 +466,7 @@ function drawQrTile(ctx, qr, x, y, size) {
   }
 }
 
-function buildCardCanvas(profile, url) {
+export function buildCardCanvas(profile, url) {
   const canvas = document.createElement('canvas');
   const ctx = canvas.getContext('2d', {willReadFrequently:true});
   if (!ctx) throw new Error('Canvas 2D is unavailable');
@@ -552,7 +554,7 @@ function buildCardCanvas(profile, url) {
   const foot = height - (hasScore ? 252 : 180);
   line(foot);
   text(SITE_NAME, pad, foot + 60, 28, 700);
-  text('扫码查看完整档案与公开来源', pad, foot + 105, 21, 500, MUTED);
+  text(profile.score?.pending?'上次测评 · 新材料待补评':'扫码查看完整档案与公开来源', pad, foot + 105, 21, 500, MUTED);
   if (hasScore) {
     line(foot + 160);
     text('六维评分由中国科大大模型公共服务平台 d3-turbo 辅助生成，非校方评价。', CARD_W/2, foot+181, 17, 500, MUTED, SANS, 'center');
@@ -706,7 +708,7 @@ export function mountShare(container, teacher) {
   });
   const preview = makeEl('img', {
     class: 't-share__preview',
-    alt: `${profile.name}教师分享图片，扫码查看档案。${profile.score ? `稀有度 ${profile.score.grade??'?'}，${axesDescription(profile.score.axes)}。AI 测评纯属娱乐，不具备实际参考意义。` : ''}`,
+    alt: `${profile.name}教师分享图片，扫码查看档案。${profile.score ? `${profile.score.pending?'新材料待补评，以下为上次测评。':''}稀有度 ${profile.score.grade??'?'}，${axesDescription(profile.score.axes)}。AI 测评纯属娱乐，不具备实际参考意义。` : ''}`,
     decoding: 'async',
   });
   const imageHint = makeEl(

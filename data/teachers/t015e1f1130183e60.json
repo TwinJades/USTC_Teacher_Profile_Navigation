@@ -124,6 +124,30 @@
       "anchors": [
         "t015e1f1130183e60"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/skxx/190898/list/index.htm",
+      "title": "邵鹏飞 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s65bfa682cb8afeaf",
+      "fetched_at": "2026-12-31T20:18:16.408Z",
+      "content_hash": "d6b7a6d40ca1a9e9bca5c271376dac70827328259bac9157e4c614cd70e1b3e1",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/skxx/190898/content/1031.htm",
+          "name": "实用工程软件",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/shaopengfei/zh_CN/skxx/190898/content/1030.htm",
+          "name": "计算机图形学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

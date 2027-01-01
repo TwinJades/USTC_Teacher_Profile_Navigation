@@ -33,6 +33,118 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0601/c30996a556916/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16934/",
+      "kind": "icourse",
+      "title": "左成杰 - USTC评课社区",
+      "id": "s32a996743b92d903",
+      "fetched_at": "2026-12-31T22:00:39.894Z",
+      "content_hash": "0772a9522a9db5991e19828768f071cd221816feb6fa6ae5879dd2ff30b8f091",
+      "facts": {
+        "names": [
+          "左成杰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c30996a556916/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/20692/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U10",
+          "url": "https://icourse.club/course/23087/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/18689/",
+          "terms": [
+            "2020秋",
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语",
+          "code": "G085200304",
+          "url": "https://icourse.club/course/18781/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语（电子信息）",
+          "code": "EIEN6201U09",
+          "url": "https://icourse.club/course/20325/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/23850/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/25475/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "射频电路设计基础",
+          "code": "02331401",
+          "url": "https://icourse.club/course/25760/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16934",
+        "t21be6b94aa9f6f37"
+      ]
     }
   ]
 }

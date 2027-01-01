@@ -116,6 +116,77 @@
       "anchors": [
         "tfb76456fdd10f0e4"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17895/",
+      "kind": "icourse",
+      "title": "韦正德 - USTC评课社区",
+      "id": "secfc69a02417860d",
+      "fetched_at": "2027-01-01T00:56:21.910Z",
+      "content_hash": "01dd6acee3f3e50beb327929c01fc1be4e7dde3e9a311171fb4b8eb20e573fea",
+      "facts": {
+        "names": [
+          "韦正德"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://psy.ustc.edu.cn/2022/1121/c27895a581684/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "智能中的神经科学基础",
+          "code": "ISTE7002P01",
+          "url": "https://icourse.club/course/26684/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153108",
+          "url": "https://icourse.club/course/24537/",
+          "terms": [
+            "2025秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153113",
+          "url": "https://icourse.club/course/22557/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 51
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153105",
+          "url": "https://icourse.club/course/25519/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17895",
+        "tfb76456fdd10f0e4"
+      ]
     }
   ]
 }

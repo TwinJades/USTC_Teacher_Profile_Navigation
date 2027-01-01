@@ -113,6 +113,105 @@
         "td5ce07deb5044997",
         "pi-review.com/pis/12462"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17697/",
+      "kind": "icourse",
+      "title": "李金龙 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李金龙"
+        ]
+      },
+      "courses": [
+        {
+          "name": "数据结构",
+          "code": "01112702",
+          "url": "https://icourse.club/course/2915/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2020春",
+            "2019秋",
+            "2018春",
+            "2016春",
+            "2013春"
+          ],
+          "review_count": 51
+        },
+        {
+          "name": "数据仓库与数据挖掘",
+          "code": "EIEN7008P01",
+          "url": "https://icourse.club/course/18608/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A02",
+          "url": "https://icourse.club/course/25971/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "高级人工智能",
+          "code": "COMP6109P01",
+          "url": "https://icourse.club/course/7010/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 60
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A02",
+          "url": "https://icourse.club/course/26530/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sd996a4ebd44e6fb2",
+      "fetched_at": "2026-12-31T20:33:02.710Z",
+      "content_hash": "f8b8772581684583ae5bac8e185069f41178adb5911368be4bd8ab0c012a320a",
+      "collector": "icourse",
+      "anchors": [
+        "td5ce07deb5044997",
+        "icourse.club/teacher/17697"
+      ]
     }
   ]
 }

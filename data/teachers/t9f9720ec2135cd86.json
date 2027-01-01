@@ -217,6 +217,54 @@
       "anchors": [
         "t9f9720ec2135cd86"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18396/",
+      "kind": "icourse",
+      "title": "沈大伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "沈大伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "理论力学A",
+          "code": "02239206",
+          "url": "https://icourse.club/course/24630/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "理论力学A",
+          "code": "02239206",
+          "url": "https://icourse.club/course/25845/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "理论力学C",
+          "code": "PHYS450101",
+          "url": "https://icourse.club/course/27232/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "sffd5293bc3d3891b",
+      "fetched_at": "2026-12-31T20:27:59.904Z",
+      "content_hash": "833b1d380ec6f27609ed0ed74b2bc01dd957eb6c43e3f68abd25329454e79a9c",
+      "collector": "icourse",
+      "anchors": [
+        "t9f9720ec2135cd86",
+        "icourse.club/teacher/18396"
+      ]
     }
   ]
 }

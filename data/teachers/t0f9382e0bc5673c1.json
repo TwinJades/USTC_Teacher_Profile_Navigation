@@ -240,6 +240,32 @@
       "anchors": [
         "t0f9382e0bc5673c1"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liuyu/zh_CN/skxx/57938/list/index.htm",
+      "title": "刘宇 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s8d2db56e0bfe852b",
+      "fetched_at": "2026-12-31T20:18:40.294Z",
+      "content_hash": "c35879e9cd8fe5eb3bb408f04fa15c90550ecd2ceb6dd406f2a1e80bb99f9eae",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liuyu/zh_CN/skxx/57938/content/3773.htm",
+          "name": "空间等离子体探测技术",
+          "code": "",
+          "terms": [
+            "2024-2025 春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liuyu/zh_CN/skxx/57938/content/1115.htm",
+          "name": "空间探测综合实验",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

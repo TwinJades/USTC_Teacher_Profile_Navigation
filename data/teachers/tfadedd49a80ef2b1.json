@@ -118,6 +118,109 @@
       "anchors": [
         "tfadedd49a80ef2b1"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/skxx/249074/list/index.htm",
+      "title": "王晓蓉 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "se26eed658f911384",
+      "fetched_at": "2026-12-31T20:26:05.759Z",
+      "content_hash": "363c97bae11ff7bf2a092776b01445505a7c8a64f98d6788de5296ef792a79c7",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangxiaorong1/zh_CN/skxx/249074/content/1617.htm",
+          "name": "硕士研究生博士生公共必修课《科技论文写作》（2学分）",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1319/",
+      "kind": "icourse",
+      "title": "王晓蓉 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王晓蓉"
+        ]
+      },
+      "courses": [
+        {
+          "name": "大学英语读写中级",
+          "code": "01820840",
+          "url": "https://icourse.club/course/14378/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "英语读写II",
+          "code": "FL100632",
+          "url": "https://icourse.club/course/20077/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "综合英语二级",
+          "code": "01850232",
+          "url": "https://icourse.club/course/5759/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技论文写作",
+          "code": "FORL7101U06",
+          "url": "https://icourse.club/course/12571/",
+          "terms": [
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春",
+            "2017秋",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技论文写作",
+          "code": "FORL7101U06",
+          "url": "https://icourse.club/course/25512/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s20ffd68fcb776882",
+      "fetched_at": "2026-12-31T20:33:02.992Z",
+      "content_hash": "02cd4767a4e6a0c5ee227fa3cd252c0c58c58c9b3a2d17561f86c84c3d4545eb",
+      "collector": "icourse",
+      "anchors": [
+        "tfadedd49a80ef2b1",
+        "icourse.club/teacher/1319"
+      ]
     }
   ]
 }

@@ -177,6 +177,48 @@
       "anchors": [
         "t9b54cb53eafc5d07"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18515/",
+      "kind": "icourse",
+      "title": "刘松德 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘松德"
+        ]
+      },
+      "courses": [
+        {
+          "name": "信号与系统B",
+          "code": "00650203",
+          "url": "https://icourse.club/course/25094/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "数字图像处理",
+          "code": "INST6402P01",
+          "url": "https://icourse.club/course/25015/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "se22d6b29dab6749f",
+      "fetched_at": "2026-12-31T20:27:52.756Z",
+      "content_hash": "b412bd1d0577b83771e9986aef613ceb4b549baef59b81c3aff9a0875a073d30",
+      "collector": "icourse",
+      "anchors": [
+        "t9b54cb53eafc5d07",
+        "icourse.club/teacher/18515"
+      ]
     }
   ]
 }

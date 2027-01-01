@@ -39,6 +39,174 @@
         "faculty.ustc.edu.cn/songli/zh_CN",
         "faculty:3495"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14474/",
+      "kind": "icourse",
+      "title": "宋礼 - USTC评课社区",
+      "id": "s4279be4d9f852f2b",
+      "fetched_at": "2026-12-31T21:46:33.908Z",
+      "content_hash": "b23811168075bf56ec116e4bc2e4cfe7a0f1d9d570612f926c7baa34a3045357",
+      "facts": {
+        "names": [
+          "宋礼"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/songli/en/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100108",
+          "url": "https://icourse.club/course/19369/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200224",
+          "url": "https://icourse.club/course/20104/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "大科学工程前沿讲坛",
+          "code": "NSE200101",
+          "url": "https://icourse.club/course/21365/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大科学工程前沿讲坛",
+          "code": "NSE200101",
+          "url": "https://icourse.club/course/22625/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大科学工程前沿讲坛",
+          "code": "NSE200101",
+          "url": "https://icourse.club/course/24358/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大科学工程前沿讲坛",
+          "code": "NSE200101",
+          "url": "https://icourse.club/course/25379/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大科学工程前沿讲坛",
+          "code": "NSE200101",
+          "url": "https://icourse.club/course/26463/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核技术工程前沿进展",
+          "code": "NSTE7006P01",
+          "url": "https://icourse.club/course/24371/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010118X",
+          "url": "https://icourse.club/course/3081/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "文献阅读与分析",
+          "code": "NSTE7004P02",
+          "url": "https://icourse.club/course/12510/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语",
+          "code": "G085226201",
+          "url": "https://icourse.club/course/12581/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "纳米科学与技术",
+          "code": "NSE401001",
+          "url": "https://icourse.club/course/23736/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "纳米科学与技术",
+          "code": "NSE401001",
+          "url": "https://icourse.club/course/24884/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14474",
+        "t4245d34572edb315"
+      ]
     }
   ]
 }

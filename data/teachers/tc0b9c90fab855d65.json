@@ -101,6 +101,126 @@
         "tc0b9c90fab855d65",
         "email:yanyongz@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17000/",
+      "kind": "icourse",
+      "title": "张燕咏 - USTC评课社区",
+      "id": "s49f02f7cabc30427",
+      "fetched_at": "2027-01-01T00:17:05.167Z",
+      "content_hash": "73f37097389588356817e12a1e6ea57ceb13b2b9e4bcad147ed6e6e585ee216f",
+      "facts": {
+        "names": [
+          "张燕咏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~yanyongz/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "机器学习系统",
+          "code": "ISTE6002P01",
+          "url": "https://icourse.club/course/26680/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机体系结构(H)",
+          "code": "CS3002H01",
+          "url": "https://icourse.club/course/22513/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100136",
+          "url": "https://icourse.club/course/19335/",
+          "terms": [
+            "2026秋",
+            "2023春",
+            "2022秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机体系结构",
+          "code": "01113502",
+          "url": "https://icourse.club/course/18022/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/18312/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2019秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117P",
+          "url": "https://icourse.club/course/18150/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机体系结构",
+          "code": "01113503",
+          "url": "https://icourse.club/course/19998/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17000",
+        "tc0b9c90fab855d65"
+      ]
     }
   ]
 }

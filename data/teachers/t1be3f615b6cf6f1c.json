@@ -137,6 +137,65 @@
         "t1be3f615b6cf6f1c",
         "pi-review.com/pis/13218"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18098/",
+      "kind": "icourse",
+      "title": "陈俊仕 - USTC评课社区",
+      "id": "sf607d73eb9107144",
+      "fetched_at": "2026-12-31T21:52:38.724Z",
+      "content_hash": "d7c0e2d3a02842465eb9257a2c4f4bd3013ce01e8cef6ef53cde9d74816dbe85",
+      "facts": {
+        "names": [
+          "陈俊仕"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/1203/c23240a462625/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "并行程序设计",
+          "code": "COMP6201P01",
+          "url": "https://icourse.club/course/26061/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算系统概论A",
+          "code": "CS1002A03",
+          "url": "https://icourse.club/course/23536/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "并行程序设计",
+          "code": "COMP6201P01",
+          "url": "https://icourse.club/course/24694/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 16
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18098",
+        "t1be3f615b6cf6f1c"
+      ]
     }
   ]
 }

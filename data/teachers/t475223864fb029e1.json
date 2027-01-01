@@ -130,6 +130,52 @@
         "t475223864fb029e1",
         "email:husea@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14272/",
+      "kind": "icourse",
+      "title": "胡海洋 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "胡海洋"
+        ]
+      },
+      "courses": [
+        {
+          "name": "国际法学",
+          "code": "JM1001201",
+          "url": "https://icourse.club/course/1429/",
+          "terms": [
+            "2021春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "法律方法",
+          "code": "JM2004701",
+          "url": "https://icourse.club/course/12336/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6c68282e517d42ae",
+      "fetched_at": "2026-12-31T20:26:51.525Z",
+      "content_hash": "1f0be9ff539855e4914bbaff00e57841eabed93b661066786291917b448ef3a7",
+      "collector": "icourse",
+      "anchors": [
+        "t475223864fb029e1",
+        "icourse.club/teacher/14272"
+      ]
     }
   ]
 }

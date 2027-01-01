@@ -47,9 +47,9 @@ export async function probe(url) {
   await res.body?.cancel();
   return res.status;
 }
-async function download(url) {
+async function download(url,refresh=false) {
   const file = `${cache}/${hash(url)}`;
-  const saved = await readFile(file).catch(e=>{if(e.code!=='ENOENT')throw e;});
+  const saved = !refresh && await readFile(file).catch(e=>{if(e.code!=='ENOENT')throw e;});
   if (saved && Date.now()-saved.readDoubleBE() < 86400000) return saved.subarray(8);
   const res = await request(url);
   if (!res.ok || !/html|xml|text\/plain|application\/json/i.test(res.headers.get('content-type') || '')) {
@@ -69,8 +69,8 @@ async function download(url) {
   return data.subarray(8);
 }
 export async function json(url) { return JSON.parse((await download(url)).toString('utf8')); }
-export async function page(url) {
-  if(!inflight.has(url)) inflight.set(url,download(url).finally(()=>inflight.delete(url)));
+export async function page(url,{refresh=false}={}) {
+  if(!inflight.has(url)) inflight.set(url,download(url,refresh).finally(()=>inflight.delete(url)));
   const data = await inflight.get(url);
   return loadBuffer(data,{baseURI:url,encoding:{defaultEncoding:'utf-8'}});
 }

@@ -127,6 +127,30 @@
       "anchors": [
         "t8173de504d8108a6"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/skxx/255090/list/index.htm",
+      "title": "李保庆 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sc4370993c7ef69d0",
+      "fetched_at": "2026-12-31T20:22:40.122Z",
+      "content_hash": "b5e29eb091410add6d234f8a16a501891febb23646704dd086967fe8ec26a90d",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/skxx/255090/content/1025.htm",
+          "name": "机械制图及CAD",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/libaoqing/zh_CN/skxx/255090/content/1024.htm",
+          "name": "精密测量技术基础",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

@@ -322,6 +322,155 @@
         "te4216b0ec84cca5b",
         "pi-review.com/pis/12435"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17030/",
+      "kind": "icourse",
+      "title": "连德富 - USTC评课社区",
+      "id": "s96504c3eb68c7a05",
+      "fetched_at": "2027-01-01T00:41:56.737Z",
+      "content_hash": "e6990fc212bdce40d333b673ad79cc4c475038ee8b4aa569abcb25a991763786",
+      "facts": {
+        "names": [
+          "连德富"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/liandefu"
+        }
+      ],
+      "courses": [
+        {
+          "name": "深度学习导论",
+          "code": "DS200102",
+          "url": "https://icourse.club/course/20052/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "深度学习",
+          "code": "DSCI6002P01",
+          "url": "https://icourse.club/course/22731/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "机器学习概论",
+          "code": "22900301",
+          "url": "https://icourse.club/course/19042/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 37
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "深度学习",
+          "code": "DS0500201",
+          "url": "https://icourse.club/course/14758/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "深度学习原理与实践",
+          "code": "CS402801",
+          "url": "https://icourse.club/course/25198/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "深度学习",
+          "code": "DSCI6002P01",
+          "url": "https://icourse.club/course/18466/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS200102",
+          "url": "https://icourse.club/course/26557/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014X",
+          "url": "https://icourse.club/course/25001/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "深度学习导论",
+          "code": "DS200101",
+          "url": "https://icourse.club/course/21683/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能前沿",
+          "code": "COMP7211P01",
+          "url": "https://icourse.club/course/26059/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17030",
+        "te4216b0ec84cca5b"
+      ]
     }
   ]
 }

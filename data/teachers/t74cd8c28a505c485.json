@@ -166,6 +166,151 @@
         "t74cd8c28a505c485",
         "email:sycheng@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/list/index.htm",
+      "title": "程绍银 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sbd6911b299b790bd",
+      "fetched_at": "2026-12-31T20:22:17.827Z",
+      "content_hash": "b5936bcdb464ea7105447d7b1afb7e20048ddff0384c581b0bedbd6ef0c71dab",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2853.htm",
+          "name": "计算机安全",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chengshaoyin/zh_CN/skxx/993417/content/2854.htm",
+          "name": "软件安全与测试",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1276/",
+      "kind": "icourse",
+      "title": "程绍银 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "程绍银"
+        ]
+      },
+      "courses": [
+        {
+          "name": "软件安全与测试",
+          "code": "21003601",
+          "url": "https://icourse.club/course/6424/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "信息安全实践",
+          "code": "EIEN6717P01",
+          "url": "https://icourse.club/course/22824/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算机安全",
+          "code": "21000801",
+          "url": "https://icourse.club/course/6142/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015秋",
+            "2014春",
+            "2013春",
+            "2012秋",
+            "2011秋",
+            "2010秋"
+          ],
+          "review_count": 44
+        },
+        {
+          "name": "网络安全设计与实践",
+          "code": "IS300501",
+          "url": "https://icourse.club/course/26399/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "信息安全设计与实践",
+          "code": "22100401",
+          "url": "https://icourse.club/course/19040/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全实践",
+          "code": "EIEN6705P02",
+          "url": "https://icourse.club/course/20326/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件安全与测试",
+          "code": "21003601",
+          "url": "https://icourse.club/course/26863/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s97836dbe4359c1aa",
+      "fetched_at": "2026-12-31T20:33:02.113Z",
+      "content_hash": "83cf00cbe2966d5c4466880bec739b47e1c06eb4869c154a3bc12c64414eecc2",
+      "collector": "icourse",
+      "anchors": [
+        "t74cd8c28a505c485",
+        "icourse.club/teacher/1276"
+      ]
     }
   ]
 }

@@ -244,6 +244,63 @@
         "t69d6af74cf132e0a",
         "email:xiaolongli@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18257/",
+      "kind": "icourse",
+      "title": "李小龙 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李小龙"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生物化学A2",
+          "code": "BIO300202",
+          "url": "https://icourse.club/course/24133/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "神经免疫学科导论",
+          "code": "BIOL6426P01",
+          "url": "https://icourse.club/course/26914/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学前沿I",
+          "code": "BIO270101",
+          "url": "https://icourse.club/course/26904/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物大分子结构与功能",
+          "code": "BIOL6171P03",
+          "url": "https://icourse.club/course/26911/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s32d06f502fa7b5c9",
+      "fetched_at": "2026-12-31T20:27:22.669Z",
+      "content_hash": "6ee85f5c1ab5d8900948b96ee09e41ed9181bee42197bb52d8008e7c271cff1c",
+      "collector": "icourse",
+      "anchors": [
+        "t69d6af74cf132e0a",
+        "icourse.club/teacher/18257"
+      ]
     }
   ]
 }

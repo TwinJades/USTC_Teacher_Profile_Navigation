@@ -144,6 +144,172 @@
       "anchors": [
         "ta29875fcd6b71311"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/list/index.htm",
+      "title": "童伟华 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sa01a52236105b590",
+      "fetched_at": "2026-12-31T20:23:37.260Z",
+      "content_hash": "e92fb9a057bfd7d65dbe8413b1d28943dd0b2df8b0bc7a2bb5ba3074260ee911",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1643.htm",
+          "name": "《线性代数》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1642.htm",
+          "name": "《微积分》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1641.htm",
+          "name": "《复变函数》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1640.htm",
+          "name": "《计算方法》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1639.htm",
+          "name": "《计算机图形学》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/tongwh/zh_CN/skxx/1000075/content/1638.htm",
+          "name": "《几何建模选讲》",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/10/",
+      "kind": "icourse",
+      "title": "童伟华 - USTC评课社区",
+      "id": "s8778ce04b096e9a0",
+      "fetched_at": "2026-12-31T23:57:31.576Z",
+      "content_hash": "edb0419cdaf554366a85baf735b74ddc87e8e30c0c6e432e739f12188dc5a291",
+      "facts": {
+        "names": [
+          "童伟华"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~tongwh/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100911",
+          "url": "https://icourse.club/course/5469/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "计算方法",
+          "code": "MATH200106",
+          "url": "https://icourse.club/course/20952/",
+          "terms": [
+            "2025春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "计算机图形学",
+          "code": "00106501",
+          "url": "https://icourse.club/course/6116/",
+          "terms": [
+            "2019春",
+            "2012春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算方法B",
+          "code": "00151104",
+          "url": "https://icourse.club/course/6082/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "单变量微积分",
+          "code": "00151213",
+          "url": "https://icourse.club/course/1185/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "复变函数A",
+          "code": "00150502",
+          "url": "https://icourse.club/course/1636/",
+          "terms": [
+            "2011秋",
+            "2009秋",
+            "2008秋",
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154807",
+          "url": "https://icourse.club/course/1662/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "线性代数",
+          "code": "00151408",
+          "url": "https://icourse.club/course/5435/",
+          "terms": [
+            "2009春",
+            "2007春",
+            "2006春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/10",
+        "ta29875fcd6b71311"
+      ]
     }
   ]
 }

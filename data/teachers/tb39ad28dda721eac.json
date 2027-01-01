@@ -194,6 +194,118 @@
       "anchors": [
         "tb39ad28dda721eac"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17575/",
+      "kind": "icourse",
+      "title": "朱孟潇 - USTC评课社区",
+      "id": "scc25a13cff452d43",
+      "fetched_at": "2027-01-01T00:08:49.522Z",
+      "content_hash": "81417d977458e4a280fec7f04a4339e46c2b3667e0100d8ee0f208d91d152964",
+      "facts": {
+        "names": [
+          "朱孟潇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://stc.ustc.edu.cn/2021/0601/c4503a511121/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "社会科学学术写作",
+          "code": "JCOM6409P01",
+          "url": "https://icourse.club/course/21809/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "社会网络分析",
+          "code": "COMM6416P01",
+          "url": "https://icourse.club/course/22298/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算传播学",
+          "code": "NNM300301",
+          "url": "https://icourse.club/course/22621/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "专业写作",
+          "code": "NNM200901",
+          "url": "https://icourse.club/course/22766/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新媒体大数据分析",
+          "code": "NNM201101",
+          "url": "https://icourse.club/course/23727/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新媒体大数据分析",
+          "code": "NNM201201",
+          "url": "https://icourse.club/course/23991/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新媒体大数据分析",
+          "code": "NNM201201",
+          "url": "https://icourse.club/course/27184/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会网络分析",
+          "code": "JCOM6408P01",
+          "url": "https://icourse.club/course/21538/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17575",
+        "tb39ad28dda721eac"
+      ]
     }
   ]
 }

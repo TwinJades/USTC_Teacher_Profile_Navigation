@@ -142,6 +142,121 @@
         "tb75a1fc6bed48665",
         "email:ljl312@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17753/",
+      "kind": "icourse",
+      "title": "李金龙 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李金龙"
+        ]
+      },
+      "courses": [
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101422",
+          "url": "https://icourse.club/course/23672/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "学术道德与学术写作规范",
+          "code": "PHIL6501Q02",
+          "url": "https://icourse.club/course/19784/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PHIL7101U11",
+          "url": "https://icourse.club/course/24399/",
+          "terms": [
+            "2026春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PHIL7101U01",
+          "url": "https://icourse.club/course/26766/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U35",
+          "url": "https://icourse.club/course/22856/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "学术道德与学术写作规范",
+          "code": "PHIL6501Q04",
+          "url": "https://icourse.club/course/22947/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PHIL7101U20",
+          "url": "https://icourse.club/course/27297/",
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U42",
+          "url": "https://icourse.club/course/21704/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国马克思主义与当代",
+          "code": "PHIL7101U04",
+          "url": "https://icourse.club/course/27210/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s370730d69fd55813",
+      "fetched_at": "2026-12-31T20:28:20.533Z",
+      "content_hash": "5278178155aaf07772db9c11f6f490c1c923ef737dad91812fa19757fc00042b",
+      "collector": "icourse",
+      "anchors": [
+        "tb75a1fc6bed48665",
+        "icourse.club/teacher/17753"
+      ]
     }
   ]
 }

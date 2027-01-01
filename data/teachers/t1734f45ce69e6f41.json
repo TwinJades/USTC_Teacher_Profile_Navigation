@@ -86,6 +86,112 @@
         "t1734f45ce69e6f41",
         "email:chenkm@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1194/",
+      "kind": "icourse",
+      "title": "陈凯明 - USTC评课社区",
+      "id": "sa37ab63f48116a79",
+      "fetched_at": "2026-12-31T21:48:12.300Z",
+      "content_hash": "95f140846c5fbbbe101bfc02e6299b35bebaef23d8af85d053d5ebaa69a1f8cf",
+      "facts": {
+        "names": [
+          "陈凯明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0906/c23239a460115/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "程序设计II",
+          "code": "01117501",
+          "url": "https://icourse.club/course/18024/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "程序调试技术",
+          "code": "CS151601",
+          "url": "https://icourse.club/course/21951/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "计算机程序设计B",
+          "code": "CS1001B01",
+          "url": "https://icourse.club/course/21843/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "黑客反向工程技术",
+          "code": "CS150601",
+          "url": "https://icourse.club/course/7090/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机程序设计B",
+          "code": "CS1001B03",
+          "url": "https://icourse.club/course/22728/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "安全协议理论和方法",
+          "code": "CS0515701",
+          "url": "https://icourse.club/course/2037/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学",
+          "code": "01113001",
+          "url": "https://icourse.club/course/5084/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机与网络安全",
+          "code": "01110001",
+          "url": "https://icourse.club/course/6097/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1194",
+        "t1734f45ce69e6f41"
+      ]
     }
   ]
 }

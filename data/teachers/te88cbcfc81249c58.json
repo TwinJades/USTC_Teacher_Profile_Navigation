@@ -133,6 +133,42 @@
         "te88cbcfc81249c58",
         "pi-review.com/pis/12902"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/skxx/238962/list/index.htm",
+      "title": "李卫海 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s3b6205ab76ffaa15",
+      "fetched_at": "2026-12-31T20:25:36.363Z",
+      "content_hash": "b3552a8b432b1e6c23ddbc978266535cd434b57947a13e9b397b005a0754506f",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/skxx/238962/content/2519.htm",
+          "name": "编译原理B",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/skxx/238962/content/2518.htm",
+          "name": "密码学导论",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liweihai/zh_CN/skxx/238962/content/2065.htm",
+          "name": "计算机程序设计A",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

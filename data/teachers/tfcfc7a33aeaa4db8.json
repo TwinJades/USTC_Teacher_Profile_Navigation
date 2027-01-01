@@ -37,6 +37,99 @@
       "anchors": [
         "eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1166/",
+      "kind": "icourse",
+      "title": "刘斌 - USTC评课社区",
+      "id": "s394e071855e4be48",
+      "fetched_at": "2027-01-01T00:08:03.916Z",
+      "content_hash": "ba0022b1b4f9855592a4e7ae12a6731e674e9d73bbb8bfac22a71ff32785e207",
+      "facts": {
+        "names": [
+          "刘斌"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学",
+          "code": "022505",
+          "url": "https://icourse.club/course/955/",
+          "terms": [
+            "2017秋",
+            "2016秋",
+            "2015春",
+            "2011秋",
+            "2010秋",
+            "2007春",
+            "2006春",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "力学",
+          "code": "022505",
+          "url": "https://icourse.club/course/968/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "力学",
+          "code": "022505",
+          "url": "https://icourse.club/course/956/",
+          "terms": [
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "力学",
+          "code": "022505",
+          "url": "https://icourse.club/course/962/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "力学(甲型)",
+          "code": "022093",
+          "url": "https://icourse.club/course/977/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "力学与热学",
+          "code": "022153",
+          "url": "https://icourse.club/course/993/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1166",
+        "tfcfc7a33aeaa4db8"
+      ]
     }
   ]
 }

@@ -182,6 +182,125 @@
         "ta19a64bf750b43b7",
         "pi-review.com/pis/8636"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14004/",
+      "kind": "icourse",
+      "title": "李京 - USTC评课社区",
+      "id": "sa04f9de2dbabf685",
+      "fetched_at": "2026-12-31T23:56:41.113Z",
+      "content_hash": "1c90e16e2fe6f15caa7cd69d2f544f63aa0f1e075678b67a07322c9ae3208ab3",
+      "facts": {
+        "names": [
+          "李京"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0828/c23235a460094/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BC",
+          "url": "https://icourse.club/course/19350/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "软件工程导论",
+          "code": "CS200102",
+          "url": "https://icourse.club/course/25190/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高级软件工程",
+          "code": "CS0511401",
+          "url": "https://icourse.club/course/7060/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "区块链技术与应用",
+          "code": "CS400402",
+          "url": "https://icourse.club/course/20049/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "软件工程",
+          "code": "01112802",
+          "url": "https://icourse.club/course/18021/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "高级软件工程",
+          "code": "EIEN6006P02",
+          "url": "https://icourse.club/course/22310/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "CS06201AE01",
+          "url": "https://icourse.club/course/18882/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高性能计算",
+          "code": "COMP7201P01",
+          "url": "https://icourse.club/course/20767/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011",
+          "url": "https://icourse.club/course/3074/",
+          "terms": [
+            "2015春",
+            "2014秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14004",
+        "ta19a64bf750b43b7"
+      ]
     }
   ]
 }

@@ -62,6 +62,138 @@
       "anchors": [
         "t03a3c8860a9abf73"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/57/",
+      "kind": "icourse",
+      "title": "金西 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "金西"
+        ]
+      },
+      "courses": [
+        {
+          "name": "超大规模集成电路工艺学",
+          "code": "ELEC5303P01",
+          "url": "https://icourse.club/course/18474/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "集成电路设计",
+          "code": "00207801",
+          "url": "https://icourse.club/course/6790/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "超大规模集成电路CAD",
+          "code": "ES3521201",
+          "url": "https://icourse.club/course/6393/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "集成电路设计",
+          "code": "00207801",
+          "url": "https://icourse.club/course/18281/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "集成电路设计",
+          "code": "00207801",
+          "url": "https://icourse.club/course/25784/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "微纳米加工工艺",
+          "code": "203M22",
+          "url": "https://icourse.club/course/2529/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路CAD",
+          "code": "00212801",
+          "url": "https://icourse.club/course/6786/",
+          "terms": [
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋",
+            "2003秋",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大规模集成电路工艺",
+          "code": "00208001",
+          "url": "https://icourse.club/course/18847/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路设计",
+          "code": "00207801",
+          "url": "https://icourse.club/course/23429/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sa6ff55182d9c1ba8",
+      "fetched_at": "2026-12-31T20:26:12.199Z",
+      "content_hash": "9176988fd12ac0c5f799f6ef308050acae5fa703708a7033f2040019c2e99ad1",
+      "collector": "icourse",
+      "anchors": [
+        "t03a3c8860a9abf73",
+        "icourse.club/teacher/57"
+      ]
     }
   ]
 }

@@ -59,6 +59,36 @@
       "anchors": [
         "tab518d1cbef6e831"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1238/",
+      "kind": "icourse",
+      "title": "李春生 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李春生"
+        ]
+      },
+      "courses": [
+        {
+          "name": "无线自组织网络",
+          "code": "CS05172A01",
+          "url": "https://icourse.club/course/3257/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 2
+        }
+      ],
+      "id": "sdbb0cc576a8db33a",
+      "fetched_at": "2026-12-31T20:28:02.277Z",
+      "content_hash": "565213a27968d8904ee4bb194daf9920c2aa72aa7e4f8a0abc22ace61a4f86b4",
+      "collector": "icourse",
+      "anchors": [
+        "tab518d1cbef6e831",
+        "icourse.club/teacher/1238"
+      ]
     }
   ]
 }

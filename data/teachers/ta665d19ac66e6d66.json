@@ -99,6 +99,160 @@
       "anchors": [
         "ta665d19ac66e6d66"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17105/",
+      "kind": "icourse",
+      "title": "王学钦 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王学钦"
+        ]
+      },
+      "courses": [
+        {
+          "name": "统计研究实践",
+          "code": "STAT400201",
+          "url": "https://icourse.club/course/25782/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "统计研究实践",
+          "code": "STAT400201",
+          "url": "https://icourse.club/course/23793/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数理统计",
+          "code": "01706302",
+          "url": "https://icourse.club/course/20008/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200215",
+          "url": "https://icourse.club/course/21050/",
+          "terms": [
+            "2023春",
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "非参数统计",
+          "code": "01715601",
+          "url": "https://icourse.club/course/26272/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "凸优化",
+          "code": "01716601",
+          "url": "https://icourse.club/course/18998/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200205",
+          "url": "https://icourse.club/course/24933/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数据思维",
+          "code": "STAT200102",
+          "url": "https://icourse.club/course/21826/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 29
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS200102",
+          "url": "https://icourse.club/course/26557/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/25516/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200219",
+          "url": "https://icourse.club/course/21431/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10017V",
+          "url": "https://icourse.club/course/21959/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS150109",
+          "url": "https://icourse.club/course/22555/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "属性数据分析",
+          "code": "STAT6607P01",
+          "url": "https://icourse.club/course/26788/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s3460004fd934c7f3",
+      "fetched_at": "2026-12-31T20:28:02.275Z",
+      "content_hash": "db147a72caaab120872e73a4543349d6de6a4cba3b8c720240513a302eee8808",
+      "collector": "icourse",
+      "anchors": [
+        "ta665d19ac66e6d66",
+        "icourse.club/teacher/17105"
+      ]
     }
   ]
 }

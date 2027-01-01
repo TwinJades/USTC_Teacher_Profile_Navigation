@@ -103,6 +103,160 @@
       "anchors": [
         "tbec393f08d8063a3"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17929/",
+      "kind": "icourse",
+      "title": "李达 - USTC评课社区",
+      "id": "sb82dee16bf77cdc7",
+      "fetched_at": "2026-12-31T21:42:02.707Z",
+      "content_hash": "51ce7b3b167080a02f3e2947d4c62b8184cd51078f1b9ca93f52a702cb80f0cd",
+      "facts": {
+        "names": [
+          "李达"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2022/0911/c1451a567664/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "拳击II",
+          "code": "PE00129W01",
+          "url": "https://icourse.club/course/22639/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "极限飞盘(专训)",
+          "code": "PE0052701",
+          "url": "https://icourse.club/course/25396/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012005",
+          "url": "https://icourse.club/course/24382/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "极限飞盘",
+          "code": "PHED6406Q01",
+          "url": "https://icourse.club/course/25403/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "拳击I",
+          "code": "PE00128W02",
+          "url": "https://icourse.club/course/22638/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "拓展训练II",
+          "code": "PE0013904",
+          "url": "https://icourse.club/course/22643/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "散打I",
+          "code": "PE00130W01",
+          "url": "https://icourse.club/course/22640/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "散打II",
+          "code": "PE00131W01",
+          "url": "https://icourse.club/course/22641/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000136",
+          "url": "https://icourse.club/course/22771/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "游泳",
+          "code": "PE0012742",
+          "url": "https://icourse.club/course/22636/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "体适能I",
+          "code": "PE0011911",
+          "url": "https://icourse.club/course/26477/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17929",
+        "tbec393f08d8063a3"
+      ]
     }
   ]
 }

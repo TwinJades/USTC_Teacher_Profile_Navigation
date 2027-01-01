@@ -30,6 +30,84 @@
       "anchors": [
         "psy.ustc.edu.cn/2022/0602/c27895a557065/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17634/",
+      "kind": "icourse",
+      "title": "吴韡 - USTC评课社区",
+      "id": "s5ae8271afa4b9aff",
+      "fetched_at": "2026-12-31T23:25:42.346Z",
+      "content_hash": "27986550bf542be3233be7dd6a5afc262673ed99a845b86c4d054accf5339590",
+      "facts": {
+        "names": [
+          "吴韡"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://psy.ustc.edu.cn/2022/0602/c27895a557065/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "大学生心理学",
+          "code": "HS153108",
+          "url": "https://icourse.club/course/24537/",
+          "terms": [
+            "2025秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153107",
+          "url": "https://icourse.club/course/21816/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 28
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153111",
+          "url": "https://icourse.club/course/24536/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153118",
+          "url": "https://icourse.club/course/24539/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153102",
+          "url": "https://icourse.club/course/25518/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17634",
+        "t7851b14611ff4616"
+      ]
     }
   ]
 }

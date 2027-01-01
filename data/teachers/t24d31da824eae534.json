@@ -263,7 +263,7 @@
       "kind": "icourse",
       "title": "吴宇恩 - USTC评课社区",
       "id": "sb0a231ce5080ceba",
-      "fetched_at": "2026-12-29T17:13:06.892Z",
+      "fetched_at": "2026-12-31T20:30:51.019Z",
       "content_hash": "8ade0791d0ec65643e1e707b1ef300f8bfff3baaf55b8361da3c159d6b4c24fa",
       "facts": {
         "names": [
@@ -288,7 +288,8 @@
             "2022秋",
             "2021秋",
             "2020秋"
-          ]
+          ],
+          "review_count": 9
         },
         {
           "name": "化学原理B",
@@ -296,7 +297,8 @@
           "url": "https://icourse.club/course/26013/",
           "terms": [
             "2025秋"
-          ]
+          ],
+          "review_count": 3
         },
         {
           "name": "化学原理B",
@@ -308,7 +310,8 @@
             "2018秋",
             "2017秋",
             "2016秋"
-          ]
+          ],
+          "review_count": 15
         },
         {
           "name": "行星资源利用",
@@ -316,7 +319,8 @@
           "url": "https://icourse.club/course/25582/",
           "terms": [
             "2024秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "新生“科学与社会”研讨课",
@@ -325,7 +329,8 @@
           "terms": [
             "2020春",
             "2019秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "化学原理B",
@@ -333,7 +338,8 @@
           "url": "https://icourse.club/course/23846/",
           "terms": [
             "2023秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "“科学与社会”研讨课",
@@ -345,7 +351,8 @@
             "2025秋",
             "2025春",
             "2024秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "行星资源利用",
@@ -353,7 +360,8 @@
           "url": "https://icourse.club/course/25058/",
           "terms": [
             "2024秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "科技写作与表达",
@@ -362,15 +370,18 @@
           "terms": [
             "2026春",
             "2025春"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "科技管理前沿专题讲座",
           "code": "MPAD6476P01",
           "url": "https://icourse.club/course/25725/",
           "terms": [
-            "2025秋"
-          ]
+            "2025秋",
+            "2025夏"
+          ],
+          "review_count": 0
         },
         {
           "name": "行星资源利用",
@@ -379,7 +390,8 @@
           "terms": [
             "2026秋",
             "2025秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "化学原理B",
@@ -387,13 +399,17 @@
           "url": "https://icourse.club/course/26845/",
           "terms": [
             "2026秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "管理前沿专题讲座与研讨",
           "code": "MPAD6488P02",
           "url": "https://icourse.club/course/27295/",
-          "terms": []
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 0
         }
       ],
       "match_method": "homepage",

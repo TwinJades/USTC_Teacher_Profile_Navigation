@@ -89,6 +89,144 @@
       "anchors": [
         "t1614b95cc82f0304"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16473/",
+      "kind": "icourse",
+      "title": "胡洋 - USTC评课社区",
+      "id": "sca92501b477d0920",
+      "fetched_at": "2026-12-31T21:47:03.889Z",
+      "content_hash": "139cacdd6a5bc85038978180f8a9ca216c0f0508988e924ac1636f4dac0291c3",
+      "facts": {
+        "names": [
+          "胡洋"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2017/0922/c1451a191705/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "乒乓球II",
+          "code": "PE0010803",
+          "url": "https://icourse.club/course/13763/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 40
+        },
+        {
+          "name": "台球(专训)",
+          "code": "PE0053102",
+          "url": "https://icourse.club/course/23133/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "乒乓球I",
+          "code": "PE0010703",
+          "url": "https://icourse.club/course/13868/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "体适能I",
+          "code": "PE0011910",
+          "url": "https://icourse.club/course/14448/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000107",
+          "url": "https://icourse.club/course/13749/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "乒乓球II",
+          "code": "PE0010806",
+          "url": "https://icourse.club/course/18567/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "乒乓球",
+          "code": "PHED6402Q01",
+          "url": "https://icourse.club/course/18572/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "乒乓球I(俱乐部)",
+          "code": "PE0050303",
+          "url": "https://icourse.club/course/20175/",
+          "terms": [
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "台球（专训）",
+          "code": "PE0053103",
+          "url": "https://icourse.club/course/22645/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16473",
+        "t1614b95cc82f0304"
+      ]
     }
   ]
 }

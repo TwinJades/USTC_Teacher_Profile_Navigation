@@ -268,6 +268,136 @@
       "anchors": [
         "t00d87c6085b0f673"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18240/",
+      "kind": "icourse",
+      "title": "张树辰 - USTC评课社区",
+      "id": "s05c2fd7ea2535dc7",
+      "fetched_at": "2026-12-31T20:46:30.721Z",
+      "content_hash": "429abbb298cc36803a1f304e7d9fc6a49eb0b18d2b7f4434b3f9b589d53fc3a0",
+      "facts": {
+        "names": [
+          "张树辰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zhangshuchen/en/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "固体物理",
+          "code": "01401401",
+          "url": "https://icourse.club/course/24078/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P02",
+          "url": "https://icourse.club/course/26033/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011F",
+          "url": "https://icourse.club/course/25911/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P02",
+          "url": "https://icourse.club/course/27177/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "溶胶凝胶化学与工程引论",
+          "code": "MSEN6013P01",
+          "url": "https://icourse.club/course/24356/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P01",
+          "url": "https://icourse.club/course/27176/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料化学",
+          "code": "MSEN6400P01",
+          "url": "https://icourse.club/course/24879/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料化学",
+          "code": "MSEN6400P01",
+          "url": "https://icourse.club/course/25047/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "溶胶凝胶化学与工程引论",
+          "code": "MSEN6013P01",
+          "url": "https://icourse.club/course/25377/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "溶胶凝胶化学与工程引论",
+          "code": "MSEN6013P01",
+          "url": "https://icourse.club/course/25693/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "溶胶凝胶化学与工程引论",
+          "code": "MSEN6013P01",
+          "url": "https://icourse.club/course/27341/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18240",
+        "t00d87c6085b0f673"
+      ]
     }
   ]
 }

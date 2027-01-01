@@ -295,6 +295,109 @@
         "t0b4f9399881a3f54",
         "pi-review.com/pis/8780"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16325/",
+      "kind": "icourse",
+      "title": "王双 - USTC评课社区",
+      "id": "s9665841eec2fcc95",
+      "fetched_at": "2026-12-31T21:21:23.510Z",
+      "content_hash": "2391dc360a4b57b5cc8fec27966851d17f2500820e39b303f56c548fe021b1fa",
+      "facts": {
+        "names": [
+          "王双"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshuang"
+        }
+      ],
+      "courses": [
+        {
+          "name": "原子物理",
+          "code": "02205405",
+          "url": "https://icourse.club/course/13830/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A08",
+          "url": "https://icourse.club/course/21702/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A01",
+          "url": "https://icourse.club/course/21403/",
+          "terms": [
+            "2026秋",
+            "2022春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "原子物理",
+          "code": "02205402",
+          "url": "https://icourse.club/course/13964/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205405",
+          "url": "https://icourse.club/course/20224/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470208",
+          "url": "https://icourse.club/course/25877/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10010H",
+          "url": "https://icourse.club/course/25909/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16325",
+        "t0b4f9399881a3f54"
+      ]
     }
   ]
 }

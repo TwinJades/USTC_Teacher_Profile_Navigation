@@ -293,6 +293,199 @@
         "tdf2297533e9f9956",
         "pi-review.com/pis/8989"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/7/",
+      "kind": "icourse",
+      "title": "左达峰 - USTC评课社区",
+      "id": "sb0c7f728e55b64d0",
+      "fetched_at": "2027-01-01T00:37:43.509Z",
+      "content_hash": "b932b51e593100463d2dd0b34472696100c9e7b665a4ed590c2bc26cdcca3f85",
+      "facts": {
+        "names": [
+          "左达峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zuodafeng/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数学分析(B2)",
+          "code": "MATH100706",
+          "url": "https://icourse.club/course/2854/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 43
+        },
+        {
+          "name": "数学分析(A2)",
+          "code": "MATH100201",
+          "url": "https://icourse.club/course/13077/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数学分析(A3)",
+          "code": "MATH100301",
+          "url": "https://icourse.club/course/13494/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 34
+        },
+        {
+          "name": "单变量微积分",
+          "code": "00151201",
+          "url": "https://icourse.club/course/19806/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "数学分析(B1)",
+          "code": "MATH100614",
+          "url": "https://icourse.club/course/19510/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数学分析(A1)",
+          "code": "MATH100102",
+          "url": "https://icourse.club/course/12835/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "微分几何",
+          "code": "00101301",
+          "url": "https://icourse.club/course/2352/",
+          "terms": [
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2005秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10016A",
+          "url": "https://icourse.club/course/21961/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "复变函数A",
+          "code": "00150503",
+          "url": "https://icourse.club/course/1659/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多变量微积分",
+          "code": "00151302",
+          "url": "https://icourse.club/course/1737/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多变量微积分",
+          "code": "00151306",
+          "url": "https://icourse.club/course/1738/",
+          "terms": [
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微分流形",
+          "code": "MA0410401",
+          "url": "https://icourse.club/course/2368/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微积分(A1)",
+          "code": "00153509",
+          "url": "https://icourse.club/course/2482/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101119",
+          "url": "https://icourse.club/course/12462/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学物理选讲",
+          "code": "MA0600601",
+          "url": "https://icourse.club/course/13630/",
+          "terms": [
+            "2019春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学分析(A3)",
+          "code": "MATH100302",
+          "url": "https://icourse.club/course/27088/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/7",
+        "tdf2297533e9f9956"
+      ]
     }
   ]
 }

@@ -322,6 +322,219 @@
         "t5b17c24e095a106a",
         "pi-review.com/pis/9179"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1193/",
+      "kind": "icourse",
+      "title": "张信明 - USTC评课社区",
+      "id": "s7c767bb61f24886a",
+      "fetched_at": "2026-12-31T20:31:17.927Z",
+      "content_hash": "7babed17692754602937737e8ca270f7be4dc09b38101fd57f487228bc132604",
+      "facts": {
+        "names": [
+          "张信明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xinming/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "无线自组织网络",
+          "code": "CS05172A01",
+          "url": "https://icourse.club/course/3257/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "无线自组织网络",
+          "code": "CS05172A01",
+          "url": "https://icourse.club/course/3256/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2011秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10018J",
+          "url": "https://icourse.club/course/19342/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "网络系统实验",
+          "code": "01117201",
+          "url": "https://icourse.club/course/5824/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117Q",
+          "url": "https://icourse.club/course/12294/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "智能物联网",
+          "code": "COMP6217P01",
+          "url": "https://icourse.club/course/19158/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "计算机网络",
+          "code": "01114402",
+          "url": "https://icourse.club/course/6260/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2009秋",
+            "2005春",
+            "2004春",
+            "2002秋"
+          ],
+          "review_count": 62
+        },
+        {
+          "name": "高级网络技术",
+          "code": "EIEN6015P02",
+          "url": "https://icourse.club/course/19791/",
+          "terms": [
+            "2026春",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P10",
+          "url": "https://icourse.club/course/24976/",
+          "terms": [
+            "2026春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "操作系统",
+          "code": "011S0701",
+          "url": "https://icourse.club/course/2664/",
+          "terms": [
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "无线网络基础",
+          "code": "011X1501",
+          "url": "https://icourse.club/course/3255/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网络工程",
+          "code": "011Y3501",
+          "url": "https://icourse.club/course/5819/",
+          "terms": [
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级计算机网络",
+          "code": "COMP6103P06",
+          "url": "https://icourse.club/course/19150/",
+          "terms": [
+            "2026春",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普适计算",
+          "code": "COMP7208P01",
+          "url": "https://icourse.club/course/19161/",
+          "terms": [
+            "2026春",
+            "2024秋",
+            "2022春",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1193",
+        "t5b17c24e095a106a"
+      ]
     }
   ]
 }

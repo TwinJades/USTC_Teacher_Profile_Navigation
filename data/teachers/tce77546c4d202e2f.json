@@ -203,6 +203,30 @@
         "tce77546c4d202e2f",
         "pi-review.com/pis/8781"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangrongsheng1/zh_CN/skxx/160114/list/index.htm",
+      "title": "王荣生 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sd52651a3bb0dfee6",
+      "fetched_at": "2026-12-31T20:24:48.332Z",
+      "content_hash": "320204843aa81eb627870c80832e948c9aba3e3e5e9c8c3479735dabb1a59377",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangrongsheng1/zh_CN/skxx/160114/content/1231.htm",
+          "name": "流体力学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangrongsheng1/zh_CN/skxx/160114/content/1232.htm",
+          "name": "空间物理前沿",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

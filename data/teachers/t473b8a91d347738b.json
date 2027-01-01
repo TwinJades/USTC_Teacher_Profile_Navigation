@@ -418,6 +418,172 @@
         "t473b8a91d347738b",
         "pi-review.com/pis/9076"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/148/",
+      "kind": "icourse",
+      "title": "张斗国 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张斗国"
+        ]
+      },
+      "courses": [
+        {
+          "name": "光学与原子物理",
+          "code": "02215511",
+          "url": "https://icourse.club/course/701/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "光学B",
+          "code": "PHYS1003B11",
+          "url": "https://icourse.club/course/21392/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "原子物理B",
+          "code": "PHYS1005B05",
+          "url": "https://icourse.club/course/21413/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/19782/",
+          "terms": [
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/26780/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "光学",
+          "code": "02239102",
+          "url": "https://icourse.club/course/675/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "光学与原子物理",
+          "code": "02215505",
+          "url": "https://icourse.club/course/715/",
+          "terms": [
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PH7620201",
+          "url": "https://icourse.club/course/951/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PH7620201",
+          "url": "https://icourse.club/course/12539/",
+          "terms": [
+            "2018春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PH7620201",
+          "url": "https://icourse.club/course/18832/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/21655/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/22968/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/24440/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿光学综合",
+          "code": "PHYS7651P01",
+          "url": "https://icourse.club/course/25438/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s848c65e3c0d46959",
+      "fetched_at": "2026-12-31T20:26:51.522Z",
+      "content_hash": "3121fbcd052c21858bb1fa55c609058e0ff820a5703ab1d73a33cf6f8b340e72",
+      "collector": "icourse",
+      "anchors": [
+        "t473b8a91d347738b",
+        "icourse.club/teacher/148"
+      ]
     }
   ]
 }

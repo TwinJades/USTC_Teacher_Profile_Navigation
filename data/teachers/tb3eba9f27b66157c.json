@@ -335,6 +335,166 @@
         "tb3eba9f27b66157c",
         "pi-review.com/pis/8599"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14094/",
+      "kind": "icourse",
+      "title": "李震宇 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李震宇"
+        ]
+      },
+      "courses": [
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS200102",
+          "url": "https://icourse.club/course/25835/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/24779/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "量子计算化学",
+          "code": "CHEM400701",
+          "url": "https://icourse.club/course/25166/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "量子物理",
+          "code": "00315801",
+          "url": "https://icourse.club/course/23827/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "应用量子化学(H)",
+          "code": "20671501",
+          "url": "https://icourse.club/course/14413/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算材料学（英文）",
+          "code": "MSEN6415P01",
+          "url": "https://icourse.club/course/19551/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "量子化学",
+          "code": "00315101",
+          "url": "https://icourse.club/course/12402/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "计算材料学(英文)",
+          "code": "MSEN6415P01",
+          "url": "https://icourse.club/course/23205/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS150108",
+          "url": "https://icourse.club/course/20120/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100142",
+          "url": "https://icourse.club/course/19267/",
+          "terms": [
+            "2026秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子化学",
+          "code": "00315101",
+          "url": "https://icourse.club/course/24482/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子计算化学",
+          "code": "CHEM400701",
+          "url": "https://icourse.club/course/26644/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s2dfddbac98842338",
+      "fetched_at": "2026-12-31T20:28:19.467Z",
+      "content_hash": "5687a87819ef704f607c6b25cf1ad9797421c63f911e2ee5d2d72ac727bc2293",
+      "collector": "icourse",
+      "anchors": [
+        "tb3eba9f27b66157c",
+        "icourse.club/teacher/14094"
+      ]
     }
   ]
 }

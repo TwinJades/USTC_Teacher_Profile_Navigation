@@ -111,6 +111,109 @@
       "anchors": [
         "tc0cedded95b1bb13"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17928/",
+      "kind": "icourse",
+      "title": "王林 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王林"
+        ]
+      },
+      "courses": [
+        {
+          "name": "体适能I",
+          "code": "PE0011909",
+          "url": "https://icourse.club/course/22635/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012004",
+          "url": "https://icourse.club/course/23752/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "游泳",
+          "code": "PE0012708",
+          "url": "https://icourse.club/course/22637/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "瑜伽I",
+          "code": "PE0013203",
+          "url": "https://icourse.club/course/24384/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "瑜伽II",
+          "code": "PE0013301",
+          "url": "https://icourse.club/course/22642/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000150",
+          "url": "https://icourse.club/course/22772/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 20
+        }
+      ],
+      "id": "sa8f0b4381f6a5d1e",
+      "fetched_at": "2026-12-31T20:28:28.669Z",
+      "content_hash": "dfa3f99b4e213aa6265e97e78c03a3194e55ff71717bfa3c2ec697b208e65a5e",
+      "collector": "icourse",
+      "anchors": [
+        "tc0cedded95b1bb13",
+        "icourse.club/teacher/17928"
+      ]
     }
   ]
 }

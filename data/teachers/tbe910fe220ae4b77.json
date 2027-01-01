@@ -229,6 +229,150 @@
         "tbe910fe220ae4b77",
         "pi-review.com/pis/8928"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/625/",
+      "kind": "icourse",
+      "title": "施蕴渝 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "施蕴渝"
+        ]
+      },
+      "courses": [
+        {
+          "name": "▲现代生物学导论",
+          "code": "008X0802",
+          "url": "https://icourse.club/course/75/",
+          "terms": [
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普通生物学",
+          "code": "00818101",
+          "url": "https://icourse.club/course/3413/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学导论",
+          "code": "00812401",
+          "url": "https://icourse.club/course/4585/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物信息学",
+          "code": "00860101",
+          "url": "https://icourse.club/course/4619/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物波谱学",
+          "code": "008X1301",
+          "url": "https://icourse.club/course/4706/",
+          "terms": [
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物波谱学",
+          "code": "00860501",
+          "url": "https://icourse.club/course/4707/",
+          "terms": [
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "结构生物学前沿",
+          "code": "008Y0701",
+          "url": "https://icourse.club/course/5618/",
+          "terms": [
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春",
+            "2006春",
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "结构生物学文献阅读与分析（I.文献阅读）",
+          "code": "BI6620102",
+          "url": "https://icourse.club/course/5631/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普通生物学",
+          "code": "00818101",
+          "url": "https://icourse.club/course/13700/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "结构生物学文献阅读与分析",
+          "code": "BIOL7171P01",
+          "url": "https://icourse.club/course/19094/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "结构生物学文献阅读与分析(I.文献阅读)",
+          "code": "BI6620102",
+          "url": "https://icourse.club/course/23290/",
+          "terms": [
+            "2019秋",
+            "2017秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/26526/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s681888aa7f0c0861",
+      "fetched_at": "2026-12-31T20:28:22.645Z",
+      "content_hash": "320971d609a7451e8decddb8a8b30b9ebd14cab9d391a0fa8a5f4b7f05642ec5",
+      "collector": "icourse",
+      "anchors": [
+        "tbe910fe220ae4b77",
+        "icourse.club/teacher/625"
+      ]
     }
   ]
 }

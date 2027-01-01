@@ -309,6 +309,61 @@
         "t7c13dc9a784a6aed",
         "pi-review.com/pis/13659"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19084/",
+      "kind": "icourse",
+      "title": "曾晋哲 - USTC评课社区",
+      "id": "s76ee4e8fc29025c1",
+      "fetched_at": "2026-12-31T23:28:41.143Z",
+      "content_hash": "649ee02de284e509b00e19ac19587d005fb1314378bb2d96152fd6441c6108ea",
+      "facts": {
+        "names": [
+          "曾晋哲"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jinzhezeng"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A02",
+          "url": "https://icourse.club/course/26620/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "人工智能与分子科学",
+          "code": "ISTE6003P01",
+          "url": "https://icourse.club/course/26681/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B06",
+          "url": "https://icourse.club/course/26878/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/19084",
+        "t7c13dc9a784a6aed"
+      ]
     }
   ]
 }

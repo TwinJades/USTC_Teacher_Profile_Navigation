@@ -1,3 +1,6 @@
+import {tierOf} from './attribute-scale.mjs';
+
+const labelInks = {S: '#896000', A: '#495f78', B: '#984728'};
 const tiers = {
   N: ['#426451','#b5c5ad'],
   R: ['#566b85','#98b8d5','#f5fbff','#7798af'],
@@ -112,6 +115,7 @@ export function illustrationGlints(ctx,serial,grade){
 export function attributes(ctx,axes,top,font,mono){
   ctx.save();ctx.translate(44,top);
   const cx=132,cy=140;
+  const bound=value=>Math.max(0,Math.min(100,Number.isFinite(value)?value:0));
   const point=(i,r)=>[cx+Math.sin(i*Math.PI/3)*r,cy-Math.cos(i*Math.PI/3)*r];
   const polygon=points=>{
     ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();
@@ -123,7 +127,7 @@ export function attributes(ctx,axes,top,font,mono){
     if(r===102){ctx.fillStyle='#ffffff55';ctx.fill()}
     ctx.strokeStyle=r===102?'#28695d54':'#28695d19';ctx.lineWidth=r===102?1.6:1;ctx.stroke();
   }
-  const points=axes.map((a,i)=>point(i,1.02*(a.value??0)));
+  const points=axes.map((a,i)=>point(i,1.02*bound(a.value)));
   ctx.strokeStyle='#28695d1c';
   for(let i=0;i<6;i++){
     ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(...point(i,102));ctx.stroke();
@@ -146,16 +150,17 @@ export function attributes(ctx,axes,top,font,mono){
       const [x,y]=points[i];polygon([[x,y-7],[x+7,y],[x,y+7],[x-7,y]]);
       ctx.fillStyle='#effff6';ctx.fill();ctx.strokeStyle=ink;ctx.lineWidth=2.5;ctx.stroke();
     }
-    ctx.textAlign='center';ctx.fillStyle=ink;ctx.font=`700 18px ${font}`;
+    const tier=tierOf[label],labelInk=labelInks[tier]??'#596365';
+    ctx.textAlign='center';ctx.fillStyle=labelInk;ctx.font=`${tier==='S'?800:700} 18px ${font}`;
     const [tx,ty]=point(i,127);
-    ctx.fillText(label.slice(0,2),tx,ty);
+    ctx.fillText(label==='学术服务'?'服务':label.slice(0,2),tx,ty);
     const y=25+i*46;
-    ctx.textAlign='left';ctx.fillStyle='#243d36';ctx.font=`600 20px ${font}`;
+    ctx.textAlign='left';ctx.fillStyle=labelInk;ctx.font=`${tier==='S'?800:700} 20px ${font}`;
     ctx.fillText(label,284,y);
     const x=380,w=198;
     ctx.fillStyle='#e6e2d2';ctx.fillRect(x,y-9,w,18);
     if(value!==null){
-      const fill=Math.round(w*value/100);
+      const fill=Math.round(w*bound(value)/100);
       ctx.fillStyle=dark[i];ctx.fillRect(x,y-9,fill,18);
       ctx.fillStyle=colors[i];ctx.fillRect(x,y-9,fill,15);
       ctx.fillStyle='#ffffff60';ctx.fillRect(x,y-7,fill,3);

@@ -88,8 +88,9 @@ export function teacherFingerprint(teacher) {
       }))
     : [];
   const candidates=teacher?.icourse_candidates?.length ? teacher.icourse_candidates.toSorted() : undefined;
-  const evidence=teacher?.evidence?.length?teacher.evidence.map(e=>[e.type,e.text,e.sources.map(s=>s.url)]):undefined;
-  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources, candidates, evidence }));
+  const evidence=teacher?.evidence?.length?teacher.evidence.map(e=>[e.type,e.text,e.sources.map(s=>s.url),...e.publication_id?[e.publication_id]:[]]):undefined;
+  const publications=teacher?.publications?.length?teacher.publications.map(({sources,...paper})=>({...paper,sources:sources.map(s=>s.url)})):undefined;
+  return sha256Hex(JSON.stringify({ id: teacher?.id ?? '', name: teacher?.name ?? '', sources, candidates, evidence, publications }));
 }
 
 // Human/model-readable explanation of why a summary is stale. Empty array

@@ -52,6 +52,90 @@
         "atta.ustc.edu.cn/zh-cn/members/faculty/ztlu.html",
         "email:ztlu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15333/",
+      "kind": "icourse",
+      "title": "卢征天 - USTC评课社区",
+      "id": "s5b513d964b157248",
+      "fetched_at": "2026-12-31T20:53:51.106Z",
+      "content_hash": "33d2ee9226e3722ed297ebcdb5a146d82e69b3f0d6d1a42ff858db01a0effcaa",
+      "facts": {
+        "names": [
+          "卢征天"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://atta.ustc.edu.cn/zh-cn/members/faculty/ztlu.html"
+        }
+      ],
+      "courses": [
+        {
+          "name": "现代原子物理",
+          "code": "PH35217",
+          "url": "https://icourse.club/course/12536/",
+          "terms": [
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代原子物理",
+          "code": "PHYS5102P01",
+          "url": "https://icourse.club/course/13344/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "化学物理进展",
+          "code": "00314501",
+          "url": "https://icourse.club/course/14249/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学物理进展",
+          "code": "00314501",
+          "url": "https://icourse.club/course/13968/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010111A",
+          "url": "https://icourse.club/course/18712/",
+          "terms": [
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15333",
+        "t8b6181ba5d9a3f31"
+      ]
     }
   ]
 }

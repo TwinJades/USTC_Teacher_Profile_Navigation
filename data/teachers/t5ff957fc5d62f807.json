@@ -221,6 +221,91 @@
         "t5ff957fc5d62f807",
         "pi-review.com/pis/13663"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17894/",
+      "kind": "icourse",
+      "title": "周熠 - USTC评课社区",
+      "id": "sc58060c172235934",
+      "fetched_at": "2026-12-31T23:05:05.142Z",
+      "content_hash": "9f7ca623767e6b64216f835715ac30e8bf4ebccbf35cdcc545ac95a789986a9e",
+      "facts": {
+        "names": [
+          "周熠"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://eeis.ustc.edu.cn/2022/0607/c2648a557568/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A02",
+          "url": "https://icourse.club/course/26620/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A02",
+          "url": "https://icourse.club/course/26294/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "知识工程",
+          "code": "EE400501",
+          "url": "https://icourse.club/course/22525/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "数理逻辑基础",
+          "code": "CS200203",
+          "url": "https://icourse.club/course/25191/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 12
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17894",
+        "t5ff957fc5d62f807"
+      ]
     }
   ]
 }

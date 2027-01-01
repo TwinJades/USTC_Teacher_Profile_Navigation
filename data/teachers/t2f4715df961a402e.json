@@ -67,6 +67,111 @@
         "t2f4715df961a402e",
         "email:yuebb@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17970/",
+      "kind": "icourse",
+      "title": "岳兵兵 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "岳兵兵"
+        ]
+      },
+      "courses": [
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U28",
+          "url": "https://icourse.club/course/22945/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "马克思主义基本原理",
+          "code": "MARX101123",
+          "url": "https://icourse.club/course/23670/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "社会主义发展史",
+          "code": "MARX1501M01",
+          "url": "https://icourse.club/course/22853/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U55",
+          "url": "https://icourse.club/course/26138/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "毛泽东思想和中国特色社会主义理论体系概论",
+          "code": "MARX100419",
+          "url": "https://icourse.club/course/23111/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国式现代化的理论与实践",
+          "code": "MARX6104U01",
+          "url": "https://icourse.club/course/27086/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "思想政治理论课实践",
+          "code": "MARX100521",
+          "url": "https://icourse.club/course/23113/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新青年·习党史",
+          "code": "HS1585M01",
+          "url": "https://icourse.club/course/23642/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s79536bffa8558a50",
+      "fetched_at": "2026-12-31T20:26:33.526Z",
+      "content_hash": "a4a234083572e49edfed9c64d2f38e25152ac282d491823644e448bede0d0909",
+      "collector": "icourse",
+      "anchors": [
+        "t2f4715df961a402e",
+        "icourse.club/teacher/17970"
+      ]
     }
   ]
 }

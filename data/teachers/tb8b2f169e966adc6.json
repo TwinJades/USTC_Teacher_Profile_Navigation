@@ -143,6 +143,220 @@
         "tb8b2f169e966adc6",
         "pi-review.com/pis/12464"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1199/",
+      "kind": "icourse",
+      "title": "刘贵全 - USTC评课社区",
+      "id": "sfa484c00168665a1",
+      "fetched_at": "2027-01-01T00:12:29.166Z",
+      "content_hash": "6e866d430ff3abdb0afa749a566843306f59d98bc8617ccfa7539ad731495862",
+      "facts": {
+        "names": [
+          "刘贵全"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0906/c23239a460124/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数理逻辑进阶与应用",
+          "code": "CS401001",
+          "url": "https://icourse.club/course/21950/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "数理逻辑",
+          "code": "01109401",
+          "url": "https://icourse.club/course/13756/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "自然语言处理",
+          "code": "EIEN6410P01",
+          "url": "https://icourse.club/course/19797/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "自然语言理解",
+          "code": "COMP6210P01",
+          "url": "https://icourse.club/course/5925/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "自然语言理解",
+          "code": "COMP6210P01",
+          "url": "https://icourse.club/course/25183/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "人工智能与技术伦理",
+          "code": "HS156601",
+          "url": "https://icourse.club/course/23641/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "数理逻辑基础",
+          "code": "CS200201",
+          "url": "https://icourse.club/course/21278/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 27
+        },
+        {
+          "name": "代数结构",
+          "code": "01110301",
+          "url": "https://icourse.club/course/361/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "人工智能与技术伦理",
+          "code": "HS156601",
+          "url": "https://icourse.club/course/20139/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "人工智能与技术伦理",
+          "code": "HS156601",
+          "url": "https://icourse.club/course/26380/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "人工智能原理",
+          "code": "011S2001",
+          "url": "https://icourse.club/course/319/",
+          "terms": [
+            "2013春",
+            "2006春",
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "代数结构",
+          "code": "21004301",
+          "url": "https://icourse.club/course/362/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学",
+          "code": "21000101",
+          "url": "https://icourse.club/course/5085/",
+          "terms": [
+            "2006秋",
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学I",
+          "code": "011S0101",
+          "url": "https://icourse.club/course/5091/",
+          "terms": [
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学II",
+          "code": "21002501",
+          "url": "https://icourse.club/course/5096/",
+          "terms": [
+            "2011春",
+            "2010春",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合数学",
+          "code": "COMP6002P03",
+          "url": "https://icourse.club/course/19148/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "自然语言处理",
+          "code": "EIEN6410P01",
+          "url": "https://icourse.club/course/25504/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1199",
+        "tb8b2f169e966adc6"
+      ]
     }
   ]
 }

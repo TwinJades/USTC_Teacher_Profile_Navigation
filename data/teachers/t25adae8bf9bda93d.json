@@ -33,6 +33,90 @@
       "anchors": [
         "hsta.ustc.edu.cn/2023/0503/c2771a601195/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18148/",
+      "kind": "icourse",
+      "title": "宫旭 - USTC评课社区",
+      "id": "s20fb5a19fa940001",
+      "fetched_at": "2026-12-31T22:04:25.513Z",
+      "content_hash": "a456aaa116a149dc9c1d15be04d40de1ed651d4c41cedee01e00d3ace046de7c",
+      "facts": {
+        "names": [
+          "宫旭"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://hsta.ustc.edu.cn/2023/0503/c2771a601195/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "大学语文(1)",
+          "code": "YK00101",
+          "url": "https://icourse.club/course/23799/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "文学与科技史",
+          "code": "SCTH6001Q01",
+          "url": "https://icourse.club/course/27254/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "中国科学家的信念与征程",
+          "code": "HS167301",
+          "url": "https://icourse.club/course/26389/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "先秦儒家的思想世界",
+          "code": "HS163701",
+          "url": "https://icourse.club/course/23926/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学语文(1)",
+          "code": "YK00101",
+          "url": "https://icourse.club/course/24466/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学语文(2)",
+          "code": "YK00201",
+          "url": "https://icourse.club/course/24447/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18148",
+        "t25adae8bf9bda93d"
+      ]
     }
   ]
 }

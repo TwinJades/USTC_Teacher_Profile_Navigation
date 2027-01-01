@@ -98,6 +98,72 @@
       "anchors": [
         "ta29f9d7cd6119482"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19097/",
+      "kind": "icourse",
+      "title": "方子遥 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "方子遥"
+        ]
+      },
+      "courses": [
+        {
+          "name": "地球科学概论-地球系统",
+          "code": "ESS201001",
+          "url": "https://icourse.club/course/26663/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学基础讲座",
+          "code": "PLNT7901P01",
+          "url": "https://icourse.club/course/27249/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学综合实习",
+          "code": "PLNT300701",
+          "url": "https://icourse.club/course/27301/",
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星地质学",
+          "code": "PLNT300101",
+          "url": "https://icourse.club/course/27244/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学研讨课",
+          "code": "PLNT400301",
+          "url": "https://icourse.club/course/27246/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s2378bdc8b0a8284b",
+      "fetched_at": "2026-12-31T20:28:02.270Z",
+      "content_hash": "22f838872cd1a338f3dcb17ae679cdb9b9aa92d19ccbad42a8ccbd5fb0908f3a",
+      "collector": "icourse",
+      "anchors": [
+        "ta29f9d7cd6119482",
+        "icourse.club/teacher/19097"
+      ]
     }
   ]
 }

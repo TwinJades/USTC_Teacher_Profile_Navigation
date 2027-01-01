@@ -121,6 +121,30 @@
       "anchors": [
         "tf9f7ca3794db5851"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/skxx/214706/list/index.htm",
+      "title": "徐筱春 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s3c3915489f2800cb",
+      "fetched_at": "2026-12-31T20:26:03.506Z",
+      "content_hash": "039532a3bcfb5d6a5e29037fb0906747c3258880868f204c61c237f69bbef910",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/skxx/214706/content/1602.htm",
+          "name": "本科生公选课《德国语言与文化》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xuxiaochun/zh_CN/skxx/214706/content/1601.htm",
+          "name": "研究生公选课《德语》",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

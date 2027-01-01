@@ -13,10 +13,12 @@ import {
   stringList,
   kindLabel,
   repoUrl,
+  hashHref,
 } from './common.mjs';
 import { mountShare } from '../share.mjs';
-import {sourceExplorer} from './sources.mjs';
+import {sourceExplorer, archiveData} from './sources.mjs';
 import {markdown} from './reader.mjs';
+import {decisionControls} from './decision-details.mjs';
 
 const root = document.getElementById('teacher-root');
 const TEACHER_PATH_RE = /\/teacher\/(t[0-9a-f]{16})(?:\/(?:index\.html)?)?$/;
@@ -275,11 +277,15 @@ function renderCourses(teacher) {
   const items=[...groups.values()].map(group=>{
     const {name,code}=group[0];
     const head=h('span',{class:'course-head'},code?h('span',{class:'course-code'},code):null,name);
-    const entries=group.map((c,i)=>externalLink(c.url,stringList(c.terms).join('、')||`原始入口 ${i+1}`,{className:'entry-link'}));
+    const entries=group.map(c=>{
+      const origin=new URL(c.url).hostname==='icourse.club'?'评课社区':'校方授课页';
+      const count=Number.isInteger(c.review_count)?`${c.review_count} 人评价`:'';
+      return externalLink(c.url,[origin,stringList(c.terms).join('、'),count].filter(Boolean).join(' · '),{className:'entry-link'});
+    });
     const links=h('div',{class:'course-entries'},entries);
     return h('li',{class:'course-item'},group.length===1?[head,links]:h('details',{},h('summary',{},head,` ${group.length} 个入口`),links));
   });
-  return sectionCard('courses','评课社区',{badges:[badge(`${courses.length} 条授课记录`,'badge-soft')]},icourseLinks.map(l=>externalLink(l.url,l.title)),h('ul',{class:'course-list'},items));
+  return sectionCard('courses','授课记录',{badges:[badge(`${courses.length} 条记录`,'badge-soft')]},icourseLinks.map(l=>externalLink(l.url,l.title)),h('ul',{class:'course-list'},items));
 }
 
 /* ------------------------------ AI 概览 ------------------------------ */
@@ -321,7 +327,7 @@ function editionPanel(teacher, explorer) {
 
 function renderSummary(teacher, {show,locate}, historical=false) {
   const summary = teacher.summary;
-  if (!isObj(summary)) return null;
+  if (!isObj(summary)) return teacher.cardScore ? sectionCard('decision','AI 测评',{},decisionControls(teacher)) : null;
 
   const summarySources = Array.isArray(summary.sources) ? summary.sources.filter(isObj) : [];
   const models = Array.isArray(summary.models) ? summary.models.filter(isObj) : [];
@@ -370,11 +376,8 @@ function renderSummary(teacher, {show,locate}, historical=false) {
   if (!hasVerified) risks.push({ text: '未记录核验时间。', cls: 'risk-item risk-warn' });
 
   const badges = [];
-  if (stale) badges.push(badge('已过期', 'badge-warn'));
-  if (hasVerified) badges.push(badge('已核验', 'badge-ok'));
-  if (summary.mode==='update') badges.push(badge('一补一审', 'badge-soft'));
-  else if (models.length >= 4) badges.push(badge('三写一审', 'badge-soft'));
-  else badges.push(badge(models.length ? `${models.length} 个模型记录` : '模型未记录', 'badge-warn'));
+  if (stale) badges.push(badge('待复核', 'badge-warn'));
+  else if (hasVerified) badges.push(badge('已核验', 'badge-ok'));
 
   const riskNode = risks.length
     ? h(
@@ -395,6 +398,7 @@ function renderSummary(teacher, {show,locate}, historical=false) {
     'dl',
     { class: 'meta-grid' },
     h('div', { class: 'meta-risk' }, h('dt', null, '风险状态'), h('dd', null, riskNode)),
+    h('div', null, h('dt', null, '审核方式'), h('dd', null, summary.mode==='update' ? '一补一审' : models.length===4 ? '三写一审' : '见模型记录')),
     h(
       'div',
       null,
@@ -499,11 +503,7 @@ function renderSummary(teacher, {show,locate}, historical=false) {
     expandBlock,
     h('p',{class:'field-note'},'AI 总结可能失真，请以原始资料为准。',stale?' 来源或工作流已更新，待重新核验。':''),
     h('p',{class:'field-note'},summary.author ? ['作者：',externalLink(`https://github.com/${encodeURIComponent(summary.author)}`,`@${summary.author}`),' · '] : null,timeNode(summary.generated_at)),
-    h('details',{class:'summary-facts'},
-      h('summary',{},
-        h('span',{class:'model-record'},models.map(m=>`${m.role==='verifier'?'核验：':''}${m.model.split('/').at(-1)}`).join(' / '),' · 全部 high'),
-        h('span',{class:'model-disclosure'},'生成与核验详情')),
-      metaGrid,modelBlock,summary.audit?h('p',{class:'field-note'},summary.audit):null),
+    decisionControls(teacher,[metaGrid,modelBlock,summary.audit?h('p',{class:'field-note'},summary.audit):null],historical),
     summarySources.length?show:null,
   );
 }
@@ -585,6 +585,211 @@ function renderResume(teacher) {
       ),
     ),
   );
+}
+
+/* ---------------------------- 完整公开学术档案 ---------------------------- */
+
+function sourceLinks(sources) {
+  if (!sources.length) return null;
+  return h(
+    'ul',
+    { class: 'evidence-sources' },
+    sources.map((source) => {
+      const meta = source.fetched_at ? timeNode(source.fetched_at, { dateOnly: true }) : null;
+      return h(
+        'li',
+        { class: 'evidence-source' },
+        externalLink(source.url, source.title, { title: source.url }),
+        meta ? h('span', { class: 'evidence-source-meta' }, ' · ', meta) : null,
+      );
+    }),
+  );
+}
+
+function archiveJumpLink(anchor, text) {
+  return h(
+    'a',
+    { href: hashHref(anchor), class: 'archive-jump', 'data-archive-jump': anchor },
+    text,
+  );
+}
+
+function revealArchiveTarget(target) {
+  for (let node = target; node; node = node.parentElement) {
+    if (node.tagName === 'DETAILS') node.open = true;
+  }
+  target.scrollIntoView({ block: 'center' });
+  target.focus({ preventScroll: true });
+}
+
+function revealArchiveHash() {
+  if (!location.hash) return;
+  let id = '';
+  try {
+    id = decodeURIComponent(location.hash.slice(1));
+  } catch {
+    id = location.hash.slice(1);
+  }
+  const target = document.getElementById(id);
+  const section = document.getElementById('archive');
+  if (!target || !section || !section.contains(target)) return;
+  if (target === section) {
+    const details = section.querySelector('details');
+    if (details) details.open = true;
+    section.scrollIntoView({ block: 'start' });
+    return;
+  }
+  revealArchiveTarget(target);
+}
+
+function wireArchive(section) {
+  section.addEventListener('click', (event) => {
+    const link = event.target instanceof Element ? event.target.closest('[data-archive-jump]') : null;
+    if (!link) return;
+    const target = document.getElementById(link.dataset.archiveJump || '');
+    if (!target || !section.contains(target)) return;
+    event.preventDefault();
+    revealArchiveTarget(target);
+    try {
+      history.replaceState(null, '', hashHref(link.dataset.archiveJump));
+    } catch {
+      /* 仅更新地址栏定位，失败不影响跳转 */
+    }
+  });
+}
+
+function renderPublicationItem(pub) {
+  const meta = [];
+  if (pub.venue) meta.push(h('span', { class: 'archive-pub-venue' }, pub.venue));
+  if (pub.role) meta.push(badge(pub.role, 'badge-role'));
+  if (pub.doi) {
+    meta.push(
+      h(
+        'span',
+        { class: 'archive-pub-doi' },
+        'DOI ',
+        pub.doiUrl ? externalLink(pub.doiUrl, pub.doi) : pub.doi,
+      ),
+    );
+  }
+  const related = pub.related.length
+    ? h(
+        'p',
+        { class: 'archive-pub-related' },
+        h('span', { class: 'archive-related-label' }, '关联记录：'),
+        pub.related.map((item, index) => [
+          index ? ' · ' : '',
+          archiveJumpLink(item.anchor, `${item.type}：${item.text}`),
+        ]),
+      )
+    : null;
+  return h(
+    'li',
+    { class: 'archive-pub', id: pub.anchor, tabindex: '-1' },
+    h('h4', { class: 'archive-pub-title' }, pub.title),
+    pub.authors.length ? h('p', { class: 'archive-pub-authors' }, pub.authors.join('、')) : null,
+    meta.length ? h('div', { class: 'archive-pub-meta' }, meta) : null,
+    related,
+    sourceLinks(pub.sources),
+  );
+}
+
+function renderArchiveEvidence(item) {
+  return h(
+    'li',
+    { class: 'archive-evidence', id: item.anchor, tabindex: '-1' },
+    h('p', { class: 'archive-evidence-text' }, item.text),
+    item.publication
+      ? h(
+          'p',
+          { class: 'archive-evidence-link' },
+          '关联论文：',
+          archiveJumpLink(item.publication.anchor, item.publication.title),
+        )
+      : null,
+    sourceLinks(item.sources),
+  );
+}
+
+function renderArchive(teacher) {
+  const data = archiveData(teacher);
+  if (!data.counts.publications && !data.counts.evidence) return null;
+  const hints = [];
+  if (data.counts.publications) hints.push(`${data.counts.publications} 篇论文`);
+  if (data.counts.evidence) hints.push(`${data.counts.evidence} 条事实`);
+  const blocks = [];
+  if (data.years.length) {
+    blocks.push(
+      h(
+        'div',
+        { class: 'archive-block' },
+        h('h3', { class: 'fact-label archive-block-label' }, '论文成果'),
+        data.years.map((group) =>
+          h(
+            'details',
+            { class: 'archive-year' },
+            h(
+              'summary',
+              { class: 'archive-year-summary' },
+              h('span', { class: 'archive-year-label' }, group.label),
+              h('span', { class: 'archive-year-count' }, `${group.items.length} 篇`),
+              h('span', { class: 'fold-chevron', 'aria-hidden': 'true' }, '▾'),
+            ),
+            h('ol', { class: 'archive-pub-list' }, group.items.map(renderPublicationItem)),
+          ),
+        ),
+      ),
+    );
+  }
+  if (data.evidenceGroups.length) {
+    blocks.push(
+      h(
+        'div',
+        { class: 'archive-block' },
+        h('h3', { class: 'fact-label archive-block-label' }, '公开事实记录'),
+        data.evidenceGroups.map((group) =>
+          h(
+            'section',
+            { class: 'archive-group', 'aria-label': group.type },
+            h(
+              'div',
+              { class: 'archive-group-head' },
+              h('h4', { class: 'archive-group-title' }, group.type),
+              badge(`${group.items.length} 条`, 'badge-soft'),
+            ),
+            h('ul', { class: 'archive-evidence-list' }, group.items.map(renderArchiveEvidence)),
+          ),
+        ),
+      ),
+    );
+  }
+  const section = h(
+    'section',
+    { class: 'card', id: 'archive', 'aria-labelledby': 'archive-heading' },
+    h(
+      'details',
+      { class: 'fold' },
+      h(
+        'summary',
+        { class: 'fold-summary' },
+        h('h2', { class: 'section-title', id: 'archive-heading' }, '完整公开学术档案'),
+        h('span', { class: 'fold-hint' }, hints.join(' · ')),
+        h('span', { class: 'fold-chevron', 'aria-hidden': 'true' }, '▾'),
+      ),
+      h(
+        'div',
+        { class: 'fold-body' },
+        h(
+          'p',
+          { class: 'field-note' },
+          '以下内容摘自公开页面，按类别与年份整理；每条记录附公开出处，完整来源可在“来源与核验”中查看。',
+        ),
+        blocks,
+      ),
+    ),
+  );
+  wireArchive(section);
+  return section;
 }
 
 /* ------------------------------ 直达入口 ------------------------------ */
@@ -688,6 +893,7 @@ function renderTeacher(teacher) {
     editionPanel(teacher, explorer),
     renderRecruitment(teacher),
     renderResume(teacher),
+    renderArchive(teacher),
     renderLinks(teacher,true),
     renderCourses(teacher),
     renderExternal(teacher),
@@ -716,6 +922,7 @@ function renderTeacher(teacher) {
 
   root.setAttribute('aria-busy', 'false');
   root.replaceChildren(article);
+  revealArchiveHash();
 
   try {
     const maybe = mountShare(shareHost, teacher);

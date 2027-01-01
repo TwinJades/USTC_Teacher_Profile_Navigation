@@ -191,6 +191,34 @@
       "anchors": [
         "t4ce812b7c6e64c71"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangyu05/zh_CN/skxx/94130/list/index.htm",
+      "title": "王宇 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s23b0b07467da9fd5",
+      "fetched_at": "2026-12-31T20:20:44.056Z",
+      "content_hash": "d097d01c7a2d70cb3fad3b70b54f8ded354203c3db74258a4381174644225798",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangyu05/zh_CN/skxx/94130/content/2064.htm",
+          "name": "弹性与塑性力学",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangyu05/zh_CN/skxx/94130/content/2063.htm",
+          "name": "复合材料力学",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

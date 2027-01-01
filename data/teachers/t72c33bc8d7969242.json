@@ -175,6 +175,71 @@
       "anchors": [
         "t72c33bc8d7969242"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18495/",
+      "kind": "icourse",
+      "title": "吴康达 - USTC评课社区",
+      "id": "sf4a6644c3ab1519a",
+      "fetched_at": "2026-12-31T23:21:54.350Z",
+      "content_hash": "671c62d107d0c57c76060620e2c4a4436c8652f765a0591f3f38850dabf084f3",
+      "facts": {
+        "names": [
+          "吴康达"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wukangda/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "量子物理",
+          "code": "PHYS101006",
+          "url": "https://icourse.club/course/25424/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A09",
+          "url": "https://icourse.club/course/24907/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A05",
+          "url": "https://icourse.club/course/27217/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A05",
+          "url": "https://icourse.club/course/25841/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 20
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18495",
+        "t72c33bc8d7969242"
+      ]
     }
   ]
 }

@@ -110,6 +110,155 @@
       "anchors": [
         "t6c0be791512acf3d"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/610/",
+      "kind": "icourse",
+      "title": "戴志阳 - USTC评课社区",
+      "id": "s0be4462efbe3e245",
+      "fetched_at": "2026-12-31T23:15:08.746Z",
+      "content_hash": "4bf2b93fe1dc2e0bec5f9c26f06bf25e2d31530758093413709cb5b29fc96c3d",
+      "facts": {
+        "names": [
+          "戴志阳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/daizhiyang/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "构造物理野外考察",
+          "code": "GEPH6423P01",
+          "url": "https://icourse.club/course/24776/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "岩石物理学",
+          "code": "00730801",
+          "url": "https://icourse.club/course/23834/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "岩石物理学",
+          "code": "00730801",
+          "url": "https://icourse.club/course/2144/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2016春",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "固体地球物理引论",
+          "code": "00708601",
+          "url": "https://icourse.club/course/1372/",
+          "terms": [
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理基础实验(1)",
+          "code": "00725801",
+          "url": "https://icourse.club/course/1485/",
+          "terms": [
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理基础实验(1)",
+          "code": "007258",
+          "url": "https://icourse.club/course/1486/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理基础实验(2)",
+          "code": "00724701",
+          "url": "https://icourse.club/course/1490/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理基础实验(2)",
+          "code": "00724701",
+          "url": "https://icourse.club/course/1491/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "岩石力学",
+          "code": "00701401",
+          "url": "https://icourse.club/course/2140/",
+          "terms": [
+            "2012秋",
+            "2011秋",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "岩石物理",
+          "code": "00717501",
+          "url": "https://icourse.club/course/2143/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理基础实习",
+          "code": "ESS300401",
+          "url": "https://icourse.club/course/22999/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/610",
+        "t6c0be791512acf3d"
+      ]
     }
   ]
 }

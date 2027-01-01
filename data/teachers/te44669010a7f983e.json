@@ -163,6 +163,45 @@
       "id": "s1464110e765af898",
       "fetched_at": "2026-12-29T17:26:54.892Z",
       "content_hash": "38c1b800770ea455dc476a3b2b950fe124b89b4f6337bf234b1b79f7617c164e"
+    },
+    {
+      "url": "https://icourse.club/teacher/18939/",
+      "kind": "icourse",
+      "title": "穆恺 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "穆恺"
+        ]
+      },
+      "courses": [
+        {
+          "name": "流体力学基础",
+          "code": "00500701",
+          "url": "https://icourse.club/course/25798/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "高等流体力学",
+          "code": "MECH6102P02",
+          "url": "https://icourse.club/course/27130/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s3d5d91b1d9620922",
+      "fetched_at": "2026-12-31T20:29:03.834Z",
+      "content_hash": "27cd3fa319b6623600b3d2c658ce879a9409526ec8ff953e4752e3e1f268165e",
+      "collector": "icourse",
+      "anchors": [
+        "te44669010a7f983e",
+        "icourse.club/teacher/18939"
+      ]
     }
   ]
 }

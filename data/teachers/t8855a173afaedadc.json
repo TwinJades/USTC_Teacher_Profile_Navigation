@@ -240,6 +240,34 @@
       "anchors": [
         "t8855a173afaedadc"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zheng_lab/zh_CN/skxx/14053/list/index.htm",
+      "title": "郑基深 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sdbcaea1093c06b30",
+      "fetched_at": "2026-12-31T20:22:49.078Z",
+      "content_hash": "4f6a115d617626b457832da060d21c71fb63e552b108ee485c80753ccf69a52b",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zheng_lab/zh_CN/skxx/14053/content/3554.htm",
+          "name": "文献阅读课",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zheng_lab/zh_CN/skxx/14053/content/3553.htm",
+          "name": "化学生物学基础",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

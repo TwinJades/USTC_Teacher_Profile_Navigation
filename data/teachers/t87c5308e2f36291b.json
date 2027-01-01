@@ -103,6 +103,30 @@
       "anchors": [
         "t87c5308e2f36291b"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/skxx/7250/list/index.htm",
+      "title": "李林子 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s50e30f0c4193a92e",
+      "fetched_at": "2026-12-31T20:22:48.187Z",
+      "content_hash": "4b520fbd8a909289a31d2b340c4320def63b2b21741ffe6d13f62b8d27bce9de",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/skxx/7250/content/1489.htm",
+          "name": "校公选课：《诺贝尔经济学经典选读》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/lilinzi/zh_CN/skxx/7250/content/1488.htm",
+          "name": "系专业基础必修课：《经济学原理》",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

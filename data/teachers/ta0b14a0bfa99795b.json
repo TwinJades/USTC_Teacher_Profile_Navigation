@@ -32,6 +32,109 @@
       "anchors": [
         "arts.ustc.edu.cn/2022/0617/c31166a559891/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1399/",
+      "kind": "icourse",
+      "title": "郭浩 - USTC评课社区",
+      "id": "sb4133e24c18f7592",
+      "fetched_at": "2026-12-31T23:56:29.130Z",
+      "content_hash": "ff56d2dd93805a88217df40ce7bd2dc0b418450a6e2f06a876455889c8fb520e",
+      "facts": {
+        "names": [
+          "郭浩"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://arts.ustc.edu.cn/2022/0617/c31166a559891/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "西方油画艺术赏析",
+          "code": "HS154801",
+          "url": "https://icourse.club/course/6040/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "油画技法",
+          "code": "HS156102",
+          "url": "https://icourse.club/course/20136/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "速写技法",
+          "code": "HS164705",
+          "url": "https://icourse.club/course/24252/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "综合绘画创作",
+          "code": "ARTS6402Q02",
+          "url": "https://icourse.club/course/5665/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "设计素描",
+          "code": "ARTS6401Q01",
+          "url": "https://icourse.club/course/6336/",
+          "terms": [
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "素质拓展训练",
+          "code": "106M02",
+          "url": "https://icourse.club/course/5420/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1399",
+        "ta0b14a0bfa99795b"
+      ]
     }
   ]
 }

@@ -226,6 +226,107 @@
       "anchors": [
         "t01803657a062fdd3"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18235/",
+      "kind": "icourse",
+      "title": "袁龙 - USTC评课社区",
+      "id": "sb8e29c85eb22e77e",
+      "fetched_at": "2026-12-31T20:49:02.290Z",
+      "content_hash": "5aae7c13674b6f8e98bcd86fb6dc4daf8531722be07d914903efd5135f74b679",
+      "facts": {
+        "names": [
+          "袁龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Ultrafast_Imaging/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "时间分辨成像方法及其应用",
+          "code": "WZ00300201",
+          "url": "https://icourse.club/course/26509/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理化学基础实验(下)(英)",
+          "code": "003143E01",
+          "url": "https://icourse.club/course/26252/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/24355/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理化学基础实验(下)",
+          "code": "00314303",
+          "url": "https://icourse.club/course/25087/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "物理化学基础实验(下)(英)",
+          "code": "003143E01",
+          "url": "https://icourse.club/course/25088/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理化学基础实验(下)",
+          "code": "00314303",
+          "url": "https://icourse.club/course/26251/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理化学II",
+          "code": "00315503",
+          "url": "https://icourse.club/course/24063/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/25692/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18235",
+        "t01803657a062fdd3"
+      ]
     }
   ]
 }

@@ -227,6 +227,58 @@
       "anchors": [
         "tdeb93bb2832a1cb2"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17964/",
+      "kind": "icourse",
+      "title": "钱晨 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "钱晨"
+        ]
+      },
+      "courses": [
+        {
+          "name": "环境生态学原理",
+          "code": "ENVS400501",
+          "url": "https://icourse.club/course/22834/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境人工智能",
+          "code": "ENVI6010P01",
+          "url": "https://icourse.club/course/26211/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "AI for 环境监测",
+          "code": "ENVI6414P01",
+          "url": "https://icourse.club/course/26355/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0011a4fe4e3ba8dd",
+      "fetched_at": "2026-12-31T20:28:59.848Z",
+      "content_hash": "485d5ed13b1a7171549b2586ea631da81291c4f0bc4325b5782d05f70838b232",
+      "collector": "icourse",
+      "anchors": [
+        "tdeb93bb2832a1cb2",
+        "icourse.club/teacher/17964"
+      ]
     }
   ]
 }

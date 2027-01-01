@@ -277,6 +277,34 @@
       "anchors": [
         "t33484e97f62d7c78"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/Shangquan/zh_CN/skxx/1023146/list/index.htm",
+      "title": "吴尚犬 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s7bb87ad5a9e78943",
+      "fetched_at": "2026-12-31T20:19:26.549Z",
+      "content_hash": "e5d219164882da619d749a1755a5dedd9eb64fe1b70f20ea86959b14c536fea5",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/Shangquan/zh_CN/skxx/1023146/content/3103.htm",
+          "name": "工程计算方法",
+          "code": "",
+          "terms": [
+            "2022-2023 春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/Shangquan/zh_CN/skxx/1023146/content/2706.htm",
+          "name": "理论力学",
+          "code": "",
+          "terms": [
+            "2022-2023 秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

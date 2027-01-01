@@ -241,6 +241,53 @@
         "tf72e13fec72aff53",
         "email:weiwang2025@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18691/",
+      "kind": "icourse",
+      "title": "王伟 - USTC评课社区",
+      "id": "s49a01ffc34223326",
+      "fetched_at": "2026-12-31T23:21:48.564Z",
+      "content_hash": "dfe6188e5ddc0b6ffa7a210816f1f5c84311403597682ae974351f65a3ee5d9b",
+      "facts": {
+        "names": [
+          "王伟"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://faculty.ustc.edu.cn/WANGWEI/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "密码工程原理与实践",
+          "code": "IS300301",
+          "url": "https://icourse.club/course/26397/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "通信网络的安全理论与技术",
+          "code": "CYSC6202P01",
+          "url": "https://icourse.club/course/25635/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 1
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18691",
+        "tf72e13fec72aff53"
+      ]
     }
   ]
 }

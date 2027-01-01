@@ -209,6 +209,32 @@
         "t9a9aedf5eff0fdb7",
         "pi-review.com/pis/9126"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/maozhu/zh_CN/skxx/223154/list/index.htm",
+      "title": "毛竹 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "se343c266028bdd1e",
+      "fetched_at": "2026-12-31T20:23:22.312Z",
+      "content_hash": "27bfeafa42c2fc8cd1adde19f49fb79c5be87aad730e2b43b204ed2a8fd62290",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/maozhu/zh_CN/skxx/223154/content/3644.htm",
+          "name": "宇宙宜居性：行星揭秘",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/maozhu/zh_CN/skxx/223154/content/1086.htm",
+          "name": "Physics of the Earth            宇宙宜居性：行星探秘",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

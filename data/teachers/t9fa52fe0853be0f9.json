@@ -39,6 +39,74 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0718/c30996a562795/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18100/",
+      "kind": "icourse",
+      "title": "石媛媛 - USTC评课社区",
+      "id": "se24b163f57407b18",
+      "fetched_at": "2026-12-31T23:55:47.151Z",
+      "content_hash": "fb5b09d92bdaaa0f7d98ea2863f9206bed0a74b0acdd46556960411c0b60b29f",
+      "facts": {
+        "names": [
+          "石媛媛"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0718/c30996a562795/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "半导体器件原理",
+          "code": "ELEC5304P02",
+          "url": "https://icourse.club/course/24714/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "芯片科技概论",
+          "code": "IC190101",
+          "url": "https://icourse.club/course/25013/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "半导体材料与物理",
+          "code": "IC300101",
+          "url": "https://icourse.club/course/23927/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "半导体器件原理",
+          "code": "ELEC5304P01",
+          "url": "https://icourse.club/course/23552/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 22
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18100",
+        "t9fa52fe0853be0f9"
+      ]
     }
   ]
 }

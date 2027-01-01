@@ -129,6 +129,158 @@
         "t7f2b2ce5ad905d77",
         "pi-review.com/pis/9201"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16389/",
+      "kind": "icourse",
+      "title": "李二强 - USTC评课社区",
+      "id": "sef5500d6cbd4f058",
+      "fetched_at": "2026-12-31T23:30:54.366Z",
+      "content_hash": "a966be7747bc3cba1d64c3611691ba93a65c2a3d717367d0979ef08d6b63508b",
+      "facts": {
+        "names": [
+          "李二强"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://mech.ustc.edu.cn/2019/1024/c4590a402991/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "热学B",
+          "code": "PHYS1002B14",
+          "url": "https://icourse.club/course/20193/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "力学B",
+          "code": "PHYS1001B15",
+          "url": "https://icourse.club/course/22646/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "渗流力学",
+          "code": "ME401301",
+          "url": "https://icourse.club/course/25329/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011V",
+          "url": "https://icourse.club/course/19309/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "力学与热学",
+          "code": "02215306",
+          "url": "https://icourse.club/course/14399/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "开放实践课程",
+          "code": "MEEN7401P02",
+          "url": "https://icourse.club/course/22906/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010116M",
+          "url": "https://icourse.club/course/13772/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多相流体力学",
+          "code": "00511101",
+          "url": "https://icourse.club/course/13973/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "开放实践课程",
+          "code": "MEEN7401P02",
+          "url": "https://icourse.club/course/23125/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "渗流力学",
+          "code": "ME401301",
+          "url": "https://icourse.club/course/24313/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "开放实践课程",
+          "code": "MEEN7401P02",
+          "url": "https://icourse.club/course/25680/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "开放实践课程",
+          "code": "MEEN7401P02",
+          "url": "https://icourse.club/course/26722/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16389",
+        "t7f2b2ce5ad905d77"
+      ]
     }
   ]
 }

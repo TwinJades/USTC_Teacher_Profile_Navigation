@@ -106,6 +106,30 @@
         "tf13219f6e12b8a6d",
         "pi-review.com/pis/9053"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/skxx/276018/list/index.htm",
+      "title": "薄立军 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s24b16bc47b545828",
+      "fetched_at": "2026-12-31T20:25:49.778Z",
+      "content_hash": "1e59eb7bdfc1a6cb3134688ec665510a91cb1997c5816fa2bae570806828daf1",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/skxx/276018/content/1276.htm",
+          "name": "Stochastic Processes",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/bolijun/zh_CN/skxx/276018/content/1275.htm",
+          "name": "Advanced Probability Theory",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

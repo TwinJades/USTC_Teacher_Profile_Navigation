@@ -287,6 +287,88 @@
         "ted4b0b7dcf0ee473",
         "pi-review.com/pis/12476"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16354/",
+      "kind": "icourse",
+      "title": "徐童 - USTC评课社区",
+      "id": "sb6d47c38cce710ef",
+      "fetched_at": "2027-01-01T00:48:50.701Z",
+      "content_hash": "71b1c3351442910e887c0f687aac91c88e8fecb621866b66a39abfc779b71ca2",
+      "facts": {
+        "names": [
+          "徐童"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~tongxu/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "Web信息处理与应用",
+          "code": "01117901",
+          "url": "https://icourse.club/course/18319/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 66
+        },
+        {
+          "name": "社会计算",
+          "code": "COMP6223P01",
+          "url": "https://icourse.club/course/20314/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "数据科学基础",
+          "code": "DSCI6001P01",
+          "url": "https://icourse.club/course/19169/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据科学导引",
+          "code": "DS0500101",
+          "url": "https://icourse.club/course/19667/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "Web信息处理与应用",
+          "code": "01117901",
+          "url": "https://icourse.club/course/25469/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16354",
+        "ted4b0b7dcf0ee473"
+      ]
     }
   ]
 }

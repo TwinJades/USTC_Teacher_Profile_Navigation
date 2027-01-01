@@ -111,6 +111,56 @@
       "anchors": [
         "td92d90968ae84541"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19046/",
+      "kind": "icourse",
+      "title": "邢泽宇 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "邢泽宇"
+        ]
+      },
+      "courses": [
+        {
+          "name": "公共管理研究方法",
+          "code": "PADM6115P01",
+          "url": "https://icourse.club/course/26047/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会研究方法",
+          "code": "MPAD6010P02",
+          "url": "https://icourse.club/course/26201/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "公共战略管理",
+          "code": "MPAD6415P01",
+          "url": "https://icourse.club/course/26744/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s39e3a617b6c625e0",
+      "fetched_at": "2026-12-31T20:28:52.922Z",
+      "content_hash": "23dc22f5881a15ff0477f043de51ff3d742f667974d09f8b0b686dffd0506f48",
+      "collector": "icourse",
+      "anchors": [
+        "td92d90968ae84541",
+        "icourse.club/teacher/19046"
+      ]
     }
   ]
 }

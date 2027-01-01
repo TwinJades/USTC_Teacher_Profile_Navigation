@@ -270,6 +270,98 @@
         "t5f6690a2d9fd0137",
         "pi-review.com/pis/8822"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1259/",
+      "kind": "icourse",
+      "title": "周学海 - USTC评课社区",
+      "id": "s2dea85613e33a76e",
+      "fetched_at": "2026-12-31T21:57:44.687Z",
+      "content_hash": "a1e5f20f48e5fc788e0265775d33d98dbe7f06ada1eb8daefedec2c4efbb95e6",
+      "facts": {
+        "names": [
+          "周学海"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xhzhou/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机系统",
+          "code": "COMP6004P01",
+          "url": "https://icourse.club/course/20764/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 30
+        },
+        {
+          "name": "计算机体系结构",
+          "code": "CS401401",
+          "url": "https://icourse.club/course/6099/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6148/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101196",
+          "url": "https://icourse.club/course/12295/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "可重构计算",
+          "code": "CS06213A01",
+          "url": "https://icourse.club/course/18465/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740202",
+          "url": "https://icourse.club/course/21711/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1259",
+        "t5f6690a2d9fd0137"
+      ]
     }
   ]
 }

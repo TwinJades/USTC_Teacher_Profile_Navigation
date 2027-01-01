@@ -207,6 +207,34 @@
       "anchors": [
         "tca12c548dc4e4cb4"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liuminghou/zh_CN/skxx/180562/list/index.htm",
+      "title": "刘明侯 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s7d4e53616591118b",
+      "fetched_at": "2026-12-31T20:24:38.277Z",
+      "content_hash": "3850fd981e0af1a44d4197fa830a8906782c25f90d860e98c02b187a5f360f6c",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liuminghou/zh_CN/skxx/180562/content/2104.htm",
+          "name": "实验理论和测量仪器",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liuminghou/zh_CN/skxx/180562/content/2103.htm",
+          "name": "计算流体与传热传质",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

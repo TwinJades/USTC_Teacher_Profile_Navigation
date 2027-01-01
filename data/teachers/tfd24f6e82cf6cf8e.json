@@ -109,6 +109,170 @@
         "tfd24f6e82cf6cf8e",
         "pi-review.com/pis/12465"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1242/",
+      "kind": "icourse",
+      "title": "吕敏 - USTC评课社区",
+      "id": "sf2747967264500ce",
+      "fetched_at": "2027-01-01T00:57:39.903Z",
+      "content_hash": "ea5d234adc8ddc5fd3903cff27beb362b1bdbc311a052819f945fd167784027b",
+      "facts": {
+        "names": [
+          "吕敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0906/c23239a460125/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "图论",
+          "code": "01104002",
+          "url": "https://icourse.club/course/13633/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "代数结构",
+          "code": "01110302",
+          "url": "https://icourse.club/course/20474/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "离散数学I",
+          "code": "011S0101",
+          "url": "https://icourse.club/course/13767/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "图论",
+          "code": "01104001",
+          "url": "https://icourse.club/course/1458/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2014秋",
+            "2013秋",
+            "2012秋"
+          ],
+          "review_count": 48
+        },
+        {
+          "name": "组合数学",
+          "code": "COMP6002P01",
+          "url": "https://icourse.club/course/12762/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 52
+        },
+        {
+          "name": "代数结构",
+          "code": "01110303",
+          "url": "https://icourse.club/course/12381/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "组合数学",
+          "code": "EIEN6002P02",
+          "url": "https://icourse.club/course/24197/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "离散数学II",
+          "code": "011S1501",
+          "url": "https://icourse.club/course/5098/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法基础",
+          "code": "21002301",
+          "url": "https://icourse.club/course/5263/",
+          "terms": [
+            "2016春",
+            "2012春",
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算数论",
+          "code": "21003001",
+          "url": "https://icourse.club/course/6075/",
+          "terms": [
+            "2012秋",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "代数结构",
+          "code": "01110302",
+          "url": "https://icourse.club/course/23044/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013J",
+          "url": "https://icourse.club/course/24990/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1242",
+        "tfd24f6e82cf6cf8e"
+      ]
     }
   ]
 }

@@ -133,6 +133,192 @@
       "anchors": [
         "tc961e9065dc4c53a"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/262/",
+      "kind": "icourse",
+      "title": "潘永亮 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "潘永亮"
+        ]
+      },
+      "courses": [
+        {
+          "name": "多变量微积分",
+          "code": "00151302",
+          "url": "https://icourse.club/course/1735/",
+          "terms": [
+            "2021春",
+            "2019春",
+            "2018春",
+            "2016春",
+            "2014春",
+            "2009春",
+            "2007春"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "数学分析(B1)",
+          "code": "MATH100613",
+          "url": "https://icourse.club/course/20949/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 36
+        },
+        {
+          "name": "数学分析(B2)",
+          "code": "MATH100710",
+          "url": "https://icourse.club/course/21344/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 55
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100901",
+          "url": "https://icourse.club/course/5487/",
+          "terms": [
+            "2020秋",
+            "2020春",
+            "2017春",
+            "2015春",
+            "2013春",
+            "2012春",
+            "2010秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "线性代数进阶",
+          "code": "MATH150201",
+          "url": "https://icourse.club/course/20584/",
+          "terms": [
+            "2023夏",
+            "2022夏",
+            "2021夏"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "单变量微积分",
+          "code": "00151202",
+          "url": "https://icourse.club/course/12826/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "复变函数A",
+          "code": "00150501",
+          "url": "https://icourse.club/course/1657/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2015秋",
+            "2008秋",
+            "2006秋",
+            "2005秋",
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "微积分(A2)",
+          "code": "00153605",
+          "url": "https://icourse.club/course/2490/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "线性代数",
+          "code": "00151403",
+          "url": "https://icourse.club/course/5453/",
+          "terms": [
+            "2010春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合学",
+          "code": "00135401",
+          "url": "https://icourse.club/course/5522/",
+          "terms": [
+            "2014秋",
+            "2013秋",
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合数学",
+          "code": "00152101",
+          "url": "https://icourse.club/course/5525/",
+          "terms": [
+            "2009秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋",
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "组合矩阵论",
+          "code": "MA05430",
+          "url": "https://icourse.club/course/5527/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154802",
+          "url": "https://icourse.club/course/18948/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数学分析(B2)",
+          "code": "MATH100713",
+          "url": "https://icourse.club/course/22988/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s296398f865ed4cde",
+      "fetched_at": "2026-12-31T20:33:02.648Z",
+      "content_hash": "5489b0a02db3d1f0f02bb8b3135faa335060ec48cb3a07f104114fbbe9ff19d2",
+      "collector": "icourse",
+      "anchors": [
+        "tc961e9065dc4c53a",
+        "icourse.club/teacher/262"
+      ]
     }
   ]
 }

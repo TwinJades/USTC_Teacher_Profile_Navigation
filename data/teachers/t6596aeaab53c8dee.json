@@ -74,6 +74,37 @@
         "t6596aeaab53c8dee",
         "email:lipchen@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18278/",
+      "kind": "icourse",
+      "title": "陈丽萍 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "陈丽萍"
+        ]
+      },
+      "courses": [
+        {
+          "name": "语音信号与信息处理",
+          "code": "INFO7405P01",
+          "url": "https://icourse.club/course/24257/",
+          "terms": [
+            "2026春",
+            "2024春"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "sc33b8ed61eb64eaf",
+      "fetched_at": "2026-12-31T20:27:21.485Z",
+      "content_hash": "9389bfa4ff792d2226ba7ea5414eda3fcf85280937d84abb811f090f59e4df52",
+      "collector": "icourse",
+      "anchors": [
+        "t6596aeaab53c8dee",
+        "icourse.club/teacher/18278"
+      ]
     }
   ]
 }

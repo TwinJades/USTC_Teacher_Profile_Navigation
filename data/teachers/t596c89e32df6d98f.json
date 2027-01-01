@@ -39,6 +39,193 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0601/c31000a556961/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/940/",
+      "kind": "icourse",
+      "title": "陈香 - USTC评课社区",
+      "id": "s05cc4edaca2f8329",
+      "fetched_at": "2026-12-31T22:59:09.901Z",
+      "content_hash": "e182f7c331bcbeec385263bb06c70cd5a150535ddc38b37035aab1b1e47c84e0",
+      "facts": {
+        "names": [
+          "陈香"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c31000a556961/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "非线性电子线路",
+          "code": "21007702",
+          "url": "https://icourse.club/course/6811/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 29
+        },
+        {
+          "name": "随机过程",
+          "code": "MA0424301",
+          "url": "https://icourse.club/course/14884/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "生物医学信息检测与系统设计",
+          "code": "BMED6203P02",
+          "url": "https://icourse.club/course/4660/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M01",
+          "url": "https://icourse.club/course/4667/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4668/",
+          "terms": [
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4669/",
+          "terms": [
+            "2017夏",
+            "2016夏",
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4670/",
+          "terms": [
+            "2014夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/14004/",
+          "terms": [
+            "2018夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息系统基础",
+          "code": "21051001",
+          "url": "https://icourse.club/course/574/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程专题",
+          "code": "023840",
+          "url": "https://icourse.club/course/4665/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子电路基础",
+          "code": "02312801",
+          "url": "https://icourse.club/course/4832/",
+          "terms": [
+            "2005春",
+            "2004秋",
+            "2004春",
+            "2003秋",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子线路基础",
+          "code": "02320503",
+          "url": "https://icourse.club/course/4861/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "非线性电子线路A",
+          "code": "02300801",
+          "url": "https://icourse.club/course/6814/",
+          "terms": [
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "非线性电子线路A",
+          "code": "02300801",
+          "url": "https://icourse.club/course/6815/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学信息检测与系统设计",
+          "code": "BMED6203P01",
+          "url": "https://icourse.club/course/18762/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/940",
+        "t596c89e32df6d98f"
+      ]
     }
   ]
 }

@@ -93,6 +93,47 @@
       "anchors": [
         "t530e4bc2142a428c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18059/",
+      "kind": "icourse",
+      "title": "潘东方 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "潘东方"
+        ]
+      },
+      "courses": [
+        {
+          "name": "模拟集成电路设计",
+          "code": "21900301",
+          "url": "https://icourse.club/course/23068/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "射频集成电路设计",
+          "code": "ELEC6403P02",
+          "url": "https://icourse.club/course/26993/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "s9203dd3a797021b9",
+      "fetched_at": "2026-12-31T20:27:01.046Z",
+      "content_hash": "f8d6eb87e06cd00d6042b19e9a4ef7ed72b0ad56970b4a4233bd7691418477f1",
+      "collector": "icourse",
+      "anchors": [
+        "t530e4bc2142a428c",
+        "icourse.club/teacher/18059"
+      ]
     }
   ]
 }

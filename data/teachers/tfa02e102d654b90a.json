@@ -146,6 +146,366 @@
       "anchors": [
         "tfa02e102d654b90a"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/list/index.htm",
+      "title": "陈昱 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sa758ed10fa21208f",
+      "fetched_at": "2026-12-31T20:26:04.183Z",
+      "content_hash": "c649fa112601d008e6be8c37d1860d6a7f580aef6de367f2752a4deab038ea2d",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1716.htm",
+          "name": "概率论与数理统计",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1715.htm",
+          "name": "随机过程",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1714.htm",
+          "name": "实用多元分析",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1713.htm",
+          "name": "计量经济学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1712.htm",
+          "name": "时间序列分析",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenyu1/zh_CN/skxx/210450/content/1711.htm",
+          "name": "随机分析",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/519/",
+      "kind": "icourse",
+      "title": "陈昱 - USTC评课社区",
+      "id": "s1f1d1e0724ecf59f",
+      "fetched_at": "2026-12-31T22:42:32.730Z",
+      "content_hash": "83433e835cede915fbf52c62687ad990d63ae48aec79dd6a6e1a43d8bb21a140",
+      "facts": {
+        "names": [
+          "陈昱"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~cyu"
+        }
+      ],
+      "courses": [
+        {
+          "name": "概率论与数理统计A",
+          "code": "01705101",
+          "url": "https://icourse.club/course/13346/",
+          "terms": [
+            "2019秋",
+            "2017秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "随机过程B",
+          "code": "01714404",
+          "url": "https://icourse.club/course/18041/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200201",
+          "url": "https://icourse.club/course/25843/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200201",
+          "url": "https://icourse.club/course/21046/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "概率论与数理统计B",
+          "code": "01708207",
+          "url": "https://icourse.club/course/3886/",
+          "terms": [
+            "2018秋",
+            "2016秋",
+            "2015秋",
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "概率论与数理统计",
+          "code": "STAT200204",
+          "url": "https://icourse.club/course/3854/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2011春",
+            "2010秋"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "贝叶斯分析",
+          "code": "STAT5127P01",
+          "url": "https://icourse.club/course/21054/",
+          "terms": [
+            "2026秋",
+            "2021秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "概率论与数理统计A",
+          "code": "01705101",
+          "url": "https://icourse.club/course/18992/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "多元统计分析B",
+          "code": "01716301",
+          "url": "https://icourse.club/course/13233/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数理统计",
+          "code": "01706301",
+          "url": "https://icourse.club/course/24080/",
+          "terms": [
+            "2026春",
+            "2024春"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "时间序列分析A",
+          "code": "01716401",
+          "url": "https://icourse.club/course/12993/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 40
+        },
+        {
+          "name": "应用统计方法",
+          "code": "G02510030601",
+          "url": "https://icourse.club/course/13603/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "应用概率",
+          "code": "STAT7101P01",
+          "url": "https://icourse.club/course/24446/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多元统计分析",
+          "code": "01761302",
+          "url": "https://icourse.club/course/1704/",
+          "terms": [
+            "2010春",
+            "2009春",
+            "2008春",
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "时间序列分析",
+          "code": "01714801",
+          "url": "https://icourse.club/course/3277/",
+          "terms": [
+            "2014春",
+            "2013秋",
+            "2013春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计量经济学",
+          "code": "017S1001",
+          "url": "https://icourse.club/course/6323/",
+          "terms": [
+            "2006春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "随机过程",
+          "code": "01708402",
+          "url": "https://icourse.club/course/6768/",
+          "terms": [
+            "2005春",
+            "2004春",
+            "2003春",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "随机过程A",
+          "code": "01713101",
+          "url": "https://icourse.club/course/6775/",
+          "terms": [
+            "2012春",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "可靠性理论",
+          "code": "G02520032801",
+          "url": "https://icourse.club/course/12354/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "时间序列分析B",
+          "code": "01716501",
+          "url": "https://icourse.club/course/12408/",
+          "terms": [
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "随机分析",
+          "code": "FINA6405P01",
+          "url": "https://icourse.club/course/13605/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "应用概率",
+          "code": "MA0643001",
+          "url": "https://icourse.club/course/13947/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "随机过程B",
+          "code": "01714403",
+          "url": "https://icourse.club/course/18675/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "概率专题",
+          "code": "MA0545101",
+          "url": "https://icourse.club/course/19710/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "金融衍生品定价",
+          "code": "STAT6221P01",
+          "url": "https://icourse.club/course/21666/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会研究方法",
+          "code": "MPAD6010P05",
+          "url": "https://icourse.club/course/26131/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会前沿专题讲座",
+          "code": "MPAD6489P01",
+          "url": "https://icourse.club/course/26165/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/519",
+        "tfa02e102d654b90a"
+      ]
     }
   ]
 }

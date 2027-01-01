@@ -202,6 +202,86 @@
       "anchors": [
         "td20c772d8d6a154f"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17962/",
+      "kind": "icourse",
+      "title": "王进红 - USTC评课社区",
+      "id": "sd061443941fa25b6",
+      "fetched_at": "2027-01-01T00:29:00.304Z",
+      "content_hash": "43f079e14d049e16d530d8578f4b18630b9d2fc3587325aa596f8a31e14eaf3a",
+      "facts": {
+        "names": [
+          "王进红"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangjinhong/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "电子技术基础",
+          "code": "EE250107",
+          "url": "https://icourse.club/course/24195/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "物理电子学应用技术专题",
+          "code": "ELEC7401P01",
+          "url": "https://icourse.club/course/24717/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "近代信息处理",
+          "code": "ELEC6103P01",
+          "url": "https://icourse.club/course/22828/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "物理电子学应用技术专题",
+          "code": "ELEC7401P01",
+          "url": "https://icourse.club/course/23555/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微型计算机原理",
+          "code": "CS450101",
+          "url": "https://icourse.club/course/23082/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17962",
+        "td20c772d8d6a154f"
+      ]
     }
   ]
 }

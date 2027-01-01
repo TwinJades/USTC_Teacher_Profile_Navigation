@@ -182,6 +182,113 @@
         "t291c6037d8f15d0a",
         "pi-review.com/pis/13270"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17987/",
+      "kind": "icourse",
+      "title": "王凌飞 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王凌飞"
+        ]
+      },
+      "courses": [
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A10",
+          "url": "https://icourse.club/course/24418/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 25
+        },
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A02",
+          "url": "https://icourse.club/course/23138/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470301",
+          "url": "https://icourse.club/course/25429/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470302",
+          "url": "https://icourse.club/course/25977/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470301",
+          "url": "https://icourse.club/course/24919/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470301",
+          "url": "https://icourse.club/course/25704/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470304",
+          "url": "https://icourse.club/course/27238/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470301",
+          "url": "https://icourse.club/course/24558/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/22927/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "se74e81c841cc3699",
+      "fetched_at": "2026-12-31T20:26:24.564Z",
+      "content_hash": "2cc2b10f97ea8da5d7588702e29b09aa35d825892c4f4b882dcc0845f4032e6d",
+      "collector": "icourse",
+      "anchors": [
+        "t291c6037d8f15d0a",
+        "icourse.club/teacher/17987"
+      ]
     }
   ]
 }

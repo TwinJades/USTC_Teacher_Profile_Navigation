@@ -132,6 +132,95 @@
       "anchors": [
         "t222759e8bc0c57ca"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17649/",
+      "kind": "icourse",
+      "title": "袁丽 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "袁丽"
+        ]
+      },
+      "courses": [
+        {
+          "name": "环境化学原理",
+          "code": "ENVS300301",
+          "url": "https://icourse.club/course/21929/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "污染控制研究前沿和进展",
+          "code": "ENVI7402P01",
+          "url": "https://icourse.club/course/23902/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境生物技术原理",
+          "code": "ENVI6005P01",
+          "url": "https://icourse.club/course/22830/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境毒理学",
+          "code": "ENVS400701",
+          "url": "https://icourse.club/course/22835/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境认知实习",
+          "code": "ENVS400101",
+          "url": "https://icourse.club/course/24027/",
+          "terms": [
+            "2026夏",
+            "2025夏",
+            "2024夏",
+            "2023夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境生物化学与分子毒理学",
+          "code": "ENVI6412P01",
+          "url": "https://icourse.club/course/24720/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s7e659dbf5655ccbe",
+      "fetched_at": "2026-12-31T20:26:19.064Z",
+      "content_hash": "5883f0fcdae526b36e3975948af308dde70b2dd71f6c3127b7ed20388236dbac",
+      "collector": "icourse",
+      "anchors": [
+        "t222759e8bc0c57ca",
+        "icourse.club/teacher/17649"
+      ]
     }
   ]
 }

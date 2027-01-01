@@ -245,6 +245,30 @@
         "te26f0bcc993257f9",
         "pi-review.com/pis/8670"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangpei/zh_CN/skxx/9618/list/index.htm",
+      "title": "王沛 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sa692e78b1b5f2663",
+      "fetched_at": "2026-12-31T20:25:23.962Z",
+      "content_hash": "eadebf854c5b0387c60de343fec310e4b5a35c4adc6fd1e761f3a4690e74d404",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangpei/zh_CN/skxx/9618/content/1931.htm",
+          "name": "傅里叶光学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangpei/zh_CN/skxx/9618/content/1930.htm",
+          "name": "光学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

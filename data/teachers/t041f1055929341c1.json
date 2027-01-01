@@ -192,6 +192,83 @@
       "anchors": [
         "t041f1055929341c1"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14626/",
+      "kind": "icourse",
+      "title": "曹利明 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "曹利明"
+        ]
+      },
+      "courses": [
+        {
+          "name": "理论力学A",
+          "code": "02239206",
+          "url": "https://icourse.club/course/19017/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 24
+        },
+        {
+          "name": "近代数学物理方法",
+          "code": "00413701",
+          "url": "https://icourse.club/course/18286/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "广义相对论与宇宙学",
+          "code": "PHYS5002P01",
+          "url": "https://icourse.club/course/13069/",
+          "terms": [
+            "2024春",
+            "2022春",
+            "2020春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 24
+        },
+        {
+          "name": "广义相对论",
+          "code": "00401501",
+          "url": "https://icourse.club/course/2271/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "弦理论与宇宙学专题I",
+          "code": "PH16213",
+          "url": "https://icourse.club/course/2316/",
+          "terms": [
+            "2015秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s8a3ca491d7e7b620",
+      "fetched_at": "2026-12-31T20:26:08.357Z",
+      "content_hash": "59c70c79d626164905985bb779a28d6a01f4256c8c4c8add474499da65177f04",
+      "collector": "icourse",
+      "anchors": [
+        "t041f1055929341c1",
+        "icourse.club/teacher/14626"
+      ]
     }
   ]
 }

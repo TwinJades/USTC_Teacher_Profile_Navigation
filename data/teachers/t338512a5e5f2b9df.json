@@ -220,6 +220,123 @@
       "anchors": [
         "t338512a5e5f2b9df"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18088/",
+      "kind": "icourse",
+      "title": "江敏 - USTC评课社区",
+      "id": "s6bd970f3c3e170c6",
+      "fetched_at": "2026-12-31T22:20:15.903Z",
+      "content_hash": "94db0d86ad8b7f64695d035faca87e29283be5724dff2f0c7fd3cbf3805c5f19",
+      "facts": {
+        "names": [
+          "江敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://lmmr.ustc.edu.cn/2024/1219/c13322a666302/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "自旋动力学",
+          "code": "PHYS400501",
+          "url": "https://icourse.club/course/23143/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "量子信息科学专业基础实验",
+          "code": "PHYS300201",
+          "url": "https://icourse.club/course/23142/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "量子精密测量",
+          "code": "PHYS300301",
+          "url": "https://icourse.club/course/24007/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470302",
+          "url": "https://icourse.club/course/25977/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "物理学专业基础实验",
+          "code": "00407405",
+          "url": "https://icourse.club/course/27305/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子信息科学专业基础实验",
+          "code": "PHYS300201",
+          "url": "https://icourse.club/course/27345/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470301",
+          "url": "https://icourse.club/course/25704/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "百年诺奖技术重现及超越",
+          "code": "PHYS470303",
+          "url": "https://icourse.club/course/27237/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子精密测量",
+          "code": "PHYS300301",
+          "url": "https://icourse.club/course/23772/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18088",
+        "t338512a5e5f2b9df"
+      ]
     }
   ]
 }

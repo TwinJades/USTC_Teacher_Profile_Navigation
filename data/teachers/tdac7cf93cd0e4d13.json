@@ -247,6 +247,216 @@
       "anchors": [
         "tdac7cf93cd0e4d13"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/88/",
+      "kind": "icourse",
+      "title": "陈向军 - USTC评课社区",
+      "id": "s0d4e664f4275aa38",
+      "fetched_at": "2026-12-31T21:19:06.726Z",
+      "content_hash": "3789f6a39cbf8d62313dba2445908ba0383c3aead6e65acd6050940ef559fa50",
+      "facts": {
+        "names": [
+          "陈向军"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenxiangjun/zh_CN/index.htm"
+        },
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xjun/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "原子物理",
+          "code": "02205404",
+          "url": "https://icourse.club/course/1258/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春",
+            "2006春",
+            "2005春",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A01",
+          "url": "https://icourse.club/course/24423/",
+          "terms": [
+            "2025秋",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "高等原子分子物理学",
+          "code": "PHYS6101P01",
+          "url": "https://icourse.club/course/23781/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "高等原子分子物理学",
+          "code": "PHYS6101P01",
+          "url": "https://icourse.club/course/6952/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A05",
+          "url": "https://icourse.club/course/21404/",
+          "terms": [
+            "2026春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "原子分子物理学前沿的若干话题",
+          "code": "004Y3701",
+          "url": "https://icourse.club/course/1235/",
+          "terms": [
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205406",
+          "url": "https://icourse.club/course/1259/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011",
+          "url": "https://icourse.club/course/3174/",
+          "terms": [
+            "2015春",
+            "2014秋",
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代原子分子导论",
+          "code": "00410601",
+          "url": "https://icourse.club/course/4432/",
+          "terms": [
+            "2006秋",
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代原子分子导论",
+          "code": "00410601",
+          "url": "https://icourse.club/course/4433/",
+          "terms": [
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等原子分子物理（1）",
+          "code": "004824",
+          "url": "https://icourse.club/course/6951/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205402",
+          "url": "https://icourse.club/course/13964/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205402",
+          "url": "https://icourse.club/course/18054/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205402",
+          "url": "https://icourse.club/course/18684/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理",
+          "code": "02205402",
+          "url": "https://icourse.club/course/20028/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "原子物理A",
+          "code": "PHYS1005A02",
+          "url": "https://icourse.club/course/25416/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/88",
+        "tdac7cf93cd0e4d13"
+      ]
     }
   ]
 }

@@ -241,6 +241,173 @@
         "tea891fe9c405374b",
         "pi-review.com/pis/8694"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14951/",
+      "kind": "icourse",
+      "title": "肖斌 - USTC评课社区",
+      "id": "se081ec5869464dcb",
+      "fetched_at": "2027-01-01T00:46:56.720Z",
+      "content_hash": "a7e07e3c02e3c2fab15aa99bba05d5d474e90b6e771eeb94ff117f09569f47d6",
+      "facts": {
+        "names": [
+          "肖斌"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://chem.ustc.edu.cn/2020/1203/c2474a462601/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "高等有机化学 B",
+          "code": "CHEM6404P01",
+          "url": "https://icourse.club/course/19126/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100123",
+          "url": "https://icourse.club/course/19240/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "有机合成专论",
+          "code": "CHEM7004P01",
+          "url": "https://icourse.club/course/24175/",
+          "terms": [
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "有机化学(A1)",
+          "code": "01901102",
+          "url": "https://icourse.club/course/21931/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "有机合成专论",
+          "code": "CHEM7004P02",
+          "url": "https://icourse.club/course/13419/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机合成专论",
+          "code": "CHEM7004P02",
+          "url": "https://icourse.club/course/25174/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学(A2)",
+          "code": "01901203",
+          "url": "https://icourse.club/course/13325/",
+          "terms": [
+            "2017春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学基础实验(上)",
+          "code": "019151",
+          "url": "https://icourse.club/course/12714/",
+          "terms": [
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学基础实验(上)",
+          "code": "01915103",
+          "url": "https://icourse.club/course/13314/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学基础实验(上)",
+          "code": "01915102",
+          "url": "https://icourse.club/course/3514/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "有机化学基础实验(下)",
+          "code": "01915203",
+          "url": "https://icourse.club/course/3520/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学生物学(H)",
+          "code": "20671001",
+          "url": "https://icourse.club/course/13499/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等有机化学",
+          "code": "CH3520101",
+          "url": "https://icourse.club/course/13417/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2017春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14951",
+        "tea891fe9c405374b"
+      ]
     }
   ]
 }

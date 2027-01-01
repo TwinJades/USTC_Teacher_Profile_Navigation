@@ -268,6 +268,53 @@
         "t863277ac3bf09705",
         "pi-review.com/pis/13282"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18978/",
+      "kind": "icourse",
+      "title": "廖倩芳 - USTC评课社区",
+      "id": "s4296b650f209c65f",
+      "fetched_at": "2026-12-31T23:36:23.125Z",
+      "content_hash": "c9b0a65f6068f173718b6ae8fbb6bcfd9021cd99d403648e9a9af724bcd24b49",
+      "facts": {
+        "names": [
+          "廖倩芳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2022/0418/c23236a640206/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "模拟与数字电路A",
+          "code": "EE2506A01",
+          "url": "https://icourse.club/course/25969/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013X",
+          "url": "https://icourse.club/course/27038/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18978",
+        "t863277ac3bf09705"
+      ]
     }
   ]
 }

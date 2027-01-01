@@ -255,6 +255,108 @@
       "anchors": [
         "tf545a784f85dc6c0"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17590/",
+      "kind": "icourse",
+      "title": "胡伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "胡伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "计算材料学实验",
+          "code": "MSE400001",
+          "url": "https://icourse.club/course/24352/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P02",
+          "url": "https://icourse.club/course/21619/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "电子密度泛函理论及应用",
+          "code": "CHEM6432P01",
+          "url": "https://icourse.club/course/23885/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "科学人工智能",
+          "code": "COMP6400P01",
+          "url": "https://icourse.club/course/26958/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理化学实验",
+          "code": "00304401",
+          "url": "https://icourse.club/course/23826/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子物理(英)",
+          "code": "003158E01",
+          "url": "https://icourse.club/course/25463/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "密度泛函理论与实践",
+          "code": "WZ00300101",
+          "url": "https://icourse.club/course/26590/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P01",
+          "url": "https://icourse.club/course/27178/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sf641bc958a1d871f",
+      "fetched_at": "2026-12-31T20:29:22.642Z",
+      "content_hash": "3ae0dac6c2ce2e8acd2281a971798acd3ad86566fc9982bbc0a94a78ef65a069",
+      "collector": "icourse",
+      "anchors": [
+        "tf545a784f85dc6c0",
+        "icourse.club/teacher/17590"
+      ]
     }
   ]
 }

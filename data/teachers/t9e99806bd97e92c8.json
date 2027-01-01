@@ -99,6 +99,30 @@
       "anchors": [
         "t9e99806bd97e92c8"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/skxx/44818/list/index.htm",
+      "title": "赵征 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s9567baca41c004ea",
+      "fetched_at": "2026-12-31T20:23:29.484Z",
+      "content_hash": "cb59c09b56aeb7d73b848f5b6362b4094a08feed34e87a3419110763759923af",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/skxx/44818/content/1774.htm",
+          "name": "战略管理",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhaozheng/zh_CN/skxx/44818/content/1773.htm",
+          "name": "网络化管理",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

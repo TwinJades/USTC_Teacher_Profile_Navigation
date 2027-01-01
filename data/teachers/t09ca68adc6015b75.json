@@ -133,6 +133,206 @@
         "t09ca68adc6015b75",
         "pi-review.com/pis/8747"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/646/",
+      "kind": "icourse",
+      "title": "刘海燕 - USTC评课社区",
+      "id": "sd3765f89ef590833",
+      "fetched_at": "2026-12-31T21:14:01.934Z",
+      "content_hash": "ee60bcd6aa1f856b438224aa4e5b5c66e6f4676ffaf61115ef6c5929d1a1924e",
+      "facts": {
+        "names": [
+          "刘海燕"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://biox.ustc.edu.cn/2011/0825/c24188a508659/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生物大分子的分子设计及计算机模拟",
+          "code": "BIOL6181P01",
+          "url": "https://icourse.club/course/19092/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/24130/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生物系统数学建模",
+          "code": "00817801",
+          "url": "https://icourse.club/course/4723/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "计算物理C",
+          "code": "20300201",
+          "url": "https://icourse.club/course/6318/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "科学人工智能",
+          "code": "COMP6400P01",
+          "url": "https://icourse.club/course/26958/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物信息学",
+          "code": "00860101",
+          "url": "https://icourse.club/course/4619/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/25623/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/26310/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/26627/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "合成生物学",
+          "code": "207M02",
+          "url": "https://icourse.club/course/1300/",
+          "terms": [
+            "2012夏",
+            "2011夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学导论",
+          "code": "00850101",
+          "url": "https://icourse.club/course/4588/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物信息学",
+          "code": "00860101",
+          "url": "https://icourse.club/course/4620/",
+          "terms": [
+            "2010秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物大分子的分子设计及计算机模拟",
+          "code": "BI75201",
+          "url": "https://icourse.club/course/4683/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "蛋白质组学和代谢组学",
+          "code": "008195",
+          "url": "https://icourse.club/course/6021/",
+          "terms": [
+            "2015夏",
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算物理C",
+          "code": "20300201",
+          "url": "https://icourse.club/course/19023/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/646",
+        "t09ca68adc6015b75"
+      ]
     }
   ]
 }

@@ -231,6 +231,71 @@
       "anchors": [
         "ta173fc85e34f765e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17353/",
+      "kind": "icourse",
+      "title": "卢三 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "卢三"
+        ]
+      },
+      "courses": [
+        {
+          "name": "地球探索与野外考察III",
+          "code": "ESS150801",
+          "url": "https://icourse.club/course/22997/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A03",
+          "url": "https://icourse.club/course/21398/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "电磁学A",
+          "code": "PHYS1004A12",
+          "url": "https://icourse.club/course/22651/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "磁场重联的理论模式和数值模拟",
+          "code": "GEPH6507P01",
+          "url": "https://icourse.club/course/20894/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s08e89fbbaa761bb1",
+      "fetched_at": "2026-12-31T20:28:02.264Z",
+      "content_hash": "3ff3ded816149126ec381c4f79c39773b03170dd6831bcaa1f16ac99805f2681",
+      "collector": "icourse",
+      "anchors": [
+        "ta173fc85e34f765e",
+        "icourse.club/teacher/17353"
+      ]
     }
   ]
 }

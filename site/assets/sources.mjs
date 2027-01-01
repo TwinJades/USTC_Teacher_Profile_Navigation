@@ -1,6 +1,26 @@
 import {h,externalLink,timeNode,hostOf,statusLabel} from './common.mjs';
 import {pageKey,httpUrl,isSearchEntry,profileCatalog} from './catalog.mjs';
 
+function cleanSources(list,allowedKeys=null){
+  const out=[],seen=new Set();
+  for(const source of Array.isArray(list)?list:[]){
+    if(!source||typeof source!=='object')continue;
+    const url=httpUrl(source.url);
+    if(!url||isSearchEntry(url))continue;
+    let key;
+    try{key=pageKey(url);}catch{continue;}
+    if(allowedKeys&&!allowedKeys.has(key))continue;
+    if(seen.has(key))continue;
+    seen.add(key);
+    out.push({
+      url,
+      title:typeof source.title==='string'&&source.title.trim()?source.title.trim():(hostOf(url)||url),
+      fetched_at:typeof source.fetched_at==='string'?source.fetched_at.trim():'',
+    });
+  }
+  return out;
+}
+
 export function evidenceList(teacher,allowedKeys=null){
   const out=[];
   for(const item of Array.isArray(teacher?.evidence)?teacher.evidence:[]){
@@ -8,26 +28,149 @@ export function evidenceList(teacher,allowedKeys=null){
     const text=typeof item.text==='string'?item.text.trim():'';
     if(!text)continue;
     const type=typeof item.type==='string'&&item.type.trim()?item.type.trim():'事实';
-    const sources=[];
-    const seen=new Set();
-    for(const source of Array.isArray(item.sources)?item.sources:[]){
-      if(!source||typeof source!=='object')continue;
-      const url=httpUrl(source.url);
-      if(!url||isSearchEntry(url))continue;
-      let key;
-      try{key=pageKey(url);}catch{continue;}
-      if(allowedKeys&&!allowedKeys.has(key))continue;
-      if(seen.has(key))continue;
-      seen.add(key);
-      sources.push({
-        url,
-        title:typeof source.title==='string'&&source.title.trim()?source.title.trim():(hostOf(url)||url),
-        fetched_at:typeof source.fetched_at==='string'?source.fetched_at.trim():'',
-      });
-    }
-    out.push({type,text,sources});
+    out.push({type,text,sources:cleanSources(item.sources,allowedKeys)});
   }
   return out;
+}
+
+const normalizeFact=value=>String(value??'').normalize('NFKC').toLowerCase().replace(/[\s，,。；;：:、.!?！？·・()（）[\]【】"'“”‘’—–\-_/\\|]/g,'');
+const RESUME_TYPE=/教育|学历|履历|经历|工作|职业|任职|荣誉|奖励|获奖/;
+const PUB_ORDER=['成果与奖励','项目与应用','学生指导','课程教学','研究工作','论文','学术报告','任职','其他'];
+
+function doiInfo(raw){
+  const doi=typeof raw==='string'?raw.trim().replace(/^doi:\s*/i,''):'';
+  if(!doi)return null;
+  let url='';
+  if(/^https?:\/\//i.test(doi))url=httpUrl(doi);
+  else if(/^10\.\d{4,9}\/\S+$/.test(doi))url=`https://doi.org/${encodeURI(doi)}`;
+  return {doi,url};
+}
+
+function buildPublications(teacher,allowedKeys){
+  const out=[],byId=new Map(),seen=new Map();
+  const list=Array.isArray(teacher?.publications)?teacher.publications:[];
+  list.forEach(item=>{
+    if(!item||typeof item!=='object')return;
+    const title=typeof item.title==='string'?item.title.trim():'';
+    if(!title)return;
+    const year=Number.isInteger(item.year)&&item.year>0?item.year:null;
+    const id=typeof item.id==='string'?item.id.trim():'';
+    const key=id||`title:${normalizeFact(title)}:${year??''}`;
+    if(seen.has(key))return;
+    seen.set(key,true);
+    const doi=doiInfo(item.doi);
+    const pub={
+      anchor:`archive-pub-${out.length+1}`,
+      id,
+      title,
+      year,
+      venue:typeof item.venue==='string'?item.venue.trim():'',
+      doi:doi?.doi??'',
+      doiUrl:doi?.url??'',
+      authors:Array.isArray(item.authors)?item.authors.map(a=>typeof a==='string'?a.trim():'').filter(Boolean):[],
+      role:typeof item.role==='string'?item.role.trim():'',
+      sources:cleanSources(item.sources,allowedKeys),
+      related:[],
+    };
+    out.push(pub);
+    if(id&&!byId.has(id))byId.set(id,pub);
+  });
+  return {list:out,byId};
+}
+
+function publicPublication(pub){
+  return {
+    anchor:pub.anchor,
+    title:pub.title,
+    year:pub.year,
+    venue:pub.venue,
+    doi:pub.doi,
+    doiUrl:pub.doiUrl,
+    authors:pub.authors,
+    role:pub.role,
+    sources:pub.sources,
+    related:pub.related,
+  };
+}
+
+/**
+ * 完整公开学术档案的展示模型：
+ * - evidence 按类别分组，过滤与结构化教育/经历/荣誉重复的条目；
+ * - publications 按年份倒序分组，保留公开出处，并关联带 publication_id 的事实；
+ * - 只输出公开字段（不含内部 id / publication_id / 本地校验信息）。
+ */
+export function archiveData(teacher,allowedKeys=null){
+  const keys=allowedKeys??new Set(profileCatalog(teacher).map(page=>page.key));
+  const structured=[];
+  for(const field of ['education','experience','honors']){
+    for(const value of Array.isArray(teacher?.[field])?teacher[field]:[]){
+      if(typeof value!=='string')continue;
+      const norm=normalizeFact(value);
+      if(norm.length>=2)structured.push(norm);
+    }
+  }
+  const duplicate=(text,type)=>{
+    const norm=normalizeFact(text);
+    if(!norm)return true;
+    for(const item of structured){
+      if(norm===item)return true;
+      if(RESUME_TYPE.test(type)&&item.length>=4&&norm.includes(item))return true;
+    }
+    return false;
+  };
+  const {list:rawPubs,byId}=buildPublications(teacher,keys);
+  const evidence=[],seenText=new Set();
+  for(const item of Array.isArray(teacher?.evidence)?teacher.evidence:[]){
+    if(!item||typeof item!=='object')continue;
+    const text=typeof item.text==='string'?item.text.trim():'';
+    if(!text)continue;
+    const type=typeof item.type==='string'&&item.type.trim()?item.type.trim():'事实';
+    if(duplicate(text,type))continue;
+    const norm=normalizeFact(text);
+    if(seenText.has(norm))continue;
+    seenText.add(norm);
+    const pubId=typeof item.publication_id==='string'?item.publication_id.trim():'';
+    const pub=pubId?byId.get(pubId):null;
+    const anchor=`archive-evidence-${evidence.length+1}`;
+    const entry={
+      anchor,
+      type,
+      text,
+      sources:cleanSources(item.sources,keys),
+      publication:pub?{anchor:pub.anchor,title:pub.title}:null,
+    };
+    evidence.push(entry);
+    if(pub)pub.related.push({anchor,type,text});
+  }
+  const grouped=new Map();
+  for(const item of evidence){
+    if(!grouped.has(item.type))grouped.set(item.type,[]);
+    grouped.get(item.type).push(item);
+  }
+  const evidenceGroups=[...grouped.entries()]
+    .map(([type,items])=>({type,items}))
+    .sort((a,b)=>{
+      const ai=PUB_ORDER.indexOf(a.type),bi=PUB_ORDER.indexOf(b.type);
+      return (ai===-1?PUB_ORDER.length:ai)-(bi===-1?PUB_ORDER.length:bi);
+    });
+  const yearMap=new Map();
+  for(const pub of rawPubs){
+    const key=pub.year===null?'unknown':String(pub.year);
+    if(!yearMap.has(key))yearMap.set(key,{year:pub.year,items:[]});
+    yearMap.get(key).items.push(publicPublication(pub));
+  }
+  const years=[...yearMap.values()]
+    .sort((a,b)=>(b.year??-Infinity)-(a.year??-Infinity))
+    .map(group=>({
+      label:group.year===null?'年份未标注':`${group.year} 年`,
+      year:group.year,
+      items:group.items,
+    }));
+  return {
+    evidenceGroups,
+    years,
+    counts:{evidence:evidence.length,publications:rawPubs.length},
+  };
 }
 
 export function scoreBasisList(score){
@@ -51,7 +194,7 @@ export function scoreBasisList(score){
 }
 
 function renderEvidence(teacher,allowedKeys){
-  const items=evidenceList(teacher,allowedKeys);
+  const items=archiveData(teacher,allowedKeys).evidenceGroups.flatMap(group=>group.items);
   if(!items.length)return null;
   const rows=items.map((item,index)=>{
     const sources=item.sources.length

@@ -279,6 +279,44 @@
       "anchors": [
         "t0aa25c6cc2cecca2"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18652/",
+      "kind": "icourse",
+      "title": "刘东 - USTC评课社区",
+      "id": "sa70a139542845e04",
+      "fetched_at": "2026-12-31T21:19:36.706Z",
+      "content_hash": "5d488d20a7d6a0eaa4e29c1db8b523a01a077746e5ce3ce51448fb333a9ec38c",
+      "facts": {
+        "names": [
+          "刘东"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/dongeliu/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P05",
+          "url": "https://icourse.club/course/25506/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18652",
+        "t0aa25c6cc2cecca2"
+      ]
     }
   ]
 }

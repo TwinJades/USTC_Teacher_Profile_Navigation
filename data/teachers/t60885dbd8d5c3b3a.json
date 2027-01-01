@@ -41,6 +41,175 @@
         "cs.ustc.edu.cn/2020/0905/c23239a463247/page.htm",
         "email:zjx@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1220/",
+      "kind": "icourse",
+      "title": "张俊霞 - USTC评课社区",
+      "id": "s281e2dc2674fe00f",
+      "fetched_at": "2026-12-31T23:05:24.719Z",
+      "content_hash": "af4dcc86575cddde19dd478d02c9d64fea198bf2d24858ebfcb7149bee4e0ceb",
+      "facts": {
+        "names": [
+          "张俊霞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0905/c23239a463247/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "模拟与数字电路",
+          "code": "01115101",
+          "url": "https://icourse.club/course/3907/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 57
+        },
+        {
+          "name": "计算机组成原理(H)",
+          "code": "CS3001H01",
+          "url": "https://icourse.club/course/25194/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "模拟与数字电路实验",
+          "code": "01115201",
+          "url": "https://icourse.club/course/21093/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2021秋"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114502",
+          "url": "https://icourse.club/course/25105/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数字电路",
+          "code": "011160",
+          "url": "https://icourse.club/course/2770/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115101",
+          "url": "https://icourse.club/course/3908/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "微机原理与系统B",
+          "code": "01116502",
+          "url": "https://icourse.club/course/14089/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114501",
+          "url": "https://icourse.club/course/25104/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 18
+        },
+        {
+          "name": "数字信号处理基础",
+          "code": "01113201",
+          "url": "https://icourse.club/course/2732/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微机原理与接口",
+          "code": "21050602",
+          "url": "https://icourse.club/course/2382/",
+          "terms": [
+            "2014春",
+            "2012秋",
+            "2009秋",
+            "2007秋",
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微机原理与接口上机",
+          "code": "210L0302",
+          "url": "https://icourse.club/course/2402/",
+          "terms": [
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01101301",
+          "url": "https://icourse.club/course/6249/",
+          "terms": [
+            "2003春",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字电路（废）",
+          "code": "01116001",
+          "url": "https://icourse.club/course/22179/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字电路(废)",
+          "code": "01116001",
+          "url": "https://icourse.club/course/23368/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1220",
+        "t60885dbd8d5c3b3a"
+      ]
     }
   ]
 }

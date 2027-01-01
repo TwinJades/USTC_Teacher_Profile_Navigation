@@ -111,6 +111,42 @@
       "anchors": [
         "t11bd9ed62e8705a2"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/list/index.htm",
+      "title": "张捷 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s57cebe6909cc7b01",
+      "fetched_at": "2026-12-31T20:18:42.669Z",
+      "content_hash": "44f7c01d755fabf398e40f5d91a84f4710d579a3cd6f28a5cf90f775f935a084",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/content/1071.htm",
+          "name": "麻省理工学院：12.571 – Near-Surface Geophysical Imaging",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/content/1070.htm",
+          "name": "斯坦福大学： GEOPHYS 242 – Near-Surface Geophysical Imaging",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/content/1069.htm",
+          "name": "中国科技大学：GP15217 – Near-Surface Geophysical Imaging（英文课）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangjie/zh_CN/skxx/48722/content/1068.htm",
+          "name": "中国科技大学GP15200 - 地球科学前沿讲座",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

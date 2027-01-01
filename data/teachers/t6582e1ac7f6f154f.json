@@ -32,6 +32,86 @@
       "anchors": [
         "arts.ustc.edu.cn/2024/1010/c31166a656130/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18374/",
+      "kind": "icourse",
+      "title": "邵可人 - USTC评课社区",
+      "id": "s561b6ce1928cbe51",
+      "fetched_at": "2026-12-31T23:10:05.131Z",
+      "content_hash": "c8f710f0018846419a697c23a8dc334e09d77c6d2e71d1bcc4316923423c9239",
+      "facts": {
+        "names": [
+          "邵可人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://arts.ustc.edu.cn/2024/1010/c31166a656130/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "钢琴零基础入门",
+          "code": "HS166702",
+          "url": "https://icourse.club/course/26383/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "西方音乐通史",
+          "code": "HS165102",
+          "url": "https://icourse.club/course/24787/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 31
+        },
+        {
+          "name": "音乐来信——走进交响世界",
+          "code": "HS165303",
+          "url": "https://icourse.club/course/24789/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "音乐基础理论",
+          "code": "HS166802",
+          "url": "https://icourse.club/course/26384/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "电影音乐艺术",
+          "code": "HS156003",
+          "url": "https://icourse.club/course/24540/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18374",
+        "t6582e1ac7f6f154f"
+      ]
     }
   ]
 }

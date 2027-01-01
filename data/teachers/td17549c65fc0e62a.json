@@ -206,6 +206,170 @@
         "email:zx4612@mail.ustc.edu.cn",
         "email:wyiz@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/yiwei/zh_CN/skxx/250610/list/index.htm",
+      "title": "易为 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s4d7dd9d894251c8c",
+      "fetched_at": "2026-12-31T20:24:53.280Z",
+      "content_hash": "71c685e8b2186590fa105197101b48d87d82896d9f5e2691f974b6291ae1aa48",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/yiwei/zh_CN/skxx/250610/content/1955.htm",
+          "name": "Quantum Simulation in Cold Atoms",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yiwei/zh_CN/skxx/250610/content/1954.htm",
+          "name": "冷原子物理",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yiwei/zh_CN/skxx/250610/content/1932.htm",
+          "name": "量子力学B",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/130/",
+      "kind": "icourse",
+      "title": "易为 - USTC评课社区",
+      "id": "sb6834f093929995e",
+      "fetched_at": "2027-01-01T00:28:19.519Z",
+      "content_hash": "95f0fcf4d296dd89ba3f9223304b015506ba8ecdec9fc24b25ec64a5ebafdd6e",
+      "facts": {
+        "names": [
+          "易为"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~wyiz"
+        }
+      ],
+      "courses": [
+        {
+          "name": "量子力学B",
+          "code": "02205903",
+          "url": "https://icourse.club/course/6651/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2014秋"
+          ],
+          "review_count": 47
+        },
+        {
+          "name": "冷原子物理",
+          "code": "PHYS6257P01",
+          "url": "https://icourse.club/course/20447/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "冷原子物理",
+          "code": "PHYS6257P01",
+          "url": "https://icourse.club/course/24436/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代量子物理专题",
+          "code": "PHYS6667P01",
+          "url": "https://icourse.club/course/26779/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高等量子力学",
+          "code": "PHYS5001P01",
+          "url": "https://icourse.club/course/24920/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "量子力学B",
+          "code": "02205902",
+          "url": "https://icourse.club/course/18358/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子力学B",
+          "code": "02205903",
+          "url": "https://icourse.club/course/6650/",
+          "terms": [
+            "2012秋",
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "冷原子物理",
+          "code": "PH7521601",
+          "url": "https://icourse.club/course/845/",
+          "terms": [
+            "2019春",
+            "2018春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子力学B",
+          "code": "02205902",
+          "url": "https://icourse.club/course/23848/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "量子力学B",
+          "code": "02205901",
+          "url": "https://icourse.club/course/25473/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/130",
+        "td17549c65fc0e62a"
+      ]
     }
   ]
 }

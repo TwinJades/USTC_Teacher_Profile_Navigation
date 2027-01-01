@@ -253,6 +253,155 @@
         "tf921e24562d51562",
         "pi-review.com/pis/8628"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14580/",
+      "kind": "icourse",
+      "title": "陈欢欢 - USTC评课社区",
+      "id": "s01f17e5257cd6141",
+      "fetched_at": "2027-01-01T00:55:09.890Z",
+      "content_hash": "9ad7d0d127af282c1ded29ff369133ede92aec5a3366b64888451a14e3e4a79f",
+      "facts": {
+        "names": [
+          "陈欢欢"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~hchen/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "信号与信息处理",
+          "code": "COMP6214P01",
+          "url": "https://icourse.club/course/21541/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117M",
+          "url": "https://icourse.club/course/3088/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2017春",
+            "2016秋",
+            "2016春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "数据库系统及应用",
+          "code": "01114702",
+          "url": "https://icourse.club/course/25106/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "信号与信息处理",
+          "code": "CS0515001",
+          "url": "https://icourse.club/course/491/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能前沿",
+          "code": "COMP7211P01",
+          "url": "https://icourse.club/course/20317/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据库系统及应用",
+          "code": "01114702",
+          "url": "https://icourse.club/course/22470/",
+          "terms": [
+            "2026春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 36
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P10",
+          "url": "https://icourse.club/course/24976/",
+          "terms": [
+            "2026春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息论与编码技术",
+          "code": "CS05153",
+          "url": "https://icourse.club/course/13408/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013K",
+          "url": "https://icourse.club/course/20857/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信号与信息处理",
+          "code": "COMP6214P01",
+          "url": "https://icourse.club/course/25184/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能前沿",
+          "code": "COMP7211P03",
+          "url": "https://icourse.club/course/24183/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14580",
+        "tf921e24562d51562"
+      ]
     }
   ]
 }

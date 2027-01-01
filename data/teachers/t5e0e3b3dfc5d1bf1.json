@@ -100,6 +100,49 @@
       "anchors": [
         "t5e0e3b3dfc5d1bf1"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17154/",
+      "kind": "icourse",
+      "title": "何荣川 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "何荣川"
+        ]
+      },
+      "courses": [
+        {
+          "name": "最优化理论与方法",
+          "code": "MSAE6002P01",
+          "url": "https://icourse.club/course/19540/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "博弈论",
+          "code": "MBAD6427P04",
+          "url": "https://icourse.club/course/24295/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sc3af8cfb2c404f02",
+      "fetched_at": "2026-12-31T20:27:09.482Z",
+      "content_hash": "c1fa1925e7f47b73d28f985872c44d3ee1d89005f0b2b85ed1bd1b9986a97f51",
+      "collector": "icourse",
+      "anchors": [
+        "t5e0e3b3dfc5d1bf1",
+        "icourse.club/teacher/17154"
+      ]
     }
   ]
 }

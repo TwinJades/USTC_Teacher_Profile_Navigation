@@ -74,6 +74,45 @@
       "anchors": [
         "t8ff8b8e7ce5cc574"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18876/",
+      "kind": "icourse",
+      "title": "袁双虎 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "袁双虎"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/26526/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学临床实践(一)",
+          "code": "CLIN6123P01",
+          "url": "https://icourse.club/course/26326/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "se5490dbec1920f3a",
+      "fetched_at": "2026-12-31T20:27:49.049Z",
+      "content_hash": "9b2680f49176eee4d0064ac0ccbf1812234e0e551b1367087149c673bded9c7a",
+      "collector": "icourse",
+      "anchors": [
+        "t8ff8b8e7ce5cc574",
+        "icourse.club/teacher/18876"
+      ]
     }
   ]
 }

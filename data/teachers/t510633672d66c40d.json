@@ -263,6 +263,63 @@
       "anchors": [
         "t510633672d66c40d"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18867/",
+      "kind": "icourse",
+      "title": "姚东宝 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "姚东宝"
+        ]
+      },
+      "courses": [
+        {
+          "name": "分析化学基础实验(下)",
+          "code": "01915004",
+          "url": "https://icourse.club/course/26277/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "分析化学II",
+          "code": "01917602",
+          "url": "https://icourse.club/course/26002/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "分离分析化学",
+          "code": "CHEM6005P01",
+          "url": "https://icourse.club/course/26934/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析化学II",
+          "code": "01917602",
+          "url": "https://icourse.club/course/26847/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s7107b0d05047084d",
+      "fetched_at": "2026-12-31T20:26:58.838Z",
+      "content_hash": "57aabe838b846c55e760445bca740c11221f4dabfd113ce7e4033d4a62be6b5d",
+      "collector": "icourse",
+      "anchors": [
+        "t510633672d66c40d",
+        "icourse.club/teacher/18867"
+      ]
     }
   ]
 }

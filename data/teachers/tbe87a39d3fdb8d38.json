@@ -350,6 +350,147 @@
         "tbe87a39d3fdb8d38",
         "pi-review.com/pis/12470"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17721/",
+      "kind": "icourse",
+      "title": "王超 - USTC评课社区",
+      "id": "sbfa88ef7a8cfd9ca",
+      "fetched_at": "2026-12-31T22:33:45.900Z",
+      "content_hash": "346b37eab6b08d7c75bf90cc14618741bc349f80b881215cfa03561912d8b2fb",
+      "facts": {
+        "names": [
+          "王超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~cswang"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机组成原理(H)",
+          "code": "CS3001H01",
+          "url": "https://icourse.club/course/25194/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "计算机组成原理(H)",
+          "code": "CS3001H01",
+          "url": "https://icourse.club/course/22512/",
+          "terms": [
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "计算机组成原理(H)",
+          "code": "CS3001H01",
+          "url": "https://icourse.club/course/21279/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114502",
+          "url": "https://icourse.club/course/13764/",
+          "terms": [
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013Q",
+          "url": "https://icourse.club/course/20860/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P04",
+          "url": "https://icourse.club/course/23551/",
+          "terms": [
+            "2025秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740201",
+          "url": "https://icourse.club/course/24713/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能前沿",
+          "code": "COMP7211P02",
+          "url": "https://icourse.club/course/24182/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "智能计算系统",
+          "code": "EIEN7003P01",
+          "url": "https://icourse.club/course/21715/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010114N",
+          "url": "https://icourse.club/course/18721/",
+          "terms": [
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "智能计算系统",
+          "code": "EIEN7003P01",
+          "url": "https://icourse.club/course/24204/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17721",
+        "tbe87a39d3fdb8d38"
+      ]
     }
   ]
 }

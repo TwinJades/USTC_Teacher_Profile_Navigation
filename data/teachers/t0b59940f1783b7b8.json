@@ -137,6 +137,144 @@
       "anchors": [
         "t0b59940f1783b7b8"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1251/",
+      "kind": "icourse",
+      "title": "彭蕾 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "彭蕾"
+        ]
+      },
+      "courses": [
+        {
+          "name": "反应堆材料",
+          "code": "NSTE7104P01",
+          "url": "https://icourse.club/course/1269/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2011秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "核工程与技术前沿",
+          "code": "NSE400301",
+          "url": "https://icourse.club/course/22631/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核工程与技术前沿",
+          "code": "NSE400301",
+          "url": "https://icourse.club/course/24359/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核材料实验方法",
+          "code": "NU45701A02",
+          "url": "https://icourse.club/course/3781/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核燃料循环与材料",
+          "code": "04800401",
+          "url": "https://icourse.club/course/19022/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核材料实验方法",
+          "code": "NSTE6102P01",
+          "url": "https://icourse.club/course/20410/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "反应堆设计与应用",
+          "code": "NSTE6413P01",
+          "url": "https://icourse.club/course/20620/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2022夏",
+            "2021夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001AW",
+          "url": "https://icourse.club/course/23590/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "核燃料循环与材料",
+          "code": "04800401",
+          "url": "https://icourse.club/course/26859/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6fb5f0d557fe3bd4",
+      "fetched_at": "2026-12-31T20:26:19.056Z",
+      "content_hash": "8d81018041efa053d11daf089555d80fd0b89d9ed8810517abf17c382192934a",
+      "collector": "icourse",
+      "anchors": [
+        "t0b59940f1783b7b8",
+        "icourse.club/teacher/1251"
+      ]
     }
   ]
 }

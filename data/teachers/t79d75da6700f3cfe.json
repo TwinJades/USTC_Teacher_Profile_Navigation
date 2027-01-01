@@ -263,6 +263,86 @@
         "t79d75da6700f3cfe",
         "pi-review.com/pis/12742"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17578/",
+      "kind": "icourse",
+      "title": "阚震 - USTC评课社区",
+      "id": "s2dae18627ee67874",
+      "fetched_at": "2026-12-31T23:26:51.927Z",
+      "content_hash": "fad0142476641fe72a149f7df91f3181564ff614807c11edb8cc937fc33882cc",
+      "facts": {
+        "names": [
+          "阚震"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~zkan/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "非线性控制系统",
+          "code": "CONT6401P01",
+          "url": "https://icourse.club/course/23535/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "矩阵代数",
+          "code": "CONT6101P02",
+          "url": "https://icourse.club/course/21545/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "矩阵代数",
+          "code": "CONT6101P02",
+          "url": "https://icourse.club/course/22727/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "模式识别导论A",
+          "code": "EE300201",
+          "url": "https://icourse.club/course/25636/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "模式识别导论",
+          "code": "01000902",
+          "url": "https://icourse.club/course/26262/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17578",
+        "t79d75da6700f3cfe"
+      ]
     }
   ]
 }

@@ -35,6 +35,98 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0330/c30298a597057/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17841/",
+      "kind": "icourse",
+      "title": "陈慧瑞 - USTC评课社区",
+      "id": "s13ec07000b04e90d",
+      "fetched_at": "2027-01-01T00:30:11.179Z",
+      "content_hash": "56e54908963c3bb9e8196fe375113dedd58049f4d2833668be1f319736353cb7",
+      "facts": {
+        "names": [
+          "陈慧瑞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597057/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "毛泽东思想和中国特色社会主义理论体系概论",
+          "code": "MARX100423",
+          "url": "https://icourse.club/course/22582/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101423",
+          "url": "https://icourse.club/course/22345/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 43
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U33",
+          "url": "https://icourse.club/course/24263/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U56",
+          "url": "https://icourse.club/course/22358/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U25",
+          "url": "https://icourse.club/course/27081/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101408",
+          "url": "https://icourse.club/course/25525/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17841",
+        "td395317b68b75ea5"
+      ]
     }
   ]
 }

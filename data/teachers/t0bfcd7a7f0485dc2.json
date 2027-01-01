@@ -35,6 +35,156 @@
       "anchors": [
         "bs.ustc.edu.cn/chinese/profile-315.html"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16568/",
+      "kind": "icourse",
+      "title": "刘林冬 - USTC评课社区",
+      "id": "s6c637c97dc3802a9",
+      "fetched_at": "2026-12-31T21:24:10.322Z",
+      "content_hash": "1eee6faab5f902591504d69b545391538e2b2f425325bfbc196652a555b4c790",
+      "facts": {
+        "names": [
+          "刘林冬"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://bs.ustc.edu.cn/chinese/profile-315.html"
+        }
+      ],
+      "courses": [
+        {
+          "name": "运筹学II：应用模型与方法",
+          "code": "MNSC200301",
+          "url": "https://icourse.club/course/21358/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "运筹学II：应用模型与方法",
+          "code": "MNSC200301",
+          "url": "https://icourse.club/course/25356/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "运筹学II",
+          "code": "01612101",
+          "url": "https://icourse.club/course/19631/",
+          "terms": [
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "运筹学III：高级算法",
+          "code": "MNSC300301",
+          "url": "https://icourse.club/course/22913/",
+          "terms": [
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "社会经济系统动态分析",
+          "code": "01612501",
+          "url": "https://icourse.club/course/13780/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学III：高级算法",
+          "code": "MNSC300301",
+          "url": "https://icourse.club/course/22616/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "博弈论",
+          "code": "MBAD6427P03",
+          "url": "https://icourse.club/course/22893/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学II：应用模型与方法",
+          "code": "MNSC200301",
+          "url": "https://icourse.club/course/22912/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大规模整数规划",
+          "code": "MSAE6409P01",
+          "url": "https://icourse.club/course/23814/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学II：应用模型与方法",
+          "code": "MNSC200301",
+          "url": "https://icourse.club/course/24334/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学III：高级算法",
+          "code": "MNSC300301",
+          "url": "https://icourse.club/course/25357/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学III：高级算法",
+          "code": "MNSC300301",
+          "url": "https://icourse.club/course/25681/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学II：应用模型与方法",
+          "code": "MNSC200301",
+          "url": "https://icourse.club/course/26454/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16568",
+        "t0bfcd7a7f0485dc2"
+      ]
     }
   ]
 }

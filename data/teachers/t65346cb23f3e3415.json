@@ -165,6 +165,57 @@
         "t65346cb23f3e3415",
         "email:xxieww@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17441/",
+      "kind": "icourse",
+      "title": "解围 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "解围"
+        ]
+      },
+      "courses": [
+        {
+          "name": "形式化方法导引",
+          "code": "CS400501",
+          "url": "https://icourse.club/course/21280/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算机数学",
+          "code": "COMP7101P02",
+          "url": "https://icourse.club/course/21543/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "量子计算进阶",
+          "code": "COMP6113P01",
+          "url": "https://icourse.club/course/26332/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sd7eb637ba2c957ac",
+      "fetched_at": "2026-12-31T20:27:21.481Z",
+      "content_hash": "5b17d632ce0371be21c8c5afcf5dbcff34ef93657c43d3d7db107a12c5905f39",
+      "collector": "icourse",
+      "anchors": [
+        "t65346cb23f3e3415",
+        "icourse.club/teacher/17441"
+      ]
     }
   ]
 }

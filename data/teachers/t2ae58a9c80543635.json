@@ -154,6 +154,42 @@
         "t2ae58a9c80543635",
         "pi-review.com/pis/8727"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liulindong/zh_CN/skxx/25938/list/index.htm",
+      "title": "刘林冬 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s3895abc1fe7f0a9f",
+      "fetched_at": "2026-12-31T20:19:15.519Z",
+      "content_hash": "d8e946164aad187d7dc8741fc88ba475d06a032a034b78b838a706391b09b3f6",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liulindong/zh_CN/skxx/25938/content/1800.htm",
+          "name": "《运筹学Ⅱ》，本科（大三）课程，4学分，20/80 课时",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liulindong/zh_CN/skxx/25938/content/1799.htm",
+          "name": "《社会经济系统动态分析》，本科（大三）课程",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liulindong/zh_CN/skxx/25938/content/1798.htm",
+          "name": "《数据、模型与决策》，IMBA 课程",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liulindong/zh_CN/skxx/25938/content/1797.htm",
+          "name": "《运筹学：模型与算法》，MBA 课程",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

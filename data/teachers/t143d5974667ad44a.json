@@ -156,6 +156,30 @@
         "t143d5974667ad44a",
         "pi-review.com/pis/8790"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/skxx/75794/list/index.htm",
+      "title": "冯志华 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s062d865b4b8a5084",
+      "fetched_at": "2026-12-31T20:18:46.976Z",
+      "content_hash": "a792aca5057128328e46f228c62b5b9113d59bb01c7b265fe0483ec2f55a70de",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/skxx/75794/content/1006.htm",
+          "name": "仪器电路",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/fengzhihua/zh_CN/skxx/75794/content/1005.htm",
+          "name": "电测技术",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,101 @@
         "teef77d9295d0e626",
         "email:hstan@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15633/",
+      "kind": "icourse",
+      "title": "谈海生 - USTC评课社区",
+      "id": "s3387f847e320ffc8",
+      "fetched_at": "2026-12-31T22:58:05.109Z",
+      "content_hash": "1842241657af90c49f9ae94a03fb8937cd22a9d596a77ecf1f2f6bf813d24c9d",
+      "facts": {
+        "names": [
+          "谈海生"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~hstan/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "边缘与云计算",
+          "code": "COMP6226P01",
+          "url": "https://icourse.club/course/20315/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "算法基础",
+          "code": "01114601",
+          "url": "https://icourse.club/course/18315/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 57
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "CS06201A01",
+          "url": "https://icourse.club/course/13378/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117O",
+          "url": "https://icourse.club/course/18149/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15633",
+        "teef77d9295d0e626"
+      ]
     }
   ]
 }

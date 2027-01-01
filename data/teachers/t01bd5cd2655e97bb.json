@@ -307,6 +307,36 @@
       "id": "seaeb4ce16dd69283",
       "fetched_at": "2026-12-29T17:33:50.065Z",
       "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://icourse.club/teacher/19190/",
+      "kind": "icourse",
+      "title": "肖俊斌 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "肖俊斌"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013A",
+          "url": "https://icourse.club/course/27030/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0d4823f578c98de9",
+      "fetched_at": "2026-12-31T20:26:06.706Z",
+      "content_hash": "f8eaa5858ad1045dca9d81282a8d4a13c064063658c77893be1a81a28d22e51f",
+      "collector": "icourse",
+      "anchors": [
+        "t01bd5cd2655e97bb",
+        "icourse.club/teacher/19190"
+      ]
     }
   ]
 }

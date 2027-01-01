@@ -271,6 +271,65 @@
         "ta70fda263be9e767",
         "pi-review.com/pis/9093"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15509/",
+      "kind": "icourse",
+      "title": "姚宏斌 - USTC评课社区",
+      "id": "s908ae45dc7f4b8c2",
+      "fetched_at": "2027-01-01T00:00:08.760Z",
+      "content_hash": "fa9e4240c7cb3c60d8317af7e23f3045f4e10adda952f5bf90600d6ebfd65d65",
+      "facts": {
+        "names": [
+          "姚宏斌"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~yhb/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "化学原理A",
+          "code": "01916104",
+          "url": "https://icourse.club/course/13244/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "现代无机化学",
+          "code": "CHEM6427P01",
+          "url": "https://icourse.club/course/13413/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15509",
+        "ta70fda263be9e767"
+      ]
     }
   ]
 }

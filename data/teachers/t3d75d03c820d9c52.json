@@ -271,6 +271,45 @@
         "t3d75d03c820d9c52",
         "email:fgao@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18980/",
+      "kind": "icourse",
+      "title": "高飞 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "高飞"
+        ]
+      },
+      "courses": [
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U02",
+          "url": "https://icourse.club/course/26097/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学影像技术",
+          "code": "BMED6227P01",
+          "url": "https://icourse.club/course/26922/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sdb154abe2f97cf34",
+      "fetched_at": "2026-12-31T20:26:39.453Z",
+      "content_hash": "0989b0bbd711348a1317ebdfb330d0df97f3e3cdf0936b4247abe27f1cb18094",
+      "collector": "icourse",
+      "anchors": [
+        "t3d75d03c820d9c52",
+        "icourse.club/teacher/18980"
+      ]
     }
   ]
 }

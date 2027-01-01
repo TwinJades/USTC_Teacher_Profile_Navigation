@@ -116,6 +116,103 @@
         "t44ba6096c1110f4d",
         "pi-review.com/pis/12449"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17190/",
+      "kind": "icourse",
+      "title": "许杨 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "许杨"
+        ]
+      },
+      "courses": [
+        {
+          "name": "数理逻辑基础",
+          "code": "CS200202",
+          "url": "https://icourse.club/course/22510/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "数理逻辑基础",
+          "code": "CS200202",
+          "url": "https://icourse.club/course/24187/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "代数结构",
+          "code": "01110302",
+          "url": "https://icourse.club/course/20474/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "代数结构",
+          "code": "01110302",
+          "url": "https://icourse.club/course/19997/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学",
+          "code": "22900102",
+          "url": "https://icourse.club/course/21481/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学及其应用",
+          "code": "EIEN6001P01",
+          "url": "https://icourse.club/course/19856/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10018A",
+          "url": "https://icourse.club/course/25965/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "智能物联网",
+          "code": "COMP6217P02",
+          "url": "https://icourse.club/course/26333/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s2c5b608dcb70f648",
+      "fetched_at": "2026-12-31T20:26:46.703Z",
+      "content_hash": "da029cdbb2074d5aa6567bf41602db289414c2c07aa50251a6b434befd1f6f37",
+      "collector": "icourse",
+      "anchors": [
+        "t44ba6096c1110f4d",
+        "icourse.club/teacher/17190"
+      ]
     }
   ]
 }

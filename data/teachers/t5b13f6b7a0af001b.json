@@ -351,6 +351,184 @@
         "t5b13f6b7a0af001b",
         "pi-review.com/pis/8715"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/138/",
+      "kind": "icourse",
+      "title": "李传锋 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李传锋"
+        ]
+      },
+      "courses": [
+        {
+          "name": "光学",
+          "code": "02239102",
+          "url": "https://icourse.club/course/14230/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "光学",
+          "code": "02239101",
+          "url": "https://icourse.club/course/660/",
+          "terms": [
+            "2017秋",
+            "2016秋",
+            "2012秋",
+            "2011秋",
+            "2010秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000002",
+          "url": "https://icourse.club/course/13969/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "大学物理-基础实验B",
+          "code": "PHYS1008B10",
+          "url": "https://icourse.club/course/25702/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学物理-基础实验A",
+          "code": "PHYS1008A06",
+          "url": "https://icourse.club/course/26488/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "大学物理-基础实验A",
+          "code": "PHYS1008A06",
+          "url": "https://icourse.club/course/25700/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "大学物理-基础实验B",
+          "code": "PHYS1008B10",
+          "url": "https://icourse.club/course/26490/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470201",
+          "url": "https://icourse.club/course/23778/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000001L01",
+          "url": "https://icourse.club/course/13954/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/14030/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "光学",
+          "code": "02239101",
+          "url": "https://icourse.club/course/661/",
+          "terms": [
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "光学与原子物理",
+          "code": "02215501",
+          "url": "https://icourse.club/course/692/",
+          "terms": [
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101128",
+          "url": "https://icourse.club/course/12470/",
+          "terms": [
+            "2017春",
+            "2016秋",
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理创新能力导引",
+          "code": "PHYS470222",
+          "url": "https://icourse.club/course/24016/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学物理-基础实验A",
+          "code": "PHYS1008A06",
+          "url": "https://icourse.club/course/27343/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学物理-基础实验B",
+          "code": "PHYS1008B10",
+          "url": "https://icourse.club/course/27344/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sc63a7a0955252adf",
+      "fetched_at": "2026-12-31T20:27:08.714Z",
+      "content_hash": "6451a07083da82074d69628d36ffb6c605d9e6db739f73d7c55cd073f2db8141",
+      "collector": "icourse",
+      "anchors": [
+        "t5b13f6b7a0af001b",
+        "icourse.club/teacher/138"
+      ]
     }
   ]
 }

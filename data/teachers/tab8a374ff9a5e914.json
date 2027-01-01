@@ -101,6 +101,30 @@
       "anchors": [
         "tab8a374ff9a5e914"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/skxx/184562/list/index.htm",
+      "title": "郑建秋 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "saaf393ba9c7261eb",
+      "fetched_at": "2026-12-31T20:23:52.486Z",
+      "content_hash": "82a3ab961872f7d15e12087712a2e95a0727ec35adf45c0085e030d01f47f281",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/skxx/184562/content/3647.htm",
+          "name": "大气数值模式及应用",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhengjianqiu/zh_CN/skxx/184562/content/3646.htm",
+          "name": "动力气象学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

@@ -54,7 +54,7 @@
       "kind": "icourse",
       "title": "王俊贤 - USTC评课社区",
       "id": "sed225335c7ecfdca",
-      "fetched_at": "2026-12-29T17:13:24.184Z",
+      "fetched_at": "2026-12-31T20:31:08.205Z",
       "content_hash": "b2f341b8c29b91172422dd5475fe50c4d9a21d78bd2812c514c1df92f68dfa4c",
       "facts": {
         "names": [
@@ -78,8 +78,14 @@
             "2025春",
             "2022春",
             "2021春",
-            "2020春"
-          ]
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 6
         },
         {
           "name": "电磁学A",
@@ -87,7 +93,8 @@
           "url": "https://icourse.club/course/20200/",
           "terms": [
             "2021春"
-          ]
+          ],
+          "review_count": 3
         },
         {
           "name": "活动星系核",
@@ -95,7 +102,8 @@
           "url": "https://icourse.club/course/24126/",
           "terms": [
             "2024春"
-          ]
+          ],
+          "review_count": 2
         },
         {
           "name": "“科学与社会”研讨课",
@@ -106,8 +114,15 @@
             "2026春",
             "2025秋",
             "2025春",
-            "2024秋"
-          ]
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 2
         },
         {
           "name": "天体物理前沿系列讲座",
@@ -115,7 +130,8 @@
           "url": "https://icourse.club/course/1976/",
           "terms": [
             "2005春"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "天体物理前沿系列讲座",
@@ -123,7 +139,8 @@
           "url": "https://icourse.club/course/1977/",
           "terms": [
             "2014秋"
-          ]
+          ],
+          "review_count": 0
         },
         {
           "name": "活动星系核",
@@ -131,7 +148,8 @@
           "url": "https://icourse.club/course/22796/",
           "terms": [
             "2023春"
-          ]
+          ],
+          "review_count": 0
         }
       ],
       "match_method": "homepage",

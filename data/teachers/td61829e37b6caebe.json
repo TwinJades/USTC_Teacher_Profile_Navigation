@@ -223,6 +223,102 @@
       "anchors": [
         "td61829e37b6caebe"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18549/",
+      "kind": "icourse",
+      "title": "常晓军 - USTC评课社区",
+      "id": "s1439223a986a0f29",
+      "fetched_at": "2027-01-01T00:31:39.944Z",
+      "content_hash": "d607002dc2aeb526986a91e8dee8f9dcf0ede040e4e012cc94251af02d83ab75",
+      "facts": {
+        "names": [
+          "常晓军"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://eeis.ustc.edu.cn/2025/0704/c2648a690186/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100186",
+          "url": "https://icourse.club/course/25933/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "深度学习实践",
+          "code": "21071602",
+          "url": "https://icourse.club/course/25832/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150101",
+          "url": "https://icourse.club/course/26052/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "机器学习A",
+          "code": "AI300102",
+          "url": "https://icourse.club/course/26224/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 28
+        },
+        {
+          "name": "深度学习实践",
+          "code": "21071602",
+          "url": "https://icourse.club/course/25130/",
+          "terms": [
+            "2026秋",
+            "2025春"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "生成式人工智能概述",
+          "code": "AI150103",
+          "url": "https://icourse.club/course/27312/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "具身多模态智能导论",
+          "code": "EE401301",
+          "url": "https://icourse.club/course/26982/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18549",
+        "td61829e37b6caebe"
+      ]
     }
   ]
 }

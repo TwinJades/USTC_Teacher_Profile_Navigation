@@ -6,11 +6,12 @@ import {absolute,makeSource,probe} from './lib/web.mjs';
 import {reconcile,guard} from './lib/registry.mjs';
 import {check} from './lib/views.mjs';
 import {collect as courses} from './collectors/icourse.mjs';
+import {reviewedCourseMetadata} from './lib/course-refresh.mjs';
 import {mentors} from './collectors/mentors.mjs';
 import {enrich,discover} from './collectors/profile.mjs';
-import {collectReviews} from './collectors/reviews.mjs';
+import {refreshReviews} from './collectors/reviews.mjs';
 import {teachingPages} from './collectors/teaching.mjs';
-import {collectEvidence} from './collectors/evidence.mjs';
+import {refreshArchive} from './lib/archive.mjs';
 
 const staged=process.argv.includes('--staged');
 const prev=await read('data/maintenance.json',{issues:[],sizes:{}});
@@ -104,9 +105,17 @@ if(!staged){
   });
 }
 const batch=rotate(people.slice().sort((a,b)=>a.id.localeCompare(b.id)),Math.ceil(people.length/13),generation);
-const teaching=staged?await read('.task-work/input/icourse.json',[]):await courses(batch,{
-  onDiscovery(t,urls){t.icourse_candidates=urls;},
-});
+const teaching=staged?await read('.task-work/input/icourse.json',[]):[];
+if(!staged){
+  const search=[];
+  for(const t of batch){
+    try{
+      const rows=await reviewedCourseMetadata(t,await read(`data/summaries/${t.id}.json`));
+      if(rows.length)teaching.push(...rows);else search.push(t);
+    }catch(error){report('icourse','metadata',`${t.id} ${error.message}`);}
+  }
+  teaching.push(...await courses(search,{onDiscovery(t,urls){t.icourse_candidates=urls;}}));
+}
 people=reconcile(people,{icourse:teaching},report);
 try {
   const rows=staged?await read('.task-work/input/mentors.json',[]):await mentors(people);
@@ -117,17 +126,13 @@ try {
 for(const t of people){
   if(!t.sources.some(s=>s.kind==='icourse'))continue;
   try {
-    const reviews=await collectReviews(t);
-    const removed=t.sources.filter(s=>s.authorization_parent&&!reviews.some(r=>r.url===s.url));
-    if(removed.length)t.withdrawnReviews=[...new Set([...t.withdrawnReviews??[],...removed.map(r=>r.url)])];
-    t.sources=t.sources.filter(s=>!s.authorization_parent).concat(reviews);
+    await refreshReviews(t,await read(`data/summaries/${t.id}.json`));
   }catch(e){report('icourse','reviews',`${t.id} ${e.message}`);}
 }
 if(!staged){
   const profiles=people.filter(t=>t.sources.some(s=>['college','faculty'].includes(s.kind))).sort((a,b)=>a.id.localeCompare(b.id));
   await pool(rotate(profiles,40,generation),3,async t=>{
-    const result=await collectEvidence(t,{report:message=>report('evidence','fetch',message)});
-    if(result.evidence.length||t.evidence)t.evidence=result.evidence;
+    await refreshArchive(t,{report:message=>report('evidence','fetch',message)});
   });
 }
 const urls=new Map();

@@ -92,6 +92,122 @@
       "anchors": [
         "tef6d2ac6710f3004"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16981/",
+      "kind": "icourse",
+      "title": "夏波 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "夏波"
+        ]
+      },
+      "courses": [
+        {
+          "name": "高等泛函分析",
+          "code": "MATH6402P01",
+          "url": "https://icourse.club/course/20366/",
+          "terms": [
+            "2024春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高等实分析",
+          "code": "MATH5001P01",
+          "url": "https://icourse.club/course/19522/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "分析学选讲",
+          "code": "MA0600301",
+          "url": "https://icourse.club/course/19711/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数理方程B",
+          "code": "00154906",
+          "url": "https://icourse.club/course/18661/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "调和分析",
+          "code": "MA0431001",
+          "url": "https://icourse.club/course/19703/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "泛函分析（习题）",
+          "code": "001675EX01",
+          "url": "https://icourse.club/course/21072/",
+          "terms": [
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析学选讲",
+          "code": "MATH7401P01",
+          "url": "https://icourse.club/course/21596/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "泛函分析(习题)",
+          "code": "001675EX01",
+          "url": "https://icourse.club/course/23157/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析I(口试)",
+          "code": "001662KS01",
+          "url": "https://icourse.club/course/24580/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "泛函分析(法)",
+          "code": "001675F01",
+          "url": "https://icourse.club/course/25457/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sdd74bac90743bbd8",
+      "fetched_at": "2026-12-31T20:29:21.518Z",
+      "content_hash": "1f1de08c311a5e27da8b04e4213db025909282b9cf7e6fd4e5be817cd3550cff",
+      "collector": "icourse",
+      "anchors": [
+        "tef6d2ac6710f3004",
+        "icourse.club/teacher/16981"
+      ]
     }
   ]
 }

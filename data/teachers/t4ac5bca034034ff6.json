@@ -204,6 +204,116 @@
       "id": "s9e9ce54cdcb289e9",
       "fetched_at": "2026-12-29T17:26:54.661Z",
       "content_hash": "e1c4c4b997ec09df64e9d86fc04a5db67e0a127667feab91d04dd467fddcc18c"
+    },
+    {
+      "url": "https://icourse.club/teacher/17070/",
+      "kind": "icourse",
+      "title": "吴思 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "吴思"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011I",
+          "url": "https://icourse.club/course/19244/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001101",
+          "url": "https://icourse.club/course/18356/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "聚合物光子材料",
+          "code": "CH5620701",
+          "url": "https://icourse.club/course/18462/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子化学",
+          "code": "02001102",
+          "url": "https://icourse.club/course/18683/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多组分高分子",
+          "code": "CHEM6410P01",
+          "url": "https://icourse.club/course/20757/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "聚合物光子学材料",
+          "code": "CHEM7009P01",
+          "url": "https://icourse.club/course/20762/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100197",
+          "url": "https://icourse.club/course/24041/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "聚合物光子学材料",
+          "code": "CHEM7009P01",
+          "url": "https://icourse.club/course/26645/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s64094e3687881b5b",
+      "fetched_at": "2026-12-31T20:26:54.266Z",
+      "content_hash": "97d1cde9d24cbd04a3c2deb6abddd7c114b806b01690db7b4c3bc9c6ba5b8d95",
+      "collector": "icourse",
+      "anchors": [
+        "t4ac5bca034034ff6",
+        "icourse.club/teacher/17070"
+      ]
     }
   ]
 }

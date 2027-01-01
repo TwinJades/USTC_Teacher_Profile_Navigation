@@ -17,9 +17,20 @@ export function ageGroup(year, now=new Date().getUTCFullYear()) {
 export function check(t) {
   const fail=why=>{throw Error(`${t.id} ${t.name}: ${why}`);};
   if(!/^t[a-f0-9]{16}$/.test(t.id)||!t.name?.trim()||!t.sources?.length)fail('无有效身份或来源');
-  for(const item of t.evidence??[]){
-    if(!item.type||!item.text?.trim()||!item.sources?.length)fail('事实缺少内容或来源');
+  function provenance(item){
+    if(!item.sources?.length)fail('事实缺少来源');
     for(const s of item.sources)if(!absolute(s.url)||!s.title||!Number.isFinite(Date.parse(s.fetched_at)))fail('事实来源无效');
+  }
+  const papers=new Set();
+  for(const p of t.publications??[]){
+    if(!p.id||papers.has(p.id)||!p.title?.trim()||(p.year!=null&&!Number.isInteger(p.year)))fail('论文标识、标题或年份无效');
+    papers.add(p.id);
+    provenance(p);
+  }
+  for(const item of t.evidence??[]){
+    if(!item.type||!item.text?.trim())fail('事实缺少内容');
+    if(item.publication_id&&!papers.has(item.publication_id))fail('事实引用不存在的论文');
+    provenance(item);
   }
   const seen=new Set();
   for(const s of t.sources){
@@ -36,6 +47,7 @@ export function project(t) {
   check(t);
   const result={id:t.id,name:t.name,sources:t.sources};
   if(t.evidence?.length)result.evidence=t.evidence;
+  if(t.publications?.length)result.publications=t.publications;
   const sorted=t.sources.toSorted((a,b)=>Number(a.kind==='admissions')-Number(b.kind==='admissions'));
   for(const k of arrays)result[k]=[...new Set(sorted.flatMap(s=>s.facts?.[k]??[]).filter(Boolean))];
   result.units=[...new Set(result.units.map(u=>aliases.get(u)??u).filter(u=>!/[（(][^）)]*$/.test(u)&&!(u.length===10&&!/(系|院|所|室|中心|处|校|部|站|局|台|馆|公司|）)$/.test(u))))];

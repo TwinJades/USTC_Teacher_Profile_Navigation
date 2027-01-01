@@ -142,6 +142,46 @@
       "anchors": [
         "t04503bc28f625de9"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18554/",
+      "kind": "icourse",
+      "title": "蒋诗威 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "蒋诗威"
+        ]
+      },
+      "courses": [
+        {
+          "name": "流体力学",
+          "code": "00700101",
+          "url": "https://icourse.club/course/26819/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "古气候学",
+          "code": "ATMO6108P01",
+          "url": "https://icourse.club/course/25144/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s575b4df95a690dc9",
+      "fetched_at": "2026-12-31T20:26:08.364Z",
+      "content_hash": "deefcc331f826ac5799247137c37385b123354d4fdde15863ca5d79e2904e52e",
+      "collector": "icourse",
+      "anchors": [
+        "t04503bc28f625de9",
+        "icourse.club/teacher/18554"
+      ]
     }
   ]
 }

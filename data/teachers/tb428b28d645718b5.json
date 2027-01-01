@@ -103,6 +103,118 @@
       "anchors": [
         "tb428b28d645718b5"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16533/",
+      "kind": "icourse",
+      "title": "王善勇 - USTC评课社区",
+      "id": "s993ff69a5577fe7d",
+      "fetched_at": "2026-12-31T23:34:36.367Z",
+      "content_hash": "6b0020e0cabd086c52953b86d6a2f35a9d1fe7cf76ab1771e593ce9c888f787b",
+      "facts": {
+        "names": [
+          "王善勇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wangshanyong/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生活中的公共事务",
+          "code": "HS164801",
+          "url": "https://icourse.club/course/24784/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 58
+        },
+        {
+          "name": "产业经济学",
+          "code": "01570401",
+          "url": "https://icourse.club/course/20475/",
+          "terms": [
+            "2024春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "公共财政与税收",
+          "code": "PADM6416P01",
+          "url": "https://icourse.club/course/20413/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "公共财政与税收",
+          "code": "PADM6110P01",
+          "url": "https://icourse.club/course/23132/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "学术规范和论文写作",
+          "code": "MPAD6007P06",
+          "url": "https://icourse.club/course/23717/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "公共政策分析",
+          "code": "MPAD6009P03",
+          "url": "https://icourse.club/course/26194/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生活中的公共事务",
+          "code": "HS164802",
+          "url": "https://icourse.club/course/26556/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "公共政策分析",
+          "code": "MPAD6009P01",
+          "url": "https://icourse.club/course/27151/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16533",
+        "tb428b28d645718b5"
+      ]
     }
   ]
 }

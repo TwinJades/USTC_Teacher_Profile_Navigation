@@ -1,79 +1,142 @@
-import {setTimeout as pause} from 'node:timers/promises';
-import {read,save} from './lib/store.mjs';
-import {stale} from './ai/version.mjs';
-import {withdrawnReview} from './lib/history.mjs';
-import {prepareCard,engine,evaluateCard,ratingRequest,rarityRequest,rarityVersion,cardRarity,reviewPlan} from './lib/card.mjs';
+import {setTimeout as sleep} from 'node:timers/promises';
+import {read,save,pool} from './lib/store.mjs';
+import {hash,page} from './lib/web.mjs';
+import {prepareCard,storedCard,cardLinks,engine,evaluateCard,candidates,representativeRequest,classroomKey} from './lib/card.mjs';
+import {feedbackForScore} from './collectors/reviews.mjs';
+import {discover,catalogFor,rankPages,linkRequest,reading} from './lib/card-reading.mjs';
 
-let next=0;
-async function judge(payload){
-  await pause(Math.max(0,next-Date.now()));
-  next=Date.now()+2100;
-  const res=await fetch('http://127.0.0.1:3425/v1/systemone',{method:'POST',redirect:'error',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(90000)});
-  if(!res.ok)throw Error(`Magpie HTTP ${res.status}`);
-  const result=await res.json();
-  if(result.model!==engine)throw Error(`返回模型不符：${result.model}`);
-  for(const [k,q] of Object.entries(payload.questions)){
-    const a=result.answers?.[k];
-    if(a?.type!==q.type || (q.type==='score'? !Number.isFinite(a.score)||a.score<0||a.score>4||!Number.isFinite(a.probabilities?.['未记载']):!Object.hasOwn(q.criteria,a.choice)))throw Error(`判断结果无效：${k}`);
-  }
-  return result;
-}
-async function assess(input,receipt,{axes,rarity}){
-  const {state,questions}=input.payload;
-  const basis={};
-  for(const i of axes){
-    const key='basis'+i;
-    const q=questions[key];
-    // Rotate the choice order on retries instead of replaying the exact request.
-    const options=Object.entries(q.criteria);
-    const offset=receipt.runs.length%options.length;
-    basis[key]={...q,criteria:Object.fromEntries([...options.slice(offset),...options.slice(0,offset)])};
-  }
-  const selection=axes.length?await judge({...input.payload,questions:basis}):null;
-  const ratings=selection?ratingRequest(input,selection).questions:{};
-  if(rarity){
-    const q=rarityRequest(input).questions.rarity;
-    const prompts=['','重新独立核对最高档是否有充分证据。','逐项排除证据不足的档位后再判断。'];
-    ratings.rarity={...q,instructions:prompts[receipt.rarity.runs.length]+q.instructions};
-  }
-  const rating=Object.keys(ratings).length?await judge({model:input.payload.model,state,questions:ratings}):null;
-  if(selection){
-    const answers={...selection.answers};
-    for(const i of axes){
-      const key='axis'+i;
-      if(rating?.answers[key])answers[key]=rating.answers[key];
+// Serialize admissions, not the network calls. A 429 pauses all branches in this process.
+export function scheduler(send,now=Date.now,delay=sleep){
+  let gate=Promise.resolve(),next=0,interval=2100,exhausted=false;
+  return async payload=>{
+    for(let attempt=0;;attempt++){
+      gate=gate.then(async()=>{
+        while(next>now())await delay(next-now());
+        next=now()+interval;
+      });
+      await gate;
+      if(exhausted)throw Error('Decision 额度已用尽');
+      const res=await send(payload);
+      if(res.status===422&&/budget has been exceeded/i.test(await res.clone().text())){
+        exhausted=true;
+        throw Error('Decision 额度已用尽');
+      }
+      if(res.status!==429){
+        if(res.ok)interval=Math.max(2100,interval-100);
+        return res;
+      }
+      const header=res.headers.get('retry-after');
+      const reset=!header&&(await res.clone().text()).match(/Limit resets at: (\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) UTC/);
+      const wait=header?(/^\d+$/.test(header)?Number(header)*1000:Date.parse(header)-now()):reset&&Date.parse(reset[1].replace(' ','T')+'Z')-now()+1000;
+      const backoff=Math.max(2100,wait>0?wait:5000*2**attempt);
+      next=Math.max(next,now()+backoff);interval=Math.min(10000,interval*1.5);
+      console.warn(`Decision 429，暂停 ${Math.ceil(backoff/1000)} 秒`);
+      if(attempt>=4)return res;
+      await res.body?.cancel();
     }
-    receipt.runs.push({model:engine,axes,answers,usage:[selection.usage,rating?.usage].filter(Boolean)});
-  }
-  if(rarity)receipt.rarity.runs.push({model:engine,answers:{rarity:rating.answers.rarity},...(!selection?{usage:rating.usage}:{})});
+  };
 }
-export async function scoreTeacher(t,s){
-  const {id}=t;
-  const input=prepareCard(t,s&&!withdrawnReview(t,s)?{...s,stale:stale(t,s)}:null,new Date().getUTCFullYear());
-  if(!input.blocks.length){console.log(t.name,id,'没有可评分材料，跳过');return;}
-  const file=`data/card-scores/${id}.json`;
-  let receipt=await read(file);
-  if(receipt?.version!==input.version)receipt={id,version:input.version,created:new Date().toISOString(),runs:[]};
-  const version=rarityVersion(input);
-  if(receipt.rarity?.version!==version)receipt.rarity={version,created:new Date().toISOString(),runs:[]};
-  for(;;){
-    const plan=reviewPlan(input,receipt.runs,receipt.rarity.runs);
-    if(!plan.axes.length&&!plan.rarity)break;
-    await assess(input,receipt,plan);
-    await save(file,receipt);
+const request=scheduler(body=>fetch('http://127.0.0.1:3425/v1/systemone',{method:'POST',redirect:'error',headers:{'Content-Type':'application/json'},body,signal:AbortSignal.timeout(180000)}));
+async function judge(file,payload){
+  const body=JSON.stringify(payload),fingerprint=hash(body);
+  const old=await read(file);
+  if(old?.fingerprint===fingerprint&&old.overflow)throw new RangeError('模型上下文超限');
+  if(old?.fingerprint===fingerprint&&old.model===engine)return old;
+  const res=await request(body);
+  if(!res.ok){
+    const detail=(await res.text()).replace(/[a-f0-9]{24,}/gi,'[redacted]').slice(0,350);
+    if(res.status===400&&/more than max_model_len=\d+|Packed D3 request exceeds max_model_len/i.test(detail)){
+      await save(file,{fingerprint,overflow:true});
+      throw new RangeError('模型上下文超限');
+    }
+    throw Error(`Magpie HTTP ${res.status}: ${detail}`);
   }
-  const {axes}=evaluateCard(input,receipt.runs);
-  const rarity=cardRarity(id,input,receipt.rarity);
-  await save(`.task-work/card-audit/${id}.json`,{id,version,...rarity});
-  console.log(t.name,id,axes.map(a=>a.label+':'+(a.value??a.reason)),rarity);
+  const {model,answers,usage}=await res.json();
+  if(model!==engine)throw Error(`返回模型不符：${model}`);
+  for(const [k,q] of Object.entries(payload.questions)){
+    const a=answers?.[k];
+    if(a?.type!==q.type||!Number.isFinite(a.confidence)||a.confidence<0||a.confidence>1||
+      (q.type==='choice'&&!Object.hasOwn(q.criteria,a.choice)))throw Error(`判断结果无效：${k}`);
+    if(q.type==='score'&&(!Number.isFinite(a.score)||a.score<0||a.score>4||q.criteria.some(label=>{
+      const p=a.probabilities?.[label];return !Number.isFinite(p)||p<0||p>1;
+    })))throw Error(`评分无效：${k}`);
+  }
+  const result={model,answers,usage,fingerprint};
+  await save(file,result);return result;
 }
 
+async function assess(file,name,archive,ranked,payload){
+  for(const budget of [60000,54000,46000,36000]){
+    const {state,used}=reading(name,archive,ranked,budget);
+    try{
+      const result=await judge(`${file}-${budget}.json`,payload(state));
+      await save(`${file}-read.json`,{budget,used,usage:result.usage});
+      return result;
+    }catch(error){if(!(error instanceof RangeError)||budget===36000)throw error;}
+  }
+}
+
+export async function scoreTeacher(t,s,{refresh=false,published=false}={}){
+  const {id,name}=t,file=`data/card-scores/${id}.json`;
+  const previous=await read(file);
+  const feedback=await feedbackForScore(t,s);
+  const feedbackHash=hash(JSON.stringify(feedback));
+  const comments=feedback.length?catalogFor(name,feedback).rows.map(row=>({...row,required:true,priority:4})):[];
+  if(!refresh&&previous?.feedbackHash===feedbackHash&&storedCard(t,s,previous)?.pending===false){console.log(name,'复用已有回执');return;}
+  const input=prepareCard(t,s);
+  const { [classroomKey]:classroom,...questions }=input.payload.questions;
+  const dir=`.task-work/card-audit/web/${id}/${input.version}`;
+  const links=cardLinks(t,s);
+  const fresh=new Set(refresh||published||previous?links.map(l=>l.url):[]);
+  const {pages,failed}=await discover(t,links,url=>page(url,{refresh:fresh.has(url)}));
+  if(previous&&failed.some(f=>fresh.has(f.url)&&links.some(l=>l.required&&l.url===f.url)))throw Error('必读来源抓取不完整，保留旧回执');
+  if(!pages.length&&!input.blocks.length)throw Error('没有可评分材料');
+  const {rows,state}=catalogFor(name,pages);
+  const catalog=rows.map(({key,url,title,required,text,tokens})=>({key,url,title,required,hash:hash(text),tokens:tokens.length}));
+  await save(`${dir}/sources.json`,{catalog,failed});
+  console.log(name,'可读页面',pages.length,'抓取失败',failed.length);
+  const priorities={};
+  for(let start=0;start<rows.length;start+=24){
+    const pick=await judge(`${dir}/link1-${start}.json`,linkRequest(state,rows.slice(start,start+24)));
+    Object.assign(priorities,pick.answers);
+  }
+  const ranked=rankPages(rows,priorities);
+  if(!input.blocks.length&&!ranked.some(p=>p.required||p.priority>=.5))throw Error('选链后无有效正文');
+  const run=await assess(`${dir}/score1`,name,input.payload.state,ranked,state=>({...input.payload,state,questions}));
+  if(feedback.length){
+    const opinions=await assess(`${dir}/feedback1`,name,'以下仅为学生亲历反馈，不是科研或教学业绩。',comments,state=>({model:input.payload.model,state,questions:{[classroomKey]:classroom}}));
+    run.answers[classroomKey]=opinions.answers[classroomKey];
+  }
+  const runs=[run],pool=candidates(runs),overview=ranked;
+  if(comments.length)overview.unshift(...comments);
+  const final=pool.length?await assess(`${dir}/final`,name,input.payload.state,overview,state=>representativeRequest(state,pool)):{answers:{}};
+  const receipt={id,version:input.version,identity:input.identity,materials:input.materials,asOf:input.period.to,created:new Date().toISOString(),feedbackCount:feedback.length,feedbackHash,runs,final};
+  const card=evaluateCard(input,receipt);
+  if(!card)throw Error('评分回执不完整，保留旧版');
+  await save(file,receipt);
+  console.log(name,id,`${pool.length} 项单轮判断`,card.axes.map(a=>a.label+':'+(a.value??'?')),card.grade??'?');
+}
+
+export async function runBatch(ids,run){
+  let paused=false;
+  await pool(ids,5,async id=>{
+    if(paused)return;
+    try{await run(id);}
+    catch(error){
+      if(error.message==='Decision 额度已用尽')paused=true;
+      console.error(id,error);process.exitCode=1;
+    }
+  });
+}
 if(import.meta.main){
-  const ids=[...new Set(process.argv.slice(2))];
-  if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('npm run score -- 教师ID [教师ID …]');
-  for(const id of ids){
+  const args=process.argv.slice(2),refresh=args.includes('--refresh');
+  const ids=args.includes('--pending')?await read('.task-work/card-audit/pending.json'):[...new Set(args.filter(x=>x!=='--refresh'))];
+  if(!ids)throw Error('请先运行 npm run build 生成待补评清单');
+  if(args.includes('--pending')&&!ids.length){console.log('没有待补评档案');process.exit(0);}
+  if(!ids.length||ids.some(id=>!/^t[0-9a-f]{16}$/.test(id)))throw Error('npm run score -- [--refresh] 教师ID [教师ID …]');
+  await runBatch(ids,async id=>{
     const t=await read(`data/teachers/${id}.json`);
     if(!t)throw Error(`无档案 ${id}`);
-    await scoreTeacher(t,await read(`data/summaries/${id}.json`));
-  }
+    await scoreTeacher(t,await read(`data/summaries/${id}.json`),{refresh});
+  });
 }

@@ -381,6 +381,36 @@
         "tb3c344b2648d46ff",
         "pi-review.com/pis/8976"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/shibaosen/zh_CN/skxx/213458/list/index.htm",
+      "title": "史保森 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s2dba2c2d901d598e",
+      "fetched_at": "2026-12-31T20:24:03.467Z",
+      "content_hash": "5fd3e6d81351b5861fc4b49518f5fb50d03ff467a482f4e14cd08dfe0fb71070",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/shibaosen/zh_CN/skxx/213458/content/1941.htm",
+          "name": "光学与原子物理",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/shibaosen/zh_CN/skxx/213458/content/1940.htm",
+          "name": "非线性光学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/shibaosen/zh_CN/skxx/213458/content/1939.htm",
+          "name": "光学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

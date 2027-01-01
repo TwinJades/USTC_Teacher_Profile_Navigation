@@ -256,6 +256,117 @@
       "id": "s2e78e75354db9777",
       "fetched_at": "2026-12-29T17:33:48.209Z",
       "content_hash": "d04fdb406ed653710166fc449b406419c1c1eed5bb2a1eed2cb17bbc6f181653"
+    },
+    {
+      "url": "https://icourse.club/teacher/17891/",
+      "kind": "icourse",
+      "title": "郝记华 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "郝记华"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100104",
+          "url": "https://icourse.club/course/23581/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "天体生物学",
+          "code": "PLNT300601",
+          "url": "https://icourse.club/course/23638/",
+          "terms": [
+            "2026春",
+            "2023秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "同位素地球化学",
+          "code": "00711502",
+          "url": "https://icourse.club/course/22460/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学基础讲座",
+          "code": "PLNT7901P01",
+          "url": "https://icourse.club/course/25057/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学基础讲座",
+          "code": "PLNT7901P01",
+          "url": "https://icourse.club/course/25581/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学基础讲座",
+          "code": "PLNT7901P01",
+          "url": "https://icourse.club/course/26588/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天体生物学",
+          "code": "GEOP401401",
+          "url": "https://icourse.club/course/24772/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200235",
+          "url": "https://icourse.club/course/25260/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行星科学综合实习",
+          "code": "PLNT300701",
+          "url": "https://icourse.club/course/27301/",
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s3b86c56bf5785ea2",
+      "fetched_at": "2026-12-31T20:26:24.560Z",
+      "content_hash": "8611164a01aa9826d21c6b82cdfe93330cd5c358587c83f96b38552e9584355e",
+      "collector": "icourse",
+      "anchors": [
+        "t27ec7fbb4f5d23b9",
+        "icourse.club/teacher/17891"
+      ]
     }
   ]
 }

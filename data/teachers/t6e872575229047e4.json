@@ -221,6 +221,275 @@
         "t6e872575229047e4",
         "pi-review.com/pis/8639"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/list/index.htm",
+      "title": "黄金水 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s8f26145c42dc31b8",
+      "fetched_at": "2026-12-31T20:22:06.031Z",
+      "content_hash": "b08422b994868913232fc9a6fe11f6e73cadb34ebc048ced12ca97024adbd2b7",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/content/1085.htm",
+          "name": "地球动力学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/content/1084.htm",
+          "name": "重力与固体潮",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/content/1083.htm",
+          "name": "地球科学概论",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/content/1082.htm",
+          "name": "地球物理与地球演化",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/skxx/106546/content/1081.htm",
+          "name": "固体地球物理概论",
+          "code": "",
+          "terms": []
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/290/",
+      "kind": "icourse",
+      "title": "黄金水 - USTC评课社区",
+      "id": "sf7bf0db51f252e57",
+      "fetched_at": "2026-12-31T23:17:49.536Z",
+      "content_hash": "b918241bad0bd3d7f0cf56ff551e987f991772343f40462e8aa83de9363cbe9c",
+      "facts": {
+        "names": [
+          "黄金水"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangjinshui/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "地球物理与地球演化",
+          "code": "ESS150901",
+          "url": "https://icourse.club/course/21291/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "地球科学概论I",
+          "code": "00731001",
+          "url": "https://icourse.club/course/1507/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "地球物理与地球演化",
+          "code": "ESS150901",
+          "url": "https://icourse.club/course/20518/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "地球科学研究方法",
+          "code": "GEPH6405P01",
+          "url": "https://icourse.club/course/22847/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "重力与固体潮",
+          "code": "GEOP300301",
+          "url": "https://icourse.club/course/6579/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "地球和空间科学概论",
+          "code": "ESS200101",
+          "url": "https://icourse.club/course/19890/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "地球和空间科学概论",
+          "code": "ESS200101",
+          "url": "https://icourse.club/course/20794/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "地球和空间科学基础",
+          "code": "ESS200601",
+          "url": "https://icourse.club/course/22015/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "固体地球物理导论",
+          "code": "00724101",
+          "url": "https://icourse.club/course/1369/",
+          "terms": [
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球动力学",
+          "code": "GP1520201",
+          "url": "https://icourse.club/course/1466/",
+          "terms": [
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理和地球演化",
+          "code": "007X0701",
+          "url": "https://icourse.club/course/1483/",
+          "terms": [
+            "2014春",
+            "2012春",
+            "2010春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球科学概论野外实习",
+          "code": "007322",
+          "url": "https://icourse.club/course/13051/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BC",
+          "url": "https://icourse.club/course/18191/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理与地球演化",
+          "code": "ESS150901",
+          "url": "https://icourse.club/course/20057/",
+          "terms": [
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球物理学进展",
+          "code": "GEPH6419P01",
+          "url": "https://icourse.club/course/20340/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球科学研究方法",
+          "code": "GEPH6405P01",
+          "url": "https://icourse.club/course/21566/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10018W",
+          "url": "https://icourse.club/course/23918/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国区域大地构造学",
+          "code": "00704801",
+          "url": "https://icourse.club/course/25095/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "野外与实践",
+          "code": "20870301",
+          "url": "https://icourse.club/course/26861/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/290",
+        "t6e872575229047e4"
+      ]
     }
   ]
 }

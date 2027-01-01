@@ -182,6 +182,127 @@
         "tf67336fc77005bc3",
         "email:xiaohua-xu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/list/index.htm",
+      "title": "许效华 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s78f092c9242f4f97",
+      "fetched_at": "2026-12-31T20:25:57.654Z",
+      "content_hash": "3437bb431ebbd18d8af35c8df06a0f530ed2a443d282ac28696e21edf46582fe",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3439.htm",
+          "name": "空间大地测量",
+          "code": "",
+          "terms": [
+            "2023-2024 春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/xiaohuaxu/zh_CN/skxx/988110/content/3438.htm",
+          "name": "地球物理进展",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18112/",
+      "kind": "icourse",
+      "title": "许效华 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "许效华"
+        ]
+      },
+      "courses": [
+        {
+          "name": "地球物理程序设计",
+          "code": "GEOP401601",
+          "url": "https://icourse.club/course/24773/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "地球物理学进展",
+          "code": "GEPH6419P01",
+          "url": "https://icourse.club/course/23640/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "地球物理基础实习",
+          "code": "ESS300401",
+          "url": "https://icourse.club/course/24475/",
+          "terms": [
+            "2025夏",
+            "2024夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "空间大地测量",
+          "code": "GEPH6421P01",
+          "url": "https://icourse.club/course/24535/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10010Q",
+          "url": "https://icourse.club/course/24740/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "空间大地测量",
+          "code": "GEPH6421P01",
+          "url": "https://icourse.club/course/24233/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "信号分析与数据处理",
+          "code": "00727801",
+          "url": "https://icourse.club/course/23832/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "sa954d6761bca1d60",
+      "fetched_at": "2026-12-31T20:29:22.645Z",
+      "content_hash": "6dc3951f717192b0b4d97248d4f0ae9ad426e8ae1a5a074bc50cfcb297056298",
+      "collector": "icourse",
+      "anchors": [
+        "tf67336fc77005bc3",
+        "icourse.club/teacher/18112"
+      ]
     }
   ]
 }

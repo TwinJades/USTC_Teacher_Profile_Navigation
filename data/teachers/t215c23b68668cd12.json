@@ -40,6 +40,127 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0601/c31000a556942/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14486/",
+      "kind": "icourse",
+      "title": "陈松 - USTC评课社区",
+      "id": "s696e0840806334d6",
+      "fetched_at": "2026-12-31T21:59:59.111Z",
+      "content_hash": "96b2d07ec969262465147cca09f49215bd9ae149b3dc607715c83e1f0949e6a4",
+      "facts": {
+        "names": [
+          "陈松"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://sme.ustc.edu.cn/2022/0601/c31000a556942/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数字系统设计自动化",
+          "code": "ELEC6206P01",
+          "url": "https://icourse.club/course/20329/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "工程硕士专业英语",
+          "code": "G02300101",
+          "url": "https://icourse.club/course/2218/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "超大规模集成电路设计优化",
+          "code": "ESB531701",
+          "url": "https://icourse.club/course/6400/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路自动化设计方法",
+          "code": "02324301",
+          "url": "https://icourse.club/course/6788/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101185",
+          "url": "https://icourse.club/course/12494/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语",
+          "code": "G085200304",
+          "url": "https://icourse.club/course/18781/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路自动化设计方法",
+          "code": "02324301",
+          "url": "https://icourse.club/course/21840/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "集成电路自动化设计",
+          "code": "IC400101",
+          "url": "https://icourse.club/course/23658/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14486",
+        "t215c23b68668cd12"
+      ]
     }
   ]
 }

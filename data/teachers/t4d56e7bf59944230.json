@@ -222,6 +222,124 @@
       "anchors": [
         "t4d56e7bf59944230"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17571/",
+      "kind": "icourse",
+      "title": "肖石燕 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "肖石燕"
+        ]
+      },
+      "courses": [
+        {
+          "name": "高聚物的力学性能",
+          "code": "CHEM6421P01",
+          "url": "https://icourse.club/course/22273/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高分子物理",
+          "code": "02012501",
+          "url": "https://icourse.club/course/25121/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高分子物理实验",
+          "code": "02001501",
+          "url": "https://icourse.club/course/23455/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理",
+          "code": "02012502",
+          "url": "https://icourse.club/course/24094/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理实验",
+          "code": "02001501",
+          "url": "https://icourse.club/course/24621/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高聚物的力学性能",
+          "code": "CHEM6421P01",
+          "url": "https://icourse.club/course/23519/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理化学",
+          "code": "CHEM6035P01",
+          "url": "https://icourse.club/course/21525/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理化学B",
+          "code": "00305601",
+          "url": "https://icourse.club/course/23031/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理实验",
+          "code": "02001501",
+          "url": "https://icourse.club/course/26281/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子物理实验",
+          "code": "02001501",
+          "url": "https://icourse.club/course/26849/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5a414f3f898f74fa",
+      "fetched_at": "2026-12-31T20:26:54.270Z",
+      "content_hash": "cfecc78448a66d981b0ba2f01203479253578169387faae73926e8c8fb907aa4",
+      "collector": "icourse",
+      "anchors": [
+        "t4d56e7bf59944230",
+        "icourse.club/teacher/17571"
+      ]
     }
   ]
 }

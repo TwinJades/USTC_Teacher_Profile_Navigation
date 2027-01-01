@@ -311,6 +311,163 @@
         "t5085d5c64d751f48",
         "pi-review.com/pis/6827"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15093/",
+      "kind": "icourse",
+      "title": "李向阳 - USTC评课社区",
+      "id": "sa16706114ac6a608",
+      "fetched_at": "2026-12-31T22:24:47.105Z",
+      "content_hash": "53972f9a85ab6164e53314aa44357e79b8c27497bc90d448fa494d9a0b9ce788",
+      "facts": {
+        "names": [
+          "李向阳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xiangyangli/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "大数据隐私",
+          "code": "COMP7216P01",
+          "url": "https://icourse.club/course/20765/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数据中的经济学和隐私",
+          "code": "CS0517701",
+          "url": "https://icourse.club/course/13444/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "算法基础",
+          "code": "01114601",
+          "url": "https://icourse.club/course/18315/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 57
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "CS06201A01",
+          "url": "https://icourse.club/course/13378/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算经济学",
+          "code": "COMP6220P01",
+          "url": "https://icourse.club/course/20313/",
+          "terms": [
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000001L01",
+          "url": "https://icourse.club/course/13954/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算思维导引",
+          "code": "CS151101",
+          "url": "https://icourse.club/course/20042/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据中的经济学和隐私",
+          "code": "CS05177",
+          "url": "https://icourse.club/course/12529/",
+          "terms": [
+            "2018春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101198",
+          "url": "https://icourse.club/course/13660/",
+          "terms": [
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "CS06201a",
+          "url": "https://icourse.club/course/13887/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013M",
+          "url": "https://icourse.club/course/23594/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "网络计算与高效算法",
+          "code": "COMP7203P01",
+          "url": "https://icourse.club/course/20768/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15093",
+        "t5085d5c64d751f48"
+      ]
     }
   ]
 }

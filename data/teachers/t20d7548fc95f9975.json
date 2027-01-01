@@ -244,6 +244,36 @@
         "t20d7548fc95f9975",
         "email:songsongtang@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19186/",
+      "kind": "icourse",
+      "title": "唐颂颂 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "唐颂颂"
+        ]
+      },
+      "courses": [
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN7403P05",
+          "url": "https://icourse.club/course/26991/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s28df3891c96cb1fa",
+      "fetched_at": "2026-12-31T20:26:19.060Z",
+      "content_hash": "58444602aa416579cdd32dac71a1d7979ae3d611be1f4012004a1d6942e6fa7e",
+      "collector": "icourse",
+      "anchors": [
+        "t20d7548fc95f9975",
+        "icourse.club/teacher/19186"
+      ]
     }
   ]
 }

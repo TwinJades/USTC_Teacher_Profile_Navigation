@@ -218,6 +218,90 @@
       "anchors": [
         "t7c1067b0d1866887"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18951/",
+      "kind": "icourse",
+      "title": "康奇宇 - USTC评课社区",
+      "id": "sf6587e8fc5527993",
+      "fetched_at": "2026-12-31T23:28:32.741Z",
+      "content_hash": "14bb283503b9f9e9cb204509eeb1dcbe8bf084abf8f40545a2f63ea673bb5c25",
+      "facts": {
+        "names": [
+          "康奇宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/kangqiyu"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数字图像处理B",
+          "code": "21070801",
+          "url": "https://icourse.club/course/25813/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "深度学习",
+          "code": "DSCI6002P01",
+          "url": "https://icourse.club/course/26127/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能原理与应用",
+          "code": "ISTE6401Q01",
+          "url": "https://icourse.club/course/26683/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B02",
+          "url": "https://icourse.club/course/26875/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014N",
+          "url": "https://icourse.club/course/27044/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能原理与应用",
+          "code": "ISTE6401Q01",
+          "url": "https://icourse.club/course/27072/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18951",
+        "t7c1067b0d1866887"
+      ]
     }
   ]
 }

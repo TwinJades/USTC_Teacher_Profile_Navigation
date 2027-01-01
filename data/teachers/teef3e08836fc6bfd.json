@@ -200,6 +200,105 @@
       "anchors": [
         "teef3e08836fc6bfd"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15433/",
+      "kind": "icourse",
+      "title": "王征飞 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王征飞"
+        ]
+      },
+      "courses": [
+        {
+          "name": "高等固体物理",
+          "code": "PHYS6201P01",
+          "url": "https://icourse.club/course/21645/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "化学物理进展",
+          "code": "003145",
+          "url": "https://icourse.club/course/13048/",
+          "terms": [
+            "2018春",
+            "2016春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100181",
+          "url": "https://icourse.club/course/19301/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200202",
+          "url": "https://icourse.club/course/20128/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高等固体物理",
+          "code": "PHYS6201P01",
+          "url": "https://icourse.club/course/19778/",
+          "terms": [
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010117Z",
+          "url": "https://icourse.club/course/18153/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s4f5dc29d524ff719",
+      "fetched_at": "2026-12-31T20:29:21.515Z",
+      "content_hash": "723f6c6ec609b956cd4d8f6f82d3b5980e3aec409378b6dd6924ddfa913c587a",
+      "collector": "icourse",
+      "anchors": [
+        "teef3e08836fc6bfd",
+        "icourse.club/teacher/15433"
+      ]
     }
   ]
 }

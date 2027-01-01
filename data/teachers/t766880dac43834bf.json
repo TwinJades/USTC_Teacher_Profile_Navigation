@@ -223,6 +223,121 @@
       "anchors": [
         "t766880dac43834bf"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15213/",
+      "kind": "icourse",
+      "title": "陈力 - USTC评课社区",
+      "id": "sc7b528abe4410f3f",
+      "fetched_at": "2026-12-31T20:31:18.245Z",
+      "content_hash": "a393b19cb40b1db2fc1015e0f74b7cd423ad48ad7ac6dbe2ff3d3902a13d427a",
+      "facts": {
+        "names": [
+          "陈力"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~chenli87/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "通信网络与交换",
+          "code": "00619701",
+          "url": "https://icourse.club/course/18294/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012N",
+          "url": "https://icourse.club/course/20847/",
+          "terms": [
+            "2026秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "矩阵分析与应用",
+          "code": "INFO6101P05",
+          "url": "https://icourse.club/course/20347/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 52
+        },
+        {
+          "name": "数字信号处理",
+          "code": "00618702",
+          "url": "https://icourse.club/course/23433/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "数字信号处理",
+          "code": "00618702",
+          "url": "https://icourse.club/course/24597/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "数字信号处理",
+          "code": "00618701",
+          "url": "https://icourse.club/course/24596/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数字信号处理A",
+          "code": "EE200902",
+          "url": "https://icourse.club/course/25882/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "通信网络与交换",
+          "code": "00619701",
+          "url": "https://icourse.club/course/18850/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15213",
+        "t766880dac43834bf"
+      ]
     }
   ]
 }

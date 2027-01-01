@@ -101,6 +101,64 @@
         "college:物理学院:郑奇靖:zqj@ustc.edu.cn",
         "email:zqj@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18042/",
+      "kind": "icourse",
+      "title": "郑奇靖 - USTC评课社区",
+      "id": "s6ab99c2ae2d1d638",
+      "fetched_at": "2026-12-31T23:13:38.741Z",
+      "content_hash": "1982d2a287bdab356f9ce5e6ca01f636168af45e229404cd00d9030d9cb80ed6",
+      "facts": {
+        "names": [
+          "郑奇靖"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~zqj/about/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "固体物理B",
+          "code": "02211801",
+          "url": "https://icourse.club/course/24101/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200102",
+          "url": "https://icourse.club/course/26514/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200104",
+          "url": "https://icourse.club/course/23030/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18042",
+        "tb428b1eec6b0740c"
+      ]
     }
   ]
 }

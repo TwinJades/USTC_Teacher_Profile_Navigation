@@ -59,6 +59,62 @@
         "tf132275da20ecc9d",
         "pi-review.com/pis/13120"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18545/",
+      "kind": "icourse",
+      "title": "王翔宇 - USTC评课社区",
+      "id": "sfad6ffd0eeda1144",
+      "fetched_at": "2027-01-01T00:51:45.900Z",
+      "content_hash": "38a1edffe0557bad337ad90c3db602be87ed40a6208c2abb8e8271f6111a599a",
+      "facts": {
+        "names": [
+          "王翔宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2023/1020/c23240a615267/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数据库系统及应用",
+          "code": "01114703",
+          "url": "https://icourse.club/course/26265/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数据库系统及应用",
+          "code": "01114702",
+          "url": "https://icourse.club/course/25106/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "信号与信息处理",
+          "code": "COMP6214P01",
+          "url": "https://icourse.club/course/25184/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18545",
+        "tf132275da20ecc9d"
+      ]
     }
   ]
 }

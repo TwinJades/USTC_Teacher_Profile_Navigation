@@ -248,6 +248,170 @@
         "tc71d365c646a35a6",
         "pi-review.com/pis/8594"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1681/",
+      "kind": "icourse",
+      "title": "夏琼霞 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "夏琼霞"
+        ]
+      },
+      "courses": [
+        {
+          "name": "岩石学",
+          "code": "GEOL300301",
+          "url": "https://icourse.club/course/24766/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "地球的物理和化学高级讲座",
+          "code": "GEOL7402P01",
+          "url": "https://icourse.club/course/18484/",
+          "terms": [
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球的物理和化学高级讲座",
+          "code": "GEOL7402P01",
+          "url": "https://icourse.club/course/20891/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "变质岩石学",
+          "code": "00729101",
+          "url": "https://icourse.club/course/1282/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2015春",
+            "2014春",
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普通地质学野外实习",
+          "code": "00731201",
+          "url": "https://icourse.club/course/18299/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "岩石学",
+          "code": "GEOL300301",
+          "url": "https://icourse.club/course/22001/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "岩石学",
+          "code": "GEOL300301",
+          "url": "https://icourse.club/course/25743/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "岩石学",
+          "code": "GEOL300301",
+          "url": "https://icourse.club/course/27056/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普通地质学野外实习",
+          "code": "00731202",
+          "url": "https://icourse.club/course/18974/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "汇聚板块边缘地球化学",
+          "code": "GEOL6404P01",
+          "url": "https://icourse.club/course/21562/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "变质岩石学",
+          "code": "00729101",
+          "url": "https://icourse.club/course/20650/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "变质岩石学",
+          "code": "00729101",
+          "url": "https://icourse.club/course/21088/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "成因矿物学",
+          "code": "GEOL6201P01",
+          "url": "https://icourse.club/course/2576/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "成因矿物学",
+          "code": "GEOL6201P01",
+          "url": "https://icourse.club/course/25653/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9310d88cd019adf1",
+      "fetched_at": "2026-12-31T20:28:39.470Z",
+      "content_hash": "c7f92937b4edb7fc9f88ac17bb47a3a5e247e8f1e5fd2ba647750fe06ce4993e",
+      "collector": "icourse",
+      "anchors": [
+        "tc71d365c646a35a6",
+        "icourse.club/teacher/1681"
+      ]
     }
   ]
 }

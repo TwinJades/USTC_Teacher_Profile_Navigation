@@ -215,6 +215,66 @@
       "anchors": [
         "t2722951a05788c5a"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/list/index.htm",
+      "title": "蒋琰 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sb165817a73ca391c",
+      "fetched_at": "2026-12-31T20:19:11.918Z",
+      "content_hash": "306f22c5d17e7239e50cd56715f30a921a544d67504de6f2632a8cc61f12073f",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1353.htm",
+          "name": "SS20: Numerical Methods for Nonlinear Hyperbolic Equations (MA05139.01)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1352.htm",
+          "name": "SS20: Computational Methods(B) (001511.07)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1351.htm",
+          "name": "FS19: Computational Methods(B) (001511.07)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1350.htm",
+          "name": "SS19: Computational Methods(B) (001511.07)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1349.htm",
+          "name": "SS19: Selected Topic in Scientific Computing (MA06008.01)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1348.htm",
+          "name": "SS18: A Survey of Calculus (MTH 124)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1347.htm",
+          "name": "FS16: Calculus I (MTH 132)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiangyan/zh_CN/skxx/101874/content/1346.htm",
+          "name": "SS16: Calculus I (MTH 132)",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

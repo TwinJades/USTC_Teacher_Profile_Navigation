@@ -185,6 +185,42 @@
         "t6be83cce376fcd54",
         "pi-review.com/pis/8941"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/list/index.htm",
+      "title": "崔华 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s91c1bb6000d8c6c3",
+      "fetched_at": "2026-12-31T20:21:51.718Z",
+      "content_hash": "d7e399e6c68e6efa74d45798f6573d15569f2cb6d8219a484b5be95d5c165866",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/content/1236.htm",
+          "name": "当代分析科学（研究生课程）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/content/1235.htm",
+          "name": "分子光谱分析进展（研究生课程）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/content/1234.htm",
+          "name": "高等分析方法（本科生课程）",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/cuihua/zh_CN/skxx/139026/content/1233.htm",
+          "name": "仪器分析（本科生课程）",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

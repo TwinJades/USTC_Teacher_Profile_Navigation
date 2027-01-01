@@ -141,6 +141,39 @@
       "anchors": [
         "t8eefeda6df56b24e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18121/",
+      "kind": "icourse",
+      "title": "刘伟杰 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘伟杰"
+        ]
+      },
+      "courses": [
+        {
+          "name": "矩阵分析与应用",
+          "code": "INFO6101P01",
+          "url": "https://icourse.club/course/23659/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 7
+        }
+      ],
+      "id": "s8c3e72c6b1354077",
+      "fetched_at": "2026-12-31T20:27:49.047Z",
+      "content_hash": "821cd42ac9ad2f4ddbf4624eef35e259411c94e601df09c50fac40ea95cdac72",
+      "collector": "icourse",
+      "anchors": [
+        "t8eefeda6df56b24e",
+        "icourse.club/teacher/18121"
+      ]
     }
   ]
 }

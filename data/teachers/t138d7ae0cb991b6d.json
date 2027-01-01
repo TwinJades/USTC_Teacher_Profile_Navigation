@@ -203,6 +203,42 @@
       "anchors": [
         "t138d7ae0cb991b6d"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/chenrenjie/zh_CN/skxx/30258/list/index.htm",
+      "title": "陈仁杰 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "scccbaabadd806226",
+      "fetched_at": "2026-12-31T20:18:44.935Z",
+      "content_hash": "25e17502704a763bfe7671ae6b8851fa932d71e5cd3110f9190ffec0b2f6af7c",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/chenrenjie/zh_CN/skxx/30258/content/1294.htm",
+          "name": "Summer School for Advances in Computer Graphics 2021 (计算机图形学前沿进展)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenrenjie/zh_CN/skxx/30258/content/1293.htm",
+          "name": "Computer Graphics",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenrenjie/zh_CN/skxx/30258/content/1292.htm",
+          "name": "Computer Aided Geometric Design",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/chenrenjie/zh_CN/skxx/30258/content/1291.htm",
+          "name": "Computer Aided Geometric Design",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

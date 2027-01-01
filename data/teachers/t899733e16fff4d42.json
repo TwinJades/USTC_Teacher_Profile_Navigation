@@ -229,6 +229,112 @@
         "t899733e16fff4d42",
         "pi-review.com/pis/12463"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14937/",
+      "kind": "icourse",
+      "title": "李永坤 - USTC评课社区",
+      "id": "sbb7ede3fafe103e5",
+      "fetched_at": "2026-12-31T23:39:09.906Z",
+      "content_hash": "30e6abe92e4eb7444b06d773ec4d09c4f98b8a7179d563e051d8312ed633e5b8",
+      "facts": {
+        "names": [
+          "李永坤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~ykli/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117402",
+          "url": "https://icourse.club/course/13766/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 43
+        },
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117402",
+          "url": "https://icourse.club/course/21230/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117402",
+          "url": "https://icourse.club/course/26266/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "图论",
+          "code": "01104002",
+          "url": "https://icourse.club/course/13633/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "操作系统原理与设计",
+          "code": "01117402",
+          "url": "https://icourse.club/course/24485/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "存储与文件系统",
+          "code": "COMP6221P01",
+          "url": "https://icourse.club/course/22304/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/14030/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BO",
+          "url": "https://icourse.club/course/18201/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14937",
+        "t899733e16fff4d42"
+      ]
     }
   ]
 }

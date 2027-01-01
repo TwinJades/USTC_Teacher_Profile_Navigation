@@ -58,6 +58,169 @@
       "anchors": [
         "t5b5b018f1c6d50f9"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/880/",
+      "kind": "icourse",
+      "title": "王百宗 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王百宗"
+        ]
+      },
+      "courses": [
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A02",
+          "url": "https://icourse.club/course/19165/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 48
+        },
+        {
+          "name": "计算机程序设计",
+          "code": "CS100302",
+          "url": "https://icourse.club/course/25837/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "微波技术基础",
+          "code": "EE300301",
+          "url": "https://icourse.club/course/24520/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "天线技术基础",
+          "code": "00620301",
+          "url": "https://icourse.club/course/24598/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "微波电路原理与设计",
+          "code": "ELEC6415P01",
+          "url": "https://icourse.club/course/25507/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "电子技术实验III",
+          "code": "21007504",
+          "url": "https://icourse.club/course/24635/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "电子技术实验III",
+          "code": "21007508",
+          "url": "https://icourse.club/course/20230/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "微波技术基础",
+          "code": "EE300302",
+          "url": "https://icourse.club/course/24519/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "微波电路原理与设计",
+          "code": "ELEC6415P01",
+          "url": "https://icourse.club/course/24715/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "Java Web开发技术",
+          "code": "CS150901",
+          "url": "https://icourse.club/course/13739/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "电子技术实验III",
+          "code": "21007507",
+          "url": "https://icourse.club/course/20229/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子技术实验III",
+          "code": "21007502",
+          "url": "https://icourse.club/course/22692/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子技术实验III",
+          "code": "21007503",
+          "url": "https://icourse.club/course/23465/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天线技术基础",
+          "code": "00620301",
+          "url": "https://icourse.club/course/25759/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s41c32b119538ddf5",
+      "fetched_at": "2026-12-31T20:27:08.720Z",
+      "content_hash": "1616c6cf7bfeb9d2a6940de53cdc52802cd8ed3f9782883ba2fe573cf435effb",
+      "collector": "icourse",
+      "anchors": [
+        "t5b5b018f1c6d50f9",
+        "icourse.club/teacher/880"
+      ]
     }
   ]
 }

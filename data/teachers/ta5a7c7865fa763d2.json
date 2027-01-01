@@ -73,6 +73,73 @@
       "anchors": [
         "ta5a7c7865fa763d2"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18149/",
+      "kind": "icourse",
+      "title": "施炯 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "施炯"
+        ]
+      },
+      "courses": [
+        {
+          "name": "神经系统疾病",
+          "code": "MED301101",
+          "url": "https://icourse.club/course/24850/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经系统疾病",
+          "code": "MED301101",
+          "url": "https://icourse.club/course/25768/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经系统疾病",
+          "code": "MED301101",
+          "url": "https://icourse.club/course/27134/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学科研方法学",
+          "code": "CLIN6117P01",
+          "url": "https://icourse.club/course/23806/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学科研方法学",
+          "code": "CLIN6117P01",
+          "url": "https://icourse.club/course/24026/",
+          "terms": [
+            "2026夏",
+            "2023夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6b38427441455146",
+      "fetched_at": "2026-12-31T20:28:02.272Z",
+      "content_hash": "f611e9cce210faeba14b4909832293a669636b87d5a6e8aa7311648cccfef302",
+      "collector": "icourse",
+      "anchors": [
+        "ta5a7c7865fa763d2",
+        "icourse.club/teacher/18149"
+      ]
     }
   ]
 }

@@ -208,6 +208,30 @@
         "t7e2d0289f64aa5d9",
         "pi-review.com/pis/8626"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/jiaxiaofeng/zh_CN/skxx/997463/list/index.htm",
+      "title": "贾晓峰 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "scbdd1f96104f3721",
+      "fetched_at": "2026-12-31T20:22:33.263Z",
+      "content_hash": "a54f3bdb470bbba85e5e7573f6cccec117b451b58eb53698a2ce48abccc6b1b5",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/jiaxiaofeng/zh_CN/skxx/997463/content/1096.htm",
+          "name": "信号分析与数据处理",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/jiaxiaofeng/zh_CN/skxx/997463/content/1095.htm",
+          "name": "地震勘探引论",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

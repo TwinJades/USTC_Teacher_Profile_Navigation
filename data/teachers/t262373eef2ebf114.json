@@ -127,6 +127,160 @@
       "anchors": [
         "t262373eef2ebf114"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1229/",
+      "kind": "icourse",
+      "title": "张辉 - USTC评课社区",
+      "id": "sf73c9040880a9c01",
+      "fetched_at": "2026-12-31T22:05:11.141Z",
+      "content_hash": "6b3c22f4fe6ad4c4119b7aadb35764d0cec1df1458f8cdf8c2f6ec42567bf025",
+      "facts": {
+        "names": [
+          "张辉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/1203/c23239a462605/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "国产算力平台创新实践",
+          "code": "CS402901",
+          "url": "https://icourse.club/course/25716/",
+          "terms": [
+            "2025夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "国产算力平台创新实践",
+          "code": "CS402901",
+          "url": "https://icourse.club/course/27273/",
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115101",
+          "url": "https://icourse.club/course/18984/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算机组成原理",
+          "code": "01114501",
+          "url": "https://icourse.club/course/6250/",
+          "terms": [
+            "2014春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "嵌入式系统设计方法",
+          "code": "01118201",
+          "url": "https://icourse.club/course/2171/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "计算系统概论A",
+          "code": "CS1002A01",
+          "url": "https://icourse.club/course/20776/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 52
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A05",
+          "url": "https://icourse.club/course/26341/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "信息安全讨论班(Seminar)",
+          "code": "21001801",
+          "url": "https://icourse.club/course/554/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息网络中的安全模型研究",
+          "code": "011Y1601",
+          "url": "https://icourse.club/course/584/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "模拟与数字电路实验",
+          "code": "01115201",
+          "url": "https://icourse.club/course/3909/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机系统综合实验",
+          "code": "01117701",
+          "url": "https://icourse.club/course/12738/",
+          "terms": [
+            "2016夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115103",
+          "url": "https://icourse.club/course/18316/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BK",
+          "url": "https://icourse.club/course/23596/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1229",
+        "t262373eef2ebf114"
+      ]
     }
   ]
 }

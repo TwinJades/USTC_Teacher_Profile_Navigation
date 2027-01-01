@@ -367,6 +367,196 @@
         "tbe693689dc399ca0",
         "pi-review.com/pis/9111"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15484/",
+      "kind": "icourse",
+      "title": "查正军 - USTC评课社区",
+      "id": "s378a6eea99e732be",
+      "fetched_at": "2027-01-01T00:15:36.553Z",
+      "content_hash": "91c8b9a50908aa4266b537dc8f7184aab9fe4e202f992e49cd4e1f7c450393e3",
+      "facts": {
+        "names": [
+          "查正军"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://auto.ustc.edu.cn/2021/0510/c25976a484878/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/21844/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "计算机视觉",
+          "code": "CONT6407P01",
+          "url": "https://icourse.club/course/22306/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "HS152501",
+          "url": "https://icourse.club/course/14469/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "人工智能导论A",
+          "code": "AI2001A01",
+          "url": "https://icourse.club/course/25962/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "HS152503",
+          "url": "https://icourse.club/course/12909/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/25744/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007102",
+          "url": "https://icourse.club/course/14419/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE151101",
+          "url": "https://icourse.club/course/20784/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "人工智能导论",
+          "code": "21070701",
+          "url": "https://icourse.club/course/13728/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007103",
+          "url": "https://icourse.club/course/18087/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007102",
+          "url": "https://icourse.club/course/18694/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "21007107",
+          "url": "https://icourse.club/course/19829/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代信息技术概览",
+          "code": "EE400201",
+          "url": "https://icourse.club/course/21123/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "技术，财富与文明变迁",
+          "code": "210X0201",
+          "url": "https://icourse.club/course/12841/",
+          "terms": [
+            "2019春",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012L",
+          "url": "https://icourse.club/course/22038/",
+          "terms": [
+            "2026秋",
+            "2025春",
+            "2024秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机视觉",
+          "code": "CONT6407P01",
+          "url": "https://icourse.club/course/26124/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15484",
+        "tbe693689dc399ca0"
+      ]
     }
   ]
 }

@@ -189,6 +189,112 @@
         "t0eba53ef8a51f000",
         "pi-review.com/pis/9174"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/126/",
+      "kind": "icourse",
+      "title": "何力新 - USTC评课社区",
+      "id": "sf279e09812130e33",
+      "fetched_at": "2026-12-31T21:30:18.711Z",
+      "content_hash": "f75bfe11f9e9f386e83c5e0f1214b30ce749543524f9e756ec455bc76e12442f",
+      "facts": {
+        "names": [
+          "何力新"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/helixin/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "第一性原理计算方法及应用",
+          "code": "PHYS6658P01",
+          "url": "https://icourse.club/course/19608/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "固体物理C",
+          "code": "20300301",
+          "url": "https://icourse.club/course/1399/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "凝聚态物性导论：第一性原理方法",
+          "code": "03880801",
+          "url": "https://icourse.club/course/848/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101177",
+          "url": "https://icourse.club/course/3061/",
+          "terms": [
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101132",
+          "url": "https://icourse.club/course/12469/",
+          "terms": [
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理C",
+          "code": "20300301",
+          "url": "https://icourse.club/course/13714/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学人工智能",
+          "code": "COMP6400P01",
+          "url": "https://icourse.club/course/26958/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/126",
+        "t0eba53ef8a51f000"
+      ]
     }
   ]
 }

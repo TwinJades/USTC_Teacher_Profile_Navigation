@@ -256,6 +256,123 @@
       "anchors": [
         "tbe83bc218ddaae2e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18012/",
+      "kind": "icourse",
+      "title": "李阳 - USTC评课社区",
+      "id": "sf4ee6edabee0a56f",
+      "fetched_at": "2026-12-31T23:18:51.899Z",
+      "content_hash": "47e162c52eac2c2925cef2a7a5475b67d820b91ce224a7e1d54dcb101de31992",
+      "facts": {
+        "names": [
+          "李阳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~leeyoung1987"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学A（L）",
+          "code": "PHYS1001AL02",
+          "url": "https://icourse.club/course/22774/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A01",
+          "url": "https://icourse.club/course/22032/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "原子核物理导论",
+          "code": "PHYS6052P01",
+          "url": "https://icourse.club/course/24433/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470102",
+          "url": "https://icourse.club/course/23777/",
+          "terms": [
+            "2026夏",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A13",
+          "url": "https://icourse.club/course/21003/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "高能核物理实验前沿",
+          "code": "PHYS6453P01",
+          "url": "https://icourse.club/course/22959/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A04",
+          "url": "https://icourse.club/course/27214/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "力学A(L)",
+          "code": "PHYS1001AL02",
+          "url": "https://icourse.club/course/23209/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470123",
+          "url": "https://icourse.club/course/25428/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18012",
+        "tbe83bc218ddaae2e"
+      ]
     }
   ]
 }

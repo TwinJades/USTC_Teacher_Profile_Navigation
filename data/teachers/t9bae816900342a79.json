@@ -230,6 +230,30 @@
         "t9bae816900342a79",
         "pi-review.com/pis/9194"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/niuweixing/zh_CN/skxx/64050/list/index.htm",
+      "title": "钮卫星 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s198b5cd3472624ac",
+      "fetched_at": "2026-12-31T20:23:25.416Z",
+      "content_hash": "c583f064c688a5d14bd2eee654c2ee3cd3fb04413b3c6d11a56d77d20d7856f6",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/niuweixing/zh_CN/skxx/64050/content/1313.htm",
+          "name": "《天文学史》",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/niuweixing/zh_CN/skxx/64050/content/1312.htm",
+          "name": "《中国天文学史》",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

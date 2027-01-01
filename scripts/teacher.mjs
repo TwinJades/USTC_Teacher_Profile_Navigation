@@ -1,12 +1,14 @@
-import {records,save} from './lib/store.mjs';
+import {read,records,save} from './lib/store.mjs';
+import {reviewedCourseMetadata} from './lib/course-refresh.mjs';
 import {project} from './lib/views.mjs';
 import {makeSource,absolute} from './lib/web.mjs';
 import {reconcile} from './lib/registry.mjs';
 import {enrich} from './collectors/profile.mjs';
 import {teachingPages} from './collectors/teaching.mjs';
 import {collect} from './collectors/icourse.mjs';
+import {refreshReviews} from './collectors/reviews.mjs';
 import {spawnSync} from 'node:child_process';
-import {collectEvidence} from './collectors/evidence.mjs';
+import {refreshArchive} from './lib/archive.mjs';
 
 const args=process.argv.slice(2);
 const [query]=args;
@@ -42,10 +44,16 @@ if(matches.length>1){
   }
   const sources=new Map(t.sources.map(s=>[s.id,s]));
   for(const s of await teachingPages(t))sources.set(s.id,s);
-  for(const row of await collect([t],{onDiscovery(teacher,urls){teacher.icourse_candidates=urls;}}))sources.set(row.source.id,{...row.source,collector:'icourse',anchors:row.anchors});
+  const summary=await read(`data/summaries/${t.id}.json`);
+  const reviewed=await reviewedCourseMetadata(t,summary);
+  const rows=reviewed.length?reviewed:await collect([t],{onDiscovery(teacher,urls){teacher.icourse_candidates=urls;}});
+  for(const row of rows){
+    if(people.some(p=>p.id!==t.id&&p.sources.some(s=>s.url===row.source.url)))throw Error('评课教师页已归属其他档案，需人工核实');
+    sources.set(row.source.id,{...row.source,collector:'icourse',anchors:row.anchors});
+  }
   t.sources=[...sources.values()];
-  const result=await collectEvidence(t);
-  if(result.evidence.length||t.evidence)t.evidence=result.evidence;
+  await refreshReviews(t,summary);
+  await refreshArchive(t);
   project(t);
   await save(`data/teachers/${t.id}.json`,t);
   console.log(t.name,t.id,'来源数',t.sources.length);

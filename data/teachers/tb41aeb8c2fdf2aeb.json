@@ -150,6 +150,60 @@
         "tb41aeb8c2fdf2aeb",
         "email:hangyuzhan@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17633/",
+      "kind": "icourse",
+      "title": "杭雨霑 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "杭雨霑"
+        ]
+      },
+      "courses": [
+        {
+          "name": "大学生心理学",
+          "code": "HS153102",
+          "url": "https://icourse.club/course/23924/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153106",
+          "url": "https://icourse.club/course/21815/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "大学生心理学",
+          "code": "HS153111",
+          "url": "https://icourse.club/course/24536/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9c73f7c19a1f7114",
+      "fetched_at": "2026-12-31T20:28:21.563Z",
+      "content_hash": "f1298441e2cf3cb439f3a21d0f4c82f1dfcb3a92873d59a8024c24a65ad8f9d3",
+      "collector": "icourse",
+      "anchors": [
+        "tb41aeb8c2fdf2aeb",
+        "icourse.club/teacher/17633"
+      ]
     }
   ]
 }

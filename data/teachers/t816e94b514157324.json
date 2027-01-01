@@ -87,6 +87,146 @@
       "anchors": [
         "t816e94b514157324"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17001/",
+      "kind": "icourse",
+      "title": "王潇 - USTC评课社区",
+      "id": "s4ccfc21bb702cc50",
+      "fetched_at": "2026-12-31T22:39:49.511Z",
+      "content_hash": "463fbacca33bfe309e3107ece72ccd9fea886823c14ebee30f542cbc3d7c662b",
+      "facts": {
+        "names": [
+          "王潇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~iriswx/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "国际金融(英)",
+          "code": "017046E01",
+          "url": "https://icourse.club/course/23174/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "国际金融（英）",
+          "code": "017046E01",
+          "url": "https://icourse.club/course/18038/",
+          "terms": [
+            "2022秋",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "管理学导论",
+          "code": "MNSC300201",
+          "url": "https://icourse.club/course/27142/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "国际金融（英）",
+          "code": "017046E01",
+          "url": "https://icourse.club/course/14597/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "数据思维",
+          "code": "STAT200102",
+          "url": "https://icourse.club/course/25987/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "数据思维",
+          "code": "STAT200102",
+          "url": "https://icourse.club/course/21826/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 29
+        },
+        {
+          "name": "管理学导论",
+          "code": "MNSC300201",
+          "url": "https://icourse.club/course/20974/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "管理学导论",
+          "code": "MNSC300201",
+          "url": "https://icourse.club/course/25898/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "行为金融",
+          "code": "FINA6414P01",
+          "url": "https://icourse.club/course/18478/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等宏观经济学",
+          "code": "STAT6709P01",
+          "url": "https://icourse.club/course/26790/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17001",
+        "t816e94b514157324"
+      ]
     }
   ]
 }

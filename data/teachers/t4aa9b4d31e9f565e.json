@@ -182,6 +182,74 @@
         "t4aa9b4d31e9f565e",
         "pi-review.com/pis/13105"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18215/",
+      "kind": "icourse",
+      "title": "张凯 - USTC评课社区",
+      "id": "s83507816a44a100c",
+      "fetched_at": "2026-12-31T22:44:23.097Z",
+      "content_hash": "234cca032d09df2f06abfb5695ed9adf2fa4d203ea7083ba0eb84f335e484545",
+      "facts": {
+        "names": [
+          "张凯"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://home.ustc.edu.cn/~sa517494/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "自然语言理解",
+          "code": "COMP6210P01",
+          "url": "https://icourse.club/course/25183/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "自然语言处理",
+          "code": "EIEN6410P01",
+          "url": "https://icourse.club/course/25504/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新媒体大数据分析",
+          "code": "NNM201201",
+          "url": "https://icourse.club/course/23991/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新媒体大数据分析",
+          "code": "NNM201201",
+          "url": "https://icourse.club/course/27184/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18215",
+        "t4aa9b4d31e9f565e"
+      ]
     }
   ]
 }

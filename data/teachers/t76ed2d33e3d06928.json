@@ -129,6 +129,136 @@
       "anchors": [
         "t76ed2d33e3d06928"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17739/",
+      "kind": "icourse",
+      "title": "李辉 - USTC评课社区",
+      "id": "s0159938cabdfdeb3",
+      "fetched_at": "2026-12-31T20:52:54.688Z",
+      "content_hash": "f1cbe52f95ef87f7d0b6846ca0c5935f7f06bdba7143f61a5de97772c51ff668",
+      "facts": {
+        "names": [
+          "李辉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://eeis.ustc.edu.cn/2013/0502/c2615a19427/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数据网络理论基础",
+          "code": "INFO6203P02",
+          "url": "https://icourse.club/course/20349/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "现代通信原理",
+          "code": "EE300502",
+          "url": "https://icourse.club/course/4495/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "现代通信原理（废）",
+          "code": "00617001",
+          "url": "https://icourse.club/course/22165/",
+          "terms": [
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代通信原理(废)",
+          "code": "00617001",
+          "url": "https://icourse.club/course/23339/",
+          "terms": [
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代通信原理",
+          "code": "EE300501",
+          "url": "https://icourse.club/course/24522/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "多速率数字信号处理",
+          "code": "INFO6409P01",
+          "url": "https://icourse.club/course/1759/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "现代数字信号处理",
+          "code": "G43010902801",
+          "url": "https://icourse.club/course/4456/",
+          "terms": [
+            "2017春",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "通信网理论基础",
+          "code": "INY520201",
+          "url": "https://icourse.club/course/6550/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17739",
+        "t76ed2d33e3d06928"
+      ]
     }
   ]
 }

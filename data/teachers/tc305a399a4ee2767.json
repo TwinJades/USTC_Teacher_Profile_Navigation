@@ -246,6 +246,34 @@
       "anchors": [
         "tc305a399a4ee2767"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/junli/zh_CN/skxx/3183/list/index.htm",
+      "title": "李俊 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sc7cedae803a820d4",
+      "fetched_at": "2026-12-31T20:24:25.746Z",
+      "content_hash": "1eb4bb5054b0abf39990008d6ca118d264e4552d4d69764344af1a3b42daa1a7",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/junli/zh_CN/skxx/3183/content/2710.htm",
+          "name": "惯性约束聚变物理",
+          "code": "",
+          "terms": [
+            "2022-2023 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/junli/zh_CN/skxx/3183/content/2413.htm",
+          "name": "非线性等离子体物理导论",
+          "code": "",
+          "terms": [
+            "2021-2022 春学期"
+          ]
+        }
+      ]
     }
   ]
 }

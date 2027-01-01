@@ -164,6 +164,36 @@
       "anchors": [
         "tcfa9674137897929"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19264/",
+      "kind": "icourse",
+      "title": "朱濯缨 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "朱濯缨"
+        ]
+      },
+      "courses": [
+        {
+          "name": "数据智能驱动的机器化学家探索",
+          "code": "WZ20600201",
+          "url": "https://icourse.club/course/27263/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s41e89e9124b7aa90",
+      "fetched_at": "2026-12-31T20:28:48.184Z",
+      "content_hash": "30a53939b7af83e0a1b0bf8ec6e24c129bf76b3b58cfdae4ddb438738798aa79",
+      "collector": "icourse",
+      "anchors": [
+        "tcfa9674137897929",
+        "icourse.club/teacher/19264"
+      ]
     }
   ]
 }

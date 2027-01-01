@@ -169,6 +169,167 @@
         "t7f0b5ca38baef50b",
         "pi-review.com/pis/8984"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/425/",
+      "kind": "icourse",
+      "title": "洪春雁 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "洪春雁"
+        ]
+      },
+      "courses": [
+        {
+          "name": "分析化学II",
+          "code": "01917602",
+          "url": "https://icourse.club/course/915/",
+          "terms": [
+            "2015秋",
+            "2014秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "生物材料",
+          "code": "CHEM6036P01",
+          "url": "https://icourse.club/course/4704/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高分子生物材料",
+          "code": "02014701",
+          "url": "https://icourse.club/course/6918/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "高分子科学与材料概论",
+          "code": "020X0301",
+          "url": "https://icourse.club/course/6922/",
+          "terms": [
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子科学与材料概论",
+          "code": "020X03",
+          "url": "https://icourse.club/course/12608/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子科学与材料概论",
+          "code": "020X0301",
+          "url": "https://icourse.club/course/13229/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "专业英语及文献",
+          "code": "02014001",
+          "url": "https://icourse.club/course/197/",
+          "terms": [
+            "2014春",
+            "2013春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "仪器分析(谱学)",
+          "code": "02005301",
+          "url": "https://icourse.club/course/375/",
+          "terms": [
+            "2013秋",
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004春",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "聚合物实验室合成",
+          "code": "02005701",
+          "url": "https://icourse.club/course/5879/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子化学实验",
+          "code": "02001401",
+          "url": "https://icourse.club/course/6889/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高分子生物材料",
+          "code": "02014701",
+          "url": "https://icourse.club/course/26850/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s71968cdfd6ac168b",
+      "fetched_at": "2026-12-31T20:27:39.447Z",
+      "content_hash": "f74698405fb46c665cee6c4d577ca522c2a0aa2b5e46aec3f027ba4fa89a44f3",
+      "collector": "icourse",
+      "anchors": [
+        "t7f0b5ca38baef50b",
+        "icourse.club/teacher/425"
+      ]
     }
   ]
 }

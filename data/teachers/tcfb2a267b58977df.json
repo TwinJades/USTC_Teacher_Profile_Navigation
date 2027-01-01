@@ -104,6 +104,187 @@
         "tcfb2a267b58977df",
         "pi-review.com/pis/9249"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1181/",
+      "kind": "icourse",
+      "title": "顾乃杰 - USTC评课社区",
+      "id": "s916af88c6ff4cc50",
+      "fetched_at": "2027-01-01T00:27:14.799Z",
+      "content_hash": "ac77a19468edfb68d323a6a13c00a5d1285624d791774f84bd3b9e2a81e99850",
+      "facts": {
+        "names": [
+          "顾乃杰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0828/c23235a460079/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "运筹学基础",
+          "code": "01109601",
+          "url": "https://icourse.club/course/6507/",
+          "terms": [
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机数学",
+          "code": "CS0610101",
+          "url": "https://icourse.club/course/13445/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机导论",
+          "code": "01104401",
+          "url": "https://icourse.club/course/6147/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "算法基础",
+          "code": "01114601",
+          "url": "https://icourse.club/course/5260/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 55
+        },
+        {
+          "name": "运筹学基础",
+          "code": "CS401201",
+          "url": "https://icourse.club/course/13533/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 54
+        },
+        {
+          "name": "数据结构与算法",
+          "code": "22503401",
+          "url": "https://icourse.club/course/2944/",
+          "terms": [
+            "2004春",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法实践及其运用",
+          "code": "011X1101",
+          "url": "https://icourse.club/course/5268/",
+          "terms": [
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法设计及其高效实现",
+          "code": "011X0501",
+          "url": "https://icourse.club/course/5274/",
+          "terms": [
+            "2004春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法设计及其高效实现",
+          "code": "011X0501",
+          "url": "https://icourse.club/course/5275/",
+          "terms": [
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001AH",
+          "url": "https://icourse.club/course/21991/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学基础",
+          "code": "CS401201",
+          "url": "https://icourse.club/course/6506/",
+          "terms": [
+            "2022春",
+            "2005春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学基础",
+          "code": "CS401201",
+          "url": "https://icourse.club/course/25634/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机数学",
+          "code": "COMP7101P01",
+          "url": "https://icourse.club/course/12530/",
+          "terms": [
+            "2024秋",
+            "2022秋",
+            "2016春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1181",
+        "tcfb2a267b58977df"
+      ]
     }
   ]
 }

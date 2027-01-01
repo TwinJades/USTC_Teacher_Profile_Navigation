@@ -156,6 +156,26 @@
       "anchors": [
         "t8ff813a87d7fb8db"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/fangxin/zh_CN/skxx/996530/list/index.htm",
+      "title": "方欣 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sfcf17bdb6d7c897f",
+      "fetched_at": "2026-12-31T20:23:00.204Z",
+      "content_hash": "c07541c34e6b6a34c4a81ae040b696ceca878d9a256ddc0b7aa1180731bd03d7",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/fangxin/zh_CN/skxx/996530/content/3194.htm",
+          "name": "遥感技术",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

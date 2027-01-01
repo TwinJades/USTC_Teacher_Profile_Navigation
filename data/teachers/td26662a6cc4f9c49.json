@@ -37,6 +37,61 @@
         "sts.ustc.edu.cn/2026/0730/c27967a749048/page.htm",
         "email:du_xiaoliu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19198/",
+      "kind": "icourse",
+      "title": "杜晓柳 - USTC评课社区",
+      "id": "sb424486d52f5f5fa",
+      "fetched_at": "2027-01-01T00:29:19.513Z",
+      "content_hash": "5d27845e95c95957e29c254cd644cc3b01932d06be3d87779262652c6c8b6f66",
+      "facts": {
+        "names": [
+          "杜晓柳"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sts.ustc.edu.cn/2026/0730/c27967a749048/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "工程伦理",
+          "code": "PHIL6301U04",
+          "url": "https://icourse.club/course/27209/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "科技伦理问题初探",
+          "code": "HS165401",
+          "url": "https://icourse.club/course/27065/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "西方哲学经典原著选读",
+          "code": "PHIL6002P01",
+          "url": "https://icourse.club/course/27207/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/19198",
+        "td26662a6cc4f9c49"
+      ]
     }
   ]
 }

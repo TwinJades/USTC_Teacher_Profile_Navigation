@@ -36,6 +36,76 @@
       "anchors": [
         "sme.ustc.edu.cn/2023/0921/c30996a612926/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18102/",
+      "kind": "icourse",
+      "title": "马平 - USTC评课社区",
+      "id": "s96f8cf94f75c1129",
+      "fetched_at": "2027-01-01T00:15:14.751Z",
+      "content_hash": "40789d6fb955c24458ae7c8480e768b1c043d48d0161a505399200ea966e5c8e",
+      "facts": {
+        "names": [
+          "马平"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2023/0921/c30996a612926/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "集成光子器件及芯片",
+          "code": "ELEC6431P01",
+          "url": "https://icourse.club/course/23554/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "集成电路封装技术",
+          "code": "ELEC6430P01",
+          "url": "https://icourse.club/course/24716/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013S",
+          "url": "https://icourse.club/course/25930/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "封装工艺实验",
+          "code": "ELEC6436P01",
+          "url": "https://icourse.club/course/26659/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18102",
+        "tbdf82be6bba2be5d"
+      ]
     }
   ]
 }

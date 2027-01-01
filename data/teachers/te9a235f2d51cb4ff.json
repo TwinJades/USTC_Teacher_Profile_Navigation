@@ -57,6 +57,112 @@
       "anchors": [
         "te9a235f2d51cb4ff"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/644/",
+      "kind": "icourse",
+      "title": "毕国强 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "毕国强"
+        ]
+      },
+      "courses": [
+        {
+          "name": "细胞动力学",
+          "code": "BIOL6444P01",
+          "url": "https://icourse.club/course/23867/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "生理学与神经生物学综合实验",
+          "code": "00820401",
+          "url": "https://icourse.club/course/25100/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "脑科学与认知科学导论",
+          "code": "BIO1506G01",
+          "url": "https://icourse.club/course/24651/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "脑科学与认知科学导论",
+          "code": "BIO1506G02",
+          "url": "https://icourse.club/course/25146/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "细胞动力学",
+          "code": "BIOL6444P02",
+          "url": "https://icourse.club/course/24150/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物透射电子显微镜实验",
+          "code": "BIOL6561P02",
+          "url": "https://icourse.club/course/20489/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经生物学原理II",
+          "code": "BIOL6122P01",
+          "url": "https://icourse.club/course/25150/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "脑科学与认知科学导论",
+          "code": "BIO1506G01",
+          "url": "https://icourse.club/course/26899/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9af215197a348adf",
+      "fetched_at": "2026-12-31T20:29:16.680Z",
+      "content_hash": "33dad48af2a6d7d97487f351201f8c1e3b047b20373d34e047baceb3bf5fc200",
+      "collector": "icourse",
+      "anchors": [
+        "te9a235f2d51cb4ff",
+        "icourse.club/teacher/644"
+      ]
     }
   ]
 }

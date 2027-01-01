@@ -242,6 +242,42 @@
         "te9a1a64e590228e1",
         "email:gongze@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/gongze/zh_CN/skxx/994466/list/index.htm",
+      "title": "公泽 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sf26d632795987f89",
+      "fetched_at": "2026-12-31T20:25:37.945Z",
+      "content_hash": "2a171962fd9a153fbe7d6b00e40db4cc3aa2bb6247ab079f271e03d8a1bbb666",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/gongze/zh_CN/skxx/994466/content/3073.htm",
+          "name": "统计热力学",
+          "code": "",
+          "terms": [
+            "春学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/gongze/zh_CN/skxx/994466/content/3703.htm",
+          "name": "细胞的力学生物学",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/gongze/zh_CN/skxx/994466/content/3083.htm",
+          "name": "生物医学工程技术基础II",
+          "code": "",
+          "terms": [
+            "秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -296,6 +296,76 @@
         "t7fbf490ca57dea3e",
         "email:quanzhao@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18280/",
+      "kind": "icourse",
+      "title": "赵泉 - USTC评课社区",
+      "id": "s52e26732e79c3cdf",
+      "fetched_at": "2026-12-31T23:31:05.141Z",
+      "content_hash": "0550154f8df933b662d72d352f9eb2380a1f8352a30f55f9fb1c9c585e068b0a",
+      "facts": {
+        "names": [
+          "赵泉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://quanzhao9.github.io/Homepage/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算方法",
+          "code": "MATH200104",
+          "url": "https://icourse.club/course/24809/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100920",
+          "url": "https://icourse.club/course/24268/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014F",
+          "url": "https://icourse.club/course/24762/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学计算选讲",
+          "code": "MATH7418P02",
+          "url": "https://icourse.club/course/26422/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18280",
+        "t7fbf490ca57dea3e"
+      ]
     }
   ]
 }

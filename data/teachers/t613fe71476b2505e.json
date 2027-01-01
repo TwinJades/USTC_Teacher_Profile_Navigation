@@ -119,6 +119,156 @@
       "anchors": [
         "t613fe71476b2505e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17146/",
+      "kind": "icourse",
+      "title": "刘海龙 - USTC评课社区",
+      "id": "s3d1c860795e7081c",
+      "fetched_at": "2026-12-31T23:06:11.115Z",
+      "content_hash": "0ff2f0e3df06c3299b5a94a13c70759daff6b1728127a3723823872e56be9a2f",
+      "facts": {
+        "names": [
+          "刘海龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://marx.ustc.edu.cn/2023/0330/c30298a597048/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U17",
+          "url": "https://icourse.club/course/21586/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025夏",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "思想道德修养与法律基础",
+          "code": "MARX100115",
+          "url": "https://icourse.club/course/19488/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U35",
+          "url": "https://icourse.club/course/21578/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101222",
+          "url": "https://icourse.club/course/20933/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 64
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U65",
+          "url": "https://icourse.club/course/22855/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国共产党思想政治教育史专题研究",
+          "code": "MARX6018P01",
+          "url": "https://icourse.club/course/26688/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U23",
+          "url": "https://icourse.club/course/24549/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思主义思想政治教育史",
+          "code": "MARX6006P01",
+          "url": "https://icourse.club/course/19497/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "伦理学专题研究",
+          "code": "MARX6412P01",
+          "url": "https://icourse.club/course/20357/",
+          "terms": [
+            "2026春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101206",
+          "url": "https://icourse.club/course/23929/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U36",
+          "url": "https://icourse.club/course/25526/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17146",
+        "t613fe71476b2505e"
+      ]
     }
   ]
 }

@@ -279,6 +279,111 @@
         "tcfc79565a1281652",
         "email:luoqinliu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/luoqinliu/zh_CN/skxx/1807/list/index.htm",
+      "title": "刘罗勤 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sad5ca37edac2854c",
+      "fetched_at": "2026-12-31T20:24:50.809Z",
+      "content_hash": "286f8c4e12c4658b1175daa70ec45a114ff30a101329ef9fadabe30f95cfb669",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/luoqinliu/zh_CN/skxx/1807/content/3304.htm",
+          "name": "高等应用数学",
+          "code": "",
+          "terms": [
+            "2025-2026 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/luoqinliu/zh_CN/skxx/1807/content/3123.htm",
+          "name": "工程计算方法",
+          "code": "",
+          "terms": [
+            "2022-2023 春学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18069/",
+      "kind": "icourse",
+      "title": "刘罗勤 - USTC评课社区",
+      "id": "s09934272c810e0e9",
+      "fetched_at": "2027-01-01T00:27:25.597Z",
+      "content_hash": "dbcbd32ee3cda39caf74910a79f71346d63967f176cbc428947aab0d756e1288",
+      "facts": {
+        "names": [
+          "刘罗勤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/luoqinliu/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "工程计算方法",
+          "code": "ME201204",
+          "url": "https://icourse.club/course/24302/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "高等应用数学",
+          "code": "MECH6101P01",
+          "url": "https://icourse.club/course/23698/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程计算方法",
+          "code": "ME201204",
+          "url": "https://icourse.club/course/23120/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等应用数学",
+          "code": "MECH6101P03",
+          "url": "https://icourse.club/course/24841/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015F",
+          "url": "https://icourse.club/course/25007/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18069",
+        "tcfc79565a1281652"
+      ]
     }
   ]
 }

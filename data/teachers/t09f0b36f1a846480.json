@@ -262,6 +262,81 @@
         "t09f0b36f1a846480",
         "pi-review.com/pis/12571"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17956/",
+      "kind": "icourse",
+      "title": "侯嘉慧 - USTC评课社区",
+      "id": "sf101314280cf81ad",
+      "fetched_at": "2026-12-31T21:14:58.301Z",
+      "content_hash": "c02ee63aecb1034516bbf4d668e90c4871f946ec02218d0def0a1af7630e7b5e",
+      "facts": {
+        "names": [
+          "侯嘉慧"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2022/0715/c23236a562665/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数理逻辑基础",
+          "code": "CS200201",
+          "url": "https://icourse.club/course/24186/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "计算机应用数学",
+          "code": "COMP6003P02",
+          "url": "https://icourse.club/course/22814/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 33
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10013R",
+          "url": "https://icourse.club/course/23597/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "信息安全导论",
+          "code": "01118401",
+          "url": "https://icourse.club/course/23045/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17956",
+        "t09f0b36f1a846480"
+      ]
     }
   ]
 }

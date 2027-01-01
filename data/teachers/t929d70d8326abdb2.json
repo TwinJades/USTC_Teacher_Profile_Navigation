@@ -228,6 +228,166 @@
       "anchors": [
         "t929d70d8326abdb2"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15273/",
+      "kind": "icourse",
+      "title": "蔡一夫 - USTC评课社区",
+      "id": "s00a84794f3c3d261",
+      "fetched_at": "2026-12-31T22:52:39.900Z",
+      "content_hash": "83c901941574d46f321739b32942591e06121c2d19a89488c45bfcc15d44a7d0",
+      "facts": {
+        "names": [
+          "蔡一夫"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~yifucai/PageFrame/indexHome.html"
+        }
+      ],
+      "courses": [
+        {
+          "name": "粒子宇宙学",
+          "code": "ASTR6013P01",
+          "url": "https://icourse.club/course/13137/",
+          "terms": [
+            "2022秋",
+            "2021秋",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "宇宙学",
+          "code": "AY1520601",
+          "url": "https://icourse.club/course/14745/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "宇宙学",
+          "code": "ASTR5007P01",
+          "url": "https://icourse.club/course/21497/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100180",
+          "url": "https://icourse.club/course/19263/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "粒子宇宙学",
+          "code": "ASTR6013P01",
+          "url": "https://icourse.club/course/23475/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "宇宙学",
+          "code": "ASTR6004P01",
+          "url": "https://icourse.club/course/18433/",
+          "terms": [
+            "2021春",
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "时间和空间",
+          "code": "02217201",
+          "url": "https://icourse.club/course/12959/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200201",
+          "url": "https://icourse.club/course/20118/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "时间和空间",
+          "code": "02217201",
+          "url": "https://icourse.club/course/3270/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天文文献阅读",
+          "code": "AY1521301",
+          "url": "https://icourse.club/course/12671/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010118M",
+          "url": "https://icourse.club/course/13107/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "宇宙学",
+          "code": "ASTR6004P01",
+          "url": "https://icourse.club/course/22792/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/15273",
+        "t929d70d8326abdb2"
+      ]
     }
   ]
 }

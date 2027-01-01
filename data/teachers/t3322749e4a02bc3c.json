@@ -212,6 +212,184 @@
         "t3322749e4a02bc3c",
         "pi-review.com/pis/8997"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15298/",
+      "kind": "icourse",
+      "title": "陈伊翔 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "陈伊翔"
+        ]
+      },
+      "courses": [
+        {
+          "name": "同位素地球化学",
+          "code": "00711501",
+          "url": "https://icourse.club/course/20647/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "地球和空间科学概论",
+          "code": "ESS200101",
+          "url": "https://icourse.club/course/19890/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "地球和空间科学概论",
+          "code": "ESS200101",
+          "url": "https://icourse.club/course/20794/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "地球和空间科学基础",
+          "code": "ESS200601",
+          "url": "https://icourse.club/course/22015/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "化学地球动力学高级讲座",
+          "code": "GEOL7401P01",
+          "url": "https://icourse.club/course/12309/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "同位素地球化学",
+          "code": "00711501",
+          "url": "https://icourse.club/course/12984/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学地球动力学高级讲座",
+          "code": "GEOL7401P01",
+          "url": "https://icourse.club/course/26084/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学地球动力学",
+          "code": "GE1521101",
+          "url": "https://icourse.club/course/1085/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "同位素地球化学",
+          "code": "00711502",
+          "url": "https://icourse.club/course/22460/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学地球动力学",
+          "code": "GEOL6402P01",
+          "url": "https://icourse.club/course/18483/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学分析",
+          "code": "GEOL400601",
+          "url": "https://icourse.club/course/23631/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "地球化学分析",
+          "code": "GEOL400601",
+          "url": "https://icourse.club/course/27059/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10018T",
+          "url": "https://icourse.club/course/19270/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2022春",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s5189f539dfa7a2e4",
+      "fetched_at": "2026-12-31T20:26:40.739Z",
+      "content_hash": "552002f7b7bf4bd09b799125dbd239ee800d1500b7d8b366747cd52a98b7e616",
+      "collector": "icourse",
+      "anchors": [
+        "t3322749e4a02bc3c",
+        "icourse.club/teacher/15298"
+      ]
     }
   ]
 }

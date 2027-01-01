@@ -35,6 +35,95 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0330/c30298a597044/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17652/",
+      "kind": "icourse",
+      "title": "魏荣 - USTC评课社区",
+      "id": "sa427aaad74b89bbf",
+      "fetched_at": "2026-12-31T23:55:14.697Z",
+      "content_hash": "3c6178089b94e437de64492c898c635ab7887efa79603d2467656926effcba09",
+      "facts": {
+        "names": [
+          "魏荣"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597044/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101214",
+          "url": "https://icourse.club/course/21948/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U40",
+          "url": "https://icourse.club/course/22857/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U36",
+          "url": "https://icourse.club/course/25526/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学社会主义研究",
+          "code": "MARX6005P01",
+          "url": "https://icourse.club/course/24802/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思主义理论前沿专题研究",
+          "code": "MARX6017P01",
+          "url": "https://icourse.club/course/26158/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思主义理论前沿专题研究",
+          "code": "MARX6017P01",
+          "url": "https://icourse.club/course/27078/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17652",
+        "t9ee65e1557a527c3"
+      ]
     }
   ]
 }

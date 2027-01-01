@@ -221,6 +221,125 @@
         "te3e7d902d5fa791a",
         "pi-review.com/pis/12893"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18001/",
+      "kind": "icourse",
+      "title": "王翔 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "王翔"
+        ]
+      },
+      "courses": [
+        {
+          "name": "机器学习概论",
+          "code": "22900301",
+          "url": "https://icourse.club/course/24637/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "人工智能与机器学习基础",
+          "code": "AI300201",
+          "url": "https://icourse.club/course/26106/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "人工智能原理与技术",
+          "code": "DS400101",
+          "url": "https://icourse.club/course/24192/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "人工智能与机器学习基础",
+          "code": "AI300201",
+          "url": "https://icourse.club/course/26882/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "工程硕士专业英语(电子信息)",
+          "code": "EIEN6201U03",
+          "url": "https://icourse.club/course/23550/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能原理与技术",
+          "code": "DS400101",
+          "url": "https://icourse.club/course/22519/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "数据建模与分析基础",
+          "code": "IS400201",
+          "url": "https://icourse.club/course/24258/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014I",
+          "url": "https://icourse.club/course/21987/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s159ec41d060077ba",
+      "fetched_at": "2026-12-31T20:29:03.831Z",
+      "content_hash": "0f5129941ad61fe05a6119c3ba10f85eca9540d053ad6410e9ec80a733cb5c6e",
+      "collector": "icourse",
+      "anchors": [
+        "te3e7d902d5fa791a",
+        "icourse.club/teacher/18001"
+      ]
     }
   ]
 }

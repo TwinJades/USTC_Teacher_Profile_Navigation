@@ -43,6 +43,80 @@
       "anchors": [
         "jcyx.ustc.edu.cn/2021/0511/c24419a520761/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17339/",
+      "kind": "icourse",
+      "title": "程临钊 - USTC评课社区",
+      "id": "sc743e476363b49ed",
+      "fetched_at": "2026-12-31T21:48:55.502Z",
+      "content_hash": "0025b29b96604a989c043fc860951a60ddd5a1231d06aadbace67ce130dac683",
+      "facts": {
+        "names": [
+          "程临钊"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://jcyx.ustc.edu.cn/2021/0511/c24419a520761/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/24648/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/20726/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/23481/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150202",
+          "url": "https://icourse.club/course/21860/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "生命科学与医学导论",
+          "code": "BIO150201",
+          "url": "https://icourse.club/course/26526/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17339",
+        "t17f7f33aacf57416"
+      ]
     }
   ]
 }

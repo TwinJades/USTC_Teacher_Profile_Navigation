@@ -92,6 +92,34 @@
       "anchors": [
         "t2b584373c7ed83b6"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/skxx/205650/list/index.htm",
+      "title": "张飞 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sc7c941f04867be50",
+      "fetched_at": "2026-12-31T20:19:16.854Z",
+      "content_hash": "a7b7e93ec5e19ff9017e0e12c767305ac71b3003ad5e0db3ba892483fa1e1fd2",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/skxx/205650/content/3724.htm",
+          "name": "系统与控制实验3",
+          "code": "",
+          "terms": [
+            "2024-2025 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhangfei12/zh_CN/skxx/205650/content/3723.htm",
+          "name": "智能机器人",
+          "code": "",
+          "terms": [
+            "2024-2025 秋学期"
+          ]
+        }
+      ]
     }
   ]
 }

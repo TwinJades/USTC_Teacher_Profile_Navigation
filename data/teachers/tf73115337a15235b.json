@@ -204,6 +204,101 @@
         "tf73115337a15235b",
         "email:yusc@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17975/",
+      "kind": "icourse",
+      "title": "于树澄 - USTC评课社区",
+      "id": "sbdc990474879a5ab",
+      "fetched_at": "2027-01-01T00:54:13.501Z",
+      "content_hash": "0890a0030144e4386a1af65b9d8c2094d4f0dc9c6caed0c1d4d05c483df900d4",
+      "facts": {
+        "names": [
+          "于树澄"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sites.google.com/site/shuchengyu126/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "实分析",
+          "code": "MATH300202",
+          "url": "https://icourse.club/course/24272/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100919",
+          "url": "https://icourse.club/course/25950/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154803",
+          "url": "https://icourse.club/course/23419/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "数学前沿课程",
+          "code": "MATH400301",
+          "url": "https://icourse.club/course/23003/",
+          "terms": [
+            "2023夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154807",
+          "url": "https://icourse.club/course/25455/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数论选讲",
+          "code": "MATH7408P01",
+          "url": "https://icourse.club/course/22870/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100183",
+          "url": "https://icourse.club/course/24763/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17975",
+        "tf73115337a15235b"
+      ]
     }
   ]
 }

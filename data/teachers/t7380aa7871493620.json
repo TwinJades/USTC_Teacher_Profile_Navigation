@@ -215,6 +215,42 @@
         "t7380aa7871493620",
         "pi-review.com/pis/8960"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/dailiqun/zh_CN/skxx/96402/list/index.htm",
+      "title": "戴立群 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s29c004ea7bfc8572",
+      "fetched_at": "2026-12-31T20:22:15.334Z",
+      "content_hash": "4b6bf0079ed1fbf102f786509fa50d46779f87b7decb21c2a59b2d09380f9842",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/dailiqun/zh_CN/skxx/96402/content/1202.htm",
+          "name": "岩石地球化学",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/dailiqun/zh_CN/skxx/96402/content/1201.htm",
+          "name": "地球科学概论野外实习",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/dailiqun/zh_CN/skxx/96402/content/1200.htm",
+          "name": "构造地质学野外实习",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/dailiqun/zh_CN/skxx/96402/content/1199.htm",
+          "name": "构造地质学",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

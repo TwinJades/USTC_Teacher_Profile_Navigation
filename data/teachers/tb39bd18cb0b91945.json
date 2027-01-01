@@ -210,6 +210,94 @@
         "tb39bd18cb0b91945",
         "pi-review.com/pis/8923"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14592/",
+      "kind": "icourse",
+      "title": "范璐璐 - USTC评课社区",
+      "id": "sc9d2abcf573ea7b5",
+      "fetched_at": "2027-01-01T00:08:54.318Z",
+      "content_hash": "9a663eb419d3e620f264faa163898ff442abf68c926d293036d9ccf073406595",
+      "facts": {
+        "names": [
+          "范璐璐"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~llfan/about-me.html"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学A",
+          "code": "PHYS1001A03",
+          "url": "https://icourse.club/course/19583/",
+          "terms": [
+            "2026秋",
+            "2020秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A13",
+          "url": "https://icourse.club/course/25852/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A09",
+          "url": "https://icourse.club/course/20999/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "实测天体物理学",
+          "code": "02200701",
+          "url": "https://icourse.club/course/25122/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "活动星系核",
+          "code": "ASTR7001P01",
+          "url": "https://icourse.club/course/22796/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010118T",
+          "url": "https://icourse.club/course/18162/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14592",
+        "tb39bd18cb0b91945"
+      ]
     }
   ]
 }

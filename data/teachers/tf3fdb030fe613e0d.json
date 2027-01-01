@@ -324,6 +324,138 @@
         "tf3fdb030fe613e0d",
         "email:husulei@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17988/",
+      "kind": "icourse",
+      "title": "胡素磊 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "胡素磊"
+        ]
+      },
+      "courses": [
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B02",
+          "url": "https://icourse.club/course/26524/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/24355/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B01",
+          "url": "https://icourse.club/course/26523/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法A",
+          "code": "AI1001A01",
+          "url": "https://icourse.club/course/26235/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B05",
+          "url": "https://icourse.club/course/26298/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法",
+          "code": "AI250101",
+          "url": "https://icourse.club/course/25620/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "复变函数(化学)",
+          "code": "MATH250102",
+          "url": "https://icourse.club/course/24810/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B01",
+          "url": "https://icourse.club/course/26874/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B05",
+          "url": "https://icourse.club/course/26621/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 18
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/22927/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100198",
+          "url": "https://icourse.club/course/25009/",
+          "terms": [
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料物理",
+          "code": "MSEN6003P03",
+          "url": "https://icourse.club/course/25692/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "see950c08348071d6",
+      "fetched_at": "2026-12-31T20:29:22.640Z",
+      "content_hash": "31ae10d68ff63777f382383aaa6889281eba0f85cc8b59beb22a0901d8345ae6",
+      "collector": "icourse",
+      "anchors": [
+        "tf3fdb030fe613e0d",
+        "icourse.club/teacher/17988"
+      ]
     }
   ]
 }

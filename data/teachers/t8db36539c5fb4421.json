@@ -80,6 +80,64 @@
       "anchors": [
         "t8db36539c5fb4421"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17690/",
+      "kind": "icourse",
+      "title": "王宇 - USTC评课社区",
+      "id": "s990aa5d4d2957890",
+      "fetched_at": "2026-12-31T22:47:20.686Z",
+      "content_hash": "99e24016e0c4c71782c8f5c711d6cc82974e9949e63ff45f0574092e403c007b",
+      "facts": {
+        "names": [
+          "王宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wyu0725"
+        }
+      ],
+      "courses": [
+        {
+          "name": "实验物理中的信号采集处理",
+          "code": "00407201",
+          "url": "https://icourse.club/course/21850/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "电子技术基础(2)",
+          "code": "00420303",
+          "url": "https://icourse.club/course/21466/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "实验物理中的信号采集处理",
+          "code": "00407201",
+          "url": "https://icourse.club/course/24594/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17690",
+        "t8db36539c5fb4421"
+      ]
     }
   ]
 }

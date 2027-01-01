@@ -224,6 +224,101 @@
       "anchors": [
         "t86b56959375e1ec5"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/41/",
+      "kind": "icourse",
+      "title": "赵瑾 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "赵瑾"
+        ]
+      },
+      "courses": [
+        {
+          "name": "固体物理A",
+          "code": "00200104",
+          "url": "https://icourse.club/course/1392/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春",
+            "2012春"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010112Q",
+          "url": "https://icourse.club/course/3138/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2016春",
+            "2015秋",
+            "2015春",
+            "2014秋",
+            "2014春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "化学物理进展",
+          "code": "00314501",
+          "url": "https://icourse.club/course/14249/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100127",
+          "url": "https://icourse.club/course/19302/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200104",
+          "url": "https://icourse.club/course/23030/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200102",
+          "url": "https://icourse.club/course/24481/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s13242eba1c928913",
+      "fetched_at": "2026-12-31T20:33:02.227Z",
+      "content_hash": "bf26097f2a764eb24e1ec7f0112c4ea031b5b126f1da4cd7f161858f609ff30f",
+      "collector": "icourse",
+      "anchors": [
+        "t86b56959375e1ec5",
+        "icourse.club/teacher/41"
+      ]
     }
   ]
 }

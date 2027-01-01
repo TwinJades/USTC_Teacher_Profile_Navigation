@@ -264,6 +264,74 @@
       "id": "s86042570f31aa7c6",
       "fetched_at": "2026-12-31T14:17:41.244Z",
       "content_hash": "58edf12ceec3d375f813a9c814ebcae2bc132634b907bb4601ac741a7bff83b9"
+    },
+    {
+      "url": "https://icourse.club/teacher/18900/",
+      "kind": "icourse",
+      "title": "章俊彦 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "章俊彦"
+        ]
+      },
+      "courses": [
+        {
+          "name": "偏微分方程",
+          "code": "00112201",
+          "url": "https://icourse.club/course/26100/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "现代偏微分方程",
+          "code": "MATH5009P01",
+          "url": "https://icourse.club/course/26411/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "常微分方程",
+          "code": "00110101",
+          "url": "https://icourse.club/course/26795/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "数学前沿课程",
+          "code": "MATH400301",
+          "url": "https://icourse.club/course/27292/",
+          "terms": [
+            "2026夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100153",
+          "url": "https://icourse.club/course/25906/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s8ad8ed8fd3d2fd82",
+      "fetched_at": "2026-12-31T20:26:08.367Z",
+      "content_hash": "cebcf03aaaf49af36ef7be934c9c5afa93f85d023548fdf888503fad102c530b",
+      "collector": "icourse",
+      "anchors": [
+        "t084a4c7e344a37aa",
+        "icourse.club/teacher/18900"
+      ]
     }
   ],
   "icourse_candidates": [
@@ -271,35 +339,477 @@
   ],
   "evidence": [
     {
+      "type": "任职履历",
+      "text": "特任教授",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "教师英文名称:Junyan Zhang",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
       "type": "研究工作",
+      "text": "学历:博士研究生毕业",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "学位:博士",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "毕业院校:Johns Hopkins University",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "学科:数学",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016829/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--获奖信息",
+          "fetched_at": "2026-12-31T15:54:52.892Z"
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016830/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--招生信息",
+          "fetched_at": "2026-12-31T15:54:52.896Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
       "text": "2025年5月起在中国科学技术大学数学科学学院工作(特任教授),研究方向为流体力学偏微分方程(自由边界问题、奇异极限和稳定性等)。",
       "sources": [
         {
           "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
           "title": "中国科学技术大学 章俊彦--中文主页--首页",
-          "fetched_at": "2026-12-31T14:17:44.060Z"
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2013年高中毕业于南昌十中少年班(五年一贯制中学),2017年本科毕业于中国科学技术大学数学科学学院,2022年5月博士毕业于美国约翰霍普金斯大学(Johns Hopkins University)数学系。",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2022年8月-2025年5月期间在新加坡国立大学数学系担任Peng Tsu Ann assistant professor(博士后)。",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2017.8 -- 2022.5 约翰霍普金斯大学 数学 博士研究生毕业 博士",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "2013.9 -- 2017.7 中国科学技术大学 数学 本科 学士",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2025.5 -- 至今 中国科学技术大学 数学科学学院 特任教授",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2022.8 -- 2025.5 新加坡国立大学 数学系 博士后",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "流体偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--首页",
+          "fetched_at": "2026-12-31T15:54:52.879Z"
         }
       ]
     },
     {
       "type": "课程教学",
-      "text": "2027春 非线性双曲方程(研究生课,预计新增课程)",
+      "text": "中国科学技术大学(主讲教师):2027春 非线性双曲方程(研究生课,预计新增课程)",
       "sources": [
         {
           "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
           "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
-          "fetched_at": "2026-12-31T14:17:44.063Z"
+          "fetched_at": "2026-12-31T15:54:52.888Z"
         }
       ]
     },
     {
       "type": "课程教学",
-      "text": "2026夏 数学前沿课程讲座",
+      "text": "中国科学技术大学(主讲教师):2026秋 常微分方程+偏微分方程(原“微分方程I”)",
       "sources": [
         {
           "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
           "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
-          "fetched_at": "2026-12-31T14:17:44.063Z"
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "中国科学技术大学(主讲教师):2026夏 数学前沿课程讲座",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "中国科学技术大学(主讲教师):2026春 现代偏微分方程(本研贯通,原“微分方程II”)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "中国科学技术大学(主讲教师):2025秋 偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "新生“科学与社会”研讨课:2025级",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "中国科学技术大学(助教):2017春 微分方程II(现代偏微分方程,本研贯通)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "中国科学技术大学(助教):2016秋 高等实分析(本研贯通)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "中国科学技术大学(助教):2016春 实分析(H) (2014级华罗庚班)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "新加坡国立大学(主讲教师):2025春 高等偏微分方程(研究生)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "新加坡国立大学(主讲教师):2024春 偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "课程教学",
+      "text": "新加坡国立大学(主讲教师):2023春 偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2022春 分析2(H)-实变函数、常微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "研究工作",
+      "text": "约翰霍普金斯大学(助教):2021秋 实分析(研究生)、Introduction to Proof",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2020秋 分析1(H)-数学分析、常微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2020春 分析2(H)-实变函数、偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "研究工作",
+      "text": "约翰霍普金斯大学(助教):2019秋 分析1(H)-数学分析、实分析(研究生)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2019春 分析2(H)-实变函数、微积分2(理工科)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2018秋 微积分2(理工科)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2018春 偏微分方程",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "约翰霍普金斯大学(助教):2017秋 复变函数、微积分1(理工科)",
+      "sources": [
+        {
+          "url": "https://faculty.ustc.edu.cn/zhang_junyan/zh_CN/zdylm/1016828/list/index.htm",
+          "title": "中国科学技术大学 章俊彦--中文主页--教学信息",
+          "fetched_at": "2026-12-31T15:54:52.888Z"
         }
       ]
     }

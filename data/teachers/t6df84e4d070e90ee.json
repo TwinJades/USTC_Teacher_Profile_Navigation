@@ -334,6 +334,192 @@
         "t6df84e4d070e90ee",
         "pi-review.com/pis/8686"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15644/",
+      "kind": "icourse",
+      "title": "刘贤伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘贤伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100132",
+          "url": "https://icourse.club/course/19250/",
+          "terms": [
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS150132",
+          "url": "https://icourse.club/course/24239/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000002",
+          "url": "https://icourse.club/course/13969/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "水文学",
+          "code": "00725301",
+          "url": "https://icourse.club/course/14241/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000001L01",
+          "url": "https://icourse.club/course/13954/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/14030/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化工原理",
+          "code": "01912801",
+          "url": "https://icourse.club/course/13671/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境微生物学",
+          "code": "00725402",
+          "url": "https://icourse.club/course/13572/",
+          "terms": [
+            "2021春",
+            "2020秋",
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春",
+            "2017秋",
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境生物技术原理",
+          "code": "ENVI6005P01",
+          "url": "https://icourse.club/course/26661/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010115T",
+          "url": "https://icourse.club/course/13649/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2019春",
+            "2018秋",
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境生物技术原理",
+          "code": "ENVI6005P01",
+          "url": "https://icourse.club/course/18464/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境科学与工程高级讲座",
+          "code": "ENVI7401P01",
+          "url": "https://icourse.club/course/19187/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "水处理工程",
+          "code": "ENVS400401",
+          "url": "https://icourse.club/course/22528/",
+          "terms": [
+            "2026春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "环境生物技术原理",
+          "code": "ENVI6005P01",
+          "url": "https://icourse.club/course/22830/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "水处理工程",
+          "code": "ENVS400401",
+          "url": "https://icourse.club/course/25233/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s073765d1dae59ff8",
+      "fetched_at": "2026-12-31T20:27:30.121Z",
+      "content_hash": "84471efbff1b976898d1db093ed4a083519fb6dc3ad72960b38a2f3c81682fe9",
+      "collector": "icourse",
+      "anchors": [
+        "t6df84e4d070e90ee",
+        "icourse.club/teacher/15644"
+      ]
     }
   ]
 }

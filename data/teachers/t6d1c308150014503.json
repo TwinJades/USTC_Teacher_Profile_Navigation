@@ -295,6 +295,101 @@
       "anchors": [
         "t6d1c308150014503"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17994/",
+      "kind": "icourse",
+      "title": "祝曹祥 - USTC评课社区",
+      "id": "sa3e22927e53778cc",
+      "fetched_at": "2026-12-31T23:16:14.718Z",
+      "content_hash": "9f923893bc2e0b37a3ac82a8eb73d96e6753bef53a01110735efc4f874300cc2",
+      "facts": {
+        "names": [
+          "祝曹祥"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/caoxiangzhu/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "磁约束聚变原理与装置",
+          "code": "PHYS6556P01",
+          "url": "https://icourse.club/course/22963/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "电动力学",
+          "code": "02205709",
+          "url": "https://icourse.club/course/23060/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿等离子体物理与技术",
+          "code": "PHYS7555P01",
+          "url": "https://icourse.club/course/24928/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "磁约束聚变原理与装置",
+          "code": "PHYS6556P01",
+          "url": "https://icourse.club/course/26499/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "前沿等离子体物理与技术",
+          "code": "PHYS7555P01",
+          "url": "https://icourse.club/course/27243/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001AX",
+          "url": "https://icourse.club/course/23591/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "等离子体数值模拟",
+          "code": "NSE400701",
+          "url": "https://icourse.club/course/25762/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17994",
+        "t6d1c308150014503"
+      ]
     }
   ]
 }

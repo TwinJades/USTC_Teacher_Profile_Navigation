@@ -126,6 +126,64 @@
       "anchors": [
         "t36a327c0daed4854"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18579/",
+      "kind": "icourse",
+      "title": "张曼莉 - USTC评课社区",
+      "id": "s825fb299f125b3c8",
+      "fetched_at": "2026-12-31T22:23:59.087Z",
+      "content_hash": "ffa6ceca6c9a160d0b5b98894ef9d886c5eae1298da236e5371442e24a3cda9d",
+      "facts": {
+        "names": [
+          "张曼莉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://psy.ustc.edu.cn/2024/1013/c27895a656581/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "大学生心理学",
+          "code": "HS153102",
+          "url": "https://icourse.club/course/25265/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 22
+        },
+        {
+          "name": "现代心理学",
+          "code": "02515001",
+          "url": "https://icourse.club/course/25794/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "现代心理学",
+          "code": "02515001",
+          "url": "https://icourse.club/course/26857/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18579",
+        "t36a327c0daed4854"
+      ]
     }
   ]
 }

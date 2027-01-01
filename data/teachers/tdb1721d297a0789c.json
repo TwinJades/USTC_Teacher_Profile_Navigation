@@ -228,6 +228,78 @@
         "tdb1721d297a0789c",
         "pi-review.com/pis/13946"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17085/",
+      "kind": "icourse",
+      "title": "徐集贤 - USTC评课社区",
+      "id": "s0cf2b04ad914a42f",
+      "fetched_at": "2027-01-01T00:34:51.918Z",
+      "content_hash": "4ddb2e5b658f7ad8f2ac0eea0886cf2ae7a5439829def9fbb3ce426dd5f3b2f6",
+      "facts": {
+        "names": [
+          "徐集贤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://mse.ustc.edu.cn/2020/0309/c3333a414250/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10011G",
+          "url": "https://icourse.club/course/20887/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P02",
+          "url": "https://icourse.club/course/26033/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P02",
+          "url": "https://icourse.club/course/18552/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "固体物理",
+          "code": "MSEN6001P01",
+          "url": "https://icourse.club/course/27176/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17085",
+        "tdb1721d297a0789c"
+      ]
     }
   ]
 }

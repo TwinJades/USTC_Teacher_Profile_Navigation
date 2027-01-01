@@ -205,6 +205,74 @@
       "anchors": [
         "td5cee47242ca353e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17433/",
+      "kind": "icourse",
+      "title": "刘子奚 - USTC评课社区",
+      "id": "s25580fd8e7d377da",
+      "fetched_at": "2027-01-01T00:31:32.738Z",
+      "content_hash": "38d632accec987cf3a271072c8a428064096abadaea04713647368f017a4c0c8",
+      "facts": {
+        "names": [
+          "刘子奚"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/zxliu316"
+        }
+      ],
+      "courses": [
+        {
+          "name": "电动力学",
+          "code": "02205701",
+          "url": "https://icourse.club/course/23458/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "电动力学",
+          "code": "02205710",
+          "url": "https://icourse.club/course/21252/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "等离子体数值模拟",
+          "code": "NSE400701",
+          "url": "https://icourse.club/course/23733/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "电动力学",
+          "code": "02205701",
+          "url": "https://icourse.club/course/25472/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17433",
+        "td5cee47242ca353e"
+      ]
     }
   ]
 }

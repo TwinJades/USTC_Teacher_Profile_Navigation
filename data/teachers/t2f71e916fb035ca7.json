@@ -246,6 +246,123 @@
         "t2f71e916fb035ca7",
         "pi-review.com/pis/8884"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16339/",
+      "kind": "icourse",
+      "title": "曹瑞国 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "曹瑞国"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100122",
+          "url": "https://icourse.club/course/19233/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "材料合成化学",
+          "code": "MSEN6005P03",
+          "url": "https://icourse.club/course/22401/",
+          "terms": [
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "材料合成化学",
+          "code": "MSEN6005P03",
+          "url": "https://icourse.club/course/24878/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "材料合成化学",
+          "code": "MSEN6005P02",
+          "url": "https://icourse.club/course/18555/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "材料合成化学",
+          "code": "MS2520301",
+          "url": "https://icourse.club/course/13730/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料制备与加工",
+          "code": "01414501",
+          "url": "https://icourse.club/course/13979/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010111S",
+          "url": "https://icourse.club/course/13760/",
+          "terms": [
+            "2019春",
+            "2018秋",
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "无机材料合成化学与应用",
+          "code": "MS15221E01",
+          "url": "https://icourse.club/course/18906/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sab3c4871614a3d60",
+      "fetched_at": "2026-12-31T20:33:01.694Z",
+      "content_hash": "720e6bc96ce6e01bd29c7b4d7772dd3ef399e39ae9ee033c3af437a22a6c0dca",
+      "collector": "icourse",
+      "anchors": [
+        "t2f71e916fb035ca7",
+        "icourse.club/teacher/16339"
+      ]
     }
   ]
 }

@@ -98,6 +98,101 @@
       "anchors": [
         "tbf178046ee8564ca"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/list/index.htm",
+      "title": "杨思奇 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s85678db2afd79013",
+      "fetched_at": "2026-12-31T20:24:21.694Z",
+      "content_hash": "4a307ef2e2b04c81bde4b51926a93846476e9080b72ed5825be357c2b14a4e19",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3608.htm",
+          "name": "力学A",
+          "code": "",
+          "terms": [
+            "2024-2025 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3607.htm",
+          "name": "力学A",
+          "code": "",
+          "terms": [
+            "2023-2024 秋学期"
+          ]
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yangsiqi/zh_CN/skxx/134258/content/3606.htm",
+          "name": "力学A",
+          "code": "",
+          "terms": [
+            "2022-2023 秋学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17661/",
+      "kind": "icourse",
+      "title": "杨思奇 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "杨思奇"
+        ]
+      },
+      "courses": [
+        {
+          "name": "力学A",
+          "code": "PHYS1001A08",
+          "url": "https://icourse.club/course/25824/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "力学A",
+          "code": "PHYS1001A19",
+          "url": "https://icourse.club/course/22049/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "力学A(L)",
+          "code": "PHYS1001AL02",
+          "url": "https://icourse.club/course/23762/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "力学B",
+          "code": "PHYS1001B05",
+          "url": "https://icourse.club/course/26480/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 8
+        }
+      ],
+      "id": "s2be068a2b2dfdc05",
+      "fetched_at": "2026-12-31T20:28:21.566Z",
+      "content_hash": "823a62b5f0802c496f8ac97161a09be72531d5d76a23c10d27943b6aba980e31",
+      "collector": "icourse",
+      "anchors": [
+        "tbf178046ee8564ca",
+        "icourse.club/teacher/17661"
+      ]
     }
   ]
 }

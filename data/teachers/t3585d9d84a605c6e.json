@@ -155,6 +155,144 @@
       "anchors": [
         "t3585d9d84a605c6e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15058/",
+      "kind": "icourse",
+      "title": "俞建青 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "俞建青"
+        ]
+      },
+      "courses": [
+        {
+          "name": "复变函数B",
+          "code": "00154805",
+          "url": "https://icourse.club/course/18274/",
+          "terms": [
+            "2026秋",
+            "2019秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "复变函数B",
+          "code": "00154807",
+          "url": "https://icourse.club/course/14561/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "微分几何",
+          "code": "MATH300901",
+          "url": "https://icourse.club/course/13475/",
+          "terms": [
+            "2026秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "微分几何选讲",
+          "code": "MATH7430P01",
+          "url": "https://icourse.club/course/24287/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "分析III",
+          "code": "00166801",
+          "url": "https://icourse.club/course/18955/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "几何学选讲",
+          "code": "MATH7410P01",
+          "url": "https://icourse.club/course/20548/",
+          "terms": [
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "代数拓扑",
+          "code": "MATH5004P01",
+          "url": "https://icourse.club/course/12971/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2016秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "微分流形",
+          "code": "MA0410401",
+          "url": "https://icourse.club/course/2366/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "非线性偏微分方程",
+          "code": "MA0513101",
+          "url": "https://icourse.club/course/12651/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析III（习题）",
+          "code": "001682EX01",
+          "url": "https://icourse.club/course/21080/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "分析III(习题)",
+          "code": "001682EX01",
+          "url": "https://icourse.club/course/23240/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "代数I(习题)",
+          "code": "001661EX01",
+          "url": "https://icourse.club/course/23420/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "saac7192f4e8e2b85",
+      "fetched_at": "2026-12-31T20:33:01.704Z",
+      "content_hash": "d0fdc462c8f2c6bae741887969186653fa55874351c16b3696290df69cc634e7",
+      "collector": "icourse",
+      "anchors": [
+        "t3585d9d84a605c6e",
+        "icourse.club/teacher/15058"
+      ]
     }
   ]
 }

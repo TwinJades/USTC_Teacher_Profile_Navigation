@@ -350,6 +350,88 @@
         "tf1c851d14bae3461",
         "email:hailwang@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17757/",
+      "kind": "icourse",
+      "title": "王海龙 - USTC评课社区",
+      "id": "sb5c611927acb72c4",
+      "fetched_at": "2027-01-01T00:52:17.094Z",
+      "content_hash": "6db809dc2ef6fc0b38827b49f39dba65977af44ac5608c992f0209efdf14de68",
+      "facts": {
+        "names": [
+          "王海龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/wanghailong1/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "力学与热学",
+          "code": "02215308",
+          "url": "https://icourse.club/course/14400/",
+          "terms": [
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "热学B",
+          "code": "PHYS1002B07",
+          "url": "https://icourse.club/course/20195/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "力学B",
+          "code": "PHYS1001B07",
+          "url": "https://icourse.club/course/20179/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "力学与热学",
+          "code": "02215308",
+          "url": "https://icourse.club/course/13843/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "开放实践课程",
+          "code": "MEEN7401P02",
+          "url": "https://icourse.club/course/22906/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17757",
+        "tf1c851d14bae3461"
+      ]
     }
   ]
 }

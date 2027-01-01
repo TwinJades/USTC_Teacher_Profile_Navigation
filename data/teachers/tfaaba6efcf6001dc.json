@@ -137,6 +137,62 @@
         "tfaaba6efcf6001dc",
         "pi-review.com/pis/12848"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18239/",
+      "kind": "icourse",
+      "title": "孙经纬 - USTC评课社区",
+      "id": "s4eecfdf599831ac0",
+      "fetched_at": "2027-01-01T00:55:45.888Z",
+      "content_hash": "3a764d76f720f644b260a2df515241d6f1d62861710b886e9556b0a71453950a",
+      "facts": {
+        "names": [
+          "孙经纬"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2021/0113/c23239a579719/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "并行计算A",
+          "code": "CS402501",
+          "url": "https://icourse.club/course/25195/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "并行计算",
+          "code": "01117001",
+          "url": "https://icourse.club/course/24075/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10014Z",
+          "url": "https://icourse.club/course/25003/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18239",
+        "tfaaba6efcf6001dc"
+      ]
     }
   ]
 }

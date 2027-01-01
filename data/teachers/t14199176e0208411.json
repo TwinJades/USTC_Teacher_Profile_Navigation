@@ -36,6 +36,81 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0601/c30996a556940/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17638/",
+      "kind": "icourse",
+      "title": "吕頔 - USTC评课社区",
+      "id": "s6514ffaa250e50fe",
+      "fetched_at": "2026-12-31T21:44:44.754Z",
+      "content_hash": "e016872a44f9798bf3e6abed9a0db30182377c8df7824bdc1a6eec9a3dcf74d6",
+      "facts": {
+        "names": [
+          "吕頔"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0601/c30996a556940/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "半导体材料与物理",
+          "code": "IC300101",
+          "url": "https://icourse.club/course/25014/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "半导体材料与物理",
+          "code": "IC300101",
+          "url": "https://icourse.club/course/23657/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "半导体材料与物理",
+          "code": "IC300101",
+          "url": "https://icourse.club/course/25817/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "半导体材料与物理",
+          "code": "IC300101",
+          "url": "https://icourse.club/course/23927/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "半导体物理",
+          "code": "00200501",
+          "url": "https://icourse.club/course/21848/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17638",
+        "t14199176e0208411"
+      ]
     }
   ]
 }

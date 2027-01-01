@@ -183,6 +183,36 @@
         "t12fb540481e76826",
         "email:weigao@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19216/",
+      "kind": "icourse",
+      "title": "高纬 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "高纬"
+        ]
+      },
+      "courses": [
+        {
+          "name": "机器人学基础",
+          "code": "ME201701",
+          "url": "https://icourse.club/course/27122/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "s180c897c05c4c64e",
+      "fetched_at": "2026-12-31T20:26:15.479Z",
+      "content_hash": "dc06861fe02cdf92fe0124fb1ac2e3f4c1a796b0f9bc56797254cfca2edd6d79",
+      "collector": "icourse",
+      "anchors": [
+        "t12fb540481e76826",
+        "icourse.club/teacher/19216"
+      ]
     }
   ]
 }

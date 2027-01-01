@@ -35,6 +35,143 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0331/c30298a597134/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/13512/",
+      "kind": "icourse",
+      "title": "黄鹤 - USTC评课社区",
+      "id": "s64c9bb838970cabe",
+      "fetched_at": "2027-01-01T00:39:20.710Z",
+      "content_hash": "d79fba9e4b69e2ad3007153c8b8da7db0928879f92ad376c85fd5769b4f800ef",
+      "facts": {
+        "names": [
+          "黄鹤"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0331/c30298a597134/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101027",
+          "url": "https://icourse.club/course/20145/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 88
+        },
+        {
+          "name": "《论语》导读",
+          "code": "HS162101",
+          "url": "https://icourse.club/course/25765/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "中国古代哲学史专题研究",
+          "code": "PHIL6021P01",
+          "url": "https://icourse.club/course/22128/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U22",
+          "url": "https://icourse.club/course/21590/",
+          "terms": [
+            "2026秋",
+            "2026夏",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "中国哲学史专题研究",
+          "code": "PHIL6021P01",
+          "url": "https://icourse.club/course/19572/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国美学经典著作选读",
+          "code": "PHIL6022P01",
+          "url": "https://icourse.club/course/20432/",
+          "terms": [
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近代哲学专题研究",
+          "code": "PHIL6023P02",
+          "url": "https://icourse.club/course/22414/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U23",
+          "url": "https://icourse.club/course/24549/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/26161/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/27079/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/13512",
+        "te1bbe75d4359715b"
+      ]
     }
   ]
 }

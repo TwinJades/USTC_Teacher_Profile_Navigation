@@ -35,6 +35,78 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0330/c30298a597041/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14111/",
+      "kind": "icourse",
+      "title": "樊桂敏 - USTC评课社区",
+      "id": "sbc3db0ec79fe2c4e",
+      "fetched_at": "2027-01-01T00:37:23.097Z",
+      "content_hash": "fa851aac36114bcdfd8eb9c9203dd136d347cff97ef9ee2fe8607185519b8342",
+      "facts": {
+        "names": [
+          "樊桂敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597041/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101025",
+          "url": "https://icourse.club/course/21341/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 44
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U58",
+          "url": "https://icourse.club/course/23678/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX100209",
+          "url": "https://icourse.club/course/20597/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中共党史专题研究",
+          "code": "MARX6023P01",
+          "url": "https://icourse.club/course/26689/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14111",
+        "tdecc0b216236e5fa"
+      ]
     }
   ]
 }

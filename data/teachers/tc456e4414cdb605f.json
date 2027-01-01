@@ -96,6 +96,30 @@
       "anchors": [
         "tc456e4414cdb605f"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/skxx/94482/list/index.htm",
+      "title": "叶回春 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sb7abfc5a2c8a8891",
+      "fetched_at": "2026-12-31T20:24:26.804Z",
+      "content_hash": "e0c66099091e5fd5be6afcdc7e936688b2b4c4b1c1ef4d0ed1798a971558d4c6",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/skxx/94482/content/1033.htm",
+          "name": "金工实习",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yehuichun/zh_CN/skxx/94482/content/1032.htm",
+          "name": "工程科学实践",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

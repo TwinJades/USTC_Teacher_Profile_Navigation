@@ -284,6 +284,64 @@
       "anchors": [
         "tecdb952325ab16bb"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17930/",
+      "kind": "icourse",
+      "title": "尹春明 - USTC评课社区",
+      "id": "sab31f2c697a7a37a",
+      "fetched_at": "2026-12-31T23:48:15.884Z",
+      "content_hash": "973dad09ab34c2f751458538f28e381132fef729fd3583f4b899ab2476eccc0f",
+      "facts": {
+        "names": [
+          "尹春明"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/Chunming/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "自旋动力学",
+          "code": "PHYS5006P01",
+          "url": "https://icourse.club/course/22663/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "自旋动力学",
+          "code": "PHYS400501",
+          "url": "https://icourse.club/course/23143/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "电子信息类前沿课程",
+          "code": "EIEN740205",
+          "url": "https://icourse.club/course/26352/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17930",
+        "tecdb952325ab16bb"
+      ]
     }
   ]
 }

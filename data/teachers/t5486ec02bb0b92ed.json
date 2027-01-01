@@ -94,6 +94,128 @@
         "t5486ec02bb0b92ed",
         "email:jizhou_zhang@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18204/",
+      "kind": "icourse",
+      "title": "张济舟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张济舟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生理学",
+          "code": "MED200301",
+          "url": "https://icourse.club/course/25337/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生理学",
+          "code": "MED200301",
+          "url": "https://icourse.club/course/25677/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生理学",
+          "code": "MED200301",
+          "url": "https://icourse.club/course/26716/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级生理学",
+          "code": "BIOL6425P01",
+          "url": "https://icourse.club/course/26913/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经免疫学科导论",
+          "code": "BIOL6426P01",
+          "url": "https://icourse.club/course/26914/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "病理生理学",
+          "code": "MED200101",
+          "url": "https://icourse.club/course/23968/",
+          "terms": [
+            "2026秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "病理生理学",
+          "code": "MED200101",
+          "url": "https://icourse.club/course/25821/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学III",
+          "code": "BIOL6141P05",
+          "url": "https://icourse.club/course/25152/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学III",
+          "code": "BIOL6141P06",
+          "url": "https://icourse.club/course/26631/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学文献阅读与分析",
+          "code": "BIOL7141P08",
+          "url": "https://icourse.club/course/26188/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "干细胞生物学",
+          "code": "BIOL6445P01",
+          "url": "https://icourse.club/course/26915/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s53b7265ab4a8d125",
+      "fetched_at": "2026-12-31T20:27:01.048Z",
+      "content_hash": "2b3839d0c20ad4cfc44ffe7badff22e457d0f11da91019048efa5f1fd88a611a",
+      "collector": "icourse",
+      "anchors": [
+        "t5486ec02bb0b92ed",
+        "icourse.club/teacher/18204"
+      ]
     }
   ]
 }

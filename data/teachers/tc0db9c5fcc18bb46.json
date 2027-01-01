@@ -188,6 +188,73 @@
         "tc0db9c5fcc18bb46",
         "pi-review.com/pis/13600"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18238/",
+      "kind": "icourse",
+      "title": "阮文杰 - USTC评课社区",
+      "id": "sad071bb6b538e148",
+      "fetched_at": "2027-01-01T00:17:11.164Z",
+      "content_hash": "8c33782f4a0335115894d0566fea0558c3f1a7368b61a2e484206a0f7e3da74e",
+      "facts": {
+        "names": [
+          "阮文杰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/0906/c23236a654581/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机视觉",
+          "code": "COMP6212P02",
+          "url": "https://icourse.club/course/24179/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "人工智能安全",
+          "code": "CS402701",
+          "url": "https://icourse.club/course/25197/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111901",
+          "url": "https://icourse.club/course/24074/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100152",
+          "url": "https://icourse.club/course/27047/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18238",
+        "tc0db9c5fcc18bb46"
+      ]
     }
   ]
 }

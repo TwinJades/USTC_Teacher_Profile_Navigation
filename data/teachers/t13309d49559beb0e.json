@@ -190,6 +190,145 @@
       "anchors": [
         "t13309d49559beb0e"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/13675/",
+      "kind": "icourse",
+      "title": "叶向东 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "叶向东"
+        ]
+      },
+      "courses": [
+        {
+          "name": "遍历理论初步",
+          "code": "MATH5014P01",
+          "url": "https://icourse.club/course/19704/",
+          "terms": [
+            "2022春",
+            "2020春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "线性代数",
+          "code": "00151401",
+          "url": "https://icourse.club/course/5445/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "拓扑学",
+          "code": "001015",
+          "url": "https://icourse.club/course/2622/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "拓扑学（废）",
+          "code": "00101501",
+          "url": "https://icourse.club/course/22192/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "拓扑学(废)",
+          "code": "00101501",
+          "url": "https://icourse.club/course/23389/",
+          "terms": [
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统讲座",
+          "code": "MA0611101",
+          "url": "https://icourse.club/course/1041/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微积分(上)",
+          "code": "00150102",
+          "url": "https://icourse.club/course/2499/",
+          "terms": [
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统中的回复时间",
+          "code": "001Y0801",
+          "url": "https://icourse.club/course/1040/",
+          "terms": [
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "拓扑学选讲",
+          "code": "00155601",
+          "url": "https://icourse.club/course/2630/",
+          "terms": [
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统选讲",
+          "code": "MA0640801",
+          "url": "https://icourse.club/course/12732/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统选讲（I）",
+          "code": "MA0610901",
+          "url": "https://icourse.club/course/18544/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统选讲(I)",
+          "code": "MA0610901",
+          "url": "https://icourse.club/course/23294/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "动力系统前沿讲座",
+          "code": "MATH7414P01",
+          "url": "https://icourse.club/course/26074/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s77a1809d9e9caed7",
+      "fetched_at": "2026-12-31T20:26:15.482Z",
+      "content_hash": "b8d2bbcbcfc47e0d781bb6d16882d400942a62ebaf12c5ebad0da67e705dd4eb",
+      "collector": "icourse",
+      "anchors": [
+        "t13309d49559beb0e",
+        "icourse.club/teacher/13675"
+      ]
     }
   ]
 }

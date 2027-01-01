@@ -143,6 +143,120 @@
         "t83eb1ddd7c436fbb",
         "pi-review.com/pis/12474"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1202/",
+      "kind": "icourse",
+      "title": "吴俊敏 - USTC评课社区",
+      "id": "seed17d044b456452",
+      "fetched_at": "2026-12-31T23:34:56.766Z",
+      "content_hash": "bc8909da287567e0d45316a229640a2af5dab3383a74749ab560e60d19c94f1d",
+      "facts": {
+        "names": [
+          "吴俊敏"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0906/c23239a460139/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机系统详解",
+          "code": "CS150201",
+          "url": "https://icourse.club/course/6246/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 42
+        },
+        {
+          "name": "高级计算机体系结构",
+          "code": "COMP6101P01",
+          "url": "https://icourse.club/course/7052/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "计算机系统",
+          "code": "COMP6004P01",
+          "url": "https://icourse.club/course/20310/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "程序设计与计算机系统",
+          "code": "EIEN6403P01",
+          "url": "https://icourse.club/course/5156/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "“龙星计划”课程",
+          "code": "011M03",
+          "url": "https://icourse.club/course/5/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "操作系统",
+          "code": "011S0701",
+          "url": "https://icourse.club/course/2665/",
+          "terms": [
+            "2005秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机系统概论",
+          "code": "22500501",
+          "url": "https://icourse.club/course/6241/",
+          "terms": [
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011BN",
+          "url": "https://icourse.club/course/18200/",
+          "terms": [
+            "2020春",
+            "2019秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1202",
+        "t83eb1ddd7c436fbb"
+      ]
     }
   ]
 }

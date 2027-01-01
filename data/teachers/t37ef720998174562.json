@@ -101,6 +101,43 @@
       "anchors": [
         "t37ef720998174562"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/15109/",
+      "kind": "icourse",
+      "title": "梁华为 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "梁华为"
+        ]
+      },
+      "courses": [
+        {
+          "name": "现代检测技术导论",
+          "code": "CONT6202P01",
+          "url": "https://icourse.club/course/4465/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sfa6f8ee60d6f1e8f",
+      "fetched_at": "2026-12-31T20:26:39.442Z",
+      "content_hash": "984e23648a4f50b93eb6b159412425bffdc2cf56a0da80b5e4849e12802c7e20",
+      "collector": "icourse",
+      "anchors": [
+        "t37ef720998174562",
+        "icourse.club/teacher/15109"
+      ]
     }
   ]
 }

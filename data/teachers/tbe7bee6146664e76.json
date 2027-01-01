@@ -132,6 +132,56 @@
       "anchors": [
         "tbe7bee6146664e76"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18648/",
+      "kind": "icourse",
+      "title": "翟伟 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "翟伟"
+        ]
+      },
+      "courses": [
+        {
+          "name": "计算机视觉",
+          "code": "CONT6407P02",
+          "url": "https://icourse.club/course/25500/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算机视觉",
+          "code": "CONT6407P01",
+          "url": "https://icourse.club/course/26124/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "Python与深度学习基础",
+          "code": "CS150701",
+          "url": "https://icourse.club/course/26337/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0715bfda830fd1a1",
+      "fetched_at": "2026-12-31T20:28:20.543Z",
+      "content_hash": "d1d983052dc4c105397bad2bdc826b4aa75fc27522d0c7df7a4b95a226105bf7",
+      "collector": "icourse",
+      "anchors": [
+        "tbe7bee6146664e76",
+        "icourse.club/teacher/18648"
+      ]
     }
   ]
 }

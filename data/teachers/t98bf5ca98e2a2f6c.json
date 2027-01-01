@@ -147,6 +147,95 @@
       "anchors": [
         "t98bf5ca98e2a2f6c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18585/",
+      "kind": "icourse",
+      "title": "郭育松 - USTC评课社区",
+      "id": "sc501b38a4f68f54b",
+      "fetched_at": "2026-12-31T23:50:33.890Z",
+      "content_hash": "55cad8fe4e8ddaf027f1260b27db61763e8c84e8a3a578b970ac6b470defcb69",
+      "facts": {
+        "names": [
+          "郭育松"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/guoyusong1/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101424",
+          "url": "https://icourse.club/course/25826/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U57",
+          "url": "https://icourse.club/course/25284/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "自然辩证法概论",
+          "code": "PHIL6101U14",
+          "url": "https://icourse.club/course/25406/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101408",
+          "url": "https://icourse.club/course/25525/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会主义发展史",
+          "code": "MARX1501M01",
+          "url": "https://icourse.club/course/25660/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想概论",
+          "code": "MARX101410",
+          "url": "https://icourse.club/course/27076/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18585",
+        "t98bf5ca98e2a2f6c"
+      ]
     }
   ]
 }

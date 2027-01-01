@@ -35,6 +35,100 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0329/c30298a596974/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16803/",
+      "kind": "icourse",
+      "title": "赵琼 - USTC评课社区",
+      "id": "s42d042727b0be4fb",
+      "fetched_at": "2027-01-01T00:32:20.728Z",
+      "content_hash": "ab4ee6f83b6f6e15e4e55bab72820b67df13613189d7a68c8fdb4c272faa32ec",
+      "facts": {
+        "names": [
+          "赵琼"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0329/c30298a596974/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101022",
+          "url": "https://icourse.club/course/14036/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 75
+        },
+        {
+          "name": "政治思想史专题研究",
+          "code": "MARX6411P01",
+          "url": "https://icourse.club/course/20356/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U19",
+          "url": "https://icourse.club/course/21582/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "理解马克思",
+          "code": "HS00M1201",
+          "url": "https://icourse.club/course/18499/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U23",
+          "url": "https://icourse.club/course/24549/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX100209",
+          "url": "https://icourse.club/course/20597/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16803",
+        "td6e3bde63ca5c774"
+      ]
     }
   ]
 }

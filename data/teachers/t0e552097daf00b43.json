@@ -284,6 +284,36 @@
         "t0e552097daf00b43",
         "pi-review.com/pis/8634"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/qunzh/zh_CN/skxx/6583/list/index.htm",
+      "title": "张群 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sfbe8d30875bc475a",
+      "fetched_at": "2026-12-31T20:18:39.982Z",
+      "content_hash": "92d4e7919422eedc45d178fce8b174962c168a23510016a3a9578f78a460f4a3",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/qunzh/zh_CN/skxx/6583/content/2057.htm",
+          "name": "Fundamentals of Chemical Kinetics and Reaction Dynamics (CHEM3003 for Undergraduates)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/qunzh/zh_CN/skxx/6583/content/2056.htm",
+          "name": "Chemical Dynamics I (CHEM5003P for Postgraduates)",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/qunzh/zh_CN/skxx/6583/content/2055.htm",
+          "name": "Chemical Dynamics IV (CHEM6011P for Postgraduates)",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

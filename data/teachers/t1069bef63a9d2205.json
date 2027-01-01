@@ -165,6 +165,36 @@
         "t1069bef63a9d2205",
         "email:jing.liu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19158/",
+      "kind": "icourse",
+      "title": "刘静 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘静"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生物进化论的历史由来、基本概念及未来发展",
+          "code": "BIO1514G01",
+          "url": "https://icourse.club/course/26901/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s857d75ae3dc7a4c9",
+      "fetched_at": "2026-12-31T20:26:15.477Z",
+      "content_hash": "e8d8ac1e056a025e009bf020a1b07ab13163c04d1248c18b986cd0c15c84d31e",
+      "collector": "icourse",
+      "anchors": [
+        "t1069bef63a9d2205",
+        "icourse.club/teacher/19158"
+      ]
     }
   ]
 }

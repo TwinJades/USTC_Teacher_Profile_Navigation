@@ -248,6 +248,62 @@
         "tefb5d8d1cda5ddfb",
         "pi-review.com/pis/8787"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16475/",
+      "kind": "icourse",
+      "title": "陈维 - USTC评课社区",
+      "id": "s209bf669d1c2d0cc",
+      "fetched_at": "2027-01-01T00:50:51.901Z",
+      "content_hash": "44e952bb1a8c7162eac782aab3460bf3a9d87f39af76b633335e6420ec98cdc3",
+      "facts": {
+        "names": [
+          "陈维"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chenwei12"
+        }
+      ],
+      "courses": [
+        {
+          "name": "能源化学前沿",
+          "code": "CHEM7108P01",
+          "url": "https://icourse.club/course/19136/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2024春",
+            "2023春",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10010Y",
+          "url": "https://icourse.club/course/19443/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16475",
+        "tefb5d8d1cda5ddfb"
+      ]
     }
   ]
 }

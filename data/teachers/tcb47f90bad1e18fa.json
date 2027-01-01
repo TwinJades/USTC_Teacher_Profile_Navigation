@@ -442,6 +442,126 @@
         "tcb47f90bad1e18fa",
         "pi-review.com/pis/8775"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14495/",
+      "kind": "icourse",
+      "title": "邱本胜 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "邱本胜"
+        ]
+      },
+      "courses": [
+        {
+          "name": "医学成像和图像处理",
+          "code": "02331601",
+          "url": "https://icourse.club/course/1159/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春",
+            "2014春",
+            "2013春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10012U",
+          "url": "https://icourse.club/course/20846/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4668/",
+          "terms": [
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4669/",
+          "terms": [
+            "2017夏",
+            "2016夏",
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/4670/",
+          "terms": [
+            "2014夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/14004/",
+          "terms": [
+            "2018夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程硕士专业英语",
+          "code": "G02300101",
+          "url": "https://icourse.club/course/2218/",
+          "terms": [
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生物医学工程前沿讲座",
+          "code": "023M0101",
+          "url": "https://icourse.club/course/18645/",
+          "terms": [
+            "2019夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "医学成像和图像处理",
+          "code": "02331601",
+          "url": "https://icourse.club/course/18690/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sfc32ef18707792f6",
+      "fetched_at": "2026-12-31T20:28:44.654Z",
+      "content_hash": "5945c37e692d100dd8a4ff3e577ab68f755c154777856915831d9ed41f44eaa1",
+      "collector": "icourse",
+      "anchors": [
+        "tcb47f90bad1e18fa",
+        "icourse.club/teacher/14495"
+      ]
     }
   ]
 }

@@ -69,6 +69,71 @@
         "t83ee0ebf0e954632",
         "email:wangaq@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1554/",
+      "kind": "icourse",
+      "title": "望安全 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "望安全"
+        ]
+      },
+      "courses": [
+        {
+          "name": "公文写作与处理",
+          "code": "HS167501",
+          "url": "https://icourse.club/course/27066/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "国际金融",
+          "code": "016S0801",
+          "url": "https://icourse.club/course/1445/",
+          "terms": [
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学",
+          "code": "016S1901",
+          "url": "https://icourse.club/course/6495/",
+          "terms": [
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "运筹学(2)",
+          "code": "016S1201",
+          "url": "https://icourse.club/course/6501/",
+          "terms": [
+            "2006秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sfe16f445bf37eb06",
+      "fetched_at": "2026-12-31T20:27:45.465Z",
+      "content_hash": "4bd846b11138bf04dd8ae7799104e109ed234c756e32393d8e45e3a302f60e01",
+      "collector": "icourse",
+      "anchors": [
+        "t83ee0ebf0e954632",
+        "icourse.club/teacher/1554"
+      ]
     }
   ]
 }

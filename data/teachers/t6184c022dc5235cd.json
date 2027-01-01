@@ -48,6 +48,64 @@
         "lmmr.ustc.edu.cn/2024/1219/c13322a666300/page.htm",
         "email:wpf@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17737/",
+      "kind": "icourse",
+      "title": "王鹏飞 - USTC评课社区",
+      "id": "s3db31b97cd8d7859",
+      "fetched_at": "2026-12-31T23:06:35.103Z",
+      "content_hash": "774c6cace39d5a63c51f9e0c7487676dc206e4487734f51592762cf3877097d0",
+      "facts": {
+        "names": [
+          "王鹏飞"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://lmmr.ustc.edu.cn/2024/1219/c13322a666300/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "自旋动力学",
+          "code": "PHYS5006P01",
+          "url": "https://icourse.club/course/22663/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "自旋动力学",
+          "code": "PHYS400501",
+          "url": "https://icourse.club/course/23143/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理学专业基础实验",
+          "code": "00407402",
+          "url": "https://icourse.club/course/21210/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 15
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17737",
+        "t6184c022dc5235cd"
+      ]
     }
   ]
 }

@@ -216,6 +216,116 @@
       "anchors": [
         "td0a36262f9fb0593"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14584/",
+      "kind": "icourse",
+      "title": "刘党政 - USTC评课社区",
+      "id": "se839ea5e404d8a42",
+      "fetched_at": "2027-01-01T00:27:53.121Z",
+      "content_hash": "7c6c33f54cb0103d1d93a933359bc5fdbe9a2c59bc0f2d1507ee32b23f2f1f51",
+      "facts": {
+        "names": [
+          "刘党政"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~dzliu/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "概率论",
+          "code": "MATH300701",
+          "url": "https://icourse.club/course/3839/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 99
+        },
+        {
+          "name": "高等概率论",
+          "code": "MA0440101",
+          "url": "https://icourse.club/course/13439/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "概率论进阶",
+          "code": "MATH301301",
+          "url": "https://icourse.club/course/21353/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 46
+        },
+        {
+          "name": "随机分析",
+          "code": "MA0542901",
+          "url": "https://icourse.club/course/12653/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "概率论(H)",
+          "code": "00170301",
+          "url": "https://icourse.club/course/3844/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "随机过程",
+          "code": "MA0424301",
+          "url": "https://icourse.club/course/13935/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "6010110N",
+          "url": "https://icourse.club/course/18703/",
+          "terms": [
+            "2019春",
+            "2018秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10016H",
+          "url": "https://icourse.club/course/21966/",
+          "terms": [
+            "2023春",
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14584",
+        "td0a36262f9fb0593"
+      ]
     }
   ]
 }

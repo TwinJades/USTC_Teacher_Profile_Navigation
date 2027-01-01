@@ -199,6 +199,129 @@
         "tb349fde245cac0fa",
         "pi-review.com/pis/8723"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14582/",
+      "kind": "icourse",
+      "title": "薛永泉 - USTC评课社区",
+      "id": "sc7535c412ca5eaeb",
+      "fetched_at": "2027-01-01T00:08:37.526Z",
+      "content_hash": "17780b79c20e035bf2860c2f22416005f1a151c4d8a3a5249a02d23f3cb058dc",
+      "facts": {
+        "names": [
+          "薛永泉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xueyongquan/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "天文学导论",
+          "code": "02216601",
+          "url": "https://icourse.club/course/1992/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 48
+        },
+        {
+          "name": "活动星系核的物理与演化",
+          "code": "ASTR6011P01",
+          "url": "https://icourse.club/course/19071/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101136",
+          "url": "https://icourse.club/course/12472/",
+          "terms": [
+            "2017春",
+            "2016秋",
+            "2016春",
+            "2015秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "000001L01",
+          "url": "https://icourse.club/course/13954/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "活动星系核",
+          "code": "AY16201A01",
+          "url": "https://icourse.club/course/4014/",
+          "terms": [
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "活动星系核物理与演化",
+          "code": "AY1522201",
+          "url": "https://icourse.club/course/13273/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "活动星系核的物理与演化",
+          "code": "ASTR6011P01",
+          "url": "https://icourse.club/course/20717/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天文学导论",
+          "code": "02216601",
+          "url": "https://icourse.club/course/23179/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14582",
+        "tb349fde245cac0fa"
+      ]
     }
   ]
 }

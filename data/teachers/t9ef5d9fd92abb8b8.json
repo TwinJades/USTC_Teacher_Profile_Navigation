@@ -204,6 +204,61 @@
       "anchors": [
         "t9ef5d9fd92abb8b8"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17107/",
+      "kind": "icourse",
+      "title": "杨睿智 - USTC评课社区",
+      "id": "s5eeeee08ad03723f",
+      "fetched_at": "2026-12-31T23:55:17.082Z",
+      "content_hash": "c15ea19e27327cd3432bdb5f351fe323e67e388dff54295efdb5afae05f0fc50",
+      "facts": {
+        "names": [
+          "杨睿智"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://astro.ustc.edu.cn/2019/0910/c14965a391003/page.htm"
+        },
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://ustchea.cn/member/yang"
+        }
+      ],
+      "courses": [
+        {
+          "name": "理论力学A",
+          "code": "02239205",
+          "url": "https://icourse.club/course/21889/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "理论力学A",
+          "code": "02239203",
+          "url": "https://icourse.club/course/19015/",
+          "terms": [
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 15
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17107",
+        "t9ef5d9fd92abb8b8"
+      ]
     }
   ]
 }

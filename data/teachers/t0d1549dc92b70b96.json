@@ -72,6 +72,45 @@
         "t0d1549dc92b70b96",
         "email:mrhuangqi@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19127/",
+      "kind": "icourse",
+      "title": "黄麒 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "黄麒"
+        ]
+      },
+      "courses": [
+        {
+          "name": "公共安全与风险管理",
+          "code": "MPAD6470P01",
+          "url": "https://icourse.club/course/26748/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大数据技术与分析",
+          "code": "MPAD6462P02",
+          "url": "https://icourse.club/course/27159/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sf262052cbb31f6cb",
+      "fetched_at": "2026-12-31T20:26:15.474Z",
+      "content_hash": "7558d23ad47a1f042106959d0f11d7d94550f6432800fe29407e2c4406dea00d",
+      "collector": "icourse",
+      "anchors": [
+        "t0d1549dc92b70b96",
+        "icourse.club/teacher/19127"
+      ]
     }
   ]
 }

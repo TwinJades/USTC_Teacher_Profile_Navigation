@@ -161,5 +161,11 @@ export function profileCatalog(teacher,{summary=teacher?.summary,historical=fals
       addEntry(sources,{url:source.url,title:source.title,fetched_at:source.fetched_at,kind:source.kind},source.kind);
     }
   }
+  for(const publication of Array.isArray(teacher?.publications)?teacher.publications:[]){
+    for(const source of Array.isArray(publication?.sources)?publication.sources:[]){
+      if(blocked(source,state))continue;
+      addEntry(sources,{url:source.url,title:source.title,fetched_at:source.fetched_at,kind:'academic'},'academic');
+    }
+  }
   return catalog(sources,refs);
 }

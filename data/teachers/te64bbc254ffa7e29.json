@@ -100,6 +100,63 @@
       "anchors": [
         "te64bbc254ffa7e29"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18633/",
+      "kind": "icourse",
+      "title": "何欣 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "何欣"
+        ]
+      },
+      "courses": [
+        {
+          "name": "金融机构与金融市场",
+          "code": "01712401",
+          "url": "https://icourse.club/course/26270/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "实证资产定价",
+          "code": "STAT6224P01",
+          "url": "https://icourse.club/course/26787/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "金融工程讲座",
+          "code": "STAT7201P01",
+          "url": "https://icourse.club/course/25453/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "实证资产定价",
+          "code": "FINA6421P01",
+          "url": "https://icourse.club/course/26361/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s9e266aedc5f6751d",
+      "fetched_at": "2026-12-31T20:29:03.838Z",
+      "content_hash": "d54dd61f5ae214126ca559f0733f0c9fe73f9cb01af235deb3c5db26bfdc1e8c",
+      "collector": "icourse",
+      "anchors": [
+        "te64bbc254ffa7e29",
+        "icourse.club/teacher/18633"
+      ]
     }
   ]
 }

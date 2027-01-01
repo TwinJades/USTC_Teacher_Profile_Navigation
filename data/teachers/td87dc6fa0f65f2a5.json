@@ -37,6 +37,290 @@
       "anchors": [
         "sme.ustc.edu.cn/2022/0602/c31013a557066/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/954/",
+      "kind": "icourse",
+      "title": "司虎 - USTC评课社区",
+      "id": "s490e13693ec34429",
+      "fetched_at": "2027-01-01T00:33:25.545Z",
+      "content_hash": "d2eb9fa1625285a25d444f97790a3e198c0d664e4f6ce4a429278460f0582769",
+      "facts": {
+        "names": [
+          "司虎"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://sme.ustc.edu.cn/2022/0602/c31013a557066/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "物联网导论",
+          "code": "EE150101",
+          "url": "https://icourse.club/course/4320/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2023夏",
+            "2022夏",
+            "2021夏",
+            "2020夏",
+            "2019夏",
+            "2018夏",
+            "2017夏",
+            "2016夏",
+            "2015夏",
+            "2014夏",
+            "2013夏"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "数据结构与数据库",
+          "code": "21050303",
+          "url": "https://icourse.club/course/2940/",
+          "terms": [
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A11",
+          "url": "https://icourse.club/course/18395/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "信息安全的艺术",
+          "code": "IS190101",
+          "url": "https://icourse.club/course/25271/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "网络安全基础及实践",
+          "code": "IS150101",
+          "url": "https://icourse.club/course/23664/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "计算机程序设计",
+          "code": "CS100321",
+          "url": "https://icourse.club/course/25889/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "21052209",
+          "url": "https://icourse.club/course/15747/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "网络安全基础及应用",
+          "code": "EE150202",
+          "url": "https://icourse.club/course/12642/",
+          "terms": [
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "计算机程序设计",
+          "code": "CS100321",
+          "url": "https://icourse.club/course/25891/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "软件技术基础上机",
+          "code": "210L0102",
+          "url": "https://icourse.club/course/6454/",
+          "terms": [
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全综合设计与实践",
+          "code": "21003201",
+          "url": "https://icourse.club/course/12873/",
+          "terms": [
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "C语言程序设计",
+          "code": "02304201",
+          "url": "https://icourse.club/course/121/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "操作系统",
+          "code": "02320301",
+          "url": "https://icourse.club/course/2672/",
+          "terms": [
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据结构与操作系统",
+          "code": "21050402",
+          "url": "https://icourse.club/course/2924/",
+          "terms": [
+            "2013春",
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "物联网导论",
+          "code": "023M04",
+          "url": "https://icourse.club/course/4321/",
+          "terms": [
+            "2012夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机文化基础",
+          "code": "02301901",
+          "url": "https://icourse.club/course/6182/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机网络安全",
+          "code": "02311401",
+          "url": "https://icourse.club/course/6274/",
+          "terms": [
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件技术基础(B)",
+          "code": "02316701",
+          "url": "https://icourse.club/course/6443/",
+          "terms": [
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件技术基础上机",
+          "code": "210L0108",
+          "url": "https://icourse.club/course/6458/",
+          "terms": [
+            "2011春",
+            "2009春",
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全法律基础",
+          "code": "21006601",
+          "url": "https://icourse.club/course/12617/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据结构与数据库",
+          "code": "21050302",
+          "url": "https://icourse.club/course/21480/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机基础(1)",
+          "code": "YK01101",
+          "url": "https://icourse.club/course/23801/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机基础(2)",
+          "code": "YK01201",
+          "url": "https://icourse.club/course/24449/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A21",
+          "url": "https://icourse.club/course/24697/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/954",
+        "td87dc6fa0f65f2a5"
+      ]
     }
   ]
 }

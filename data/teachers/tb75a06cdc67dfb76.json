@@ -128,6 +128,104 @@
         "tb75a06cdc67dfb76",
         "email:lijiashu@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17903/",
+      "kind": "icourse",
+      "title": "李嘉树 - USTC评课社区",
+      "id": "sb2f2582ef2684cfb",
+      "fetched_at": "2027-01-01T00:11:19.562Z",
+      "content_hash": "9f3e67343760dfac3f657004f2ec3f3efc576b0e5a40d835a376f36566e35e78",
+      "facts": {
+        "names": [
+          "李嘉树"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597038/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "中国近现代史纲要",
+          "code": "MARX101028",
+          "url": "https://icourse.club/course/22583/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 57
+        },
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101210",
+          "url": "https://icourse.club/course/23930/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U39",
+          "url": "https://icourse.club/course/24804/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U30",
+          "url": "https://icourse.club/course/23677/",
+          "terms": [
+            "2026秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/26161/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中国近现代史专题研究",
+          "code": "MARX6022P01",
+          "url": "https://icourse.club/course/27079/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "中共党史专题研究",
+          "code": "MARX6023P01",
+          "url": "https://icourse.club/course/26689/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17903",
+        "tb75a06cdc67dfb76"
+      ]
     }
   ]
 }

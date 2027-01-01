@@ -133,6 +133,64 @@
       "anchors": [
         "t7d29169a69d1c37c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18587/",
+      "kind": "icourse",
+      "title": "吴心宇 - USTC评课社区",
+      "id": "s3ab335a9ec11253f",
+      "fetched_at": "2026-12-31T23:29:08.746Z",
+      "content_hash": "44dec27e0b98b214c80b56a8c27b787827f7c21ba59072c4a57854c249b71fdc",
+      "facts": {
+        "names": [
+          "吴心宇"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://faculty.ustc.edu.cn/wuxinyu/zh_CN/index.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "线性代数(B1)",
+          "code": "MATH100904",
+          "url": "https://icourse.club/course/25296/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 17
+        },
+        {
+          "name": "数学分析(B1)",
+          "code": "MATH100606",
+          "url": "https://icourse.club/course/26559/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "数学分析(B1)",
+          "code": "MATH100603",
+          "url": "https://icourse.club/course/25958/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18587",
+        "t7d29169a69d1c37c"
+      ]
     }
   ]
 }

@@ -59,6 +59,183 @@
       "anchors": [
         "tbb8b1412a3ba29b0"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17566/",
+      "kind": "icourse",
+      "title": "晋艳 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "晋艳"
+        ]
+      },
+      "courses": [
+        {
+          "name": "生理学",
+          "code": "00810802",
+          "url": "https://icourse.club/course/23039/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "脑科学与认知科学导论",
+          "code": "BIO1506G01",
+          "url": "https://icourse.club/course/24651/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "高级神经生物学实验",
+          "code": "BIOL6521P02",
+          "url": "https://icourse.club/course/23076/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级神经生物学实验",
+          "code": "BIOL6521P03",
+          "url": "https://icourse.club/course/24151/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级神经生物学实验",
+          "code": "BIOL6521P03",
+          "url": "https://icourse.club/course/25156/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生理学实验",
+          "code": "00819106",
+          "url": "https://icourse.club/course/26515/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生理学",
+          "code": "00810801",
+          "url": "https://icourse.club/course/26603/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级神经生物学实验",
+          "code": "BIOL6521P02",
+          "url": "https://icourse.club/course/27316/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生命科学导论-脑与认知",
+          "code": "BIO150601",
+          "url": "https://icourse.club/course/23856/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "脑科学与认知科学导论",
+          "code": "BIO1506G01",
+          "url": "https://icourse.club/course/26899/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高级生理学",
+          "code": "BIOL6425P01",
+          "url": "https://icourse.club/course/26913/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经科学文献阅读与分析",
+          "code": "BIOL7121P01",
+          "url": "https://icourse.club/course/21517/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经科学文献阅读与分析",
+          "code": "BIOL7121P02",
+          "url": "https://icourse.club/course/23077/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经科学文献阅读与分析",
+          "code": "BIOL7121P01",
+          "url": "https://icourse.club/course/25157/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "临床神经生物学",
+          "code": "BIOL6422P02",
+          "url": "https://icourse.club/course/25625/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "神经免疫学科导论",
+          "code": "BIOL6426P01",
+          "url": "https://icourse.club/course/26914/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s496dd1f9fe5b8ebb",
+      "fetched_at": "2026-12-31T20:28:20.537Z",
+      "content_hash": "22228e495ca5ab9378aafad4b3c61224179907ea4febccc151369fc8a3661641",
+      "collector": "icourse",
+      "anchors": [
+        "tbb8b1412a3ba29b0",
+        "icourse.club/teacher/17566"
+      ]
     }
   ]
 }

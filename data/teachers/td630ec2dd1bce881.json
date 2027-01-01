@@ -139,6 +139,30 @@
       "anchors": [
         "td630ec2dd1bce881"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/skxx/995816/list/index.htm",
+      "title": "刘建党 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "s661ad2e363b603a5",
+      "fetched_at": "2026-12-31T20:24:58.429Z",
+      "content_hash": "bf87e9c14ee8f333eda749d967c23cbc4956d2413f7fc484ad71d1ea9ea2ecd9",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/skxx/995816/content/2554.htm",
+          "name": "物理学专业基础实验",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/liujiandang/zh_CN/skxx/995816/content/2553.htm",
+          "name": "核物理专业实验",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

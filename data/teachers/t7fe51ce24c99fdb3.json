@@ -250,6 +250,73 @@
       "anchors": [
         "t7fe51ce24c99fdb3"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18387/",
+      "kind": "icourse",
+      "title": "胡雪野 - USTC评课社区",
+      "id": "s36747b5da9466205",
+      "fetched_at": "2026-12-31T23:07:38.703Z",
+      "content_hash": "7e897e1a9be153c73b9d3664947b6cdc5bdbab707ed93081f0852fcfde96ee3b",
+      "facts": {
+        "names": [
+          "胡雪野"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huxueye"
+        }
+      ],
+      "courses": [
+        {
+          "name": "物理电子学应用技术专题",
+          "code": "ELEC7401P01",
+          "url": "https://icourse.club/course/24717/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "电子技术基础",
+          "code": "EE250106",
+          "url": "https://icourse.club/course/25207/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "电子技术基础",
+          "code": "EE250101",
+          "url": "https://icourse.club/course/26974/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "实验物理中的信号采集处理",
+          "code": "00407201",
+          "url": "https://icourse.club/course/24594/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18387",
+        "t7fe51ce24c99fdb3"
+      ]
     }
   ]
 }

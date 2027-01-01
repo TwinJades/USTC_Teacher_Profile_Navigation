@@ -241,6 +241,94 @@
         "t299de8dfa2f55033",
         "pi-review.com/pis/9256"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/582/",
+      "kind": "icourse",
+      "title": "陈艳霞 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "陈艳霞"
+        ]
+      },
+      "courses": [
+        {
+          "name": "电化学研究方法",
+          "code": "CHEM5012P02",
+          "url": "https://icourse.club/course/4783/",
+          "terms": [
+            "2026秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "化学物理进展",
+          "code": "00314501",
+          "url": "https://icourse.club/course/12709/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "化学物理实验",
+          "code": "00301901",
+          "url": "https://icourse.club/course/21821/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "化学物理实验",
+          "code": "00301901",
+          "url": "https://icourse.club/course/25998/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "化学物理仪器基础与实践",
+          "code": "003159",
+          "url": "https://icourse.club/course/1109/",
+          "terms": [
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电化学研究方法",
+          "code": "CHEM5012P02",
+          "url": "https://icourse.club/course/26004/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s0a81216dfa412f85",
+      "fetched_at": "2026-12-31T20:26:31.102Z",
+      "content_hash": "a5927c406d1bbc07d6b42b35d209c56e802888c8f0d5aed75c72959809d53c32",
+      "collector": "icourse",
+      "anchors": [
+        "t299de8dfa2f55033",
+        "icourse.club/teacher/582"
+      ]
     }
   ]
 }

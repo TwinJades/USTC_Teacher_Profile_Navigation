@@ -204,6 +204,36 @@
         "t1ae0b28d82e01a70",
         "pi-review.com/pis/9070"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/skxx/14162/list/index.htm",
+      "title": "王文阁 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "saa76022589ecb3f1",
+      "fetched_at": "2026-12-31T20:18:52.555Z",
+      "content_hash": "eb507743aca483fcce445aca3f43d054205ac9d155daf1c1b898c776642ee890",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/skxx/14162/content/1684.htm",
+          "name": "Lecturer (1998-2001): Electrodynamics, Quantum mechanics, Thermodynamics and Statistical Physics, at Southeast University, China",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/skxx/14162/content/1683.htm",
+          "name": "Lecturer (2004-2007): Advanced Dynamics, at National University of Singapore, Singapore",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/wangwenge/zh_CN/skxx/14162/content/1682.htm",
+          "name": "Lecturer (2007-): Nonlinear Physics, Advanced statistical physics, at University of science and technology of China, China",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

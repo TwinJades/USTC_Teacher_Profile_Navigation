@@ -216,6 +216,124 @@
         "tde139d4dbeb7bcdf",
         "pi-review.com/pis/8943"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1010/",
+      "kind": "icourse",
+      "title": "李文志 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李文志"
+        ]
+      },
+      "courses": [
+        {
+          "name": "工程热力学A",
+          "code": "01314801",
+          "url": "https://icourse.club/course/2210/",
+          "terms": [
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "生物质热解转化原理与应用",
+          "code": "01314001",
+          "url": "https://icourse.club/course/4731/",
+          "terms": [
+            "2013春",
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧学",
+          "code": "01300601",
+          "url": "https://icourse.club/course/4195/",
+          "terms": [
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热工自动控制原理",
+          "code": "01312601",
+          "url": "https://icourse.club/course/4166/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "能源转化中的催化与传质",
+          "code": "PEET6402P01",
+          "url": "https://icourse.club/course/5889/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011AE",
+          "url": "https://icourse.club/course/13653/",
+          "terms": [
+            "2020春",
+            "2019秋",
+            "2018春",
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015V",
+          "url": "https://icourse.club/course/19314/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s7f741b760973978f",
+      "fetched_at": "2026-12-31T20:28:59.845Z",
+      "content_hash": "4ee83b07f478fee261930ff05ef9ac6e0b73b91474be68571f279af6afab3cb9",
+      "collector": "icourse",
+      "anchors": [
+        "tde139d4dbeb7bcdf",
+        "icourse.club/teacher/1010"
+      ]
     }
   ]
 }

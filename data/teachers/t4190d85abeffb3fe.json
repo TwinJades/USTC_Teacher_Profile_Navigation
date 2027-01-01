@@ -87,6 +87,191 @@
         "t4190d85abeffb3fe",
         "email:yindong@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1071/",
+      "kind": "icourse",
+      "title": "尹东 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "尹东"
+        ]
+      },
+      "courses": [
+        {
+          "name": "计算机程序设计A",
+          "code": "CS1001A20",
+          "url": "https://icourse.club/course/6216/",
+          "terms": [
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2011秋",
+            "2010秋"
+          ],
+          "review_count": 25
+        },
+        {
+          "name": "数据结构",
+          "code": "21004805",
+          "url": "https://icourse.club/course/2908/",
+          "terms": [
+            "2005秋",
+            "2005春",
+            "2004春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能",
+          "code": "EIEN6030P02",
+          "url": "https://icourse.club/course/19796/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022秋",
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "数据结构及其算法",
+          "code": "21007010",
+          "url": "https://icourse.club/course/2945/",
+          "terms": [
+            "2026春",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014秋",
+            "2013秋",
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋"
+          ],
+          "review_count": 28
+        },
+        {
+          "name": "智能信息处理导论",
+          "code": "INFO6405P02",
+          "url": "https://icourse.club/course/3432/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "机器学习导论",
+          "code": "FINA6419P02",
+          "url": "https://icourse.club/course/23908/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "C语言程序设计",
+          "code": "21050213",
+          "url": "https://icourse.club/course/105/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机文化基础",
+          "code": "21050513",
+          "url": "https://icourse.club/course/6168/",
+          "terms": [
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机文化基础与C语言上机",
+          "code": "210L0215",
+          "url": "https://icourse.club/course/6189/",
+          "terms": [
+            "2009秋",
+            "2008秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件工程",
+          "code": "006803",
+          "url": "https://icourse.club/course/6426/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "FINA6420P02",
+          "url": "https://icourse.club/course/24222/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s39d326290f8b8973",
+      "fetched_at": "2026-12-31T20:26:55.051Z",
+      "content_hash": "efff070c9525aacabb5aa03c44c74f0aa4eacda4a676496bc3685193833c30a2",
+      "collector": "icourse",
+      "anchors": [
+        "t4190d85abeffb3fe",
+        "icourse.club/teacher/1071"
+      ]
     }
   ]
 }

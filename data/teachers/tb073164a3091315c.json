@@ -87,6 +87,142 @@
       "anchors": [
         "tb073164a3091315c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/998/",
+      "kind": "icourse",
+      "title": "林其钊 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "林其钊"
+        ]
+      },
+      "courses": [
+        {
+          "name": "热科学经典阅读",
+          "code": "TS16212",
+          "url": "https://icourse.club/course/12519/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "热科学经典阅读",
+          "code": "TS16212",
+          "url": "https://icourse.club/course/13310/",
+          "terms": [
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧学",
+          "code": "01300601",
+          "url": "https://icourse.club/course/4194/",
+          "terms": [
+            "2022春",
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2013春",
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春",
+            "2006春",
+            "2005春",
+            "2004春",
+            "2003秋",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧学",
+          "code": "01300601",
+          "url": "https://icourse.club/course/4195/",
+          "terms": [
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧污染与控制",
+          "code": "01314201",
+          "url": "https://icourse.club/course/4196/",
+          "terms": [
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧污染与控制技术",
+          "code": "01308301",
+          "url": "https://icourse.club/course/4198/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧学",
+          "code": "01300601",
+          "url": "https://icourse.club/course/19627/",
+          "terms": [
+            "2023春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧学",
+          "code": "01300601",
+          "url": "https://icourse.club/course/23046/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "燃烧污染与控制技术(废)",
+          "code": "01308301",
+          "url": "https://icourse.club/course/26237/",
+          "terms": [
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋",
+            "2006秋",
+            "2005秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sae84beb185d931d0",
+      "fetched_at": "2026-12-31T20:28:09.443Z",
+      "content_hash": "7eb6fd8386dfcbba5a4298f5bb5c4c4f6a9b8c4215efa1a836f5aa12eeb7910a",
+      "collector": "icourse",
+      "anchors": [
+        "tb073164a3091315c",
+        "icourse.club/teacher/998"
+      ]
     }
   ]
 }

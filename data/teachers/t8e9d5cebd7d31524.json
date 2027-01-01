@@ -60,6 +60,91 @@
         "t8e9d5cebd7d31524",
         "pi-review.com/pis/12454"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1178/",
+      "kind": "icourse",
+      "title": "黄刘生 - USTC评课社区",
+      "id": "s945469a1573b20e2",
+      "fetched_at": "2026-12-31T23:43:03.886Z",
+      "content_hash": "33fec5e474db73706ff041d6cc9b040590459febc8681ccaf31a6e71cc477a39",
+      "facts": {
+        "names": [
+          "黄刘生"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0828/c23235a460081/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P04",
+          "url": "https://icourse.club/course/5272/",
+          "terms": [
+            "2022春",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "数据结构",
+          "code": "01112701",
+          "url": "https://icourse.club/course/2911/",
+          "terms": [
+            "2011秋",
+            "2008春",
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "普适计算",
+          "code": "CS06215a",
+          "url": "https://icourse.club/course/3290/",
+          "terms": [
+            "2018秋",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "EIEN6004P04",
+          "url": "https://icourse.club/course/5271/",
+          "terms": [
+            "2022春",
+            "2021春",
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BJ",
+          "url": "https://icourse.club/course/20859/",
+          "terms": [
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1178",
+        "t8e9d5cebd7d31524"
+      ]
     }
   ]
 }

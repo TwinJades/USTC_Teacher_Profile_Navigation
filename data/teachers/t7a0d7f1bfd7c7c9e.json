@@ -29,6 +29,94 @@
       "anchors": [
         "www.tj.ustc.edu.cn/2020/0915/c1451a449317/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17161/",
+      "kind": "icourse",
+      "title": "孙璐璐 - USTC评课社区",
+      "id": "se964439b4f33c8f3",
+      "fetched_at": "2026-12-31T23:27:05.751Z",
+      "content_hash": "7261f782804782ace9ea32a990c8fd1892cf57cdc3fa1ec296b70b330b8b2c9f",
+      "facts": {
+        "names": [
+          "孙璐璐"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2020/0915/c1451a449317/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "游泳",
+          "code": "PE0012711",
+          "url": "https://icourse.club/course/20988/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 50
+        },
+        {
+          "name": "瑜伽I",
+          "code": "PE0013205",
+          "url": "https://icourse.club/course/20172/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "体适能II",
+          "code": "PE0012009",
+          "url": "https://icourse.club/course/19563/",
+          "terms": [
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000169",
+          "url": "https://icourse.club/course/19561/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "体适能I",
+          "code": "PE0011912",
+          "url": "https://icourse.club/course/20170/",
+          "terms": [
+            "2026春",
+            "2021春"
+          ],
+          "review_count": 2
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17161",
+        "t7a0d7f1bfd7c7c9e"
+      ]
     }
   ]
 }

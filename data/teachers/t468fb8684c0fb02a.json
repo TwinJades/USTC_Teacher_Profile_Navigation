@@ -130,6 +130,53 @@
         "t468fb8684c0fb02a",
         "pi-review.com/pis/12441"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17440/",
+      "kind": "icourse",
+      "title": "宫磊 - USTC评课社区",
+      "id": "s2c330cbeea10dd23",
+      "fetched_at": "2026-12-31T22:40:00.301Z",
+      "content_hash": "cc01b97c7f821c80218aeb67fd1f060d830a753fc155477d402041e7c0f98338",
+      "facts": {
+        "names": [
+          "宫磊"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/1203/c23239a462623/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "计算机组成原理(H)",
+          "code": "CS3001H01",
+          "url": "https://icourse.club/course/21279/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "智能计算系统导论",
+          "code": "CS403001",
+          "url": "https://icourse.club/course/26021/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17440",
+        "t468fb8684c0fb02a"
+      ]
     }
   ]
 }

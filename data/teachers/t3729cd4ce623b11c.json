@@ -283,6 +283,44 @@
       "anchors": [
         "t3729cd4ce623b11c"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19201/",
+      "kind": "icourse",
+      "title": "徐金辉 - USTC评课社区",
+      "id": "sd9046cc217fac330",
+      "fetched_at": "2026-12-31T22:25:00.292Z",
+      "content_hash": "6e55f71847a57c9e4bc624b3c1629d3f687b80d7beb632f7efc4dbc247d5a083",
+      "facts": {
+        "names": [
+          "徐金辉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/xujinhui1/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "人工智能原理与应用",
+          "code": "ISTE6401Q01",
+          "url": "https://icourse.club/course/27072/",
+          "terms": [
+            "2026秋",
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/19201",
+        "t3729cd4ce623b11c"
+      ]
     }
   ]
 }

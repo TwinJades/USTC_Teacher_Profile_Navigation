@@ -77,6 +77,99 @@
         "tb58e82265bf4d294",
         "email:chenhaichao@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17276/",
+      "kind": "icourse",
+      "title": "陈海超 - USTC评课社区",
+      "id": "se5fe14062d9a1f5d",
+      "fetched_at": "2027-01-01T00:10:06.328Z",
+      "content_hash": "58da554df51e84c3a1fe8f8f67caca9f962094043a01585961bdb2fb0a198322",
+      "facts": {
+        "names": [
+          "陈海超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0330/c30298a597050/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "毛泽东思想和中国特色社会主义理论体系概论",
+          "code": "MARX101319",
+          "url": "https://icourse.club/course/21342/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 54
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U63",
+          "url": "https://icourse.club/course/20943/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "毛泽东思想和中国特色社会主义理论体系概论",
+          "code": "MARX100403",
+          "url": "https://icourse.club/course/20598/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U26",
+          "url": "https://icourse.club/course/24044/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U42",
+          "url": "https://icourse.club/course/21704/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "马克思恩格斯列宁经典著作选读",
+          "code": "MARX6103U20",
+          "url": "https://icourse.club/course/27085/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17276",
+        "tb58e82265bf4d294"
+      ]
     }
   ]
 }

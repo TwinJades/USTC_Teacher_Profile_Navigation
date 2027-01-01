@@ -321,6 +321,139 @@
         "taaa4dddc7312a77c",
         "pi-review.com/pis/8665"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1241/",
+      "kind": "icourse",
+      "title": "肖明军 - USTC评课社区",
+      "id": "sddd45b4e0db896e0",
+      "fetched_at": "2027-01-01T00:02:47.104Z",
+      "content_hash": "220ce2536c81501d56f44859a965c9cf57a5d1d85959c34a4a5647b66b20f96d",
+      "facts": {
+        "names": [
+          "肖明军"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xiaomj/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P01",
+          "url": "https://icourse.club/course/26529/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS1001BM",
+          "url": "https://icourse.club/course/20861/",
+          "terms": [
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "离散数学II",
+          "code": "011S1501",
+          "url": "https://icourse.club/course/5097/",
+          "terms": [
+            "2020秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A03",
+          "url": "https://icourse.club/course/26961/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数理逻辑",
+          "code": "01109402",
+          "url": "https://icourse.club/course/19996/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A03",
+          "url": "https://icourse.club/course/25972/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P02",
+          "url": "https://icourse.club/course/24692/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 34
+        },
+        {
+          "name": "数据结构",
+          "code": "01112703",
+          "url": "https://icourse.club/course/2917/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2019春"
+          ],
+          "review_count": 49
+        },
+        {
+          "name": "离散数学I",
+          "code": "011S0101",
+          "url": "https://icourse.club/course/5093/",
+          "terms": [
+            "2013春",
+            "2010秋",
+            "2009秋",
+            "2008秋",
+            "2007秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息安全前沿",
+          "code": "COMP7207P01",
+          "url": "https://icourse.club/course/26063/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1241",
+        "taaa4dddc7312a77c"
+      ]
     }
   ]
 }

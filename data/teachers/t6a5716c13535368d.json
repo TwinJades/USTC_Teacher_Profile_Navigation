@@ -222,6 +222,36 @@
         "t6a5716c13535368d",
         "email:chaoweiw@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/19213/",
+      "kind": "icourse",
+      "title": "汪超炜 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "汪超炜"
+        ]
+      },
+      "courses": [
+        {
+          "name": "机械设计基础I",
+          "code": "ME200505",
+          "url": "https://icourse.club/course/27118/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s1805f0fd1395bcd5",
+      "fetched_at": "2026-12-31T20:27:22.674Z",
+      "content_hash": "db184a3a58cab6779b1614b51a714c529765d8d6607e29cf8637a0601a0a9aa7",
+      "collector": "icourse",
+      "anchors": [
+        "t6a5716c13535368d",
+        "icourse.club/teacher/19213"
+      ]
     }
   ]
 }

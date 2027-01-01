@@ -142,6 +142,82 @@
         "t586a883b081f82e5",
         "pi-review.com/pis/12481"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1198/",
+      "kind": "icourse",
+      "title": "郑启龙 - USTC评课社区",
+      "id": "s1a02b39846349425",
+      "fetched_at": "2026-12-31T22:58:06.297Z",
+      "content_hash": "82e63646539b4a0b34b7d06117697769c3f5a3900df9e5fe2f9c269336467d32",
+      "facts": {
+        "names": [
+          "郑启龙"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0905/c23239a460153/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "并行程序设计",
+          "code": "COMP6201P01",
+          "url": "https://icourse.club/course/2263/",
+          "terms": [
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "编译原理和技术",
+          "code": "01116303",
+          "url": "https://icourse.club/course/5782/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 54
+        },
+        {
+          "name": "并行程序设计",
+          "code": "COMP6201P01",
+          "url": "https://icourse.club/course/24694/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "编译原理",
+          "code": "02308601",
+          "url": "https://icourse.club/course/5778/",
+          "terms": [
+            "2012春",
+            "2011秋",
+            "2011春",
+            "2008春",
+            "2005秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1198",
+        "t586a883b081f82e5"
+      ]
     }
   ]
 }

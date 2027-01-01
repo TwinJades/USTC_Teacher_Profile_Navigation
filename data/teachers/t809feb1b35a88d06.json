@@ -114,6 +114,149 @@
         "t809feb1b35a88d06",
         "pi-review.com/pis/12455"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1192/",
+      "kind": "icourse",
+      "title": "徐云 - USTC评课社区",
+      "id": "sb91a42d946cdd3e7",
+      "fetched_at": "2026-12-31T23:32:15.957Z",
+      "content_hash": "09fd82f423739a40077cb2d32da2d38aa6ea325e670844db3436ec0dbc3e4d5d",
+      "facts": {
+        "names": [
+          "徐云"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~xuyun"
+        }
+      ],
+      "courses": [
+        {
+          "name": "并行算法",
+          "code": "COMP6102P01",
+          "url": "https://icourse.club/course/2264/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "算法基础",
+          "code": "01114603",
+          "url": "https://icourse.club/course/5261/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2021春"
+          ],
+          "review_count": 35
+        },
+        {
+          "name": "并行计算",
+          "code": "01117001",
+          "url": "https://icourse.club/course/2265/",
+          "terms": [
+            "2023春",
+            "2021春",
+            "2019春",
+            "2017春",
+            "2015春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "并行算法",
+          "code": "COMP6102P01",
+          "url": "https://icourse.club/course/26328/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "算法设计与分析",
+          "code": "COMP6001P03",
+          "url": "https://icourse.club/course/18600/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "并行与分布计算",
+          "code": "01113701",
+          "url": "https://icourse.club/course/2256/",
+          "terms": [
+            "2005秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "并行与分布计算",
+          "code": "01113701",
+          "url": "https://icourse.club/course/2257/",
+          "terms": [
+            "2006秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "并行计算",
+          "code": "01115001",
+          "url": "https://icourse.club/course/2266/",
+          "terms": [
+            "2007春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101197",
+          "url": "https://icourse.club/course/3059/",
+          "terms": [
+            "2018春",
+            "2017秋",
+            "2015春",
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "算法基础",
+          "code": "21002301",
+          "url": "https://icourse.club/course/5262/",
+          "terms": [
+            "2007秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1192",
+        "t809feb1b35a88d06"
+      ]
     }
   ]
 }

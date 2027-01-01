@@ -229,6 +229,134 @@
         "t918f15ab02c147e4",
         "pi-review.com/pis/9204"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14583/",
+      "kind": "icourse",
+      "title": "向斌 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "向斌"
+        ]
+      },
+      "courses": [
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/18032/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021春",
+            "2020春",
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "半导体器件原理",
+          "code": "MSEN6402P02",
+          "url": "https://icourse.club/course/1167/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2019秋",
+            "2018秋",
+            "2017春",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/20221/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "材料研究方法",
+          "code": "014143",
+          "url": "https://icourse.club/course/12398/",
+          "terms": [
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "014143",
+          "url": "https://icourse.club/course/13538/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/13978/",
+          "terms": [
+            "2017春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/21232/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/23048/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/26608/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料研究方法",
+          "code": "01414301",
+          "url": "https://icourse.club/course/3719/",
+          "terms": [
+            "2015春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sc3a12104f92753bb",
+      "fetched_at": "2026-12-31T20:27:51.476Z",
+      "content_hash": "f94e8ff204b8063d06211b9f066fc5d274625aadc199a827289ff49e9f4a427d",
+      "collector": "icourse",
+      "anchors": [
+        "t918f15ab02c147e4",
+        "icourse.club/teacher/14583"
+      ]
     }
   ]
 }

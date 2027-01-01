@@ -176,6 +176,104 @@
         "t3bedb8383f47f3b6",
         "email:jzhang6@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17356/",
+      "kind": "icourse",
+      "title": "张结 - USTC评课社区",
+      "id": "sa4ae3d50ffe673dd",
+      "fetched_at": "2026-12-31T22:30:32.687Z",
+      "content_hash": "5e2658246be2c9625a2fb64526915d22754551fe97e739d41faf3a2877f32515",
+      "facts": {
+        "names": [
+          "张结"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/jzhang6"
+        }
+      ],
+      "courses": [
+        {
+          "name": "信息科技前沿",
+          "code": "210M1001",
+          "url": "https://icourse.club/course/25594/",
+          "terms": [
+            "2026夏",
+            "2025夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "统计信号分析与处理",
+          "code": "00620001",
+          "url": "https://icourse.club/course/26601/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "信息科研创新实践(H)",
+          "code": "EE470102",
+          "url": "https://icourse.club/course/26191/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "数字信号处理(II)",
+          "code": "INFO6205P02",
+          "url": "https://icourse.club/course/20909/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "信息科研创新实践",
+          "code": "EE470101",
+          "url": "https://icourse.club/course/25596/",
+          "terms": [
+            "2025夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信息科研创新实践(H)",
+          "code": "EE470103",
+          "url": "https://icourse.club/course/25717/",
+          "terms": [
+            "2026夏",
+            "2025夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "信号检测与估计",
+          "code": "INFO6207P02",
+          "url": "https://icourse.club/course/27071/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17356",
+        "t3bedb8383f47f3b6"
+      ]
     }
   ]
 }

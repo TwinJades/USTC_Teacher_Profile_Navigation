@@ -66,6 +66,199 @@
       "anchors": [
         "tcf32efba405d078b"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1327/",
+      "kind": "icourse",
+      "title": "吕炯 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "吕炯"
+        ]
+      },
+      "courses": [
+        {
+          "name": "大学英语听说III",
+          "code": "01821222",
+          "url": "https://icourse.club/course/18342/",
+          "terms": [
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "大学英语听说II",
+          "code": "01821136",
+          "url": "https://icourse.club/course/1842/",
+          "terms": [
+            "2020春",
+            "2016春",
+            "2013春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "大学英语听说III",
+          "code": "01821222",
+          "url": "https://icourse.club/course/1854/",
+          "terms": [
+            "2020秋",
+            "2016秋",
+            "2014秋",
+            "2013秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "大学英语听说III",
+          "code": "01821212",
+          "url": "https://icourse.club/course/19825/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说IV",
+          "code": "01821320",
+          "url": "https://icourse.club/course/1862/",
+          "terms": [
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说IV",
+          "code": "01821328",
+          "url": "https://icourse.club/course/18676/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说I",
+          "code": "01821025",
+          "url": "https://icourse.club/course/18341/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语",
+          "code": "FL110026",
+          "url": "https://icourse.club/course/1820/",
+          "terms": [
+            "2010秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说I",
+          "code": "01821032",
+          "url": "https://icourse.club/course/1829/",
+          "terms": [
+            "2019秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2012秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说IV",
+          "code": "01821327",
+          "url": "https://icourse.club/course/1867/",
+          "terms": [
+            "2019春",
+            "2017春",
+            "2015春",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说中级",
+          "code": "01820510",
+          "url": "https://icourse.club/course/1885/",
+          "terms": [
+            "2012春",
+            "2011春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说初级",
+          "code": "01820410",
+          "url": "https://icourse.club/course/1893/",
+          "terms": [
+            "2011秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "意大利语语言与文化",
+          "code": "018X2301",
+          "url": "https://icourse.club/course/2575/",
+          "terms": [
+            "2009春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "综合英语一级",
+          "code": "01850103",
+          "url": "https://icourse.club/course/5694/",
+          "terms": [
+            "2006秋",
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "综合英语三级",
+          "code": "01850330",
+          "url": "https://icourse.club/course/5729/",
+          "terms": [
+            "2009秋",
+            "2005秋",
+            "2003秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "综合英语二级",
+          "code": "01850203",
+          "url": "https://icourse.club/course/5765/",
+          "terms": [
+            "2009春",
+            "2005春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "大学英语听说III",
+          "code": "01821224",
+          "url": "https://icourse.club/course/13556/",
+          "terms": [
+            "2016秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s3e8bde0e7de7ffa9",
+      "fetched_at": "2026-12-31T20:28:48.179Z",
+      "content_hash": "345e388a37cf37e022cc5217aad9991cd65ab429085d49887a8d7efb4b918573",
+      "collector": "icourse",
+      "anchors": [
+        "tcf32efba405d078b",
+        "icourse.club/teacher/1327"
+      ]
     }
   ]
 }

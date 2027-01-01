@@ -264,6 +264,112 @@
         "t20e62b4d58759e0d",
         "pi-review.com/pis/8456"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16731/",
+      "kind": "icourse",
+      "title": "蔡晓辉 - USTC评课社区",
+      "id": "sf708d3fbea351744",
+      "fetched_at": "2026-12-31T21:59:14.697Z",
+      "content_hash": "eb75fa6f35f3f8b469444ebdb93d71bca2e18b4175591a737ae00c56f19030bd",
+      "facts": {
+        "names": [
+          "蔡晓辉"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2020/0827/c23235a460074/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "模拟与数字电路",
+          "code": "01115102",
+          "url": "https://icourse.club/course/24035/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2019秋",
+            "2018秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "嵌入智能",
+          "code": "CS0512201",
+          "url": "https://icourse.club/course/14862/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115102",
+          "url": "https://icourse.club/course/14080/",
+          "terms": [
+            "2023秋",
+            "2021秋"
+          ],
+          "review_count": 46
+        },
+        {
+          "name": "模拟与数字电路A",
+          "code": "EE2506A01",
+          "url": "https://icourse.club/course/25968/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 13
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115102",
+          "url": "https://icourse.club/course/21092/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "模拟与数字电路",
+          "code": "01115101",
+          "url": "https://icourse.club/course/18984/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "嵌入智能",
+          "code": "CS0512201",
+          "url": "https://icourse.club/course/18769/",
+          "terms": [
+            "2019春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10018B",
+          "url": "https://icourse.club/course/25966/",
+          "terms": [
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/16731",
+        "t20e62b4d58759e0d"
+      ]
     }
   ]
 }

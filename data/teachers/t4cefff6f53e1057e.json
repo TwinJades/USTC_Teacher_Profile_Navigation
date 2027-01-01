@@ -129,6 +129,157 @@
         "t4cefff6f53e1057e",
         "pi-review.com/pis/12469"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1222/",
+      "kind": "icourse",
+      "title": "万寿红 - USTC评课社区",
+      "id": "sd113a276e1f8ef67",
+      "fetched_at": "2026-12-31T22:47:12.313Z",
+      "content_hash": "e3bb243feefd3da26fa080d081c29922877c3ddf92fd2343c96fd400b5323021",
+      "facts": {
+        "names": [
+          "万寿红"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://cs.ustc.edu.cn/2020/0906/c23239a460133/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数据结构与数据库",
+          "code": "FINA6402P02",
+          "url": "https://icourse.club/course/2930/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2023春"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "数字图像处理与分析",
+          "code": "CS400101",
+          "url": "https://icourse.club/course/20047/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 26
+        },
+        {
+          "name": "数据结构",
+          "code": "01112704",
+          "url": "https://icourse.club/course/14079/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2018秋"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "数据结构A",
+          "code": "CS2502A04",
+          "url": "https://icourse.club/course/25795/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "计算机图形与图像",
+          "code": "01116901",
+          "url": "https://icourse.club/course/6113/",
+          "terms": [
+            "2020春",
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "计算机图形与图像",
+          "code": "01116901",
+          "url": "https://icourse.club/course/6114/",
+          "terms": [
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数字图像处理",
+          "code": "01114101",
+          "url": "https://icourse.club/course/2747/",
+          "terms": [
+            "2012秋",
+            "2011秋",
+            "2010秋",
+            "2009秋",
+            "2008秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据结构与操作系统",
+          "code": "21050402",
+          "url": "https://icourse.club/course/2922/",
+          "terms": [
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春",
+            "2006春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "离散数学",
+          "code": "01113001",
+          "url": "https://icourse.club/course/5086/",
+          "terms": [
+            "2004秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件技术基础上机",
+          "code": "210L0107",
+          "url": "https://icourse.club/course/6447/",
+          "terms": [
+            "2011春",
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "软件技术基础上机",
+          "code": "210L0108",
+          "url": "https://icourse.club/course/6448/",
+          "terms": [
+            "2009春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1222",
+        "t4cefff6f53e1057e"
+      ]
     }
   ]
 }

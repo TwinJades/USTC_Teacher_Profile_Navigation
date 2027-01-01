@@ -200,6 +200,122 @@
         "t3b07595707bd8560",
         "pi-review.com/pis/12459"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14925/",
+      "kind": "icourse",
+      "title": "黄文超 - USTC评课社区",
+      "id": "s9ca3b15a8e6f28de",
+      "fetched_at": "2026-12-31T22:29:24.293Z",
+      "content_hash": "9a2ee74e04cc49682b60c86dc7f3150bec5089b3dad8861847a53191ed0896bd",
+      "facts": {
+        "names": [
+          "黄文超"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/huangwenchao"
+        }
+      ],
+      "courses": [
+        {
+          "name": "形式语言与计算复杂性",
+          "code": "COMP6106P01",
+          "url": "https://icourse.club/course/20311/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 23
+        },
+        {
+          "name": "形式化方法导引",
+          "code": "CS400503",
+          "url": "https://icourse.club/course/20050/",
+          "terms": [
+            "2026春",
+            "2021春"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "形式化方法导引",
+          "code": "CS400501",
+          "url": "https://icourse.club/course/21280/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 6
+        },
+        {
+          "name": "形式化方法导引",
+          "code": "CS400501",
+          "url": "https://icourse.club/course/20498/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 15
+        },
+        {
+          "name": "操作系统",
+          "code": "011S1701",
+          "url": "https://icourse.club/course/2663/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "现代密码学理论与实践",
+          "code": "COMP6111P01",
+          "url": "https://icourse.club/course/13385/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "高级操作系统",
+          "code": "CS0511301",
+          "url": "https://icourse.club/course/19661/",
+          "terms": [
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "操作系统",
+          "code": "011S1701",
+          "url": "https://icourse.club/course/14034/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14925",
+        "t3b07595707bd8560"
+      ]
     }
   ]
 }

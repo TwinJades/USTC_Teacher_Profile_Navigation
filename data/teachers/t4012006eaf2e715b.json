@@ -58,6 +58,86 @@
         "t4012006eaf2e715b",
         "pi-review.com/pis/12452"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17576/",
+      "kind": "icourse",
+      "title": "周熙人 - USTC评课社区",
+      "id": "s80142bfffad2ba3f",
+      "fetched_at": "2026-12-31T22:34:59.103Z",
+      "content_hash": "ef9633a4b1bf1aaa9a62e0f4460955ce3a7959c133b5f75d907415bc9feff162",
+      "facts": {
+        "names": [
+          "周熙人"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://cs.ustc.edu.cn/2021/1115/c23239a532870/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "信号与信息处理",
+          "code": "COMP6214P01",
+          "url": "https://icourse.club/course/21541/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "数据库系统及应用",
+          "code": "01114702",
+          "url": "https://icourse.club/course/25106/",
+          "terms": [
+            "2025春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "数据库系统及应用",
+          "code": "01114702",
+          "url": "https://icourse.club/course/22470/",
+          "terms": [
+            "2026春",
+            "2024春",
+            "2023春"
+          ],
+          "review_count": 36
+        },
+        {
+          "name": "信号与信息处理",
+          "code": "COMP6214P01",
+          "url": "https://icourse.club/course/25184/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能前沿",
+          "code": "COMP7211P03",
+          "url": "https://icourse.club/course/24183/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17576",
+        "t4012006eaf2e715b"
+      ]
     }
   ]
 }

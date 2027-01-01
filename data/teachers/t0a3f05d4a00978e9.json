@@ -398,6 +398,152 @@
         "t0a3f05d4a00978e9",
         "pi-review.com/pis/8750"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17712/",
+      "kind": "icourse",
+      "title": "李斌 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李斌"
+        ]
+      },
+      "courses": [
+        {
+          "name": "设计创新实践 I",
+          "code": "INEE150601",
+          "url": "https://icourse.club/course/20903/",
+          "terms": [
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算机网络B",
+          "code": "EE200402",
+          "url": "https://icourse.club/course/22523/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "设计创新实践 I",
+          "code": "INEE150601",
+          "url": "https://icourse.club/course/19478/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2020秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "设计创新实践 II",
+          "code": "INEE150701",
+          "url": "https://icourse.club/course/20143/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2021春"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "计算机网络",
+          "code": "21006001",
+          "url": "https://icourse.club/course/6267/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋",
+            "2014春",
+            "2013春",
+            "2012春",
+            "2011春",
+            "2010春",
+            "2009春",
+            "2008春",
+            "2007春",
+            "2006秋",
+            "2005春",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 21
+        },
+        {
+          "name": "设计创新思维",
+          "code": "INEE150501",
+          "url": "https://icourse.club/course/19477/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 24
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10015E",
+          "url": "https://icourse.club/course/21155/",
+          "terms": [
+            "2024春",
+            "2023秋",
+            "2022春",
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS150124",
+          "url": "https://icourse.club/course/21318/",
+          "terms": [
+            "2024春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "设计创新实践 II",
+          "code": "INEE150701",
+          "url": "https://icourse.club/course/21336/",
+          "terms": [
+            "2024春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s6c3e6c67c806ffa2",
+      "fetched_at": "2026-12-31T20:26:15.472Z",
+      "content_hash": "e04b347d540415fe35539c8d8dde78bf509bb83171822964f02f60affd6345b4",
+      "collector": "icourse",
+      "anchors": [
+        "t0a3f05d4a00978e9",
+        "icourse.club/teacher/17712"
+      ]
     }
   ]
 }

@@ -35,6 +35,103 @@
       "anchors": [
         "marx.ustc.edu.cn/2023/0912/c30298a611944/page.htm"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18195/",
+      "kind": "icourse",
+      "title": "韩笑 - USTC评课社区",
+      "id": "s4047585a5de9870f",
+      "fetched_at": "2026-12-31T23:31:17.156Z",
+      "content_hash": "c534044024bb4996409dd20d6a4724d1b0b6ce117ccc720ee0cb3b60d89566f6",
+      "facts": {
+        "names": [
+          "韩笑"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://marx.ustc.edu.cn/2023/0912/c30298a611944/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101220",
+          "url": "https://icourse.club/course/24797/",
+          "terms": [
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "新时代中国特色社会主义理论与实践",
+          "code": "MARX6102U50",
+          "url": "https://icourse.club/course/24265/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "新青年·习党史",
+          "code": "HS1585M01",
+          "url": "https://icourse.club/course/24782/",
+          "terms": [
+            "2026秋",
+            "2024秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "中国共产党思想政治教育史专题研究",
+          "code": "MARX6018P01",
+          "url": "https://icourse.club/course/26688/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "思想道德与法治",
+          "code": "MARX101206",
+          "url": "https://icourse.club/course/23929/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "社会主义发展史",
+          "code": "MARX1501M01",
+          "url": "https://icourse.club/course/24546/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新中国史",
+          "code": "MARX1502M01",
+          "url": "https://icourse.club/course/27077/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18195",
+        "t7fffc2b11bc262ea"
+      ]
     }
   ]
 }

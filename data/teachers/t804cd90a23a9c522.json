@@ -240,6 +240,158 @@
         "t804cd90a23a9c522",
         "pi-review.com/pis/9122"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/14487/",
+      "kind": "icourse",
+      "title": "杜平武 - USTC评课社区",
+      "id": "s359e21bc056388c7",
+      "fetched_at": "2026-12-31T23:31:38.755Z",
+      "content_hash": "543afa34b3dd99a4dfd32256746da6a658dbcb0b5095240fc570a9f14d670810",
+      "facts": {
+        "names": [
+          "杜平武"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~dupingwu/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/26830/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "化学与材料科学研究进展",
+          "code": "206M04",
+          "url": "https://icourse.club/course/1051/",
+          "terms": [
+            "2014夏"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "固体材料结构学",
+          "code": "MSEN6002P01",
+          "url": "https://icourse.club/course/21618/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2022秋",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "光化学与光功能材料科学",
+          "code": "MSEN6404P01",
+          "url": "https://icourse.club/course/12683/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/20660/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 10
+        },
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/1374/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151801",
+          "url": "https://icourse.club/course/18257/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151805",
+          "url": "https://icourse.club/course/18261/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学与材料科学研究进展",
+          "code": "206M0401",
+          "url": "https://icourse.club/course/12437/",
+          "terms": [
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体材料结构学",
+          "code": "MS1520701",
+          "url": "https://icourse.club/course/13950/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/1376/",
+          "terms": [
+            "2014秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "固体材料结构基础",
+          "code": "01400701",
+          "url": "https://icourse.club/course/13957/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/14487",
+        "t804cd90a23a9c522"
+      ]
     }
   ]
 }

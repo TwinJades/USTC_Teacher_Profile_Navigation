@@ -117,6 +117,49 @@
         "tfab9e7ec63ae85c3",
         "email:dongheng@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18426/",
+      "kind": "icourse",
+      "title": "张东恒 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张东恒"
+        ]
+      },
+      "courses": [
+        {
+          "name": "先进无线感知与安全",
+          "code": "CYSC7403P01",
+          "url": "https://icourse.club/course/24704/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "高级信号处理",
+          "code": "CYSC6004P01",
+          "url": "https://icourse.club/course/25501/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 6
+        }
+      ],
+      "id": "s6bb68ec7e871c4fc",
+      "fetched_at": "2026-12-31T20:29:28.694Z",
+      "content_hash": "de66bc63123c10e8a8a1d9a539d8ab4344c0d55b59592bf937fc64bed53559eb",
+      "collector": "icourse",
+      "anchors": [
+        "tfab9e7ec63ae85c3",
+        "icourse.club/teacher/18426"
+      ]
     }
   ]
 }

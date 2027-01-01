@@ -305,6 +305,161 @@
         "t6457bcd6df5201d3",
         "pi-review.com/pis/9170"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/666/",
+      "kind": "icourse",
+      "title": "杨上峰 - USTC评课社区",
+      "id": "s8a3cd7438239f9bd",
+      "fetched_at": "2026-12-31T23:02:11.105Z",
+      "content_hash": "bb8bfcd9d75d136f83723f41f908d0680c56d7d2e33c60a99ac678077846e509",
+      "facts": {
+        "names": [
+          "杨上峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~sfyang/Course.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100163",
+          "url": "https://icourse.club/course/21145/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "碳材料科学基础及应用",
+          "code": "MSEN6405P02",
+          "url": "https://icourse.club/course/5036/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "无机化学I",
+          "code": "01916601",
+          "url": "https://icourse.club/course/3231/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2021春"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "无机化学I",
+          "code": "01916603",
+          "url": "https://icourse.club/course/21243/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "无机化学I",
+          "code": "01916601",
+          "url": "https://icourse.club/course/13823/",
+          "terms": [
+            "2018春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151804",
+          "url": "https://icourse.club/course/18260/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "化学原理A",
+          "code": "01916103",
+          "url": "https://icourse.club/course/1076/",
+          "terms": [
+            "2013秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "无机化学",
+          "code": "01916202",
+          "url": "https://icourse.club/course/3210/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科学、技术与工程导论",
+          "code": "HS151807",
+          "url": "https://icourse.club/course/18263/",
+          "terms": [
+            "2019秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "60101147",
+          "url": "https://icourse.club/course/3152/",
+          "terms": [
+            "2016春",
+            "2015秋",
+            "2015春",
+            "2014秋",
+            "2014春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200234",
+          "url": "https://icourse.club/course/21314/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "无机化学I",
+          "code": "01916601",
+          "url": "https://icourse.club/course/26612/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/666",
+        "t6457bcd6df5201d3"
+      ]
     }
   ]
 }

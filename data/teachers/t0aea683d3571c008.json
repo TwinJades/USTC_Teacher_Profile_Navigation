@@ -202,6 +202,120 @@
         "t0aea683d3571c008",
         "pi-review.com/pis/13462"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17285/",
+      "kind": "icourse",
+      "title": "程万 - USTC评课社区",
+      "id": "s904e14f23a0df8ec",
+      "fetched_at": "2026-12-31T21:20:18.724Z",
+      "content_hash": "0248f68170362e41ea7c7ffdc0822c864661fce6fc1406a426d3c6cbb7482061",
+      "facts": {
+        "names": [
+          "程万"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://faculty.ustc.edu.cn/chengwan"
+        }
+      ],
+      "courses": [
+        {
+          "name": "理论力学B",
+          "code": "ME200602",
+          "url": "https://icourse.club/course/22080/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B04",
+          "url": "https://icourse.club/course/26226/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "人工智能数学原理与算法B",
+          "code": "AI1001B02",
+          "url": "https://icourse.club/course/26524/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算流体力学",
+          "code": "MATH6417P01",
+          "url": "https://icourse.club/course/22373/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "理论力学(2)",
+          "code": "00502804",
+          "url": "https://icourse.club/course/21467/",
+          "terms": [
+            "2022春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "粘性流体力学",
+          "code": "00514601",
+          "url": "https://icourse.club/course/20644/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程计算方法",
+          "code": "ME201202",
+          "url": "https://icourse.club/course/22594/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "湍流基础",
+          "code": "ME400101",
+          "url": "https://icourse.club/course/24832/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "生产实习B",
+          "code": "20900201",
+          "url": "https://icourse.club/course/24940/",
+          "terms": [
+            "2026夏",
+            "2025夏",
+            "2024夏"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17285",
+        "t0aea683d3571c008"
+      ]
     }
   ]
 }

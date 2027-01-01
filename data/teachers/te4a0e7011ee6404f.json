@@ -151,8 +151,78 @@
       "collector": "teaching",
       "fulltext": true,
       "id": "s765feb02be20443a",
-      "fetched_at": "2026-12-29T17:26:55.453Z",
-      "content_hash": "87879c4731361e53280c89ed860512b4c077568dfd3f71952be25956f2bde79f"
+      "fetched_at": "2026-12-31T20:25:29.905Z",
+      "content_hash": "87879c4731361e53280c89ed860512b4c077568dfd3f71952be25956f2bde79f",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/weiyifeng/zh_CN/skxx/200082/content/3433.htm",
+          "name": "计算物理B",
+          "code": "",
+          "terms": [
+            "2023-2024 春学期"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18155/",
+      "kind": "icourse",
+      "title": "魏逸丰 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "魏逸丰"
+        ]
+      },
+      "courses": [
+        {
+          "name": "计算物理B",
+          "code": "00404003",
+          "url": "https://icourse.club/course/24592/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 19
+        },
+        {
+          "name": "计算物理B",
+          "code": "00404001",
+          "url": "https://icourse.club/course/24064/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "计算物理B",
+          "code": "00404005",
+          "url": "https://icourse.club/course/25090/",
+          "terms": [
+            "2026春",
+            "2025春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "计算物理B",
+          "code": "00404001",
+          "url": "https://icourse.club/course/23828/",
+          "terms": [
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sf9a9b286ee5ed6c0",
+      "fetched_at": "2026-12-31T20:29:03.836Z",
+      "content_hash": "eea2d0ca40e95c48eaec69c1f5a8e8f6ab86cb5c48a6043836d24dd0dbbb4dd8",
+      "collector": "icourse",
+      "anchors": [
+        "te4a0e7011ee6404f",
+        "icourse.club/teacher/18155"
+      ]
     }
   ]
 }

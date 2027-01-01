@@ -103,6 +103,114 @@
       "anchors": [
         "tc2c6a15db79ba1af"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18217/",
+      "kind": "icourse",
+      "title": "窦盛凯 - USTC评课社区",
+      "id": "s9374e6ae92f48ee1",
+      "fetched_at": "2027-01-01T00:18:29.103Z",
+      "content_hash": "01a9fc11673cc2fae5b9f9fdc4431953a3cca0b53c2ad30ede2d738f2e4f3b2a",
+      "facts": {
+        "names": [
+          "窦盛凯"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "https://www.tj.ustc.edu.cn/2023/0904/c1451a611127/page.htm"
+        }
+      ],
+      "courses": [
+        {
+          "name": "健美操II",
+          "code": "PE0011403",
+          "url": "https://icourse.club/course/24894/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 11
+        },
+        {
+          "name": "健美操I",
+          "code": "PE0011303",
+          "url": "https://icourse.club/course/24380/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 16
+        },
+        {
+          "name": "游泳",
+          "code": "PE0012711",
+          "url": "https://icourse.club/course/23995/",
+          "terms": [
+            "2025秋",
+            "2025春",
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "基础体育",
+          "code": "PE0000165",
+          "url": "https://icourse.club/course/23993/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 20
+        },
+        {
+          "name": "篮球II",
+          "code": "PE0010206",
+          "url": "https://icourse.club/course/23994/",
+          "terms": [
+            "2024秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "越野滑雪（专训）",
+          "code": "PE0053201",
+          "url": "https://icourse.club/course/25975/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋"
+          ],
+          "review_count": 9
+        },
+        {
+          "name": "排舞Ⅰ",
+          "code": "PE0015001",
+          "url": "https://icourse.club/course/24388/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/18217",
+        "tc2c6a15db79ba1af"
+      ]
     }
   ]
 }

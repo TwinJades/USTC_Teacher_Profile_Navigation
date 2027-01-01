@@ -179,6 +179,237 @@
         "t4cb98663eca61d34",
         "pi-review.com/pis/6826"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/1186/",
+      "kind": "icourse",
+      "title": "陈恩红 - USTC评课社区",
+      "id": "s7192c5be5eec43a2",
+      "fetched_at": "2026-12-31T20:31:17.480Z",
+      "content_hash": "22d61ff127302d4ddefa5c8264b3d2534a5109ad3e7c3862395de64a36e07781",
+      "facts": {
+        "names": [
+          "陈恩红"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~cheneh/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "数据科学导论",
+          "code": "CS402301",
+          "url": "https://icourse.club/course/21122/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 14
+        },
+        {
+          "name": "数据科学导论",
+          "code": "CS150301",
+          "url": "https://icourse.club/course/13634/",
+          "terms": [
+            "2020秋",
+            "2019秋",
+            "2018秋",
+            "2017秋"
+          ],
+          "review_count": 5
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01116601",
+          "url": "https://icourse.club/course/324/",
+          "terms": [
+            "2013春",
+            "2010秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "新生“科学与社会”研讨课",
+          "code": "601011",
+          "url": "https://icourse.club/course/3057/",
+          "terms": [
+            "2015春",
+            "2014秋",
+            "2014春",
+            "2013秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "机器学习与知识发现",
+          "code": "CS0514101",
+          "url": "https://icourse.club/course/3556/",
+          "terms": [
+            "2019秋",
+            "2018秋",
+            "2017秋",
+            "2016秋",
+            "2015秋"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "机器学习与数据挖掘前沿",
+          "code": "CS0621701",
+          "url": "https://icourse.club/course/3555/",
+          "terms": [
+            "2019春",
+            "2018春",
+            "2017春",
+            "2016春",
+            "2015春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "机器学习与知识发现",
+          "code": "COMP6110P01",
+          "url": "https://icourse.club/course/19153/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋",
+            "2021秋",
+            "2020秋"
+          ],
+          "review_count": 31
+        },
+        {
+          "name": "“龙星计划”课程",
+          "code": "Z011M03",
+          "url": "https://icourse.club/course/4/",
+          "terms": [
+            "2015夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "Internet信息检索与数据挖掘",
+          "code": "011Y1501",
+          "url": "https://icourse.club/course/149/",
+          "terms": [
+            "2003秋",
+            "2002秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能原理",
+          "code": "22501101",
+          "url": "https://icourse.club/course/317/",
+          "terms": [
+            "2004秋",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能原理",
+          "code": "011S20",
+          "url": "https://icourse.club/course/318/",
+          "terms": [
+            "2012春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "人工智能基础",
+          "code": "01111901",
+          "url": "https://icourse.club/course/323/",
+          "terms": [
+            "2011秋",
+            "2009秋",
+            "2007秋",
+            "2005秋",
+            "2004秋",
+            "2004春",
+            "2003春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数理逻辑",
+          "code": "01109401",
+          "url": "https://icourse.club/course/3017/",
+          "terms": [
+            "2008春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "计算机应用技术前沿",
+          "code": "011M0401",
+          "url": "https://icourse.club/course/6154/",
+          "terms": [
+            "2013夏"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "数据科学导论",
+          "code": "011X30",
+          "url": "https://icourse.club/course/13322/",
+          "terms": [
+            "2017秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "电子信息类开放实践课",
+          "code": "EIEN7401P10",
+          "url": "https://icourse.club/course/24976/",
+          "terms": [
+            "2026春",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机器学习与数据挖掘前沿",
+          "code": "COMP7204P01",
+          "url": "https://icourse.club/course/19666/",
+          "terms": [
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春",
+            "2020春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "机器学习与数据挖掘前沿",
+          "code": "COMP7204P01",
+          "url": "https://icourse.club/course/26335/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/1186",
+        "t4cb98663eca61d34"
+      ]
     }
   ]
 }

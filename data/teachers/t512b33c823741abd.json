@@ -266,6 +266,88 @@
         "t512b33c823741abd",
         "pi-review.com/pis/13464"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17152/",
+      "kind": "icourse",
+      "title": "万振华 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "万振华"
+        ]
+      },
+      "courses": [
+        {
+          "name": "流体力学基础",
+          "code": "00500702",
+          "url": "https://icourse.club/course/20640/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "工程计算方法",
+          "code": "ME201205",
+          "url": "https://icourse.club/course/22596/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "高等流体力学",
+          "code": "MECH6102P01",
+          "url": "https://icourse.club/course/19533/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "高等流体力学",
+          "code": "MECH6102P01",
+          "url": "https://icourse.club/course/20966/",
+          "terms": [
+            "2021秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "流动稳定性和湍流",
+          "code": "MECH6109P01",
+          "url": "https://icourse.club/course/20378/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春",
+            "2023春",
+            "2022春",
+            "2021春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "工程计算方法",
+          "code": "ME201204",
+          "url": "https://icourse.club/course/23120/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s8540a13057c35884",
+      "fetched_at": "2026-12-31T20:27:01.042Z",
+      "content_hash": "aac7433035175370db2fce9cdd31d3622dd019a917e965cefb20269a02ebcdad",
+      "collector": "icourse",
+      "anchors": [
+        "t512b33c823741abd",
+        "icourse.club/teacher/17152"
+      ]
     }
   ]
 }

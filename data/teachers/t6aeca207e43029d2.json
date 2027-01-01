@@ -109,6 +109,107 @@
         "college:物理学院:何俊峰:jfhe@ustc.edu.cn",
         "email:jfhe@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17141/",
+      "kind": "icourse",
+      "title": "何俊峰 - USTC评课社区",
+      "id": "s6d263558ecbdb181",
+      "fetched_at": "2026-12-31T23:13:49.515Z",
+      "content_hash": "a23f2725b3bf3654dcae1369f79312f717770279e49b47ecc0099062cac20b9f",
+      "facts": {
+        "names": [
+          "何俊峰"
+        ]
+      },
+      "links": [
+        {
+          "kind": "homepage",
+          "title": "教师主页",
+          "url": "http://staff.ustc.edu.cn/~jfhe/"
+        }
+      ],
+      "courses": [
+        {
+          "name": "固体物理B",
+          "code": "02211803",
+          "url": "https://icourse.club/course/23062/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 2
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200104",
+          "url": "https://icourse.club/course/19987/",
+          "terms": [
+            "2021春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS10016Q",
+          "url": "https://icourse.club/course/19407/",
+          "terms": [
+            "2022春",
+            "2021秋",
+            "2021春",
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "固体物理A",
+          "code": "00200106",
+          "url": "https://icourse.club/course/21203/",
+          "terms": [
+            "2023春",
+            "2022春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理创新能力提升实验I",
+          "code": "PHYS270102",
+          "url": "https://icourse.club/course/24047/",
+          "terms": [
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "物理创新能力提升实验I",
+          "code": "PHYS270101",
+          "url": "https://icourse.club/course/24914/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2025春",
+            "2024秋"
+          ],
+          "review_count": 8
+        },
+        {
+          "name": "物理科研创新实践",
+          "code": "PHYS470101",
+          "url": "https://icourse.club/course/23775/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "match_method": "homepage",
+      "collector": "icourse",
+      "anchors": [
+        "icourse.club/teacher/17141",
+        "t6aeca207e43029d2"
+      ]
     }
   ]
 }

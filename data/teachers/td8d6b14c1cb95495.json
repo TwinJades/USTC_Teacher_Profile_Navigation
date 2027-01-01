@@ -308,6 +308,85 @@
       "anchors": [
         "td8d6b14c1cb95495"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16770/",
+      "kind": "icourse",
+      "title": "周宗权 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "周宗权"
+        ]
+      },
+      "courses": [
+        {
+          "name": "光学",
+          "code": "02239101",
+          "url": "https://icourse.club/course/18362/",
+          "terms": [
+            "2020秋",
+            "2019秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "光学",
+          "code": "02239102",
+          "url": "https://icourse.club/course/14230/",
+          "terms": [
+            "2018秋"
+          ],
+          "review_count": 7
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A01",
+          "url": "https://icourse.club/course/26039/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 4
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A01",
+          "url": "https://icourse.club/course/21005/",
+          "terms": [
+            "2026秋",
+            "2023秋",
+            "2022秋",
+            "2021秋"
+          ],
+          "review_count": 12
+        },
+        {
+          "name": "光学",
+          "code": "02239101",
+          "url": "https://icourse.club/course/19828/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "光学A",
+          "code": "PHYS1003A01",
+          "url": "https://icourse.club/course/24904/",
+          "terms": [
+            "2024秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "seaa920b341402e14",
+      "fetched_at": "2026-12-31T20:28:52.920Z",
+      "content_hash": "0a3c207416385d82b8c448c4bf1b7bbbb1bdb33603bf0934aa30c1a435e414c9",
+      "collector": "icourse",
+      "anchors": [
+        "td8d6b14c1cb95495",
+        "icourse.club/teacher/16770"
+      ]
     }
   ]
 }

@@ -71,9 +71,9 @@ test('routing depends solely on explicit reviewer verdict',()=>{
 });
 test('approval scope never silently widens',async t=>{
  const root=await workspace(t);
- const src={id:'entry',kind:'icourse',courses:[{name:'数学',url:'https://icourse.club/course/123/'}]};
- const teacher={sources:[src]};let hits=0;
- const visit=async()=>{hits++;return load('<div class="review" id="review-123"><p class="review-content">公开文字</p></div><div class="review" id="review-22" hidden><p class="review-content">不可见</p></div>');};
+ const src={id:'entry',kind:'icourse',url:'https://icourse.club/teacher/1/',match_method:'homepage',facts:{names:['甲']},courses:[{name:'数学',url:'https://icourse.club/course/123/'}]};
+ const teacher={id:'test',name:'甲',sources:[src]};let hits=0;
+ const visit=async()=>{hits++;return load(`<a href="/teacher/1/">甲</a><div class="review" id="review-123"><span class="left-pd-md">${new Date().getUTCFullYear()}春</span><p class="review-content">公开文字</p></div><div class="review" id="review-22" hidden><p class="review-content">不可见</p></div>`);};
  assert.deepEqual(await collectReviews(teacher,root,visit),[]);assert.equal(hits,0);
  assert.throws(()=>authorizeReviews(root,{basis:'无具体范围'}));
  authorizeReviews(root,{basis:'fixture',source_ids:[src.id]});

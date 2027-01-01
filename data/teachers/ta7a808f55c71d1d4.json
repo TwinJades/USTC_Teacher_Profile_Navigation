@@ -217,6 +217,30 @@
         "ta7a808f55c71d1d4",
         "pi-review.com/pis/8823"
       ]
+    },
+    {
+      "url": "https://faculty.ustc.edu.cn/yhu/zh_CN/skxx/54706/list/index.htm",
+      "title": "胡岩 · 授课信息",
+      "kind": "teaching",
+      "collector": "teaching",
+      "fulltext": true,
+      "id": "sb9c4d2f50b1de743",
+      "fetched_at": "2026-12-31T20:23:45.558Z",
+      "content_hash": "253a7deab1d35b54814eece5f73288c2878e961591c951bbed4cdcd51b34a76c",
+      "courses": [
+        {
+          "url": "https://faculty.ustc.edu.cn/yhu/zh_CN/skxx/54706/content/1094.htm",
+          "name": "大别山地质实习",
+          "code": "",
+          "terms": []
+        },
+        {
+          "url": "https://faculty.ustc.edu.cn/yhu/zh_CN/skxx/54706/content/1093.htm",
+          "name": "交叉学科实践",
+          "code": "",
+          "terms": []
+        }
+      ]
     }
   ]
 }

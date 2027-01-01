@@ -85,6 +85,101 @@
         "tffc323b152d3a46c",
         "email:huangde@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18064/",
+      "kind": "icourse",
+      "title": "黄的 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "黄的"
+        ]
+      },
+      "courses": [
+        {
+          "name": "细胞生物学研讨",
+          "code": "BIO300504",
+          "url": "https://icourse.club/course/24141/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "肿瘤生物学",
+          "code": "BIOL6443P02",
+          "url": "https://icourse.club/course/24149/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "肿瘤生物学",
+          "code": "BIOL6443P02",
+          "url": "https://icourse.club/course/24670/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "肿瘤生物学",
+          "code": "BIOL6443P02",
+          "url": "https://icourse.club/course/25155/",
+          "terms": [
+            "2025秋",
+            "2025春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BIOL5041P07",
+          "url": "https://icourse.club/course/23074/",
+          "terms": [
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学II",
+          "code": "BIOL5041P08",
+          "url": "https://icourse.club/course/23497/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "细胞生物学文献阅读与分析",
+          "code": "BIOL7141P06",
+          "url": "https://icourse.club/course/23505/",
+          "terms": [
+            "2025秋",
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sebd0d58ed244e9aa",
+      "fetched_at": "2026-12-31T20:29:38.249Z",
+      "content_hash": "fe1473805145ffe55e39740ad49c3dc06cfd7b01b193f03044a174304db7d22a",
+      "collector": "icourse",
+      "anchors": [
+        "tffc323b152d3a46c",
+        "icourse.club/teacher/18064"
+      ]
     }
   ]
 }

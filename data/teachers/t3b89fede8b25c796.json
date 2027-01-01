@@ -94,6 +94,67 @@
         "t3b89fede8b25c796",
         "email:zhangnanzoe@ustc.edu.cn"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18114/",
+      "kind": "icourse",
+      "title": "张楠 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "张楠"
+        ]
+      },
+      "courses": [
+        {
+          "name": "格物——中国古代的物质、文化和技术",
+          "code": "HS162801",
+          "url": "https://icourse.club/course/23646/",
+          "terms": [
+            "2024秋",
+            "2023秋"
+          ],
+          "review_count": 3
+        },
+        {
+          "name": "中国天文学史",
+          "code": "SCTH6406P01",
+          "url": "https://icourse.club/course/24443/",
+          "terms": [
+            "2026春",
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天文学史专题",
+          "code": "SCTH7402P01",
+          "url": "https://icourse.club/course/24445/",
+          "terms": [
+            "2025春",
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "天文学史专题",
+          "code": "SCTH7402P01",
+          "url": "https://icourse.club/course/26784/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s05fd34f5e4ca90de",
+      "fetched_at": "2026-12-31T20:26:39.445Z",
+      "content_hash": "97a8e69edb1863a2f6420f16c58ddbf6742577ba6032f3da45618a7d1d145ab7",
+      "collector": "icourse",
+      "anchors": [
+        "t3b89fede8b25c796",
+        "icourse.club/teacher/18114"
+      ]
     }
   ]
 }

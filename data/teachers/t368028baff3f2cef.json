@@ -162,6 +162,45 @@
         "astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
         "t368028baff3f2cef"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/16246/",
+      "kind": "icourse",
+      "title": "常进 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "常进"
+        ]
+      },
+      "courses": [
+        {
+          "name": "高能宇宙探索",
+          "code": "ASTR6410P01",
+          "url": "https://icourse.club/course/20206/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "现代天文学前沿讲座",
+          "code": "ASTR7006P01",
+          "url": "https://icourse.club/course/20207/",
+          "terms": [
+            "2020秋"
+          ],
+          "review_count": 1
+        }
+      ],
+      "id": "sc16b6ed61aebd09d",
+      "fetched_at": "2026-12-31T20:26:37.077Z",
+      "content_hash": "6810525608fcbbbf5af887ca648ffc95e4a2d0f1204977a4edbd2316d04c4c55",
+      "collector": "icourse",
+      "anchors": [
+        "t368028baff3f2cef",
+        "icourse.club/teacher/16246"
+      ]
     }
   ],
   "icourse_candidates": [
@@ -170,43 +209,232 @@
   "evidence": [
     {
       "type": "研究工作",
+      "text": "常进 院士/研究员,中国科学技术大学校长",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "1984年9月至1989年7月在中国科学技术大学近代物理系学习,获理学学士学位。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "1989年9月至1992年7月为中国科学技术大学近代物理系硕士研究生,获理学硕士学位。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "1992年7月至2002年11月先后任中国科学院紫金山天文台助理研究员、副研究员、研究员。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
       "text": "2002年12月至2010年11月任中国科学院紫金山天文台空间天文研究部副主任、研究员,其间2000年3月至2005年7月为中国科学院紫金山天文台博士研究生,获理学博士学位。",
       "sources": [
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.259Z"
+          "fetched_at": "2026-12-31T15:53:53.337Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.270Z"
+          "fetched_at": "2026-12-31T15:53:53.358Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.279Z"
+          "fetched_at": "2026-12-31T15:53:53.371Z"
         }
       ]
     },
     {
-      "type": "研究工作",
+      "type": "任职履历",
       "text": "2010年11月至2014年1月任中国科学院紫金山天文台台长助理、暗物质和空间天文研究部主任。",
       "sources": [
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.259Z"
+          "fetched_at": "2026-12-31T15:53:53.337Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.270Z"
+          "fetched_at": "2026-12-31T15:53:53.358Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.279Z"
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2014年1月至2019年2月任中国科学院紫金山天文台副台长。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2019年2月至2020年9月任中国科学院紫金山天文台台长、国家天文台副台长(兼),其间2019年11月当选为中国科学院院士。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2020年9月至2023年11月任中国科学院国家天文台台长。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2023年4月至2024年10月任中国科学院副院长、党组成员。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "任职履历",
+      "text": "2024年10月起任中国科学技术大学校长、党委副书记。",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
         }
       ]
     },
@@ -217,17 +445,17 @@
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.259Z"
+          "fetched_at": "2026-12-31T15:53:53.337Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.270Z"
+          "fetched_at": "2026-12-31T15:53:53.358Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.279Z"
+          "fetched_at": "2026-12-31T15:53:53.371Z"
         }
       ]
     },
@@ -238,17 +466,17 @@
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.259Z"
+          "fetched_at": "2026-12-31T15:53:53.337Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.270Z"
+          "fetched_at": "2026-12-31T15:53:53.358Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.279Z"
+          "fetched_at": "2026-12-31T15:53:53.371Z"
         }
       ]
     },
@@ -259,17 +487,82 @@
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.259Z"
+          "fetched_at": "2026-12-31T15:53:53.337Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.270Z"
+          "fetched_at": "2026-12-31T15:53:53.358Z"
         },
         {
           "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
           "title": "常进",
-          "fetched_at": "2026-12-31T12:11:19.279Z"
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "研究工作",
+      "text": "空间探测",
+      "sources": [
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15006a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.337Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c15007a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.358Z"
+        },
+        {
+          "url": "https://astro.ustc.edu.cn/2020/0520/c14965a422046/page.htm",
+          "title": "常进",
+          "fetched_at": "2026-12-31T15:53:53.371Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "2026年08月09日 报道 · 【新安晚报】“悟空”号有新突破：本报讯 8月3日,记者从中国科学技术大学获悉,近日,该校常进院士领导的“悟空”号(DAMPE)科学团队在高能宇宙线直接观测方面取得重要进展。",
+      "sources": [
+        {
+          "url": "https://news.ustc.edu.cn/info/1056/95952.htm",
+          "title": "【新安晚报】“悟空”号有新突破",
+          "fetched_at": "2026-12-31T15:53:53.735Z"
+        }
+      ]
+    },
+    {
+      "type": "研究工作",
+      "text": "2026年07月31日 报道 · “悟空”探测宇宙线“超铁”元素 首次获得高精度TeV能区宇宙线镍核能谱：近日,中国科学技术大学常进院士领导的“悟空”号(DAMPE)科学团队在高能宇宙线直接观测方面取得重要进展。",
+      "sources": [
+        {
+          "url": "https://news.ustc.edu.cn/info/1055/95903.htm",
+          "title": "“悟空”探测宇宙线“超铁”元素 首次获得高精度TeV能区宇宙线镍核能谱",
+          "fetched_at": "2026-12-31T15:53:53.752Z"
+        }
+      ]
+    },
+    {
+      "type": "研究工作",
+      "text": "2026年04月30日 报道 · “悟空”巡天,发现宇宙射线加速能量极限的电荷依赖规律：近日,“悟空”号首席科学家常进院士领导的国际科学团队在宇宙线观测研究方面取得重要成果。",
+      "sources": [
+        {
+          "url": "https://news.ustc.edu.cn/info/1055/94796.htm",
+          "title": "“悟空”巡天,发现宇宙射线加速能量极限的电荷依赖规律",
+          "fetched_at": "2026-12-31T15:53:53.852Z"
+        }
+      ]
+    },
+    {
+      "type": "其他公开资料",
+      "text": "2025年05月27日 报道 · 暗物质卫星“悟空”获得高精度高能宇宙线硼核能谱：中国科学技术大学常进院士领导的“悟空”号(DAMPE)科学团队在高能宇宙线直接观测方面取得重要进展。",
+      "sources": [
+        {
+          "url": "https://news.ustc.edu.cn/info/1055/91729.htm",
+          "title": "暗物质卫星“悟空”获得高精度高能宇宙线硼核能谱",
+          "fetched_at": "2026-12-31T15:53:54.082Z"
         }
       ]
     },

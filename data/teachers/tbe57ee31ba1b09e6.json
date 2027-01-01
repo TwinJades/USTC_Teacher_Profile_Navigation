@@ -300,6 +300,99 @@
       "anchors": [
         "tbe57ee31ba1b09e6"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/18013/",
+      "kind": "icourse",
+      "title": "刘东 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "刘东"
+        ]
+      },
+      "courses": [
+        {
+          "name": "“科学与社会”研讨课",
+          "code": "FS100165",
+          "url": "https://icourse.club/course/23604/",
+          "terms": [
+            "2026秋",
+            "2026春",
+            "2025秋",
+            "2024春",
+            "2023秋"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "科技写作与表达",
+          "code": "HS200240",
+          "url": "https://icourse.club/course/26393/",
+          "terms": [
+            "2026春"
+          ],
+          "review_count": 1
+        },
+        {
+          "name": "应用电化学",
+          "code": "CHEM300401",
+          "url": "https://icourse.club/course/24506/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料与器件的微纳制造",
+          "code": "CHEM6040P01",
+          "url": "https://icourse.club/course/22269/",
+          "terms": [
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "应用电化学",
+          "code": "CHEM300401",
+          "url": "https://icourse.club/course/24163/",
+          "terms": [
+            "2024春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "材料与器件的微纳制造",
+          "code": "CHEM6040P04",
+          "url": "https://icourse.club/course/22270/",
+          "terms": [
+            "2026秋",
+            "2025秋",
+            "2024秋",
+            "2023秋",
+            "2022秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微纳米材料与器件制造",
+          "code": "NSEN6004P01",
+          "url": "https://icourse.club/course/26206/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "s46ecf9c8ba77aa8d",
+      "fetched_at": "2026-12-31T20:28:20.541Z",
+      "content_hash": "e87c9471a03e34ff8d660bbe3126a4f5cd56e5387412abcf73825c881b20fc72",
+      "collector": "icourse",
+      "anchors": [
+        "tbe57ee31ba1b09e6",
+        "icourse.club/teacher/18013"
+      ]
     }
   ]
 }

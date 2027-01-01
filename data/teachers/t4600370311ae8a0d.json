@@ -105,6 +105,65 @@
       "anchors": [
         "t4600370311ae8a0d"
       ]
+    },
+    {
+      "url": "https://icourse.club/teacher/17953/",
+      "kind": "icourse",
+      "title": "李珊珊 - USTC评课社区",
+      "match_method": "reviewed_courses",
+      "facts": {
+        "names": [
+          "李珊珊"
+        ]
+      },
+      "courses": [
+        {
+          "name": "分子生物学II",
+          "code": "BIOL5051P06",
+          "url": "https://icourse.club/course/26155/",
+          "terms": [
+            "2026秋",
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "微生物学",
+          "code": "00800702",
+          "url": "https://icourse.club/course/25897/",
+          "terms": [
+            "2025秋"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "结构生物学文献阅读与分析",
+          "code": "BIOL7171P03",
+          "url": "https://icourse.club/course/22803/",
+          "terms": [
+            "2026秋",
+            "2023春"
+          ],
+          "review_count": 0
+        },
+        {
+          "name": "冷冻电镜数据处理与应用实践",
+          "code": "BIOL6472P01",
+          "url": "https://icourse.club/course/26916/",
+          "terms": [
+            "2026秋"
+          ],
+          "review_count": 0
+        }
+      ],
+      "id": "sbdbe07e299af81cb",
+      "fetched_at": "2026-12-31T20:26:46.706Z",
+      "content_hash": "4d540b031526d166c677731b6b467c62588fd7f4fe45a605fca7ae8138194086",
+      "collector": "icourse",
+      "anchors": [
+        "t4600370311ae8a0d",
+        "icourse.club/teacher/17953"
+      ]
     }
   ]
 }
