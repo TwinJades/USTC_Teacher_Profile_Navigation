@@ -109,10 +109,20 @@ export async function scoreTeacher(t,s,{refresh=false,published=false}={}){
   }
   const runs=[run],pool=candidates(runs),overview=ranked;
   if(comments.length)overview.unshift(...comments);
-  const final=pool.length?await assess(`${dir}/final`,name,input.payload.state,overview,state=>representativeRequest(state,pool)):{answers:{}};
-  const receipt={id,version:input.version,identity:input.identity,materials:input.materials,asOf:input.period.to,created:new Date().toISOString(),feedbackCount:feedback.length,feedbackHash,runs,final};
+  const receipt={id,version:input.version,identity:input.identity,materials:input.materials,asOf:input.period.to,created:new Date().toISOString(),feedbackCount:feedback.length,feedbackHash,runs};
   const card=evaluateCard(input,receipt);
   if(!card)throw Error('评分回执不完整，保留旧版');
+  if(pool.length){
+    try{
+      receipt.final=await assess(`${dir}/final`,name,input.payload.state,overview,state=>representativeRequest(state,pool));
+    }catch(error){
+      if(previous?.final)await save(`${dir}/previous-receipt.json`,previous);
+      await save(file,receipt);
+      console.warn(id,'属性评分已保存，代表性推荐失败：',error.message);
+      if(error.message==='Decision 额度已用尽')throw error;
+      return;
+    }
+  }
   await save(file,receipt);
   console.log(name,id,`${pool.length} 项单轮判断`,card.axes.map(a=>a.label+':'+(a.value??'?')),card.grade??'?');
 }

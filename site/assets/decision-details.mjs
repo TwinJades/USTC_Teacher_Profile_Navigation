@@ -34,13 +34,13 @@ function chart(data,card,url){
       const number=d.value===null?'?':rep?d.representation?.score.toFixed(2):index?(d.runs[index-1].score*maxScore/4).toFixed(1):d.value;
       const row=h('details',{class:'prob-row'},h('summary',{},
         h('span',{class:'prob-name'},`${tierOf[d.label]} · ${d.label}`),
-        values?distribution(values,labels):h('span',{class:'muted'},'未参与选择'),
+        values?distribution(values,labels):h('span',{class:'muted'},'暂无推荐数据'),
         h('span',{class:'prob-number'},String(number??'—')),
         h('span',{class:'prob-picked'},picked.has(d.label)?'上卡':'')));
       row.addEventListener('toggle',()=>{
         if(!row.open||row.childElementCount!==1)return;
         row.append(h('div',{class:'prob-breakdown'},h('p',{},d.rule),breakdown(d.criteria,d.runs,rounds),
-          d.representation?breakdown(data.representativeCriteria,[d.representation],['展示代表性']):h('p',{},'三轮没有足够接近的分数，未评代表性。')));
+          d.representation?breakdown(data.representativeCriteria,[d.representation],['展示代表性']):h('p',{},'暂无模型推荐数据。')));
       });
       return row;
     });
@@ -51,6 +51,7 @@ function chart(data,card,url){
     h('div',{class:'prob-head'},h('strong',{},`${data.engine} · ${data.dimensions.length} 项属性`),mode),
     h('p',{class:'field-note'},`科研活力 · ${data.period.type==='rolling'?'按评分日回溯三年':'旧版自然年口径'}：${data.period.from} 至 ${data.period.to}。`),
     h('p',{class:'field-note'},'色块长度表示各档概率，虚线为 50%。未记载表示材料不足，不代表能力低。点开一行查看档位含义和原始判断。'),
+    h('p',{class:'field-note'},'按属性分加权取前六：金（S）×3，银（A）×2，铜（B）×1。卡面显示原分，模型推荐分仅供查看。'),
     legend,body,
     h('p',{class:'field-note'},single?'单轮判断，原分 × 37.5 后四舍五入。代表性另按 0–4 分显示。':'属性总览的条形为三轮平均概率，右侧为收敛分。原分 × 37.5，取分差最小且相差不超过 12 分的两轮平均，同差取中位数。代表性单独按 0–4 分显示。'),
     h('details',{class:'prob-grade'},h('summary',{},`稀有度 · ${card.grade??'?'} 的${single?'单':'三'}轮判断`),breakdown(data.grades.map(s=>s==='unknown'?'未知':s),data.rarity,rounds)),

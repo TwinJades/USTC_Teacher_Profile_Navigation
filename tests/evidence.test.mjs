@@ -182,8 +182,8 @@ test('代表性请求逐项显示分数和缺失概率，以个人事实优先�
   assert.match(request.questions.axis0.instructions,/个人事实/);
   assert.doesNotMatch(request.state,/稀有度|SSR/);
 });
-test('代表性>=1取最高六项，按维度顺序排版，不足补?，校验版本与完整回执',()=>{
-  const votes=Array.from({length:18},(_,i)=>['axis'+i,score(60)]);
+test('按属性分乘金3银2铜1选六，保留原分与推荐数据，合格项不足补问号',()=>{
+  const votes=Array.from({length:18},(_,i)=>['axis'+i,score([40,60,76,145,90,42,85,45,79][i]??0)]);
   const runs=[ballot(Object.fromEntries(votes)),ballot(Object.fromEntries(votes)),ballot(Object.fromEntries(votes))];
   const pool=candidates(runs);
   assert.equal(pool.length,18);
@@ -191,9 +191,10 @@ test('代表性>=1取最高六项，按维度顺序排版，不足补?，校验�
   const final={model:engine,usage:{},answers:Object.fromEntries(pool.map(axis=>[axis.key,{type:'score',score:reps[axis.key]??0,confidence:.9,probabilities:{}}]))};
   const receipt={version:input.version,runs,final,feedbackCount:2};
   const card=evaluateCard(input,receipt);
-  assert.deepEqual(card.axes.map(axis=>axis.label),['人才培养','课程教学','课堂口碑','原创突破','国际交流','交叉广度']);
-  assert.deepEqual(evaluateCard(input,{...receipt,feedbackCount:0}).axes.map(a=>a.label),['人才培养','课程教学','科研活力','原创突破','国际交流','交叉广度']);
-  assert.deepEqual(card.axes.map(axis=>axis.value),[60,60,60,60,60,60]);
+  assert.deepEqual(card.axes.map(axis=>axis.label),['科研活力','人才培养','课堂口碑','科研资源','原创突破','交叉广度']);
+  assert.deepEqual(evaluateCard(input,{...receipt,feedbackCount:0}).axes.map(a=>a.label),['科研活力','人才培养','课程教学','科研资源','原创突破','交叉广度']);
+  assert.deepEqual(card.axes.map(axis=>axis.value),[60,45,85,79,76,145]);
+  assert.equal(receipt.final.answers.axis4.score,4);
   assert.equal(card.engine,engine);
   assert.equal(card.grade,'SR');
   assert.ok(!('basis' in card.axes[0]));
@@ -205,12 +206,13 @@ test('代表性>=1取最高六项，按维度顺序排版，不足补?，校验�
   assert.equal(evaluateCard(input,{...receipt,runs:[single]}),null);
   const incomplete={...receipt,final:{answers:{...final.answers}}};
   delete incomplete.final.answers.axis15;
-  assert.equal(evaluateCard(input,incomplete),null);
+  assert.deepEqual(evaluateCard(input,incomplete),card);
+  assert.deepEqual(evaluateCard(input,{...receipt,final:undefined}),card);
   const numeric={...receipt,final:{answers:{...final.answers,axis0:1}}};
-  assert.equal(evaluateCard(input,numeric),null);
+  assert.deepEqual(evaluateCard(input,numeric),card);
   const choice={...receipt,final:{answers:{...final.answers,axis0:{choice:'有代表性'}}}};
-  assert.equal(evaluateCard(input,choice),null);
-  const few={version:input.version,runs,final:{answers:Object.fromEntries(pool.map(axis=>[axis.key,{type:'score',score:axis.key==='axis0'?1:0}]))}};
+  assert.deepEqual(evaluateCard(input,choice),card);
+  const few={version:input.version,runs:[0,60,120].map(n=>ballot(Object.fromEntries(votes.map(([key])=>[key,score(key==='axis0'?60:n)])))),final};
   const padded=evaluateCard(input,few);
   assert.deepEqual(padded.axes.map(axis=>axis.label),['学术影响','?','?','?','?','?']);
   assert.deepEqual(padded.axes.map(axis=>axis.value),[60,null,null,null,null,null]);
@@ -229,6 +231,10 @@ test('公开概率按档位而非接口键序排列，包含未上卡的维度�
   assert.deepEqual(classroom.runs,[]);
   assert.deepEqual(data.dimensions[17].runs[0].probabilities,[.7,.3,0,0,0]);
   assert.deepEqual(data.dimensions[17].representation.probabilities,[.7,.3,0,0,0]);
+  assert.equal(decisionData({runs}).dimensions[17].representation,null);
+  delete final.answers.axis17;
+  assert.equal(decisionData({runs,final}).dimensions[17].representation,null);
+  assert.deepEqual(decisionData({runs,final}).dimensions[0].representation.probabilities,[.7,.3,0,0,0]);
   assert.doesNotMatch(JSON.stringify(data),/private/);
 });
 test('稀有度只按模型多数决，分歧和低置信单票不评级',()=>{

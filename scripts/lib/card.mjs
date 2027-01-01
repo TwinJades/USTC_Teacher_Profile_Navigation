@@ -26,7 +26,7 @@ export const dimensions = [
   ['标准制定','只看正式发布的技术标准、规范中明确的本人起草与牵头贡献，不计政策建议、专利、仅参会或执行标准。','参与起草已发布规范','主要起草团体或地方标准','牵头行业标准或主要起草国家、国际标准','牵头国家或国际标准并有广泛实施记录'],
 ];
 export const classroomKey='axis'+dimensions.findIndex(([label])=>label==='课堂口碑');
-const tierOrder=Object.keys(attributeTiers);
+const selectionWeight={S:3,A:2,B:1};
 export const model='ustc-llm/decision';
 export const engine='d3-turbo';
 
@@ -331,9 +331,13 @@ export function representativeRequest(state,pool){
 // Publish only numerical outputs and their ordered scales, never the request or audit log.
 export function decisionData(receipt){
   const pool=new Map(candidates(receipt.runs).map(a=>[a.key,a.value]));
-  function result(answer,labels){
-    const probabilities=labels.map(label=>answer.probabilities[label]);
-    if(probabilities.some(p=>!Number.isFinite(p)||p<0||p>1))throw Error('模型概率不完整');
+  function result(answer,labels,optional=false){
+    if(optional&&!Number.isFinite(answer?.score))return null;
+    const probabilities=labels.map(label=>answer.probabilities?.[label]);
+    if(probabilities.some(p=>!Number.isFinite(p)||p<0||p>1)){
+      if(optional)return null;
+      throw Error('模型概率不完整');
+    }
     return {score:answer.score,choice:answer.choice,confidence:answer.confidence,probabilities};
   }
   const grades=Object.keys(rarityCriteria);
@@ -344,14 +348,10 @@ export function decisionData(receipt){
       const unavailable=key===classroomKey&&!receipt.feedbackCount;
       return {label,rule,criteria,value:unavailable?null:pool.get(key)??null,unavailable,
         runs:unavailable?[]:receipt.runs.map(r=>result(r.answers[key],criteria)),
-        representation:!unavailable&&pool.has(key)?result(receipt.final.answers[key],representativeCriteria):null};
+        representation:!unavailable&&pool.has(key)?result(receipt.final?.answers?.[key],representativeCriteria,true):null};
     })};
 }
 
-function representativeScore(answer){
-  if(!answer||typeof answer!=='object'||Array.isArray(answer))return null;
-  return Number.isFinite(answer.score)?answer.score:null;
-}
 
 export function evaluateCard(input,receipt){
   if(!input||receipt?.version!==input.version)return null;
@@ -362,18 +362,13 @@ function renderReceipt(receipt){
   const runs=receipt.runs;
   if(!Array.isArray(runs)||![1,3].includes(runs.length)||runs.some(r=>!r?.answers?.rarity))return null;
   if(runs.length===1&&dimensions.some((_,i)=>('axis'+i!==classroomKey||receipt.feedbackCount>0)&&!Number.isFinite(runs[0].answers['axis'+i]?.score)))return null;
-  const answers=receipt.final?.answers;
-  if(!answers||typeof answers!=='object'||Array.isArray(answers))return null;
   const pool=candidates(runs);
-  const scores=pool.map(candidate=>({candidate,score:representativeScore(answers[candidate.key])}));
-  if(scores.some(item=>item.score===null))return null;
-  const rank=item=>tierOrder.indexOf(tierOf[item.candidate.label]);
-  // The model already weighs the tiers. They only control layout after selection.
-  const chosen=scores.filter(item=>item.score>=1&&(item.candidate.key!==classroomKey||receipt.feedbackCount>0))
-    .sort((a,b)=>b.score-a.score)
+  const weight=axis=>selectionWeight[tierOf[axis.label]];
+  const chosen=pool.filter(axis=>axis.key!==classroomKey||receipt.feedbackCount>0)
+    .sort((a,b)=>b.value*weight(b)-a.value*weight(a))
     .slice(0,limits.slots)
-    .sort((a,b)=>rank(a)-rank(b));
-  const axes=chosen.map(({candidate:{label,value}})=>({label,value}));
+    .sort((a,b)=>weight(b)-weight(a));
+  const axes=chosen.map(({label,value})=>({label,value}));
   while(axes.length<limits.slots)axes.push({label:'?',value:null});
   return {axes,engine,grade:cardRarity(runs)};
 }
